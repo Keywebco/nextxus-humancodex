@@ -198,10 +198,16 @@
 <p>So the Prince took her for his wife, for now he knew that he had a real Princess. And the pea was put in a museum, where it may still be seen, if no one has stolen it.</p>
 <p><button type="button" class="btn btn-sun listen-btn" data-story="pea">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost stop-btn" data-story="pea">Stop</button></p>
 
-<h3>Homework Helper &mdash; a small donation, price not yet set</h3>
+<h3>Homework Helper &mdash; a small token donation</h3>
 <p>Three practice games to help with homework: times tables, spelling, and a quiz. Practising a little every day makes homework much easier.</p>
 <div class="note-box">
-<p><strong>About the donation:</strong> Homework Helper is unlocked by a small donation, paid with Federation tokens &mdash; tokens are bought on Gumroad, or you can pay with crypto. (In the Federation store, $5 = 1 Token.) <strong>How many tokens Homework Helper takes is Roger&rsquo;s decision &mdash; he has not set it yet, and there is no payment button on this page.</strong> Homework Helper is for kids <strong>up to age 16</strong> only. The games below are open so you can see exactly what Homework Helper does.</p>
+<p><strong>About the donation:</strong> Homework Helper is unlocked by a small donation, paid with Federation tokens &mdash; tokens are bought on Gumroad, or you can pay with crypto. (In the Federation store, $5 = 1 Token.) <strong>How many tokens Homework Helper takes is Roger&rsquo;s decision &mdash; he has not set the number yet.</strong> Homework Helper is for kids <strong>up to age 16</strong> only. The games below are open so you can see exactly what Homework Helper does.</p>
+<div style="border:2px solid #a8892e;border-radius:10px;padding:12px 16px;margin:1em 0;">
+<p><strong>Donate with tokens:</strong> $5 = 1 Token. Pay with crypto (USDC on Base) to the Federation address below, or buy tokens on Gumroad.</p>
+<p style="word-break:break-all;" id="hh-donate-addr">0xAA4356F0df5f5120b99713BC34e865e3bB679E7E</p>
+<p><button type="button" class="btn btn-sun" id="hh-copy-btn">Copy the address</button> <span id="hh-copy-status" role="status" aria-live="polite"></span></p>
+<p class="small">USDC on Base only. A parent should make the payment.</p>
+</div>
 </div>
 <p>No sign-up. No names. Nothing you type here is sent anywhere &mdash; everything happens on this page, on your own device.</p>
 <p class="small">The games need JavaScript. Draco&rsquo;s stories and Aether&rsquo;s stories above read fine without it.</p>
@@ -279,7 +285,7 @@
 <li>Every quote on this page is in <a href="dragons-of-wisdom-quotes.md">the verified quotes file</a>, with its source. No famous-person quote is carried, because none has been verified against a real source.</li>
 <li>Draco's words come from his Federation page (dragon-vortyx.html, TiinyHost zip 2025-11-20, re-examined 2026-10-29). Nothing was copied from that file's voice feature, its dead Replit link, or its old line about seventy directives — canon is 73, and this page repeats no directive count at all.</li>
 <li>Aether&rsquo;s four stories are old public-domain tales (Aesop, the Brothers Grimm, Hans Christian Andersen), retold here in short, simple words. They are not Library entries, and they are told in Aether&rsquo;s corner below, not in Draco&rsquo;s stories above. His homework games run entirely in your browser &mdash; nothing you type is sent anywhere.</li>
-<li>Homework Helper&rsquo;s token price is not set yet. It is Roger&rsquo;s decision, and this page carries no payment button until he sets it.</li>
+<li>Homework Helper takes a token donation ($5 = 1 Token, on Gumroad or with crypto). How many tokens it takes is Roger&rsquo;s decision &mdash; he has not set the number yet.</li>
 <li>Status: draft, branch-first. Nothing here is merged or live until Roger says &ldquo;merge and proceed&rdquo; for the named PR.</li>
 </ul>
 
@@ -627,6 +633,20 @@
       qzRestart.addEventListener("click", function () {
         qzIndex = 0; qzScore = 0; qzRestart.hidden = true; qzShow();
       });
+      var hhCopyBtn = document.getElementById("hh-copy-btn");
+      if (hhCopyBtn) {
+        hhCopyBtn.addEventListener("click", function () {
+          var addr = "0xAA4356F0df5f5120b99713BC34e865e3bB679E7E";
+          var status = document.getElementById("hh-copy-status");
+          function done() { if (status) status.textContent = "Address copied: " + addr; }
+          function failed() { if (status) status.textContent = "Copy did not work — please copy the address by hand."; }
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(addr).then(done, failed);
+          } else {
+            failed();
+          }
+        });
+      }
       qzShow();
     </script>
 </body>
