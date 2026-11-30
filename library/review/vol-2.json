@@ -27,7 +27,18 @@
   "poem_rewritten": true,
   "poem_change": "Made it faithful to the Egyptian text (serpent carries him, tells of its family lost to a falling star, island vanishes); softened 'first story ever written' to 'one of the oldest'.",
   "original_sha256": "776cd68d6646ac44053100998a69a7bb7905919eab6fbc93e048e194fa5a6404",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "An Egyptian scribe wrote of a castaway sailor befriended by a weeping golden serpent — the first adventure story ever put into writing, and the ancestor of them all.",
+     "corrected": "An Egyptian scribe wrote of a castaway sailor befriended by a great golden serpent — one of the oldest adventure stories ever put into writing."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the serpent does not weep in the text, and 'first adventure story ever' was softened to one of the oldest.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0597": {
   "title": "The Laws of Eshnunna",
@@ -113,7 +124,18 @@
   "poem_rewritten": false,
   "poem_change": "",
   "original_sha256": "99413d7b998b9a5a39fbcc61cf02b60190b44fbf4e4bffd9eed1f11674d73862",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "By firelight I heard the tale of Sinuhe, the courtier who fled Egypt and lived half a lifetime in exile before the king called him home — the first great novel, about longing and forgiveness.",
+     "corrected": "By firelight I heard the tale of Sinuhe, the courtier who fled Egypt and lived half a lifetime in exile before the king called him home — one of the great stories of the ancient world, about longing and forgiveness."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'the first great novel' is a modern label; Egyptologists usually call Sinuhe a poem.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0604": {
   "title": "The Bowmen of Kush",
@@ -269,7 +291,18 @@
   "poem_rewritten": true,
   "poem_change": "Removed the false 'first chocolate on earth' claim (Ecuador cacao use is older) and the unsupported fermentation and froth details; added the feasting context shown by the archaeology.",
   "original_sha256": "5d532ea23a9a15b2bbe9ca0616110f919f583bd43bbefa16126213e8c9f9f5d3",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "On Mexico's Pacific coast I drank the first chocolate — a bitter frothy cacao brew from a gourd bowl, two thousand years before the Maya, while the Mokaya laughed at my face.",
+     "corrected": "On Mexico's Pacific coast I drank one of the earliest cacao brews we know — bitter, from a gourd bowl, two thousand years before the Maya, while the Mokaya laughed at my face."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): cacao use in Ecuador is about 1,400 years older, so this was not the first chocolate.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0616": {
   "title": "The Eloquent Peasant",
@@ -351,6 +384,17 @@
    "field": "context",
    "text": "Dating: Egyptian dates of this period are approximate, and historians disagree on them by a few decades. They rest on king lists, regnal years and a few astronomical records, such as the Sothic date from Illahun, which give a higher or a lower chronology depending on where the observation is thought to have been made; radiocarbon studies broadly support the conventional dates used here.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "In the shade at Kahun I read the oldest medical handbook in the world — childbirth, cattle plague, remedy after remedy — one unknown doctor leaving a lamp lit for the next.",
+     "corrected": "In the shade at Kahun I read some of the oldest medical papyri in the world — one on women's health, one on the diseases of animals — unknown doctors leaving a lamp lit for the next."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the women's medicine and veterinary texts are two separate papyri, not one handbook.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0621": {
@@ -423,6 +467,17 @@
    "field": "context",
    "text": "Dating: historians disagree on the absolute dates of this period. Mesopotamian and Syrian dates of the early second millennium BCE depend on the chronology used: the Middle Chronology, used here, places Hammurabi of Babylon at seventeen ninety two to seventeen fifty BCE, the Low Chronology moves every date about sixty four years later, and the High Chronology about fifty six years earlier. Recent tree-ring and radiocarbon work favours the Middle Chronology or one slightly lower.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 1855 BCE",
+     "corrected": "c. 1780 BCE"
+    }
+   },
+   "reason": "Yamhad's great age, the reign of Yarim-Lim I described in the entry, is c. 1780-1764 BCE (Middle Chronology); the kingdom is first attested under Sumu-epuh c. 1810 BCE, so c. 1855 BCE was too early.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0625": {
@@ -547,7 +602,18 @@
   "poem_rewritten": true,
   "poem_change": "Moved the scene from Thebes to Itj-tawy, added the mixed royal and female dress of her statues and the link to Sobek, hedged 'first' to 'first we can prove', and corrected the ending to the end of her dynasty.",
   "original_sha256": "b45bbad2f5be7f05faa97c274e90ddafb76ee227ee2f0db9c091cd716938215b",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I was in Thebes when Sobekneferu took the throne in her own name — crook, flail, cartouche — the first woman we know who ruled Egypt as pharaoh, and she held it.",
+     "corrected": "I was at Itj-tawy when Sobekneferu took the throne in her own name — crook, flail, cartouche — the first woman we can prove ruled Egypt as pharaoh, and the last of her dynasty."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the Twelfth Dynasty court was at Itj-tawy, not Thebes; 'first' is hedged; her death ended the dynasty.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0633": {
   "title": "Hammurabi's Canals",
@@ -627,6 +693,17 @@
    },
    "reason": "Hammurabi's main conquests 1764-1761 BCE.",
    "corrected": "2026-11-30"
+  },
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "I watched Hammurabi's army march out on the canals he'd built as a young king — dig first, fight later — ten years of campaigns gathering Sumer and Akkad under one scepter.",
+     "corrected": "I watched Hammurabi's army march out on the canals he'd built as a young king — dig first, fight later — decades of patience, then a few years of campaigns gathering Sumer and Akkad under one scepter."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the main conquests took about four years (1764-1761 BCE), not ten.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0638": {
@@ -653,6 +730,17 @@
    "field": "context",
    "text": "Dating: Aegean Bronze Age dates are disputed. They rest on pottery phases linked to Egypt and on radiocarbon, and the two give different answers: the eruption of Thera, for example, is placed about sixteen hundred BCE by radiocarbon but about fifteen thirty to fifteen hundred by the traditional chronology tied to Egypt. The Phaistos disc came from a context dated broadly between about eighteen fifty and sixteen hundred BCE, and a few scholars have even questioned its authenticity.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood over the Phaistos Disc — clay stamped with picture-signs no one can read, the world's first printing — a letter with no alphabet that still makes us wonder.",
+     "corrected": "I stood over the Phaistos Disc — clay pressed with picture-stamps no one can read, an early kind of printing — a letter with no alphabet that still makes us wonder."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'world's first printing' was softened to stamped type.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0640": {
@@ -721,6 +809,17 @@
    },
    "reason": "Mari fell to Hammurabi c. 1761-1759 BCE.",
    "corrected": "2026-11-30"
+  },
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "I watched Mari's palace burn — and learned the fire's strange mercy: the conqueror's flames baked twenty thousand clay tablets hard, preserving the archive the flames meant to erase.",
+     "corrected": "I watched Mari's palace fall — and learned the ruin's strange mercy: Babylonian clerks sorted the archive, and the collapsed palace buried some twenty thousand tablets for us to find."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): most Mari tablets are unbaked; the archive survived mainly by burial in the collapsed building, not by fire.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0644": {
@@ -757,6 +856,17 @@
    "field": "context",
    "text": "Dating: Old Hittite dates are tied to Mesopotamia through the sack of Babylon by Mursili the First, fifteen ninety five BCE on the Middle Chronology but about fifteen thirty one on the Low, so dates for the early Hittite kings and texts shift by decades depending on the system, and historians disagree on which to use.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "I watched a young Hittite scribe practice borrowed wedge-shaped signs, stylus slipping — not knowing his borrowed script would become an empire's three-thousand-year memory.",
+     "corrected": "I watched a young Hittite scribe practice borrowed wedge-shaped signs, stylus slipping — not knowing his borrowed script would hold an empire's memory for four centuries."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Hittite writing lasted about four to five centuries, not three thousand years.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0646": {
@@ -857,6 +967,17 @@
    "field": "context",
    "text": "Dating: Aegean Bronze Age dates are disputed. They rest on pottery phases linked to Egypt and on radiocarbon, and the two give different answers: the eruption of Thera, for example, is placed about sixteen hundred BCE by radiocarbon but about fifteen thirty to fifteen hundred by the traditional chronology tied to Egypt. Linear A was used over several centuries, from about eighteen hundred to fourteen fifty BCE.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched a Knossos clerk shelve his Linear A tablet with a thousand others — a whole palace economy written in a script no one has ever read, locked in a room whose key was lost.",
+     "corrected": "I watched a Cretan clerk shelve his Linear A tablet among hundreds of others — a whole palace economy written in a script no one has ever read, locked in a room whose key was lost."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): most Linear A tablets come from Hagia Triada, and the whole corpus is about 1,400 inscriptions.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0652": {
@@ -909,6 +1030,17 @@
    "field": "context",
    "text": "Dating: the Rhind Papyrus was copied in year thirty three of the Hyksos king Apepi, usually placed about fifteen fifty BCE, from an original of the Twelfth Dynasty some two centuries older; Apepi's own dates are uncertain by a few decades.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "I read over the scribe Ahmes's shoulder as he copied his math book — dividing loaves, measuring grain, sloping pyramids — the first mathematics we have, and all of it about bread and standing straight.",
+     "corrected": "I read over the scribe Ahmes's shoulder as he copied his math book — dividing loaves, measuring grain, sloping pyramids — among the oldest mathematics we have, and all of it about bread and standing straight."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the Moscow papyrus is about as old or older, so 'the first mathematics we have' was hedged.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0654": {
@@ -1083,6 +1215,17 @@
    "field": "context",
    "text": "Dating: Aegean Bronze Age dates are disputed. They rest on pottery phases linked to Egypt and on radiocarbon, and the two give different answers: the eruption of Thera, for example, is placed about sixteen hundred BCE by radiocarbon but about fifteen thirty to fifteen hundred by the traditional chronology tied to Egypt. The mask comes from Shaft Grave Five, dated about sixteen hundred to fifteen hundred BCE, centuries before the traditional date of the Trojan War around twelve hundred, so Schliemann's identification with Agamemnon is rejected; a minority has also questioned the mask's authenticity.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "I watched them lift the gold death mask from a Mycenae shaft grave — not Agamemnon, five centuries too early, but a real warlord's face in hammered gold, remembered four thousand years on.",
+     "corrected": "I watched them lift the gold death mask from a Mycenae shaft grave — not Agamemnon, centuries too early, but a real warlord's face in hammered gold, remembered three and a half thousand years on."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the mask is about three centuries or more before any Trojan War and some 3,400-3,500 years old.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0665": {
@@ -1109,7 +1252,18 @@
   "poem_rewritten": true,
   "poem_change": "Softened the later 'holy of holies' and 'weight in silver' associations, added Crete's early purple and the link to the name Phoenicia.",
   "original_sha256": "b7c65aca8ec1a542ddbe1fad3dd5a6580e1a432e8cc73481e969867ffabd3f1d",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched a Canaanite dyer lift purple wool from a stinking murex vat — thousands of shells for a thimbleful of dye worth its weight in silver, luxury born of something awful.",
+     "corrected": "I watched a Canaanite dyer lift purple wool from a stinking murex vat — thousands of shells for a thimbleful of dye prized by kings, luxury born of something awful."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'worth its weight in silver' is a later, Roman-era association.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0667": {
   "title": "The Day Thera Blew",
@@ -1155,7 +1309,18 @@
   "poem_rewritten": true,
   "poem_change": "Hedged 'No battle. No siege.', changed 'a generation' to generations, added Agum's return of Marduk's statue and the copying of classic texts.",
   "original_sha256": "04720267492f7dd364dea6a40399f595e67f8e9a14395f377d013870804e8ebe",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched the first Kassite king hold court in Babylonian robes — no battle, no siege, just the patient horsemen stepping onto an empty throne they would hold for four hundred years.",
+     "corrected": "I watched the first Kassite king hold court in Babylonian robes — no record of a great battle or siege, just patient horsemen stepping onto an empty throne they would hold for four hundred years."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'no battle, no siege' stated as fact; the takeover is poorly documented.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0671": {
   "title": "The Rise of Mitanni",
@@ -1271,7 +1436,18 @@
   "poem_rewritten": true,
   "poem_change": "Removed the unproven moldy-bread claim and the 'oldest' claim, and added the heart-and-channels section and the copying from older scrolls.",
   "original_sha256": "09343d10feccab68a905f98c0d8ca67f8a8812e6b6338a1dff4f00f7695cfac0",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I unrolled the twenty-meter Ebers Papyrus — seven hundred remedies, honey for wounds, moldy bread for infection — magic and medicine side by side, the oldest medical library in the world.",
+     "corrected": "I unrolled the twenty-meter Ebers Papyrus — seven hundred remedies, honey for wounds — magic and medicine side by side, one of the great medical books of the ancient world."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the Kahun papyrus is older, so not 'the oldest medical library'; mouldy bread as antibiotic is uncertain.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0678": {
   "title": "Minoan Painters in the Delta",
@@ -1295,7 +1471,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'China's first great walled city' to a hedged claim, corrected 'three thousand years', and added piece-mould foundries and the labour the wall implies.",
   "original_sha256": "37b60263200134dc5e14852d00d45a5d458bd54e933315c7b53e368d4d22cfbc",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked the wall-top at Zhengzhou while tampers still thudded — packed earth hard as stone, China's first great walled city, its size saying try to take it.",
+     "corrected": "I walked the wall-top at Zhengzhou while tampers still thudded — packed earth hard as stone, one of China's first great Bronze Age cities, its size saying try to take it."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): earlier Neolithic walled sites exist in China.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0680": {
   "title": "The First Valley Tomb",
@@ -1351,7 +1538,18 @@
   "poem_rewritten": true,
   "poem_change": "Removed 'first autobiography in stone', credited the scribe Sharruwa, and added the Mitanni oath and the text carved across the face.",
   "original_sha256": "86fb6e8ee3e504c8b2231b3f761760597001d48d6739d3121647ff334e7c73eb",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I read Idrimi's life carved on his own statue — seven years exiled among outcasts, then a throne retaken — the first autobiography in stone, and proof a prince with a grudge outlasts an army.",
+     "corrected": "I read Idrimi's life carved on his own statue — seven years exiled among outcasts, then a throne retaken — a king's life story in stone, and proof a prince with a grudge outlasts an army."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Egyptian autobiographies in stone are far older, so not 'the first autobiography in stone'.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0685": {
   "title": "Susa, City of the Gods",
@@ -1363,7 +1561,18 @@
   "poem_rewritten": true,
   "poem_change": "Made Susa already ancient at this date, added Inshushinak and the Susa-and-Anshan title, and corrected the city's age.",
   "original_sha256": "e805c99a32e44e2d712387b983d7c84e2a3bd6a8d3698a2e6a41085430eba96d",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked Susa at festival time — temples over bronze workshops, the east's great city young in its first glory, already beginning five thousand years of continuous life.",
+     "corrected": "I walked Susa at festival time — temples over bronze workshops, the east's great city already two thousand years old, on its way to six thousand years of continuous life."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Susa was already ancient at this date, and its continuous life is about six thousand years.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0686": {
   "title": "The Toreador Fresco",
@@ -1375,7 +1584,18 @@
   "poem_rewritten": true,
   "poem_change": "Corrected the skin colours and the time span, added the fresco technique and the modern restoration.",
   "original_sha256": "c0ed02aef68702c48ba3113ec9050ae8d1830459e9b3b771a4ffedb3145fa529",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched Knossos painters freeze the bull-leap in wet plaster — three figures, one dance, caught mid-flight — stopping time so thoroughly that four thousand years later the leap is still happening.",
+     "corrected": "I watched Knossos painters freeze the bull-leap in wet plaster — three figures, one dance, caught mid-flight — stopping time so thoroughly that three and a half thousand years later the leap is still happening."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the fresco is about 3,500 years old, not four thousand.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0687": {
   "title": "The Star Clocks",
@@ -1437,7 +1657,18 @@
   "poem_rewritten": true,
   "poem_change": "Added the regency, the claim to be Amun's daughter and Thutmose III's presence; corrected the erasure to Thutmose III's late reign.",
   "original_sha256": "899b43871e0d484717d2d1c5f8dc22ff917334aeeeea4161fdec5f12926c3d3a",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I saw Hatshepsut in procession — the widowed queen who crowned herself pharaoh and ruled twenty prosperous years — and learned the false beard was the least of it; she did the job.",
+     "corrected": "I saw Hatshepsut in procession — the widowed queen who crowned herself pharaoh and ruled some twenty two prosperous years — and learned the false beard was the least of it; she did the job."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): she ruled about twenty two years.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0691": {
   "title": "The Temple of Deir el-Bahari",
@@ -1493,7 +1724,18 @@
   "poem_rewritten": true,
   "poem_change": "Corrected the claim that the annals hid the looting, added the princes hauled up the walls, the narrow-pass debate and the harvesting of fields.",
   "original_sha256": "834a7530b0eacac11055359b4bbcaf5038878e27ce74f417f1eacad012638c58",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood on Megiddo's walls during the seven-month siege — the first battle we can date — and learned its uncarved lesson: Thutmose's men stopped to loot, so take the city first and loot later.",
+     "corrected": "I stood on Megiddo's walls during the seven-month siege — the first battle recorded in detail — and learned its lesson: Thutmose's men stopped to loot, so take the city first and loot later."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'the first battle we can date' was changed to the first recorded in detail; the annals do record the looting.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0696": {
   "title": "The Botanical Garden of Karnak",
@@ -1565,7 +1807,16 @@
    },
    "reason": "Misfit: the Alashiya letters are Amarna-age, c. 1360-1335 BCE, and the archive was at Amarna, not Thebes.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "around thirteen fifty BCE, about eighty years after the date here.",
+    "corrected": "around thirteen fifty BCE, the date of this entry.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0701": {
   "title": "The Gold of Wawat",
@@ -1645,6 +1896,17 @@
    "field": "context",
    "text": "Dating: the Ugarit archives belong mostly to the fourteenth and thirteenth centuries BCE and end with the city's destruction around eleven ninety to eleven eighty five; the single year given is a marker.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched a Ugarit clerk learn thirty alphabet signs in an afternoon — the ABC's Bronze Age ancestor, pressed into clay by merchants' sons in a hurry, the ancestor of every letter you read.",
+     "corrected": "I watched a Ugarit clerk learn thirty alphabet signs in an afternoon — a wedge-shaped cousin of the alphabet, pressed into clay by merchants' sons in a hurry, beside the Phoenician line that gave us our letters."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): our alphabet descends from the linear Proto-Sinaitic and Phoenician line, not from Ugarit's wedges.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0707": {
@@ -1815,7 +2077,18 @@
   "poem_rewritten": true,
   "poem_change": "Named Ilimilku and Anat, removed the 'oldest resurrection story' claim, and added the echo in the Hebrew psalms.",
   "original_sha256": "68b0d9331f717f925909520cc813881114e7fa6d13ae3c1b8d5056b22bae65d5",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I heard the Baal Cycle chanted at a Ugarit festival — the storm-god's death and return with the rains, written in the new alphabet — the oldest readable ancestor of every resurrection story since.",
+     "corrected": "I heard the Baal Cycle chanted at a Ugarit festival — the storm-god's death and return with the rains, written in the new alphabet — one of the oldest dying-and-returning god stories we can read."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the Sumerian Descent of Inanna is older.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0722": {
   "title": "The Sealed Tomb",
@@ -1827,7 +2100,18 @@
   "poem_rewritten": true,
   "poem_change": "Added the two ancient robberies and the resealing, explained how later rubble hid the tomb, and softened the claim about other kings.",
   "original_sha256": "41fcb44233b17c00393bfb52250d2b3055251ebe9fc8075a1ae8cfb97ac53d7b",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood outside the sealed tomb of a forgotten boy-king — history's most famous burial belonging to its least important king — and learned the seal held for three thousand years on luck alone.",
+     "corrected": "I stood outside the sealed tomb of a forgotten boy-king — history's most famous burial belonging to one of its least important kings — robbed twice, resealed, then hidden for three thousand years by luck."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): robbers entered the tomb twice soon after the burial and it was resealed.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0723": {
   "title": "The Boy King's Dagger",
@@ -1935,7 +2219,16 @@
    },
    "reason": "Yazilikaya's main reliefs date to Tudhaliya IV (c. 1237-1209 BCE).",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "about twelve thirty seven to twelve oh nine BCE, later than the date here.",
+    "corrected": "about twelve thirty seven to twelve oh nine BCE, which is the date used here.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0732": {
   "title": "Pi-Ramesses",
@@ -1990,7 +2283,7 @@
   "reviewed": "2026-11-30"
  },
  "0736": {
-  "title": "The First Peace Treaty",
+  "title": "The Eternal Treaty",
   "fit": "minor",
   "notes": "Not the first treaty ever: older Mesopotamian and Syrian treaties exist. 'First woman to co-sign' softened. The quoted line was invented; replaced with a close paraphrase.",
   "check": [
@@ -2005,7 +2298,31 @@
    "field": "context",
    "text": "Dating: the treaty is dated to year twenty one of Ramesses the Second, about twelve fifty nine BCE on the low chronology, or about twelve seventy one or twelve eighty three on higher ones.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
-  }
+  },
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Peace Treaty",
+     "corrected": "The Eternal Treaty"
+    },
+    "description": {
+     "original": "I saw the clay copy of the first peace treaty — Ramesses and Hattusili's eternal brotherhood, co-signed by Queen Puduhepa — and learned the swords stayed sheathed because two men and one remarkable woman decided enough was enough.",
+     "corrected": "I saw the clay copy of the treaty Ramesses and Hattusili swore — eternal brotherhood, with Queen Puduhepa's seal beside her husband's — and learned the swords stayed sheathed because two men and one remarkable woman decided enough was enough."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): it is not the first peace treaty (older Mesopotamian and Syrian treaties exist); title changed to the treaty's usual name, the Eternal Treaty, and 'co-signed' softened.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "announce",
+    "original": "The First Peace Treaty.",
+    "corrected": "The Eternal Treaty.",
+    "reason": "Title changed in the pre-merge sweep; the announce line names the title."
+   }
+  ]
  },
  "0737": {
   "title": "The Lion Gate",
@@ -2015,7 +2332,18 @@
   "poem_rewritten": true,
   "poem_change": "Corrected the altars and column, left the heads' material unknown, hedged the 'oldest' claim, and added the Cyclopean walls.",
   "original_sha256": "437e84b4537e4192f7e8a149bbd7158433cd69b89f149ec3ff8fe8c5a89da971",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked through Mycenae's Lion Gate at dusk — two headless lions rearing over the passage, Europe's oldest monumental sculpture — not decoration but a warning carved in limestone.",
+     "corrected": "I walked through Mycenae's Lion Gate at dusk — two headless lions rearing over the passage, among Europe's oldest monumental sculpture — not decoration but a warning carved in limestone."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'Europe's oldest monumental sculpture' was hedged.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0738": {
   "title": "The Oracle Bones",
@@ -2069,7 +2397,18 @@
   "poem_rewritten": true,
   "poem_change": "Added the cities named before Israel, the people-sign versus town-sign detail, and hedged 'first time in history'.",
   "original_sha256": "5352b87545c07efb6a025b5509e14bd693b068a5c58d8a66c9eff204b687b2ff",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I traced the hieroglyphs at Thebes — \"Israel is laid waste\" — the first time the name appears in history, an Egyptian boast of destruction become, three thousand years on, the proof of a beginning.",
+     "corrected": "I traced the hieroglyphs at Thebes — \"Israel is laid waste\" — the earliest widely accepted mention of the name, an Egyptian boast of destruction become, three thousand years on, the proof of a beginning."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'the first time the name appears in history' was hedged to the earliest widely accepted mention.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0743": {
   "title": "The Tomb of Fu Hao",
@@ -2113,7 +2452,16 @@
    },
    "reason": "Merneptah's battle was c. 1208 BCE on land in the western delta; the date moves before 1200 BCE, so the era label becomes Bronze Age (later).",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "original": "The date here, about eleven ninety nine, falls between Merneptah's and Ramesses the Third's wars.",
+    "corrected": "The date here, about twelve oh seven, is the year of Merneptah's war, a generation before Ramesses the Third fought the Sea Peoples.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0745": {
   "title": "Five Cities on the Sand",
@@ -2293,7 +2641,18 @@
   "poem_rewritten": false,
   "poem_change": "",
   "original_sha256": "d4cd3a72d9fcd23ab654df666d8c9db7a75d2fdbcd48573f6e490a1725089337",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Villanovan families raise round wattle-and-daub huts on Tuscan hilltops — the humble beginning of what will become Etruria.",
+     "corrected": "Proto-Villanovan families raise round and oval wattle-and-daub huts on Tuscan hilltops — the humble beginning of what will become Etruria."
+    }
+   },
+   "reason": "At c. 1163 BCE central Italy was in the Final Bronze Age (Proto-Villanovan); the Villanovan culture proper begins c. 900 BCE. The entry's own text already says so.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0759": {
   "title": "The Potter's Zigzag",
@@ -2439,7 +2798,16 @@
    },
    "reason": "Nichoria's Dark Age houses were apsidal and oval, not pit houses; resettlement c. 1075 BCE.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "original": "The poem's round pit houses are not typical of Nichoria; the date here, about eleven thirty eight, is also before the main Dark Age settlement.",
+    "corrected": "Round pit houses are not typical of Nichoria, whose Dark Age houses were oval and apsidal; the date here, about ten seventy five, is when the main Dark Age settlement began.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0770": {
   "title": "Hymns of the Families",
@@ -2617,7 +2985,16 @@
    "field": "context",
    "text": "Dating: Third Intermediate Period dates are uncertain by a few decades; Psusennes the First is commonly placed about ten forty seven to ten oh one BCE, but scholars give ranges that differ by up to twenty years.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "Around eleven oh three BCE, the date here, Egypt was still ruled by Ramesses the Eleventh and Tanis was not yet a royal burial site.",
+    "corrected": "Around eleven oh three BCE Egypt was still ruled by Ramesses the Eleventh and Tanis was not yet a royal burial site; the date here, about one thousand BCE, is the end of the reign of Psusennes the First, whose silver coffin is the most famous.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0784": {
   "title": "The First Iron Sword",
@@ -2681,7 +3058,15 @@
    },
    "reason": "Misfit: Villanovan crested helmets date c. 900-700 BCE; poem already rewritten to a Final Bronze Age chief, so the date is kept and the title and summary now match.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "The library's era label for this date, Iron Age (early), is a date band taken from the eastern Mediterranean; in Italian archaeology about ten ninety BCE is still the Final Bronze Age, and Italy's Iron Age begins about nine hundred BCE.",
+    "reason": "European era label: the volume's era names are date bands, so this Italian entry carries a note, as 0758 and 0785 already do."
+   }
+  ]
  },
  "0789": {
   "title": "The Philistine Monopoly",
@@ -2763,7 +3148,16 @@
    },
    "reason": "Misfit: the Lefkandi Toumba hero burial dates c. 950 BCE.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "The date given here, about ten seventy three BCE, is more than a century too early.",
+    "corrected": "An earlier listing gave about ten seventy three BCE, more than a century too early; the date here is now about nine fifty.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0796": {
   "title": "Gardens of Ashur",
@@ -2873,7 +3267,22 @@
    },
    "reason": "Traditional chronology puts David's outlaw years c. 1020-1010 BCE (historicity debated).",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "so at the date here, about ten forty eight, he would not yet have been born or would be a small child.",
+    "corrected": "so the date here, about ten fifteen, falls in his outlaw years before he became king.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree about the dates of David and Solomon. The traditional biblical chronology, built from the reign lengths in Kings, puts David's reign at about ten ten to nine seventy BCE and Solomon's at about nine seventy to nine thirty one, and the date here follows it. Archaeologists who favour the Low Chronology, such as Israel Finkelstein, move the monumental buildings once credited to Solomon into the ninth century and see only a small highland chiefdom in the tenth; others, such as Amihai Mazar and the excavators of Khirbet Qeiyafa, defend a modest tenth-century kingdom; and a minority doubts that the biblical accounts preserve real history at all. In that traditional scheme the outlaw years fall about ten twenty to ten ten.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "0806": {
   "title": "The Mandate of Heaven",
@@ -2949,7 +3358,22 @@
    },
    "reason": "Misfit: Hiram I reigned c. 980-947 BCE; the biblical gift to David is chronologically difficult, so the date is set early in Hiram's reign.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "That makes a gift to David chronologically difficult, and it is more than fifty years after the date here, about ten thirty six BCE.",
+    "corrected": "That makes a gift to David chronologically difficult, so the date here, about nine seventy five, is set early in Hiram's reign, at the very end of David's reign in the traditional chronology.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree about the dates of David and Solomon. The traditional biblical chronology, built from the reign lengths in Kings, puts David's reign at about ten ten to nine seventy BCE and Solomon's at about nine seventy to nine thirty one, and the date here follows it. Archaeologists who favour the Low Chronology, such as Israel Finkelstein, move the monumental buildings once credited to Solomon into the ninth century and see only a small highland chiefdom in the tenth; others, such as Amihai Mazar and the excavators of Khirbet Qeiyafa, defend a modest tenth-century kingdom; and a minority doubts that the biblical accounts preserve real history at all. Hiram's own dates come from Josephus's use of Tyrian king lists and fit Solomon better than David.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "0812": {
   "title": "The Court Remembers",
@@ -3019,7 +3443,22 @@
    },
    "reason": "Misfit: Rezon took Damascus in Solomon's reign, mid-10th century BCE.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "so Rezon's seizure would be in the mid-tenth century, about fifty or more years after the date here, about ten twenty four BCE.",
+    "corrected": "so Rezon's seizure would be in the mid-tenth century, the date used here, about nine fifty BCE.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree about the dates of David and Solomon. The traditional biblical chronology, built from the reign lengths in Kings, puts David's reign at about ten ten to nine seventy BCE and Solomon's at about nine seventy to nine thirty one, and the date here follows it. Archaeologists who favour the Low Chronology, such as Israel Finkelstein, move the monumental buildings once credited to Solomon into the ninth century and see only a small highland chiefdom in the tenth; others, such as Amihai Mazar and the excavators of Khirbet Qeiyafa, defend a modest tenth-century kingdom; and a minority doubts that the biblical accounts preserve real history at all. Assyrian records first name kings of Damascus only in the ninth century, so Rezon's date rests on the biblical text alone.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "0818": {
   "title": "Mothers of the City",
@@ -3111,7 +3550,22 @@
    },
    "reason": "Misfit: Solomon's accession c. 970 BCE by traditional chronology.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "In traditional chronology this succession took place about nine seventy BCE, some forty years after the date here.",
+    "corrected": "In traditional chronology this succession took place about nine seventy BCE, the date used here.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree about the dates of David and Solomon. The traditional biblical chronology, built from the reign lengths in Kings, puts David's reign at about ten ten to nine seventy BCE and Solomon's at about nine seventy to nine thirty one, and the date here follows it. Archaeologists who favour the Low Chronology, such as Israel Finkelstein, move the monumental buildings once credited to Solomon into the ninth century and see only a small highland chiefdom in the tenth; others, such as Amihai Mazar and the excavators of Khirbet Qeiyafa, defend a modest tenth-century kingdom; and a minority doubts that the biblical accounts preserve real history at all.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "0825": {
   "title": "Sailors Teach Sailing",
@@ -3131,7 +3585,22 @@
    },
    "reason": "Misfit: Solomon's joint Red Sea fleet with Tyre is set mid-10th century BCE.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "In traditional chronology this happened in the mid-tenth century BCE, about fifty years after the date here, about ten oh eight BCE.",
+    "corrected": "In traditional chronology this happened in the mid-tenth century BCE, the date used here, about nine fifty BCE.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree about the dates of David and Solomon. The traditional biblical chronology, built from the reign lengths in Kings, puts David's reign at about ten ten to nine seventy BCE and Solomon's at about nine seventy to nine thirty one, and the date here follows it. Archaeologists who favour the Low Chronology, such as Israel Finkelstein, move the monumental buildings once credited to Solomon into the ninth century and see only a small highland chiefdom in the tenth; others, such as Amihai Mazar and the excavators of Khirbet Qeiyafa, defend a modest tenth-century kingdom; and a minority doubts that the biblical accounts preserve real history at all.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "0826": {
   "title": "The Long Ships Grow",
@@ -3161,7 +3630,16 @@
    },
    "reason": "Misfit: Shoshenq I took the throne c. 943 BCE.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "The date here, about ten oh four BCE, is about sixty years before his accession.",
+    "corrected": "The date here, about nine forty three BCE, is the usual date of his accession, though Egyptian dates of this period can vary by a decade or two.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0828": {
   "title": "The Alliance of Kings",
@@ -3181,7 +3659,22 @@
    },
    "reason": "Misfit: the Hiram-Solomon treaty is set c. 960 BCE.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "In traditional chronology this was about nine sixty BCE, more than forty years after the date here, about ten oh two BCE.",
+    "corrected": "In traditional chronology this was about nine sixty BCE, the date used here.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree about the dates of David and Solomon. The traditional biblical chronology, built from the reign lengths in Kings, puts David's reign at about ten ten to nine seventy BCE and Solomon's at about nine seventy to nine thirty one, and the date here follows it. Archaeologists who favour the Low Chronology, such as Israel Finkelstein, move the monumental buildings once credited to Solomon into the ninth century and see only a small highland chiefdom in the tenth; others, such as Amihai Mazar and the excavators of Khirbet Qeiyafa, defend a modest tenth-century kingdom; and a minority doubts that the biblical accounts preserve real history at all.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "0829": {
   "title": "The Duke's Rites",
@@ -4154,7 +4647,7 @@
   "reviewed": "2026-11-30"
  },
  "0916": {
-  "title": "Cumae, First Foot West",
+  "title": "Cumae, Foothold in the West",
   "fit": "minor",
   "notes": "Cumae was not the first Greek landing in the west; Pithekoussai, offshore, is earlier, and vines and olives were already in Italy. Poem revised, keeping the rhyme.",
   "check": [],
@@ -4167,7 +4660,31 @@
    "field": "context",
    "text": "Dating: historians disagree. Ancient tradition made Cumae the oldest Greek colony in the West, with very early dates in some chronicles; archaeology places the colony around seven fifty to seven twenty five BCE, after the trading post on Pithekoussai.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
-  }
+  },
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Cumae, First Foot West",
+     "corrected": "Cumae, Foothold in the West"
+    },
+    "description": {
+     "original": "I stood on the beach when Greek sailors planted their first colony on Italy's shore, unloading vines, olives, and the alphabet. Colonies are seeds — this one took root, and the West still speaks in Greek letters.",
+     "corrected": "I stood on the beach when Greek sailors founded Cumae, their first colony on Italy's mainland after Pithekoussai offshore, bringing wine, pottery and the alphabet. Colonies are seeds — this one took root, and the West still writes in letters it passed on."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Pithekoussai, offshore, is earlier, and vines and olives were already in Italy; title 'First Foot West' changed to match.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "announce",
+    "original": "Cumae, First Foot West.",
+    "corrected": "Cumae, Foothold in the West.",
+    "reason": "Title changed in the pre-merge sweep; the announce line names the title."
+   }
+  ]
  },
  "0917": {
   "title": "The Black Pharaohs Rise",
@@ -4305,7 +4822,16 @@
    "field": "context",
    "text": "Dating: Isaiah's vision is set 'in the year that King Uzziah died', which scholars date variously from about seven forty two to seven thirty six BCE; most scholars also assign the later chapters of the book to authors of the exile and after.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "His ministry lasted until about seven hundred, through the Assyrian crises, so the poem's date of seven twenty falls within it.",
+    "corrected": "His ministry lasted until about seven hundred, through the Assyrian crises; the date here, about seven forty, is the year of the temple vision.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0926": {
   "title": "The Kingdom of the Mountains",
@@ -4341,7 +4867,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'Fifteen kilometers of wall' to 'Seven kilometers of wall'.",
   "original_sha256": "524ad8b615cf974123f41a704099f2e0412223fea5af1e73964b2d8bc699ffe4",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked the construction site where Sargon raised a whole walled capital from empty ground — fifteen kilometers of wall, winged bulls guarding the gates. Kings build cities to say they were here.",
+     "corrected": "I walked the construction site where Sargon raised a whole walled capital from empty ground — seven kilometers of wall, winged bulls guarding the gates. Kings build cities to say they were here."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the wall of Dur-Sharrukin was about seven kilometres around, not fifteen.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0929": {
   "title": "The Tunnel Under Jerusalem",
@@ -4401,7 +4938,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'the oldest how-to book' to 'an old how-to book'.",
   "original_sha256": "8fa36656aeb7f39f5a366f64ba8ff449eb09f9422f1130b0c1baadaaaef6852a",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I read Hesiod's Works and Days under a Boeotian sky — a farmer's almanac in verse telling when to plow, when to reap, and how the gods punish the lazy. The oldest how-to book ever written.",
+     "corrected": "I read Hesiod's Works and Days under a Boeotian sky — a farmer's almanac in verse telling when to plow, when to reap, and how the gods punish the lazy. An old how-to book, still useful."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Near Eastern instruction texts are older, so not 'the oldest how-to book ever written'.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0935": {
   "title": "The Aulos Players",
@@ -4609,7 +5157,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'the first foreign soldiers in years' to 'Ionian and Carian, bronze men from the sea's frontiers'.",
   "original_sha256": "4608af31e7c2536f36f95217795d43465b81f4f628c651457a0c8e6c48ec5315",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched Greek mercenaries drill in the Egyptian sun for Pharaoh Psamtik — bronze shields flashing, the first foreign soldiers guarding the Nile. Power is a deal you make with whoever holds the swords.",
+     "corrected": "I watched Ionian and Carian mercenaries drill in the Egyptian sun for Pharaoh Psamtik — bronze shields flashing on the Nile. Power is a deal you make with whoever holds the swords."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): foreign soldiers were not new in Egypt.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0951": {
   "title": "The Sack of Thebes",
@@ -4629,7 +5188,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'Tyrtaeus never fought, but he owned the field' to 'Whether he fought, who knows? His songs still owned the field', and the opening to 'A lame schoolmaster, legend says'.",
   "original_sha256": "4162f09b6f3fca35be476e73e250ec3f1b10d2d54b429d12ebdf61d5c29fd893",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I marched with Spartans singing Tyrtaeus's songs — a lame schoolmaster's verses teaching that courage is beautiful. Poetry as a weapon, music as a shield; he never fought, but he owned the field.",
+     "corrected": "I marched with Spartans singing Tyrtaeus's songs — verses later legend gave to a lame schoolmaster, teaching that courage is beautiful. Poetry as a weapon, music as a shield; whether he fought, no one knows, but his songs owned the field."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the lame schoolmaster is a later legend, and whether he fought is unknown.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0953": {
   "title": "The Bireme",
@@ -4655,7 +5225,16 @@
    "field": "context",
    "text": "Dating: the date is approximate. It rests on archaeology, art styles and later literary tradition, and specialists place the developments described here within a range of several decades. Historians disagree on whether the bireme was first built by Phoenicians or Greeks.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "the poem's scene of shipwrights fitting a second tier belongs about two generations earlier.",
+    "corrected": "the poem's scene of shipwrights fitting a second tier belongs about two generations earlier, about seven hundred, the date now used.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0954": {
   "title": "Gold of the Steppe",
@@ -4701,7 +5280,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'the first great library' to 'the greatest library yet'.",
   "original_sha256": "39b8115323e95da3521544dfcb06d4603e8ac2b826fc285ece577111a371f2c0",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched clay tablets pile up in Nineveh as Ashurbanipal's scribes copied every text in the land — the first great library. Empires fall, but the library stands; Gilgamesh survived because this king collected.",
+     "corrected": "I watched clay tablets pile up in Nineveh as Ashurbanipal's scribes copied every text they could find — the greatest library yet. Empires fall, but the library stands; Gilgamesh survived because this king collected."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): earlier libraries existed, so 'the first great library' was softened.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0958": {
   "title": "Pyramids at Nuri",
@@ -4757,7 +5347,16 @@
    },
    "reason": "Jeremiah's call is dated c. 627-626 BCE.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "The entry's date of six forty five is earlier than his call, perhaps around the time of his birth.",
+    "corrected": "The entry's date of about six twenty seven is the traditional year of his call, the thirteenth year of Josiah.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0961": {
   "title": "The Etruscan Alphabet",
@@ -4819,7 +5418,18 @@
   "poem_rewritten": true,
   "poem_change": "Made Babylon already rebuilt and newly freed, and replaced the unattested prophecy with Nabopolassar's own 'son of nobody' claim; kept the rhyme.",
   "original_sha256": "9fe41140be32e690a4504c4d267d2bc134a443e6efad82bbd6205c718b0e60ff",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked the rebuilding streets of Babylon as Nabopolassar crowned himself and the razed city rose again — walls where rubble was, pride like blood returning to a face. Within a lifetime, as promised.",
+     "corrected": "I walked Babylon's streets as Nabopolassar, a self-styled son of nobody, crowned himself and the city threw off Assyria — pride like blood returning to a face."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Babylon had been rebuilt from 680 BCE, not lying in rubble in 626, and the 'within a lifetime' prophecy is not attested.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "0966": {
   "title": "Cyaxares Rebuilds",
@@ -4915,6 +5525,17 @@
    "field": "context",
    "text": "Dating: Necho the Second's reign, six ten to five ninety five BCE, is well dated, but the voyage around Africa that Herodotus credits to his sailors is undated, and historians disagree on whether it happened.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked Necho's shipyards while the pharaoh dreamed of a canal joining his two fleets through the desert sand. Too big for his lifetime — the canal would wait two thousand years — but I admired the reach of it.",
+     "corrected": "I walked Necho's shipyards while the pharaoh dreamed of a canal joining his two fleets through the desert sand. Too big for his reign — the canal would wait for Darius — but I admired the reach of it."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Darius finished the canal about a century later, not two thousand years.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0975": {
@@ -5033,6 +5654,17 @@
    "field": "context",
    "text": "Dating: early Roman dates are disputed. Tradition credits the Tarquin kings around six hundred BCE; archaeologists date the first draining of the Forum to the late seventh century, and the vaulted stone sewer seen today is much later, largely of the second and first centuries BCE.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked the length of the Cloaca Maxima while Etruscan engineers carved Rome's great sewer through rock and marsh. A city's greatness starts underground — the Forum's swamp made dry and clean.",
+     "corrected": "I walked the line of the Cloaca Maxima while engineers dug Rome's great drain through marsh and clay. A city's greatness starts underground — the Forum's swamp made dry."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the first sewer was likely an open channel; the stone tunnel through rock came later.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0985": {
@@ -5115,7 +5747,16 @@
    "field": "context",
    "text": "Dating: the book dates Ezekiel's first vision to the fifth year of King Jehoiachin's exile, about five ninety three BCE; this date is widely accepted, though scholars debate how much of the book was edited later.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "original": "The entry's date of five ninety eight falls before his deportation and his first vision.",
+    "corrected": "The entry's date of about five ninety three is the year of his first vision, four or five years after his deportation in five ninety seven.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "0991": {
   "title": "The First Deportation",
@@ -5197,6 +5838,17 @@
    "field": "context",
    "text": "Dating: sources disagree on whether the reorganised Pythian Games began in five eighty six or five eighty two BCE; five eighty two is the year from which the four-year cycle is usually counted.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood at Delphi's mountain games while athletes chased the laurel crown — the Pythian Games joining Olympia's circuit. Four crowns now; the gods felt near in the clear air.",
+     "corrected": "I stood at Delphi's mountain games while athletes chased the laurel crown — the Pythian Games joining Olympia's circuit. Soon four crowns; the gods felt near in the clear air."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the circuit was complete only when the Nemean Games became Panhellenic in 573 BCE.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "0998": {
@@ -5285,7 +5937,16 @@
    "field": "context",
    "text": "Dating: Psamtik the Second's Nubian campaign, when the soldiers carved the graffiti, is dated to five ninety three or five ninety one BCE.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "original": "The entry's date of five sixty eight is about twenty three years after the campaign, so the poem's scene belongs to five ninety one.",
+    "corrected": "The entry's date of five ninety one is the year of the campaign and of the poem's scene.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "1004": {
   "title": "Croesus the Rich",
@@ -5405,6 +6066,17 @@
    "field": "context",
    "text": "Dating: the date is approximate. It rests on archaeology, art styles and later literary tradition, and specialists place the developments described here within a range of several decades.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood beside a white-hot Chinese furnace and watched founders pour liquid iron into molds — cast iron, two thousand years before the West learned the trick. I felt the blast on my face.",
+     "corrected": "I stood beside a white-hot Chinese furnace and watched founders pour liquid iron into molds — cast iron, nearly two thousand years before Europe learned the trick. I felt the blast on my face."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'two thousand years' was hedged to nearly two thousand.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1013": {
@@ -5607,7 +6279,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'the last native kings give way' to 'the Saite kings give way'.",
   "original_sha256": "850233fce7d39857e028b9653ea48d65e430526b4a1ef7c571e2b07e41d0ce46",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood on the Nile's bank and watched Persian banners rise where pharaohs stood — Cambyses taking Egypt, the last native kings giving way. The river keeps flowing; conquerors come and go.",
+     "corrected": "I stood on the Nile's bank and watched Persian banners rise where pharaohs stood — Cambyses taking Egypt, the Saite kings giving way. The river keeps flowing; conquerors come and go."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): native dynasties returned later, so not 'the last native kings'.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1029": {
   "title": "The Lost Army",
@@ -5679,7 +6362,16 @@
    },
    "reason": "Persepolis was begun c. 518-515 BCE and the Apadana tribute reliefs carved later.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "original": "The entry's date of five seventeen reflects the start of work, before the reliefs were carved.",
+    "corrected": "The entry's date of about five hundred reflects the carving of the reliefs, some years after work began about five seventeen.",
+    "reason": "Stale sentence: it described the entry's date before the Vol 2 YAML correction pass and contradicted the corrected date."
+   }
+  ]
  },
  "1034": {
   "title": "The Second Temple Rises",
@@ -5801,7 +6493,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'A thousand years of kings undone' to 'Centuries of noble rule undone'.",
   "original_sha256": "8f8da9e1835a8922cd08d743845756bcdd0be2cedcca0ceda220a9f793b9b9f8",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood among ordinary Athenians and watched them draw names from an urn to fill the city's offices, ending a thousand years of rule by birth and starting the strange experiment of rule by lot.",
+     "corrected": "I stood among ordinary Athenians and watched them draw names from an urn to fill the city's offices, ending centuries of noble rule and starting the strange experiment of rule by lot."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Athens had not had kings for centuries; 'a thousand years of rule by birth' was corrected.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1045": {
   "title": "The Revolt of the Ionian Cities",
@@ -6319,7 +7022,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'as the Spartans burned the olive groves, / trees that had taken a hundred years to grow, / gone in an afternoon.' to 'as the Spartans burned the grain and cut the vines, / hacking at olive trees a hundred years old / that would not die in an afternoon.'",
   "original_sha256": "7716787a17f8d6863bbbf95be5e48ff62ea79bce807d14ba63f04c90b160ce27",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched Spartan torches take the olive groves of Attica — century-old trees gone in an afternoon — as the Peloponnesian War began: Greek against Greek, cousin against cousin.",
+     "corrected": "I watched Spartan raiders burn the grain and hack at Attica's century-old olive trees, which would not die in an afternoon, as the Peloponnesian War began: Greek against Greek, cousin against cousin."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): olive trees were hard to destroy (Hanson), so 'gone in an afternoon' was corrected.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1091": {
   "title": "Medea",
@@ -6489,7 +7203,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'The first great act of forgiveness in history.' to 'One of history's first great acts of forgiveness.'",
   "original_sha256": "10089fb43c0d4361c26885cd351bdc6769ba98eaa276a9033c252e93d58e591b",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched former enemies drink together in Piraeus taverns after Athens swore its great amnesty — the first act of political forgiveness in history, and it held.",
+     "corrected": "I watched former enemies drink together in Piraeus taverns after Athens swore its great amnesty — one of history's first great acts of political forgiveness, and it held."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'the first act of political forgiveness in history' was softened.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1107": {
   "title": "The March of the Ten Thousand",
@@ -6509,7 +7234,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'do no harm, keep confidences, / teach the art freely.' to 'help the sick, keep confidences, / teach the art to their teachers' sons.' and 'doctors still swear it.' to 'doctors still swear versions of it.'",
   "original_sha256": "acd4144892f309e4805933ded8b691f94615215a787fe4924eaf825abbd76744",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched Hippocrates examine a fevered child with only his eyes and hands — no gods, no curses — and heard his students swear the first oath to do no harm.",
+     "corrected": "I watched Hippocrates examine a fevered child with only his eyes and hands — no gods, no curses — and heard his students swear the oath that bears his name."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'do no harm' comes from the Epidemics, not the Oath, and the Oath was not the first.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1109": {
   "title": "The Last Colossal Heads",
@@ -6623,6 +7359,17 @@
    "field": "context",
    "text": "Dating: Plato's Academy is usually said to have been founded about three eighty seven BCE, after his first voyage to Sicily; the year is approximate.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked Plato's olive grove outside Athens where the Academy opened — the permanent address philosophy has been forwarding its mail from ever since.",
+     "corrected": "I walked the garden by Plato's olive grove outside Athens where the Academy opened — the permanent address philosophy has been forwarding its mail from ever since."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Plato had a garden near the public grove of Academus, not the grove itself.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1118": {
@@ -6683,7 +7430,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'Two hundred years of it were coming —' to 'A century and a half of it was coming —'.",
   "original_sha256": "be4413df9353515350d52db674da049ac0a07938c2b1154fc15ba075672ea73c",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I traveled through all seven warring states while the Zhou king sat faded on his throne — the age of strategists and butchers sharpening toward two hundred years of war.",
+     "corrected": "I traveled through all seven warring states while the Zhou king sat faded on his throne — the age of strategists and butchers sharpening toward a century and a half of war."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): from 375 BCE the unification of 221 was about a century and a half away.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1124": {
   "title": "Thebes Breaks Sparta",
@@ -6889,7 +7647,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'He died at his writing desk —' to 'He died writing, one story says —' and 'at a wedding feast, of all places,' to 'or at a wedding feast, says another,'.",
   "original_sha256": "adc1cc063912a5a0af0d60a2c4974d745e1de505614878c7d6963eed4d334500",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I had walked his olive grove and heard him argue justice by lamplight — now Plato dead at his writing desk at eighty, leaving the table for a longer conversation.",
+     "corrected": "I had walked his garden and heard him argue justice by lamplight — now Plato dead at eighty, writing to the end, one story says, leaving the table for a longer conversation."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the writing-desk and wedding-feast deaths are two different ancient stories.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1140": {
   "title": "The Sacred Peace",
@@ -7057,7 +7826,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'walls, streets, a Greek theater' to 'walls in twenty days, streets, Greek houses' and 'The frontier never moved back.' to 'For two centuries the frontier held.'",
   "original_sha256": "a05bb5cf796f39800045e0a242922a8614f10dd9e088fee1d90fa2abc722cb15",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I marched to the Jaxartes and watched Alexander found Alexandria-the-Furthest at the edge of the known world — a Greek theater at the end of the earth, fighting Scythians on the endless steppe.",
+     "corrected": "I marched to the Jaxartes and watched Alexander found Alexandria-the-Furthest at the edge of the known world — walls in twenty days, Greek houses at the end of the earth, Scythians on the endless steppe."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): no theatre is known at Alexandria Eschate.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1155": {
   "title": "The Murder of Cleitus",
@@ -7077,7 +7857,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'We drove pitons into the cliff face.' to 'We filled the ravine with timber and earth.' and 'with pitons and stubbornness.' to 'with timber and stubbornness.'",
   "original_sha256": "46dda146ed9f59653cc44a3e7318ccfbdab7a169697a65805a75260b5b088786",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I climbed the cliff face of Aornos with Alexander's assault party — the fortress even Heracles was said to have failed — and watched legend surrender to pitons and stubbornness.",
+     "corrected": "I watched Alexander's men fill the ravine below Aornos with timber and earth — the fortress even Heracles was said to have failed — and saw legend surrender to timber and stubbornness."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Aornos was taken by building a mound across a ravine; the climb with iron pegs was at the Sogdian Rock.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1157": {
   "title": "The Elephants at the River",
@@ -7221,7 +8012,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'and Carthage had to lift the siege of Syracuse' to 'and Carthage had to split its strength'.",
   "original_sha256": "f11779eaf2afa8834ad287b2d4d62f0e4552021d276b37afd3a5136cb2bc4629",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I sailed with Agathocles to Africa and watched him burn his ships on a hostile shore — the tyrant's mad gamble that lifted the siege of Syracuse by bringing the war home to Carthage.",
+     "corrected": "I sailed with Agathocles to Africa and watched him burn his ships on a hostile shore — the tyrant's mad gamble that forced Carthage to split its strength by bringing the war home."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Carthage kept besieging Syracuse, so 'lifted the siege' was corrected.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1170": {
   "title": "The Garden",
@@ -7283,6 +8085,17 @@
    "field": "context",
    "text": "Dating: Zeno began teaching in the Painted Porch around three hundred BCE; ancient dates vary by a few years.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I stood in the Painted Porch and heard Zeno — a shipwrecked merchant turned philosopher — teach endurance: the birth of Stoicism, which would console emperors and slaves for a thousand years.",
+     "corrected": "I stood in the Painted Porch and heard Zeno — a shipwrecked merchant turned philosopher — teach endurance: the birth of Stoicism, which would console emperors and slaves for five hundred years."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Stoicism flourished as a school for about five centuries, not a thousand years.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1175": {
@@ -7531,7 +8344,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'The last Greek city in Italy surrendered.' to 'The last great Greek city in Italy surrendered.' and 'Rome ruled from the Alps to the sea — / a peninsula unified for the first time' to 'Rome ruled from the Arno to the sea — / a peninsula unified as never before'.",
   "original_sha256": "8c3b2f633f6b2ee6cd7cc9df16ccddc8b84229b8b8da401891db2af74e6d8f72",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked Tarentum's streets the week the last Greek city in Italy surrendered — the harbor glittering, the garrison Roman, the student outgrowing the teacher.",
+     "corrected": "I walked Tarentum's streets the week the last great Greek city in Italy surrendered — the harbor glittering, the garrison Roman, the student outgrowing the teacher."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): other Greek cities such as Neapolis and Rhegium remained as Roman allies.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1195": {
   "title": "The Shepherd Poems",
@@ -7665,6 +8489,17 @@
    "field": "context",
    "text": "Dating: the Letter of Aristeas places the translation under Ptolemy the Second, about two eighty five to two forty six BCE; scholars accept a third century date for the Torah but regard the story of seventy two translators as legend, and the other books were translated later.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched seventy scholars in Alexandria turn the Hebrew scriptures into Greek — the Septuagint that let the Bible travel wherever Greek was read, which was everywhere.",
+     "corrected": "I watched scholars in Alexandria turn the Torah into Greek — the beginning of the Septuagint that let the Bible travel wherever Greek was read, which was everywhere."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): in this period only the Torah was translated; the seventy translators are tradition.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1206": {
@@ -7723,7 +8558,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'three hundred miles of channel,' to 'three hundred li of channel,'.",
   "original_sha256": "8dc1206874a158113f29f4a6f2d77b22c931b5010dd24a21e7525c45c10019d4",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I walked the banks of Zheng Guo's three-hundred-mile canal — the Han engineer's \"sabotage\" that watered a hundred thousand Qin fields and fed the conquest of his own homeland.",
+     "corrected": "I walked the banks of Zheng Guo's canal, some hundred and fifty kilometers long — the Han engineer's \"sabotage\" that watered Qin's fields and fed the conquest of his own homeland."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the canal was about a hundred and fifty kilometres, not three hundred miles.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1210": {
   "title": "Hamilcar's War",
@@ -8225,7 +9071,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'became four Roman republics.' to 'became four republics under Rome.'.",
   "original_sha256": "a07aaffb5b19876e3fa473eb9a225ad3f39b4fa99c247af0515508ef7123d5d0",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched the phalanx die at Pydna — Paullus's legionaries inside the sarissas with short swords — the kingdom of Alexander's father becoming four Roman republics.",
+     "corrected": "I watched the phalanx die at Pydna — Paullus's legionaries inside the sarissas with short swords — the kingdom of Alexander's father becoming four republics under Rome."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the four republics were Macedonian, under Roman oversight.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1258": {
   "title": "The Hammer's Revolt",
@@ -8297,6 +9154,17 @@
    "field": "context",
    "text": "Dating: historians disagree strongly. Tamil tradition places three Sangam academies over thousands of years; most scholars date the surviving Sangam poems to about the third century BCE to the third century CE, and some later.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I sat in the Madurai assembly while Tamil bards sang the first Sangam poems — short, perfect verses of love and war that started two millennia of literature.",
+     "corrected": "I sat among Tamil bards as they sang Sangam poems — short, perfect verses of love and war that began two millennia of literature."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the Sangam academies are legendary and tradition places the first in a lost city, not Madurai.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1264": {
@@ -8383,6 +9251,17 @@
    "field": "context",
    "text": "Dating: Zhang Qian's departure is dated to one thirty nine or one thirty eight BCE; the sources differ by a year.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I rode partway with Zhang Qian beyond the Jade Gate — thirteen years gone, no allies found, but the knowledge of thirty-six kingdoms that opened the Silk Road.",
+     "corrected": "I rode partway with Zhang Qian beyond the western frontier — thirteen years gone, no allies found, but the knowledge of thirty-six kingdoms that opened the Silk Road."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the Jade Gate pass was established after his journey.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1272": {
@@ -8851,6 +9730,17 @@
    },
    "reason": "Emperor Wu died in 87 BCE.",
    "corrected": "2026-11-30"
+  },
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "I was at court when Emperor Wu died after fifty-four years — the Martial Emperor leaving a deathbed edict repenting his wars: larger and emptier, counting the cost at the end.",
+     "corrected": "I was at court when Emperor Wu died after fifty-four years — the Martial Emperor who had already, two years before, issued an edict repenting his wars: larger and emptier, counting the cost at the end."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the Luntai edict was issued in 89 BCE, two years before his death, not on his deathbed.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1310": {
@@ -8861,7 +9751,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'The first Roman to turn an army\non Rome itself.' to 'The second time Sulla turned an army\non Rome itself.'.",
   "original_sha256": "99296dfde25be7930959b713fe7ddd58a196459fdc4f7fd553c3db75e7a8cce8",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched Sulla's legions march on Rome — the first Roman army turned on the capital itself — the taboo broken, the lesson the legions would never unlearn.",
+     "corrected": "I watched Sulla's legions march on Rome for the second time — the taboo already broken, the lesson the legions would never unlearn."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Sulla had first marched on Rome in 88 BCE.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1311": {
   "title": "The Lists of Death",
@@ -9001,7 +9902,18 @@
   "poem_rewritten": true,
   "poem_change": "Changed 'Cato called it the three-headed monster.' to 'Varro called it the three-headed monster.'.",
   "original_sha256": "08e6e2db649ae83ee25c4166fd0f870305f24062a4d2a6d77b17dbae7feac992",
-  "reviewed": "2026-11-30"
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I heard of the secret handshake — Caesar, Pompey, Crassus carving up the republic — Cato's three-headed monster with one appetite, and the laws suddenly not mattering.",
+     "corrected": "I heard of the secret handshake — Caesar, Pompey, Crassus carving up the republic — Varro's three-headed monster with one appetite, and the laws suddenly not mattering."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'the three-headed monster' was Varro's phrase, not Cato's.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
  },
  "1324": {
   "title": "The Poet of Lesbia",
@@ -9017,6 +9929,17 @@
    "field": "context",
    "text": "Dating: Catullus's dates are disputed; Jerome gives eighty seven to fifty seven BCE, but references in the poems show he was alive in fifty five or fifty four, so most scholars prefer about eighty four to fifty four.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched Catullus love and lose Lesbia — a hundred poems of passion and rage — the young Veronese inventing the broken heart in Latin, still beating.",
+     "corrected": "I watched Catullus love and lose Lesbia — two dozen poems of passion and rage — the young Veronese inventing the broken heart in Latin, still beating."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): about two dozen poems concern Lesbia, not a hundred.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1325": {
@@ -9277,6 +10200,25 @@
    },
    "reason": "Sulpicia was probably active c. 20 BCE.",
    "corrected": "2026-11-30"
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Sulpicia's poems cannot be dated exactly. They are placed in the twenties or teens BCE from her family ties to Messalla, the date here is an approximate marker, and a minority of scholars questions whether a woman wrote them at all. The entry's number, among poems set in forty one and forty BCE, therefore does not follow strict date order.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ],
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "I knew Sulpicia's circle — the only Roman woman poet surviving in her own hand — six short poems of forbidden love, a lamp in a dark room for two thousand years.",
+     "corrected": "I knew Sulpicia's circle — the only Roman woman poet of her age whose poems survive in her own voice — six short poems of forbidden love, a lamp in a dark room for two thousand years."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): her poems survive through manuscript copies, not in her own hand.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1349": {
@@ -9329,6 +10271,17 @@
    "field": "context",
    "text": "Dating: the Long Count date on the monument is read as thirty six BCE using the standard GMT correlation; other proposed correlations shift Maya dates by days or even centuries, though radiocarbon now strongly supports the GMT.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I watched Maya scribes carve the earliest known Long Count date at Chiapa de Corzo — time measured from creation, numbers as art, while Rome fought its civil wars.",
+     "corrected": "I watched scribes at Chiapa de Corzo carve the earliest known Long Count date — time measured from a creation three thousand years past, numbers as art, while Rome fought its civil wars."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): Chiapa de Corzo was Zoque rather than Maya.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1353": {
@@ -9471,7 +10424,15 @@
    },
    "reason": "The dedication to Gaius and Lucius Caesar dates c. 2-5 CE (Amy and Gros; UNESCO).",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians have disagreed on when the temple was built. In nineteen nineteen Émile Espérandieu proposed an earlier inscription naming Agrippa, which would date the building to about sixteen BCE, and the entry's number among events of that decade reflects that older view. In nineteen seventy nine Robert Amy and Pierre Gros showed that the peg holes fit only the dedication to Gaius and Lucius, of about two to five CE, and that dating, used here, is now generally accepted, though the design may be some years earlier.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "1365": {
   "title": "The General Who Mourned",
@@ -9595,6 +10556,17 @@
    "field": "context",
    "text": "Dating: the year one BCE marks the period around the turn of the era rather than a single event; the developments described here unfold over decades or centuries, and specialists date their stages differently.",
    "rule": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+  },
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "I visited the Cornish tin workings — the secret ingredient of bronze, traded across the Channel for a thousand years — quiet miners arming civilizations that never knew their names.",
+     "corrected": "I visited the Cornish tin workings — the secret ingredient of bronze, one of the sources the West depended on — quiet miners arming civilizations that never knew their names."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): British tin was one source among several; 'traded across the Channel for a thousand years' overstated it.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
   }
  },
  "1375": {
@@ -9825,7 +10797,15 @@
    },
    "reason": "The earliest clear text on the south-pointing spoon is Wang Chong's Lunheng, c. 80 CE; the lodestone spoon is a modern reconstruction.",
    "corrected": "2026-11-30"
-  }
+  },
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the date is that of Wang Chong's Lunheng, about eighty CE, the clearest early text. Some scholars read a mention of the south-pointer in the Han Feizi, of the third century BCE, as earlier evidence, while others doubt that any Han text describes a magnetic device at all. The entry's number places it among events of about one BCE, so it sits out of date order.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
  },
  "1390": {
   "title": "The Steel of the South",
