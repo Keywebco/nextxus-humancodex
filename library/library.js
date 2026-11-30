@@ -44,8 +44,10 @@
       var foot='<p class="note">Entry '+esc(e.n)+' keeps this number and this place. The text may be improved over time. Keep a copy of the version you first read.</p><p><button class="btn alt" id="close" type="button">Close</button></p>';
       if(rv){
         var kd=String(rv.kind||"poem").replace(/[^A-Za-z \-]/g,"").toUpperCase();
-        var sp=String(rv.event).trim()+" ... ... "+String(rv.announce).trim()+" ... ... "+String(rv.piece).replace(/\s*\n\s*/g,", ").replace(/,\s*,/g,",").replace(/([.!?:]),\s*/g,"$1 ").trim();
-        box.innerHTML=head+'<div data-readable data-speech="'+esc(sp).replace(/"/g,"&quot;")+'"><p class="evdesc" style="margin-bottom:0">'+esc(rv.event)+'</p>'
+        var SECT=[["context","The world around it"],["worldview","How people thought"],["figures","Key people, places and sources"],["significance","Why it matters"],["study","For further study"]];
+        var more="",spm="";SECT.forEach(function(s){if(rv[s[0]]){more+='<h3 class="evsec" style="margin:18px 0 4px;font-size:1rem;color:#d4af37">'+esc(s[1])+'</h3><p class="evdesc" style="margin:0">'+esc(rv[s[0]])+'</p>';spm+=" ... "+s[1]+". "+String(rv[s[0]]).trim();}});
+        var sp=String(rv.event).trim()+spm+" ... ... "+String(rv.announce).trim()+" ... ... "+String(rv.piece).replace(/\s*\n\s*/g,", ").replace(/,\s*,/g,",").replace(/([.!?:]),\s*/g,"$1 ").trim();
+        box.innerHTML=head+'<div data-readable data-speech="'+esc(sp).replace(/"/g,"&quot;")+'"><p class="evdesc" style="margin-bottom:0">'+esc(rv.event)+'</p>'+more
           +'<hr style="margin:30px 0 18px;border:0;border-top:2px solid #d4af37;opacity:.65">'
           +'<p aria-hidden="true" style="margin:0 0 4px;font-size:.95rem;font-weight:700;letter-spacing:.14em;color:#d4af37">'+esc(kd)+'</p>'
           +'<p class="evann" style="margin:0 0 22px;font-style:italic">'+esc(rv.announce)+'</p>'
@@ -56,7 +58,11 @@
         var blk=txt.slice(i,j);
         var p=blk.indexOf("poem: |\n");var d=blk.indexOf("\n    description:");
         var poem=blk.slice(p+8,d).split("\n").map(function(l){return l.replace(/^      /,"");}).join("\n").trim();
-        box.innerHTML=head+'<pre class="poemtext" data-readable>'+esc(poem)+'</pre><p><b>About this poem.</b> '+esc(e.x)+'</p>'+foot;
+        /* Same order as revised entries: description first, a clear break, then the poem. The poem text is unchanged. */
+        box.innerHTML=head+'<div data-readable data-speech="'+esc(String(e.x).trim()+" ... ... Poem: "+e.t+". ... "+poem.replace(/\s*\n\s*/g,", ")).replace(/"/g,"&quot;")+'"><p class="evdesc" style="margin-bottom:0"><b>About this poem.</b> '+esc(e.x)+'</p>'
+          +'<hr style="margin:30px 0 18px;border:0;border-top:2px solid #d4af37;opacity:.65">'
+          +'<p aria-hidden="true" style="margin:0 0 4px;font-size:.95rem;font-weight:700;letter-spacing:.14em;color:#d4af37">POEM</p>'
+          +'<pre class="poemtext" style="margin-top:0;white-space:pre-wrap;overflow-wrap:anywhere;font-family:Georgia,\'Times New Roman\',serif;font-size:1.12em;line-height:1.55">'+esc(poem)+'</pre></div>'+foot;
       }
       $("close").addEventListener("click",function(){box.hidden=true;history.replaceState(null,"","#");});
       box.scrollIntoView({behavior:"smooth",block:"start"});
