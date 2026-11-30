@@ -398,5 +398,205 @@
   "poem_change": "Added the canal Hammurabi-hegal named in his ninth year, from the year-name lists.",
   "original_sha256": "3c574b21404d34f4595500eb0712a0a8ec860c407b29d35021aa1903440a3532",
   "reviewed": "2026-11-30"
+ },
+ "0634": {
+  "title": "Anitta, King of Kussara",
+  "fit": "fits",
+  "notes": "Original poem had the curse 'set in stone' and Hattusa rebuilt 'within a generation'. The text survives on later clay tablets and Hattusa was refounded about a century later by Hattusili I. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced stone with copied clay tablets, corrected the rebuilding to about a century later by Hattusili I, and added the curse's wording as given in the Anitta text.",
+  "original_sha256": "4862a8909bde6536a507ef41f8fab0908882f0e405e2dd6b86d04127413738c3",
+  "reviewed": "2026-11-30"
+ },
+ "0635": {
+  "title": "Zimri-Lim's Prophets",
+  "fit": "fits",
+  "notes": "Fits. Improved with the hair-and-hem checking practice and named gods; 'heaven lobbying' kept.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the hair-and-garment practice and the testing by divination, named Dagan, and balanced the ending with prophecies that criticised the king.",
+  "original_sha256": "14c1a02125eb233eb741d7cd5ec380be106a5d507403918cde8766dd80bafbe3",
+  "reviewed": "2026-11-30"
+ },
+ "0636": {
+  "title": "Knossos Rebuilt",
+  "fit": "minor",
+  "notes": "YAML date c. 1780 BCE is a little early; the destruction and rebuilding is usually placed around 1700 BCE. The 'queen's apartments' are Evans's modern label; the poem now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Flagged the Queen's rooms as a modern label, replaced 'actual plumbing in the queen's apartments' with the attested clay pipes and drains, added fresco motifs.",
+  "original_sha256": "edcfafc890632af8011f984407bb23863fcc04476fb2b9c6871fbde54e8f687d",
+  "reviewed": "2026-11-30"
+ },
+ "0637": {
+  "title": "Hammurabi Unifies the Land",
+  "fit": "minor",
+  "notes": "Fits its thinking. YAML date c. 1775 BCE is about a decade before the main conquests (1764 to 1761 BCE). Poem improved: 'ten years of campaigns' corrected to a few years after thirty of patience; water as a weapon added.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the timeline (decades of alliance, then about four years of conquest), named the defeated rivals including his ally Mari, added the damming of water against Larsa.",
+  "original_sha256": "f7a6c2b88d91465fa4c98b78bfc7dba785698d6728d0d5e0a4a65811e7cdd9b0",
+  "reviewed": "2026-11-30"
+ },
+ "0638": {
+  "title": "The Walls of Jericho",
+  "fit": "fits",
+  "notes": "Fits its era and thinking. Poem kept; lightly accurate as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "fd0bc5bdd11fa2105ffcba065df6073d87e47f2bd22275b8b7f878514753c6e9",
+  "reviewed": "2026-11-30"
+ },
+ "0639": {
+  "title": "The Phaistos Disc",
+  "fit": "minor",
+  "notes": "Poem listed 'a fist' among the signs; replaced with attested signs (plumed head, shield). 'World's first printing press' softened to stamped type.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the unattested 'fist' with real signs (plumed head, shield), added the spiral layout, softened 'first printing press'.",
+  "original_sha256": "38e5311609eb8ea51dab2ee5ae69787c4b5aeb31740cb269ad27fed6070144a7",
+  "reviewed": "2026-11-30"
+ },
+ "0640": {
+  "title": "The King's Letters",
+  "fit": "fits",
+  "notes": "Fits. Lightly improved with named officials and the letter formula; specific anecdotes kept general.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the letter formula, Shamash-hasir, and typical subjects of Hammurabi's letters (canals, soldiers' fields, bribery cases) in place of invented specifics.",
+  "original_sha256": "e7a5c58bfcd1eff37c77d680dbbb2bc5669a485c107baa01f90b4a705545b086",
+  "reviewed": "2026-11-30"
+ },
+ "0641": {
+  "title": "The Hyksos Drift In",
+  "fit": "minor",
+  "notes": "Poem placed the horse and chariot with the first settlers (c. 1755 BCE); they appear in Egypt around the Hyksos rule, after about 1650 BCE. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Moved the horse and chariot to their correct later arrival, added the donkey burials and the storm god merging with Seth from the Tell el-Dab'a evidence.",
+  "original_sha256": "a149d71e4ab25b1433cee22ca94587f6424ae3ee0df768210906de0718304125",
+  "reviewed": "2026-11-30"
+ },
+ "0642": {
+  "title": "Kamares Ware",
+  "fit": "fits",
+  "notes": "Fits. Lightly improved: colours were white, red and orange on dark; Phaistos added.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added Phaistos, the potter's wheel, the full colour range, and the cave offerings that give the ware its name.",
+  "original_sha256": "3237f24f34d106fe48665009be8a964021b70edc02a64592acf6763a33f1627e",
+  "reviewed": "2026-11-30"
+ },
+ "0643": {
+  "title": "The Fall of Mari",
+  "fit": "minor",
+  "notes": "Original poem said the fire baked the tablets and so preserved them; at Mari the archive was sorted by Babylonian officials and preserved mainly by burial in the collapsed building, and most tablets are unbaked. YAML date c. 1745 BCE is later than the usual date (about 1761 to 1759 BCE). Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the fire-baking explanation with the documented sorting of the archive by Babylonian officials and preservation by burial; Zimri-Lim's fate made 'unknown'.",
+  "original_sha256": "f930db765d72765d7b90f6acd023be33870cc28bd72159d459fa3039fabcecf7",
+  "reviewed": "2026-11-30"
+ },
+ "0644": {
+  "title": "The Short Reigns",
+  "fit": "fits",
+  "notes": "Fits its thinking. The poem set a king in Thebes; Thirteenth Dynasty government was at Itj-tawy at first. Lightly corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Moved the king from Thebes to Itj-tawy, added the continuing role of viziers, and softened 'nothing left' to the division of the Two Lands.",
+  "original_sha256": "c41714045f4a6a371653ca8885f63a8a02644bce97f59a356aad63ae8f2a5acd",
+  "reviewed": "2026-11-30"
+ },
+ "0645": {
+  "title": "The Hittites Learn to Write",
+  "fit": "minor",
+  "notes": "YAML date c. 1735 BCE is early; Hittite writing begins around 1650 BCE under Hattusili I. Poem said 'three thousand years of Hittite thought' (about four to five centuries is correct) and set it beside ruined walls (Hattusa was refounded as capital). Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected 'three thousand years' to four centuries, placed it in the refounded capital, added the Syrian origin of the script and the Sumerogram practice.",
+  "original_sha256": "16098e8dc83c5d366605b08afe6ca148d0f682369d9c54863ecf8f0eb206a6a3",
+  "reviewed": "2026-11-30"
+ },
+ "0646": {
+  "title": "The Last Seals of Harappa",
+  "fit": "fits",
+  "notes": "Fits its era and evidence. Poem kept as written; its tone matches the scholarly picture.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "976b779e1910a489cf9499e2b1dad1fcdeb61b09dee2736386ba5804f9bd27ae",
+  "reviewed": "2026-11-30"
+ },
+ "0647": {
+  "title": "The Crocodile God Rises",
+  "fit": "fits",
+  "notes": "Fits. The poem's idea that the 'old gods' were failing is interpretation; softened, and the Sobekhotep kings added as evidence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added Shedet and the kings named Sobekhotep, softened the claim that the old gods were failing, tied Sobek to the new Faiyum fields.",
+  "original_sha256": "a19f84ca2488f5106e3bde6c84190e0d4657c02023a546920728b979f83c739c",
+  "reviewed": "2026-11-30"
+ },
+ "0648": {
+  "title": "Bread and Beer Wages",
+  "fit": "fits",
+  "notes": "Fits. Improved to reflect barley as the main wage and silver as the standard of value.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made barley the main wage with oil and wool, noted silver as the merchants' measure and the wage rates fixed in Hammurabi's laws.",
+  "original_sha256": "1708cc5b2a62333b6235bdb605a5e05acf18c26942ac4a211592d0524ce616cc",
+  "reviewed": "2026-11-30"
+ },
+ "0649": {
+  "title": "The Snake Goddess",
+  "fit": "minor",
+  "notes": "YAML date c. 1715 BCE is a little early (about 1600 BCE). Poem's 'every other god carried a weapon' is too broad; softened. Restoration caution added.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the second figure and the household-guardian meaning of snakes, narrowed 'every other god', and added a short note on the modern restoration.",
+  "original_sha256": "9bc68e1386945343b67872bb02dc362002dd6e89db6cd4f5d8b3f88c36d17ff7",
+  "reviewed": "2026-11-30"
+ },
+ "0650": {
+  "title": "Avaris, City of Strangers",
+  "fit": "minor",
+  "notes": "Poem had 'the pharaohs in Thebes' watching; around 1700 BCE the royal court was at Itj-tawy; Theban kings came later. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Moved the watching court from Thebes to Itj-tawy, added the storm god and Seth and the wine trade.",
+  "original_sha256": "69fc64cb4f1c2d646d6261e9ac393c7118d17c4ed590e9df7d69710a23b36e2c",
+  "reviewed": "2026-11-30"
+ },
+ "0651": {
+  "title": "Linear A",
+  "fit": "minor",
+  "notes": "Poem set a thousand tablets in Knossos storerooms; most Linear A tablets come from Hagia Triada and the whole corpus is about 1,400 inscriptions. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Moved the scene to Hagia Triada, added fractions and the Linear B borrowing that gives approximate sound values; removed the exaggerated tablet count.",
+  "original_sha256": "f5574528a7bb68b371e7171f70391b1f39341b705a5ca576dabbd41abc097ab9",
+  "reviewed": "2026-11-30"
+ },
+ "0652": {
+  "title": "Hattusili the Lion King",
+  "fit": "minor",
+  "notes": "YAML date c. 1690 BCE is about forty years early (reign around 1650 BCE). Poem improved with the Annals, the Testament, and his naming after Hattusa.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the bilingual Annals, the Testament and the choice of Mursili, the named Syrian targets, and the link to Anitta's curse; removed the unclear 'learned to write a generation before'.",
+  "original_sha256": "d128b0500c9c3f60b506bd35046b34a646662b634097dad3c64c4512a27c0043",
+  "reviewed": "2026-11-30"
+ },
+ "0653": {
+  "title": "The Rhind Papyrus",
+  "fit": "minor",
+  "notes": "YAML date c. 1685 BCE is wrong for the copy (about 1550 BCE) though near the original (about 1800 BCE). Poem said 'the first math book we have'; the Moscow papyrus is about as old or older. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added that Ahmes copied an older Twelfth Dynasty book, his own words about knowledge and dark secrets, and unit fractions; changed 'the first math book' to 'one of the oldest'.",
+  "original_sha256": "4f1918ab1fed49cc39350d3559474b42eff56035b9350b5be67999895845aa36",
+  "reviewed": "2026-11-30"
  }
 }

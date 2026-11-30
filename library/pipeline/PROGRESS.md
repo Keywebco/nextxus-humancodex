@@ -9,13 +9,10 @@ Next run: read PLAN.md, then continue from the "Next start" line below.
 
 | 2026-11-30 | batches/vol2-0614-0633.json | 0614-0633 (20) | revised-2b.json | 17 | 0 | 8 YAML date or detail notes (dates slightly off in YAML metadata: 0618, 0619, 0621, 0623, 0625, 0627, 0633); 0615 'first chocolate' corrected (Ecuador older) |
 
-Totals: 40 of 4,300 done. Vol 2: 40 of 800. revised-2b.json is full (0594-0633).
+| 2026-11-30 | batches/vol2-0634-0653.json | 0634-0653 (20) | revised-2c.json | 17 | 0 | fixed: Anitta clay copies and century gap; Mari archive preserved by burial not baking; Hyksos horses later; Rhind copy date; Linear A at Hagia Triada; YAML dates noted for 0636, 0637, 0643, 0645, 0649, 0652, 0653 |
 
-Next start: Vol 2 entry 0634 into revised-2c.json (0634-0673), then revised-2d.json from 0674.
+Totals: 60 of 4,300 done. Vol 2: 60 of 800. revised-2b.json full (0594-0633); revised-2c.json holds 0634-0653.
+
+Next start: Vol 2 entry 0654 into revised-2c.json (to 0673), then revised-2d.json from 0674.
 
 Known follow-up: a YAML metadata pass to correct dates flagged in review/vol-2.json (the YAML itself has not been edited).
-
-Pre-read notes for the next batch (0634-0653), to fix when writing:
-- 0634 Anitta: the Anitta text survives on later clay tablet copies, not stone; Hattusa was refounded about a century later by Hattusili I, not 'within a generation'.
-- 0636 Knossos: 'queen's apartments' is Arthur Evans's modern label; say so.
-- 0653 Rhind papyrus: Ahmes copied it about 1550 BCE (year 33 of the Hyksos king Apophis) from a Twelfth Dynasty original; the YAML date c. 1685 BCE and 'the first math book we have' need correcting (the Moscow papyrus is about as old or older).
