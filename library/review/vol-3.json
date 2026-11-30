@@ -424,5 +424,405 @@
   "poem_change": "",
   "original_sha256": "6ce7144ba25e4124a37fc873ce4930e857faa2cfe55db0e98f4f1f4f983c2cc0",
   "reviewed": "2026-11-30"
+ },
+ "1434": {
+  "title": "The Vine Edict",
+  "fit": "fits",
+  "notes": "Fits in date and subject. The original poem said the vines were torn up and replanted; Suetonius says the edict was never carried through, so the poem now has the axes never coming.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed the edict from carried out to decreed but never enforced, per Suetonius (the vines condemned, the old men weeping over vines rather than stumps, the axes never came, the vines outlived the emperor); removed the repeated closing couplet.",
+  "original_sha256": "9145413f813c245fce9fc01d0622eae917f8f346a8073495e4e444e061104f06",
+  "reviewed": "2026-11-30"
+ },
+ "1435": {
+  "title": "Ban Chao's Far Frontier",
+  "fit": "fits",
+  "notes": "Fits for ninety four, the year Ban Chao completed his conquest. The original poem said his men stood at the Caspian; the sources say his envoy Gan Ying reached a western sea, so the line now names the envoy and a western sea.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced 'until they stood at the edge of the Caspian Sea' with the envoy standing on the shore of a western sea (Gan Ying, ninety seven); removed the repeated closing stanza.",
+  "original_sha256": "47bc441590d5098dd2ead2cb77de7517501c9b12c330985cedba64133cc5b16d",
+  "reviewed": "2026-11-30"
+ },
+ "1436": {
+  "title": "The Senate Strikes Back",
+  "fit": "fits",
+  "notes": "Fits. 'His own servants' matches Stephanus and the freedmen; fifteen years is right for eighty one to ninety six.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Tightened the repeated closing stanza: removed the line repeating the chiselling of the name and kept a single line on the fear taking longer to remove than the name.",
+  "original_sha256": "34a56ff61336864e63ad6b80125f5b7f8c23c3d944479fcfbb71c787a9efbfba",
+  "reviewed": "2026-11-30"
+ },
+ "1437": {
+  "title": "The Old Man Emperor",
+  "fit": "fits",
+  "notes": "Fits. Eighty years of adoptive rule is right for ninety eight to one hundred eighty.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed two repeated closing lines that restated the golden age line; the poem now ends on choosing well.",
+  "original_sha256": "bb63f24f94b34273ed1bb0e4d0f90e8aba2e0d4b9a960efd696e1bddde326793",
+  "reviewed": "2026-11-30"
+ },
+ "1438": {
+  "title": "Trajan Takes Power",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: Trajan became emperor in ninety eight but entered Rome in ninety nine; the poem's first procession belongs to ninety nine. The removed closing lines also claimed he never wanted a dynasty, which is too strong since he adopted Hadrian, at least officially.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the overstated line that Trajan never wanted a dynasty.",
+  "original_sha256": "395fa21fa0cf22158916e2379f18f249d998d788fc385f45628f878e2d3b9078",
+  "reviewed": "2026-11-30"
+ },
+ "1439": {
+  "title": "The Octagon Builders",
+  "fit": "fits",
+  "notes": "Fits as an approximate date. The original line said the geometry could be seen from the moon, which is not true; it now says it is best read from the sky.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'geometry you can see from the moon' to 'geometry best read from the sky'.",
+  "original_sha256": "133dd7201c119e7dd79ea702c27d88719bf122a959a9c2794aac32ed2daf1f4c",
+  "reviewed": "2026-11-30"
+ },
+ "1440": {
+  "title": "The Dacian Wars Begin",
+  "fit": "fits",
+  "notes": "Fits. Decebalus did kill himself to avoid capture, and Dacian gold did fund Trajan's building.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "ebb0f5c3ebc63069845fd30fbde51e02ecb291f47c11a7e608005d39833a6af0",
+  "reviewed": "2026-11-30"
+ },
+ "1441": {
+  "title": "Bread for the Poor Children",
+  "fit": "fits",
+  "notes": "Fits. The original said poor families received loans and grain; the loans went to landowners and the interest paid cash allowances, so the poem now says so. The removed line 'No arch' was wrong, since the Beneventum arch depicts the scheme.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the mechanism (landowners took imperial loans, the interest paid the children's allowance), changed 'when the grain came' to 'when the allowance came', removed 'No arch', and removed the repeated closing stanza.",
+  "original_sha256": "b88ac50c784afccf899d8aa694c1ef59988eb13561c52d3c6db2875a5bd773ac",
+  "reviewed": "2026-11-30"
+ },
+ "1442": {
+  "title": "Cai Lun's Paper",
+  "fit": "fits",
+  "notes": "Fits for one hundred five. The original said the paper was something new and the first sheets; older paper existed, so the poem now calls it better rather than first.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'something new' to 'something better', 'paper' to 'paper, not the first, but the best yet', 'those first sheets' to 'those new sheets' and 'it all starts here' to 'it runs back to this'; removed the repeated closing stanza.",
+  "original_sha256": "bbf2f0321bf60e8a1c17aaddd9201295d793caa4e8528fabe143fb758bf3ffb3",
+  "reviewed": "2026-11-30"
+ },
+ "1443": {
+  "title": "The Bridge Over the Danube",
+  "fit": "fits",
+  "notes": "Fits. The original said the bridge was a mile long, held for a century and a half and was then taken by the river. It was about one point one kilometres, and Hadrian had its superstructure removed, so the poem now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'a mile long' to 'more than a thousand metres long' and 'longest bridge' to 'longest arch bridge'; replaced 'held for a century and a half / Then the river took back its own' with Hadrian removing the deck and the piers still standing; removed the repeated closing stanza.",
+  "original_sha256": "be94b446ee1aab55c0d68ba26985e8972cf75e2617c50a936c7a169b94494b1c",
+  "reviewed": "2026-11-30"
+ },
+ "1444": {
+  "title": "Rome Takes Petra",
+  "fit": "fits",
+  "notes": "Fits. The removed closing stanza contained a typo (carvans) and an anachronism, drinking tea in Petra, which did not arrive there until much later.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, which contained the typo 'carvans' and the anachronistic tea.",
+  "original_sha256": "ce9acfec6cc6845aea739917cdf5ff8aed9b0a7f845504d7d7c11a860e04679e",
+  "reviewed": "2026-11-30"
+ },
+ "1445": {
+  "title": "Ignatius Goes to the Lions",
+  "fit": "fits",
+  "notes": "Fits for the traditional date. The removed closing stanza said the letters are scripture; they are not part of any biblical canon, though they are still read.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the incorrect line calling the letters scripture.",
+  "original_sha256": "6b3a46cc08ce2ae0aa67af87c49418710f542744c2caf362ed8c1ffd99db0f0e",
+  "reviewed": "2026-11-30"
+ },
+ "1446": {
+  "title": "Trajan's Market",
+  "fit": "fits",
+  "notes": "Fits. The original called it the world's first shopping mall; that is a modern label and its function is debated, so the poem now says people call it that and adds that clerks may have filled as many rooms as merchants.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Hedged 'the world's first shopping mall' as a modern label and added the administrative alternative; removed the repeated closing stanza.",
+  "original_sha256": "e10bc04e227b46fd214fee2fe9ebee01a911abacec462691ec3faff9ec646983",
+  "reviewed": "2026-11-30"
+ },
+ "1447": {
+  "title": "Pliny Writes About Christians",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: the letters date to about one hundred eleven to one hundred twelve rather than the year given. 'A century of blood' is a fair poetic summary of sporadic persecution under this rule.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed one repeated line ('Two reasonable men, with calm sentences, arranging a century of blood') from the closing stanza; kept the rest.",
+  "original_sha256": "15ffadce80721f6cbdca78474a79a5dd5544bd5af01b42a732ca3e39414f8177",
+  "reviewed": "2026-11-30"
+ },
+ "1448": {
+  "title": "The Column of Victories",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: the column was dedicated in one hundred thirteen. Otherwise accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed two repeated lines from the closing stanza; kept the closing couplet on the Dacian side never being carved.",
+  "original_sha256": "2c614692ad85c5afe8e31e4c27e146927689e0c0a5e1c369bd078cb9aad147f2",
+  "reviewed": "2026-11-30"
+ },
+ "1449": {
+  "title": "Trajan Takes the East",
+  "fit": "fits",
+  "notes": "Fits for the start of the campaign in one hundred fourteen; the Gulf was reached in one hundred sixteen, which the poem treats as part of the same advance.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "519ef08346e349f07bab21bcc7c79d6abaef751ee3045cf431b54d45273688a7",
+  "reviewed": "2026-11-30"
+ },
+ "1450": {
+  "title": "Revolt in the East",
+  "fit": "fits",
+  "notes": "Fits. The poem's Jews and Mesopotamians match the two simultaneous revolts.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "6758b16beb1eff5f810bc0debed49d0ad5e00120f6b2e770a3b943befb544b97",
+  "reviewed": "2026-11-30"
+ },
+ "1451": {
+  "title": "Hadrian Inherits the World",
+  "fit": "fits",
+  "notes": "Fits. The removed line said the Senate called the withdrawal weakness, which is not directly attested; criticism is reported in the Historia Augusta in general terms.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the unattested line that the Senate called it weakness.",
+  "original_sha256": "0c96b011ba6e9e31d07abbff144a40962209203a3498976f090fd1e59ed3d0af",
+  "reviewed": "2026-11-30"
+ },
+ "1452": {
+  "title": "The Pantheon's Dome",
+  "fit": "fits",
+  "notes": "Fits as an approximate start date for Hadrian's rebuilding. 'Rebuilt' is right, and the claim about the largest unreinforced concrete dome is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "763cd61371dc232162711d32fbcc5c6adbe16b9a7491af1f65c00a170b01e21a",
+  "reviewed": "2026-11-30"
+ },
+ "1453": {
+  "title": "Hadrian's Wall",
+  "fit": "fits",
+  "notes": "Fits. The original said legionaries from Syria and Spain stood guard; the garrison was auxiliary, so the poem now says auxiliaries, and eighty miles is now eighty Roman miles.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'eighty miles' to 'eighty Roman miles' and 'Legionaries from Syria and Spain' to 'Auxiliaries from Syria and Spain'; removed the repeated closing stanza.",
+  "original_sha256": "e56dd0dc29e468e89c22b39f0e98a9a1f2632b0e62d1516a767b94954c71cea9",
+  "reviewed": "2026-11-30"
+ },
+ "1454": {
+  "title": "Hadrian in Athens",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: Hadrian visited Athens in one hundred twenty four to one hundred twenty five, but the temple was dedicated in one hundred thirty one or one hundred thirty two. Six hundred years half-finished is about right.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "33457d78114ffbe070612b9878788cf7e4bd933e02b14a66dbd6eacd7603953a",
+  "reviewed": "2026-11-30"
+ },
+ "1455": {
+  "title": "Kanishka's Golden Age",
+  "fit": "fits",
+  "notes": "Fits on the widely used Falk dating, though Kanishka's dates remain debated. The removed closing stanza called the Kushans Greek kings; they were not, so the market line now names Greek-trained carvers instead.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Greeks, Indians' to 'Greek-trained carvers, Indians'; removed the repeated closing stanza, including the incorrect line about Greek kings ruling Buddhist lands.",
+  "original_sha256": "dee902886feb73d1da0c93a5a9dfe1c9d1dcaeecfc7916541e73b495823c498e",
+  "reviewed": "2026-11-30"
+ },
+ "1456": {
+  "title": "Antinous Drowns",
+  "fit": "fits",
+  "notes": "Fits. The poem's question of accident or sacrifice matches the ancient uncertainty.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed one repeated line from the closing stanza ('Temples rose. A city was named. Statues by the thousand.'); kept the rest.",
+  "original_sha256": "9a5a304ac09c5b898902b99f28fc073fd1852294ee85f51431c2a510a60517c5",
+  "reviewed": "2026-11-30"
+ },
+ "1457": {
+  "title": "The Earthquake Machine",
+  "fit": "fits",
+  "notes": "Fits. The original placed the famous detection at the first demonstration and said two thousand years before seismographs; the detection came years later and the gap is about seventeen centuries, so both are corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced 'I watched a demonstration at court. The ball dropped.' with the later detection when no tremor was felt; changed 'Two thousand years before seismographs' to 'Seventeen centuries before modern seismographs'; removed the repeated closing stanza.",
+  "original_sha256": "e9dc6128d15b76a7f0daeb4ed3095d9180274bcb4d206dd97d243ca0ead8252d",
+  "reviewed": "2026-11-30"
+ },
+ "1458": {
+  "title": "Bar Kokhba Rises",
+  "fit": "fits",
+  "notes": "Fits. The original said the rabbis called him Son of the Star and that the rebels held Jerusalem; the title came from Rabbi Akiva while others rejected him, and control of Jerusalem is debated, so both lines are hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'the rabbis called him' to 'Rabbi Akiva hailed him' and 'They held Jerusalem' to 'Some say they held Jerusalem'; removed the repeated closing stanza.",
+  "original_sha256": "b42375339e396092cd68511559e4150fc7ea041ccbb0f9f9b0ef64925db19a4b",
+  "reviewed": "2026-11-30"
+ },
+ "1459": {
+  "title": "The Revolt Crushed",
+  "fit": "fits",
+  "notes": "Fits. 'On pain of death' and the ban on Jews entering the city match Justin Martyr and Eusebius.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "256f021a57e00a729b3148e4dcff13f1c1a1bc1c3c6de3411695a78e6986300a",
+  "reviewed": "2026-11-30"
+ },
+ "1460": {
+  "title": "The Good Emperors' Handoff",
+  "fit": "fits",
+  "notes": "Fits. Five good emperors in a row is used loosely; at this point there had been three, with the line completed later.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "b898bef895a1efea2d2bdaf520bea05acaf220048cfdea6bb2a792af618abfd6",
+  "reviewed": "2026-11-30"
+ },
+ "1461": {
+  "title": "Marcion's Challenge",
+  "fit": "fits",
+  "notes": "Fits. The poem's account, shipowner, rejection of the Old Testament, the debate over the canon, matches the sources.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "99b29aca7240d355fe0c799c059cfded7972774ea4f42c66790d8952286d360a",
+  "reviewed": "2026-11-30"
+ },
+ "1462": {
+  "title": "The Almagest",
+  "fit": "fits",
+  "notes": "Fits. The original said it guided sailors and scholars; its main users were astronomers and scholars, so that line now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'it guided sailors and scholars for a thousand years' to 'it guided astronomers and scholars for over a thousand years'; removed the repeated closing stanza.",
+  "original_sha256": "58ec4011695aaec8f6a8138a6809cd6de6f32930f212540e307c585d5ed9bece",
+  "reviewed": "2026-11-30"
+ },
+ "1463": {
+  "title": "Ptolemy's Map of the World",
+  "fit": "fits",
+  "notes": "Fits. The removed closing stanza contained a garbled line about Columbus four centuries before Rome fell; the body of the poem already states the Columbus link correctly.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the garbled Columbus line.",
+  "original_sha256": "9bd79708ae129dfa75376dd95664923758927f8088781957ba334ed6866f5c07",
+  "reviewed": "2026-11-30"
+ },
+ "1464": {
+  "title": "The Shepherd's Visions",
+  "fit": "fits",
+  "notes": "Fits for the mid-second century. 'Almost made it into the Bible' is fair given Sinaiticus and Irenaeus; 'Rome's first bestseller of faith' is poetic licence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "749dc8dfe2963cbf0d1970713b73a19334c0c7ec9673cc5601fa21ace3434111",
+  "reviewed": "2026-11-30"
+ },
+ "1465": {
+  "title": "Marcus Aurelius Takes the Throne",
+  "fit": "fits",
+  "notes": "Fits. The removed closing stanza duplicated the Meditations theme already covered in its own entry.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "ab07e88fac5c9e54558090c676b0d7ffa12b9908fad01c3a6a3b49767b8a14c1",
+  "reviewed": "2026-11-30"
+ },
+ "1466": {
+  "title": "The Antonine Plague",
+  "fit": "fits",
+  "notes": "Fits. The original had black swellings, church-style bells, and treasures sold for funerals. Smallpox causes a rash rather than swellings, Roman towns had no tolling bells, and the treasure sale paid for war, while the funerals were paid publicly. All three are corrected; Galen also left Rome rather than watching.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'the coughing, the fever, the black swellings' to 'the fever, the sores, the black rash'; 'the bells never stopped' to 'the funeral pipes never stopped'; 'sold the palace treasures to pay for funerals' to 'buried the poor at public cost'; 'could do nothing but watch' to 'could only describe it'; removed the repeated closing stanza.",
+  "original_sha256": "ecc1030819043aaa79abfed4b704a029ea7c908ec5df5cd3a68d3465a1803997",
+  "reviewed": "2026-11-30"
+ },
+ "1467": {
+  "title": "Romans Reach China",
+  "fit": "fits",
+  "notes": "Fits. The poem already hedges whether they were envoys or traders. They reached the southern frontier first; Luoyang is a fair poetic setting for the reception.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "960fce616255da0caa3a745cac72bc7cf96b9325789dbfc08041337cfd9e8910",
+  "reviewed": "2026-11-30"
+ },
+ "1468": {
+  "title": "Galen, Doctor to Emperors",
+  "fit": "fits",
+  "notes": "Fits as a general date for his years as imperial physician. 'Hundreds of books' is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "daaf9c3e909005568683a7caeb312e9ce8467f8664d5ff6e8b0c88c7e6e16673",
+  "reviewed": "2026-11-30"
+ },
+ "1469": {
+  "title": "The Rain Miracle",
+  "fit": "fits",
+  "notes": "Fits for the approximate date. The poem already gives the rival Christian and pagan claims.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "35211fddf8a3db22bbd3a72b20824d866a357b79d0ca9f884d2fa38c514239c5",
+  "reviewed": "2026-11-30"
+ },
+ "1470": {
+  "title": "The Martyrs of Lyon",
+  "fit": "fits",
+  "notes": "Fits. The original said they let the beasts at her; the letter says the beasts would not touch her on the stake, so the line now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'they let the beasts at her' to 'the beasts would not touch her'; removed the repeated closing stanza.",
+  "original_sha256": "c9cac645ebf2323e24db431c40c0c6393ec9d96fa18d1cd003239db472fb27b7",
+  "reviewed": "2026-11-30"
+ },
+ "1471": {
+  "title": "The Meditations",
+  "fit": "fits",
+  "notes": "Fits for the decade of writing. 'The most honest book ever written by a king' is opinion, kept as the poet's voice.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "d2c596991e6a28f77ae1842d72640e3d1d64f46f83e446616cf6debc0e517317",
+  "reviewed": "2026-11-30"
+ },
+ "1472": {
+  "title": "The Philosopher-Emperor Dies",
+  "fit": "fits",
+  "notes": "Fits. The original said five adoptions; there were four, Nerva to Trajan, Trajan to Hadrian, Hadrian to Antoninus, Antoninus to Marcus, so the line now says four.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'five adoptions' to 'four adoptions'; removed the repeated closing stanza.",
+  "original_sha256": "58394b0b55ab86eb84f642bee5b1e15c5e664b97c654419422b97d1dec7aec80",
+  "reviewed": "2026-11-30"
+ },
+ "1473": {
+  "title": "The Yellow Turbans Rise",
+  "fit": "fits",
+  "notes": "Fits. 'A hundred thousand' understates the movement; the poem's phrase 'by the hundred thousand' is acceptable. A century of disunity, to the Jin reunification in two hundred eighty, is about right.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "ba54d34ab9e3f33c2c6ddbdda8cf2689c1cb4c7f7f761fbe0df754de62aada3c",
+  "reviewed": "2026-11-30"
  }
 }
