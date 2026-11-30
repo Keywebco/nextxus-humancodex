@@ -2125,5 +2125,621 @@
   "poem_change": "",
   "original_sha256": "1c5adc8aabe9bfcc37bf3dbc56fc386e782660ce848299d924c87d19f7801592",
   "reviewed": "2026-11-30"
+ },
+ "1514": {
+  "title": "The Great Persecution",
+  "fit": "minor",
+  "notes": "Fits. The old poem called it the worst Rome ever managed and said the books just grow back; the revision keeps the courage but notes the regional differences and the cost.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim of a single worst persecution, and added the first-edict detail.",
+  "original_sha256": "00b90dd51568e88d8d96c8fc1956825b68937ddf6d0fd669d3d772bb4d6b09f1",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Diocletian orders churches destroyed and scriptures burned — the worst persecution Rome ever managed, and it failed completely.",
+     "corrected": "Diocletian orders churches destroyed and scriptures burned — the last and largest empire-wide persecution of Christians, ended in law within about ten years."
+    }
+   },
+   "reason": "'Worst Rome ever managed' and 'failed completely' overstated a persecution that varied sharply by region.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1515": {
+  "title": "An Emperor Retires",
+  "fit": "minor",
+  "notes": "Minor. The cabbage remark is later tradition; the poem now says people told it that way.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, added the Carnuntum refusal, and marked the cabbage story as told rather than recorded.",
+  "original_sha256": "3e70564ff8b3660c89b1aa11cd6e8dc5909a9a9004e2153135bf8a89f3edeebf",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Diocletian abdicates and grows cabbages — the only emperor to walk away from absolute power, and mean it.",
+     "corrected": "Diocletian abdicates and retires to his palace at Split — a Roman emperor who chose to give up power, and stayed gone."
+    }
+   },
+   "reason": "Short description repeated the later cabbage anecdote and the 'mean it' flourish; the cabbage remark is later tradition.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1516": {
+  "title": "Constantine Proclaimed",
+  "fit": "fits",
+  "notes": "Fits. Shield-banging replaced by the accurate, simpler acclamation; Crocus mentioned only as later tradition.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim that nobody guessed what Constantine would become.",
+  "original_sha256": "0ca55cf5cc2e079f4af89cf309c2d5e57a6bb1c650875a7e04aa01d596b235e5",
+  "reviewed": "2026-11-30"
+ },
+ "1517": {
+  "title": "The Milvian Bridge",
+  "fit": "minor",
+  "notes": "Minor. The old poem presented the cross in the sky as fact; the sources differ, so the revision says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim of a single sky-cross, and gave both ancient versions.",
+  "original_sha256": "c7f4b888fdaffe524e8041e5a7f062bcea6eaa73e308cff2e5a995af13e84e4e",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Constantine sees the cross in the sky and wins at the Milvian Bridge — the persecuted faith becomes the emperor's faith in one battle.",
+     "corrected": "Constantine, after a sign he credited to the Christian God, wins at the Milvian Bridge — the persecuted faith finds an emperor's favor in one battle."
+    }
+   },
+   "reason": "The sources disagree (Lactantius: a dream and a mark on the shields; Eusebius: a sky vision of a cross), so 'sees the cross in the sky' was stated as fact.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1518": {
+  "title": "The Edict of Milan",
+  "fit": "minor",
+  "notes": "Minor. The poem's three hundred years of blood is an overstatement, and Milan was a policy rather than one posted edict; both corrected in the revision.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, the claim of one posted edict in the Forum, and the three hundred years of blood.",
+  "original_sha256": "43acfaa4fc2bbabeb294ad8a59808fc081e489f02f7e1c7c0aa6e474c36a835e",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Edict of Milan grants Christians freedom of worship — after three hundred years of blood, a parchment says enough.",
+     "corrected": "Constantine and Licinius agree at Milan that Christians and all others may worship freely — the persecutions end in law, and the church can breathe."
+    }
+   },
+   "reason": "'Three hundred years of blood' overstated intermittent persecutions; Milan was a joint policy rather than one posted edict.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1519": {
+  "title": "The Bishops Meet at Arles",
+  "fit": "minor",
+  "notes": "Minor. The poem now says Arles judged an appeal in the Donatist dispute rather than first church quarrel.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, and corrected the claim that this was the church's first quarrel.",
+  "original_sha256": "307658f23c73a2835c79e368c47323941b71e9d50b010012ed85ba9344e0494f",
+  "reviewed": "2026-11-30"
+ },
+ "1520": {
+  "title": "Luoyang Falls",
+  "fit": "misfit",
+  "notes": "Misfit on date: Luoyang fell in 311; 316 is the fall of Chang'an. YAML date changed to 311 CE and the short description corrected; the claim of four centuries of division replaced with nearly three.",
+  "check": [
+   "Exact casualty figures in the sources are unreliable; not stated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, corrected the date and length of the division, and added Chang'an and the Eastern Jin.",
+  "original_sha256": "f7234152bfd7ae56ed9e66a52dc6317b62d0ffa45d725267be451bec3736e867",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "316 CE",
+     "corrected": "311 CE"
+    },
+    "description": {
+     "original": "Northern invaders sack Luoyang and China's court flees south — four centuries of division begin in the ashes.",
+     "corrected": "Xiongnu-led Han-Zhao armies sack Luoyang and the Western Jin collapse in the north — the court re-forms in the south, and China stays divided for nearly three centuries."
+    }
+   },
+   "reason": "Luoyang fell in 311 (Chang'an fell in 316); 'four centuries of division' is nearer three (to 589).",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1521": {
+  "title": "The Guptas Rise",
+  "fit": "minor",
+  "notes": "Minor. The date is approximate and disputed; golden age is later labelling, which the poem now says.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and added the Licchavi marriage, the era date and the caution on the golden age.",
+  "original_sha256": "6d25fcdf7bcff7e822d36b34d1b36133802a03bef5a1940bb9342f4ef713a6bf",
+  "reviewed": "2026-11-30"
+ },
+ "1522": {
+  "title": "The First Monastery",
+  "fit": "minor",
+  "notes": "Minor. Not the first Christian hermits, but the first widely known ruled community; the poem now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, replaced mud-brick detail with attested features, and added the Rule's later reach.",
+  "original_sha256": "3ebe56a70bd8da0d6e0d5af2af4598ec947cbd9fa01265afa89d33158f1ae7ba",
+  "reviewed": "2026-11-30"
+ },
+ "1523": {
+  "title": "Sunday Becomes Rest Day",
+  "fit": "minor",
+  "notes": "Minor. The decree names the day of the Sun, not Christ; the revised poem says that.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, the claim that the decree named the Christians' Lord, and the first quiet Sunday scene.",
+  "original_sha256": "f4d7c8954d5eb83e27ee17c8ff2002ef0ca9909154735a3b8cc0c3822fd2398a",
+  "reviewed": "2026-11-30"
+ },
+ "1524": {
+  "title": "Constantine Wins It All",
+  "fit": "minor",
+  "notes": "Minor. Licinius as last pagan resistance is Constantine's framing; the poem now says whose version it is.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim of a last pagan resistance, and added the sequence of battles.",
+  "original_sha256": "7a93be27863ccc28acfc72d52da6fedc46b1a7b864a1efe64681d7d589517276",
+  "reviewed": "2026-11-30"
+ },
+ "1525": {
+  "title": "The Council of Nicaea",
+  "fit": "minor",
+  "notes": "Minor. Athanasius was a deacon at Nicaea, not the chief opponent of Arius; the revised poem names Alexander. Attendance numbers differ in the sources.",
+  "check": [
+   "Number of bishops is disputed in the sources; stated as a range."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, corrected Athanasius's role, the count of bishops and the idea that the creed was settled once and for all.",
+  "original_sha256": "606f61ae786325830d935340f36f6d3a598c10c41f31adf34ee8451e1c5a3e54",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Three hundred bishops define the creed at Nicaea — the church speaks with one voice, hammered out word by word.",
+     "corrected": "About three hundred bishops define the creed at Nicaea — the church speaks with one voice, hammered out word by word."
+    }
+   },
+   "reason": "Attendance figures in the sources differ (about 250 to 318).",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1526": {
+  "title": "Helena Finds the Cross",
+  "fit": "minor",
+  "notes": "Minor. Title and poem repeat the later cross legend; the revision marks it as tradition, with Eusebius silent. Sepulchre was Constantine's order, not hers.",
+  "check": [
+   "Whether Helena herself visited Jerusalem in 326 or 327 is from Eusebius alone."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim that she built the Sepulchre, and marked the True Cross as later tradition.",
+  "original_sha256": "4a312e53db163610ed8652103fed73f5e46d579135adf2c0e9d834a05bb14cad",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Constantine's mother Helena journeys to Jerusalem and raises churches on holy ground — the mother of pilgrimage.",
+     "corrected": "Constantine's mother Helena journeys to the Holy Land; tradition credits her with finding the True Cross and with building holy-place churches — the mother of pilgrimage."
+    }
+   },
+   "reason": "The cross-finding story is later than Eusebius, who does not mention it; the Sepulchre was Constantine's order.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1527": {
+  "title": "Constantinople Is Born",
+  "fit": "minor",
+  "notes": "Minor. Constantinople was not purely Christian at its founding; the poem now says so. Dedicated 330, laid out 324.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim of a city unburdened by pagan Rome, and added the founding dates.",
+  "original_sha256": "dbfea2255c5e79727734cf0dd9bb7983bd63d69cc506fd727cd469ceec94c428",
+  "reviewed": "2026-11-30"
+ },
+ "1528": {
+  "title": "Aksum Turns Christian",
+  "fit": "minor",
+  "notes": "Minor. The date is traditional and disputed; the poem now says the coins changed within Ezana's reign.",
+  "check": [
+   "Conversion date of Ezana is uncertain; the YAML year of 330 is traditional only."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, and softened the claim of unbroken faith.",
+  "original_sha256": "ef739b4a47861282f364b5e6ac41a143d99d50311d9adfaeb6a27623f37117e7",
+  "reviewed": "2026-11-30"
+ },
+ "1529": {
+  "title": "Eusebius Writes History",
+  "fit": "misfit",
+  "notes": "Misfit: the YAML says 331 and Rome; the Church History reached its last form about 325, written at Caesarea. YAML date changed to c. 325 CE and region to Caesarea; description corrected.",
+  "check": [
+   "Number of editions and exact final date are scholarly estimates."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim that the poem's manuscript was read in Rome, added the revisions and the caveat about partisanship.",
+  "original_sha256": "d8b9596ca0b0eb63e0255f735fdee45f34c9eeb0484178d6c7c3fe6bce1f67d8",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "331 CE",
+     "corrected": "c. 325 CE"
+    },
+    "region": {
+     "original": "Rome",
+     "corrected": "Caesarea"
+    },
+    "description": {
+     "original": "Bishop Eusebius completes the first history of the church — without him we'd know almost nothing of the first three hundred years.",
+     "corrected": "Bishop Eusebius of Caesarea completes the last edition of his Church History — the earliest surviving history of the church, preserving documents otherwise lost."
+    }
+   },
+   "reason": "Final edition of the Church History is usually dated about 325 and was written at Caesarea, not Rome.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1530": {
+  "title": "Samudragupta's March",
+  "fit": "minor",
+  "notes": "Minor. The Napoleon comparison is modern (1900s) and the southern campaign was tribute, not annexation; corrected in the poem.",
+  "check": [
+   "Exact dates of the reign are debated; inscription undated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, the Napoleon label as if ancient, and the claim that all lands were conquered.",
+  "original_sha256": "1f31a67c5ff3f0f96c959da128f4aff1e7739d50e7335ab65323e0b3b1adae11",
+  "reviewed": "2026-11-30"
+ },
+ "1531": {
+  "title": "The First Christmas",
+  "fit": "minor",
+  "notes": "Minor. 336 is an inference from a calendar compiled in 354; the sun-festival origin is one of two theories. The old poem asserted it; the revision does not. The old closing line of 'two thousand Christmases' is corrected to about seventeen centuries.",
+  "check": [
+   "Whether a first celebration occurred in Rome in 336 is an inference, not a record."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, hedged the sun-festival origin, and corrected the count of Christmases.",
+  "original_sha256": "f356fc640afbb9d1186fb94bd9cc6ea8db2ba9bdcf2a735dec3204dee1c8c963",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Rome's Christians first celebrate Christ's birth on December 25 — light born in darkness, in the deepest week of winter.",
+     "corrected": "Rome's church calendar records Christ's birth kept on December 25 — light born in darkness, in the deepest week of winter."
+    }
+   },
+   "reason": "336 is an inference from a calendar compiled in 354; the sun-festival origin is only one of two theories.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1532": {
+  "title": "Constantine Is Baptized",
+  "fit": "misfit",
+  "notes": "Misfit on place: Constantine was baptised and died at Nicomedia, not Rome (YAML region changed). The old poem's sons divided the world before the body was cold is wrong; corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and corrected the sons' timeline and the location.",
+  "original_sha256": "6ef87a07db2975d78dfd614693ac5c50f399a6e4c6195c0b5af4771f7da1494f",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Nicomedia"
+    }
+   },
+   "reason": "Constantine was baptized and died at Nicomedia, not Rome.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1533": {
+  "title": "Shapur's Persecution",
+  "fit": "minor",
+  "notes": "Minor. The start year and the forty-year length are traditional; the revision gives the main views.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and added the dating views and the Syriac sources.",
+  "original_sha256": "217d3c9533a0a969f6a04859583fe6e9633bdb33d17c122e4eb5cde27e314704",
+  "reviewed": "2026-11-30"
+ },
+ "1534": {
+  "title": "The Real Saint Nicholas",
+  "fit": "minor",
+  "notes": "Minor. The details come from lives written five centuries later; the revision says so plainly.",
+  "check": [
+   "Death year and every episode of his life rest on late lives; marked as tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim that he struck Arius as established fact, and marked the stories as late.",
+  "original_sha256": "7e16c3acdda55f9316a3ef2582dd9e0a3a9bee10b53046ba3666878c3132e9f4",
+  "reviewed": "2026-11-30"
+ },
+ "1535": {
+  "title": "The Gothic Bible",
+  "fit": "minor",
+  "notes": "Minor. The old poem called it the oldest Germanic writing; short runic texts are earlier, but this is the oldest long text. Corrected.",
+  "check": [
+   "How much of the translation was by Ulfilas himself is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and corrected the oldest Germanic writing claim.",
+  "original_sha256": "4326e296ec3a1daa64f7d3b58c5588e6467cc29cff2a2fe69ca27965d51c8484",
+  "reviewed": "2026-11-30"
+ },
+ "1536": {
+  "title": "Augustine Is Born",
+  "fit": "fits",
+  "notes": "Fits. Date and place firm. The poem's claim that nobody noticed is a poetic flourish; the revision keeps the plain facts.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and added the family circumstances.",
+  "original_sha256": "60d8630ba120bca2a618c37ac284c6b5c4087d661f4d55a9f4edc39827879a75",
+  "reviewed": "2026-11-30"
+ },
+ "1537": {
+  "title": "Julian Wins at Strasbourg",
+  "fit": "minor",
+  "notes": "Minor. The last hope of the old gods is a later judgment; the poem now ends on the battle.",
+  "check": [
+   "Troop numbers rest on Ammianus alone."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim that his soldiers already loved him like an emperor, and added Ammianus's figures with a caution.",
+  "original_sha256": "7fee194b03e12be1a44ae96360799206b11c93d5770ca30ddfe8145a447042e5",
+  "reviewed": "2026-11-30"
+ },
+ "1538": {
+  "title": "The Desert Mothers",
+  "fit": "minor",
+  "notes": "Minor. Dates of Syncletica are uncertain; the Mothers did not precede the Fathers. Corrected.",
+  "check": [
+   "Syncletica's dates are uncertain; Sarah's thirteen-year struggle is from the sayings, summarised."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim that the Mothers were first, and replaced the quotation by a close paraphrase.",
+  "original_sha256": "38f0b68f2e8fd8f66da1805ab1272003884a2b2b3b5840dfef513824b29454fe",
+  "reviewed": "2026-11-30"
+ },
+ "1539": {
+  "title": "Julian the Apostate",
+  "fit": "minor",
+  "notes": "Minor. Last pagan emperor is conventional (a usurper, Eugenius, favoured pagans in 392 to 394); doomed against the tide is hindsight. Revised.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim that Christianity held the cities and the poor, and described his reforms more exactly.",
+  "original_sha256": "5a7b392962378d6c3681ddbabb3f0a3094c1df8a13d59761575efe493bcb4729",
+  "reviewed": "2026-11-30"
+ },
+ "1540": {
+  "title": "Julian Dies in Persia",
+  "fit": "minor",
+  "notes": "Minor. The famous last words are legend; who killed him is unknown; he died in his tent, not on the field. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and corrected the death scene and the election.",
+  "original_sha256": "3f630155f2c8dac48d2260e1647e58f966159717d1a46a0ec28a9c8a76e58121",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Julian falls to a Persian spear and the pagan revival dies with him — the old gods lose their last champion.",
+     "corrected": "Julian is mortally wounded by a spear on campaign in Persia and the pagan revival dies with him — the old gods lose their last champion."
+    }
+   },
+   "reason": "Who threw the spear is unknown, and he died in his tent hours later; 'falls to a Persian spear' was stated as fact.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1541": {
+  "title": "The Great Tsunami",
+  "fit": "minor",
+  "notes": "Minor. The eyewitness in Alexandria is the poem's device; Ammianus compiled reports later and says he saw only the stranded ship. The uplift of Crete is confirmed by modern studies.",
+  "check": [
+   "Death toll not stated; ancient figures are unreliable."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, replaced the eyewitness with the historian's account, and added the Crete uplift.",
+  "original_sha256": "340e7cb6870d39b667d3c14c8c5a9c47f099ce457b318872735c63394399447a",
+  "reviewed": "2026-11-30"
+ },
+ "1542": {
+  "title": "The Mogao Caves Begin",
+  "fit": "minor",
+  "notes": "Minor. The founding vision is tradition (a Tang text from 698); no cave from 366 survives, and the poem used to say the first cave was painted, which cannot be shown.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and marked the founding vision as tradition.",
+  "original_sha256": "c17e9f54a9153a8d9a18a758e7c10717f829c6daef74f65d42b2fb149b72d427",
+  "reviewed": "2026-11-30"
+ },
+ "1543": {
+  "title": "The Huns Arrive",
+  "fit": "misfit",
+  "notes": "Misfit on date: Ammianus's sequence puts the decisive blows about 375 and 376. YAML date changed to c. 375 CE. The poem's claim that the Huns wanted only movement is speculation and was removed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim about what the Huns wanted, and added the Xiongnu debate.",
+  "original_sha256": "906a5c74ef029b072cbdb4b8f9274b68ed80e09717b9787ce9eb2438549c91f6",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "370 CE",
+     "corrected": "c. 375 CE"
+    }
+   },
+   "reason": "Ammianus's sequence puts the fall of the Alans and the Greuthungi about 375 and the Danube crisis in 376; the YAML date of 370 was early.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1544": {
+  "title": "Buddhism Reaches Korea",
+  "fit": "minor",
+  "notes": "Minor. Late sources; the date is traditional; temples on every mountain describes later centuries. Corrected in the poem.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the temples-on-every-mountain forecast as present fact, and added sources.",
+  "original_sha256": "fdf1ebab1a6a869757298a8f94d6e8d7357439a9abae25f990d0148a6af17f34",
+  "reviewed": "2026-11-30"
+ },
+ "1545": {
+  "title": "Valentinian's Rage",
+  "fit": "misfit",
+  "notes": "Misfit on place: Valentinian died at Brigetio in Pannonia, not Rome (YAML region changed). The old poem's division of the empire by his sons is corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, the audience-hall-in-Rome setting, and the division of the empire by his sons.",
+  "original_sha256": "3a0a32a668caccd9784755b28a1a16e95f897f5fb5734a5fb38dd2e72f0a6219",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Pannonia"
+    }
+   },
+   "reason": "Valentinian died at Brigetio in Pannonia, not Rome.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1546": {
+  "title": "The Goths Beg for Shelter",
+  "fit": "minor",
+  "notes": "Minor. Numbers are uncertain and the Romans' conduct comes from one hostile-to-Valens source; dog-for-slave detail is Ammianus's. Poem adjusted to say so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim that the Romans simply said yes, then enslaved the Goths' children, in favour of what Ammianus actually says.",
+  "original_sha256": "34794b854c5aeacff66e22c2eecc8330f94f5cf5afa9db7ba730b6e2b5bbcb9e",
+  "reviewed": "2026-11-30"
+ },
+ "1547": {
+  "title": "Adrianople",
+  "fit": "minor",
+  "notes": "Minor. The poem's cavalry age and Goths as masters are overstated; two-thirds refers to the army in Ammianus. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claims that the cavalry age began and that the Goths became masters.",
+  "original_sha256": "0e7a62384537a53b5a089ad5209abb83175a94227235663cb7109cc516046476",
+  "reviewed": "2026-11-30"
+ },
+ "1548": {
+  "title": "Theodosius Takes the East",
+  "fit": "misfit",
+  "notes": "Misfit on place: proclaimed at Sirmium, not Rome (YAML region changed).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, added the treaty of 382 and the caution on hindsight.",
+  "original_sha256": "04f477650a957c218eb48c110d0937200066385234abfd9f813e4fde191b2aa3",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Sirmium"
+    }
+   },
+   "reason": "Theodosius was proclaimed at Sirmium, not Rome.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1549": {
+  "title": "Christianity Becomes Official",
+  "fit": "misfit",
+  "notes": "Misfit on place: issued at Thessalonica, addressed to Constantinople (YAML region changed). Official religion is a simplification; the law defined orthodoxy and left pagans alone. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, the Forum scene, and the claim that this made the faith official in the full sense.",
+  "original_sha256": "38e05e72c91a5c870ac811711cbf98ea44cb636fc30e90d80a74d8e3d65b198b",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Thessalonica"
+    },
+    "description": {
+     "original": "Theodosius declares Nicene Christianity the empire's religion — the persecuted become the established; now the church must survive winning.",
+     "corrected": "Theodosius orders his peoples to follow Nicene Christianity — the persecuted faith becomes the emperor's declared faith, though other cults stay legal for a while."
+    }
+   },
+   "reason": "The edict (Cunctos populos) was issued at Thessalonica to Constantinople and defined orthodoxy; it did not ban paganism, so 'declares the empire's religion' overstated it.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
+ },
+ "1550": {
+  "title": "The Second Great Council",
+  "fit": "minor",
+  "notes": "Minor. The creed's attribution to this council is itself debated; the revised poem says so and no longer says the faith was fully defined.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the claim that the doctrine was fully settled that year.",
+  "original_sha256": "e4c87417ec43cd74ee16fda3792f100589a79c78c22276a21be9a22a28ef655c",
+  "reviewed": "2026-11-30"
+ },
+ "1551": {
+  "title": "The Altar of Victory Removed",
+  "fit": "minor",
+  "notes": "Minor. Symmachus's plea was in 384, not at the removal; the poem's Ambrose quotation is not in the sources and is removed. The altar stood about four centuries, not a thousand years.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, an invented quotation of Ambrose, and the claim that the altar stood a thousand years.",
+  "original_sha256": "2714a91eba5f3a74a272c8a7636dee4fa8bca30454e37ff5c6244cef03f3e3cd",
+  "reviewed": "2026-11-30"
+ },
+ "1552": {
+  "title": "The Battle of Fei River",
+  "fit": "minor",
+  "notes": "Minor. The numbers in the sources are inflated; the poem's a million against eighty thousand is now marked as the chronicles' figure and the river-at-their-backs detail is corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza, corrected the numbers and the position at the river.",
+  "original_sha256": "91b83466c809d7bb9b463150ddbef51d4dffe2ab0dde823cb3f357a0f2cdf525",
+  "reviewed": "2026-11-30"
+ },
+ "1553": {
+  "title": "Buddhism in Baekje",
+  "fit": "minor",
+  "notes": "Minor. The old poem had the monks coming from Goguryeo; the Samguk Sagi says Malananta came from Eastern Jin by sea. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated stanza and the Goguryeo monks, and added Malananta and the dating of Japan's transmission.",
+  "original_sha256": "b1a506b831b4bec0ea10813839926972fc7f999018e8e3fc9620ca286625cad0",
+  "reviewed": "2026-11-30",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Monks bring the dharma to Baekje's court — the kingdom that will carry Buddhism across the sea to Japan.",
+     "corrected": "The Serindian monk Malananta brings the dharma to Baekje's court by sea from Eastern Jin — the kingdom that will carry Buddhism across the sea to Japan."
+    }
+   },
+   "reason": "Samguk Sagi says Malananta came from Eastern Jin, not from Goguryeo.",
+   "corrected": "2026-11-30",
+   "pass": "Vol 3 batch 1514-1553 (delegated run)"
+  }
  }
 }
