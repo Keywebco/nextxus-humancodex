@@ -37,6 +37,10 @@ Roger's rules for this work (2026-11-30, Central time):
    are ..."), e.g. traditional biblical dates against archaeological dates. Checked at
    review; see QUALITY-TEMPLATE.md. Volume 2 was given a pass for this on 2026-11-30 and
    logged in `library/review/vol-2.json` (`dating_pass`).
+3b. Consistency check before a batch is pushed: the YAML short description and title must not
+   repeat an error the poem fix corrected, and no sentence may describe a date that the YAML
+   no longer holds. The pre-merge pass of 2026-11-30 swept Volumes 2 and 3 for both and logged
+   each change (`yaml_pass_2`, `premerge_pass`); see `library/review/pre-merge-assessment-2026-11-30.md`.
 4. Review each batch as built: build script checks, cross-check against QUALITY-TEMPLATE.md,
    local headless Chrome render. Push to the draft branch. Never merge; publication waits for
    Roger's approval of the finished work, then a live re-check.

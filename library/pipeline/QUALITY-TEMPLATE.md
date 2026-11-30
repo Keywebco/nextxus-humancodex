@@ -43,6 +43,11 @@ Total description: about 280 to 450 words.
   ("Dating: historians disagree on ... The main views are ..."). When the date is firm,
   a short "Dating: ... is not disputed" is welcome but optional. Never present one side of
   a live dispute as settled, in the description or in the poem.
+- Keep the whole entry consistent (pre-merge pass, 2026-11-30). When a poem fix corrects a
+  claim, correct the YAML short description and title too if they repeat it (metadata pass,
+  logged under `yaml_pass` or `yaml_pass_2`). When a date is corrected, rewrite any sentence
+  that still describes the old date ("the date here, about ..."). End every poem without a
+  closing stanza that only repeats its own earlier lines.
 
 ## Era-fit review (per entry, `library/review/vol-N.json`)
 
