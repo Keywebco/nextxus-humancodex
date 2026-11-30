@@ -824,5 +824,405 @@
   "poem_change": "Removed the repeated closing stanza.",
   "original_sha256": "ba54d34ab9e3f33c2c6ddbdda8cf2689c1cb4c7f7f761fbe0df754de62aada3c",
   "reviewed": "2026-11-30"
+ },
+ "1474": {
+  "title": "Dong Zhuo Seizes the Capital",
+  "fit": "fits",
+  "notes": "Fits. The burning was in one hundred ninety rather than the year of the seizure; noted in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza that restated the earlier lines.",
+  "original_sha256": "d8cae3d37f3d4525025f8e267b2f97d5bd9ccf325288290af954760d63761d65",
+  "reviewed": "2026-11-30"
+ },
+ "1475": {
+  "title": "The Gladiator Emperor",
+  "fit": "fits",
+  "notes": "Fits. Twelve years matches one hundred eighty to one hundred ninety two. The story of killing cripples is from Dio and the Historia Augusta and may be exaggerated; kept as the poet's report.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "2b502d486558ba5a4ca9fdc727da439b52702c9fc87ae2db5c65e78be02126b9",
+  "reviewed": "2026-11-30"
+ },
+ "1476": {
+  "title": "Commodus Is Strangled",
+  "fit": "fits",
+  "notes": "Fits. The original said the guard auctioned the throne that night; it happened three months later after the murder of Pertinax, so the poem now says three months later and that spring.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'And then the palace guard' to 'Three months later the palace guard' and 'that night' to 'that spring'; removed the repeated closing stanza.",
+  "original_sha256": "b6b4eca7a98214980a0f5344cab6c61cd6721e6517cbba657a4e6df20ef0aa3d",
+  "reviewed": "2026-11-30"
+ },
+ "1477": {
+  "title": "The Year of Five Emperors",
+  "fit": "fits",
+  "notes": "Fits. The original said five armies marched on Rome, which is too strong; only Severus's army reached it, so the line now says five men claimed the throne and armies marched.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Five men in one year. Five armies marching on Rome.' to 'Five men claimed the purple in one year. Armies marched on Rome.'; removed the repeated closing stanza.",
+  "original_sha256": "d539c13fef0fe808dd26ac9baf65cccdcb9893670a6d4aaf4f09aa97c128145c",
+  "reviewed": "2026-11-30"
+ },
+ "1478": {
+  "title": "Severus Crushes His Rival",
+  "fit": "fits",
+  "notes": "Fits. The original said the bloodiest battle Romans ever fought against Romans and sixty thousand dead; both are unsupported, so the poem now says one of the bloodiest and tens of thousands, maybe.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'the bloodiest battle' to 'one of the bloodiest battles' and 'Sixty thousand men, maybe' to 'Tens of thousands of men, maybe'; removed the repeated closing stanza.",
+  "original_sha256": "f4f0e8e7bacac366bcd1b0dfda358316ba7fbd91ee38ea5b5f066127c20e9907",
+  "reviewed": "2026-11-30"
+ },
+ "1479": {
+  "title": "The Mishnah Is Written",
+  "fit": "minor",
+  "notes": "Minor region point for a later YAML pass: the Mishnah was compiled in Galilee, which the Romans then counted in Syria Palaestina, rather than in Judea proper. The poem itself fits.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "9fba27beff062a5770bc94eb6060f530f9441e05c5914c1ee1fbdca71f8ff1bb",
+  "reviewed": "2026-11-30"
+ },
+ "1480": {
+  "title": "The Desert Father",
+  "fit": "misfit",
+  "notes": "Misfit as written: the original poem described Antony, the first desert father, who renounced his property about two seventy, some seventy years after this date, and Vol 3 already has an Antony entry at two seventy (1501). The poem is rewritten to the Alexandrian persecution of two hundred two, Leonides and the young Origen, from Eusebius. The title 'The Desert Father' should be changed in a later YAML pass, for example to 'The Boy Who Wanted Martyrdom'. The original Antony poem's content moves to 1501.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Antony poem did not fit two hundred two CE, so the poem now tells the Alexandrian persecution of two hundred two, Leonides's arrest, Origen's mother hiding his clothes, his letter to his father, and his ascetic life afterwards, with the closing image of the desert already in him linking to Antony's later movement.",
+  "original_sha256": "8bd4d543dfd8a58d2f5c1429356eb827717041cd08e5c2dc841c7da688cd0f9c",
+  "reviewed": "2026-11-30"
+ },
+ "1481": {
+  "title": "The Battle of Red Cliffs",
+  "fit": "fits",
+  "notes": "Fits. The poem already frames Zhuge Liang and the wind as what they still sing of, which suits the legend; the chained fleet comes from the histories' close-moored ships and the novel's chains.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "cc1f72bbda433c77b4cf6e1ee0603bc7da51ff49e118172cc547e8240190567e",
+  "reviewed": "2026-11-30"
+ },
+ "1482": {
+  "title": "Citizenship for Everyone",
+  "fit": "fits",
+  "notes": "Fits. 'Every free man' should strictly be almost every free person, women included, with the dediticii excluded; acceptable as poetic shorthand.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "c6b733ded5602ccdc8c60c2f99aaad1ad7fd0b80e74704751af1609868ded86c",
+  "reviewed": "2026-11-30"
+ },
+ "1483": {
+  "title": "Caracalla's Eastern War",
+  "fit": "fits",
+  "notes": "Fits. The murder was in two hundred seventeen, during the war begun in two hundred sixteen; noted in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "b64d624e715009ac7e77f5d99aaffdc1a35616e383205cea449e4620b85b841b",
+  "reviewed": "2026-11-30"
+ },
+ "1484": {
+  "title": "The Great Baths",
+  "fit": "fits",
+  "notes": "Fits. The poem's sixteen hundred bathers is the commonly quoted figure; it is hedged with 'they say'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "e4d81924b57061d873677f37d89ab854d2c585d631a0768c9527cd0497c719c0",
+  "reviewed": "2026-11-30"
+ },
+ "1485": {
+  "title": "The Teenage Sun-Priest Emperor",
+  "fit": "fits",
+  "notes": "Fits. Four strange years matches two hundred eighteen to two hundred twenty two.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "ac9b242e801f5053f5397bc90e8def94b998d2ec7598fab8078f02255c18fe93",
+  "reviewed": "2026-11-30"
+ },
+ "1486": {
+  "title": "The Boy Emperor Murdered",
+  "fit": "fits",
+  "notes": "Fits. Eighteen is right for his age and thirteen years for Severus Alexander's reign.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "c91bdbc93e8d5993416598e92bd43d119a29b67d34be58e083f89e223b0ba874",
+  "reviewed": "2026-11-30"
+ },
+ "1487": {
+  "title": "The Sassanids Rise",
+  "fit": "fits",
+  "notes": "Fits. Four hundred years of Parthian rule is a slight undercount (about four hundred seventy) but acceptable; four hundred years of Roman-Persian wars matches two hundred thirty to six hundred twenty eight.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "4cdba38143f33ba063c21f07341fee93534ce8d2e29f754f6bab20d167e033be",
+  "reviewed": "2026-11-30"
+ },
+ "1488": {
+  "title": "The Three Kingdoms",
+  "fit": "fits",
+  "notes": "Fits. The original said they fought for a hundred years; from the founding of Wei to the Jin reunification was sixty years, so the line now says two generations. The peach garden oath is from the novel, which the poem treats as legend.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'They fought for a hundred years' to 'They fought for two generations'; removed the repeated closing stanza.",
+  "original_sha256": "3c3b9b6af02cd84f9da1dbd99a92af177d314afcb927277b70524d0f2488af4b",
+  "reviewed": "2026-11-30"
+ },
+ "1489": {
+  "title": "The Barracks Emperors Begin",
+  "fit": "fits",
+  "notes": "Fits. Twenty six claimants is the usual count of recognised emperors, so the line now says twenty six emperors and more pretenders.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Twenty-six claimants in fifty years' to 'Twenty-six emperors in fifty years, and more pretenders'; removed the repeated closing stanza.",
+  "original_sha256": "0fd79fc2df7059a3fdbe63983119454bd37cab9a9c8dcca3b5387ebe5ce3a122",
+  "reviewed": "2026-11-30"
+ },
+ "1490": {
+  "title": "Shapur Crowns Himself",
+  "fit": "fits",
+  "notes": "Fits. The poem's foreshadowing of the capture of an emperor and the burning of Antioch is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "cb02e41716ace393002a482e3607ee864bcd648e62e8469147ab2e620ea92245",
+  "reviewed": "2026-11-30"
+ },
+ "1491": {
+  "title": "Philip the Arab",
+  "fit": "fits",
+  "notes": "Fits. The poem's 'secretly Christian, maybe' matches the debate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "39dc081ef9499b4b972f1552969143ca0d12cc09d0c087bc8dcf85f704eec536",
+  "reviewed": "2026-11-30"
+ },
+ "1492": {
+  "title": "Rome's Thousandth Birthday",
+  "fit": "fits",
+  "notes": "Fits. The poem's contrast of celebration and crisis is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "8d62095c81ef51bf31e6cfe10639a3125f27d6763ecdfdbd2cf18adb81051cba",
+  "reviewed": "2026-11-30"
+ },
+ "1493": {
+  "title": "The Plague of Cyprian",
+  "fit": "minor",
+  "notes": "Minor region point for a later YAML pass: Cyprian was bishop of Carthage, and the plague described by him struck North Africa, though it also reached Rome; the five thousand a day figure belongs to Rome about two hundred sixty two. The poem's 'they said' hedges the number.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "094fc4b059824cc4594b88af32da9bf1244f3acb79cc47e5df1dd8e617d75a3f",
+  "reviewed": "2026-11-30"
+ },
+ "1494": {
+  "title": "Decius Hunts the Christians",
+  "fit": "fits",
+  "notes": "Fits. The original said thousands chose prison and thousands chose death; numbers are unknown and executions were probably fewer, so the line now says many chose prison and some chose death.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Thousands chose prison. Thousands chose death.' to 'Many chose prison. Some chose death.'; removed the repeated closing stanza.",
+  "original_sha256": "079bcdc7f2a29f30b71e948069e1a6f32c897d88dabe809462ad33bc8b0e8fba",
+  "reviewed": "2026-11-30"
+ },
+ "1495": {
+  "title": "Cyprian Writes on Unity",
+  "fit": "fits",
+  "notes": "Fits. 'Seven years' to his martyrdom matches two hundred fifty one to two hundred fifty eight.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "9da56dbf3acf780d7f29da68835f6e40a6c940588e5adc0476fe33c882f6dfee",
+  "reviewed": "2026-11-30"
+ },
+ "1496": {
+  "title": "The Church at Dura-Europos",
+  "fit": "fits",
+  "notes": "Fits. The original said they gathered in secret; the house church was known and used openly in a garrison town, so the line now says quietly.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'gathered to worship in secret' to 'gathered quietly to worship'; removed the repeated closing stanza.",
+  "original_sha256": "d39bbf046cb871c8332adc1434e1477b60a7abc6a6fc9ee978a1fd73226a2043",
+  "reviewed": "2026-11-30"
+ },
+ "1497": {
+  "title": "Valerian's Persecution",
+  "fit": "fits",
+  "notes": "Fits. The poem's events span the two edicts of two hundred fifty seven and two hundred fifty eight; noted in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "d7f28556e680c38e6839d3b7b11039fbfc4818e135ca0b0700deb068d9e9ba02",
+  "reviewed": "2026-11-30"
+ },
+ "1498": {
+  "title": "The Gallic Empire",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: most historians date Postumus's revolt to two hundred sixty rather than two hundred fifty nine. Fourteen years is right for two hundred sixty to two hundred seventy four.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "b022856b25532a6d420d85d17094e91da2844512fa1721002c75ecb3a31ab9bb",
+  "reviewed": "2026-11-30"
+ },
+ "1499": {
+  "title": "An Emperor in Chains",
+  "fit": "fits",
+  "notes": "Fits. The original described the relief as Valerian kneeling with Shapur's hand on his shoulder; the reliefs show Shapur gripping Valerian's wrist with another emperor kneeling, so the lines now say so. The footstool story is hedged with 'they say'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote the two lines describing the relief to show Shapur on horseback gripping Valerian by the wrist with another Roman emperor kneeling; removed the repeated closing stanza.",
+  "original_sha256": "d0dcb05dd90c40397f72791244381733a7fb6a7ecbf67eb4900658dd91aeb346",
+  "reviewed": "2026-11-30"
+ },
+ "1500": {
+  "title": "The Goths Sack Athens",
+  "fit": "fits",
+  "notes": "Fits. 'Twenty-five hundred years of glory' overstated Athens's history; it now says a thousand years. The raiders were Heruli, a Gothic-related people, which 'Goths' covers loosely.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Twenty-five hundred years of glory' to 'A thousand years of glory'; removed the repeated closing stanza.",
+  "original_sha256": "9b0728b8c2388cde3951621403191aaabc835c73590720f66ad9e0f4bddc67c3",
+  "reviewed": "2026-11-30"
+ },
+ "1501": {
+  "title": "Antony Goes Deeper",
+  "fit": "minor",
+  "notes": "Minor as rewritten. The original poem showed Antony already with disciples and moving deeper into the desert, which belongs to about two hundred eighty five to three hundred thirteen, while two hundred seventy is the year of his renunciation. The poem is rewritten around the renunciation, taking the content of the Antony poem formerly at 1480. The title 'Antony Goes Deeper' should be changed in a later YAML pass, for example to 'Antony Goes into the Desert'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to fit two hundred seventy: Antony hears the gospel, gives away his land, places his sister with a community of virgins, and goes to the tombs, then the fort; the closing lines on the father of monks and the loneliest movement in history are kept from the two original Antony poems (1480 and 1501).",
+  "original_sha256": "3165bb7dfe89f27d18da2b6f006633710595b338b49838368a5726fde24a47d4",
+  "reviewed": "2026-11-30"
+ },
+ "1502": {
+  "title": "Zenobia's Empire",
+  "fit": "fits",
+  "notes": "Fits. The poem already hedges the Cleopatra descent with 'she might have been right'; three years matches two hundred seventy to two hundred seventy two.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "856039887ce1ce59d71ba7ff572344374b30026382d23391bd095a7a36874e6f",
+  "reviewed": "2026-11-30"
+ },
+ "1503": {
+  "title": "Aurelian Crushes Zenobia",
+  "fit": "fits",
+  "notes": "Fits. The poem's golden chains and villa are from the Historia Augusta and are hedged with 'they said'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "a223575956622c717c8c5a0d9137b4dabbd3c01f31886296db48779342608c84",
+  "reviewed": "2026-11-30"
+ },
+ "1504": {
+  "title": "The Sun God's Birthday",
+  "fit": "minor",
+  "notes": "Minor. The original stated as fact that Aurelian created a twenty five December holiday and that Christians took the date fifty years later; both points are debated, so the poem now says later calendars kept the Sun's birthday on that date and that scholars still argue whether Christians borrowed or calculated it, and the crowd scene is at the sun-god's festival rather than a first celebration.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote the opening to a new god and temple with the December twenty fifth birthday kept by later calendars; changed 'at the first celebration' to 'at the sun-god's festival'; replaced 'Fifty years later, Christians would claim December 25th' with Christians in Rome keeping the date within a few generations, borrowed or calculated as scholars still argue; removed the repeated closing stanza.",
+  "original_sha256": "6ca3a9a23aef651e8abaf476a6bb53758b3607a888476852a8d42fc458d6e28c",
+  "reviewed": "2026-11-30"
+ },
+ "1505": {
+  "title": "Aurelian's Walls",
+  "fit": "fits",
+  "notes": "Fits. The original said Rome had needed no walls for eight hundred years; it had the old Servian Wall, long outgrown, so the line now says the city had outgrown its old walls for centuries.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'For eight hundred years Rome had needed no walls' to 'For centuries Rome had outgrown its old walls'; removed the repeated closing stanza.",
+  "original_sha256": "c5e265695c0f2b02f52f38a3410af69a64251373872c3c0eebccd708aa03eca9",
+  "reviewed": "2026-11-30"
+ },
+ "1506": {
+  "title": "China Reunited — Briefly",
+  "fit": "fits",
+  "notes": "Fits. The poem's 'within a decade the princes were at each other's throats' matches the civil wars from two hundred ninety one.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "7da2fb988306182f77f339d15e6f0fa29aa3e177339224a9f65cbdd9cc6c4525",
+  "reviewed": "2026-11-30"
+ },
+ "1507": {
+  "title": "Diocletian Takes Power",
+  "fit": "fits",
+  "notes": "Fits. 'Son of a scribe' is one of two ancient reports; acceptable.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "a43810573889a986879370469afc6f8ba451094966fa674e97dd07e209632395",
+  "reviewed": "2026-11-30"
+ },
+ "1508": {
+  "title": "The Empire Splits in Two",
+  "fit": "fits",
+  "notes": "Fits. 'Two worlds within a century' fits the division of three hundred ninety five.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "1fabecd2e00b7fe19aa4f843b78c06f2198a07e98d706db3b9e62a932eebf1e8",
+  "reviewed": "2026-11-30"
+ },
+ "1509": {
+  "title": "Rule of Four",
+  "fit": "fits",
+  "notes": "Fits. The poem's verdict that it lasted as long as its inventor's rule is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "fa889fb4bb156b863ebaacf5c9769c750c5bb9209bc80a6825baf6982cb406a2",
+  "reviewed": "2026-11-30"
+ },
+ "1510": {
+  "title": "Britain Retaken",
+  "fit": "fits",
+  "notes": "Fits. 'Its own kingdom for a decade' matches about two hundred eighty six to two hundred ninety six; strictly it was a breakaway Roman regime rather than a kingdom.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "55222ec0e179fe6183189b150de8986dfa0bfb8c7e96be40332a74037e9eeb4a",
+  "reviewed": "2026-11-30"
+ },
+ "1511": {
+  "title": "Peace With Persia",
+  "fit": "fits",
+  "notes": "Fits. The poem's 'cost Rome some pride' is generous to Rome, which gained most; the line works as poetry since Rome had lost the first battle.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "bd41cacda5c57dbce5cb55f298ba1078aa21583855c56b1c009f8c21cb790e3c",
+  "reviewed": "2026-11-30"
+ },
+ "1512": {
+  "title": "The First Christian Nation",
+  "fit": "fits",
+  "notes": "Fits on the traditional date. The poem's 'twelve years before Milan' follows the traditional three hundred one; the scholarly alternative of about three hundred fourteen is given in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "055c79e6e14d5a4525de3056b7758e30ef29c74f114254734ffee523f9f4807a",
+  "reviewed": "2026-11-30"
+ },
+ "1513": {
+  "title": "The Price Edict",
+  "fit": "fits",
+  "notes": "Fits. The poem kept as written, since it has no repeated closing stanza and its claims match the sources, including the lion and the death penalty.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "1c5adc8aabe9bfcc37bf3dbc56fc386e782660ce848299d924c87d19f7801592",
+  "reviewed": "2026-11-30"
  }
 }
