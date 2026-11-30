@@ -73,7 +73,7 @@
    * so it keeps working with no server, no key and nobody tending it. (The old server gate is dormant in the ring-of-12-api repo.) ----- */
   async function inquire(q){
     var st=$("gate");st.textContent="Searching...";
-    if(!SEARCH){try{SEARCH=await jget("data/search.json");}catch(e){st.textContent="The poem search could not load just now, so nothing was searched. Please check your connection and try again. The full YAML is free to download below.";$("list").innerHTML="";$("count").textContent="Search did not run.";return null;}}
+    if(!SEARCH){try{var parts=await Promise.all([1,2,3,4,5,6].map(function(v){return jget("data/search-"+v+".json");}));SEARCH=[].concat.apply([],parts);if(SEARCH.length!==LIST.length){SEARCH=null;throw new Error("search index size");}}catch(e){st.textContent="The poem search could not load just now, so nothing was searched. Please check your connection and try again. The full YAML is free to download below.";$("list").innerHTML="";$("count").textContent="Search did not run.";return null;}}
     var terms=fold(q).split(/\s+/).filter(Boolean);
     var hits=[];for(var i=0;i<SEARCH.length;i++){var s=SEARCH[i],ok=true;for(var k=0;k<terms.length;k++){if(s.indexOf(terms[k])<0){ok=false;break;}}if(ok)hits.push(LIST[i]);}
     st.textContent="";
@@ -91,7 +91,7 @@
     $("sform").addEventListener("submit",async function(ev){
       ev.preventDefault();var q=$("fq").value.trim();if(!q)return;
       var b=$("sgo");b.disabled=true;var hits=await inquire(q);b.disabled=false;
-      if(hits){$("q").value="";$("vol").value="";$("era").value="";show(hits);$("count").textContent=hits.length+" poem"+(hits.length===1?"":"s")+" contain every word you typed.";window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});}
+      if(hits){$("q").value="";$("vol").value="";$("era").value="";show(hits);$("count").textContent=hits.length+(hits.length===1?" entry contains":" entries contain")+" every word you typed, in the poem or its description.";window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});}
     });
     var m=/^#(\d{4})$/.exec(location.hash);if(m)openPoem(m[1]);
   }
