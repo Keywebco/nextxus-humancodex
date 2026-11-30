@@ -1,8 +1,17 @@
 # Galactic Library (Living Library) thesis-depth pass: plan
 
-Roger, 2026-11-30: go through the entire library with a fine-tooth comb; descriptions deep
-enough to write a college thesis from; poems reinforce their time and its thinking;
-flag poems that do not fit their era rather than rewriting them.
+Roger's rules for this work (2026-11-30, Central time):
+- 9:03 AM: go through the entire library with a fine-tooth comb; descriptions deep enough to
+  write a college thesis from; poems reinforce their time and the thinking of that time.
+- 9:13 AM: "I want you to rewrite anything that could be improved upon. The original is
+  irrelevant... if the poems can be improved do it." This library is what the whole system
+  will use for research before it searches the web, so accuracy and depth come first.
+  Pre-approved; Roger flags anything off base afterwards. Poems may be rewritten in every
+  volume, including Volume 1. Each change is logged in `library/review/vol-N.json` with the
+  original poem's SHA-256; originals stay in `vol-N.yaml` and in git history. Nothing is deleted.
+- 9:14 AM: nothing merges to main or goes live until the whole job is complete and Roger
+  approves publication himself. Then the system re-checks what is live for anything missed.
+  All work stays on draft branches and is reviewed batch by batch as it is built.
 
 ## What exists (checked 2026-11-30)
 
@@ -23,8 +32,9 @@ flag poems that do not fit their era rather than rewriting them.
 3. `python3 library/pipeline/build_batch.py <batch> data/revised-N<suffix>.json`
    checks every section length, copies the original poem word for word and checks its
    SHA-256, merges the overlay, and writes the era-fit review to `library/review/vol-N.json`.
-4. Spot-check: open `index.html#NNNN` locally; one draft PR per batch round; Chief of Staff
-   reviews; merge goes live.
+4. Review each batch as built: build script checks, cross-check against QUALITY-TEMPLATE.md,
+   local headless Chrome render. Push to the draft branch. Never merge; publication waits for
+   Roger's approval of the finished work, then a live re-check.
 
 Overlay file names per volume (the reader looks them up in this order and stops at the
 first missing one, so never skip a name): `revised-N.json` (exists), then
@@ -42,10 +52,13 @@ first missing one, so never skip a name): `revised-N.json` (exists), then
   of the 4,300 entries show description first, a clear break, then the poem. Proposed: a
   showcase set at full depth first (finish Vol 2's first 200), then continue in order.
 
-## Open questions for Roger
+## Order of work
+Finish Vol 2 (first 200 by end of week as the showcase), then Vols 3 to 6, then redo Vol 1.
+Update PROGRESS.md after every batch so the next run can continue.
 
-1. Volume 1: its poems were rewritten in October. Keep those rewrites, or show the
-   originals? And should its 550 descriptions be redone to the new thesis depth (yes by
-   default under the new standard)?
-2. For Volumes 2 to 6: poems stay word for word (current default); misfits are only flagged.
+## Open questions for Roger (non-blocking)
+
+1. (Answered 9:13 AM: the original is irrelevant; Volume 1 gets redone to the new depth,
+   improving its October poems where possible.)
+2. (Answered 9:13 AM: improve poems freely.)
 3. Which entries matter most for the business this week, if any, so they go first.
