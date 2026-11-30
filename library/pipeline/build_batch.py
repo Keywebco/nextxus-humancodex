@@ -45,7 +45,7 @@ for n, w in batch["entries"].items():
     changed = bool(w.get("piece")) and w["piece"].strip() != poem.strip()
     if changed and not w.get("poem_change"): errs.append(f"{n}: poem rewritten but poem_change note missing")
     if w.get("piece") and len(w["piece"].split()) < 40: errs.append(f"{n}: rewritten poem looks too short")
-    keep = {k: v for k, v in review.get(n, {}).items() if k in ("yaml_pass", "overlay_fix")}  # earlier correction logs survive a rebuild
+    keep = {k: v for k, v in review.get(n, {}).items() if k in ("yaml_pass", "overlay_fix", "dating_pass")}  # earlier correction logs survive a rebuild
     review[n] = {**keep, "title": o["title"], "fit": w["fit"], "notes": w.get("notes", ""), "check": w.get("check", []),
                  "poem_rewritten": changed, "poem_change": w.get("poem_change", ""), "original_sha256": o["sha256"],
                  "reviewed": batch["revised"]}

@@ -32,12 +32,17 @@ Roger's rules for this work (2026-11-30, Central time):
 3. `python3 library/pipeline/build_batch.py <batch> data/revised-N<suffix>.json`
    checks every section length, copies the original poem word for word and checks its
    SHA-256, merges the overlay, and writes the era-fit review to `library/review/vol-N.json`.
+3a. Dating rule (Roger, 2026-11-30 12:49 PM CST): every entry whose date or timeline is
+   disputed says so plainly in `context` ("Dating: historians disagree ... the main views
+   are ..."), e.g. traditional biblical dates against archaeological dates. Checked at
+   review; see QUALITY-TEMPLATE.md. Volume 2 was given a pass for this on 2026-11-30 and
+   logged in `library/review/vol-2.json` (`dating_pass`).
 4. Review each batch as built: build script checks, cross-check against QUALITY-TEMPLATE.md,
    local headless Chrome render. Push to the draft branch. Never merge; publication waits for
    Roger's approval of the finished work, then a live re-check.
 
-Overlay file names per volume (the reader looks them up in this order and stops at the
-first missing one, so never skip a name): `revised-N.json` (exists), then
+Overlay file names per volume (the reader looks them up in this order; since 2026-11-30 it
+skips one missing letter and stops after two missing in a row, so never leave a gap of two): `revised-N.json` (exists), then
 `revised-Nb.json` to `revised-Nh.json`, then `revised-N-9.json` upward. Forty entries per file.
 
 ## Scale and honest timeline
