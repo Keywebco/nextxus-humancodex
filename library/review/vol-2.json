@@ -598,5 +598,205 @@
   "poem_change": "Added that Ahmes copied an older Twelfth Dynasty book, his own words about knowledge and dark secrets, and unit fractions; changed 'the first math book' to 'one of the oldest'.",
   "original_sha256": "4f1918ab1fed49cc39350d3559474b42eff56035b9350b5be67999895845aa36",
   "reviewed": "2026-11-30"
+ },
+ "0654": {
+  "title": "The Hittite Laws",
+  "fit": "minor",
+  "notes": "Poem quoted the plough-ox fine as fifteen oxen; the law itself says formerly fifteen, now ten. The 'formerly, now' reforms added. YAML date c. 1680 BCE is a little early for the first compilation.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the plough-ox fine to the law's 'formerly fifteen, now ten' and made the recorded reforms the heart of the poem.",
+  "original_sha256": "9ef44e384e56bc32db1dddd7cd8fe4a38564b5743f86c902b0419763d69798b4",
+  "reviewed": "2026-11-30"
+ },
+ "0655": {
+  "title": "Bull-Leaping at Knossos",
+  "fit": "fits",
+  "notes": "Fits its era and thinking. Poem kept; it already treats the act as sport and ritual. The famous fresco itself is later than the YAML date, noted in the description.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "767907966be75302fd30bc37fea52f2fa910b589925b5429b05dfcbd0fe0d139",
+  "reviewed": "2026-11-30"
+ },
+ "0656": {
+  "title": "The Venus Tablet",
+  "fit": "fits",
+  "notes": "Fits. Improved: named Ammisaduqa and Ishtar, noted that it survives in later Nineveh copies.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Named Ammisaduqa and Ishtar, added the paired omens and the later copying into the Nineveh library.",
+  "original_sha256": "9a5ce2470853a5052fedb2a4031280683440c381930868c493b34c583e22c3ee",
+  "reviewed": "2026-11-30"
+ },
+ "0657": {
+  "title": "The Hyksos Take Avaris",
+  "fit": "fits",
+  "notes": "Fits. Lightly improved with kings' names and the Theban response; 'seizure' softened to reflect gradual rise.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Named Khyan and Apepi, replaced 'seizure' with a gradual rise, added their patronage of Egyptian books (the Rhind papyrus was copied under Apepi).",
+  "original_sha256": "9a8933fa098cb0fa15d63125abca5d820a15857ca4aaf8ce2e2b993182dd0bb6",
+  "reviewed": "2026-11-30"
+ },
+ "0658": {
+  "title": "The Shaft Graves of Mycenae",
+  "fit": "fits",
+  "notes": "Fits. The YAML date c. 1660 BCE fits Grave Circle B's beginning. Poem kept; minor contrast Minoans and Mycenaeans is a fair interpretation.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "35b36d39a33d84de87749a3bdc34b9e0b8d41622d30be18d8ec420d628ea4b43",
+  "reviewed": "2026-11-30"
+ },
+ "0659": {
+  "title": "The Nebra Sky Disc",
+  "fit": "fits",
+  "notes": "Original poem had a confusing self-correction ('green with age even then? No —') and said the disc was not for prediction, while its solstice arcs suggest calendar use. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the confusing self-correction, added the solstice arcs and sun boat, and the Pleiades' farming role, replacing 'not to predict'.",
+  "original_sha256": "d1f7976111b8d8ee95b8ba5bec143f6ec8a3eb9f9ee59fb2f3cdc01d968eecd5",
+  "reviewed": "2026-11-30"
+ },
+ "0660": {
+  "title": "Kerma at Its Height",
+  "fit": "fits",
+  "notes": "Fits. Improved with the royal mounds' sacrifices and the Hyksos-Kush letter.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the royal mound burials with cattle and attendants, Kerma's taking of the Egyptian forts, and the Hyksos letter proposing an alliance.",
+  "original_sha256": "9712456badcdab5fea50541427fc1e556c88d8a87e55ab8552653e336159c8c2",
+  "reviewed": "2026-11-30"
+ },
+ "0661": {
+  "title": "The Kassites Appear",
+  "fit": "minor",
+  "notes": "Poem said they reached the throne 'within a lifetime, not by conquest'; it took over a century and followed the Hittite sack of Babylon, and the exact takeover is unclear. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected 'within a lifetime, not by conquest' to about a century and a half, culminating after the Hittite sack of Babylon; added their four centuries of rule.",
+  "original_sha256": "d30dd791792a78e646f22f120fbeded9bbbc219e021825c05a38bdf2ddfdfd80",
+  "reviewed": "2026-11-30"
+ },
+ "0662": {
+  "title": "The Flotilla Fresco",
+  "fit": "minor",
+  "notes": "Poem called it 'the Minoan navy'; Akrotiri was a Cycladic town under strong Minoan influence. Also it said 'not a war fleet', but warriors appear on another wall. Adjusted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Minoan navy' to the fleet of Thera, acknowledged the warrior and shipwreck scenes, and added the eruption that preserved the fresco.",
+  "original_sha256": "15aa77081bbd90474fb60f680703dd456ef23eb588b848f79436caf8dc088809",
+  "reviewed": "2026-11-30"
+ },
+ "0663": {
+  "title": "Aleppo Falls",
+  "fit": "misfit",
+  "notes": "Poem credits Hattusili I and the YAML date is c. 1630 BCE; Aleppo fell to his successor Mursili I around 1595 BCE (middle chronology), so the entry is placed about thirty-five years too early. Poem rewritten to name Mursili; the entry's date and position should be reviewed in the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Credited the fall of Aleppo to Mursili I instead of Hattusili I, added the sack of Babylon and Mursili's murder; softened 'three continents'.",
+  "original_sha256": "934eb29d240590f9d21bd32edf205e75448331daeae57f22f3da169e11005715",
+  "reviewed": "2026-11-30"
+ },
+ "0664": {
+  "title": "The Mask of Agamemnon",
+  "fit": "minor",
+  "notes": "Poem said 'five hundred years too early' and 'three thousand years in the dark'; about three hundred years or more before a Trojan War, and some 3,400 years buried. YAML date c. 1625 BCE is early for Shaft Grave V (about 1550 to 1500 BCE). Numbers corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the time spans (centuries before Troy, about 3,400 years buried, about 3,500 years later).",
+  "original_sha256": "33f573b607125ea11af30f76b70839fb85e913075de3331855cb955e65a03139",
+  "reviewed": "2026-11-30"
+ },
+ "0665": {
+  "title": "The Copper Island",
+  "fit": "minor",
+  "notes": "Poem said 'everyone else had tin and needed copper'; tin was the rarer metal. Oxhide ingots spread mostly after this date. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the tin and copper claim, added the Ingot God of Enkomi, the bronze recipe, and Alashiya's letters to the pharaoh.",
+  "original_sha256": "a4984c4c945d6ef8349af6b2e18b6e41cb2e0a7750801ef42cf330637562d1d7",
+  "reviewed": "2026-11-30"
+ },
+ "0666": {
+  "title": "The Purple Makers",
+  "fit": "minor",
+  "notes": "Poem's 'holy of holies' and 'weight in silver' are later, Israelite and Roman, associations; softened. Added that Crete also made purple early.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Softened the later 'holy of holies' and 'weight in silver' associations, added Crete's early purple and the link to the name Phoenicia.",
+  "original_sha256": "b7c65aca8ec1a542ddbe1fad3dd5a6580e1a432e8cc73481e969867ffabd3f1d",
+  "reviewed": "2026-11-30"
+ },
+ "0667": {
+  "title": "The Day Thera Blew",
+  "fit": "minor",
+  "notes": "Poem called Akrotiri a Minoan town (it was Cycladic with Minoan ties), was 'certain' about Atlantis (speculative), and said the Minoan world never recovered (it lasted another century or more). Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made Akrotiri an island town whose people had fled, hedged the Atlantis link, and corrected 'never recovered' to Crete continuing for another century or more.",
+  "original_sha256": "c08a536fc52527c147053da2ae757591f32e26c4b08518d9e3ddd290e1452580",
+  "reviewed": "2026-11-30"
+ },
+ "0668": {
+  "title": "The Sealand Kings",
+  "fit": "minor",
+  "notes": "Poem invented specific details (houses on stilts, gardens on rafts, taxes in dried fish); replaced with attested features (reed beds, revived Sumerian traditions). Capital location is uncertain.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced invented specifics (stilts, raft gardens, fish taxes) with attested marsh features and the Sealand kings' revival of Sumerian names and learning; noted their two-century independence.",
+  "original_sha256": "941b2ee35e414f0a2ae4a7b4a733171384633c5e7491928316758c089b421fc0",
+  "reviewed": "2026-11-30"
+ },
+ "0669": {
+  "title": "Mursili Sacks Babylon",
+  "fit": "fits",
+  "notes": "Fits. Poem's 'longest raid in history' softened, 'never lifted a spear' hedged, Marduk statue added.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed 'longest raid in history', added the taking of Marduk's statue and Mursili's assassination, hedged the Kassites' role.",
+  "original_sha256": "66cbfce90bd91b2e6671e411675539f333d3faf1368dce2a0644f614417294b8",
+  "reviewed": "2026-11-30"
+ },
+ "0670": {
+  "title": "The Kassites Take Babylon",
+  "fit": "fits",
+  "notes": "Poem stated 'No battle. No siege.' as fact; the takeover is poorly documented. Hedged and improved with Agum and Marduk's return.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Hedged 'No battle. No siege.', changed 'a generation' to generations, added Agum's return of Marduk's statue and the copying of classic texts.",
+  "original_sha256": "04720267492f7dd364dea6a40399f595e67f8e9a14395f377d013870804e8ebe",
+  "reviewed": "2026-11-30"
+ },
+ "0671": {
+  "title": "The Rise of Mitanni",
+  "fit": "minor",
+  "notes": "YAML date c. 1590 BCE is early (Mitanni emerges about 1550 to 1500 BCE). Poem said nobles were buried with their teams (no evidence) and that Mitanni kings wrote horse treatises (the Kikkuli text is Hittite, by a trainer from Mitanni). Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed unattested chariot-team burials, corrected the horse treatise to the Hittite Kikkuli text by a Mitannian trainer, added the maryannu and the Indo-Aryan training words.",
+  "original_sha256": "bfcf90f07dce7b3fa0ce85cfa8bacc726a414aaefb1ba216d8e6686b134048e3",
+  "reviewed": "2026-11-30"
+ },
+ "0672": {
+  "title": "Telepinu's Edict",
+  "fit": "minor",
+  "notes": "Fits its thinking. YAML date c. 1585 BCE is early (about 1525 to 1500 BCE). 'The first succession law in history' hedged to 'one of the first'. Poem improved with the history lesson and the assembly.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the edict's historical argument, the actual order of succession, the assembly's judgement and the rule against punishing the whole family; 'first in history' hedged.",
+  "original_sha256": "842efe363557a2f491d2bc25c8d44870016cbf062a323936aa70aeb30365abee",
+  "reviewed": "2026-11-30"
+ },
+ "0673": {
+  "title": "Seqenenre's Last Battle",
+  "fit": "minor",
+  "notes": "Poem set his death 'on some Delta battlefield' and called Kamose his son; the place is unknown, Kamose may be son or brother, and a 2021 CT study suggests execution after capture. Rewritten to reflect the evidence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the 2021 CT finding of possible execution with bound hands and the hasty embalming; removed the specific Delta battlefield and the claim that Kamose was his son.",
+  "original_sha256": "d459a677eb296fe35489928c64d44de5fa73448958e7fab73130b0fa3dc47908",
+  "reviewed": "2026-11-30"
  }
 }

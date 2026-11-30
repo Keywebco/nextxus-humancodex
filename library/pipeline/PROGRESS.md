@@ -11,8 +11,12 @@ Next run: read PLAN.md, then continue from the "Next start" line below.
 
 | 2026-11-30 | batches/vol2-0634-0653.json | 0634-0653 (20) | revised-2c.json | 17 | 0 | fixed: Anitta clay copies and century gap; Mari archive preserved by burial not baking; Hyksos horses later; Rhind copy date; Linear A at Hagia Triada; YAML dates noted for 0636, 0637, 0643, 0645, 0649, 0652, 0653 |
 
-Totals: 60 of 4,300 done. Vol 2: 60 of 800. revised-2b.json full (0594-0633); revised-2c.json holds 0634-0653.
+| 2026-11-30 | batches/vol2-0654-0673.json | 0654-0673 (20) | revised-2c.json | 17 | 1 misfit (0663) | 0663 Aleppo Falls: YAML date c. 1630 BCE and credit to Hattusili I; Aleppo fell to Mursili I about 1595 BCE, poem rewritten, entry date and position need the YAML pass. Other fixes: Mitanni (no team burials; Kikkuli is Hittite), Thera (Akrotiri Cycladic; Crete lasted another century), Seqenenre (2021 CT study), Sealand (removed invented details) |
 
-Next start: Vol 2 entry 0654 into revised-2c.json (to 0673), then revised-2d.json from 0674.
+Totals: 80 of 4,300 done. Vol 2: 80 of 800. revised-2b.json full (0594-0633); revised-2c.json full (0634-0673).
+
+Next start: Vol 2 entry 0674 into revised-2d.json (0674-0713), then revised-2e.json from 0714.
+
+Quality note for the next run: batch 0654-0673 averaged 275 description words (min 252), a little under the template's 280 target; aim for 280 or more per entry.
 
 Known follow-up: a YAML metadata pass to correct dates flagged in review/vol-2.json (the YAML itself has not been edited).
