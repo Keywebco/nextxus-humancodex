@@ -38,14 +38,16 @@
     var box=$("poem");box.hidden=false;box.innerHTML='<p class="note">Opening '+esc(n)+'...</p>';
     try{
       var REV=null;try{var rr=await fetch("data/revised-"+e.v+".json");if(rr.ok)REV=await rr.json();}catch(x){REV=null;}
-      if(!(REV&&REV[n])){var sfx=["b","c","d","e","f","g","h"];for(var si=0;si<sfx.length&&!(REV&&REV[n]);si++){try{var r2=await fetch("data/revised-"+e.v+sfx[si]+".json");if(!r2.ok)break;var B=await r2.json();if(B[n]){REV=REV||{};REV[n]=B[n];}}catch(x){break;}}
+      if(!(REV&&REV[n])){var sfx="bcdefghijklmnopqrstuvwxyz".split("");var miss=0;for(var si=0;si<sfx.length&&!(REV&&REV[n]);si++){try{var r2=await fetch("data/revised-"+e.v+sfx[si]+".json");if(!r2.ok){if(++miss>=2)break;continue;}miss=0;var B=await r2.json();if(B[n]){REV=REV||{};REV[n]=B[n];}}catch(x){if(++miss>=2)break;}}
       if(!(REV&&REV[n])){for(var sj=9;sj<=80&&!(REV&&REV[n]);sj++){try{var r3=await fetch("data/revised-"+e.v+"-"+sj+".json");if(!r3.ok)break;var C=await r3.json();if(C[n]){REV=REV||{};REV[n]=C[n];}}catch(x){break;}}}}
       var rv=REV&&REV[n];var head='<h2 style="margin-top:0">'+esc(e.n)+' | '+esc(e.t)+'</h2><p class="pm">'+esc(e.d)+' | '+esc(e.r)+' | '+esc(ERA[e.e]||"")+' | Volume '+e.v+': '+esc(VOL[e.v])+'</p>';
       var foot='<p class="note">Entry '+esc(e.n)+' keeps this number and this place. The text may be improved over time. Keep a copy of the version you first read.</p><p><button class="btn alt" id="close" type="button">Close</button></p>';
       if(rv){
         var kd=String(rv.kind||"poem").replace(/[^A-Za-z \-]/g,"").toUpperCase();
-        var sp=String(rv.event).trim()+" ... ... "+String(rv.announce).trim()+" ... ... "+String(rv.piece).replace(/\s*\n\s*/g,", ").replace(/,\s*,/g,",").replace(/([.!?:]),\s*/g,"$1 ").trim();
-        box.innerHTML=head+'<div data-readable data-speech="'+esc(sp).replace(/"/g,"&quot;")+'"><p class="evdesc" style="margin-bottom:0">'+esc(rv.event)+'</p>'
+        var SECT=[["context","The world around it"],["worldview","How people thought"],["figures","Key people, places and sources"],["significance","Why it matters"],["study","For further study"]];
+        var more="",spm="";SECT.forEach(function(s){if(rv[s[0]]){more+='<h3 class="evsec" style="margin:18px 0 4px;font-size:1rem;color:#d4af37">'+esc(s[1])+'</h3><p class="evdesc" style="margin:0">'+esc(rv[s[0]])+'</p>';spm+=" ... "+s[1]+". "+String(rv[s[0]]).trim();}});
+        var sp=String(rv.event).trim()+spm+" ... ... "+String(rv.announce).trim()+" ... ... "+String(rv.piece).replace(/\s*\n\s*/g,", ").replace(/,\s*,/g,",").replace(/([.!?:]),\s*/g,"$1 ").trim();
+        box.innerHTML=head+'<div data-readable data-speech="'+esc(sp).replace(/"/g,"&quot;")+'"><p class="evdesc" style="margin-bottom:0">'+esc(rv.event)+'</p>'+more
           +'<hr style="margin:30px 0 18px;border:0;border-top:2px solid #d4af37;opacity:.65">'
           +'<p aria-hidden="true" style="margin:0 0 4px;font-size:.95rem;font-weight:700;letter-spacing:.14em;color:#d4af37">'+esc(kd)+'</p>'
           +'<p class="evann" style="margin:0 0 22px;font-style:italic">'+esc(rv.announce)+'</p>'
@@ -56,7 +58,11 @@
         var blk=txt.slice(i,j);
         var p=blk.indexOf("poem: |\n");var d=blk.indexOf("\n    description:");
         var poem=blk.slice(p+8,d).split("\n").map(function(l){return l.replace(/^      /,"");}).join("\n").trim();
-        box.innerHTML=head+'<pre class="poemtext" data-readable>'+esc(poem)+'</pre><p><b>About this poem.</b> '+esc(e.x)+'</p>'+foot;
+        /* Same order as revised entries: description first, a clear break, then the poem. The poem text is unchanged. */
+        box.innerHTML=head+'<div data-readable data-speech="'+esc(String(e.x).trim()+" ... ... Poem: "+e.t+". ... "+poem.replace(/\s*\n\s*/g,", ")).replace(/"/g,"&quot;")+'"><p class="evdesc" style="margin-bottom:0"><b>About this poem.</b> '+esc(e.x)+'</p>'
+          +'<hr style="margin:30px 0 18px;border:0;border-top:2px solid #d4af37;opacity:.65">'
+          +'<p aria-hidden="true" style="margin:0 0 4px;font-size:.95rem;font-weight:700;letter-spacing:.14em;color:#d4af37">POEM</p>'
+          +'<pre class="poemtext" style="margin-top:0;white-space:pre-wrap;overflow-wrap:anywhere;font-family:Georgia,\'Times New Roman\',serif;font-size:1.12em;line-height:1.55">'+esc(poem)+'</pre></div>'+foot;
       }
       $("close").addEventListener("click",function(){box.hidden=true;history.replaceState(null,"","#");});
       box.scrollIntoView({behavior:"smooth",block:"start"});
@@ -67,7 +73,7 @@
    * so it keeps working with no server, no key and nobody tending it. (The old server gate is dormant in the ring-of-12-api repo.) ----- */
   async function inquire(q){
     var st=$("gate");st.textContent="Searching...";
-    if(!SEARCH){try{SEARCH=await jget("data/search.json");}catch(e){st.textContent="The poem search could not load just now, so nothing was searched. Please check your connection and try again. The full YAML is free to download below.";$("list").innerHTML="";$("count").textContent="Search did not run.";return null;}}
+    if(!SEARCH){try{var parts=await Promise.all([1,2,3,4,5,6].map(function(v){return jget("data/search-"+v+".json");}));SEARCH=[].concat.apply([],parts);if(SEARCH.length!==LIST.length){SEARCH=null;throw new Error("search index size");}}catch(e){st.textContent="The poem search could not load just now, so nothing was searched. Please check your connection and try again. The full YAML is free to download below.";$("list").innerHTML="";$("count").textContent="Search did not run.";return null;}}
     var terms=fold(q).split(/\s+/).filter(Boolean);
     var hits=[];for(var i=0;i<SEARCH.length;i++){var s=SEARCH[i],ok=true;for(var k=0;k<terms.length;k++){if(s.indexOf(terms[k])<0){ok=false;break;}}if(ok)hits.push(LIST[i]);}
     st.textContent="";
@@ -85,7 +91,7 @@
     $("sform").addEventListener("submit",async function(ev){
       ev.preventDefault();var q=$("fq").value.trim();if(!q)return;
       var b=$("sgo");b.disabled=true;var hits=await inquire(q);b.disabled=false;
-      if(hits){$("q").value="";$("vol").value="";$("era").value="";show(hits);$("count").textContent=hits.length+" poem"+(hits.length===1?"":"s")+" contain every word you typed.";window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});}
+      if(hits){$("q").value="";$("vol").value="";$("era").value="";show(hits);$("count").textContent=hits.length+(hits.length===1?" entry contains":" entries contain")+" every word you typed, in the poem or its description.";window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});}
     });
     var m=/^#(\d{4})$/.exec(location.hash);if(m)openPoem(m[1]);
   }

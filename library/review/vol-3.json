@@ -1,0 +1,2129 @@
+{
+ "1394": {
+  "title": "Counting Every Soul",
+  "fit": "fits",
+  "notes": "Fits; about 57.7 million people in about 12.2 million households is what the Hanshu records. Poem lightly fixed: the count was compiled from yearly local registers, not one door-to-door tour, so one line now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Every farmhouse knocked, every name set down.' to 'Every county register read, every name set down.'",
+  "original_sha256": "138323a4f59193a2e61f0e8927778a5cca7472415bad74d07ffb84196070a71d",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the census is dated to the second year of the Yuanshi era, two CE, by the Book of Han; the date is firm, though historians debate how complete and accurate the count was.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1395": {
+  "title": "The Heir Who Wasn't",
+  "fit": "fits",
+  "notes": "Fits. Light fixes: by 4 CE Tiberius had already returned from Rhodes, so the island line is put in the past; Roman emperors wore no crown, so crown becomes throne or weight.",
+  "check": [
+   "Exact location of the adoption ceremony is not given here; the poem no longer places it in the palace."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Replaced 'in the palace' with 'in Rome'; 'wanted no crown' with 'wanted no throne'; island line now says he had once fled to Rhodes; final line now 'a prisoner wearing the world's heaviest weight'.",
+  "original_sha256": "6d90a7b86f2b673ba4ab74ea12dfa47ee27a38114135c57c821c35cc2ee3cc2f",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the adoption of Tiberius on twenty six June four CE is firmly dated; historians disagree on whether Augustus saw him as a true successor or as a guardian for the young Germanicus.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1396": {
+  "title": "A Census and a Revolt",
+  "fit": "fits",
+  "notes": "Fits its date, place and the religious objection Josephus records. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "b58acb98b2673305c20a0112f9cc5f71c13ab8ab8bf539758afb467b39fe749f",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Josephus dates the census of Quirinius and the revolt of Judas of Galilee to six CE, after Archelaus was removed; the Gospel of Luke links a census to the birth of Jesus under Herod, who died about four BCE, and scholars still disagree on how, or whether, the two can be reconciled.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1397": {
+  "title": "Wang Mang Takes the Throne",
+  "fit": "minor",
+  "notes": "Fits in spirit. Detail fixed: Wang Mang banned the sale of slaves; he did not free them. The poem now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'give the land back, free the slaves, price everything fair.' to 'give the land back, end the sale of slaves, price everything fair.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('The old texts were wise about the past. / They knew nothing about the harvest failing now.').",
+  "original_sha256": "4cb6f4abc48d7a0b012ef243cd71b8f9cb580359555c42188e33bca990893cf1",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "The old texts were wise about the past.\nThey knew nothing about the harvest failing now.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Wang Mang's proclamation of the Xin dynasty is firmly dated to the start of nine CE; his land, slave and currency reforms followed over the next several years, and historians disagree on how far they were carried out.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1398": {
+  "title": "Three Legions Lost in the Forest",
+  "fit": "minor",
+  "notes": "Fits its moment. Fixed: Rome did cross the Rhine again, under Germanicus from 14 to 16 CE and later; it never again held the land beyond. Twenty thousand is at the upper end of modern estimates.",
+  "check": [
+   "Kalkriese as the battle site is widely but not universally accepted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Rome never crossed the Rhine again.' to 'Rome came back for vengeance, but never held the land again.'; 'Twenty thousand men' to 'Fifteen, twenty thousand men'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I still hear those horns when the wind moves through oaks. / Some borders are drawn on maps; this one was drawn in blood.').",
+  "original_sha256": "f1f4c3cd793d8cb64fc958e7288b9c7b532bcdfc18101de21b2adbdf8be1822d",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I still hear those horns when the wind moves through oaks.\nSome borders are drawn on maps; this one was drawn in blood.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the battle is firmly dated to September nine CE; its exact place is debated, though finds at Kalkriese near Osnabrück are widely accepted as belonging to it.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1399": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The geographer Strabo completes his tour of the inhabited earth — seventeen books that father every map after.",
+     "corrected": "The geographer Strabo sets down his Geography — seventeen books on the inhabited earth, the fullest survey of the known world to survive from antiquity."
+    }
+   },
+   "reason": "Strabo's Geography had no maps and was little used before Byzantine times, so 'father every map after' overstated it (poem already corrected).",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Strabo Maps the Known World",
+  "fit": "minor",
+  "notes": "Fits the era. Fixed in the poem: Strabo did not travel from the Pillars of Hercules to the Indus; his own travels ran from Armenia to Tuscany and the Black Sea to Upper Egypt. His work had no maps and was little used before Byzantine times, so 'every map since is a child of his ink' is softened. YAML short description ('father every map after') needs the same correction in a metadata pass. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote lines 2-3 and 5-8: Strabo walked from Armenia to the Tuscan coast and up the Nile, read the rest; replaced 'Every map since is a child of his ink' with a line about every geographer since reading his scrolls.",
+  "original_sha256": "c609dd725f88a48d8c2467bc381ab82cba9b5b00d95bafaedfb9d6752e1d0ee1",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree on when Strabo wrote. Many date the Geography to the years after about seven BCE, with revisions until about eighteen to twenty three CE, while others argue it was largely composed earlier; the year ten CE is an approximate marker.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1400": {
+  "title": "The First Emperor Dies",
+  "fit": "fits",
+  "notes": "Fits. Light fix: Augustus held sole power from 31 BCE, about forty four years, so 'forty-five years' becomes 'more than forty years'; the body was carried by night.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed both 'Forty-five years' lines to 'More than forty years'; 'as the body came home in the summer dust' to 'as the body came home by night through the summer dust'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('More than forty years of holding the world together by will.').",
+  "original_sha256": "26251d9b6f50921adb971602d31e7f1222c1bcc8be37fd4d1230afee828fdf0c",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "More than forty years of holding the world together by will.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Augustus's death at Nola on nineteen August fourteen CE is firmly dated; the rumour that Livia poisoned him, reported by Tacitus and Cassius Dio, is doubted by most modern historians.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1401": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Ovid dies on the Black Sea shore, still writing love poems — Rome banished the man but never the song.",
+     "corrected": "Ovid dies on the Black Sea shore, still writing laments for Rome — Rome banished the man but never the song."
+    }
+   },
+   "reason": "Ovid's exile poems (Tristia, Epistulae ex Ponto) are laments, not love poems (poem already corrected).",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Poet Dies in Exile",
+  "fit": "minor",
+  "notes": "Fits. Fixed in the poem: Ovid says he did learn the Getic and Sarmatian languages, and the exile poems are laments, not love poems, so those lines are corrected. YAML short description ('still writing love poems') needs a metadata fix. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'among people whose language he never learned.' to 'among people whose language he learned too late to love.'; 'He had sung love too well, too wildly,' to 'A poem and a mistake, he said, had done it,'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Exile couldn't silence him. Nothing can silence the true ones. / The Black Sea took his body. The poems belong to everyone. / His Tristia still teach exiles how to endure — / write through the cold, and let the poems keep you warm.').",
+  "original_sha256": "5e2268fc097650a42939bf714ab29b85e95dae5edee711eacb485ec8b1b44d20",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Exile couldn't silence him. Nothing can silence the true ones.\nThe Black Sea took his body. The poems belong to everyone.\nHis Tristia still teach exiles how to endure —\nwrite through the cold, and let the poems keep you warm.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Ovid's death is placed in seventeen CE by Jerome's chronicle, but some scholars prefer seventeen or eighteen, since the exile poems run only to about sixteen and the date rests on that late source.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1402": {
+  "title": "Germanicus, the People's Prince",
+  "fit": "minor",
+  "notes": "Fits. Fixed: the Senate did vote him arches and many honours (Tabula Siarensis), so the line 'They named nothing for him' is corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'They named arches for lesser men. They named nothing for him' / 'except the grief, which needed no monument.' to 'The Senate voted him arches on the Rhine and in Syria,' / 'but the grief was the monument that mattered.'",
+  "original_sha256": "d46fa63e770ca099d127d8b21ec68b732955a241e5cf812ee0b219174a26a86f",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Germanicus died at Antioch on ten October nineteen CE; the date is firm, but whether he was poisoned, as he believed, is disputed, and Tacitus himself leaves it open.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1403": {
+  "title": "The Red Eyebrows Rise",
+  "fit": "minor",
+  "notes": "Fits its world. Fixed: the Red Eyebrows did not take Wang Mang's capital; other rebels (the Lulin) took Chang'an in 23 CE and the Red Eyebrows sacked it in 25. Poem changed to march toward the capital and to note Wang Mang fell to hunger and many armies. The rising began about 18 CE.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'and marched on Wang Mang's capital with hoes and hunger.' to 'and marched against Wang Mang's armies with hoes and hunger.'; 'This one fell to hunger with painted faces.' to 'This one fell to hunger, and hunger wore painted faces.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I have seen revolutions begin with speeches and with bread. / The bread ones are the ones that win. / Hunger is the oldest argument, and it never loses.').",
+  "original_sha256": "098506af97c2f191184377b53a537303a1ae4d9d42b0cd898ea482b739c9d432",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I have seen revolutions begin with speeches and with bread.\nThe bread ones are the ones that win.\nHunger is the oldest argument, and it never loses.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the Red Eyebrows rose about eighteen CE in Shandong; the year twenty three, when Wang Mang was killed at Chang'an by other rebels, marks the climax of the risings, and the Red Eyebrows sacked Chang'an in twenty five, so the single year given is a marker.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1404": {
+  "title": "The Han Restored",
+  "fit": "minor",
+  "notes": "Fits. Fixed: Liu Xiu was a minor Han kinsman who farmed in his youth, not simply a farmer's son, and Luoyang was built mostly of rammed earth and timber, so 'stone by stone' becomes 'wall by wall'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Out of the ashes came Liu Xiu — a farmer's son' to 'Out of the ashes came Liu Xiu — a Han kinsman who had worked his own fields,'; 'and rebuilt the Han at Luoyang, stone by stone.' to 'and rebuilt the Han at Luoyang, wall by wall.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Restoration is harder than conquest — anyone can break a thing. / Liu Xiu rebuilt it piece by piece, patient as a farmer. / China breathed again, and the fields came back to life.').",
+  "original_sha256": "6df27c802c14095c4b45a9ce00bd4af82c3d77977685d6d63a1a437f3f91c11e",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Restoration is harder than conquest — anyone can break a thing.\nLiu Xiu rebuilt it piece by piece, patient as a farmer.\nChina breathed again, and the fields came back to life.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Liu Xiu proclaimed himself emperor in the summer of twenty five CE and made Luoyang his capital late that year; the date is firm, though full reunification took until about thirty six.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1405": {
+  "title": "Pontius Pilate Arrives",
+  "fit": "minor",
+  "notes": "Fits. Fixed: the 'ten hard years' were ahead of him, not behind him, and he governed from Caesarea, visiting Jerusalem at festivals. Philo's harsh portrait is one side; the poem's view is now hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'and ten hard years behind it. Pontius Pilate.' to 'and ten hard years ahead of it. Pontius Pilate.'; 'I watched him walk the streets of Jerusalem' to 'I watched him ride up to Jerusalem at the feasts'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Ten years of iron, and history remembers a single morning. / That is how it goes: a decade of grinding, one day of fire.').",
+  "original_sha256": "281953c5b0ec09680e569e0387e0aa604b14f7766039655879210cb21b0db30b",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Ten years of iron, and history remembers a single morning.\nThat is how it goes: a decade of grinding, one day of fire.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Pilate's governorship is usually dated twenty six to thirty six or thirty seven CE from Josephus; a minority of scholars, following Daniel Schwartz, argue that he arrived as early as nineteen CE.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1406": {
+  "title": "Sejanus Falls",
+  "fit": "minor",
+  "notes": "Fits. Fixed: his body was thrown down the Gemonian Stairs, not palace stairs.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'his body thrown down the palace stairs.' to 'his body thrown down the Gemonian Stairs.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('By nightfall the statues were coming down. / Rome forgets fast when fear changes its address. / I watched them cheer his fall who had cheered his rise — / same crowd, same throats, different day.').",
+  "original_sha256": "a193d3734f4e2eac0ca0d908c624dd8f78a1f055315db3bcdf826c279a825a89",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "By nightfall the statues were coming down.\nRome forgets fast when fear changes its address.\nI watched them cheer his fall who had cheered his rise —\nsame crowd, same throats, different day.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Sejanus's fall on eighteen October thirty one CE is firmly dated; historians disagree on whether he was truly plotting against Tiberius or simply grew too powerful.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1407": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "A credit crash shakes Rome and Tiberius bails out the bankers with imperial gold — the first bailout in history.",
+     "corrected": "A credit crash shakes Rome and Tiberius lends a hundred million sesterces through the banks, interest-free for three years, so debtors can keep their land."
+    }
+   },
+   "reason": "Tacitus says the money went as interest-free loans to debtors, not to rescue bankers, and it was not the first debt relief in history (poem already rewritten).",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Money Panic",
+  "fit": "minor",
+  "notes": "Fits the event, but the poem had it backwards: Tiberius's money went as interest-free loans to debtors through the banks, not to save bankers at debtors' cost, and it was not history's first debt relief. Poem rewritten around the sources. YAML short description ('bails out the bankers', 'first bailout in history') needs a metadata fix. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote the poem around the sources: lenders call in loans and debtors sell land cheap; Tiberius lends one hundred million sesterces through the banks, interest free for three years, to debtors; removed 'poured gold', 'first bailout' and 'The bankers were saved. The debtors were not.'; new close on trust, fear and a steady hand.",
+  "original_sha256": "2651e9bd4b1658537dbbc20eda8d1830ba845c6fa449a5bb0b917959bbad7f1b",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Tacitus places the credit crisis in thirty three CE, and the date is accepted; historians disagree on its causes, from the sudden enforcement of old lending laws to a shortage of coin.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1408": {
+  "title": "Caligula Takes the Crown",
+  "fit": "fits",
+  "notes": "Fits the ancient accounts. The 'sickness made a monster' story comes from Philo and Suetonius and is debated by modern historians; the description hedges it. Poem lightly fixed to say 'they said'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'something else had risen with him.' to 'something else, they said, had risen with him.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I was there for the cheering. I wish I hadn't been. / Hope is a terrible thing to waste on the wrong man. / Rome would pay for that hope in blood, year after year.').",
+  "original_sha256": "aabb947d6361b921651f8d63045e015ec8d4c798dfb1ad7f7f3f6a74a3818a86",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I was there for the cheering. I wish I hadn't been.\nHope is a terrible thing to waste on the wrong man.\nRome would pay for that hope in blood, year after year.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Caligula's accession in March thirty seven CE is firm, and his illness came that autumn; historians disagree on whether the illness changed him or whether hostile sources exaggerated his madness.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1409": {
+  "title": "The Emperor Who Would Be God",
+  "fit": "minor",
+  "notes": "Fits. Fixed: it was crowds of Jewish people, not only priests, who told Petronius they would die first; the statue is not reliably described as gold; Agrippa and Petronius had already delayed it before the murder ended the threat.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'would plant his golden face' to 'would plant his own face'; both 'The priests said/had said: kill us first' lines to 'The people said'; 'Only his murder stopped it' to 'In the end his murder stopped it'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('The people had said: kill us first. They meant it. / Faith like that doesn't bend for emperors. / A knife in a corridor saved a temple — / history's smallest hinge, swinging the biggest door.').",
+  "original_sha256": "bdd8fe3de55c867c938ff7cbf8f6a60ce104cc9a115981b07e6505bf354ed8cf",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "The people had said: kill us first. They meant it.\nFaith like that doesn't bend for emperors.\nA knife in a corridor saved a temple —\nhistory's smallest hinge, swinging the biggest door.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "announce",
+    "original": "Here is a poem about a temple saved by a hinge of history, The Emperor Who Would Be God.",
+    "corrected": "Here is a poem about a temple saved by a single blade in the dark, The Emperor Who Would Be God.",
+    "reason": "Stale after the metadata fix or the trimmed poem."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Philo and Josephus tell the statue crisis differently, and historians place Caligula's order in thirty nine or forty CE, with the threat ending at his murder in January forty one.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1410": {
+  "title": "Claudius, Found Behind a Curtain",
+  "fit": "fits",
+  "notes": "Fits the ancient account. 'A good one' is the modern majority view; the description hedges it. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('He stammered. He limped. He read old histories for fun. / And he ruled better than the shining ones. / The palace wanted a puppet and found a statesman — / Rome's luckiest accident.').",
+  "original_sha256": "205d2b92872e0ef624d1b8af5ac72a4003fe42dbabed14a2a93601ea60137fff",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "He stammered. He limped. He read old histories for fun.\nAnd he ruled better than the shining ones.\nThe palace wanted a puppet and found a statesman —\nRome's luckiest accident.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Claudius was proclaimed emperor on twenty four or twenty five January forty one CE, at the time of Caligula's murder; the date is firm.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1411": {
+  "title": "Rome Invades Britain",
+  "fit": "fits",
+  "notes": "Fits. Dio says the landing was unopposed; the poem's fighting at the treeline belongs to the later march inland, which suits its order. Landing site debated. Poem kept as written.",
+  "check": [
+   "Landing at Richborough is the majority view; Chichester area also argued."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Four hundred years of Latin in the rain. / Roads that outlasted the legions that built them. / I marched those roads. They are still there, under the grass.').",
+  "original_sha256": "d7bca3d6b6a9ac89570739f1e827e0add716f0cb99c04faa10af39e957b458a5",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Four hundred years of Latin in the rain.\nRoads that outlasted the legions that built them.\nI marched those roads. They are still there, under the grass.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the invasion is firmly dated to forty three CE; its landing place is debated, with Richborough in Kent the traditional view and the Solent area near Chichester an alternative.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1412": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Herod Agrippa executes the apostle James — the first martyr's blood waters a church that learns what it will cost.",
+     "corrected": "Herod Agrippa executes the apostle James, the first of the Twelve to die for the faith — a church learning what it will cost."
+    }
+   },
+   "reason": "Stephen is traditionally the first Christian martyr; James is the first apostle killed (poem already corrected).",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Apostle James Dies",
+  "fit": "minor",
+  "notes": "Fixed: Stephen is traditionally the first Christian martyr, so 'first martyr' lines now say first apostle; Acts says the killing pleased some, not that it was done before a crowd. YAML short description ('first martyr') needs a metadata fix. Date 44 CE is the latest possible; about 42 to 44. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'The blood of the first martyr' to 'The blood of the first apostle'; 'The first to fall is often the first remembered.' to 'The first apostle to fall is the first remembered.'; 'I stood at the edge of the crowd.' to 'I stood at the edge of the court.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('The first apostle to fall is the first remembered. / James, the fisherman, the thunder-brother — / his blood wrote the church's first lesson: / this will cost you everything, and it is worth it.').",
+  "original_sha256": "6b90b3694710f6946c495a2a583d36a22ce375596c7ec576a14deb7c1846c8bc",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "The first apostle to fall is the first remembered.\nJames, the fisherman, the thunder-brother —\nhis blood wrote the church's first lesson:\nthis will cost you everything, and it is worth it.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Acts places James's death shortly before Herod Agrippa's own death in forty four CE, so most historians date it about forty one to forty four; the exact year is uncertain.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1413": {
+  "title": "The Stupa at Amaravati",
+  "fit": "minor",
+  "notes": "Fits broadly. The carving is limestone, often called Palnad marble, so 'marble' is kept as the common name. The main carved phase is first century BCE to third century CE; 45 CE is plausible as one phase.",
+  "check": [
+   "Exact phase dating of the Amaravati carvings is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I ran my fingers over the carved lotuses / and felt the chisel-marks of men two thousand years dead. / They are gone. Their devotion isn't. / Stone keeps what hearts put into it.').",
+  "original_sha256": "1e971ea01ddf4a00bd4ce9b55d37a2d2e169e3d12d71abf367e4df2ea7aa2f20",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I ran my fingers over the carved lotuses\nand felt the chisel-marks of men two thousand years dead.\nThey are gone. Their devotion isn't.\nStone keeps what hearts put into it.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree on Amaravati's phases. The stupa was founded perhaps in the third century BCE and was enlarged and carved in several phases into the third century CE, so the year forty five CE is only a marker within that range.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1414": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "46 CE",
+     "corrected": "c. 49 CE"
+    }
+   },
+   "reason": "Seneca was in exile on Corsica from 41 and was recalled to tutor Nero in 49 CE, not 46.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Philosopher in the Palace",
+  "fit": "misfit",
+  "notes": "Date misfit: Seneca was in exile on Corsica from 41 to 49 CE and became Nero's tutor in 49, not 46. Poem kept with a light fix; YAML date needs the metadata pass (about 49 CE). Fixed: 'richest' is anachronistic for 49, when his great wealth still lay ahead. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Seneca — the richest, sharpest mind in Rome —' to 'Seneca — called back from exile, the sharpest mind in Rome —'; 'took the young Nero by the hand' to 'took the boy Nero in hand'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Seneca wrote it all down — the anger, the mercy, the shortness of life. / The student ignored every word. The world read them all.').",
+  "original_sha256": "c664c60a8e9ebee978a846857fc750b9fd191ddf8b547d8b1d86db556b05b7e7",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Seneca wrote it all down — the anger, the mercy, the shortness of life.\nThe student ignored every word. The world read them all.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "event",
+    "original": "The YAML date of 46 CE falls while Seneca was still in exile.",
+    "corrected": "An earlier listing dated this to forty six CE, while Seneca was still in exile; the date here is now forty nine.",
+    "reason": "Stale after the metadata fix or the trimmed poem."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Tacitus dates Seneca's recall from exile and appointment as Nero's tutor to forty nine CE, and the date is accepted.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1415": {
+  "title": "The Healer's Handbook",
+  "fit": "minor",
+  "notes": "Fits broadly; date uncertain. Fixed: surgery and bone setting belong mainly to the Sushruta Samhita, and pulse diagnosis comes centuries later, so those lines now speak of the three humours, diet and the doctor's oath.",
+  "check": [
+   "Dating of Charaka's redaction is uncertain (about 2nd century BCE to 2nd century CE)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Charaka gathered it all — the herbs, the surgeries,' / 'the pulse under the finger, the foods that heal and harm —' to 'Charaka gathered it all — the herbs, the humours,' / 'the seasons of the body, the foods that heal and harm —'; 'how to set a broken bone, when to bleed and when to wait.' to 'how to question the patient, when to purge and when to wait.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I have watched medicines change names a dozen times since. / The body hasn't changed. Charaka knew the body.').",
+  "original_sha256": "370c88026a50bd0862f0d566816a481ae966b7620159ba61cabee4f766df3c1d",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I have watched medicines change names a dozen times since.\nThe body hasn't changed. Charaka knew the body.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: historians disagree widely on the date of the Charaka Samhita. Tradition links Charaka to the Kushan king Kanishka, which would place him in the first or second century CE, while many scholars see an older core text, perhaps from the last centuries BCE, revised by Dridhabala about the fourth or fifth century CE; fifty CE is only a marker.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ],
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Charaka's great medical text gathers India's knowledge of herbs, surgery, and the body — a seed of healing that never dies.",
+     "corrected": "Charaka's great medical text gathers India's knowledge of herbs, humours and the seasons of the body — a seed of healing that never dies."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): surgery belongs mainly to the Sushruta Samhita.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
+ },
+ "1416": {
+  "title": "Thomas Comes to Malabar",
+  "fit": "fits",
+  "notes": "Fits as tradition; the poem itself says 'true or legend'. The 52 CE landing is unproven tradition. Poem kept as written.",
+  "check": [
+   "Thomas's arrival in Kerala is tradition, not attested in contemporary sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('The old Christians of Kerala told me the story / the way you tell something your grandfather saw. / Doubt brought Thomas further than certainty ever takes most men. / The doubter became the believer who sailed farthest.').",
+  "original_sha256": "bfdceaeef7830f7e086d29129dbdd471f08743f29164a1ba2b66f363a5816350",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "The old Christians of Kerala told me the story\nthe way you tell something your grandfather saw.\nDoubt brought Thomas further than certainty ever takes most men.\nThe doubter became the believer who sailed farthest.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "announce",
+    "original": "Here is a poem about a doubter who sailed farthest, Thomas Comes to Malabar.",
+    "corrected": "Here is a poem about an apostle's landing that Kerala still remembers, Thomas Comes to Malabar.",
+    "reason": "Stale after the metadata fix or the trimmed poem."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the year fifty two CE comes from the tradition of the Saint Thomas Christians of Kerala, not from ancient records; historians disagree on whether Thomas reached India at all, and the third-century Acts of Thomas links him instead to the Indo-Parthian king Gondophares of the north-west, a real first-century ruler.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1417": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Seventeen-year-old Nero takes the throne to applause — the golden boy whose hands were wrong for the world they held.",
+     "corrected": "Sixteen-year-old Nero takes the throne to applause — the golden boy whose hands were wrong for the world they held."
+    }
+   },
+   "reason": "Nero was born December 37 CE and became emperor October 54 CE, aged sixteen (poem already corrected).",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Nero Takes the Throne",
+  "fit": "minor",
+  "notes": "Fixed: Nero was sixteen at his accession, not seventeen; his early reign was praised, so 'already rotting inside' is softened. YAML short description ('Seventeen-year-old') needs a metadata fix. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Seventeen years old.' to 'Sixteen years old.'; 'Seventeen, and the whole world in his hands —' to 'Sixteen, and the whole world in his hands —'; 'Seventeen, applauded, golden — and already rotting inside.' to 'Sixteen, applauded, golden — and the rot not yet showing.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Sixteen, applauded, golden — and the rot not yet showing. / I left Rome before the fire. I could smell it coming.').",
+  "original_sha256": "232af8dc05cc18a5f88decbf9b0b2a9b3be6ff716696bd07d42ff1f8e969c1cc",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Sixteen, applauded, golden — and the rot not yet showing.\nI left Rome before the fire. I could smell it coming.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Nero's accession on thirteen October fifty four CE is firmly dated; the ancient claim that Agrippina poisoned Claudius to bring it about is debated by modern historians.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1418": {
+  "title": "Paul's Letters",
+  "fit": "fits",
+  "notes": "Fits. Romans from Corinth about 57 CE matches the YAML date and place. Light fix: Paul mostly dictated his letters, so 'He wrote them' becomes 'He dictated them'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'He wrote them by lamplight, on the road, in prison —' to 'He dictated them by lamplight, on the road, in prison —'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('He never saw a printing press, never dreamed of billions. / He just wrote, and walked, and wrote again.').",
+  "original_sha256": "6d209726eac98a95d7841727e46fba8adc1fc193df5527f189124ff02fe48f5e",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "He never saw a printing press, never dreamed of billions.\nHe just wrote, and walked, and wrote again.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Paul's letters are dated from Acts and a few fixed points, such as the Gallio inscription of about fifty one to fifty two; most scholars place Romans about fifty five to fifty eight, and the order and dates of the other letters remain debated.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1419": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "59 CE",
+     "corrected": "c. 68 CE"
+    }
+   },
+   "reason": "The White Horse Temple is traditionally founded about 68 CE, after the envoys' return dated 64-67; 59 CE was too early.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The White Horse Temple",
+  "fit": "misfit",
+  "notes": "Date misfit: the temple is traditionally founded about 68 CE and the envoys' return dated 64 to 67; 59 CE is too early. The dream is legend, so the poem now says 'they say'. YAML date needs the metadata pass (about 68 CE). Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [
+   "Dream and envoys known only from later Buddhist tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'The emperor dreamed of a golden man, floating, shining —' to 'The emperor dreamed, they say, of a golden man, floating, shining —'; 'and China would never be the same.' to 'and China, slowly, would never be the same.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('The white horses are long gone. The temple still stands. / Religions cross mountains on stranger roads than this. / A dream did what armies couldn't: / it opened China to the Buddha.').",
+  "original_sha256": "a2ca35b14376da939930d461757baf76b85ec463dc95a444eaba9dd85c2bd81d",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "The white horses are long gone. The temple still stands.\nReligions cross mountains on stranger roads than this.\nA dream did what armies couldn't:\nit opened China to the Buddha.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Buddhist tradition dates Emperor Ming's dream to about sixty four and the temple to about sixty eight CE, but these accounts were written centuries later, and many historians think Buddhism reached China earlier through traders, with the temple's founding story partly legend.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ],
+  "yaml_pass_2": {
+   "changes": {
+    "description": {
+     "original": "The emperor dreams of a golden man and China's first Buddhist temple rises at Luoyang — the dragon meets the dharma.",
+     "corrected": "Legend says the emperor dreamed of a golden man, and tradition names the White Horse Temple at Luoyang China's first Buddhist temple — the dragon meets the dharma."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the dream is legend, so the poem now says 'they say'.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  }
+ },
+ "1420": {
+  "title": "Boudica's Revolt",
+  "fit": "fits",
+  "notes": "Fits. The Romans did not simply call her a savage; Tacitus and Dio gave her noble speeches while also describing atrocities, so the poem's line is kept as the traveller's view but noted. Poem kept as written.",
+  "check": [
+   "Battle site unknown; casualty figures from Tacitus likely exaggerated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('The Romans wrote her down as a savage. She wasn't. / She was a queen defending her own — and Rome never forgave her for it.').",
+  "original_sha256": "ad3f076ab3e4b68249c816e9f29deaca1d28e7fda8a7dd27a17a9418a1182dd1",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "The Romans wrote her down as a savage. She wasn't.\nShe was a queen defending her own — and Rome never forgave her for it.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Tacitus's consular dating places the revolt in sixty one CE, while many historians prefer sixty; both views are common, and the date here follows the second.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1421": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "62 CE",
+     "corrected": "65 CE"
+    }
+   },
+   "reason": "Seneca was ordered to die in 65 CE after the Pisonian conspiracy; 62 CE is the year of his retirement.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Philosopher Ordered to Die",
+  "fit": "misfit",
+  "notes": "Date misfit: Seneca died in 65 CE after the Pisonian conspiracy; 62 CE is his retirement. Poem kept; YAML date needs the metadata pass (65 CE). Light fixes: he opened the veins of his arms and legs, not only wrists; hemlock and a bath followed. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'calmly cut his wrists and kept dictating to his scribes.' to 'calmly opened his veins and kept dictating to his scribes.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('He died the way he lived: composed, deliberate, teaching. / The veins opened. The pen — in others' hands — kept moving. / Two thousand years on, students still read him. / Nero is a footnote in Seneca's story, not the other way around.').",
+  "original_sha256": "ae6749c94b2e17655b35b9f4d6919f825861da0197f20790245a8c07da9f2857",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "He died the way he lived: composed, deliberate, teaching.\nThe veins opened. The pen — in others' hands — kept moving.\nTwo thousand years on, students still read him.\nNero is a footnote in Seneca's story, not the other way around.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "significance",
+    "original": "The YAML date of 62 CE is the year of his retirement, not his death.",
+    "corrected": "An earlier listing dated this to sixty two CE, the year of his retirement, not his death; the date here is now sixty five.",
+    "reason": "Stale after the metadata fix or the trimmed poem."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Seneca's death after the Pisonian conspiracy of April sixty five CE is firmly dated by Tacitus.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1422": {
+  "title": "Rome Burns",
+  "fit": "minor",
+  "notes": "Fits. Light fixes: the fire burned six days and then flared again; Christians' 'singing' is not in the sources, so the line is softened to their faces.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'I watched them dragged to the gardens, and I remember their singing.' to 'I watched them dragged to the gardens, and I remember their faces.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Six days of fire, and the scapegoats were chosen. / I watched them dragged to the gardens, and I remember their faces. / Rome burned Christians to light its parties — / and the light outlasted Rome.').",
+  "original_sha256": "5c2d8450e6d0a1f4390dd26727ae3ae0eb84be60ed3df789e183e93da599d1e4",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Six days of fire, and the scapegoats were chosen.\nI watched them dragged to the gardens, and I remember their faces.\nRome burned Christians to light its parties —\nand the light outlasted Rome.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the fire broke out on the night of eighteen to nineteen July sixty four CE; the date is firm, but Nero's responsibility and the scale of the punishment of Christians are debated.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1423": {
+  "title": "Peter and Paul Die",
+  "fit": "fits",
+  "notes": "Fits; the poem already hedges ('Tradition holds', 'they say', 'I cannot swear to the details'). Poem kept as written.",
+  "check": [
+   "Exact year (64 to 67 CE) and manner of death are tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Peter the rock, Paul the traveler — both gone in Nero's madness. / The church they built buried the empire that killed them.').",
+  "original_sha256": "e8b3502d9d6b442c7d84b99dc7c21c5584b25c65de6a5109ad35a8b7b5b0418a",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Peter the rock, Paul the traveler — both gone in Nero's madness.\nThe church they built buried the empire that killed them.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: tradition places the deaths of Peter and Paul in Nero's persecution after the fire of sixty four, but some early writers, such as Jerome, put them as late as sixty seven or sixty eight, and no source fixes the year.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1424": {
+  "title": "The Poet-Conspirator",
+  "fit": "minor",
+  "notes": "Fits. Fixed: no source says old soldiers wept at his verse, so that line is replaced with a true one about Nero banning his readings.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Lucan had sung of Rome's civil wars in verse so fine' / 'it made the old soldiers weep.' to 'Lucan had sung of Rome's civil wars in verse so fine' / 'that Nero, jealous, banned his readings.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Young, brilliant, dead by his own hand on Nero's order. / The verses survived the veins. They always do.').",
+  "original_sha256": "5d0f208d9543a39c2be5739ddcbf4fc0cba666c0299b275be8cecadbccc0f74b",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Young, brilliant, dead by his own hand on Nero's order.\nThe verses survived the veins. They always do.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Lucan's death on thirty April sixty five CE, in the aftermath of the Pisonian conspiracy, is firmly dated.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1425": {
+  "title": "The Year of Four Emperors",
+  "fit": "fits",
+  "notes": "Fits; the four emperors' year is 69 CE, following Nero's death in June 68. Light fix: Nero died by his own hand with help, so 'a knife, a ditch' becomes 'a knife, a borrowed villa'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Nero fell — a knife, a ditch, a coward's end —' to 'Nero fell — a knife, a borrowed villa, a frightened end —'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Four emperors, one year, and the empire held its breath. / Vespasian's plain strength was the exhale.').",
+  "original_sha256": "e37631a47ec0e8467710225c6141aa3e2ace13ed7e6bc2c5b73d5a13832057ab",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Four emperors, one year, and the empire held its breath.\nVespasian's plain strength was the exhale.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Nero died on nine June sixty eight CE; the year of the four emperors, Galba, Otho, Vitellius and Vespasian, is sixty nine, so the year given marks the start of the crisis.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1426": {
+  "title": "Masada Holds Out",
+  "fit": "fits",
+  "notes": "Fits Josephus's account, which is debated. Light fixes so the poem does not contradict itself: the Romans found the dead, and survivors, not only silence; and 'the Romans found 960 bodies, they said' becomes 'Josephus counted'.",
+  "check": [
+   "Josephus's mass suicide account is debated; skeletal remains found are far fewer than 960."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'They say the Romans found only silence and the wind.' to 'They say the Romans found silence, and the dead.'; 'The Romans found nine hundred and sixty bodies, they said,' to 'Nine hundred and sixty dead, Josephus wrote,'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Masada: the place where surrender was never an option.').",
+  "original_sha256": "ed0e3deabdb535a9ca554c94b4b6daa884020b9de807a4711426c0cf1bce51c1",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Masada: the place where surrender was never an option.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Masada's fall is traditionally dated to seventy three CE, but inscriptions on the career of the governor Flavius Silva have led many historians to prefer seventy four; both dates are widely used.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1427": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Vespasian builds Rome's first public museum of art beside the Forum — farmers and senators standing side by side before marble gods.",
+     "corrected": "Vespasian builds the Temple of Peace beside the Forum, a great hall of art open to all — farmers and senators standing side by side before marble gods."
+    }
+   },
+   "reason": "Pliny credits Asinius Pollio with Rome's first public art display, so 'Rome's first public museum of art' was wrong (poem already corrected).",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Temple of Peace",
+  "fit": "minor",
+  "notes": "Fits. Fixed: Pliny credits Asinius Pollio with the first public art display in Rome, so 'Rome's first public museum of art' becomes 'a great hall of art for all'. YAML short description ('first public museum') needs a metadata fix. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'of peace: Rome's first public museum of art.' to 'of peace, and a great hall of art for all to see.'; 'Two thousand years later, we still build museums.' / 'He built the first.' to 'Two thousand years later, we still build museums.' / 'He built one of the first.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('Peace had a temple, and the people came to look. / Vespasian understood: empires need beauty, not just bread.').",
+  "original_sha256": "4246694ebbbbbb83654aca3ded7e192115c59ab9b649a0a6a223e66ad6208dc6",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "Peace had a temple, and the people came to look.\nVespasian understood: empires need beauty, not just bread.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Cassius Dio dates the dedication of the Temple of Peace to seventy five CE, and the date is accepted.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1428": {
+  "title": "Pliny's Great Encyclopedia",
+  "fit": "fits",
+  "notes": "Fits. Light fixes from Pliny the Younger's letter: he worked from before dawn and read while eating; 'all night, every night' and 'ate standing up' are not in the source.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Pliny the Elder sat up all night, every night,' to 'Pliny the Elder rose long before dawn, every day,'; 'ate standing up, said no moment of life should be wasted.' to 'read while he ate, said no moment of life should be wasted.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('He died chasing a volcano, notebook in hand. / The books were his real monument — thirty-seven of them.').",
+  "original_sha256": "3c9700724c03bff25732da2b6db5c25c37796144a9437b67ece40aea58c51abd",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "He died chasing a volcano, notebook in hand.\nThe books were his real monument — thirty-seven of them.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Pliny dedicated the Natural History to Titus in seventy seven CE, but he was still revising it at his death in seventy nine, and it may have been released by his nephew.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1429": {
+  "title": "The Mountain Eats Two Cities",
+  "fit": "fits",
+  "notes": "Fits. Light fixes: the eruption began about midday, so 'black at noon' stays, but 'picnicked' is modern and becomes 'farmed'; Pliny's death is hedged since the cause is unclear.",
+  "check": [
+   "Eruption date August versus October is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Vesuvius — the green mountain everyone picnicked on —' to 'Vesuvius — the green mountain of vineyards everyone farmed —'. Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I have seen cities fall to armies and to time. / Only the mountain froze one mid-breath, for us to find.').",
+  "original_sha256": "ecf362e173d28a4f450054c3360925a12c17e3f0339d6d89978285867842b631",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I have seen cities fall to armies and to time.\nOnly the mountain froze one mid-breath, for us to find.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the eruption is traditionally dated to twenty four August seventy nine CE from manuscripts of Pliny the Younger's letter, but a charcoal inscription found at Pompeii in twenty eighteen and autumn fruit in the ruins have led many scholars to prefer late October; the year is not in doubt.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1430": {
+  "title": "The Colosseum Opens",
+  "fit": "fits",
+  "notes": "Fits. Light fix: many gladiator fights did not end in death, so 'to watch men die for sport' becomes 'to watch men fight and die for sport'; the sea battle is hedged as reported.",
+  "check": [
+   "Whether the naval battle of 80 CE was held inside the Colosseum is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'and Rome poured in to watch men die for sport.' to 'and Rome poured in to watch men fight and die for sport.'; 'Gladiators, wild beasts, sea-battles on a flooded floor.' to 'Gladiators, wild beasts, a sea-battle, they say, on a flooded floor.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('A hundred days of killing, and Rome called it celebration. / I sat through one afternoon. It was enough. / The arena taught Rome nothing. / The ruins teach us everything.').",
+  "original_sha256": "471d5de4b2da25124f7aebf516f1f8570efc7b45c9d1019759dd7b445e0a4050",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "A hundred days of killing, and Rome called it celebration.\nI sat through one afternoon. It was enough.\nThe arena taught Rome nothing.\nThe ruins teach us everything.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Titus inaugurated the Colosseum in eighty CE with a hundred days of games; construction began under Vespasian about seventy, and the top storey was finished under Domitian.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1431": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Domitian turns the palace into a court of spies and executions — Rome holds its breath for fifteen years of terror.",
+     "corrected": "Domitian fills the palace with spies and executions — a fear that grows through his fifteen-year reign and peaks in its last years."
+    }
+   },
+   "reason": "Domitian ruled fifteen years, but the terror the sources describe came mainly from 89 and especially 93-96 CE (poem already corrected).",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Domitian's Terror Begins",
+  "fit": "minor",
+  "notes": "Fits. Fixed: Domitian ruled fifteen years, but the terror the sources describe came mainly from 89 and especially 93 to 96 CE; the poem now says the fear grew over his reign. YAML short description ('fifteen years of terror') needs a metadata fix. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Rome paid it for fifteen years.' to 'Rome paid it more each year he ruled.'; 'Fifteen years of holding your breath.' to 'Years of holding your breath.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I walked those streets and felt the whole city flinch at footsteps. / Tyranny ends, always — usually with a knife. / But the flinching takes generations to unlearn.').",
+  "original_sha256": "9824d873ef943beca6062d0d76cce985ea8ddfb315d5d004d1a5a5dacd3d1f37",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I walked those streets and felt the whole city flinch at footsteps.\nTyranny ends, always — usually with a knife.\nBut the flinching takes generations to unlearn.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "announce",
+    "original": "Here is a poem about a city that learned to flinch, Domitian's Terror Begins.",
+    "corrected": "Here is a poem about a city holding its breath, Domitian's Terror Begins.",
+    "reason": "Stale after the metadata fix or the trimmed poem."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Domitian's accession on fourteen September eighty one CE is firm; historians disagree on how far the hostile senatorial sources exaggerate his terror, which they place mainly from eighty nine and in ninety three to ninety six.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1432": {
+  "title": "Agricola's Northern March",
+  "fit": "minor",
+  "notes": "Fits. Fixed: Tacitus says the auxiliaries won the battle with the legions in reserve; Severus later campaigned as far north; Hadrian's Wall did not yet exist, so 'beyond the wall' becomes 'beyond the forts'. Date 83 or 84 CE.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Agricola's legions broke the painted tribes —' to 'Agricola's auxiliaries broke the painted tribes —'; 'the farthest Rome would ever reach on that island.' to 'the farthest Rome had ever fought on that island.'; 'They just kept living beyond the wall, free.' to 'They just kept living beyond the forts, free.' Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('I stood on that hillside and understood: / some lands are not meant to be held, only visited.').",
+  "original_sha256": "3d487d2e3d9c961050366d77ffe044b5227789e1033ea3182dfb5c9dbd5a4f5b",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "I stood on that hillside and understood:\nsome lands are not meant to be held, only visited.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: Tacitus does not give the year of Mons Graupius directly, and historians place it in eighty three or eighty four CE; the battlefield's location is also unknown.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1433": {
+  "title": "The Rabbis at Yavneh",
+  "fit": "fits",
+  "notes": "Fits. Rabbinic accounts of Yavneh come from later sources; the description hedges them. Poem kept as written.",
+  "check": [
+   "Escape of Yohanan ben Zakkai is rabbinic tradition, not contemporary record."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Pre-merge pass 2026-11-30: removed the closing lines that repeated the poem's own earlier lines ('The debates continue to this day, in study houses worldwide. / Same arguments, same love of the letter. / I sat in on one, two thousand years later — / the conversation outlived every empire that tried to end it.').",
+  "original_sha256": "6ce7144ba25e4124a37fc873ce4930e857faa2cfe55db0e98f4f1f4f983c2cc0",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "piece",
+    "removed": "The debates continue to this day, in study houses worldwide.\nSame arguments, same love of the letter.\nI sat in on one, two thousand years later —\nthe conversation outlived every empire that tried to end it.",
+    "reason": "Repeated closing stanza restating earlier lines, as in batches c and d."
+   },
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the rabbinic gathering at Yavneh is dated only approximately, between about seventy and one hundred thirty two CE; accounts of it come from later rabbinic texts, and many historians doubt the traditional picture of a single council that fixed the biblical canon.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30: where historians disagree on a date or timeline, say so plainly and give the main views."
+   }
+  ]
+ },
+ "1434": {
+  "title": "The Vine Edict",
+  "fit": "fits",
+  "notes": "Fits in date and subject. The original poem said the vines were torn up and replanted; Suetonius says the edict was never carried through, so the poem now has the axes never coming.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed the edict from carried out to decreed but never enforced, per Suetonius (the vines condemned, the old men weeping over vines rather than stumps, the axes never came, the vines outlived the emperor); removed the repeated closing couplet.",
+  "original_sha256": "9145413f813c245fce9fc01d0622eae917f8f346a8073495e4e444e061104f06",
+  "reviewed": "2026-11-30"
+ },
+ "1435": {
+  "title": "Ban Chao's Far Frontier",
+  "fit": "fits",
+  "notes": "Fits for ninety four, the year Ban Chao completed his conquest. The original poem said his men stood at the Caspian; the sources say his envoy Gan Ying reached a western sea, so the line now names the envoy and a western sea.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced 'until they stood at the edge of the Caspian Sea' with the envoy standing on the shore of a western sea (Gan Ying, ninety seven); removed the repeated closing stanza.",
+  "original_sha256": "47bc441590d5098dd2ead2cb77de7517501c9b12c330985cedba64133cc5b16d",
+  "reviewed": "2026-11-30"
+ },
+ "1436": {
+  "title": "The Senate Strikes Back",
+  "fit": "fits",
+  "notes": "Fits. 'His own servants' matches Stephanus and the freedmen; fifteen years is right for eighty one to ninety six.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Tightened the repeated closing stanza: removed the line repeating the chiselling of the name and kept a single line on the fear taking longer to remove than the name.",
+  "original_sha256": "34a56ff61336864e63ad6b80125f5b7f8c23c3d944479fcfbb71c787a9efbfba",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the murder on eighteen September ninety six CE is firmly dated by Suetonius and Dio; historians disagree on who was behind it, and how far the empress Domitia and the prefects were involved.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30 dating rule; these three batch c entries had been missed."
+   }
+  ]
+ },
+ "1437": {
+  "title": "The Old Man Emperor",
+  "fit": "fits",
+  "notes": "Fits. Eighty years of adoptive rule is right for ninety eight to one hundred eighty.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed two repeated closing lines that restated the golden age line; the poem now ends on choosing well.",
+  "original_sha256": "bb63f24f94b34273ed1bb0e4d0f90e8aba2e0d4b9a960efd696e1bddde326793",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the adoption is firmly dated to late October ninety seven CE and Nerva's death to January ninety eight; historians disagree on whether the adoption was Nerva's free choice or forced on him by Trajan's supporters.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30 dating rule; these three batch c entries had been missed."
+   }
+  ]
+ },
+ "1438": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "98 CE",
+     "corrected": "99 CE"
+    },
+    "description": {
+     "original": "The Spanish general Trajan becomes emperor — Rome's greatest expansion begins with a good man saying yes.",
+     "corrected": "A year after his accession, the Spanish general Trajan enters Rome as emperor — Rome's greatest expansion begins with a good man saying yes."
+    }
+   },
+   "reason": "Trajan became emperor in January 98 on the Rhine but entered Rome in autumn 99, the scene of the poem.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Trajan Takes Power",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: Trajan became emperor in ninety eight but entered Rome in ninety nine; the poem's first procession belongs to ninety nine. The removed closing lines also claimed he never wanted a dynasty, which is too strong since he adopted Hadrian, at least officially. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the overstated line that Trajan never wanted a dynasty.",
+  "original_sha256": "395fa21fa0cf22158916e2379f18f249d998d788fc385f45628f878e2d3b9078",
+  "reviewed": "2026-11-30"
+ },
+ "1439": {
+  "title": "The Octagon Builders",
+  "fit": "fits",
+  "notes": "Fits as an approximate date. The original line said the geometry could be seen from the moon, which is not true; it now says it is best read from the sky.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'geometry you can see from the moon' to 'geometry best read from the sky'.",
+  "original_sha256": "133dd7201c119e7dd79ea702c27d88719bf122a959a9c2794aac32ed2daf1f4c",
+  "reviewed": "2026-11-30"
+ },
+ "1440": {
+  "title": "The Dacian Wars Begin",
+  "fit": "fits",
+  "notes": "Fits. Decebalus did kill himself to avoid capture, and Dacian gold did fund Trajan's building.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "ebb0f5c3ebc63069845fd30fbde51e02ecb291f47c11a7e608005d39833a6af0",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "added": "Dating: the first war is firmly dated to one hundred one to one hundred two CE and the second to one hundred five to one hundred six; the exact routes and the order of the scenes on Trajan's Column are debated.",
+    "reason": "Roger, 12:49 PM CST 2026-11-30 dating rule; these three batch c entries had been missed."
+   }
+  ]
+ },
+ "1441": {
+  "title": "Bread for the Poor Children",
+  "fit": "fits",
+  "notes": "Fits. The original said poor families received loans and grain; the loans went to landowners and the interest paid cash allowances, so the poem now says so. The removed line 'No arch' was wrong, since the Beneventum arch depicts the scheme.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the mechanism (landowners took imperial loans, the interest paid the children's allowance), changed 'when the grain came' to 'when the allowance came', removed 'No arch', and removed the repeated closing stanza.",
+  "original_sha256": "b88ac50c784afccf899d8aa694c1ef59988eb13561c52d3c6db2875a5bd773ac",
+  "reviewed": "2026-11-30"
+ },
+ "1442": {
+  "title": "Cai Lun's Paper",
+  "fit": "fits",
+  "notes": "Fits for one hundred five. The original said the paper was something new and the first sheets; older paper existed, so the poem now calls it better rather than first.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'something new' to 'something better', 'paper' to 'paper, not the first, but the best yet', 'those first sheets' to 'those new sheets' and 'it all starts here' to 'it runs back to this'; removed the repeated closing stanza.",
+  "original_sha256": "bbf2f0321bf60e8a1c17aaddd9201295d793caa4e8528fabe143fb758bf3ffb3",
+  "reviewed": "2026-11-30"
+ },
+ "1443": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Apollodorus spans the Danube with a mile-long bridge of stone and timber — a promise in stone that held for a century and a half.",
+     "corrected": "Apollodorus spans the Danube with a bridge more than a kilometre long, of stone piers and timber arches — Hadrian later took down its deck, but the piers still stand."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): the bridge was about 1.1 km long, and Hadrian had its superstructure removed; it did not simply hold for a century and a half.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Bridge Over the Danube",
+  "fit": "fits",
+  "notes": "Fits. The original said the bridge was a mile long, held for a century and a half and was then taken by the river. It was about one point one kilometres, and Hadrian had its superstructure removed, so the poem now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'a mile long' to 'more than a thousand metres long' and 'longest bridge' to 'longest arch bridge'; replaced 'held for a century and a half / Then the river took back its own' with Hadrian removing the deck and the piers still standing; removed the repeated closing stanza.",
+  "original_sha256": "be94b446ee1aab55c0d68ba26985e8972cf75e2617c50a936c7a169b94494b1c",
+  "reviewed": "2026-11-30"
+ },
+ "1444": {
+  "title": "Rome Takes Petra",
+  "fit": "fits",
+  "notes": "Fits. The removed closing stanza contained a typo (carvans) and an anachronism, drinking tea in Petra, which did not arrive there until much later.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, which contained the typo 'carvans' and the anachronistic tea.",
+  "original_sha256": "ce9acfec6cc6845aea739917cdf5ff8aed9b0a7f845504d7d7c11a860e04679e",
+  "reviewed": "2026-11-30"
+ },
+ "1445": {
+  "title": "Ignatius Goes to the Lions",
+  "fit": "fits",
+  "notes": "Fits for the traditional date. The removed closing stanza said the letters are scripture; they are not part of any biblical canon, though they are still read.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the incorrect line calling the letters scripture.",
+  "original_sha256": "6b3a46cc08ce2ae0aa67af87c49418710f542744c2caf362ed8c1ffd99db0f0e",
+  "reviewed": "2026-11-30"
+ },
+ "1446": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Trajan's Market rises on the Quirinal — six levels of shops, the world's first shopping mall, and we still build them the same way.",
+     "corrected": "Trajan's Market rises on the Quirinal — six levels of shops and offices that people call the world's first shopping mall, though its use is debated."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'the world's first shopping mall' is a modern label and its function is debated.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Trajan's Market",
+  "fit": "fits",
+  "notes": "Fits. The original called it the world's first shopping mall; that is a modern label and its function is debated, so the poem now says people call it that and adds that clerks may have filled as many rooms as merchants.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Hedged 'the world's first shopping mall' as a modern label and added the administrative alternative; removed the repeated closing stanza.",
+  "original_sha256": "e10bc04e227b46fd214fee2fe9ebee01a911abacec462691ec3faff9ec646983",
+  "reviewed": "2026-11-30"
+ },
+ "1447": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "110 CE",
+     "corrected": "c. 111 CE"
+    }
+   },
+   "reason": "Pliny's letter on the Christians (Letters 10.96) dates to about 111-112 CE, near the end of his governorship.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Pliny Writes About Christians",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: the letters date to about one hundred eleven to one hundred twelve rather than the year given. 'A century of blood' is a fair poetic summary of sporadic persecution under this rule. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed one repeated line ('Two reasonable men, with calm sentences, arranging a century of blood') from the closing stanza; kept the rest.",
+  "original_sha256": "15ffadce80721f6cbdca78474a79a5dd5544bd5af01b42a732ca3e39414f8177",
+  "reviewed": "2026-11-30"
+ },
+ "1448": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "112 CE",
+     "corrected": "113 CE"
+    }
+   },
+   "reason": "Trajan's Column was dedicated in May 113 CE.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Column of Victories",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: the column was dedicated in one hundred thirteen. Otherwise accurate. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed two repeated lines from the closing stanza; kept the closing couplet on the Dacian side never being carved.",
+  "original_sha256": "2c614692ad85c5afe8e31e4c27e146927689e0c0a5e1c369bd078cb9aad147f2",
+  "reviewed": "2026-11-30"
+ },
+ "1449": {
+  "title": "Trajan Takes the East",
+  "fit": "fits",
+  "notes": "Fits for the start of the campaign in one hundred fourteen; the Gulf was reached in one hundred sixteen, which the poem treats as part of the same advance.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "519ef08346e349f07bab21bcc7c79d6abaef751ee3045cf431b54d45273688a7",
+  "reviewed": "2026-11-30"
+ },
+ "1450": {
+  "title": "Revolt in the East",
+  "fit": "fits",
+  "notes": "Fits. The poem's Jews and Mesopotamians match the two simultaneous revolts.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "6758b16beb1eff5f810bc0debed49d0ad5e00120f6b2e770a3b943befb544b97",
+  "reviewed": "2026-11-30"
+ },
+ "1451": {
+  "title": "Hadrian Inherits the World",
+  "fit": "fits",
+  "notes": "Fits. The removed line said the Senate called the withdrawal weakness, which is not directly attested; criticism is reported in the Historia Augusta in general terms.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the unattested line that the Senate called it weakness.",
+  "original_sha256": "0c96b011ba6e9e31d07abbff144a40962209203a3498976f090fd1e59ed3d0af",
+  "reviewed": "2026-11-30"
+ },
+ "1452": {
+  "title": "The Pantheon's Dome",
+  "fit": "fits",
+  "notes": "Fits as an approximate start date for Hadrian's rebuilding. 'Rebuilt' is right, and the claim about the largest unreinforced concrete dome is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "763cd61371dc232162711d32fbcc5c6adbe16b9a7491af1f65c00a170b01e21a",
+  "reviewed": "2026-11-30"
+ },
+ "1453": {
+  "title": "Hadrian's Wall",
+  "fit": "fits",
+  "notes": "Fits. The original said legionaries from Syria and Spain stood guard; the garrison was auxiliary, so the poem now says auxiliaries, and eighty miles is now eighty Roman miles.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'eighty miles' to 'eighty Roman miles' and 'Legionaries from Syria and Spain' to 'Auxiliaries from Syria and Spain'; removed the repeated closing stanza.",
+  "original_sha256": "e56dd0dc29e468e89c22b39f0e98a9a1f2632b0e62d1516a767b94954c71cea9",
+  "reviewed": "2026-11-30"
+ },
+ "1454": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "124 CE",
+     "corrected": "c. 131 CE"
+    }
+   },
+   "reason": "The poem centres on finishing the Temple of Olympian Zeus, dedicated on Hadrian's visit of 131/132 CE; 124 CE was his first visit as emperor. The entry now sits slightly out of date order; numbers are permanent.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Hadrian in Athens",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: Hadrian visited Athens in one hundred twenty four to one hundred twenty five, but the temple was dedicated in one hundred thirty one or one hundred thirty two. Six hundred years half-finished is about right. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "33457d78114ffbe070612b9878788cf7e4bd933e02b14a66dbd6eacd7603953a",
+  "reviewed": "2026-11-30"
+ },
+ "1455": {
+  "title": "Kanishka's Golden Age",
+  "fit": "fits",
+  "notes": "Fits on the widely used Falk dating, though Kanishka's dates remain debated. The removed closing stanza called the Kushans Greek kings; they were not, so the market line now names Greek-trained carvers instead.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Greeks, Indians' to 'Greek-trained carvers, Indians'; removed the repeated closing stanza, including the incorrect line about Greek kings ruling Buddhist lands.",
+  "original_sha256": "dee902886feb73d1da0c93a5a9dfe1c9d1dcaeecfc7916541e73b495823c498e",
+  "reviewed": "2026-11-30"
+ },
+ "1456": {
+  "title": "Antinous Drowns",
+  "fit": "fits",
+  "notes": "Fits. The poem's question of accident or sacrifice matches the ancient uncertainty.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed one repeated line from the closing stanza ('Temples rose. A city was named. Statues by the thousand.'); kept the rest.",
+  "original_sha256": "9a5a304ac09c5b898902b99f28fc073fd1852294ee85f51431c2a510a60517c5",
+  "reviewed": "2026-11-30"
+ },
+ "1457": {
+  "title": "The Earthquake Machine",
+  "fit": "fits",
+  "notes": "Fits. The original placed the famous detection at the first demonstration and said two thousand years before seismographs; the detection came years later and the gap is about seventeen centuries, so both are corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced 'I watched a demonstration at court. The ball dropped.' with the later detection when no tremor was felt; changed 'Two thousand years before seismographs' to 'Seventeen centuries before modern seismographs'; removed the repeated closing stanza.",
+  "original_sha256": "e9dc6128d15b76a7f0daeb4ed3095d9180274bcb4d206dd97d243ca0ead8252d",
+  "reviewed": "2026-11-30"
+ },
+ "1458": {
+  "title": "Bar Kokhba Rises",
+  "fit": "fits",
+  "notes": "Fits. The original said the rabbis called him Son of the Star and that the rebels held Jerusalem; the title came from Rabbi Akiva while others rejected him, and control of Jerusalem is debated, so both lines are hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'the rabbis called him' to 'Rabbi Akiva hailed him' and 'They held Jerusalem' to 'Some say they held Jerusalem'; removed the repeated closing stanza.",
+  "original_sha256": "b42375339e396092cd68511559e4150fc7ea041ccbb0f9f9b0ef64925db19a4b",
+  "reviewed": "2026-11-30"
+ },
+ "1459": {
+  "title": "The Revolt Crushed",
+  "fit": "fits",
+  "notes": "Fits. 'On pain of death' and the ban on Jews entering the city match Justin Martyr and Eusebius.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "256f021a57e00a729b3148e4dcff13f1c1a1bc1c3c6de3411695a78e6986300a",
+  "reviewed": "2026-11-30"
+ },
+ "1460": {
+  "title": "The Good Emperors' Handoff",
+  "fit": "fits",
+  "notes": "Fits. Five good emperors in a row is used loosely; at this point there had been three, with the line completed later.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "b898bef895a1efea2d2bdaf520bea05acaf220048cfdea6bb2a792af618abfd6",
+  "reviewed": "2026-11-30"
+ },
+ "1461": {
+  "title": "Marcion's Challenge",
+  "fit": "fits",
+  "notes": "Fits. The poem's account, shipowner, rejection of the Old Testament, the debate over the canon, matches the sources.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "99b29aca7240d355fe0c799c059cfded7972774ea4f42c66790d8952286d360a",
+  "reviewed": "2026-11-30"
+ },
+ "1462": {
+  "title": "The Almagest",
+  "fit": "fits",
+  "notes": "Fits. The original said it guided sailors and scholars; its main users were astronomers and scholars, so that line now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'it guided sailors and scholars for a thousand years' to 'it guided astronomers and scholars for over a thousand years'; removed the repeated closing stanza.",
+  "original_sha256": "58ec4011695aaec8f6a8138a6809cd6de6f32930f212540e307c585d5ed9bece",
+  "reviewed": "2026-11-30"
+ },
+ "1463": {
+  "title": "Ptolemy's Map of the World",
+  "fit": "fits",
+  "notes": "Fits. The removed closing stanza contained a garbled line about Columbus four centuries before Rome fell; the body of the poem already states the Columbus link correctly.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza, including the garbled Columbus line.",
+  "original_sha256": "9bd79708ae129dfa75376dd95664923758927f8088781957ba334ed6866f5c07",
+  "reviewed": "2026-11-30"
+ },
+ "1464": {
+  "title": "The Shepherd's Visions",
+  "fit": "fits",
+  "notes": "Fits for the mid-second century. 'Almost made it into the Bible' is fair given Sinaiticus and Irenaeus; 'Rome's first bestseller of faith' is poetic licence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "749dc8dfe2963cbf0d1970713b73a19334c0c7ec9673cc5601fa21ace3434111",
+  "reviewed": "2026-11-30"
+ },
+ "1465": {
+  "title": "Marcus Aurelius Takes the Throne",
+  "fit": "fits",
+  "notes": "Fits. The removed closing stanza duplicated the Meditations theme already covered in its own entry.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "ab07e88fac5c9e54558090c676b0d7ffa12b9908fad01c3a6a3b49767b8a14c1",
+  "reviewed": "2026-11-30"
+ },
+ "1466": {
+  "title": "The Antonine Plague",
+  "fit": "fits",
+  "notes": "Fits. The original had black swellings, church-style bells, and treasures sold for funerals. Smallpox causes a rash rather than swellings, Roman towns had no tolling bells, and the treasure sale paid for war, while the funerals were paid publicly. All three are corrected; Galen also left Rome rather than watching.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'the coughing, the fever, the black swellings' to 'the fever, the sores, the black rash'; 'the bells never stopped' to 'the funeral pipes never stopped'; 'sold the palace treasures to pay for funerals' to 'buried the poor at public cost'; 'could do nothing but watch' to 'could only describe it'; removed the repeated closing stanza.",
+  "original_sha256": "ecc1030819043aaa79abfed4b704a029ea7c908ec5df5cd3a68d3465a1803997",
+  "reviewed": "2026-11-30"
+ },
+ "1467": {
+  "title": "Romans Reach China",
+  "fit": "fits",
+  "notes": "Fits. The poem already hedges whether they were envoys or traders. They reached the southern frontier first; Luoyang is a fair poetic setting for the reception.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "960fce616255da0caa3a745cac72bc7cf96b9325789dbfc08041337cfd9e8910",
+  "reviewed": "2026-11-30"
+ },
+ "1468": {
+  "title": "Galen, Doctor to Emperors",
+  "fit": "fits",
+  "notes": "Fits as a general date for his years as imperial physician. 'Hundreds of books' is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "daaf9c3e909005568683a7caeb312e9ce8467f8664d5ff6e8b0c88c7e6e16673",
+  "reviewed": "2026-11-30"
+ },
+ "1469": {
+  "title": "The Rain Miracle",
+  "fit": "fits",
+  "notes": "Fits for the approximate date. The poem already gives the rival Christian and pagan claims.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "35211fddf8a3db22bbd3a72b20824d866a357b79d0ca9f884d2fa38c514239c5",
+  "reviewed": "2026-11-30"
+ },
+ "1470": {
+  "title": "The Martyrs of Lyon",
+  "fit": "fits",
+  "notes": "Fits. The original said they let the beasts at her; the letter says the beasts would not touch her on the stake, so the line now says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'they let the beasts at her' to 'the beasts would not touch her'; removed the repeated closing stanza.",
+  "original_sha256": "c9cac645ebf2323e24db431c40c0c6393ec9d96fa18d1cd003239db472fb27b7",
+  "reviewed": "2026-11-30"
+ },
+ "1471": {
+  "title": "The Meditations",
+  "fit": "fits",
+  "notes": "Fits for the decade of writing. 'The most honest book ever written by a king' is opinion, kept as the poet's voice.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "d2c596991e6a28f77ae1842d72640e3d1d64f46f83e446616cf6debc0e517317",
+  "reviewed": "2026-11-30"
+ },
+ "1472": {
+  "title": "The Philosopher-Emperor Dies",
+  "fit": "fits",
+  "notes": "Fits. The original said five adoptions; there were four, Nerva to Trajan, Trajan to Hadrian, Hadrian to Antoninus, Antoninus to Marcus, so the line now says four.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'five adoptions' to 'four adoptions'; removed the repeated closing stanza.",
+  "original_sha256": "58394b0b55ab86eb84f642bee5b1e15c5e664b97c654419422b97d1dec7aec80",
+  "reviewed": "2026-11-30"
+ },
+ "1473": {
+  "title": "The Yellow Turbans Rise",
+  "fit": "fits",
+  "notes": "Fits. 'A hundred thousand' understates the movement; the poem's phrase 'by the hundred thousand' is acceptable. A century of disunity, to the Jin reunification in two hundred eighty, is about right.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "ba54d34ab9e3f33c2c6ddbdda8cf2689c1cb4c7f7f761fbe0df754de62aada3c",
+  "reviewed": "2026-11-30"
+ },
+ "1474": {
+  "title": "Dong Zhuo Seizes the Capital",
+  "fit": "fits",
+  "notes": "Fits. The burning was in one hundred ninety rather than the year of the seizure; noted in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza that restated the earlier lines.",
+  "original_sha256": "d8cae3d37f3d4525025f8e267b2f97d5bd9ccf325288290af954760d63761d65",
+  "reviewed": "2026-11-30"
+ },
+ "1475": {
+  "title": "The Gladiator Emperor",
+  "fit": "fits",
+  "notes": "Fits. Twelve years matches one hundred eighty to one hundred ninety two. The story of killing cripples is from Dio and the Historia Augusta and may be exaggerated; kept as the poet's report.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "2b502d486558ba5a4ca9fdc727da439b52702c9fc87ae2db5c65e78be02126b9",
+  "reviewed": "2026-11-30"
+ },
+ "1476": {
+  "title": "Commodus Is Strangled",
+  "fit": "fits",
+  "notes": "Fits. The original said the guard auctioned the throne that night; it happened three months later after the murder of Pertinax, so the poem now says three months later and that spring.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'And then the palace guard' to 'Three months later the palace guard' and 'that night' to 'that spring'; removed the repeated closing stanza.",
+  "original_sha256": "b6b4eca7a98214980a0f5344cab6c61cd6721e6517cbba657a4e6df20ef0aa3d",
+  "reviewed": "2026-11-30"
+ },
+ "1477": {
+  "title": "The Year of Five Emperors",
+  "fit": "fits",
+  "notes": "Fits. The original said five armies marched on Rome, which is too strong; only Severus's army reached it, so the line now says five men claimed the throne and armies marched.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Five men in one year. Five armies marching on Rome.' to 'Five men claimed the purple in one year. Armies marched on Rome.'; removed the repeated closing stanza.",
+  "original_sha256": "d539c13fef0fe808dd26ac9baf65cccdcb9893670a6d4aaf4f09aa97c128145c",
+  "reviewed": "2026-11-30"
+ },
+ "1478": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "At Lyon, Romans fight Romans in the bloodiest civil battle — sixty thousand dead for one man's throne.",
+     "corrected": "At Lyon, Romans fight Romans in one of the bloodiest civil battles — tens of thousands dead for one man's throne."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): 'the bloodiest civil battle' and 'sixty thousand dead' are unsupported; Dio's figures are almost certainly inflated.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Severus Crushes His Rival",
+  "fit": "fits",
+  "notes": "Fits. The original said the bloodiest battle Romans ever fought against Romans and sixty thousand dead; both are unsupported, so the poem now says one of the bloodiest and tens of thousands, maybe.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'the bloodiest battle' to 'one of the bloodiest battles' and 'Sixty thousand men, maybe' to 'Tens of thousands of men, maybe'; removed the repeated closing stanza.",
+  "original_sha256": "f4f0e8e7bacac366bcd1b0dfda358316ba7fbd91ee38ea5b5f066127c20e9907",
+  "reviewed": "2026-11-30"
+ },
+ "1479": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Judea",
+     "corrected": "Galilee"
+    }
+   },
+   "reason": "The Mishnah was compiled by Judah the Prince at Beth Shearim and Sepphoris in Galilee, not in Judea proper.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Mishnah Is Written",
+  "fit": "minor",
+  "notes": "Minor region point for a later YAML pass: the Mishnah was compiled in Galilee, which the Romans then counted in Syria Palaestina, rather than in Judea proper. The poem itself fits. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "9fba27beff062a5770bc94eb6060f530f9441e05c5914c1ee1fbdca71f8ff1bb",
+  "reviewed": "2026-11-30"
+ },
+ "1480": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Desert Father",
+     "corrected": "The Boy Who Wanted Martyrdom"
+    },
+    "description": {
+     "original": "Young Antony gives away everything and walks into the Egyptian desert — seeking solitude with heaven, founding a movement instead.",
+     "corrected": "In Alexandria in 202, seventeen-year-old Origen wants to die beside his father Leonides, and his mother hides his clothes — the boy lives to own nothing and read everything."
+    }
+   },
+   "reason": "Misfit: the original Antony poem belonged to about 270 (entry 1501); the poem was rewritten to the Alexandrian persecution of 202, Leonides and the young Origen (Eusebius), so the title and summary now match.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Boy Who Wanted Martyrdom",
+  "fit": "misfit",
+  "notes": "Misfit as written: the original poem described Antony, the first desert father, who renounced his property about two seventy, some seventy years after this date, and Vol 3 already has an Antony entry at two seventy (1501). The poem is rewritten to the Alexandrian persecution of two hundred two, Leonides and the young Origen, from Eusebius. The title 'The Desert Father' should be changed in a later YAML pass, for example to 'The Boy Who Wanted Martyrdom'. The original Antony poem's content moves to 1501. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Antony poem did not fit two hundred two CE, so the poem now tells the Alexandrian persecution of two hundred two, Leonides's arrest, Origen's mother hiding his clothes, his letter to his father, and his ascetic life afterwards, with the closing image of the desert already in him linking to Antony's later movement.",
+  "original_sha256": "8bd4d543dfd8a58d2f5c1429356eb827717041cd08e5c2dc841c7da688cd0f9c",
+  "reviewed": "2026-11-30"
+ },
+ "1481": {
+  "title": "The Battle of Red Cliffs",
+  "fit": "fits",
+  "notes": "Fits. The poem already frames Zhuge Liang and the wind as what they still sing of, which suits the legend; the chained fleet comes from the histories' close-moored ships and the novel's chains.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "cc1f72bbda433c77b4cf6e1ee0603bc7da51ff49e118172cc547e8240190567e",
+  "reviewed": "2026-11-30"
+ },
+ "1482": {
+  "title": "Citizenship for Everyone",
+  "fit": "fits",
+  "notes": "Fits. 'Every free man' should strictly be almost every free person, women included, with the dediticii excluded; acceptable as poetic shorthand.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "c6b733ded5602ccdc8c60c2f99aaad1ad7fd0b80e74704751af1609868ded86c",
+  "reviewed": "2026-11-30"
+ },
+ "1483": {
+  "title": "Caracalla's Eastern War",
+  "fit": "fits",
+  "notes": "Fits. The murder was in two hundred seventeen, during the war begun in two hundred sixteen; noted in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "b64d624e715009ac7e77f5d99aaffdc1a35616e383205cea449e4620b85b841b",
+  "reviewed": "2026-11-30"
+ },
+ "1484": {
+  "title": "The Great Baths",
+  "fit": "fits",
+  "notes": "Fits. The poem's sixteen hundred bathers is the commonly quoted figure; it is hedged with 'they say'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "e4d81924b57061d873677f37d89ab854d2c585d631a0768c9527cd0497c719c0",
+  "reviewed": "2026-11-30"
+ },
+ "1485": {
+  "title": "The Teenage Sun-Priest Emperor",
+  "fit": "fits",
+  "notes": "Fits. Four strange years matches two hundred eighteen to two hundred twenty two.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "ac9b242e801f5053f5397bc90e8def94b998d2ec7598fab8078f02255c18fe93",
+  "reviewed": "2026-11-30"
+ },
+ "1486": {
+  "title": "The Boy Emperor Murdered",
+  "fit": "fits",
+  "notes": "Fits. Eighteen is right for his age and thirteen years for Severus Alexander's reign.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "c91bdbc93e8d5993416598e92bd43d119a29b67d34be58e083f89e223b0ba874",
+  "reviewed": "2026-11-30"
+ },
+ "1487": {
+  "title": "The Sassanids Rise",
+  "fit": "fits",
+  "notes": "Fits. Four hundred years of Parthian rule is a slight undercount (about four hundred seventy) but acceptable; four hundred years of Roman-Persian wars matches two hundred thirty to six hundred twenty eight.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "4cdba38143f33ba063c21f07341fee93534ce8d2e29f754f6bab20d167e033be",
+  "reviewed": "2026-11-30"
+ },
+ "1488": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Wei, Shu, and Wu divide China — a hundred years of war, and the stories left behind worth more than the prize.",
+     "corrected": "Wei, Shu, and Wu divide China — two generations of war, and the stories left behind worth more than the prize."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): from the founding of Wei to the Jin reunification was sixty years, not a hundred.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Three Kingdoms",
+  "fit": "fits",
+  "notes": "Fits. The original said they fought for a hundred years; from the founding of Wei to the Jin reunification was sixty years, so the line now says two generations. The peach garden oath is from the novel, which the poem treats as legend.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'They fought for a hundred years' to 'They fought for two generations'; removed the repeated closing stanza.",
+  "original_sha256": "3c3b9b6af02cd84f9da1dbd99a92af177d314afcb927277b70524d0f2488af4b",
+  "reviewed": "2026-11-30"
+ },
+ "1489": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Soldiers murder Severus Alexander and fifty years of chaos begin — twenty-six claimants, the empire split and bleeding.",
+     "corrected": "Soldiers murder Severus Alexander and fifty years of chaos begin — twenty-six emperors and more pretenders, the empire split and bleeding."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): twenty six is the usual count of recognised emperors, with more pretenders besides.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Barracks Emperors Begin",
+  "fit": "fits",
+  "notes": "Fits. Twenty six claimants is the usual count of recognised emperors, so the line now says twenty six emperors and more pretenders.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Twenty-six claimants in fifty years' to 'Twenty-six emperors in fifty years, and more pretenders'; removed the repeated closing stanza.",
+  "original_sha256": "0fd79fc2df7059a3fdbe63983119454bd37cab9a9c8dcca3b5387ebe5ce3a122",
+  "reviewed": "2026-11-30"
+ },
+ "1490": {
+  "title": "Shapur Crowns Himself",
+  "fit": "fits",
+  "notes": "Fits. The poem's foreshadowing of the capture of an emperor and the burning of Antioch is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "cb02e41716ace393002a482e3607ee864bcd648e62e8469147ab2e620ea92245",
+  "reviewed": "2026-11-30"
+ },
+ "1491": {
+  "title": "Philip the Arab",
+  "fit": "fits",
+  "notes": "Fits. The poem's 'secretly Christian, maybe' matches the debate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "39dc081ef9499b4b972f1552969143ca0d12cc09d0c087bc8dcf85f704eec536",
+  "reviewed": "2026-11-30"
+ },
+ "1492": {
+  "title": "Rome's Thousandth Birthday",
+  "fit": "fits",
+  "notes": "Fits. The poem's contrast of celebration and crisis is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "8d62095c81ef51bf31e6cfe10639a3125f27d6763ecdfdbd2cf18adb81051cba",
+  "reviewed": "2026-11-30"
+ },
+ "1493": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Carthage"
+    }
+   },
+   "reason": "Cyprian was bishop of Carthage and described the plague in North Africa; it also reached Rome, which the description notes.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Plague of Cyprian",
+  "fit": "minor",
+  "notes": "Minor region point for a later YAML pass: Cyprian was bishop of Carthage, and the plague described by him struck North Africa, though it also reached Rome; the five thousand a day figure belongs to Rome about two hundred sixty two. The poem's 'they said' hedges the number. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "094fc4b059824cc4594b88af32da9bf1244f3acb79cc47e5df1dd8e617d75a3f",
+  "reviewed": "2026-11-30"
+ },
+ "1494": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Decius orders the first empire-wide persecution — thousands choose prison and death with a quiet certainty that frightened Rome.",
+     "corrected": "Decius orders the first empire-wide persecution — many choose prison and some choose death, with a quiet certainty that frightened Rome."
+    }
+   },
+   "reason": "The short description repeated a claim the entry's poem and notes had already corrected (pre-merge sweep): numbers are unknown and executions were probably fewer than thousands.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Decius Hunts the Christians",
+  "fit": "fits",
+  "notes": "Fits. The original said thousands chose prison and thousands chose death; numbers are unknown and executions were probably fewer, so the line now says many chose prison and some chose death.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Thousands chose prison. Thousands chose death.' to 'Many chose prison. Some chose death.'; removed the repeated closing stanza.",
+  "original_sha256": "079bcdc7f2a29f30b71e948069e1a6f32c897d88dabe809462ad33bc8b0e8fba",
+  "reviewed": "2026-11-30"
+ },
+ "1495": {
+  "title": "Cyprian Writes on Unity",
+  "fit": "fits",
+  "notes": "Fits. 'Seven years' to his martyrdom matches two hundred fifty one to two hundred fifty eight.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "9da56dbf3acf780d7f29da68835f6e40a6c940588e5adc0476fe33c882f6dfee",
+  "reviewed": "2026-11-30"
+ },
+ "1496": {
+  "title": "The Church at Dura-Europos",
+  "fit": "fits",
+  "notes": "Fits. The original said they gathered in secret; the house church was known and used openly in a garrison town, so the line now says quietly.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'gathered to worship in secret' to 'gathered quietly to worship'; removed the repeated closing stanza.",
+  "original_sha256": "d39bbf046cb871c8332adc1434e1477b60a7abc6a6fc9ee978a1fd73226a2043",
+  "reviewed": "2026-11-30",
+  "premerge_pass": [
+   {
+    "date": "2026-11-30",
+    "field": "context",
+    "original": "the conversion to a church is dated broadly to about two hundred forty to two hundred fifty six",
+    "corrected": "the conversion to a church is usually dated to about two hundred thirty two, from a graffito in the house, and the church was in use until two hundred fifty six",
+    "reason": "Spot-check: the Dating sentence disagreed with the event section, which dates the conversion from about 232."
+   }
+  ]
+ },
+ "1497": {
+  "title": "Valerian's Persecution",
+  "fit": "fits",
+  "notes": "Fits. The poem's events span the two edicts of two hundred fifty seven and two hundred fifty eight; noted in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "d7f28556e680c38e6839d3b7b11039fbfc4818e135ca0b0700deb068d9e9ba02",
+  "reviewed": "2026-11-30"
+ },
+ "1498": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "259 CE",
+     "corrected": "260 CE"
+    }
+   },
+   "reason": "Most historians date Postumus's revolt to 260 CE; 259 is a minority view.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "The Gallic Empire",
+  "fit": "minor",
+  "notes": "Minor date point for a later YAML pass: most historians date Postumus's revolt to two hundred sixty rather than two hundred fifty nine. Fourteen years is right for two hundred sixty to two hundred seventy four. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "b022856b25532a6d420d85d17094e91da2844512fa1721002c75ecb3a31ab9bb",
+  "reviewed": "2026-11-30"
+ },
+ "1499": {
+  "title": "An Emperor in Chains",
+  "fit": "fits",
+  "notes": "Fits. The original described the relief as Valerian kneeling with Shapur's hand on his shoulder; the reliefs show Shapur gripping Valerian's wrist with another emperor kneeling, so the lines now say so. The footstool story is hedged with 'they say'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote the two lines describing the relief to show Shapur on horseback gripping Valerian by the wrist with another Roman emperor kneeling; removed the repeated closing stanza.",
+  "original_sha256": "d0dcb05dd90c40397f72791244381733a7fb6a7ecbf67eb4900658dd91aeb346",
+  "reviewed": "2026-11-30"
+ },
+ "1500": {
+  "title": "The Goths Sack Athens",
+  "fit": "fits",
+  "notes": "Fits. 'Twenty-five hundred years of glory' overstated Athens's history; it now says a thousand years. The raiders were Heruli, a Gothic-related people, which 'Goths' covers loosely.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'Twenty-five hundred years of glory' to 'A thousand years of glory'; removed the repeated closing stanza.",
+  "original_sha256": "9b0728b8c2388cde3951621403191aaabc835c73590720f66ad9e0f4bddc67c3",
+  "reviewed": "2026-11-30"
+ },
+ "1501": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Antony Goes Deeper",
+     "corrected": "Antony Goes into the Desert"
+    },
+    "description": {
+     "original": "Antony retreats deeper into the desert as monks begin to follow — the loneliest movement in history, thousands of hermits alone together.",
+     "corrected": "Young Antony hears the gospel, gives away everything and walks out to the tombs at the desert's edge — seeking solitude with heaven, founding a movement instead."
+    }
+   },
+   "reason": "The poem was rewritten around Antony's renunciation of about 270, the entry's date; his deeper retreat with disciples belongs to about 285-313, so the title and summary now match.",
+   "corrected": "2026-11-30",
+   "pass": "pre-merge readiness pass"
+  },
+  "title": "Antony Goes into the Desert",
+  "fit": "minor",
+  "notes": "Minor as rewritten. The original poem showed Antony already with disciples and moving deeper into the desert, which belongs to about two hundred eighty five to three hundred thirteen, while two hundred seventy is the year of his renunciation. The poem is rewritten around the renunciation, taking the content of the Antony poem formerly at 1480. The title 'Antony Goes Deeper' should be changed in a later YAML pass, for example to 'Antony Goes into the Desert'. Metadata fixed in the pre-merge pass, 2026-11-30 (see yaml_pass in review/vol-3.json).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to fit two hundred seventy: Antony hears the gospel, gives away his land, places his sister with a community of virgins, and goes to the tombs, then the fort; the closing lines on the father of monks and the loneliest movement in history are kept from the two original Antony poems (1480 and 1501).",
+  "original_sha256": "3165bb7dfe89f27d18da2b6f006633710595b338b49838368a5726fde24a47d4",
+  "reviewed": "2026-11-30"
+ },
+ "1502": {
+  "title": "Zenobia's Empire",
+  "fit": "fits",
+  "notes": "Fits. The poem already hedges the Cleopatra descent with 'she might have been right'; three years matches two hundred seventy to two hundred seventy two.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "856039887ce1ce59d71ba7ff572344374b30026382d23391bd095a7a36874e6f",
+  "reviewed": "2026-11-30"
+ },
+ "1503": {
+  "title": "Aurelian Crushes Zenobia",
+  "fit": "fits",
+  "notes": "Fits. The poem's golden chains and villa are from the Historia Augusta and are hedged with 'they said'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "a223575956622c717c8c5a0d9137b4dabbd3c01f31886296db48779342608c84",
+  "reviewed": "2026-11-30"
+ },
+ "1504": {
+  "title": "The Sun God's Birthday",
+  "fit": "minor",
+  "notes": "Minor. The original stated as fact that Aurelian created a twenty five December holiday and that Christians took the date fifty years later; both points are debated, so the poem now says later calendars kept the Sun's birthday on that date and that scholars still argue whether Christians borrowed or calculated it, and the crowd scene is at the sun-god's festival rather than a first celebration.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote the opening to a new god and temple with the December twenty fifth birthday kept by later calendars; changed 'at the first celebration' to 'at the sun-god's festival'; replaced 'Fifty years later, Christians would claim December 25th' with Christians in Rome keeping the date within a few generations, borrowed or calculated as scholars still argue; removed the repeated closing stanza.",
+  "original_sha256": "6ca3a9a23aef651e8abaf476a6bb53758b3607a888476852a8d42fc458d6e28c",
+  "reviewed": "2026-11-30"
+ },
+ "1505": {
+  "title": "Aurelian's Walls",
+  "fit": "fits",
+  "notes": "Fits. The original said Rome had needed no walls for eight hundred years; it had the old Servian Wall, long outgrown, so the line now says the city had outgrown its old walls for centuries.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'For eight hundred years Rome had needed no walls' to 'For centuries Rome had outgrown its old walls'; removed the repeated closing stanza.",
+  "original_sha256": "c5e265695c0f2b02f52f38a3410af69a64251373872c3c0eebccd708aa03eca9",
+  "reviewed": "2026-11-30"
+ },
+ "1506": {
+  "title": "China Reunited — Briefly",
+  "fit": "fits",
+  "notes": "Fits. The poem's 'within a decade the princes were at each other's throats' matches the civil wars from two hundred ninety one.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "7da2fb988306182f77f339d15e6f0fa29aa3e177339224a9f65cbdd9cc6c4525",
+  "reviewed": "2026-11-30"
+ },
+ "1507": {
+  "title": "Diocletian Takes Power",
+  "fit": "fits",
+  "notes": "Fits. 'Son of a scribe' is one of two ancient reports; acceptable.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "a43810573889a986879370469afc6f8ba451094966fa674e97dd07e209632395",
+  "reviewed": "2026-11-30"
+ },
+ "1508": {
+  "title": "The Empire Splits in Two",
+  "fit": "fits",
+  "notes": "Fits. 'Two worlds within a century' fits the division of three hundred ninety five.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "1fabecd2e00b7fe19aa4f843b78c06f2198a07e98d706db3b9e62a932eebf1e8",
+  "reviewed": "2026-11-30"
+ },
+ "1509": {
+  "title": "Rule of Four",
+  "fit": "fits",
+  "notes": "Fits. The poem's verdict that it lasted as long as its inventor's rule is accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "fa889fb4bb156b863ebaacf5c9769c750c5bb9209bc80a6825baf6982cb406a2",
+  "reviewed": "2026-11-30"
+ },
+ "1510": {
+  "title": "Britain Retaken",
+  "fit": "fits",
+  "notes": "Fits. 'Its own kingdom for a decade' matches about two hundred eighty six to two hundred ninety six; strictly it was a breakaway Roman regime rather than a kingdom.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "55222ec0e179fe6183189b150de8986dfa0bfb8c7e96be40332a74037e9eeb4a",
+  "reviewed": "2026-11-30"
+ },
+ "1511": {
+  "title": "Peace With Persia",
+  "fit": "fits",
+  "notes": "Fits. The poem's 'cost Rome some pride' is generous to Rome, which gained most; the line works as poetry since Rome had lost the first battle.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "bd41cacda5c57dbce5cb55f298ba1078aa21583855c56b1c009f8c21cb790e3c",
+  "reviewed": "2026-11-30"
+ },
+ "1512": {
+  "title": "The First Christian Nation",
+  "fit": "fits",
+  "notes": "Fits on the traditional date. The poem's 'twelve years before Milan' follows the traditional three hundred one; the scholarly alternative of about three hundred fourteen is given in the dating sentence.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the repeated closing stanza.",
+  "original_sha256": "055c79e6e14d5a4525de3056b7758e30ef29c74f114254734ffee523f9f4807a",
+  "reviewed": "2026-11-30"
+ },
+ "1513": {
+  "title": "The Price Edict",
+  "fit": "fits",
+  "notes": "Fits. The poem kept as written, since it has no repeated closing stanza and its claims match the sources, including the lion and the death penalty.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "1c5adc8aabe9bfcc37bf3dbc56fc386e782660ce848299d924c87d19f7801592",
+  "reviewed": "2026-11-30"
+ }
+}

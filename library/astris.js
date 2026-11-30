@@ -11,8 +11,8 @@
   async function load(){
     if(LIST)return true;
     try{
-      var r=await Promise.all([fetch("data/list.json"),fetch("data/search.json"),fetch("data/manifest.json")]);
-      LIST=await r[0].json();SEARCH=await r[1].json();ERA=(await r[2].json()).eras||{};return true;
+      var r=await Promise.all([fetch("data/list.json"),fetch("data/manifest.json")].concat([1,2,3,4,5,6].map(function(v){return fetch("data/search-"+v+".json");})));
+      LIST=await r[0].json();ERA=(await r[1].json()).eras||{};var parts=[];for(var k=2;k<r.length;k++)parts.push(await r[k].json());SEARCH=[].concat.apply([],parts);return true;
     }catch(e){return false;}
   }
   function terms(q){
