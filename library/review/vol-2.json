@@ -798,5 +798,909 @@
   "poem_change": "Added the 2021 CT finding of possible execution with bound hands and the hasty embalming; removed the specific Delta battlefield and the claim that Kamose was his son.",
   "original_sha256": "d459a677eb296fe35489928c64d44de5fa73448958e7fab73130b0fa3dc47908",
   "reviewed": "2026-11-30"
+ },
+ "0674": {
+  "title": "Kamose's War",
+  "fit": "minor",
+  "notes": "Mostly fits. The quoted line 'I will free Egypt' was invented; replaced with a close paraphrase of the stela's council speech. Ahmose as Kamose's brother is probable, not certain; the poem now says so.",
+  "check": [
+   "Exact relationship of Kamose and Ahmose (UNKNOWN; brother or other kin)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the invented quotation with a paraphrase of the stela's council speech, added the intercepted letter to Kush, and hedged Ahmose's kinship.",
+  "original_sha256": "6f6fae18dd347659e23674694884fe7e00e2b6c894e1c698f3bebbf58a83c4a7",
+  "reviewed": "2026-11-30"
+ },
+ "0675": {
+  "title": "Ahmose Takes Avaris",
+  "fit": "minor",
+  "notes": "Date likely ten to twenty years early. The poem said 'eighteen dynasties of glory ahead'; the New Kingdom is the Eighteenth to Twentieth Dynasties, fixed. Asian settlers had lived at Avaris for centuries, not two generations; fixed.",
+  "check": [
+   "Regnal year of the fall of Avaris (UNKNOWN; scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected 'eighteen dynasties' to the three New Kingdom dynasties, made the settlers' presence centuries long, and added the gold of valour and the Sharuhen pursuit from Ahmose son of Ebana.",
+  "original_sha256": "d4ad56ce76b8be215b085486375c7d60b43c80d76dbdb6817e26ee66f90ae7b6",
+  "reviewed": "2026-11-30"
+ },
+ "0676": {
+  "title": "The Viceroy of Kush",
+  "fit": "minor",
+  "notes": "The poem said Ahmose named his son; the title King's Son of Kush was honorific, held by officials. Kush ruled Egypt about three centuries after the office ended; fixed. Kerma was not yet conquered at this date.",
+  "check": [
+   "Exact first holder of the full title 'King's Son of Kush' (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Made the title honorific, kept Kerma independent at this date, and corrected the timeline to the Twenty Fifth Dynasty.",
+  "original_sha256": "e1c79ffc44336f58105b69432d14302bbc19245ec569809ef773bdeb0eefcd96",
+  "reviewed": "2026-11-30"
+ },
+ "0677": {
+  "title": "The Ebers Papyrus",
+  "fit": "minor",
+  "notes": "The poem called it the oldest medical library in the world; the Kahun papyrus is older. Moldy bread working as antibiotic is uncertain; now hedged.",
+  "check": [
+   "Moldy bread remedies and their effect (UNKNOWN; identification uncertain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Removed the unproven moldy-bread claim and the 'oldest' claim, and added the heart-and-channels section and the copying from older scrolls.",
+  "original_sha256": "09343d10feccab68a905f98c0d8ca67f8a8812e6b6338a1dff4f00f7695cfac0",
+  "reviewed": "2026-11-30"
+ },
+ "0678": {
+  "title": "Minoan Painters in the Delta",
+  "fit": "minor",
+  "notes": "Date about three to six decades early by Bietak's revised dating. Poem had dolphins and flying fish, not attested at Avaris; replaced with documented scenes. Hedged whether painters were Cretan.",
+  "check": [
+   "Whether the painters were Cretan or locally trained (UNKNOWN)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Replaced unattested dolphins and flying fish with the scenes actually found, and hedged the painters' origin.",
+  "original_sha256": "26f057584743b326492b6a1665630fcd90c1f5c77509ae9dfcfd2866ca06fef6",
+  "reviewed": "2026-11-30"
+ },
+ "0679": {
+  "title": "The Walled City of Zhengzhou",
+  "fit": "minor",
+  "notes": "Poem called it China's first great walled city; earlier Neolithic walled sites exist. Changed to one of the first great Bronze Age cities.",
+  "check": [
+   "Identification with Bo or Ao (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Changed 'China's first great walled city' to a hedged claim, corrected 'three thousand years', and added piece-mould foundries and the labour the wall implies.",
+  "original_sha256": "37b60263200134dc5e14852d00d45a5d458bd54e933315c7b53e368d4d22cfbc",
+  "reviewed": "2026-11-30"
+ },
+ "0680": {
+  "title": "The First Valley Tomb",
+  "fit": "minor",
+  "notes": "Poem said pyramids were robbed within a generation; overstated. Added Ineni's real line. Which king started the valley is debated.",
+  "check": [
+   "First royal tomb in the valley (scholars disagree: Thutmose I or Amenhotep I)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added Ineni's real inscription, separated temple from tomb, softened the pyramid claim, nodded to Tutankhamun, and corrected 'five centuries'.",
+  "original_sha256": "4378ef8e89c1e4483b6486e2e0ce7cdcfda697bdf40cff0d87a9da29da6986e4",
+  "reviewed": "2026-11-30"
+ },
+ "0681": {
+  "title": "The Workmen's Village",
+  "fit": "fits",
+  "notes": "Fits. Five centuries softened to four and a half; added the shift system and the strike.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the ten-day shifts, absence notes and the strike; corrected 'five centuries'.",
+  "original_sha256": "170bfc32cd5ef933967579775bc1cb2ed932dd18435343db165337407611412e",
+  "reviewed": "2026-11-30"
+ },
+ "0682": {
+  "title": "The First Glass",
+  "fit": "minor",
+  "notes": "Poem said this was the first glass ever; glass beads are about a thousand years older. Now framed as the first glass vessels.",
+  "check": [
+   "Whether vessels began in Mesopotamia or Egypt (scholars lean Mesopotamia)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Reframed from the first glass to the first glass vessels, and added core-forming and the ritual care of the furnace.",
+  "original_sha256": "f37ecb4af623a8bc0f26e443a34401f119883009f88f0cbd55acad697877d71d",
+  "reviewed": "2026-11-30"
+ },
+ "0683": {
+  "title": "The Griffin Warrior",
+  "fit": "minor",
+  "notes": "Date about sixty years early. No bronze armour was found in this grave; replaced with the sword, sealstones and rings. The 'wolf' image is kept as interpretation.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the unattested bronze armour with the real grave goods, added the Combat Agate, and corrected the timeline of Knossos.",
+  "original_sha256": "70d4472a3bbe6c46a10894324b7c20f5dca5a0d787de8234d7fa1a92582a78f8",
+  "reviewed": "2026-11-30"
+ },
+ "0684": {
+  "title": "Idrimi of Alalakh",
+  "fit": "minor",
+  "notes": "Poem called it the first autobiography in stone; Egyptian examples are far older. The text was written by the scribe Sharruwa in Idrimi's voice. Date of the statue debated.",
+  "check": [
+   "Date of the statue relative to Idrimi's reign (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Removed 'first autobiography in stone', credited the scribe Sharruwa, and added the Mitanni oath and the text carved across the face.",
+  "original_sha256": "86fb6e8ee3e504c8b2231b3f761760597001d48d6739d3121647ff334e7c73eb",
+  "reviewed": "2026-11-30"
+ },
+ "0685": {
+  "title": "Susa, City of the Gods",
+  "fit": "minor",
+  "notes": "Poem called Susa young at this date; it was already over two thousand years old. Fixed. 'Five thousand years' corrected to about six thousand.",
+  "check": [
+   "Middle Elamite king order (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Made Susa already ancient at this date, added Inshushinak and the Susa-and-Anshan title, and corrected the city's age.",
+  "original_sha256": "e805c99a32e44e2d712387b983d7c84e2a3bd6a8d3698a2e6a41085430eba96d",
+  "reviewed": "2026-11-30"
+ },
+ "0686": {
+  "title": "The Toreador Fresco",
+  "fit": "minor",
+  "notes": "Date possibly early by up to a century. Poem said all leapers had brown skin; two are white, one red-brown. 'Four thousand years' corrected to about three and a half thousand.",
+  "check": [
+   "Gender meaning of skin colours (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the skin colours and the time span, added the fresco technique and the modern restoration.",
+  "original_sha256": "c0ed02aef68702c48ba3113ec9050ae8d1830459e9b3b771a4ffedb3145fa529",
+  "reviewed": "2026-11-30"
+ },
+ "0687": {
+  "title": "The Star Clocks",
+  "fit": "minor",
+  "notes": "Coffin star tables are Middle Kingdom, several centuries before this date. The poem now looks back at old coffins and forward to Senenmut's ceiling. 'First time anyone measured the night' softened.",
+  "check": [
+   "Identification of decans with modern stars (UNKNOWN)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Made the coffin an old object, since coffin tables are Middle Kingdom; added Senenmut's ceiling, the water clock and the origin of twenty four hours.",
+  "original_sha256": "a3e20882fdb413f7ddb503c5d0b313d748c9d8cf586578a5dac97f83789c904f",
+  "reviewed": "2026-11-30"
+ },
+ "0688": {
+  "title": "The Archives of Nuzi",
+  "fit": "minor",
+  "notes": "Region given as Syria; Nuzi is near Kirkuk in northern Iraq. Poem kept with small additions; fit is good.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added Tehip-tilla's sale-adoptions and the river ordeal, and placed Nuzi east of the Tigris.",
+  "original_sha256": "cfb7db7f83a504de96a049cfec80e7fe2251108442f26abcfea9705f9b03066b",
+  "reviewed": "2026-11-30"
+ },
+ "0689": {
+  "title": "San Lorenzo Founded",
+  "fit": "minor",
+  "notes": "Poem called it the first ceremonial centre of the Americas; Caral is older. Its growth into a centre came about three centuries after this date; poem now says so.",
+  "check": [
+   "Mother culture versus sister cultures model (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Removed 'first ceremonial centre of the Americas', set the scene at the village stage that fits the date, and added the later heads and drains as a look forward.",
+  "original_sha256": "d48340d4e3996356331bd42026fe2291948cfed16c84ae050df9c58c141248fe",
+  "reviewed": "2026-11-30"
+ },
+ "0690": {
+  "title": "Hatshepsut Takes Power",
+  "fit": "minor",
+  "notes": "Poem implied later kings in general erased her; it was mainly Thutmose III, about twenty years after her death. Fixed. She ruled about twenty two years.",
+  "check": [
+   "Identification of KV60A as Hatshepsut (some doubt)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the regency, the claim to be Amun's daughter and Thutmose III's presence; corrected the erasure to Thutmose III's late reign.",
+  "original_sha256": "899b43871e0d484717d2d1c5f8dc22ff917334aeeeea4161fdec5f12926c3d3a",
+  "reviewed": "2026-11-30"
+ },
+ "0691": {
+  "title": "The Temple of Deir el-Bahari",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with the festival, the older temple beside it, and Senenmut's hedged role.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added Mentuhotep's temple, the name Djeser Djeseru, Senenmut's hedged role, the incense trees and the Valley Festival.",
+  "original_sha256": "65460751131653f79d30f22648c6f972c20f20ab938ff6308c011cb5bbe53743",
+  "reviewed": "2026-11-30"
+ },
+ "0692": {
+  "title": "The Ships of Punt",
+  "fit": "fits",
+  "notes": "Fits. Gave Punt's rulers their names, hedged Punt's location and the route to Thebes, and changed 'enormous wife' to a respectful description.",
+  "check": [
+   "Location of Punt (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Named Parahu and Ati respectfully, added God's Land and the stilt houses, hedged the route to Thebes, and added the baboon isotope clue.",
+  "original_sha256": "8a5fe56c82ab60a91aa07b0ccd797371fc92abf115cda209fc1820764b22187c",
+  "reviewed": "2026-11-30"
+ },
+ "0693": {
+  "title": "Senenmut the Favorite",
+  "fit": "minor",
+  "notes": "Poem said he fell when she fell; he disappears from records years before her death. Fixed. Lover gossip framed as a crude ancient graffito.",
+  "check": [
+   "Senenmut's fate and burial place (UNKNOWN)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected his disappearance to before Hatshepsut's death, framed the rumour as a graffito, and added the Neferure statues and the star ceiling.",
+  "original_sha256": "34911fc07a9f706afb68973b6f79189e2fa0e59cabc00a8b7fd0f5e3cf3f3d79",
+  "reviewed": "2026-11-30"
+ },
+ "0694": {
+  "title": "The Annals of Thutmose III",
+  "fit": "fits",
+  "notes": "Fits. Added the leather-roll journal of Tjaneni, the Euphrates crossing, and the hostage princes; softened 'longest war report in history'.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added Tjaneni's leather roll, the seventeen campaigns, the Euphrates boats and the hostage princes, and a hint that the record is selective.",
+  "original_sha256": "018eb18f3115921303d7d5b2f2d95df283b7719fa38e456f6c694d0db23721db",
+  "reviewed": "2026-11-30"
+ },
+ "0695": {
+  "title": "The Battle of Megiddo",
+  "fit": "minor",
+  "notes": "Poem said the annals left out the looting; in fact they record it. Fixed. 'First battle we can date' changed to first recorded in detail.",
+  "check": [
+   "Absolute year of the battle (depends on chronology)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the claim that the annals hid the looting, added the princes hauled up the walls, the narrow-pass debate and the harvesting of fields.",
+  "original_sha256": "834a7530b0eacac11055359b4bbcaf5038878e27ce74f417f1eacad012638c58",
+  "reviewed": "2026-11-30"
+ },
+ "0696": {
+  "title": "The Botanical Garden of Karnak",
+  "fit": "fits",
+  "notes": "Fits. 'Four thousand years' corrected to about thirty four centuries; noted that not every plant is identifiable and none are individually labelled.",
+  "check": [
+   "Identification of most plants (UNKNOWN)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the real caption, named identifiable plants, hedged the imagined ones, and corrected the time span.",
+  "original_sha256": "c4c7ee9d351171341333d16c8f24cde1424f486b1b6a2de209853a40fbfa9006",
+  "reviewed": "2026-11-30"
+ },
+ "0697": {
+  "title": "The Fall of Knossos",
+  "fit": "minor",
+  "notes": "Knossos survived the fifteenth century destructions that ended other palaces; its final destruction came later. Linear A tablets are mostly from other sites. Conquest is debated; the poem now says so.",
+  "check": [
+   "Nature of the Mycenaean takeover (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Separated the 1450 BCE destructions from Knossos's later fall, removed Linear A burning at Knossos, added Linear B content, and hedged conquest.",
+  "original_sha256": "85a341abf39dc799a821a1dba845e89c77d7a611f1d65ac45ab66b3e0897c59a",
+  "reviewed": "2026-11-30"
+ },
+ "0698": {
+  "title": "The Archer King",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written; description hedges the archery claim.",
+  "check": [
+   "Whether the copper-target feat was physically possible (UNKNOWN)."
+  ],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "bade36471268787de9e16efd6fb7fcf8bcc2ff72e4f67133c2c31b605ba37d09",
+  "reviewed": "2026-11-30"
+ },
+ "0699": {
+  "title": "The Harpists of Thebes",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with the song's real theme; notes that the melody is lost.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the actual words and theme of the Harper's Songs, made clear the melody is lost, and added a closing reflection on doubt.",
+  "original_sha256": "15bed3b1c04e23ad3b0927bfc350da1c1764764c7e65443ca04869e2f6040847",
+  "reviewed": "2026-11-30"
+ },
+ "0700": {
+  "title": "The King of Alashiya Writes",
+  "fit": "misfit",
+  "notes": "The Alashiya letters date to the Amarna age, about 1360 to 1335 BCE, roughly eighty years after the entry date. Archive was at Amarna, not Thebes. Poem rewritten with the real plague apology; entry date and position need the YAML pass.",
+  "check": [
+   "Capital of Alashiya on Cyprus (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote around the real letter EA 35, with the plague of Nergal and the dead merchant, moved the archive to Amarna, and added the clay-origin clue.",
+  "original_sha256": "0e83f3711c75d220985a75b69cff5ab9e0c2b074a783386740303d188cea7e71",
+  "reviewed": "2026-11-30"
+ },
+ "0701": {
+  "title": "The Gold of Wawat",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written; description adds the annals' figures and the mines.",
+  "check": [
+   "Etymology linking Nubia and nub, gold (UNKNOWN)."
+  ],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "67153ddb3337b927eaf17bb67415be42954a150f04b93e5fa680bdd089f6d896",
+  "reviewed": "2026-11-30"
+ },
+ "0702": {
+  "title": "Tudhaliya's New Kingdom",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with the Assuwa sword; added that the recovery soon faltered before Suppiluliuma. King numbering debated.",
+  "check": [
+   "Numbering of early kings named Tudhaliya (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the Assuwa confederation and the dedicated sword, and noted the later burning of Hattusa before Suppiluliuma.",
+  "original_sha256": "72763d619ca8cccff0aab4bb711853867277250d5a20e7856a834c1a5f50cc86",
+  "reviewed": "2026-11-30"
+ },
+ "0703": {
+  "title": "The Hurrian Hymn",
+  "fit": "fits",
+  "notes": "Fits. Poem now notes that reconstructions differ, and corrects that the hymn is in Hurrian, not wedge-shaped notes alone.",
+  "check": [
+   "Correct reading of the notation (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Clarified what the notation records, noted that reconstructions differ, and named Nikkal.",
+  "original_sha256": "cf973892c68671203362b2f27ef30180894e3c74bcb5bbc2342d173448f45a83",
+  "reviewed": "2026-11-30"
+ },
+ "0704": {
+  "title": "The Dream Stela",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written; description adds the reused slab and the debated succession.",
+  "check": [
+   "Whether Thutmose IV was a younger son (scholars disagree)."
+  ],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "0e70c1cbc170e7724d2be7de22148c704d8af7a0883413c0f5469febb4582048",
+  "reviewed": "2026-11-30"
+ },
+ "0705": {
+  "title": "The Tholos Tombs",
+  "fit": "minor",
+  "notes": "Poem said the Mycenaeans called them beehive tombs; that is a modern name. Fixed. Added the relieving triangle; the greatest tholoi are later than this date.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made 'beehive tombs' a modern name, added the dromos and relieving triangle, and the record width of the Treasury of Atreus.",
+  "original_sha256": "570fabe67c2b92a7494aadccab536f8fe876cbdfb40e0b465404634cb67e5eb8",
+  "reviewed": "2026-11-30"
+ },
+ "0706": {
+  "title": "The Tablets of Ugarit",
+  "fit": "minor",
+  "notes": "Poem said every letter we read descends from Ugarit's wedges; our alphabet descends from the linear Proto-Sinaitic and Phoenician line. Fixed. Most Ugaritic texts are thirteenth century.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the descent of our alphabet to the Proto-Sinaitic and Phoenician line, keeping Ugarit as a cousin with the same letter order; added the Baal Cycle.",
+  "original_sha256": "c4140a4c1f4b9332f40616d9a7f4a6bd7e3703ad1aaa930b1da5d3f1f5d8cfdc",
+  "reviewed": "2026-11-30"
+ },
+ "0707": {
+  "title": "The Dendra Armor",
+  "fit": "fits",
+  "notes": "Fits. Poem updated with the twenty twenty two experiment showing the armour was wearable in long combat.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the neck guard and lacing, the twenty twenty two marine experiment, and Homer's memory of the boar's tusk helmet.",
+  "original_sha256": "5211020861fbdbfa05b8f0b21312aabbd48238e395c0b26323bf36ba18102ce5",
+  "reviewed": "2026-11-30"
+ },
+ "0708": {
+  "title": "Amenhotep the Magnificent",
+  "fit": "minor",
+  "notes": "Reign was about thirty eight years, not thirty; fixed. The epithet Magnificent is modern.",
+  "check": [
+   "Co-regency with Akhenaten (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the reign length, added the scarabs, the Amarna-letter line and the solar jubilees, and linked to Akhenaten.",
+  "original_sha256": "e511fd9c100e1ad0b54f9f263b57e0762ef56086490079668aaad023026b4d39",
+  "reviewed": "2026-11-30"
+ },
+ "0709": {
+  "title": "The Palace of Malqata",
+  "fit": "fits",
+  "notes": "Fits. Poem tied to the jubilee festivals; noted the Tiye lake scarab may describe a different lake.",
+  "check": [
+   "Function of Birket Habu (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Tied the palace to the jubilee, added the jar labels and vultures, and made the basin a ritual sailing harbour.",
+  "original_sha256": "c2cc3ad04472511a30f6cae9809dfd9836a835381102c59a6728f0c5353ee6f9",
+  "reviewed": "2026-11-30"
+ },
+ "0710": {
+  "title": "Queen Tiye",
+  "fit": "minor",
+  "notes": "Poem called her a commoner's daughter; her parents were non-royal provincial nobles. Thirty years corrected to about thirty eight.",
+  "check": [
+   "DNA identification of the Elder Lady (some doubt)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected her parentage from commoners to non-royal nobles, corrected the reign length, and added the sphinx image and foreign letters.",
+  "original_sha256": "c631a34afabc4c64d57535fa08ed75527dbe115a44ff67326ec57a0b04029fbf",
+  "reviewed": "2026-11-30"
+ },
+ "0711": {
+  "title": "The King's Brothers",
+  "fit": "fits",
+  "notes": "Fits. Poem kept with a small change: her brother Tushratta did later send her greetings, so 'never see home again' is an inference.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Hedged 'never see home again' and added her brother Tushratta's later greetings.",
+  "original_sha256": "4f679e24ef99be558603760f8aa4925406827d9cf2f9435530533dd4af699212",
+  "reviewed": "2026-11-30"
+ },
+ "0712": {
+  "title": "Dur-Kurigalzu",
+  "fit": "minor",
+  "notes": "Poem placed it in marshland and said it did not last; it stood on the plain near the rivers and served for about two centuries. Fixed.",
+  "check": [
+   "Whether it replaced Babylon as capital (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Moved the city out of the marshes, added reed layers and bitumen, Enlil, the Kassite background, and corrected 'it did not last'.",
+  "original_sha256": "8fc4ff6e4021445bccefbd3712bec5e1a874e42309ac997affb64a5db54e68a2",
+  "reviewed": "2026-11-30"
+ },
+ "0713": {
+  "title": "The Colossi of Memnon",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with the vanished temple and the Roman repair hedged.",
+  "check": [
+   "Which emperor repaired the statue (traditionally Septimius Severus, uncertain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the queen and mother figures, the lost temple, the Memnon myth and Hadrian's poets, and made the repair Roman rather than one named emperor.",
+  "original_sha256": "f18b7c7fc237982e54cd8800262fa16e0243a4e44ab6c47cf740a62faf32f1d2",
+  "reviewed": "2026-11-30"
+ },
+ "0714": {
+  "title": "The Amarna Letters",
+  "fit": "minor",
+  "notes": "Fits mostly. Poem now names Rib-Hadda and hedges the picture of a silent king; the letters span three reigns and Egypt did sometimes send troops.",
+  "check": [
+   "How far Egypt's Levantine control actually declined (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the real prostration formula, Rib-Hadda and Abdi-Heba, and hedged the king's silence.",
+  "original_sha256": "78f25bb958247124220a9f15bff477f4107c41c00b37f901d037408670a7e19b",
+  "reviewed": "2026-11-30"
+ },
+ "0715": {
+  "title": "Ashur Rises",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written. In his first letter he did not yet use 'brother'; the second did.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "7865e20b594de5b05641991c91b0ce82f954e3edebfc63ce55f5824308a3391e",
+  "reviewed": "2026-11-30"
+ },
+ "0716": {
+  "title": "Akhenaten's New God",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written; it already hedges 'first monotheist'. Description notes the debate on later influence.",
+  "check": [
+   "Influence on later monotheism (speculative)."
+  ],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "82a87f29e70df214d2161b8a7527321c7f5b54649993c12c736eef9ac1143180",
+  "reviewed": "2026-11-30"
+ },
+ "0717": {
+  "title": "The Hymn to the Aten",
+  "fit": "fits",
+  "notes": "Fits. Poem now places the full hymn in Ay's tomb and hedges authorship.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Placed the full hymn in Ay's tomb, hedged the king's authorship, and added the night of lions and the foreign lands watered by rain.",
+  "original_sha256": "26ccc72d9f57fe8e3288d9e26a7619278e643743f2440286dbe166d01144bad0",
+  "reviewed": "2026-11-30"
+ },
+ "0718": {
+  "title": "The City of Amarna",
+  "fit": "fits",
+  "notes": "Fits. 'Starved the rest of Egypt' replaced with the documented hardship of Amarna's own workers from the South Tombs Cemetery.",
+  "check": [
+   "Population of Amarna (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the boundary-stela vow and the South Tombs Cemetery evidence, replacing the unsupported claim that it starved Egypt.",
+  "original_sha256": "d808d150a9e63821e566d2f423800acca5789e46d7315e2593dec7036e41e16d",
+  "reviewed": "2026-11-30"
+ },
+ "0719": {
+  "title": "Nefertiti",
+  "fit": "minor",
+  "notes": "'Four thousand years' corrected to about thirty three centuries; added the empty eye socket and the find date.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the time span, added the missing eye, the discovery and the repatriation question.",
+  "original_sha256": "74244d36b0eca6f11d4b92e40e3b8d2ad0ded89278e4a652c6c09c3b0e3149d2",
+  "reviewed": "2026-11-30"
+ },
+ "0720": {
+  "title": "Suppiluliuma the Great",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with the Zannanza affair, which explains why Egyptian prisoners were in Hatti.",
+  "check": [
+   "Identity of Dahamunzu (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the sack of Washukanni, his sons as viceroys, and the Zannanza affair that led to the plague.",
+  "original_sha256": "73ea009da94ee75db9f08d489a17a5dc3c90f50ec1512fcb07668588c9f0fb65",
+  "reviewed": "2026-11-30"
+ },
+ "0721": {
+  "title": "The Baal Cycle",
+  "fit": "minor",
+  "notes": "Poem called it the oldest resurrection story we can read; the Sumerian Descent of Inanna is older. Fixed. Date of the tablets debated.",
+  "check": [
+   "Which King Niqmaddu (II or III) the scribe served (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Named Ilimilku and Anat, removed the 'oldest resurrection story' claim, and added the echo in the Hebrew psalms.",
+  "original_sha256": "68b0d9331f717f925909520cc813881114e7fa6d13ae3c1b8d5056b22bae65d5",
+  "reviewed": "2026-11-30"
+ },
+ "0722": {
+  "title": "The Sealed Tomb",
+  "fit": "minor",
+  "notes": "Poem said the seal held for three thousand years; robbers entered twice soon after burial, and the tomb was resealed. Fixed. 'Robbed within a generation' softened.",
+  "check": [
+   "Hidden chambers beyond KV62 (not confirmed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the two ancient robberies and the resealing, explained how later rubble hid the tomb, and softened the claim about other kings.",
+  "original_sha256": "41fcb44233b17c00393bfb52250d2b3055251ebe9fc8075a1ae8cfb97ac53d7b",
+  "reviewed": "2026-11-30"
+ },
+ "0723": {
+  "title": "The Boy King's Dagger",
+  "fit": "fits",
+  "notes": "Fits. Poem improved: the priests' 'knowing' it fell from heaven is hedged, and a possible Mitanni gift added.",
+  "check": [
+   "Whether this is Tushratta's gift dagger (speculative)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the possible Mitanni gift and the 2016 nickel-cobalt analysis, and removed the claim that priests knew it was meteoritic.",
+  "original_sha256": "9d1d7fdbb13712ce2999a4ec3dc06420fd0eca38432fce9aa3e931d64e4a6623",
+  "reviewed": "2026-11-30"
+ },
+ "0724": {
+  "title": "Horemheb Restores the Gods",
+  "fit": "minor",
+  "notes": "Restoration of Amun began under Tutankhamun, not first under Horemheb. Fixed. Most of Amarna city was dismantled later.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Credited the start of the restoration to Tutankhamun's reign, added the erasure from the king count, and noted the talatat survived because they were buried.",
+  "original_sha256": "6a1efe7cbe0e7ec0918fc1d35b740d94f3bb3acac3fff5b0df4d11a06e90284c",
+  "reviewed": "2026-11-30"
+ },
+ "0725": {
+  "title": "The Plague Prayers",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written. Whether the plague ended in his lifetime is not clearly recorded.",
+  "check": [
+   "Disease identity (UNKNOWN)."
+  ],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "74f39c5bcef743c9ff64f66109d2463c9a59620630c8eae955b8c471a8c5f8c3",
+  "reviewed": "2026-11-30"
+ },
+ "0726": {
+  "title": "Hattusa, City of Temples",
+  "fit": "fits",
+  "notes": "Fits. Removed the unattested bronze doors; added the many-gods policy and the debate over temple dates.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the unattested bronze doors, added the Sphinx Gate tunnel and the daily care of the gods' statues.",
+  "original_sha256": "2f199aca0639e0e6f3b13f512bbecc8ce31e430f6945416ffcd173020d55f233",
+  "reviewed": "2026-11-30"
+ },
+ "0727": {
+  "title": "The Palace of Pylos",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written; description adds the archive and gods.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "4f5ee97064b8e01fa86a4ca933380f7b75398ece262f608a209c2beea4808cc8",
+  "reviewed": "2026-11-30"
+ },
+ "0728": {
+  "title": "The Uluburun Shipwreck",
+  "fit": "minor",
+  "notes": "Poem said tin from Afghanistan; latest study points to Central Asia and Anatolia. Glass ingots came from Egypt and Mesopotamia. Cause of sinking unknown; storm made a guess.",
+  "check": [
+   "Ship's home port and destination (UNKNOWN)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the tin source and glass origin, left the cause of sinking unknown, and added the writing board and resin jars.",
+  "original_sha256": "cd7cec192154e39ce1969705afb181a6d99195feb658867c28cb46d9956a88f5",
+  "reviewed": "2026-11-30"
+ },
+ "0729": {
+  "title": "The Towers of Troy",
+  "fit": "fits",
+  "notes": "Fits. The toll theory is hedged in the poem and description.",
+  "check": [
+   "Size of the lower town and the toll theory (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Hedged the toll theory with the windbound-ships explanation, and added Alaksandu and the Ahhiyawa from Hittite records.",
+  "original_sha256": "d41de6f50a2109fa2666d7474cf63444480a33794bfb0bd5125c630fd17b5a5a",
+  "reviewed": "2026-11-30"
+ },
+ "0730": {
+  "title": "Seti's King List",
+  "fit": "fits",
+  "notes": "Fits. Poem improved by naming Tutankhamun and Ay among the omitted, and young Ramesses beside his father.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added young Ramesses, the incense offering and the full set of omitted Amarna kings.",
+  "original_sha256": "105fbe17447cd44527fafffe54e06833c6896326aa0386a2ea115c83bfd877da",
+  "reviewed": "2026-11-30"
+ },
+ "0731": {
+  "title": "The Rock Shrine of Yazilikaya",
+  "fit": "minor",
+  "notes": "Main reliefs date to Tudhaliya IV, about fifty years after this date. Figures are not all life-size, and gate buildings stood in front. Poem lightly revised.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the meeting of Teshub and Hebat, the twelve gods, the sword god, the king's embrace and the gatehouse.",
+  "original_sha256": "45f373af0cb17bc9d1a6bf99fc107edc4f56687920c811bb70a463452282d5e4",
+  "reviewed": "2026-11-30"
+ },
+ "0732": {
+  "title": "Pi-Ramesses",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written; description adds the excavated stables and the move to Tanis.",
+  "check": [
+   "Population of Pi-Ramesses (UNKNOWN)."
+  ],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "28e729e9f8e8ab04ab0cf33f2df18d8c3548717a6360de78a29094fa9f1b1a0b",
+  "reviewed": "2026-11-30"
+ },
+ "0733": {
+  "title": "The Battle of Kadesh",
+  "fit": "minor",
+  "notes": "Poem said both sides' propaganda survived; only the Egyptian battle accounts survive, with Hittite references in later texts. Fixed. Chariot numbers hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the spies, the shattered division and relief force, and corrected the claim about surviving Hittite accounts.",
+  "original_sha256": "986240ee8c174090317e33c7eb8d955e9f68ce378b773c9a6e0680b1bedbb1f4",
+  "reviewed": "2026-11-30"
+ },
+ "0734": {
+  "title": "The Clay Library of Hattusa",
+  "fit": "minor",
+  "notes": "Kikkuli's text was written for the Hittites by a Mitannian horse trainer. Many Hittite tablets were baked when made; Hattusa was largely abandoned before parts burned. Poem revised.",
+  "check": [
+   "Manner of Hattusa's end (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Attributed the horse manual to a Mitannian trainer, noted deliberate baking and the city's abandonment, and added Hrozný's decipherment.",
+  "original_sha256": "d959a5d0d021830a000eaf2f073013be2b3c42974684f6c4de663076b9446cf3",
+  "reviewed": "2026-11-30"
+ },
+ "0735": {
+  "title": "Abu Simbel",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written; 'moved the whole mountain' is poetic for moving the temple into an artificial hill.",
+  "check": [
+   "Meaning of the alignment dates (UNKNOWN)."
+  ],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "f86271110263bfb593de01f973ff78d83aa5297f3f0fcdc1666fb25ea366e26a",
+  "reviewed": "2026-11-30"
+ },
+ "0736": {
+  "title": "The First Peace Treaty",
+  "fit": "minor",
+  "notes": "Not the first treaty ever: older Mesopotamian and Syrian treaties exist. 'First woman to co-sign' softened. The quoted line was invented; replaced with a close paraphrase.",
+  "check": [
+   "Puduhepa's formal role in the treaty (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Softened 'first ever' claims, replaced the invented quotation with a paraphrase, and added the amnesty clause and the thousand gods.",
+  "original_sha256": "5484890c55c30e02f82dc2ab645d7951f914a51b161b1e7d380bfd284da504a0",
+  "reviewed": "2026-11-30"
+ },
+ "0737": {
+  "title": "The Lion Gate",
+  "fit": "minor",
+  "notes": "Paws rest on altar-like bases flanking a column, not on one altar. Heads' material unknown. 'Oldest monumental sculpture in Europe' hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the altars and column, left the heads' material unknown, hedged the 'oldest' claim, and added the Cyclopean walls.",
+  "original_sha256": "437e84b4537e4192f7e8a149bbd7158433cd69b89f149ec3ff8fe8c5a89da971",
+  "reviewed": "2026-11-30"
+ },
+ "0738": {
+  "title": "The Oracle Bones",
+  "fit": "fits",
+  "notes": "Fits. Poem revised to hedge 'largest archive' and 'first writing', and to show paired statements.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Showed the paired positive and negative charges, the drilled hollows, and hedged 'first writing' and 'largest archive'.",
+  "original_sha256": "7f48e7de71372e9ecda6deb5be2f54f133e6d983688228ed2dfa12a5def5130d",
+  "reviewed": "2026-11-30"
+ },
+ "0739": {
+  "title": "The Ziggurat of Chogha Zanbil",
+  "fit": "minor",
+  "notes": "The ziggurat appears to have been completed; it was the city around it that was left unfinished. Fixed. King's dates debated.",
+  "check": [
+   "Untash-Napirisha's dates (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Corrected 'never finished' to the unfinished city, named the two gods, and added the inscribed bricks and the Assyrian sack.",
+  "original_sha256": "09e1534b276f3f566488d93a292076acc2f87eff05770e0fcebf52831b7dd7de",
+  "reviewed": "2026-11-30"
+ },
+ "0740": {
+  "title": "The Copper Mines of Timna",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with the local Midianite workers and the copper snake left after the Egyptians departed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the local workers, the Lady of Turquoise title and the later Midianite tent shrine with its copper snake.",
+  "original_sha256": "64bd87c01c6647f04d6a6bbd4427ee4631938af1e2fba729d8421809fef3a021",
+  "reviewed": "2026-11-30"
+ },
+ "0741": {
+  "title": "The Treasury of Atreus",
+  "fit": "fits",
+  "notes": "Fits. Height corrected to about forty four feet; added the lintel and facade fragments in London.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the height, added the thirty three rings, the great lintel and the facade fragments now in London.",
+  "original_sha256": "7a5a603a05104482f85f60ae7979f0fd8f75186b759698b629d9f8a2f772ee70",
+  "reviewed": "2026-11-30"
+ },
+ "0742": {
+  "title": "The Stele That Names Israel",
+  "fit": "fits",
+  "notes": "Fits. Poem improved: Israel is marked as a people, not a land; 'first time in history' hedged to earliest widely accepted mention.",
+  "check": [
+   "Berlin pedestal possible earlier mention (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the cities named before Israel, the people-sign versus town-sign detail, and hedged 'first time in history'.",
+  "original_sha256": "5352b87545c07efb6a025b5509e14bd693b068a5c58d8a66c9eff204b687b2ff",
+  "reviewed": "2026-11-30"
+ },
+ "0743": {
+  "title": "The Tomb of Fu Hao",
+  "fit": "fits",
+  "notes": "Fits. 'A dozen enemies' reduced to the four peoples named; numbers of objects corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Named the peoples she fought, added the axes with her name and Wu Ding's oracles after her death, and kept the sacrifices.",
+  "original_sha256": "e41da0107ea3faf763983a8790d834d1f8584327bdeb708006a68b746f6188b1",
+  "reviewed": "2026-11-30"
+ },
+ "0744": {
+  "title": "After the Storm Ships",
+  "fit": "minor",
+  "notes": "No naval battle in the delta is recorded at this date; Merneptah's battle of about 1208 BCE was on land in the western delta, and Ramesses III's naval battle came around 1177. Poem rewritten to fit Merneptah's war's aftermath. YAML date and era label need the YAML pass.",
+  "check": [
+   "Exact date of this scene (between Merneptah and Ramesses III; UNKNOWN)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewrote around Merneptah's land battle in the western delta, with families among the invaders, and foreshadowed the later sea battle.",
+  "original_sha256": "01dc0d278ca39bebb78e1d2108a1ce16156f5edaed3e3f6563bf92a725cd7646",
+  "reviewed": "2026-11-30"
+ },
+ "0745": {
+  "title": "Five Cities on the Sand",
+  "fit": "minor",
+  "notes": "Fits mostly; the settlement is usually dated about two decades after this entry's date. Poem improved with families and ox-carts and the DNA evidence of mixing.",
+  "check": [
+   "Origin of the Philistines (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added ox-carts and families, the central hearth tradition, and the genetic evidence of mixing within a few generations.",
+  "original_sha256": "035c6dbdbad3023e17cb6c1aeb4e02a58f359d5b2091ecff605dcd2e86a7654c",
+  "reviewed": "2026-11-30"
+ },
+ "0746": {
+  "title": "Villages in the Hills",
+  "fit": "fits",
+  "notes": "Fits. Poem's 'chimneys' are anachronistic; houses vented smoke through roof openings. Fixed; added four-room houses and cisterns.",
+  "check": [
+   "Origins of the highland settlers (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Replaced anachronistic chimneys with smoke through the roofs, and added four-room houses, cisterns, storage jars and the absence of pork.",
+  "original_sha256": "827eb19976ce19dbc8f182932d95014d04605cb4e0b1fe13a0be93e3c02e7e32",
+  "reviewed": "2026-11-30"
+ },
+ "0747": {
+  "title": "The Libyans Stay",
+  "fit": "minor",
+  "notes": "Most Libyans came as invaders and captives, then were settled as soldier-colonists, rather than as hired mercenaries. Poem revised; added the later Libyan dynasty.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed mercenaries to settled captives and soldier-colonists, added branding and genealogy, and foresaw Shoshenq's dynasty.",
+  "original_sha256": "ade415bae1e7cce97fb91940d123f253f176f79323db4af3b63d1ae519519739",
+  "reviewed": "2026-11-30"
+ },
+ "0748": {
+  "title": "Ugarit's Silent Harbor",
+  "fit": "fits",
+  "notes": "Fits. Poem kept with an added line from Ammurapi's letter. The old fisherman is imagined.",
+  "check": [
+   "Identity of the attackers (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added a paraphrase of Ammurapi's last letter to Alashiya.",
+  "original_sha256": "9785f6ab83bf2116556894f2be3511865da263a92a6ce1dc1263747d53fc5bed",
+  "reviewed": "2026-11-30"
+ },
+ "0749": {
+  "title": "Smiths Move Inland",
+  "fit": "minor",
+  "notes": "Evidence shows a mix of abandonment, short-lived hilltop refuges and rebuilt coastal towns rather than a simple move inland. Poem revised to fit; added early iron.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made the move partial and added the early Cypriot iron knife, replacing a simple flight inland.",
+  "original_sha256": "463add6d318f6cc0a402583ca48f89ffbe3b29e54c84d1c70f36362c0f2eb1ae",
+  "reviewed": "2026-11-30"
+ },
+ "0750": {
+  "title": "Sheep in the Palace Court",
+  "fit": "fits",
+  "notes": "Fits as an image; people still lived in the citadel after the palace's fall. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "9bcfed94f1d4c58b36639cca6edc961f5970d673fabf16e5f1011351a55d6288",
+  "reviewed": "2026-11-30"
+ },
+ "0751": {
+  "title": "New Plows at Gordium",
+  "fit": "minor",
+  "notes": "Clear evidence for the newcomers at Gordion starts about 1100 BCE, and Hittite terraces at Gordion are not attested. Poem revised.",
+  "check": [
+   "Date and scale of Phrygian arrival (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Moved the settlers a generation or two later, removed unattested Hittite terraces, and added handmade pottery, half-sunken houses and Midas.",
+  "original_sha256": "87e06c5de8ff2c80ae031459d72101eb37c7a8b54a75b66e700d8c46cbfb3771",
+  "reviewed": "2026-11-30"
+ },
+ "0752": {
+  "title": "The Mushki Come Down",
+  "fit": "misfit",
+  "notes": "The Mushki are first recorded about 1115 BCE in the upper Tigris, about sixty years later and far east of Hattusa; no source places them at Hattusa. Poem rewritten: unnamed herders in the empty capital, with the Mushki seen from Assyria. Entry title and date need the YAML pass.",
+  "check": [
+   "Origins of the Mushki (UNKNOWN)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Removed the unattested Mushki at Hattusa, kept unnamed herders in the empty city, and placed the first Mushki record correctly with Tiglath-pileser I.",
+  "original_sha256": "5a5010c3f3f0522aca16ffbd2575e1b295d65597bc514228e355783d23762cdb",
+  "reviewed": "2026-11-30"
+ },
+ "0753": {
+  "title": "Battle of the Delta",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with grappling hooks and bird-headed ships; noted Egypt held but lost its empire soon after.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added grappling hooks and bird-headed prows from the Medinet Habu relief, and a closing note on the loss of empire.",
+  "original_sha256": "902dd1687d7c5eecf26f5a33a3fa790dbe7e037cb8bf2eb9ed7ceb1a5b25f4b4",
+  "reviewed": "2026-11-30"
  }
 }
