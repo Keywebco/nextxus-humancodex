@@ -22,7 +22,7 @@ Next run: read PLAN.md, then continue from the "Next start" line below.
 
 Totals: 280 of 4,300 done. Vol 2: 280 of 800. revised-2b.json full (0594-0633); revised-2c.json full (0634-0673); revised-2d.json full (0674-0713); revised-2e.json full (0714-0753); revised-2f.json full (0754-0793); revised-2g.json full (0794-0833); revised-2h.json full (0834-0873).
 
-Next start: Vol 2 entry 0874 into revised-2i.json (0874-0913), then revised-2j.json from 0914. Reader note: library/library.js now loads overlay suffixes b-z (extended 2026-11-30 with the 0834-0873 push); it stops at the first missing file, so never skip a letter.
+Next start: Vol 2 entry 0954 into revised-2k.json (0954-0993), then revised-2l.json from 0994. CLAIMED, IN PROGRESS (do not write): 0874-0913 into revised-2i.json and 0914-0953 into revised-2j.json, claimed by the interactive run at 10:30 AM CST 2026-11-30. A scheduled run must NOT write revised-2k.json until revised-2i.json and revised-2j.json exist on the branch (the reader stops at the first missing file); if they are still missing, stop and report. Reader note: library/library.js now loads overlay suffixes b-z; it stops at the first missing file, so never skip a letter.
 
 
 Quality note: aim for 280 or more description words per entry (0674-0713 min 285 avg 306; 0714-0753 min 280 avg 293; 0754-0793 min 280 avg 292; 0794-0833 min 280 avg 292; 0834-0873 min 280 avg 290). From 0744 the YAML era label is 'Iron Age (early)' and poems are shorter; keep the same depth.
