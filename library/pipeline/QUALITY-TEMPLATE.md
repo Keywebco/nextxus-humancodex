@@ -36,6 +36,13 @@ Total description: about 280 to 450 words.
 - Plain spoken English that reads well aloud (Roger listens by voice). Spell numbers in
   a way a screen reader says cleanly. No emoji.
 - Write Next-Xus with the hyphen in any new text.
+- Disputed dates and timelines (Roger, 2026-11-30 12:49 PM CST): wherever historians
+  disagree about a date or timeline, the description must say so plainly and give the main
+  views, for example the traditional biblical dates against the archaeological dates, or a
+  ruler's competing chronologies. Put it in `context` as a sentence starting "Dating:"
+  ("Dating: historians disagree on ... The main views are ..."). When the date is firm,
+  a short "Dating: ... is not disputed" is welcome but optional. Never present one side of
+  a live dispute as settled, in the description or in the poem.
 
 ## Era-fit review (per entry, `library/review/vol-N.json`)
 

@@ -6,7 +6,7 @@ title, era, date, region and short summary (as before), then the poem as the rea
 (the revised overlay's poem when one exists, otherwise the YAML poem), then the revised
 description sections and announcement, so new wording is searchable.
 Overlays are resolved in the reader's own order: revised-V.json, then revised-Vb..z.json
-(stopping at the first missing letter), then revised-V-9.json upward (stopping at the first gap).
+(skipping one missing letter, stopping after two in a row), then revised-V-9.json upward (stopping at the first gap).
 Usage: python3 pipeline/build_search.py   (run inside library/)
 """
 import json, os, unicodedata, yaml
@@ -15,8 +15,13 @@ SECT = ["event","context","worldview","figures","significance","study","announce
 def fold(s): return "".join(c for c in unicodedata.normalize("NFD", str(s or "")) if not ("\u0300" <= c <= "\u036f")).lower()
 def overlays(v):
     names = [f"revised-{v}.json"]
+    miss = 0  # like the reader: skip one missing letter, stop after two in a row
     for c in "bcdefghijklmnopqrstuvwxyz":
-        if not os.path.exists(f"data/revised-{v}{c}.json"): break
+        if not os.path.exists(f"data/revised-{v}{c}.json"):
+            miss += 1
+            if miss >= 2: break
+            continue
+        miss = 0
         names.append(f"revised-{v}{c}.json")
     j = 9
     while os.path.exists(f"data/revised-{v}-{j}.json") and j <= 80:
