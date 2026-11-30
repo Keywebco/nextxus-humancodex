@@ -1702,5 +1702,415 @@
   "poem_change": "Added grappling hooks and bird-headed prows from the Medinet Habu relief, and a closing note on the loss of empire.",
   "original_sha256": "902dd1687d7c5eecf26f5a33a3fa790dbe7e037cb8bf2eb9ed7ceb1a5b25f4b4",
   "reviewed": "2026-11-30"
+ },
+ "0754": {
+  "title": "Mothers Count the Living",
+  "fit": "fits",
+  "notes": "Fits as an imagined scene; no specific event is claimed. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "3b7b1aec305a0f1946edd8c776fd4921eccc26568a1314cb4bb04d4cd91395e4",
+  "reviewed": "2026-11-30"
+ },
+ "0755": {
+  "title": "The Workmen's Village Endures",
+  "fit": "fits",
+  "notes": "Fits. Poem improved with the strike over late rations, which belongs to this period.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Added the year 29 strike over late rations, the defining event of the village in this period.",
+  "original_sha256": "be3f250da3e7265ae89ba224ed410f3f3c43f8dc13e4ead6d90829aa9184b8a7",
+  "reviewed": "2026-11-30"
+ },
+ "0756": {
+  "title": "Gold Road South",
+  "fit": "minor",
+  "notes": "At this date Egyptian forts and garrisons were still active; they were abandoned around 1080. Poem revised to show thinning garrisons, not ruins.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed the ruined forts to thinning garrisons, which fits the date, and foretold the viceroy's later withdrawal.",
+  "original_sha256": "ae6f94130eda630a4ca272c37f5db54067d4be591c0d130609c6f77bd11bd279",
+  "reviewed": "2026-11-30"
+ },
+ "0757": {
+  "title": "Byblos Builds Again",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written. Byblos was not destroyed, so 'builds again' means recovery of trade.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "446287ce7081672cb13cc0ab56c5e46c5b8cd8a4b862599dd139ede63f7d7b41",
+  "reviewed": "2026-11-30"
+ },
+ "0758": {
+  "title": "Huts of Wattle and Clay",
+  "fit": "minor",
+  "notes": "Fits the Final Bronze Age; the YAML era label 'Iron Age' is early for Italy. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "d4cd3a72d9fcd23ab654df666d8c9db7a75d2fdbcd48573f6e490a1725089337",
+  "reviewed": "2026-11-30"
+ },
+ "0759": {
+  "title": "The Potter's Zigzag",
+  "fit": "fits",
+  "notes": "Fits as an imagined scene; description notes that styles grew from many potters. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "762b1b542a868551b79e4cc8f6f866f97c78259ba6da80eb09e2d06476911984",
+  "reviewed": "2026-11-30"
+ },
+ "0760": {
+  "title": "Silver from Tartessos",
+  "fit": "misfit",
+  "notes": "Eastern traders loading Tartessian silver belongs to the ninth century BCE or later, about two centuries after this date. Poem rewritten to the local Late Bronze Age miners, with the eastern ships foretold. Entry date needs the YAML pass.",
+  "check": [
+   "Date of first Phoenician contact with Iberia (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Removed eastern traders at this date, rewrote around local Late Bronze Age miners and warrior stelae, and foretold the Phoenician arrival.",
+  "original_sha256": "42f730234e749f21c518dd2d88936a5b9121391b734307a237e8d90b36094bc9",
+  "reviewed": "2026-11-30"
+ },
+ "0761": {
+  "title": "A Child's Clay Toy",
+  "fit": "fits",
+  "notes": "Fits as an imagined scene. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "39122bdc3985978458a2f5e58f1386125ccec98b81767f6b8d8d6d1963a75b6c",
+  "reviewed": "2026-11-30"
+ },
+ "0762": {
+  "title": "The Purple Vats",
+  "fit": "fits",
+  "notes": "Fits. Poem kept; 'ten thousand shells for one cloak' understates the numbers; description gives estimates.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "9594a67d2f4b12b87053b28011a3c3ebe2faaaa7cfb8e6bac9ca34a0dc747dfa",
+  "reviewed": "2026-11-30"
+ },
+ "0763": {
+  "title": "Iron Comes Quietly",
+  "fit": "minor",
+  "notes": "Plain wrought iron is not harder than bronze; the edge must be carburised. Poem revised to make the smith's edge steel.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made the hard edge carburised and quenched steel, since plain wrought iron is softer than bronze, and made the change gradual.",
+  "original_sha256": "6b24ed3f7ee95d19ff89e1d975ff26dbc1c3571fc984c8802eb85e7137490f1c",
+  "reviewed": "2026-11-30"
+ },
+ "0764": {
+  "title": "Priests of Amun Rise",
+  "fit": "minor",
+  "notes": "'The temple owned more than the crown' overstated; Amun held perhaps a tenth of farmland. Poem revised.",
+  "check": [
+   "Share of land held by temples (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Softened the land claim, added the hereditary priestly offices and the high priest carved at the king's scale.",
+  "original_sha256": "cdbba97682167d8f2d30b9e8ab06fac2f97c225b3001248c523b2695fc292963",
+  "reviewed": "2026-11-30"
+ },
+ "0765": {
+  "title": "Arameans on the Euphrates",
+  "fit": "minor",
+  "notes": "Camels are anachronistic at this date in this region; domesticated camels appear in the Levant in the tenth century. Poem revised with donkeys and sheep.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced anachronistic camels with donkeys and sheep, and added the Assyrian river crossings.",
+  "original_sha256": "e868ba14e8818b25a23d679d08a8e503b70f3c656de15375817b03c28693992e",
+  "reviewed": "2026-11-30"
+ },
+ "0766": {
+  "title": "Tablets Copied by Lamplight",
+  "fit": "fits",
+  "notes": "Fits. Poem revised: the main Gilgamesh of this period was Akkadian, with Sumerian texts copied bilingually.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made Gilgamesh the Akkadian standard version with bilingual Sumerian copying, and added the colophon with its curse.",
+  "original_sha256": "01534015c2401593004b9b85837fd30ad76d7d59c1d824c6c000bb6b3985c2a6",
+  "reviewed": "2026-11-30"
+ },
+ "0767": {
+  "title": "Cedar for Pharaoh",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "6d6706a42c7fc411218b659850d5d57d4eb397c429a8378416d21eea3c6c4ace",
+  "reviewed": "2026-11-30"
+ },
+ "0768": {
+  "title": "Iron in the Village Forge",
+  "fit": "minor",
+  "notes": "Iron ploughshares appear about two centuries later; early Cypriot iron is mostly knives. Poem revised to an iron knife and a bronze-tipped ard.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the anachronistic iron ploughshare with an early iron knife, the typical early Cypriot iron object, and a bronze-tipped ard.",
+  "original_sha256": "23a57d9368a125fb367a551aa4df2f75db1d21debf837d30b3b961958ff62942",
+  "reviewed": "2026-11-30"
+ },
+ "0769": {
+  "title": "Pit Houses at Nichoria",
+  "fit": "minor",
+  "notes": "Nichoria's Dark Age houses were apsidal and oval, of mud brick and thatch, not pit houses; main resettlement about 1075 BCE. Poem revised; date needs the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced pit houses with Nichoria's apsidal mud-brick houses and added the chief's feasting house.",
+  "original_sha256": "cc712aa84dba49dc7ce7b78b84f9c9bbbc08f485a1de089fac55487673ba7cd4",
+  "reviewed": "2026-11-30"
+ },
+ "0770": {
+  "title": "Hymns of the Families",
+  "fit": "fits",
+  "notes": "Fits; the family books are usually dated somewhat earlier than this entry. Poem revised to remove the Homeric phrase 'rosy-fingered'.",
+  "check": [
+   "Dating of the Rigveda (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the Homeric epithet with a Vedic image of Ushas, added Agni carrying offerings, and described the recitation patterns.",
+  "original_sha256": "76e431d14776cde3b68b6230a56760a0d8fd52ece937a92147c5addfb39e5953",
+  "reviewed": "2026-11-30"
+ },
+ "0771": {
+  "title": "Chalk Hill Forts",
+  "fit": "minor",
+  "notes": "Hillforts proper are mostly later; early Late Bronze Age enclosures such as Rams Hill fit. Poem kept with description context.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "4fced0879bf617689cf2d23558d554eb3a2ef86ce6a49f8409a81dd608a82fc9",
+  "reviewed": "2026-11-30"
+ },
+ "0772": {
+  "title": "Ashur's Young King",
+  "fit": "minor",
+  "notes": "No boy king is recorded; the king at this date was Ashur-resh-ishi I, and his son Tiglath-pileser I later reached the sea. Invented quotation removed. Poem rewritten around the prince.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the unrecorded boy king and invented quote, and rebuilt the poem around Ashur-resh-ishi I and his son Tiglath-pileser I.",
+  "original_sha256": "7e00764b75ec7461ba8d9c2bad744c6c8e9e1c08c95ae3165aaeb1adbb7edae4",
+  "reviewed": "2026-11-30"
+ },
+ "0773": {
+  "title": "Incense for the Gods",
+  "fit": "minor",
+  "notes": "The great rock-cut shrines at Napata are later Kushite works; at this date the New Kingdom temple stood at the foot of the mountain. Poem lightly revised.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Placed the rite at the New Kingdom temple at the foot of Gebel Barkal rather than later rock shrines, and added the cobra pinnacle.",
+  "original_sha256": "bc12e48dbbcf6da7541de638cd289b4340b6e40861708621bc8b60c00741dd5a",
+  "reviewed": "2026-11-30"
+ },
+ "0774": {
+  "title": "The Alphabet Perfected",
+  "fit": "minor",
+  "notes": "The letter order was already centuries old; not every alphabet in the world descends from it. Poem revised.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made the letter order already ancient, kept the scribes refining the shapes, and limited the descent claim to the alphabets that truly derive from it.",
+  "original_sha256": "99f0d329a0f2c95f07dd2119a62b86cb3a09830f6a97c60482e188a373eea293",
+  "reviewed": "2026-11-30"
+ },
+ "0775": {
+  "title": "The First Hut Urn",
+  "fit": "minor",
+  "notes": "Hut urns are mostly about 1000 to 750 BCE; the earliest are late eleventh to tenth century, so the date is somewhat early. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "843de60dccded728d019c721b3409c6e42b7c2dfdc00cebfc4189825ed94c8f6",
+  "reviewed": "2026-11-30"
+ },
+ "0776": {
+  "title": "Heads in the Swamp",
+  "fit": "fits",
+  "notes": "Fits. Poem revised: the stones weighed many tonnes, far more than twenty men.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the weight of the boulders, added river transport and the recarving of thrones.",
+  "original_sha256": "9e8c00e4a756ab13bfaa00479843bff2a33b64bcbde5fe991d582c72502a0657",
+  "reviewed": "2026-11-30"
+ },
+ "0777": {
+  "title": "Wool and the Loom",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "01a00ea29a4796cb53564b480cdbb9dc75816b92c45ef9d31336d10ab7f930bd",
+  "reviewed": "2026-11-30"
+ },
+ "0778": {
+  "title": "Tiglath-Pileser Marches West",
+  "fit": "fits",
+  "notes": "Fits. Poem revised: the weapon-washing gesture belongs to other kings; Tiglath-pileser's texts record a sea voyage and a sea-creature hunt.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the weapon-washing gesture with the recorded voyage on Arwad's ships and the nahiru hunt, and added the twenty eight crossings.",
+  "original_sha256": "81c4373cccd9a7ed1cf2716efc28442e657ef4be2a3ca194f3d0771f87b1c5da",
+  "reviewed": "2026-11-30"
+ },
+ "0779": {
+  "title": "Glass from Sidon",
+  "fit": "misfit",
+  "notes": "Glassblowing was invented about a thousand years later; glassmaking had largely collapsed at this date. Poem rewritten around the lost art, with a nod to future Sidonian glassblowers. Entry needs the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed glassblowing, a thousand-year anachronism; rewrote around the collapse of Late Bronze Age glassmaking and Sidon's much later fame.",
+  "original_sha256": "f2e394609bb064019ad4ec3777d80d04a4c1b972857d6429d38b8493786af3be",
+  "reviewed": "2026-11-30"
+ },
+ "0780": {
+  "title": "Gadir on the Island",
+  "fit": "minor",
+  "notes": "The date matches ancient tradition but archaeology places the founding in the ninth or eighth century. Poem revised to show both.",
+  "check": [
+   "Founding date of Gadir (tradition versus archaeology)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added Melqart and noted the gap between the traditional founding date and the archaeological evidence.",
+  "original_sha256": "df68ae94c52c172bc11856326b42bf160430cfb9d06337134aa36d996d3e6eb3",
+  "reviewed": "2026-11-30"
+ },
+ "0781": {
+  "title": "Millet in the Wei Valley",
+  "fit": "fits",
+  "notes": "Fits. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "599abcaae34c95f851cf49f34c510f5d14be34ccc06938b80407eab905eca13a",
+  "reviewed": "2026-11-30"
+ },
+ "0782": {
+  "title": "The Cowherd's Song",
+  "fit": "fits",
+  "notes": "Fits as an imagined scene. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "10009984ac42e5548b1ac0c0a34a975dcaf45dbdbd6b641f16b56af0def5ed19",
+  "reviewed": "2026-11-30"
+ },
+ "0783": {
+  "title": "Silver Coffins at Tanis",
+  "fit": "misfit",
+  "notes": "The Tanis silver coffins date to about 1040 to 990 BCE, sixty years or more after this date, and silver was rarer and often more precious than gold in Egypt, not a substitute. Poem rewritten; entry date needs the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the misunderstanding that silver was a cheap substitute; silver was rarer than gold in Egypt. Added the temple-enclosure burial and the gold mask beneath.",
+  "original_sha256": "20dcaadbe83c2dedc30196e6d789266bd693df6a5118391a3381dc2f9f113138",
+  "reviewed": "2026-11-30"
+ },
+ "0784": {
+  "title": "The First Iron Sword",
+  "fit": "minor",
+  "notes": "Long iron swords are later; at this date iron daggers and knives were novelties, and bronze swords remained common for centuries. Poem revised.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Shortened the blade to a dagger, which fits the date, and made the change from bronze gradual.",
+  "original_sha256": "a6b56d2e9729a8b07c4dd499b0cb6f3f0f11d508ef13c96b7d13f28f4ceede0e",
+  "reviewed": "2026-11-30"
+ },
+ "0785": {
+  "title": "The Urnfield Fires",
+  "fit": "fits",
+  "notes": "Fits the Late Bronze Age; the YAML era label 'Iron Age' is early for central Europe. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "bf134582da479b3828b3e44ac4e39e0c51f83d9924d141e29d66f1f3c5924a7c",
+  "reviewed": "2026-11-30"
+ },
+ "0786": {
+  "title": "Iron Pins for Brides",
+  "fit": "fits",
+  "notes": "Fits. Poem kept; the wedding setting is imaginative.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "b5b40d1f71d75eb14385cfec82140d09076cd1fb585d241d695cd1c6cba9c8a9",
+  "reviewed": "2026-11-30"
+ },
+ "0787": {
+  "title": "Caravans of the Arameans",
+  "fit": "minor",
+  "notes": "Camel caravans and an Aramaean Damascus belong to later centuries. Poem revised with donkeys and without naming Damascus as a kingdom.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced anachronistic camel trains with donkeys, and foretold the later camels and Aramaean kingdoms.",
+  "original_sha256": "c834237e4dfbaabc9ff8c8fa92f3b561e1b37ee9a0d501aa8cae04704305e391",
+  "reviewed": "2026-11-30"
+ },
+ "0788": {
+  "title": "Bronze Helmets of Villanova",
+  "fit": "misfit",
+  "notes": "Villanovan crested helmets date to about 900 to 700 BCE, about two centuries after this date. Poem rewritten to a Final Bronze Age chief with sword and sheet-bronze, foreseeing later helmets. Entry date and title need the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced the anachronistic Villanovan helmet with a Final Bronze Age sword and sheet-bronze bowl, and foresaw the later crested helmets.",
+  "original_sha256": "af1545b273deff693db8d5ee12bc6e2d205be6eb0c0e5daee724f9bd244940eb",
+  "reviewed": "2026-11-30"
+ },
+ "0789": {
+  "title": "The Philistine Monopoly",
+  "fit": "minor",
+  "notes": "The monopoly comes from First Samuel and is not clearly supported by archaeology; poem revised to frame it as the farmers' account and mention the pim.",
+  "check": [
+   "Historicity of a Philistine iron monopoly (scholars disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Added the pim price from First Samuel and framed the monopoly as the farmers' account rather than proven fact.",
+  "original_sha256": "0c56a6cfad7c73ff5aae8bac1004e9611ff19478724661343edcc530cb2a5b6d",
+  "reviewed": "2026-11-30"
+ },
+ "0790": {
+  "title": "God's Wife of Amun",
+  "fit": "minor",
+  "notes": "The office is older, and its celibate, powerful form developed from about 1050 BCE and peaked centuries later. Poem revised to show the beginning of that change.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made the office old but its celibate, adoptive form new, and placed its greatest power in later centuries.",
+  "original_sha256": "4b6f6cdad05ae3e59d0f137ea3ca714a65d8b3b538ccd30b4829ffc89e886145",
+  "reviewed": "2026-11-30"
+ },
+ "0791": {
+  "title": "Ebony and Ivory",
+  "fit": "fits",
+  "notes": "Fits. Poem corrected a direction slip: goods from Nubia came down the river to Egypt.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected 'up the river' to 'down the river', named blackwood, and added the viceroy's war of this date.",
+  "original_sha256": "e0079e559a917de4fe9a3f80cf342230c9898c3e4057114c143f79851b96d42b",
+  "reviewed": "2026-11-30"
+ },
+ "0792": {
+  "title": "The Ballgame Begins",
+  "fit": "minor",
+  "notes": "The game began centuries earlier, and stone rings are more than a thousand years later. Poem revised: no rings, and the game already old.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the stone rings, a thousand-year anachronism; made the game already old, added the rubber recipe, and removed the unproven body count.",
+  "original_sha256": "1fdf4bb65ffc2f7ad64d9ca4c1bb7262e5c75059632ce1ca1983af6d65f676f1",
+  "reviewed": "2026-11-30"
+ },
+ "0793": {
+  "title": "Harvest Songs",
+  "fit": "fits",
+  "notes": "Fits as an imagined scene. Poem kept as written.",
+  "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "ba0442f2e065294d0d57cc70fa0622159a30a5c71a944f3840c35a8c4c6a1b0b",
+  "reviewed": "2026-11-30"
  }
 }
