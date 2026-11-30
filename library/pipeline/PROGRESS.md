@@ -13,10 +13,15 @@ Next run: read PLAN.md, then continue from the "Next start" line below.
 
 | 2026-11-30 | batches/vol2-0654-0673.json | 0654-0673 (20) | revised-2c.json | 17 | 1 misfit (0663) | 0663 Aleppo Falls: YAML date c. 1630 BCE and credit to Hattusili I; Aleppo fell to Mursili I about 1595 BCE, poem rewritten, entry date and position need the YAML pass. Other fixes: Mitanni (no team burials; Kikkuli is Hittite), Thera (Akrotiri Cycladic; Crete lasted another century), Seqenenre (2021 CT study), Sealand (removed invented details) |
 
-Totals: 80 of 4,300 done. Vol 2: 80 of 800. revised-2b.json full (0594-0633); revised-2c.json full (0634-0673).
+| 2026-11-30 | batches/vol2-0674-0713.json | 0674-0713 (40) | revised-2d.json | 37 | 1 misfit (0700) | 0700 King of Alashiya: the Alashiya letters are Amarna-age (about 1360-1335 BCE), about eighty years after the YAML date; poem rewritten around letter EA 35, entry date needs the YAML pass. Other fixes: 0676 viceroy title honorific; 0677 Kahun papyrus older than Ebers; 0683 no armour in Griffin Warrior grave; 0687 coffin star tables are Middle Kingdom; 0688 Nuzi is in Iraq not Syria; 0689 Caral older than San Lorenzo; 0693 Senenmut vanished before Hatshepsut died; 0695 annals do record the looting; 0697 Knossos survived 1450 BCE; 0706 our alphabet descends from Proto-Sinaitic/Phoenician, not Ugarit; 0708 and 0710 reign about 38 years; 0712 not marshland. Avg 306 words, min 285 |
 
-Next start: Vol 2 entry 0674 into revised-2d.json (0674-0713), then revised-2e.json from 0714.
+| 2026-11-30 | batches/vol2-0714-0753.json | 0714-0753 (40) | revised-2e.json | 33 | 1 misfit (0752) | 0752 The Mushki Come Down: Mushki first recorded about 1115 BCE on the upper Tigris (Tiglath-pileser I), about sixty years later and far from Hattusa; poem rewritten with unnamed herders, title and date need the YAML pass. 0744 rewritten to Merneptah's land war (no delta sea battle at 1199). Other fixes: 0721 Inanna's Descent older than the Baal Cycle; 0722 Tutankhamun's tomb robbed twice and resealed; 0724 restoration began under Tutankhamun; 0728 Uluburun tin from Central Asia and Anatolia; 0731 Yazilikaya reliefs are Tudhaliya IV; 0733 no Hittite battle account survives; 0734 Hattusa abandoned before burning; 0736 not the first treaty ever, invented quote replaced; 0739 Chogha Zanbil's city, not tower, unfinished; 0746 no chimneys; 0747 Libyans settled captives; 0751 Phrygians at Gordion about 1100. Avg 293 words, min 280 |
 
-Quality note for the next run: batch 0654-0673 averaged 275 description words (min 252), a little under the template's 280 target; aim for 280 or more per entry.
+Totals: 160 of 4,300 done. Vol 2: 160 of 800. revised-2b.json full (0594-0633); revised-2c.json full (0634-0673); revised-2d.json full (0674-0713); revised-2e.json full (0714-0753).
+
+Next start: Vol 2 entry 0754 into revised-2f.json (0754-0793), then revised-2g.json from 0794.
+
+
+Quality note: aim for 280 or more description words per entry (0674-0713 min 285 avg 306; 0714-0753 min 280 avg 293). From 0744 the YAML era label is 'Iron Age (early)' and poems are shorter; keep the same depth.
 
 Known follow-up: a YAML metadata pass to correct dates flagged in review/vol-2.json (the YAML itself has not been edited).
