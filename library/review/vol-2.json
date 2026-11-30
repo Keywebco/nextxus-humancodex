@@ -1,40 +1,55 @@
 {
  "0594": {
   "title": "The Chariot Is Born",
-  "fit": "minor",
-  "notes": "Fits its era and thinking. One detail: the poem gives the wheel four spokes. Sintashta wheels had roughly eight to twelve spokes; four-spoked wheels are typical of early Near Eastern and Egyptian chariots. Poetic licence, not worth rewriting, but noted.",
+  "fit": "fits",
+  "notes": "Original flag: Fits its era and thinking. One detail: the poem gives the wheel four spokes. Sintashta wheels had roughly eight to twelve spokes; four-spoked wheels are typical of early Near Eastern and Egyptian chariots. Poetic licence, not worth rewriting, but noted. Fixed in the improved poem.",
   "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Removed the four-spoke detail (steppe wheels had many spokes), added the Sintashta practice of burying chariots and horses with chiefs, tightened rhythm.",
+  "original_sha256": "f4819a32f803ca86cd1cc70293468f59b430f52e946436b9cd273f37ee322f60",
   "reviewed": "2026-11-30"
  },
  "0595": {
   "title": "The Copper of Magan",
-  "fit": "minor",
-  "notes": "Fits its era. Two small points: around 2000 BCE Babylon was still a minor town, so 'Every sword in Babylon' is a poetic shorthand for Mesopotamia; and Mesopotamia had no tin of its own either, while the poem says its kings 'had tin'. Neither changes the poem's truth about the trade.",
+  "fit": "fits",
+  "notes": "Original flag: Fits its era. Two small points: around 2000 BCE Babylon was still a minor town, so 'Every sword in Babylon' is a poetic shorthand for Mesopotamia; and Mesopotamia had no tin of its own either, while the poem says its kings 'had tin'. Neither changes the poem's truth about the trade. Fixed in the improved poem.",
   "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Replaced Babylon (still a minor town c. 2000 BCE) with Sumer and Ur; corrected that Mesopotamia imported tin as well as copper.",
+  "original_sha256": "e84e85b97cc47c99b9e483910720a4a9b32cb8f0ec6e19523871ea72a6fa2e5a",
   "reviewed": "2026-11-30"
  },
  "0596": {
   "title": "The Shipwrecked Sailor's Tale",
-  "fit": "minor",
-  "notes": "Fits its era. The poem calls it 'the first one they bothered to write down'; that is a strong claim, since Sumerian literature is as old or older. In the original the serpent tells its own sorrow; the poem says it 'wept', which is a fair poetic reading but should be checked if a strict retelling is wanted.",
+  "fit": "fits",
+  "notes": "Original flag: Fits its era. The poem calls it 'the first one they bothered to write down'; that is a strong claim, since Sumerian literature is as old or older. In the original the serpent tells its own sorrow; the poem says it 'wept', which is a fair poetic reading but should be checked if a strict retelling is wanted. Fixed in the improved poem.",
   "check": [
    "Whether the serpent is described as weeping in the Egyptian text.",
    "Exact reading of the scribe's name in the colophon."
   ],
+  "poem_rewritten": true,
+  "poem_change": "Made it faithful to the Egyptian text (serpent carries him, tells of its family lost to a falling star, island vanishes); softened 'first story ever written' to 'one of the oldest'.",
+  "original_sha256": "776cd68d6646ac44053100998a69a7bb7905919eab6fbc93e048e194fa5a6404",
   "reviewed": "2026-11-30"
  },
  "0597": {
   "title": "The Laws of Eshnunna",
-  "fit": "minor",
-  "notes": "Fits its era and its thinking well. Detail: the Eshnunna laws are known from clay tablets, not a public stone stele, while the poem has them set up in the open and touched as stone. Displaying law publicly on stone is well attested for Hammurabi a little later.",
+  "fit": "fits",
+  "notes": "Original flag: Fits its era and its thinking well. Detail: the Eshnunna laws are known from clay tablets, not a public stone stele, while the poem has them set up in the open and touched as stone. Displaying law publicly on stone is well attested for Hammurabi a little later. Fixed in the improved poem.",
   "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Changed stone to clay tablets (how the Eshnunna laws survive); added the barley price list; noted they predate Hammurabi.",
+  "original_sha256": "5b339dcc357f81c6ebb1bfb1adf91a4aec0445d937fe342e9dc64fb54e05c3ae",
   "reviewed": "2026-11-30"
  },
  "0598": {
   "title": "The Painted Cliffs of Beni Hasan",
-  "fit": "minor",
-  "notes": "Fits its era and Egyptian thinking about the afterlife closely. Detail: the poem has donkeys bringing goods 'from the south'; the famous Beni Hasan donkey caravan came from western Asia, to the east and north.",
+  "fit": "fits",
+  "notes": "Original flag: Fits its era and Egyptian thinking about the afterlife closely. Detail: the poem has donkeys bringing goods 'from the south'; the famous Beni Hasan donkey caravan came from western Asia, to the east and north. Fixed in the improved poem.",
   "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Corrected the caravan's origin (western Asia, to the east), named the governors as provincial lords, added the belief that tomb images come alive for the dead.",
+  "original_sha256": "f5b6c1a65f69e913746506e60a5c9c9748f7d2fb57c90822049a5aac3788cb4b",
   "reviewed": "2026-11-30"
  },
  "0599": {
@@ -42,6 +57,9 @@
   "fit": "fits",
   "notes": "Fits its era, place, and the thinking of the time, including the wives running the business by letter, which the archives support.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "17b783fb99e5030f52e9a465ce45a2014d64639e66fd147afc2d5cdc175a2bcf",
   "reviewed": "2026-11-30"
  },
  "0600": {
@@ -49,15 +67,21 @@
   "fit": "fits",
   "notes": "Fits its era and its religious thinking.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "aa3d887e35419a8a07d95a99f5fe091d7af21cc05335ef907038a73660419e8c",
   "reviewed": "2026-11-30"
  },
  "0601": {
   "title": "The Laws of Lipit-Ishtar",
-  "fit": "minor",
-  "notes": "Fits the era and the royal ideal of mercy. The date c. 1970 BCE is a few decades before Lipit-Ishtar's reign of about 1934 to 1924 BCE. The poem's exact provision, that a slave woman who marries a free man goes free with her children, needs checking against the text; the surviving laws do free a slave woman and her children in certain family cases.",
+  "fit": "fits",
+  "notes": "Original flag: Fits the era and the royal ideal of mercy. The date c. 1970 BCE is a few decades before Lipit-Ishtar's reign of about 1934 to 1924 BCE. The poem's exact provision, that a slave woman who marries a free man goes free with her children, needs checking against the text; the surviving laws do free a slave woman and her children in certain family cases. Fixed in the improved poem.",
   "check": [
    "Exact wording of the Lipit-Ishtar provision on slave women marrying or bearing children to a free man."
   ],
+  "poem_rewritten": true,
+  "poem_change": "Made the slave-freedom provision more cautious and closer to the surviving text (freedom granted by the master for her and her children); added the shepherd-king ideal and Sumerian as royal language.",
+  "original_sha256": "6df119fe5872dd4b57bb1a6e0006f927f04b8f7edac054da43ec4451de5fbb49",
   "reviewed": "2026-11-30"
  },
  "0602": {
@@ -65,6 +89,9 @@
   "fit": "fits",
   "notes": "Fits its era and place.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "ba74602ef8fbb70ec4c04861400396375af36837cf4e589cbe46ec0663cc25c5",
   "reviewed": "2026-11-30"
  },
  "0603": {
@@ -72,6 +99,9 @@
   "fit": "fits",
   "notes": "Fits its era and Egyptian thinking about exile and home. 'The first great novel' is a common description, though Egyptologists usually call it a poem.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "99413d7b998b9a5a39fbcc61cf02b60190b44fbf4e4bffd9eed1f11674d73862",
   "reviewed": "2026-11-30"
  },
  "0604": {
@@ -79,6 +109,9 @@
   "fit": "fits",
   "notes": "Fits its era, place, and thinking.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "dd7e30714b5acaee5c784daa15b9cf2ed57bcd285c9d64c86ac8e39d4245eab0",
   "reviewed": "2026-11-30"
  },
  "0605": {
@@ -86,20 +119,29 @@
   "fit": "fits",
   "notes": "Fits its era and the thinking of the time.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "014274d43c3c3b6a600813e4a033de7dbce79e77205e2eae037489e18eb2e6c3",
   "reviewed": "2026-11-30"
  },
  "0606": {
   "title": "Amber for the Chieftains",
-  "fit": "minor",
-  "notes": "Fits the era and thinking. Timing: around 1945 BCE amber was moving within northern and central Europe and to Britain; it reaches Mediterranean kings mainly from about 1600 BCE onward, so the poem's 'down to the Mediterranean' is slightly ahead of its date.",
+  "fit": "fits",
+  "notes": "Original flag: Fits the era and thinking. Timing: around 1945 BCE amber was moving within northern and central Europe and to Britain; it reaches Mediterranean kings mainly from about 1600 BCE onward, so the poem's 'down to the Mediterranean' is slightly ahead of its date. Fixed in the improved poem.",
   "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Fixed timing (amber reaches Mediterranean kings mainly from about 1600 BCE); added the static-electricity property behind the belief in its power.",
+  "original_sha256": "3b75a03a5e0a0d1ae06edf4368387e35a2fc2adf30ce019a56cd4a2c672cf63f",
   "reviewed": "2026-11-30"
  },
  "0607": {
   "title": "The Faiyum Reclamation",
-  "fit": "minor",
-  "notes": "Fits the era and its thinking. Detail: the date c. 1940 BCE is early; the main Faiyum works are usually tied to Senusret II (about 1897 to 1878 BCE) and Amenemhat III. The scale of Middle Kingdom drainage is debated, so 'largest earthworks' is a strong claim.",
+  "fit": "fits",
+  "notes": "Original flag: Fits the era and its thinking. Detail: the date c. 1940 BCE is early; the main Faiyum works are usually tied to Senusret II (about 1897 to 1878 BCE) and Amenemhat III. The scale of Middle Kingdom drainage is debated, so 'largest earthworks' is a strong claim. Fixed in the improved poem.",
   "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Made the work a multi-reign Twelfth Dynasty effort rather than one Senusret (scale debated), softened 'largest', added Sobek and the order-over-chaos worldview.",
+  "original_sha256": "9d66d8a18d4d68247e5a6ff6f9e384bcbff83786020f9dbba9508d92bfad1562",
   "reviewed": "2026-11-30"
  },
  "0608": {
@@ -107,6 +149,9 @@
   "fit": "fits",
   "notes": "Fits its era and reflects current scholarly thinking about a gradual, climate-linked decline.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "55825c74226fa8b1fa0f87362332322f355e0635ac3432fc2eb0d28f629d0dc9",
   "reviewed": "2026-11-30"
  },
  "0609": {
@@ -114,13 +159,19 @@
   "fit": "fits",
   "notes": "Fits its era and the thinking of the time.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "6f928b36a9e25bfcc473cc62c42152ab2c3c06897c79ee4f5aa1efdbb4ad92f6",
   "reviewed": "2026-11-30"
  },
  "0610": {
   "title": "The Forts of the Second Cataract",
-  "fit": "minor",
-  "notes": "Fits the era and its thinking. Detail: Wawat is the Egyptian name for Lower Nubia, which lay mostly north of and around the forts, while the poem looks 'south into Kush' to 'the gold of Wawat'. Kush and Wawat are both gold lands, so this is a small geographic slip.",
+  "fit": "fits",
+  "notes": "Original flag: Fits the era and its thinking. Detail: Wawat is the Egyptian name for Lower Nubia, which lay mostly north of and around the forts, while the poem looks 'south into Kush' to 'the gold of Wawat'. Kush and Wawat are both gold lands, so this is a small geographic slip. Fixed in the improved poem.",
   "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Fixed the geography (Wawat is Lower Nubia, behind the forts; Kush and Kerma lie south); added Senusret III's Semna boundary stela.",
+  "original_sha256": "7d9c3b3842951b8939e9e67df6a922647504ca23a573007cd346a91cc52ca0ac",
   "reviewed": "2026-11-30"
  },
  "0611": {
@@ -128,6 +179,9 @@
   "fit": "fits",
   "notes": "Fits its era and the thinking of the time. The poem wisely says the city had no name in history books yet, matching the Xia debate.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "1ede14663f3b9ea233e8e0d26f1825559995e861217aa402d2e45217f8f34b13",
   "reviewed": "2026-11-30"
  },
  "0612": {
@@ -135,6 +189,9 @@
   "fit": "fits",
   "notes": "Fits the era and the best current reading of the evidence. The poem's 'curved blades' is loosely right for the hooked spearheads and curved knives.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "33063072b8d243a345758efb993f7cbb138ab1ced95f1e7488175726dd38502a",
   "reviewed": "2026-11-30"
  },
  "0613": {
@@ -142,6 +199,9 @@
   "fit": "fits",
   "notes": "Fits its era and the thinking of the time. The poem does not mention the deliberately broken legs; that fact is in the description.",
   "check": [],
+  "poem_rewritten": false,
+  "poem_change": "",
+  "original_sha256": "681da0ee5c539d75b6f7efd3f16ba7b4f086a12938ee171bf1c8d97e6706a90c",
   "reviewed": "2026-11-30"
  }
 }
