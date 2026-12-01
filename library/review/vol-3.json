@@ -4042,5 +4042,847 @@
   "poem_change": "Rewritten; removed the repeated closing stanza, dated the coronation and sole rule, and gave Theodora's origins as Procopius tells them.",
   "original_sha256": "95d69adcd56726d6b7b538b1c6d42d8dd6f07ab2405945ac4c5bac5ec4865b2d",
   "reviewed": "2026-12-01"
+ },
+ "1634": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The martyr Ichadon's death wins Silla's court for Buddhism — the blood of the martyr, the seed of the church, even in Korea.",
+     "corrected": "The courtier Ichadon's death wins Silla's court for Buddhism — legend says his blood ran white, and the last of Korea's three kingdoms took the new faith."
+    }
+   },
+   "reason": "Removed the Christian 'seed of the church' saying from a Buddhist entry.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Silla Turns Buddhist",
+  "fit": "minor",
+  "notes": "Serves its era. The 'blood of the martyr is the seed of the church' line is Tertullian's Christian saying and does not belong in Silla's Buddhist world; removed. Date 528 (Samguk sagi) vs 527 (Samguk yusa) stated. Silla's unification came much later (660s). YAML short description corrected.",
+  "check": [
+   "Exact reign-year arithmetic for Ichadon's death in the two histories."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the Christian 'seed of the church' saying, added the noble council, the king's dilemma, the milk-white blood as legend, and the temples that followed.",
+  "original_sha256": "aedb4ff847a29ccd722fc5ec7962c1e56093f30cee8314167ee8914b54709e3a",
+  "reviewed": "2026-12-01"
+ },
+ "1635": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Benedict founds Monte Cassino — seventy-three chapters that become civilization's seed-bank through the dark centuries.",
+     "corrected": "Benedict founds Monte Cassino — and writes a Rule of seventy-three chapters that, centuries later, would guide monks across the West."
+    }
+   },
+   "reason": "",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Monte Cassino",
+  "fit": "minor",
+  "notes": "Serves its era. The founding year 529 is a later tradition; no ancient source dates it. The Rule spread slowly and became standard only under the Carolingians. 'Seed-bank through the dark centuries' softened in the poem; YAML short description corrected.",
+  "check": [
+   "Exact years of the Lombard sack of Monte Cassino (577 to 589 range in scholarship)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the claim that the Rule began its reign at once, added Apollo's grove from Gregory's Dialogues, the daily round of prayer and work, moderation, and the abbey's later destructions and rebuildings.",
+  "original_sha256": "ef1cef1481f0da2dca3c81595c103c45719d78d627a5bbef93fc7c6617f76256",
+  "reviewed": "2026-12-01"
+ },
+ "1636": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Justinian shuts Plato's Academy after nine centuries — the philosophers flee to Persia, but the ideas outlive the closing.",
+     "corrected": "Justinian's edict ends the Neoplatonist school at Athens — its last teachers go to Persia and come home disappointed, but their books outlive the closing."
+    }
+   },
+   "reason": "The Athenian school was the revived Neoplatonist school, not Plato's Academy of nine centuries.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Academy Closes",
+  "fit": "minor",
+  "notes": "Serves its era, but 'Plato's Academy after nine centuries' is wrong: the original Academy ended in 86 BCE; this was the revived Neoplatonist school. The philosophers went to Persia and came back after 532. Poem and YAML short description corrected; meaning of the 529 edict debated.",
+  "check": [
+   "Whether Simplicius later taught at Harran (Tardieu hypothesis)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the 'nine centuries' claim and the repeated closing stanza, named Damascius and Simplicius, and added the disappointing Persian court and the return home.",
+  "original_sha256": "beaf1c1556f909518f2c41c9d0e36bb7690e97b42204b44c7156d5b80ecb6574",
+  "reviewed": "2026-12-01"
+ },
+ "1637": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Belisarius's First Command",
+     "corrected": "Belisarius at Dara"
+    },
+    "region": {
+     "original": "Persia",
+     "corrected": "Upper Mesopotamia (Dara)"
+    },
+    "description": {
+     "original": "Young Belisarius checks the Persians at Dara — genius announces itself early; Justinian's great general is born.",
+     "corrected": "Belisarius beats a larger Persian army at Dara with a ditch and a flank charge — his first great victory; Justinian's great general makes his name."
+    }
+   },
+   "reason": "Dara was not Belisarius's first command (raids from 526, defeat at Mindouos 528); Dara is a Roman fortress in upper Mesopotamia, not Persia.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Belisarius at Dara",
+  "fit": "minor",
+  "notes": "Serves its era. Dara was not Belisarius's first command (he led raids from 526 and lost at Mindouos in 528); title changed to Belisarius at Dara. Dara is a Roman fortress in upper Mesopotamia, not Persia; region corrected. Army sizes are Procopius's and uncertain.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the 'first command' claim and 'the Persians never knew what hit them', added the ditch, the single combat of Andreas, the Hunnic flank charge and Procopius as eyewitness.",
+  "original_sha256": "6f37bd7ea1bd5c723f35f1c1fd668781ac1e0f2e4be9fcb8a3288fb257474172",
+  "reviewed": "2026-12-01"
+ },
+ "1638": {
+  "title": "Khosrow the Just",
+  "fit": "minor",
+  "notes": "Serves its era. 'Taxes made fair, corruption punished' and 'the Just' are later reputation, partly royal propaganda; the Mazdakite massacre is part of the story. The Athenian philosophers came and left disappointed. Poem rebalanced.",
+  "check": [
+   "Whether the tax reform started under Kavad or Khosrow (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, added the Mazdakite purge, the land survey, the disappointed philosophers and the later making of his legend.",
+  "original_sha256": "96f0e9eb792c59933e0b731603b9ddb987e8edc98f94830fbdf5f9f42e5785c9",
+  "reviewed": "2026-12-01"
+ },
+ "1639": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Chariot factions burn half of Constantinople; thirty thousand die — Theodora's courage saves the throne: purple makes a fine shroud.",
+     "corrected": "Chariot factions burn the heart of Constantinople and tens of thousands die — Theodora, Procopius says, would not flee: purple makes a fine shroud."
+    }
+   },
+   "reason": "Death toll (30,000 or 35,000) uncertain; shroud line is Procopius's composed speech.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Nika Riots",
+  "fit": "minor",
+  "notes": "Serves its era. Theodora's 'shroud' line is Procopius's composed speech adapting an older saying; hedged. Death toll 30,000 (Procopius) or 35,000 (Malalas) is uncertain. Poem rewritten with Hypatius and the factions' alliance.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, framed the shroud speech as Procopius's version, added Hypatius, the hated ministers and the gold Narses carried to the Blues.",
+  "original_sha256": "0affabb62cb090b929ca8591d3cfadecd3553ab8a5adce4c818c28fcfcaa4abb",
+  "reviewed": "2026-12-01"
+ },
+ "1640": {
+  "title": "Belisarius Takes Africa",
+  "fit": "fits",
+  "notes": "Fits its era. Army size about 15,000 plus guards and allies follows Procopius. Vandal rule was nearly a century (429 or 439 to 534). Poem adds Gelimer's surrender words and the troubled aftermath.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and 'never knowing what hit them', added Ad Decimum, Tricamarum, Gelimer's 'vanity of vanities' and the fifteen years of revolts that followed.",
+  "original_sha256": "edefe83f2fa266334ab54dbed1da1636940481c1eff615869cb3af83b7bd2338",
+  "reviewed": "2026-12-01"
+ },
+ "1641": {
+  "title": "Justinian's Code",
+  "fit": "fits",
+  "notes": "Fits its era. Clarified that 534 is the second edition of the Code; the Digest and Institutes came out in 533; the name Corpus Juris Civilis is from 1583. Poem keeps the core image and adds the rediscovery at Bologna.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, distinguished the four works, added Ulpian's definition of justice, the cut and stitched texts, and the rediscovery at Bologna.",
+  "original_sha256": "b9fcebc48558ca0e9a8e19520c02b43f54aa312d7dad90d6412658775d6ca73f",
+  "reviewed": "2026-12-01"
+ },
+ "1642": {
+  "title": "The Gothic War Begins",
+  "fit": "minor",
+  "notes": "Serves its era. Belisarius did not win the war in the end (Narses finished it in 552 to 554); corrected in the poem. Rome changing hands five times is the common count. End date 554 vs 561/562 stated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the claim that Belisarius won the war and the moral tag, added Amalasuntha's murder, Sicily's easy surrender, the aqueduct at Naples and the long cost.",
+  "original_sha256": "adefc6db4216ffdef45f2199a4559d23ddeed2060568b4a9a387317cfd7d2552",
+  "reviewed": "2026-12-01"
+ },
+ "1643": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Worldwide",
+     "corrected": "Northern Hemisphere"
+    },
+    "description": {
+     "original": "A veil of dust darkens the sun and crops fail worldwide — the worst year to be alive; a volcano sneezed, and the world starved.",
+     "corrected": "A veil of volcanic haze dims the sun and harvests fail across the northern world — perhaps the worst year to be alive; a volcano erupted, and the world went hungry."
+    }
+   },
+   "reason": "The documentary and tree-ring evidence for 536 is mainly northern-hemisphere; 'worldwide' overstated.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Year Without Summer",
+  "fit": "minor",
+  "notes": "Serves its era. The volcano is unidentified; 'worldwide' overstates the evidence, which is mainly northern-hemisphere (region corrected). 'Snow in June' and 'crops failed from Ireland to China' are not directly attested and were removed. The phrase 'year without summer' is more often used for 1816.",
+  "check": [
+   "Chinese records of summer snow or frost in 536 (reported in secondary literature; not checked against the dynastic histories)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed unattested snow in June and the 'Ireland to China' claim, added Cassiodorus's bluish sun and shadowless noon, the Irish annals, and the ice-core evidence.",
+  "original_sha256": "dff99e217fa7829c180f23dddcb787b7cba5d94c426e446867215966eb6f374e",
+  "reviewed": "2026-12-01"
+ },
+ "1644": {
+  "title": "Hagia Sophia Rises",
+  "fit": "minor",
+  "notes": "Serves its era. 'Solomon, I have surpassed thee' is from a legendary text about three centuries later; hedged. 'Largest dome in the world' is wrong (the Pantheon is wider); corrected to the largest dome on pendentives. Its later history now includes reconversion to a mosque in 2020.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the unhedged Solomon quote, added Procopius's golden chain, the forty windows, the two architects, and the building's later lives through 2020.",
+  "original_sha256": "c85593490c6eb2f585c4f9a30c1a2f66b2c4ad538dc1ed753c6f96642dcf3332",
+  "reviewed": "2026-12-01"
+ },
+ "1645": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Khosrow sacks Antioch and carries its people to Persia — the earthquake broke it; the Persians finished it; the queen became a village.",
+     "corrected": "Khosrow sacks Antioch and carries its people to Persia — the earthquake broke it, the Persians plundered it, and it was rebuilt smaller."
+    }
+   },
+   "reason": "Antioch was rebuilt smaller and stayed an important city.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Antioch Falls",
+  "fit": "minor",
+  "notes": "Serves its era. 'The queen became a village' overstated; Antioch was rebuilt smaller and stayed important. Earthquake toll from Malalas is unreliable. Poem rewritten with Weh Antiok Khosrow and Khosrow's swim at Seleucia.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'village' claim, added the earthquakes, the refused ransom, Khosrow bathing in the sea, and the captives' new city.",
+  "original_sha256": "f16d467cd23d7c2030042df45411ff4e1135dac6b32ba83ebf96724e0ce1e238",
+  "reviewed": "2026-12-01"
+ },
+ "1646": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Plague reaches Egypt and will empty Constantinople — Justinian's dreams drown in mass graves; empires should fear fleas.",
+     "corrected": "Plague reaches Egypt and will strike Constantinople — Justinian's dreams meet mass graves; empires should fear fleas."
+    }
+   },
+   "reason": "Mortality scale debated; 'half the empire' removed.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Plague of Justinian",
+  "fit": "minor",
+  "notes": "Serves its era. 'Half the empire would die' presented as fact; mortality is debated (maximalists vs Mordechai and Eisenberg). Origin debated. Rats' role likely but not certain. Poem and YAML short description adjusted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'half the empire' figure, added Procopius's symptoms, the grain ships, the debated origin and the DNA proof found in graves.",
+  "original_sha256": "e474a8a4f0d4788ed3446b352fafb2ffa68279403959d2a65a065f7ab8ce4e94",
+  "reviewed": "2026-12-01"
+ },
+ "1647": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Ten thousand die a day in Constantinople; Justinian falls ill and lives — the plague takes half the world, the other half keeps going.",
+     "corrected": "Thousands die each day in Constantinople; Justinian falls ill and lives — the dead fill the towers, and the city keeps going."
+    }
+   },
+   "reason": "'Ten thousand a day' and 'half the world' are impressions; hedged.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The City of the Dying",
+  "fit": "minor",
+  "notes": "Serves its era. 'The plague took half the world' overstated; removed. Daily death figures are Procopius's and impressionistic. Poem keeps the towers at Sycae and Justinian's illness from the sources.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and 'half the world', added Theodore's mass graves, the towers at Sycae, the quiet markets and the faction men turned pious for a season.",
+  "original_sha256": "da555ba0ddd3ae5b36eb0ff82510b36272cce20a80201238aa7bc03d7006c1a1",
+  "reviewed": "2026-12-01"
+ },
+ "1648": {
+  "title": "Missionaries to the South",
+  "fit": "fits",
+  "notes": "Fits its era. 'Monophysite' replaced with Miaphysite in new text (Monophysite is the opponents' term). Thousand-year Christian Nubia supported. Poem rewritten around Julian, Theodora's delay of the rival mission, and Faras.",
+  "check": [
+   "Whether Makuria was first Chalcedonian (John of Biclaro) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'history forgets' tag, named Julian and Theodora's delaying trick, the heat John of Ephesus describes, and the long life of the Nubian churches.",
+  "original_sha256": "ec38dbe3ad5fdace9bf33774f4c7995ab3e188f517e2b2282f714da33bdaa28c",
+  "reviewed": "2026-12-01"
+ },
+ "1649": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "544 CE",
+     "corrected": "545 CE"
+    }
+   },
+   "reason": "Procopius (Wars 2.28) places the five-year truce in 545; 544 is the siege of Edessa.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Five-Year Truce",
+  "fit": "minor",
+  "notes": "Date corrected: Procopius places the five-year truce in 545, not 544 (544 is the siege of Edessa). Gold sum about 2,000 pounds per Procopius. Lazica was excluded. Poem and YAML date corrected.",
+  "check": [
+   "Exact gold figure and the name of the Persian envoy for the 545 truce."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the moral tag, added the doctor Tribunus, the exclusion of Lazica, and the different words each court used for the same gold.",
+  "original_sha256": "1bcfc10ed9efe362e865566b31767e5b080c86977636c540188dd00daaca76d1",
+  "reviewed": "2026-12-01"
+ },
+ "1650": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "545 CE",
+     "corrected": "5th to 6th century CE"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Bihar, India"
+    },
+    "description": {
+     "original": "The great Buddhist university of Nalanda grows under Gupta patronage — the mind of Asia gathered in one place.",
+     "corrected": "The great Buddhist monastery of Nalanda grows under Gupta and later royal patronage — the mind of Asia gathered in one place."
+    }
+   },
+   "reason": "545 marks no event; Nalanda was founded probably under Kumaragupta I (c. 415 to 455) and flourished later; site is in Bihar.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Nalanda's Rise",
+  "fit": "minor",
+  "notes": "Date misfit: 545 marks no event; Nalanda was founded probably under Kumaragupta I (c. 415 to 455) and flourished later under Harsha and the Palas. YAML date changed to '5th to 6th century CE' and region to Bihar. 'Library burned for months' and student numbers are later or uncertain; hedged.",
+  "check": [
+   "Which Kumaragupta founded Nalanda (most say Kumaragupta I)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the claim that Gupta patronage alone built it and the unhedged burning library, added Shakraditya from Xuanzang, the kings who each added a house, debate, and Dharmasvamin finding monks still teaching after the sack.",
+  "original_sha256": "05a6980f48136d3d4b9e5396ac38cae91c4245f0187e24ab2f944de6aa07b338",
+  "reviewed": "2026-12-01"
+ },
+ "1651": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "546 CE",
+     "corrected": "c. 545 CE (annals differ)"
+    },
+    "description": {
+     "original": "Saint Ciaran founds Clonmacnoise — the monastery that lights Ireland's golden age; faith stubborn as Irish stone.",
+     "corrected": "Saint Ciaran founds Clonmacnoise on the Shannon — a wooden church that grows into one of Ireland's great monasteries; faith stubborn as Irish stone."
+    }
+   },
+   "reason": "Irish annals give the founding as 544, 545 or 548.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Clonmacnoise Founded",
+  "fit": "minor",
+  "notes": "Serves its era. Round towers and high crosses are 900 to 1200, not Ciaran's time; corrected in the poem. Founding year varies in the annals (544/545/548); YAML date changed to 'c. 545 CE (annals differ)'. Vikings raided but Irish kings raided more.",
+  "check": [
+   "Founding year in each annal (544, 545 or 548)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the round towers and high crosses from Ciaran's time and the 'saved the books of the West' claim, added the Esker Riada crossing, Diarmait helping raise the first post, and Ciaran's early death.",
+  "original_sha256": "5ec1928650bda01b36c76a180048ae9d53a8bb51841abc9abc1124b66d97e931",
+  "reviewed": "2026-12-01"
+ },
+ "1652": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Totila recaptures Rome and Belisarius is recalled in disgrace — the empire's greatest general, discarded by an emperor's jealousy.",
+     "corrected": "Totila retakes Rome when its gate is opened by night — and spares it; Belisarius, without men or money, will be recalled within three years."
+    }
+   },
+   "reason": "Belisarius was recalled in 549, not upon Totila's capture of Rome in 546.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Totila Takes Rome",
+  "fit": "minor",
+  "notes": "Serves its era, but compresses two events: Totila took Rome in December 546, while Belisarius left Italy in 549 after Antonina sought his recall; 'jealousy' is Procopius's insinuation, debated. Poem and YAML short description corrected.",
+  "check": [
+   "Procopius's claim that Rome was left uninhabited after Totila's departure."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; separated the capture (546) from the recall (549), added the Isaurians at the gate, Belisarius's letter and the senators led away as hostages.",
+  "original_sha256": "7e8a0aad682438632fe4f7f5243cab9015143649da6ea039a46e6a596cda5e16",
+  "reviewed": "2026-12-01"
+ },
+ "1653": {
+  "title": "San Vitale's Mosaics",
+  "fit": "fits",
+  "notes": "Fits its era. Consecration 547 or 548 stated; 'finest Byzantine mosaics in the West' kept as an opinion in the poem's voice. 'Bear-keeper's daughter' comes from Procopius's hostile Secret History; framed as such.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the moral tag, added Maximian named in the mosaic, Julius the banker, the bread and chalice, and Procopius's hostile gossip framed as gossip.",
+  "original_sha256": "f24fdc532673e42d5052fcc68ec015704997bf8b6530ac21d80e80fbe7209013",
+  "reviewed": "2026-12-01"
+ },
+ "1654": {
+  "title": "Theodora Dies",
+  "fit": "minor",
+  "notes": "Serves its era. 'Died of cancer' follows Victor of Tunnuna; type not stated. 'Justinian never recovered' and 'the empire dimmed' are interpretations; hedged in the poem. 'Twenty more years' corrected to seventeen. Poem rewritten.",
+  "check": [
+   "Victor of Tunnuna's year for her death (his chronicle places it under 549, other sources 548)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected twenty to seventeen years, added Victor's cancer note, the law changed so they could marry, her Miaphysite monks in the palace, and the tomb at the Holy Apostles.",
+  "original_sha256": "3ea885d8ae713b89cc095d4123bb01f704210f688ea6197df1923d73b7c078f7",
+  "reviewed": "2026-12-01"
+ },
+ "1655": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "550 CE",
+     "corrected": "c. 550 CE (disputed)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Basin of Mexico"
+    },
+    "description": {
+     "original": "Fire and revolt topple Teotihuacan — a hundred thousand people, then silence; the Aztecs will call the ruins where gods were born.",
+     "corrected": "Fire guts Teotihuacan's temples and palaces — the great city's power ends; centuries later the Aztecs call its ruins the place where gods were born."
+    }
+   },
+   "reason": "Date of the burning disputed (about 550 by radiocarbon vs 650 to 750 in older work); Teotihuacan is in the Basin of Mexico.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The City of the Gods Burns",
+  "fit": "minor",
+  "notes": "Serves its era. Date of the burning is disputed (about 550 vs 650 to 750); YAML date changed to 'c. 550 CE (disputed)' and region to Basin of Mexico. The city was not left in silence; a smaller population stayed. Cause debated; internal revolt is widely favoured.",
+  "check": [
+   "Current consensus on the radiocarbon date of the burning."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and 'then silence', made the fire targeted at temples and palaces, added the absent kings' names, the people who stayed, and the Aztec naming.",
+  "original_sha256": "479e02e283f68e07003e03ef504e0b4d0a5126176d44da87aac3d7afea91a5a1",
+  "reviewed": "2026-12-01"
+ },
+ "1656": {
+  "title": "Beirut's Earthquake",
+  "fit": "fits",
+  "notes": "Fits its era. The death toll of 30,000 is the Piacenza pilgrim's report; hedged. Magnitude about 7 is a modern estimate. Poem rewritten with the sea's withdrawal, the move of the school to Sidon, and Agathias.",
+  "check": [
+   "Whether the Piacenza pilgrim's figure refers to Berytus alone."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'single day' moral, added the sea drawing back before the wave, the professors who helped make the Digest, the move to Sidon and Agathias's lament.",
+  "original_sha256": "b63ca23476d1c452a0fdd4fbee13ff9cededa33c3105eeb73b9a54078fb044d8",
+  "reviewed": "2026-12-01"
+ },
+ "1657": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Monks smuggle silkworm eggs from China — three thousand years of monopoly broken by smugglers in robes; espionage, sanctified.",
+     "corrected": "Monks smuggle silkworm eggs to Justinian — Persia's grip on the silk trade loosened by travellers in robes; espionage, sanctified."
+    }
+   },
+   "reason": "Sericulture had spread beyond China long before; the monopoly was Persia's trade control.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Silkworm Smugglers",
+  "fit": "minor",
+  "notes": "Serves its era. 'Three thousand years of Chinese monopoly' is wrong; sericulture had spread to Khotan, Korea, Japan and elsewhere long before. Procopius does not mention hollow canes (that is Theophanes of Byzantium). Poem and YAML short description corrected.",
+  "check": [
+   "Location of Serinda (Sogdiana or Khotan)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the 'three thousand year monopoly' and the repeated closing stanza, added Serinda, the eggs warmed in dung from Procopius, Theophanes's hollow cane, and the Persian middlemen.",
+  "original_sha256": "30dc7267d5b9e8e4085eb5a9c3bdfd263d9d82afeefd8e81226134c1a24df66d",
+  "reviewed": "2026-12-01"
+ },
+ "1658": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "552 CE",
+     "corrected": "538 or 552 CE (sources differ)"
+    },
+    "description": {
+     "original": "A Korean king sends a Buddha statue to Japan — a golden gift and a question Japan tears itself apart over, then embraces.",
+     "corrected": "A Baekje king sends a gilt Buddha to Japan — a gift the court quarrels over for a generation, then makes room for."
+    }
+   },
+   "reason": "Nihon Shoki gives 552; Jogu Shotoku Hoo Teisetsu and Gangoji records give 538, often preferred.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Buddha Comes to Japan",
+  "fit": "minor",
+  "notes": "Serves its era. Date disputed: Nihon Shoki 552 vs Gangoji records and Jogu Shotoku Hoo Teisetsu 538 (often preferred); YAML date changed to '538 or 552 CE (sources differ)'. Court not yet at Asuka strictly; corrected to Yamato. 'Then embrace him utterly' softened; kami worship continued.",
+  "check": [
+   "Location of Kinmei's palace (Shikishima) rather than Asuka."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and 'embrace him utterly', added King Seong's gifts, the ministers' debate, the epidemic and the image thrown into the canal at Naniwa.",
+  "original_sha256": "9eea4fc8819d243b5a094cdcf454a3f7b360423db77a7e63b6e58a43246493de",
+  "reviewed": "2026-12-01"
+ },
+ "1659": {
+  "title": "The Fifth Council",
+  "fit": "fits",
+  "notes": "Fits its era. The pope was not present at the sessions; he refused and later accepted the decrees. 'Monophysite' replaced with Miaphysite in new text. Origenist condemnation timing debated. Poem adds the dead men on trial and the northern Italian schism.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, named the Three Chapters, added Vigilius refusing to attend and later giving way, the trial of the dead, and the Aquileia schism.",
+  "original_sha256": "2042d438df3e76d2e817b6abb95b7a17a34d226049cef4b3632b95e639a44e4a",
+  "reviewed": "2026-12-01"
+ },
+ "1660": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Narses destroys the Goths; Italy is Roman again, but ruined — victory at this price is another word for loss.",
+     "corrected": "Narses destroys the Goths and drives out the Franks; Italy is Roman again, but ruined — victory at this price is another word for loss."
+    }
+   },
+   "reason": "Casilinum (554) was against Franks and Alamanni.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Italy Retaken — at a Price",
+  "fit": "minor",
+  "notes": "Serves its era. The 554 battle of Casilinum was against Franks and Alamanni, not Goths; Totila and Teia were defeated in 552 to 553. The Lombards came fourteen years later (568), not two. Poem and YAML short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; corrected 'two years later' to fourteen, separated the Gothic battles (552 to 553) from Casilinum (554), added the Pragmatic Sanction and Narses's age.",
+  "original_sha256": "fa48bb7395edeb62bc0293d606573055a9a775b785523a9d512b3b501a311f87",
+  "reviewed": "2026-12-01"
+ },
+ "1661": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "555 CE",
+     "corrected": "c. 500 BCE to 600 CE (built over centuries)"
+    },
+    "title": {
+     "original": "The Nazca Lines Complete",
+     "corrected": "The Nazca Lines"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Nazca desert, Peru"
+    },
+    "description": {
+     "original": "The Nazca desert drawings reach their final form — a civilization's prayer in lines across the pampa, readable only from the sky.",
+     "corrected": "The Nazca people draw giant figures and lines on the desert over centuries — a prayer in lines across the pampa, made to be walked."
+    }
+   },
+   "reason": "The lines were made over centuries (about 500 BCE to 500 or 600 CE); nothing was completed in 555.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Nazca Lines",
+  "fit": "misfit",
+  "notes": "Date misfit: the lines were not completed in 555; they were made over centuries, about 500 BCE to 500 or 600 CE. YAML date changed to 'c. 500 BCE to 600 CE (built over centuries)', title to The Nazca Lines, region to Nazca desert. 'Readable only from the sky' is a myth; corrected. Entry now sits out of date order.",
+  "check": [
+   "Best current date range for the figurative geoglyphs vs the straight lines."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed 'complete in 555' and 'readable only from the sky', added the dark stones swept aside, walking the line, water and Cahuachi, and the new figures found in our own time.",
+  "original_sha256": "a434e44c5ac950e123f664d7051d89903034a3b2a88a65e7bb8ea9e2832f05d5",
+  "reviewed": "2026-12-01"
+ },
+ "1662": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "557 CE",
+     "corrected": "558 CE"
+    }
+   },
+   "reason": "The dome collapsed on 7 May 558 after the December 557 earthquakes.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Dome Falls — and Rises",
+  "fit": "minor",
+  "notes": "Date corrected: the dome collapsed on 7 May 558 after the December 557 earthquakes; YAML date changed to 558 CE. 'Twenty feet higher' is about right (6 to 7 m). Poem adds Isidore the Younger's steeper ribbed dome and the 562 rededication.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dated the collapse to May 558, added the December quake, the fall onto the altar, the nephew's steeper ribbed dome and Paul the Silentiary's poem at the rededication.",
+  "original_sha256": "88578edc6c80ba1b28f63927e99f7af31e007fab2e48706e694febe9c3d5025a",
+  "reviewed": "2026-12-01"
+ },
+ "1663": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Steppe",
+     "corrected": "North Caucasus and Danube"
+    },
+    "description": {
+     "original": "Avar riders appear on the Danube — another age of migrations; the steppe keeps sending peoples west, each remaking Europe.",
+     "corrected": "Avar envoys reach Constantinople from the Caucasus, asking for gold — another age of migrations; the steppe keeps sending peoples west, each remaking Europe."
+    }
+   },
+   "reason": "First Avar contact was via the Alans north of the Caucasus (557 or 558); they reached the Danube about 562.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Avars Arrive",
+  "fit": "minor",
+  "notes": "Serves its era. The Avars first contacted the empire through the Alans north of the Caucasus, not on the Danube (they reached it about 562); region corrected. 'Watched them from the walls' was wrong: the 559 attack on the walls was the Kutrigurs. Origins debated; ancient DNA points to north-east Asia.",
+  "check": [
+   "Exact year of the first Avar embassy (557 or 558)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; moved the first contact to the Caucasus and the envoy Kandikh, added Justinian's gifts and policy of division, the Kutrigur raid of 559, and the Avars' later rise.",
+  "original_sha256": "b52557550a9deda589f6e979926cfa0bc1a806bf3f1d42a26a5fc9065c63096a",
+  "reviewed": "2026-12-01"
+ },
+ "1664": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "560 CE",
+     "corrected": "6th century CE"
+    },
+    "description": {
+     "original": "The desert's greatest odes hung in gold at the Kaaba — pre-Islamic Arabia's soul in poetry, ten years before Muhammad's birth.",
+     "corrected": "The desert's greatest odes, later called the Hanging Poems — pre-Islamic Arabia's soul in poetry, remembered by reciters before anyone wrote it down."
+    }
+   },
+   "reason": "560 marks no event; the poets span about 500 to the 620s.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Hanging Poems",
+  "fit": "minor",
+  "notes": "Serves its era. The golden hanging at the Kaaba is a late, doubted tradition; hedged. 'Ten years before Muhammad's birth' and 560 mark no event; poets span about 500 to the 620s; YAML date changed to '6th century CE'. The Quran does not answer poets 'in kind'; it says it is not poetry. Poem and YAML short description corrected.",
+  "check": [
+   "Earliest source for the Kaaba-hanging story (often traced to Ibn Abd Rabbih, 10th century)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; framed the golden hanging as later legend, removed 'answer them in kind', added the abandoned campsite opening, the reciters, and Labid living into Islam.",
+  "original_sha256": "5914c8bd5be192f501e09f7a42703071111146110d39436dfa0aa5fe84bf44b5",
+  "reviewed": "2026-12-01"
+ },
+ "1665": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Dara (Roman-Persian frontier)"
+    },
+    "description": {
+     "original": "Justinian and Khosrow sign fifty years' peace — the silk road flows; the rarest thing in four centuries of rivalry, worth celebrating.",
+     "corrected": "Justinian and Khosrow sign the Fifty Years' Peace — trade through set customs posts, gold for Persia; the rarest thing in centuries of rivalry, and it lasted ten."
+    }
+   },
+   "reason": "The treaty was negotiated at Dara on the frontier.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Fifty Years' Peace",
+  "fit": "minor",
+  "notes": "Serves its era. 'The silk road flowing freely' is wrong; the treaty restricted trade to fixed customs posts. The treaty was agreed late 561, ratified 562. Region corrected from Persia to the Dara frontier. Poem rewritten with the actual terms.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed 'silk road flowing freely' and the repeated ending, added Peter the Patrician, the customs posts, the clause for Christians in Persia, and the two texts read side by side.",
+  "original_sha256": "8b7f195dc52336d5ab06658771805d7d41235be3bc6d4caba5755d9161b46987",
+  "reviewed": "2026-12-01"
+ },
+ "1666": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Columba founds Iona — a windswept rock, a stubborn exiled monk, and the conversion of Scotland begins.",
+     "corrected": "Columba founds Iona — a windswept rock, an exiled Irish monk, and a mission that reaches the Picts and later Northumbria."
+    }
+   },
+   "reason": "Columba did not alone convert Scotland.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Columba's Island",
+  "fit": "minor",
+  "notes": "Serves its era. The 'copied book' cause of exile is a later legend; hedged. Columba did not single-handedly convert Scotland; Christianity reached some Picts earlier. Who granted Iona is disputed (Conall of Dal Riata or the Picts). Poem and YAML short description corrected.",
+  "check": [
+   "Whether Columba's meeting with Bridei led to the king's conversion (Bede says so; Adomnan does not say so plainly)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; framed the battle over the copied book as later legend, removed 'the conversion of a nation', added peregrinatio, the twelve companions, the visit to Bridei and the road from Iona to Lindisfarne.",
+  "original_sha256": "3ceac455837a23bc6e362f361efcbe14bb5eca6b1f89ccd2d6e478d8d5ec5998",
+  "reviewed": "2026-12-01"
+ },
+ "1667": {
+  "title": "Justinian Dies",
+  "fit": "minor",
+  "notes": "Serves its era. 'The Great' and 'the last Roman' are later labels, hedged. The treasury's state is disputed: Justin II's court claimed it was empty, which may be propaganda. Poem rewritten with Corippus's funeral robe and the swift succession.",
+  "check": [
+   "Whether the treasury was really empty in 565 (claimed in Justin II's propaganda)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated ending and the unhedged 'empty treasury', added Corippus's embroidered funeral robe, the night succession, and the split verdict of Procopius's two books.",
+  "original_sha256": "546f601aef0b27c996ec50827bfaea797cbe99a45213aec54df69029e75786e5",
+  "reviewed": "2026-12-01"
+ },
+ "1668": {
+  "title": "The Lombards Invade",
+  "fit": "minor",
+  "notes": "Serves its era. 'Stay broken for a thousand years' corrected to about thirteen centuries with many later causes. Narses's invitation is a doubtful tradition. Entry date 568 widely accepted, some 569. Poem rewritten with Alboin's view from the mountain, Cividale, Pavia's siege and Rosamund.",
+  "check": [
+   "Paul the Deacon's 'king's mountain' story is a legend; logged as such in the poem."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed 'chaos' and the thousand-year tag, added the whole people on the move, the legend of the king's mountain, Cividale, Pavia's three-year siege, and Alboin's murder.",
+  "original_sha256": "910f5b9b6df0eba108085aa075e7524eade54cc737db3eeaac0406a626f34838",
+  "reviewed": "2026-12-01"
+ },
+ "1669": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "569 CE",
+     "corrected": "c. 552 to 570 CE (disputed)"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Hejaz, Arabia"
+    }
+   },
+   "reason": "Abraha's inscriptions point to campaigns in the 550s; tradition places the expedition about 570; Mecca is in the Hejaz.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "Abraha Marches on Mecca",
+  "fit": "minor",
+  "notes": "Serves its era but its date is disputed: tradition 570, while Abraha's inscriptions point to the 550s (e.g. Murayghan, about 552). YAML date changed to 'c. 552 to 570 CE (disputed)' and region to Hejaz. 'Viceroy' corrected: Abraha was a ruler who had seized power, nominally under Aksum.",
+  "check": [
+   "Exact date of the Murayghan inscription (Ry 506, Himyarite era 662, usually about 552 CE)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated ending and the eyewitness frame, added the church at Sanaa, Abd al-Muttalib's camels, the Quran's birds and baked clay, and the debated dating.",
+  "original_sha256": "5e43f49a08d4e10abfcc75ee4ef3835a7eb0231a53664664a584ad9b031d12bb",
+  "reviewed": "2026-12-01"
+ },
+ "1670": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "570 CE",
+     "corrected": "c. 570 CE (traditional)"
+    }
+   },
+   "reason": "Birth year is traditional (reports range 567 to 573).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Year of the Elephant",
+  "fit": "minor",
+  "notes": "Serves its era. Birth year 570 is traditional; other early reports range 567 to 573 and some scholars see it as symbolic; YAML date changed to 'c. 570 CE (traditional)'. 'No omens' replaced with a fair note that later sacred biography reports omens while no contemporary outsider noticed. Respectful framing kept.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated ending and 'the world yawned', added the father's death, the Bedouin foster mother Halima, Amina's death and the guardians, and the omens of later biography framed as tradition.",
+  "original_sha256": "1ab86b5dc52daef99dfc2db3dd89aedcd972bfa53b8739ed676aaf6c784f2e88",
+  "reviewed": "2026-12-01"
+ },
+ "1671": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "571 CE",
+     "corrected": "6th century CE"
+    },
+    "region": {
+     "original": "Persia",
+     "corrected": "Khuzestan, Persia"
+    },
+    "description": {
+     "original": "Persian, Greek, and Indian doctors teach together at Gondeshapur — the world's first teaching hospital; healing without borders.",
+     "corrected": "Persian, Greek, and Indian medical learning meet at Gondeshapur — a famed school of physicians; how great its hospital was before Islam is debated."
+    }
+   },
+   "reason": "571 marks no event; Gondeshapur is in Khuzestan.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Hospital at Gondeshapur",
+  "fit": "minor",
+  "notes": "Serves its era but overstated: 'the world's first teaching hospital' rests on later Arabic sources and is doubted (Dols); earlier Christian hospitals existed. 571 marks no event; YAML date changed to '6th century CE' and region to Khuzestan, Persia. Poem and YAML short description corrected.",
+  "check": [
+   "Evidence for a pre-Islamic hospital at Gondeshapur (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed 'world's first teaching hospital' and 'healing without borders', added Shapur's Roman captives, Syriac Christian teachers, Burzoy's Indian books, and the doubt about how much of the story is later legend.",
+  "original_sha256": "fdb63329f2f99478b724ba0bf90e5ce0aa45fce2c149e402505cf66da9d6d63a",
+  "reviewed": "2026-12-01"
+ },
+ "1672": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Mesopotamia and Armenia"
+    },
+    "description": {
+     "original": "The fifty years' peace breaks and Rome and Persia bleed each other again — the war that will leave both hollow for the Arabs.",
+     "corrected": "The Fifty Years' Peace breaks after ten and Rome and Persia bleed each other again — the first of two wars that will leave both hollow for the Arabs."
+    }
+   },
+   "reason": "The war began in Persian Armenia and Mesopotamia (Nisibis, Dara).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "War Returns",
+  "fit": "minor",
+  "notes": "Serves its era. 'Ten years early' is wrong: the fifty-year peace broke after about ten years. 'The last great war of the ancient world began here' is wrong: that was 602 to 628, which exhausted both empires before the Arab conquests. Region corrected to Mesopotamia and Armenia. Poem and YAML short description corrected.",
+  "check": [
+   "Exact year of Vardan Mamikonian's revolt (571 or 572)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed 'ten years early' and the 'last great war' claim, added the Armenian revolt, the Turkic alliance, the failed siege of Nisibis, the fall of Dara and Justin's breakdown.",
+  "original_sha256": "8517519f6b6939eb37e4bf7e903495318d334d9dec9ece37da01aa3340304a9c",
+  "reviewed": "2026-12-01"
+ },
+ "1673": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "575 CE",
+     "corrected": "c. 570 to 600 CE (disputed)"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Marib, Yemen"
+    },
+    "description": {
+     "original": "The ancient Marib dam bursts after seventeen hundred years — Yemen's green fields turn to dust; the desert takes back its own.",
+     "corrected": "The ancient Marib dam bursts for the last time after more than a thousand years — Yemen's green fields turn to dust; the desert takes back its own."
+    }
+   },
+   "reason": "Final breach date disputed (about 570 to 600); 'seventeen hundred years' unsupported.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1634-1673 (delegated run)"
+  },
+  "title": "The Marib Dam Breaks",
+  "fit": "minor",
+  "notes": "Serves its era. 'After seventeen hundred years' unsupported (the stone dam is usually dated to the first millennium BCE); corrected to more than a thousand years. Final breach date disputed (about 570 to 600); YAML date changed to 'c. 570 to 600 CE (disputed)', region Marib, Yemen. Poem and YAML short description corrected.",
+  "check": [
+   "Best current estimate for the dam's final breach."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated ending and the seventeen-hundred-year figure, added Abraha's last repair, the Quran's two gardens and bitter fruit, and the migrations tradition links to the flood.",
+  "original_sha256": "4b0737b5489b5a8f86d8ef823fc059bb80cc6b8569a494fff657673c1eed01de",
+  "reviewed": "2026-12-01"
  }
 }
