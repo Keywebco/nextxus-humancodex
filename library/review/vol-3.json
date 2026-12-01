@@ -3400,5 +3400,647 @@
    "corrected": "2026-12-01",
    "pass": "Vol 3 batch 1554-1593 (delegated run)"
   }
+ },
+ "1594": {
+  "title": "The Saxons Land",
+  "fit": "minor",
+  "notes": "Serves its era; the single 449 landing is Bede's calculated date and the archaeology points to a longer process. Poem rewritten to keep the legend as legend and add Gildas.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, framed Hengist and Horsa as legend, added Gildas's account of the broken bargain and the gradual settlement the archaeology shows.",
+  "original_sha256": "6dd9e97977975402948e646eabd847059c4ad54488479d89e45d5db99075d8fe",
+  "reviewed": "2026-12-01"
+ },
+ "1595": {
+  "title": "The Kama Sutra",
+  "fit": "minor",
+  "notes": "Serves its era; the date is uncertain and many scholars place the text earlier, about the third century CE. Dating line added; poem no longer ties the book firmly to a Gupta city.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, softened the Gupta setting to an Indian city of uncertain date, and added the three aims of life and the sixty-four arts.",
+  "original_sha256": "5a55d26b10681c37c9501f41269c4a663fee1cd4bf124da26d4164c24630e8ce",
+  "reviewed": "2026-12-01"
+ },
+ "1596": {
+  "title": "Attila Turned Back",
+  "fit": "fits",
+  "notes": "Fits its era. Poem rewritten to credit the coalition, record Theodoric's death and the Gothic funeral on the field, and keep the result as stopped rather than destroyed.",
+  "check": [
+   "Exact day (20 June or later) and battlefield location."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, named the Alans and Franks in the coalition, added Theodoric raised on a shield, and kept the outcome as a halt, not a rout.",
+  "original_sha256": "063663c5fbd0a26a6aa789e15c133f355cdd90a8806188dc4eddec611d6e631f",
+  "reviewed": "2026-12-01"
+ },
+ "1597": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Chalcedon defines Christ's two natures — one definition, and half the Christian world answers no; the East begins to split.",
+     "corrected": "Chalcedon defines Christ's two natures in one person — much of Egypt and Syria, and later Armenia, answers no; the churches of the East begin to split."
+    }
+   },
+   "reason": "'Half the Christian world' overstated; Armenia's rejection came about 506.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Council of Chalcedon",
+  "fit": "minor",
+  "notes": "Serves its era. The bishop count is uncertain (about 500 to 600), Armenia's rejection came later, and not all of Syria rejected the council. Poem and YAML short description adjusted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, hedged the number of bishops, set the Armenian break later, and gave the opponents their own faithful reasons.",
+  "original_sha256": "0852c47228bfcb4f27ea3ffca568ecd7409458666b668df8f45be591b38ae21a",
+  "reviewed": "2026-12-01"
+ },
+ "1598": {
+  "title": "Leo Meets Attila",
+  "fit": "minor",
+  "notes": "Serves its era. The pope did not go alone; two senators led the embassy with him. The apostles' miracle is a later legend. Poem rewritten to show both.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, added the senators Avienus and Trygetius, marked the apostles' swords as a later legend, and gave the practical reasons for Attila's withdrawal.",
+  "original_sha256": "702777e7bc9672925d357c3ad90d8c319a3381b2103d55ace9dad431cecdfffc",
+  "reviewed": "2026-12-01"
+ },
+ "1599": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Steppe",
+     "corrected": "Hungarian Plain"
+    }
+   },
+   "reason": "Attila's court and death were on the Hungarian plain (Pannonian basin).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "Attila Dies",
+  "fit": "minor",
+  "notes": "Serves its era. Attila's court was on the Hungarian plain, so the region field is corrected from Steppe. The empire broke up over a year or two, not exactly one. Poem adds the funeral rites from Priscus.",
+  "check": [
+   "Exact date and location of the battle of Nedao."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the court on the Hungarian plain, added the funeral rites and the secret burial, and dated the collapse to Nedao.",
+  "original_sha256": "7952c003d466d37497ef0507a203c4e1c804b72e70e57d74cdb5356f38befa07",
+  "reviewed": "2026-12-01"
+ },
+ "1600": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Gaiseric's Vandals strip Rome for two weeks — the word \"vandalism\" is born; the Western empire a ghost haunting its capital.",
+     "corrected": "Gaiseric's Vandals strip Rome for two weeks — the city spared fire and slaughter but emptied; the Western empire a ghost haunting its capital."
+    }
+   },
+   "reason": "The word vandalism was coined in 1794 by Henri Gregoire, not in 455.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Vandals Sack Rome",
+  "fit": "minor",
+  "notes": "Serves its era. The word vandalism dates from 1794 (Henri Gregoire), not from 455; Alaric's sack of 410 also included burning. Poem and YAML short description corrected.",
+  "check": [
+   "Procopius's claim about the Jerusalem Temple treasure is a later source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; dated the word vandalism to 1794, kept Leo's plea for the people rather than the churches, and added the captured empress and the Capitol roof tiles.",
+  "original_sha256": "e15b9fad7fa6a10e3860eee782ce942cb95483453defb364b7809952e40cbdcd",
+  "reviewed": "2026-12-01"
+ },
+ "1601": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Skandagupta defeats the White Huns at India's gates — empires are saved by single stands in forgotten passes.",
+     "corrected": "Skandagupta defeats the Hunas, invaders from the north-west — his inscriptions boast the earth shook, and the Gupta heartland holds for a generation."
+    }
+   },
+   "reason": "Inscriptions name the enemy Hunas; Hephthalite (White Hun) identification is uncertain; no pass or battle site is known.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "Skandagupta Holds the Line",
+  "fit": "minor",
+  "notes": "Serves its era. The invaders are called Hunas in his inscriptions; identifying them as Hephthalites (White Huns) is uncertain and now less favoured. The 'forgotten pass' and elephants are poetic, as no battle site is known. YAML short description adjusted.",
+  "check": [
+   "Identity of the Hunas Skandagupta fought (Kidarite or Alchon)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, named the enemy Hunas as the inscription does, treated the inscription as royal praise, and added the Junagadh dam repair.",
+  "original_sha256": "608adea367012314732d1eb02ff438bd01590bdb155f15464d2fba91303b1ffe",
+  "reviewed": "2026-12-01"
+ },
+ "1602": {
+  "title": "Leo's Long Reign Ends",
+  "fit": "fits",
+  "notes": "Fits its era. Poem softens 'saving Rome twice', since the Vandals still plundered the city in 455, and adds the burial at Saint Peter's.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the claim that he simply saved Rome twice, added his burial at Saint Peter's and his teaching that Peter spoke through him.",
+  "original_sha256": "d82676e2d5700f44007fc631392560be2aef67fba1ddd9956fea7c85b4ff896b",
+  "reviewed": "2026-12-01"
+ },
+ "1603": {
+  "title": "The Yungang Caves",
+  "fit": "minor",
+  "notes": "Serves its era. The tallest Buddhas are about 17 metres (roughly fifty-five feet), not seventy feet; the work began about 460 under the monk Tanyao after Taiwu's persecution. Poem corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected the height, and added Tanyao and the persecution that the caves answered.",
+  "original_sha256": "2556325db88800bdf91d962eebfa1b5d984bf84af5bc3d8c5c8882d5da06d2e5",
+  "reviewed": "2026-12-01"
+ },
+ "1604": {
+  "title": "The Great Armada Fails",
+  "fit": "minor",
+  "notes": "Serves its era. The fleet burned at anchor off Cape Bon, not in a harbour; the ship and troop figures come from ancient writers and may be inflated. Poem rewritten.",
+  "check": [
+   "Exact size and cost of the expedition (ancient figures likely inflated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the fleet at anchor off Cape Bon, added the five-day truce, the turning wind and the officer John, and hedged the numbers.",
+  "original_sha256": "c0f0a2153ba533eb0058bbac4d47b4ac037343a3003a75a1bf391f4cff682feb",
+  "reviewed": "2026-12-01"
+ },
+ "1605": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Vesuvius erupts again, burying villages south of Naples — some warnings are written in ash, and we keep building in the shadow.",
+     "corrected": "Vesuvius erupts again and ash falls as far as Constantinople — some warnings are written in ash, and we keep building in the shadow."
+    }
+   },
+   "reason": "Vesuvius lies east of Naples; the 472 eruption is recorded by Marcellinus Comes with ash reaching Constantinople.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "Vesuvius Erupts Again",
+  "fit": "minor",
+  "notes": "Serves its era. Vesuvius lies east of Naples, and the Pollena deposits are thickest to its north and east, not south of Naples; the date of the Pollena eruption is debated (472 or about 507-512). YAML short description adjusted.",
+  "check": [
+   "Whether the Pollena eruption is the 472 event or the later one in Cassiodorus."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; corrected the direction from Naples, added the ash that reached Constantinople and its yearly remembrance, and noted the debated date.",
+  "original_sha256": "50fa884fccae5274874d03ccedefeef460f62687b51dffefadbc3cb2b2b2510b",
+  "reviewed": "2026-12-01"
+ },
+ "1606": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "475 CE",
+     "corrected": "459 CE"
+    },
+    "description": {
+     "original": "Saint Simeon climbs his pillar and stays thirty years — seeking God by getting closer to the sky; he died up there.",
+     "corrected": "Saint Simeon dies on his pillar after more than thirty years aloft — seeking God by getting closer to the sky."
+    }
+   },
+   "reason": "Simeon Stylites the Elder died on his pillar on 2 September 459 (Syriac Life, Antonius); 475 has no basis for him.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "Simeon on His Pillar",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: Simeon the Elder died on his pillar in 459, not 475; the YAML date is changed to 459 CE. His years on pillars are about 36 to 47 depending on when he began, not exactly thirty. YAML short description corrected.",
+  "check": [
+   "Year Simeon first went up a pillar (about 412 or 423)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; dated his death to 459, hedged the years on the pillar, and added the pilgrims, the procession to Antioch and the church raised around the pillar afterwards.",
+  "original_sha256": "cadd57e945edd475c498ba53830567e1abe28fa1385e44791e9c63229ad4e8a8",
+  "reviewed": "2026-12-01"
+ },
+ "1607": {
+  "title": "A Star-Counter Is Born",
+  "fit": "minor",
+  "notes": "Serves its era. Birthplace is disputed (Ashmaka, Kusumapura or Kerala); 'Europe could not match for a thousand years' and 'Dark Ages' are overstated and now avoided. Poem rewritten.",
+  "check": [
+   "Aryabhata's birthplace."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; dated the birth from his own statement, kept the birthplace open, and replaced the Dark Ages contrast with the real coincidence of 476.",
+  "original_sha256": "175e1bb94cfe336353433477dd567547ac12c9a5e0a0778081866241347e727a",
+  "reviewed": "2026-12-01"
+ },
+ "1608": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "480 CE",
+     "corrected": "485 CE"
+    }
+   },
+   "reason": "The equal-field decree was issued in 485 (Book of Wei, Treatise on Food and Money).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Equal-Field System",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: the equal-field decree was issued in 485, not 480; YAML date changed. The system lasted about three centuries, not two, and land was allotted for use, with grain fields returned at death. Poem corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dated the decree to 485, added the regent Empress Dowager Feng, Li Anshi and the returnable grain fields, and corrected the length of the system to about three centuries.",
+  "original_sha256": "8e6c835f6c2eeb21c4a3b61853027e743d5dbbb0dbc275015b26caf7a56b749a",
+  "reviewed": "2026-12-01"
+ },
+ "1609": {
+  "title": "Benedict Is Born",
+  "fit": "minor",
+  "notes": "Serves its era. The birth year 480 is a later tradition, not recorded by Gregory; dating line added. The Rule spread widely only in the Carolingian age. Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; marked the birth year as traditional, kept the cave at Subiaco and the seventy-three chapters, and dated the Rule's spread to the eight hundreds.",
+  "original_sha256": "51137ff2694ef45b56322fd56e529610e89d1f65aa24f3d9e01d4b72b1f11887",
+  "reviewed": "2026-12-01"
+ },
+ "1610": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Eastern Iran (Khorasan)"
+    }
+   },
+   "reason": "Peroz died fighting the Hephthalites on the eastern frontier, probably near Herat, not in Persia proper.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The King Dies in Battle",
+  "fit": "minor",
+  "notes": "Serves its era. The battle was on the eastern frontier (Khorasan), not in Persia proper; region field corrected. The trench story and pearl come from Procopius and may be legend.",
+  "check": [
+   "Exact battlefield location (Herat area is the usual suggestion)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the battle on the eastern frontier, and added the earlier capture, the hostage son, the trench and the pearl.",
+  "original_sha256": "00ef6ab5b2a29127f86cd5b8248a6d66314554a76d54c34b6e71e748128ff29d",
+  "reviewed": "2026-12-01"
+ },
+ "1611": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "486 CE",
+     "corrected": "c. 450 CE"
+    },
+    "description": {
+     "original": "Workers raise the Daisen mound for Emperor Nintoku — Japan's largest tomb, a statement in earth: here lies power.",
+     "corrected": "The Daisen mound, traditionally Emperor Nintoku's, rises near Osaka Bay — Japan's largest tomb, a statement in earth: here lies power."
+    }
+   },
+   "reason": "Haniwa and pottery date the mound to about the mid fifth century; 486 has no basis (dating disputed, stated in the entry).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Giant's Tomb",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: the mound is usually dated to the mid fifth century from its haniwa and pottery; 486 has no basis and is changed to c. 450 CE. Its occupant is uncertain and 'emperor' is a later title. YAML short description adjusted.",
+  "check": [
+   "Identity of the person buried in Daisen kofun (excavation not permitted)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dated the mound to the mid four hundreds, hedged the Nintoku attribution, and replaced 'divine emperors' with the great kings of Yamato.",
+  "original_sha256": "0181edecfe869a846956e31fd4d0e0a9be393dcefa33b662058349a18a856937",
+  "reviewed": "2026-12-01"
+ },
+ "1612": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The great Marib dam waters Yemen's fields — seventeen hundred years of keeping its promise; in 490, the fields are green.",
+     "corrected": "The great Marib dam, mended again and again, still waters Yemen's fields — more than a thousand years of keeping its promise."
+    }
+   },
+   "reason": "'Seventeen hundred years' unsupported; the stone dam is usually dated to the first millennium BCE.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Marib Dam Holds",
+  "fit": "minor",
+  "notes": "Serves its era. 'Seventeen hundred years' is not supported; the stone dam is usually dated to the first millennium BCE, with older irrigation behind it. In 490 the dam was in the Himyarite kingdom, not the frankincense kingdom of Saba. Poem and YAML short description corrected.",
+  "check": [
+   "Exact date of the mid fifth-century breach and repair."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; replaced the seventeen hundred years, set the dam in the Himyarite kingdom, and added the repairs and the coming collapse.",
+  "original_sha256": "97ba12bf16020040634e95fc50ddbea1b5edf8e2ed898438dce80e6a70248d4f",
+  "reviewed": "2026-12-01"
+ },
+ "1613": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "492 CE",
+     "corrected": "494 CE"
+    },
+    "title": {
+     "original": "The Two Swords",
+     "corrected": "The Two Powers"
+    },
+    "description": {
+     "original": "The pope declares priestly power above kings — church and state begin their thousand-year quarrel over two swords.",
+     "corrected": "Pope Gelasius tells the emperor that two powers rule the world, and the bishops' is the weightier — church and state begin a long quarrel."
+    }
+   },
+   "reason": "The letter Duo sunt to Anastasius is usually dated 494; Gelasius wrote of two powers, and the two swords image is later.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Two Powers",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: the letter Duo sunt is usually dated 494, not 492; YAML date changed. Gelasius spoke of two powers, not two swords, an image applied later; title changed from The Two Swords. 'No pope had ever claimed' is overstated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, quoted the two powers as Gelasius wrote them, dated the two swords image to later writers, and noted earlier claims such as Ambrose's.",
+  "original_sha256": "34a297cac4c9b028fe93962eaa80c833576bcb3d1f1a3379bdc86577db9fb907",
+  "reviewed": "2026-12-01"
+ },
+ "1614": {
+  "title": "Luoyang the New Capital",
+  "fit": "minor",
+  "notes": "Serves its era. 'Moving south to civilization' and 'it worked' oversimplify; the reforms divided the Xianbei and fed the revolt that split the dynasty. Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, added the rain-halted march and the nobles' choice, and gave the frontier garrisons' grievance its place.",
+  "original_sha256": "9e6d7ca78d48e21a6091b04dcef8ff2ef18355f8d97d49695c40e8e6c0915a9b",
+  "reviewed": "2026-12-01"
+ },
+ "1615": {
+  "title": "Theodoric Takes Italy",
+  "fit": "fits",
+  "notes": "Fits its era. Poem sharpened: the banquet killing, then the Gothic and Roman partnership, and its bitter end with Boethius.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; added the siege of Ravenna and the shared-rule treaty broken at the banquet, the Roman officials, the Arian king, and the executions that darkened his last years.",
+  "original_sha256": "821504ee8a6cc04bd466a14c8503c29024cdab68a4d37330cdd5c4a9a5c726dd",
+  "reviewed": "2026-12-01"
+ },
+ "1616": {
+  "title": "The Shaolin Temple",
+  "fit": "minor",
+  "notes": "Serves its era. The founding abbot was Batuo, not the translator Buddhabhadra (the names are often confused); the Bodhidharma kung fu link is a seventeenth-century legend. Founding year 495 or 496. Poem corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, named the abbot Batuo, and dated the warrior-monk fame to the Tang and Ming and the Bodhidharma kung fu story to the sixteen twenties.",
+  "original_sha256": "0e373f4bc445c1e3a86b2d65c90ea1fc20b913e280ff439b741d4d60cc1060ad",
+  "reviewed": "2026-12-01"
+ },
+ "1617": {
+  "title": "Clovis Is Baptized",
+  "fit": "minor",
+  "notes": "Serves its era. The date of the baptism is disputed (496 traditional, also 498 or 499, or about 508); the 'cathedral' was an earlier church. Poem rewritten.",
+  "check": [
+   "Year of Clovis's baptism."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; replaced the cathedral with the church of the time, quoted Remigius as Gregory gives him, and noted that the year is disputed.",
+  "original_sha256": "ad139d9334c6df9a1589700bf2b764eae2b5735319e70aabd10e87b8e14d4edc",
+  "reviewed": "2026-12-01"
+ },
+ "1618": {
+  "title": "The Earth's True Measure",
+  "fit": "minor",
+  "notes": "Serves its era. 'A thousand years before Europe' is overstated (Heraclides proposed rotation; Aryabhata's system stayed earth-centred). Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; added the boat image he used for the turning earth, the eclipse shadows, pi to four places and his earth-centred universe, and removed the claim that Europe took a thousand years to catch up.",
+  "original_sha256": "1285144af944a96b12c22002943a914ac92b93c11dc9f89d9d46265d4ff2f1f9",
+  "reviewed": "2026-12-01"
+ },
+ "1619": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "500 CE",
+     "corrected": "c. 500 to 1200 CE (disputed)"
+    }
+   },
+   "reason": "Settlement date of Hawaii is disputed: older chronology about 300-800 CE, newer high-precision radiocarbon about 1000-1200 CE; a range is shown so neither view is presented as settled.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "Voyagers Find Hawaii",
+  "fit": "misfit",
+  "notes": "Date misfit: settlement at about 500 CE reflects an older chronology; newer radiocarbon work places it about 1000 to 1200 CE. YAML date changed to 'c. 500 to 1200 CE (disputed)' so neither view is presented as settled. The 'greatest navigators in history' claim is softened.",
+  "check": [
+   "Current consensus on Hawaii settlement date (older 300-800 CE vs newer 1000-1200 CE)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, said plainly that the date is argued, and added the plants and animals carried and the navigators' methods.",
+  "original_sha256": "cf4ab9702911e19128aa239f09c0ab913ef0ea9a7fe322baa9a1effabd83fb36",
+  "reviewed": "2026-12-01"
+ },
+ "1620": {
+  "title": "The Mazdakite Rising",
+  "fit": "minor",
+  "notes": "Serves its era. The movement cannot be tied to the single year 502, and almost all sources are hostile; 'the world's first great communist movement' is a modern comparison. Dating line added, poem rewritten.",
+  "check": [
+   "Chronology of Mazdak's activity (first or second reign of Kavad)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the movement against famine and tribute, made clear that the sources are written by its enemies, and kept the idea of sharing without the modern label.",
+  "original_sha256": "cc1f2c50c99c909467a7773ef887293c685b13b82d537d6dc7e09de204f23d5a",
+  "reviewed": "2026-12-01"
+ },
+ "1621": {
+  "title": "Varahamihira's Stars",
+  "fit": "fits",
+  "notes": "Fits its era. Date 505 is the base year of the Pancha Siddhantika rather than a firm event; Varahamihira's dates are uncertain (dating line added). The nine gems link to Kalidasa is a later legend. Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; dated the base year of his work, added the five systems including the Greek ones, his praise of the Yavanas and his omens, and removed the nine gems pairing.",
+  "original_sha256": "7a159c61bcfb51aa8bd96529c37e4b8cfec2b77bcd485a5f223177fbca06e346",
+  "reviewed": "2026-12-01"
+ },
+ "1622": {
+  "title": "Clovis Takes Aquitaine",
+  "fit": "minor",
+  "notes": "Serves its era. Exact battlefield debated; 'founding battle of France' and 'a kingdom that would last a thousand years' are later views. Poem rewritten with Theodoric's intervention and Gregory's signs.",
+  "check": [
+   "Location of the battlefield (Vouillé or elsewhere near Poitiers)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the claim of a thousand-year kingdom, added the ford shown by a deer, Alaric's death, the treasure of Toulouse and Theodoric's rescue of Septimania.",
+  "original_sha256": "daac68f352b2278137c3b522d78b7761aa9d10832a4274ab1adc3698c0d416a5",
+  "reviewed": "2026-12-01"
+ },
+ "1623": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "508 CE",
+     "corrected": "5th century CE (traditional)"
+    }
+   },
+   "reason": "Qusayy has no firm date; tradition and genealogy (five generations before Muhammad) place him in the fifth century.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "Mecca's New Master",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: Qusayy has no firm date; tradition and genealogy place him in the fifth century, so the YAML date 508 is changed to '5th century CE (traditional)'. He was five generations before Muhammad, so 'sixty years later' is replaced. Mecca's trade role is debated.",
+  "check": [
+   "Approximate dates of Qusayy (genealogical estimate)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dated Qusayy to the fifth century by tradition, replaced 'sixty years later' with five generations, and added the council house and pilgrim duties.",
+  "original_sha256": "267057711d6dbff0cb7670255b5dc65b35fbcf57aef3f4af0931ce148481ed8d",
+  "reviewed": "2026-12-01"
+ },
+ "1624": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Anastasius builds a forty-mile wall across Thrace — great cities need walls, and great empires need edges.",
+     "corrected": "Anastasius builds or rebuilds a wall of about thirty-five miles across Thrace — great cities need walls, and great empires need edges."
+    }
+   },
+   "reason": "The Long Wall is about 56 km (35 miles); builder and date debated (Anastasius or Leo I).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Wall Across Thrace",
+  "fit": "minor",
+  "notes": "Serves its era. The wall is about 56 km (35 miles), not forty miles, and its date and first builder are debated (Anastasius about 500 to 507, or Leo I about 469). Poem and YAML short description corrected.",
+  "check": [
+   "Date and first builder of the Long Wall (Anastasius or Leo I)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected the length, added the debate over who built it, Procopius's complaint and the breach of 559.",
+  "original_sha256": "da39d4b98c58752df8457a0d4b925e5215ce5ca7de64c352fa66c0c1b4bb0078",
+  "reviewed": "2026-12-01"
+ },
+ "1625": {
+  "title": "Mihirakula the Cruel",
+  "fit": "minor",
+  "notes": "Serves its era. The Buddhist sources (Xuanzang wrote over a century later) are hostile, and his Shaiva patronage complicates the picture; reign dates are debated. Poem rewritten.",
+  "check": [
+   "Mihirakula's reign dates (from about 502 or 515)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; restored the missing ending, named the sources and their bias, added his Shaiva coins and his defeat by Indian kings.",
+  "original_sha256": "e9885e727b70c747bcbd8d0181b0a949e0326f272251eb7606fcc4cf660fffec",
+  "reviewed": "2026-12-01"
+ },
+ "1626": {
+  "title": "Justin Takes the Throne",
+  "fit": "minor",
+  "notes": "Serves its era. The illiteracy story comes from the hostile Secret History and is doubted. Poem rewritten to hedge it and add the contested election.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; hedged the illiteracy story as Procopius's charge, added the walk from the Balkans, the election and the end of the Acacian Schism.",
+  "original_sha256": "95f7a31ac31b15769ef728e86009a1d2649520a33d4b44e9f0c5055b9d6da1f7",
+  "reviewed": "2026-12-01"
+ },
+ "1627": {
+  "title": "Bodhidharma Arrives",
+  "fit": "minor",
+  "notes": "Serves its era. The 520 arrival, the meeting with Emperor Wu, the reed crossing and the nine years facing a wall are later traditions; early sources are thin. Poem rewritten to separate record and legend.",
+  "check": [
+   "Date of Bodhidharma's arrival (470s to 520s)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; separated the early record (Yang Xuanzhi, Tanlin) from the later legends, and dated the patriarch tradition and Japanese Zen correctly.",
+  "original_sha256": "fc95ec0975813314955d6d0effa3a91ab5b0924e151224aff8404df1121fc4aa",
+  "reviewed": "2026-12-01"
+ },
+ "1628": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Consul's Last Games",
+     "corrected": "Justinian's Consular Games"
+    },
+    "description": {
+     "original": "The last consul holds the last games — a thousand years of Rome's oldest office ending with a chariot race nobody knew was final.",
+     "corrected": "Justinian, the emperor's heir, holds the consulship with the most lavish games in memory — Rome's oldest office in its last splendid years."
+    }
+   },
+   "reason": "521 was Justinian's consulship, not the last; the last consuls were 534 (West) and 541 (East).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "Justinian's Consular Games",
+  "fit": "misfit",
+  "notes": "Misfit corrected: 521 was not the last consulship (that was 541 in the East, 534 in the West); 521 is famous as Justinian's lavish consular year. Title changed from The Consul's Last Games to Justinian's Consular Games, and the YAML short description corrected. Poem restored with an ending and rewritten.",
+  "check": [
+   "Holdings of Justinian's consular diptych leaves (museum locations)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; restored the missing ending, made the year Justinian's consulship rather than the last one, and dated the end of the office to 541.",
+  "original_sha256": "36dff93cff45e2988aea1f6ae7ffee4eb1c55a1ed6f054916ac4dfea977cf8bb",
+  "reviewed": "2026-12-01"
+ },
+ "1629": {
+  "title": "The Martyrs of Najran",
+  "fit": "minor",
+  "notes": "Serves its era. The claim that 'Arabia was outraged, Christian and pagan alike' and that news reached Mecca has no source; removed. Numbers are uncertain and the burning in trenches is one version. Poem rewritten.",
+  "check": [
+   "Number of dead at Najran (sources vary widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the unsupported Mecca and 'all Arabia outraged' lines, added the broken promise of safety, Arethas and Ruhayma, Simeon's letter and the inscriptions.",
+  "original_sha256": "1ca8f335c83fbed26e8fb782832c1f5e7a20565ffc1d0628f76f836398553f98",
+  "reviewed": "2026-12-01"
+ },
+ "1630": {
+  "title": "Boethius Writes in Prison",
+  "fit": "fits",
+  "notes": "Fits its era. Execution year debated (524 to 526); dating line added. Poem restored with an ending and rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; restored the missing ending, added the charge he faced, Lady Philosophy's arguments about Fortune's wheel and the book's later readers.",
+  "original_sha256": "59962d3cd0b7ea1ce0c6e87e90f1a1b44b28b804217871eb150591857d4bf2b5",
+  "reviewed": "2026-12-01"
+ },
+ "1631": {
+  "title": "Aksum Invades Arabia",
+  "fit": "minor",
+  "notes": "Serves its era. Himyar became a client kingdom under a local Christian king, not an Aksumite province; the date of the campaign (one or two expeditions, 518 or 525) is debated. Kaleb's abdication is Ethiopian tradition. Poem rewritten.",
+  "check": [
+   "Whether Kaleb made one or two expeditions (about 518 and 525)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, made Himyar a client kingdom, added Byzantine support, Dhu Nuwas's death in the sea by tradition, and Abraha's rise.",
+  "original_sha256": "fa81375eaa2f98f4a01107c7ceda7c83cd4e7a86b19f14294436886cde6a9785",
+  "reviewed": "2026-12-01"
+ },
+ "1632": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "A quake levels Antioch and hundreds of thousands die — great cities die blow by blow; this was the first mortal one.",
+     "corrected": "A quake and fire level Antioch, and ancient writers count a quarter of a million dead — great cities die blow by blow; this was the first mortal one."
+    }
+   },
+   "reason": "Death toll from Malalas (250,000) is uncertain; hedged.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1594-1633 (delegated run)"
+  },
+  "title": "The Earthquake",
+  "fit": "minor",
+  "notes": "Serves its era. The death toll comes from Malalas (250,000) and is uncertain; 'the earth shook for days' rests on reports of aftershocks. Poem and YAML short description hedged.",
+  "check": [
+   "Size of the death toll."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the quake at the Ascension feast, added the fire, the patriarch's death and the renaming as City of God, and hedged the numbers.",
+  "original_sha256": "5212c520e6a504954abd3aedf2edf08a85aedc3bec4dba256cccec50d38dddcb",
+  "reviewed": "2026-12-01"
+ },
+ "1633": {
+  "title": "Justinian Takes Power",
+  "fit": "fits",
+  "notes": "Fits its era. Poem tightened: co-emperor from April and sole ruler from August 527, Theodora's background as told by Procopius, and the main works of the reign.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dated the coronation and sole rule, and gave Theodora's origins as Procopius tells them.",
+  "original_sha256": "95d69adcd56726d6b7b538b1c6d42d8dd6f07ab2405945ac4c5bac5ec4865b2d",
+  "reviewed": "2026-12-01"
  }
 }
