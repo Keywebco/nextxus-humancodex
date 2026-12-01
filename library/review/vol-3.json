@@ -2741,5 +2741,664 @@
    "corrected": "2026-11-30",
    "pass": "Vol 3 batch 1514-1553 (delegated run)"
   }
+ },
+ "1554": {
+  "title": "The Northern Wei Rise",
+  "fit": "fits",
+  "notes": "Fits its era. Poem kept its idea of two-way change; the claim of instant transformation is softened, since the major Chinese-style reforms came about a century later under Xiaowen.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, placed the founding on the steppe edge rather than the Yellow River valley, and noted that the deepest reforms came a century later.",
+  "original_sha256": "f1d0f96b152ce253d53b7be1043d7c2fc818e35c7f027cd1c1ccf3629f5859d6",
+  "reviewed": "2026-12-01"
+ },
+ "1555": {
+  "title": "Augustine Is Baptized",
+  "fit": "fits",
+  "notes": "Fits. Poem tightened; the take up and read scene is placed correctly in the summer before, and the son and friend baptized with him are added.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, placed the garden voice the summer before, and added Adeodatus and Alypius at the font.",
+  "original_sha256": "64fc8cb907460c06ad0e2e73f7c0cad0fccb7b115a9e00e8f256622596651b57",
+  "reviewed": "2026-12-01"
+ },
+ "1556": {
+  "title": "The Emperor Does Penance",
+  "fit": "minor",
+  "notes": "Minor. The old poem treated Theodoret's dramatic door scene as eyewitness fact and said no emperor had ever bowed to a priest. The revision follows Ambrose's own letter and flags the later embellishment.",
+  "check": [
+   "Death toll at Thessalonica: Theodoret's seven thousand is unconfirmed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, followed Ambrose's private letter rather than Theodoret's door scene, and dropped the claim that no emperor had ever bowed to a priest.",
+  "original_sha256": "5bb72cc74b01ce19fe33eb01a9e182d2ea75d61fd2c9f5e95227eaefd82796a2",
+  "reviewed": "2026-12-01"
+ },
+ "1557": {
+  "title": "The Serapeum Falls",
+  "fit": "minor",
+  "notes": "Minor. The old poem spoke of a thousand years of learning and a library of scrolls destroyed. The temple was about six hundred fifty years old, and no source records books burned; the revision makes the statue and temple the loss.",
+  "check": [
+   "Whether any books remained at the Serapeum in three ninety one is unknown."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dropped the destroyed-library and thousand-years claims, and centred the poem on the statue and Rufinus's account.",
+  "original_sha256": "d9adb38f24c71d3135619948be8fa71cd9e4ac4bea441f987c0e38bf7bc709fb",
+  "reviewed": "2026-12-01"
+ },
+ "1558": {
+  "title": "Gwanggaeto Takes the Throne",
+  "fit": "minor",
+  "notes": "Minor. The old poem called the stele the largest inscribed stone in the world, which is not accurate; it is one of the largest in East Asia. Reign start is 391 or 392 depending on source.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dropped the largest-stone-on-earth claim, and noted the disputed passage on the stele.",
+  "original_sha256": "a94337caeb95a046af79f73ef863a19078c296d8b8515f38b08f86fd2062ff0d",
+  "reviewed": "2026-12-01"
+ },
+ "1559": {
+  "title": "The Last Olympic Games",
+  "fit": "minor",
+  "notes": "Minor. The date 393 is traditional but debated, and no edict naming the games survives; the old poem's flame going out is a modern image. Revision keeps 393 as the traditional date and states the dispute.",
+  "check": [
+   "End date of the games: 393 traditional versus 420s; evidence is late and indirect."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the modern flame image and the claim of an edict naming the games, and allowed for the disputed end date.",
+  "original_sha256": "5e8ea0f82ea56949e09f5c6fb7284967f0207f5d9174f6d9a44c2924b6b63b12",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Theodosius bans the pagan Olympics and the flame goes out — the silence in the stadium was the sound of an age ending.",
+     "corrected": "The ancient Olympic Games at Olympia come to an end, traditionally in 393 under Theodosius — over eleven centuries of olive crowns end in quiet, not fire."
+    }
+   },
+   "reason": "No edict naming the games survives, the end date is debated, and there was no Olympic flame in antiquity.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1560": {
+  "title": "The Last Pagan Stand",
+  "fit": "minor",
+  "notes": "Minor. Place was not Rome but the Frigidus (Vipava valley, Slovenia); YAML region corrected. The old poem's Christian against pagan framing is contested; revision presents it as the later Christian reading.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, placed the battle in the Alpine pass, and presented the pagan-versus-Christian framing as a later interpretation.",
+  "original_sha256": "bf748d6b0fe9917bffbf3d92d8a5d183d0433a9bc765d65eac3c634618900093",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Frigidus River (Slovenia)"
+    },
+    "description": {
+     "original": "At the Frigidus, Theodosius crushes the last pagan revival — the old gods lose their last army and become memory.",
+     "corrected": "At the Frigidus, Theodosius defeats the western usurper Eugenius — a civil war that later writers told as the old gods' last stand."
+    }
+   },
+   "reason": "The battle was fought at the Frigidus in the Julian Alps (Vipava valley, Slovenia), not at Rome.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1561": {
+  "title": "Theodosius Dies Divided",
+  "fit": "minor",
+  "notes": "Minor. Theodosius died at Milan, not Rome; YAML region corrected. The old poem's never reunited, not ever is overstated given Justinian's reconquests; revised to say no one ever again ruled it all.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the death at Milan, and replaced never reunited with no single ruler again.",
+  "original_sha256": "cb536bdf0b876ed482a0f925a620352a2f12373941ee18e1868dffa356ee5fbd",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Milan"
+    }
+   },
+   "reason": "Theodosius died at Milan.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1562": {
+  "title": "Augustine's Confessions",
+  "fit": "minor",
+  "notes": "Minor. The old poem called it the first true autobiography and said nobody had written like that before; earlier self-writing exists. The revision keeps its originality without the absolute claim.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, softened first true autobiography, and gave the famous line in a common modern translation.",
+  "original_sha256": "989d91ffcb918122cfa74139af8e5a43494a8ebff43a2664053587f4ae40aede",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Augustine writes his soul's story — the first true autobiography; one soul laid bare, and every human heart in it.",
+     "corrected": "Augustine writes his soul's story as a prayer — the West's most influential autobiography; one soul laid bare, and every human heart in it."
+    }
+   },
+   "reason": "'First true autobiography' overstated; earlier self-writing exists.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1563": {
+  "title": "Faxian Sets Out",
+  "fit": "minor",
+  "notes": "Minor. The old poem placed his route through the Gobi and the Himalayan passes and called it fifteen years on foot; he crossed the desert west of Dunhuang and the Pamirs, and came home by sea after about thirteen years.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected the route to the western desert and the Pamirs, and added the sea voyage home.",
+  "original_sha256": "c2bfe105d74c12aee7192239fb1815596b2785f121f6bbf5f1f00daad2f854e5",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The monk Faxian leaves China on foot for India — fifteen years walking toward the Buddha's homeland, faith on foot across the roof of the world.",
+     "corrected": "The monk Faxian leaves China for India — thirteen years of desert, mountains and sea in search of the Buddha's rules and homeland."
+    }
+   },
+   "reason": "He travelled about thirteen years, by land out and by sea home.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1564": {
+  "title": "Kalidasa Sings",
+  "fit": "minor",
+  "notes": "Minor. The date 400 CE suits the majority Gupta view but is disputed; the old poem said Goethe would weep, which is a stretch of his short admiring epigram.",
+  "check": [
+   "Kalidasa's date: Gupta era (majority) versus first century BCE (tradition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, replaced Goethe weeping with his poem of praise, and added the forest and the curse in detail.",
+  "original_sha256": "7457d48779f6e0d556e9e1da50419e89543bcab8d8a736146fbda6bbd28ff12a",
+  "reviewed": "2026-12-01"
+ },
+ "1565": {
+  "title": "Kumarajiva Translates",
+  "fit": "minor",
+  "notes": "Minor. The old poem said that without Kumarajiva the dharma speaks no Chinese; earlier translators had worked for two centuries. Revision credits them and keeps his special place.",
+  "check": [
+   "Death year 409 or 413; number of monks in the bureau (sources give hundreds or more)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim that Chinese Buddhism had no Chinese before him, and added his captivity and team method.",
+  "original_sha256": "1f4aefd18dbd514df2afd0a39a2f099cb39470132d2e57f6ebb5644da0f96d58",
+  "reviewed": "2026-12-01"
+ },
+ "1566": {
+  "title": "The Capital Moves to Ravenna",
+  "fit": "minor",
+  "notes": "Minor. The old poem said the emperor was afraid to live in Rome; emperors had not lived there regularly for a century. Revision keeps the security motive and adds the sea link.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the afraid to live in Rome line, and added the harbour and the sea road east.",
+  "original_sha256": "09c8611e52bcb8466616bc48f425a253a35e3b4572beb54081d2e26d7486bed1",
+  "reviewed": "2026-12-01"
+ },
+ "1567": {
+  "title": "The Last Gladiator Games",
+  "fit": "minor",
+  "notes": "Minor. The old poem said a thousand years of arena blood and that the Colosseum fell silent; gladiator shows in Rome ran about six and a half centuries, and beast hunts continued for over a century more.",
+  "check": [
+   "Telemachus story rests on Theodoret alone; exact year and finality of the ban uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected the length of the gladiator tradition, and noted that beast hunts continued.",
+  "original_sha256": "4b62dc183e0bbe555917a22a75457652ce3a122544f3db4ae259f68f92557521",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Moved by a monk's protest, Honorius bans gladiatorial combat — a thousand years of arena blood ended by one man's conscience.",
+     "corrected": "A monk dies in the arena and Honorius, the story goes, bans gladiatorial combat — six centuries of arena blood ended by one man's conscience."
+    }
+   },
+   "reason": "Gladiator shows in Rome ran about 670 years, not a thousand; the Telemachus story rests on Theodoret.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1568": {
+  "title": "An Alphabet for Armenia",
+  "fit": "fits",
+  "notes": "Fits. Poem tightened; the claim that Armenia kept its letters through everything is true and kept, the repeated closing stanza removed.",
+  "check": [
+   "Georgian alphabet attribution to Mashtots is disputed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and added the Syrian letters that failed, the journey to Samosata and the first sentence from Proverbs.",
+  "original_sha256": "3ae51582ccf56aded3b00279a872ac74aaf6c77162aa4b29542e86c5f09a9992",
+  "reviewed": "2026-12-01"
+ },
+ "1569": {
+  "title": "Jerome's Bible",
+  "fit": "minor",
+  "notes": "Minor. The old poem said Jerome finished the whole Bible in Latin from Hebrew and Greek; the Vulgate is a composite with books he did not translate. The cave is tradition.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim that Jerome translated the whole Bible, and named the Hebrew truth debate.",
+  "original_sha256": "4a5b2142a210fedaa4a49013163d41dd50bddc02d7db6c200fa09dfdd544793f",
+  "reviewed": "2026-12-01"
+ },
+ "1570": {
+  "title": "The Barbarians Cross the Rhine",
+  "fit": "minor",
+  "notes": "Minor. The old poem treated the frozen river as fact and said Gaul was never Roman again; the ice is a modern guess and Roman rule in Gaul lasted decades more. The date 406 is traditional; some argue 405.",
+  "check": [
+   "Crossing date 406 versus 405 (Kulikowski)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, made the frozen river a later legend, and softened never Roman again.",
+  "original_sha256": "8d6e78200bcd320595af7fff8e40e00d7e980f64df69f867cdba077318316084",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Vandals, Suebi, and Alans pour across the frozen Rhine — four hundred years of frontier undone in one cold night.",
+     "corrected": "Vandals, Alans and Suebi cross the Rhine into Gaul — a frontier of four centuries broken while Romans fought Romans."
+    }
+   },
+   "reason": "The frozen Rhine is a modern guess with no ancient source.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1571": {
+  "title": "Rome Abandons Britain",
+  "fit": "minor",
+  "notes": "Minor. The old poem quoted Honorius's letter as the sure end of Roman Britain; the letter's destination (Britain or Bruttium) is debated, and the end date has three main views.",
+  "check": [
+   "Honorius's rescript: Britain or Bruttium."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, gave the three dates for the end of Roman Britain, and noted the doubt about the letter.",
+  "original_sha256": "094453d9ad0bd22f0896d3734ab7194f46d15f2db3b98c3b89f3938cc6de3e44",
+  "reviewed": "2026-12-01"
+ },
+ "1572": {
+  "title": "The Theodosian Walls",
+  "fit": "misfit",
+  "notes": "Date misfit corrected. The land wall was finished by 413 under Anthemius; the triple line (outer wall and moat) dates from after 447. YAML date changed from 408 to 413; the old poem's towers every hundred feet and Russians are corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, dated the inner wall to the regency of Anthemius and the outer wall to 447, and replaced Russians with the Rus.",
+  "original_sha256": "eaa3db4f030c7d267ffd618822c7390d1937c1dfce6d501a8c0a5c064ec2afb4",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "408 CE",
+     "corrected": "413 CE"
+    }
+   },
+   "reason": "Inner land wall finished by 413 under the prefect Anthemius (Theodosian Code 15.1.51); 408 is only Theodosius II's accession.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1573": {
+  "title": "Alaric Sacks Rome",
+  "fit": "fits",
+  "notes": "Fits. Poem tightened; the old poem's points are accurate. The repeated closing stanza is removed, and the sparing of the churches is added.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and added the Salarian Gate, the churches spared, and Galla Placidia taken.",
+  "original_sha256": "55ae641efeab226e9dc42222a786e20c89bcf6443d15d6c8f41d12d8cb93c9eb",
+  "reviewed": "2026-12-01"
+ },
+ "1574": {
+  "title": "Augustine Against the Donatists",
+  "fit": "minor",
+  "notes": "Minor. The old poem said Augustine won with words and patience and quoted a modern saying as his. The decision came from an imperial judge, followed by coercive laws Augustine supported; the revision says so.",
+  "check": [
+   "Exact attendance (about 286 Catholic, about 280 Donatist) varies by count."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the modern hospital-not-museum saying, and added the imperial judge and the coercion that followed.",
+  "original_sha256": "4cae63875aa9cf91c05243e76be91279e6e0e041ed11f157a3f56b2f43d861cc",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "At Carthage, Augustine defeats the Donatist schismatics — the church will be a hospital for sinners, not a museum for saints.",
+     "corrected": "At Carthage an imperial judge rules for Augustine's side against the Donatists — the church, he argued, is a field of wheat and weeds until the harvest."
+    }
+   },
+   "reason": "The 'hospital for sinners' line is a modern saying, not Augustine's; the decision came from an imperial judge.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1575": {
+  "title": "The City of God Begun",
+  "fit": "minor",
+  "notes": "Minor. The old poem called it the greatest book of the Middle Ages; it was written in late antiquity and shaped the Middle Ages. Otherwise accurate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the book in late antiquity, and added the two loves line from book fourteen.",
+  "original_sha256": "1d1b5de567a4e9487e2ff8f66ef0b9188aff2827bf99910b9ce10679ee64189f",
+  "reviewed": "2026-12-01"
+ },
+ "1576": {
+  "title": "Hypatia Is Murdered",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: Socrates places the murder in March 415, not 414; YAML date changed. The old poem said Alexandria's golden age ended and the dark ages got darker; Alexandrian philosophy continued for two centuries, so the revision drops that.",
+  "check": [
+   "Cyril's direct role and Hypatia's age remain debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected the end-of-learning and dark ages claims, and grounded the poem in Socrates's account.",
+  "original_sha256": "5d9fde717fb33cfc002e9b6d1e7ee38ad90235dcaf3f5a14afc0fb7123a610f0",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "414 CE",
+     "corrected": "415 CE"
+    }
+   },
+   "reason": "Socrates Scholasticus dates the murder to Lent in the fourth year of Cyril's episcopate, March 415.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1577": {
+  "title": "The Visigoth Kingdom",
+  "fit": "minor",
+  "notes": "Minor. The old poem called it the first barbarian kingdom on Roman soil and said the Middle Ages began here; both are debatable. Revision presents it as a federate settlement that grew into a kingdom.",
+  "check": [
+   "What exactly was granted (land or tax shares) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; softened the first barbarian kingdom claim, added the Spanish campaign and Theodoric, and kept the treaty as a beginning rather than the start of the Middle Ages.",
+  "original_sha256": "d80ae9ff1562fcc9a04712321b031043a86525b0a79b1f1810786dbe7b0c924d",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Rome settles the Visigoths in Aquitaine — the first barbarian kingdom inside the empire; the Middle Ages begin with a treaty.",
+     "corrected": "Rome settles the Visigoths in Aquitaine as allies under their own king — a treaty that grew into one of the first barbarian kingdoms of the West."
+    }
+   },
+   "reason": "'First barbarian kingdom inside the empire' and 'the Middle Ages begin' were overstated.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1578": {
+  "title": "The Liu Song Dynasty",
+  "fit": "minor",
+  "notes": "Minor. The old poem said the south would have six dynasties in two centuries; after 420 there were four southern dynasties in about 170 years. Six Dynasties counts the earlier Wu and Eastern Jin.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected six dynasties in two centuries to four, and gave Liu Yu's humble start and northern campaigns.",
+  "original_sha256": "21a83e718723b3426264c8313faf4d5ee81c4d0f472ee063e85d1f29399e706f",
+  "reviewed": "2026-12-01"
+ },
+ "1579": {
+  "title": "Patrick Returns",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: 422 has no source; YAML date changed to the traditional c. 432, with the wider dispute stated. The old poem treated the Slane fire and shamrock sermon as fact; they are later legends.",
+  "check": [
+   "Patrick's dates remain disputed (traditional 432 to 461/493; many scholars later fifth century)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the Slane fire and shamrock legends, and drew on Patrick's own Confession.",
+  "original_sha256": "92616bedadb3e0bc402a1829a6c23a199915608c1963dfd1ebfa556581a09b6c",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "422 CE",
+     "corrected": "c. 432 CE"
+    }
+   },
+   "reason": "422 has no source; the traditional date of Patrick's mission is 432 (dates disputed, stated in the entry).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1580": {
+  "title": "The Persian Church Declared",
+  "fit": "minor",
+  "notes": "Minor. Synod of Dadisho was in 424; YAML date corrected from 425. The old poem's farther east than Rome ever dreamed is fair but the theological split came later; revision says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, named the synod of Dadisho and Markabta, and noted that the doctrinal split came decades later.",
+  "original_sha256": "c30dc70bf90690982fc08bc21121c7957709ebc444f24c1d45aa676d9ef2844b",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "425 CE",
+     "corrected": "424 CE"
+    }
+   },
+   "reason": "The Synod of Dadisho at Markabta is dated 424 in the Synodicon Orientale.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1581": {
+  "title": "Copan Is Founded",
+  "fit": "minor",
+  "notes": "Minor. The founder established Copan's dynasty, not the settlement itself, which was much older; the Hieroglyphic Stairway was dedicated in 755, three centuries later. YAML short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, made the founding a dynasty rather than a city, and moved the Hieroglyphic Stairway to its true date.",
+  "original_sha256": "1acd41795d30f7690d625d9755732120a137960d4cc1a6a17494b622f2c89a03",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "A new king founds the Maya city of Copan — while Rome falls, the Maya build; the world doesn't end everywhere at once.",
+     "corrected": "A new king founds Copan's royal dynasty — while Rome falls, the Maya build; the world doesn't end everywhere at once."
+    }
+   },
+   "reason": "K'inich Yax K'uk' Mo' founded Copan's dynasty; the settlement was far older.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1582": {
+  "title": "The Vandals Cross to Africa",
+  "fit": "fits",
+  "notes": "Fits. Poem tightened; the eighty thousand figure comes from Victor of Vita and is hedged. Repeated closing stanza removed.",
+  "check": [
+   "Eighty thousand: Victor of Vita's count, scale debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, credited the eighty thousand to Victor of Vita, and added the march along the coast.",
+  "original_sha256": "2eed9c2958b2a52e46314212115a9641099f15b74099a5c3b41d10e3d0611f78",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Gaiseric leads the Vandals across to Africa — Roman Africa falls piece by piece; Rome's belly cut open, the empire starves.",
+     "corrected": "Gaiseric leads the Vandals across to Africa — Roman Africa falls piece by piece, and the western empire's richest province slips away."
+    }
+   },
+   "reason": "'The empire starves' overstated; the loss was mainly of revenue.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1583": {
+  "title": "Augustine Dies",
+  "fit": "minor",
+  "notes": "Minor. The old poem called The City of God half-finished; it was completed about 426. The unfinished work was his reply to Julian. Revised accordingly.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim that The City of God was half-finished, and added Possidius's details of the psalms on the wall.",
+  "original_sha256": "90d6aa933a700147e5086461e2d8afe344f26bf095aa829cfe80f430ae143c3d",
+  "reviewed": "2026-12-01"
+ },
+ "1584": {
+  "title": "The Council of Ephesus",
+  "fit": "minor",
+  "notes": "Minor. The old poem linked the crowd's joy to Ephesus as a goddess-city; that is a modern speculation. Revision keeps the torchlit celebration Cyril describes and adds the rival council.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the goddess-city claim, and added the early opening and the rival council.",
+  "original_sha256": "6eca6ac6db5689208302b776e66ca9a99d7a4ee749df746fa503d1d020d52c12",
+  "reviewed": "2026-12-01"
+ },
+ "1585": {
+  "title": "Ilopango Erupts",
+  "fit": "minor",
+  "notes": "Minor. Date debated; 431 (Smith and others 2020, ice-core ash match) is now favoured; Dull and others 2019 argued 539/540; older studies gave about 260. The old poem spoke of the great dying of the early Maya and abandoned Maya cities; regional effects are real but wider claims are uncertain.",
+  "check": [
+   "Eruption date (431 favoured; older proposals 260 and 535 to 540) and extent of effects on the wider Maya world."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the great dying label and overstated Maya collapse, added the date dispute and the buried landscape.",
+  "original_sha256": "52d21a182e11ca3cae7a425758e302dbc7f2b740fb27d0e32d739a73b2b2d35f",
+  "reviewed": "2026-12-01"
+ },
+ "1586": {
+  "title": "Santa Maria Maggiore",
+  "fit": "minor",
+  "notes": "Minor. The old poem placed Mary enthroned above it all in the fifth century; the enthroned Mary is Torriti's apse mosaic of about 1295. The arch shows her in royal dress. Link to Ephesus is debated.",
+  "check": [
+   "Whether construction began before or after Ephesus."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, moved the enthroned Mary to the medieval apse, and gave the Sixtus inscription and the Old Testament panels.",
+  "original_sha256": "a256ce5472b8fa2bf5540364229c33e495b02b6cce891a1cc41df25533e7d486",
+  "reviewed": "2026-12-01"
+ },
+ "1587": {
+  "title": "Attila Takes Power",
+  "fit": "minor",
+  "notes": "Minor. In 434 Attila became joint king with Bleda, not sole king (about 445). The plain wooden court is from Priscus's visit of 449; Scourge of God is a later label. YAML short description corrected.",
+  "check": [
+   "Rua's death 434 or 435; Treaty of Margus 435 or 439."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, made Attila joint king with Bleda, dated the wooden-cup scene to Priscus's visit, and made Scourge of God a later label.",
+  "original_sha256": "9a30c5636a3227054dbfa6c438c1cb682223b43ec1855e8fe61adaf295c97852",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Attila becomes sole king of the Huns — a plain man in plain clothes, and the terror of the world; the storm finds its rider.",
+     "corrected": "Attila and his brother Bleda inherit the Hun kingdom — a plain man in plain clothes who would become the terror of two empires."
+    }
+   },
+   "reason": "In 434 Attila became joint king with Bleda; sole king only about 445.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1588": {
+  "title": "The Great Cycle Turns",
+  "fit": "minor",
+  "notes": "Minor. The old poem said time was a wheel, not a line, and that the Maya measured time more precisely than anyone; Maya time had both cycles and a linear count, and the precision claim is overstated.",
+  "check": [
+   "Which Maya sites dedicated monuments on 9.0.0.0.0 itself."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, balanced wheel and line, and dropped the most precise on earth claim.",
+  "original_sha256": "7d7d590a32d62b52f245fec163792fff1387e173e534653dd8638f7bd1f1d67c",
+  "reviewed": "2026-12-01"
+ },
+ "1589": {
+  "title": "The Theodosian Code",
+  "fit": "minor",
+  "notes": "Minor. The old poem called it the first great collection of imperial law; earlier private codes existed, so it is the first official one. Also it was not Rome thinking in writing for the first time.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, made it the first official collection, and added the Senate reading and the western Breviary.",
+  "original_sha256": "ca10eaaa2195119f8dca39a568d061f57c393f777526ffc88c779abc329eb754",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The first great collection of imperial law is published — sixteen books; law is how empires think out loud.",
+     "corrected": "The first official collection of Roman imperial law is published — sixteen books; law is how empires think out loud."
+    }
+   },
+   "reason": "Earlier private codes (Gregorian, Hermogenian) existed; this was the first official one.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1590": {
+  "title": "Carthage Falls",
+  "fit": "minor",
+  "notes": "Minor. The old poem said Rome starved; the main loss was tax revenue, with grain supplies partly shifted elsewhere. Revision says so.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim that Rome starved, and added the bishop on the leaky ship.",
+  "original_sha256": "a52cbdb762ffbd427d1eec17ec40bded8d8f24e9b8a27e910c4f8611a9530443",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Gaiseric takes Carthage and the Vandals rule the western Mediterranean — without African grain, Rome starves.",
+     "corrected": "Gaiseric takes Carthage and the Vandals rule the western Mediterranean — the western empire loses its richest province and its taxes."
+    }
+   },
+   "reason": "'Rome starves' overstated; the loss was mainly tax revenue.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
+ },
+ "1591": {
+  "title": "Leo the Great",
+  "fit": "fits",
+  "notes": "Fits. The old poem's when emperors fled, the pope stayed simplifies a complex picture; revision keeps Leo's real role and hedges the Attila story with the other causes of his retreat.",
+  "check": [
+   "Leo's influence on Attila's retreat is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, added the Tome and Chalcedon, and hedged the Attila story with the other causes.",
+  "original_sha256": "0e6d743fe6b818b90238a4b4949ba09950930f92954996e76ca14ecd5dcae5e3",
+  "reviewed": "2026-12-01"
+ },
+ "1592": {
+  "title": "Attila's First Invasion",
+  "fit": "minor",
+  "notes": "Minor. The old poem gave seven hundred pounds a year as the price of peace after this war; that was the earlier Margus figure. The peace after these wars set about 2,100 pounds a year plus 6,000 in arrears, and its date is debated.",
+  "check": [
+   "Date of the Peace of Anatolius (443 or 447)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, corrected the tribute figures, and named the Danube cities taken.",
+  "original_sha256": "221ea6028fe1377bb22d3983220495663347d6161883ac35ab42464098fb4ab4",
+  "reviewed": "2026-12-01"
+ },
+ "1593": {
+  "title": "The Iron Pillar",
+  "fit": "misfit",
+  "notes": "Date misfit corrected: the pillar is usually dated about 400 CE under Chandragupta II; YAML date 444 has no basis and is changed to c. 400 CE. The inscription is on the pillar, not beside it, and the pillar does rust slowly. Short description corrected.",
+  "check": [
+   "Original location and date of the pillar's move to Delhi."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, put the inscription on the pillar itself, and replaced never rusts with rusts very slowly.",
+  "original_sha256": "b84543193e854d3618d2db7f8e868b2df155995ad2a141def49d5fc8ead9a048",
+  "reviewed": "2026-12-01",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "444 CE",
+     "corrected": "c. 400 CE"
+    },
+    "description": {
+     "original": "An inscription praises King Chandra beside Delhi's rustless iron pillar — sixteen hundred years bright; time cannot eat it.",
+     "corrected": "An inscription on the iron pillar now in Delhi praises King Chandra — sixteen hundred years, and the iron has barely rusted."
+    }
+   },
+   "reason": "The pillar is usually dated about 400 under Chandragupta II; 444 has no basis. The inscription is on the pillar, not beside it.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1554-1593 (delegated run)"
+  }
  }
 }
