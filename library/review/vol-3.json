@@ -4884,5 +4884,687 @@
   "poem_change": "Rewritten; removed the repeated ending and the seventeen-hundred-year figure, added Abraha's last repair, the Quran's two gardens and bitter fruit, and the migrations tradition links to the flood.",
   "original_sha256": "4b0737b5489b5a8f86d8ef823fc059bb80cc6b8569a494fff657673c1eed01de",
   "reviewed": "2026-12-01"
+ },
+ "1674": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The north unites under Zhou — history's janitors clearing the stage; after two centuries of division, the road to reunion opens.",
+     "corrected": "Northern Zhou conquers Northern Qi and the north is one again after forty years of division — Emperor Wu clears the stage; the Sui will take the prize."
+    }
+   },
+   "reason": "North China had been split only since 534 (Northern Wei united it in 439), not for two centuries.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The Northern Zhou Triumph",
+  "fit": "minor",
+  "notes": "Serves its era. 'After two centuries of division, north China was whole' is wrong: the north had been split only since 534 (Northern Wei had united it in 439); China as a whole had been divided since the early 300s. Poem and YAML short description corrected; repeated closing stanza removed.",
+  "check": [
+   "Emperor Wu's age at death (born 543 in the histories)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'two centuries' error, added the fall of Ye, the forty-year split of the north, Emperor Wu's ban on the clergy and his death on campaign.",
+  "original_sha256": "2aed258d6c2da9a6b7429849c9590a1768cb995c26d71b056f011669065d180b",
+  "reviewed": "2026-12-01"
+ },
+ "1675": {
+  "title": "Tiberius Takes the Crown",
+  "fit": "fits",
+  "notes": "Fits its era. Kindness, tax remission and gold to enemies are attested in the sources; Sirmium's fall in 582 and the Lombard advance added. Poem tightened.",
+  "check": [
+   "Exact size of the tax remission (sources speak of a quarter of certain taxes for four years; not verified here)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the kind emperor and the failure of gold, added the mad Justin, the Avars at Sirmium, the Lombards, the hidden treasure story as a story, and the empty treasury Maurice inherited.",
+  "original_sha256": "748ad77d498f38fd22ae5c78c76731a107463c2223b0a89ddc947dca07474b27",
+  "reviewed": "2026-12-01"
+ },
+ "1676": {
+  "title": "The Sui Dynasty",
+  "fit": "minor",
+  "notes": "Serves its era. The new capital Daxing was begun in 582, so the poem now sees it planned rather than standing in 581; the start of examinations is dated variously and is hedged. 'a organizer' fixed. Repeated closing stanza removed.",
+  "check": [
+   "Year of the first Sui examination (587, 595, 605 and other dates cited)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the grammar slip, added the seizure of the throne and the killing of the Yuwen princes, the planned grid capital, the law code, the canal and granaries, and hedged the examinations.",
+  "original_sha256": "62fc4aa611c20a4dff4ed0e42b3cede48e506fcd17dcbe1a7bb73d500d2c89b9",
+  "reviewed": "2026-12-01"
+ },
+ "1677": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Balkan general Maurice becomes emperor — twenty years of war, competent and unloved; the soldier holds the line.",
+     "corrected": "The Cappadocian general Maurice, hero of the Persian front, becomes emperor — twenty years of war, competent and unloved; the soldier holds the line."
+    }
+   },
+   "reason": "Maurice was from Arabissus in Cappadocia and made his name on the Persian front, not a Balkan general.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "Maurice the Soldier",
+  "fit": "minor",
+  "notes": "Serves its era. Maurice was a Cappadocian who made his name on the Persian front, not a 'Balkan general'; YAML short description corrected. Strategikon authorship and date hedged. Repeated closing stanza removed.",
+  "check": [
+   "Strategikon authorship: Maurice himself or someone in his circle."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'Balkan general' error, made him the Persian-front commander from Cappadocia, hedged the Strategikon's authorship, added the empty treasury, the exarchates, the restored Khosrow and the mutiny of 602.",
+  "original_sha256": "28903cad3007f9ed21ce5b320e32c0cfc0a3a06818a774be26c7e240212a1ae5",
+  "reviewed": "2026-12-01"
+ },
+ "1678": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Chilperic is murdered and queens Brunhild and Fredegund tear Francia apart — a forty-year feud poisoning a kingdom.",
+     "corrected": "Chilperic is murdered at Chelles while the feud of queens Brunhild and Fredegund rages on — a quarrel begun years before that will divide Francia until 613."
+    }
+   },
+   "reason": "The feud began about 568 (Galswintha's murder) and ran to 613; it did not begin in 584.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "Chilperic's End",
+  "fit": "minor",
+  "notes": "Serves its era. The feud did not begin with Chilperic's murder; it began about 568 with Galswintha's death and ran to 613. Poem and YAML short description corrected. The two queens' cruel image is from partisan churchmen; hedged. Repeated closing stanza removed.",
+  "check": [
+   "Identity of Chilperic's assassin (unknown; sources accuse different parties)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the claim that the feud began in 584, added Chelles and the hunt, the strangled Galswintha, Fredegund's regency for her infant son, Gregory's partisan judgment and the end in 613.",
+  "original_sha256": "4652bf732a4708ad9cb9827cdb18bad1619c1de4be4e1fbfba6c15d7408c3ec0",
+  "reviewed": "2026-12-01"
+ },
+ "1679": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Leovigild crushes the Suebi and nearly all Spain is Visigothic — the first united Spain since Rome, barbarian but one.",
+     "corrected": "Leovigild conquers the Suebi and most of Iberia obeys Toledo — Byzantine ports and Basque hills aside, the nearest thing to one Spain since Rome."
+    }
+   },
+   "reason": "Byzantine Spania held the south-east coast until about 625 and the Basques stayed outside; 'nearly all Spain' hedged.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The Visigoths Unite Spain",
+  "fit": "minor",
+  "notes": "Serves its era. 'Nearly all Spain, one kingdom from the Pyrenees to the sea' overstated: Byzantine Spania held the south-east coast until about 625 and the Basques stayed outside. Hedged; Hermenegild's revolt added. Repeated closing stanza removed.",
+  "check": [
+   "Leovigild's accession year (568 or 569, sole rule from about 572)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, hedged 'united Spain' with the Byzantine coast and the Basques, added the Suebic conquest, the throne and coins, and the rebel Catholic son.",
+  "original_sha256": "5be0f9494861f0151fc173c4808912ed67fbf684b640fb95f0b35e18c62b7007",
+  "reviewed": "2026-12-01"
+ },
+ "1680": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "586 CE",
+     "corrected": "587 to 589 CE"
+    },
+    "description": {
+     "original": "King Reccared converts and Spain joins Catholic Europe — one faith, one kingdom; the Spanish Middle Ages begin at Toledo.",
+     "corrected": "King Reccared turns Catholic and the Third Council of Toledo proclaims it in 589 — one faith, one kingdom; bishops and kings ruling together."
+    }
+   },
+   "reason": "586 is Reccared's accession; the private conversion is 587 and the public proclamation at the Third Council of Toledo 589.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "Reccared Turns Catholic",
+  "fit": "minor",
+  "notes": "Serves its era. YAML date 586 is Reccared's accession; the private conversion is 587 and the public proclamation at Toledo 589. YAML date corrected to '587 to 589 CE'. Arian revolts and the anti-Jewish canons added. Repeated closing stanza removed.",
+  "check": [
+   "Whether the filioque stood in the original text of the council's creed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, set the scene at the council of 589, added the private conversion of 587, the Arian plots and the darker side of one-faith rule.",
+  "original_sha256": "4b98aaf465ca3f94443895adfeab1dcaeb9a1863467d9db4b599c2ab37229a53",
+  "reviewed": "2026-12-01"
+ },
+ "1681": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "587 CE",
+     "corrected": "c. 589 to 591 CE"
+    },
+    "description": {
+     "original": "The great general Bahram Chobin rises against the Persian king — Persia's finest soldier destroyed by politics too honest to play.",
+     "corrected": "The great general Bahram Chobin, insulted by his king, rises and takes the Persian throne — until Khosrow returns with Roman help; the army's sword cuts both ways."
+    }
+   },
+   "reason": "Bahram's revolt is dated 589 to 590 and his reign 590 to 591, not 587.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "Bahram's Revolt",
+  "fit": "minor",
+  "notes": "Serves its era, but the YAML date 587 is too early; the revolt is 589 to 590 and his reign 590 to 591. Date corrected to 'c. 589 to 591 CE' (entry now sits slightly out of date order). 'Too honest to play politics' is romance, not history; replaced with his Arsacid claim and the insult. Repeated closing stanza removed.",
+  "check": [
+   "Identity of the Turkish ruler Bahram defeated near Herat.",
+   "Exact year of the Herat victory (588 or 589)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'too honest' line, added the victory over the Turks, the insulting gift, the murder of Hormizd, Bahram's Arsacid claim, Roman aid to Khosrow and his death among the Turks.",
+  "original_sha256": "b90642012d3b54bf759e41c5f4323e0408b6a1ef6fb7ab32fe93148c394a9cdc",
+  "reviewed": "2026-12-01"
+ },
+ "1682": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Sui armies take the southern capital; four centuries of division end — the longest breakup in history, finally mended.",
+     "corrected": "Sui armies cross the Yangzi and take Jiankang; the long split between north and south ends — China is one empire again."
+    }
+   },
+   "reason": "The north-south division ran from the early 300s (about 270 years); 'four centuries' and 'longest breakup in history' overstated.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "China Reunited",
+  "fit": "minor",
+  "notes": "Serves its era. 'Four centuries of division' and 'the longest breakup in history' overstated; the north-south split ran from the early 300s, about 270 years, nearly four centuries only if counted from 220 with the Jin interlude. YAML short description corrected. Repeated closing stanza removed.",
+  "check": [
+   "Size of the Sui invasion force (518,000 in the Sui shu; likely inflated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the overstatements, added the Yangzi crossing, the Sichuan fleet, the last Chen ruler in the well and the razing of Jiankang.",
+  "original_sha256": "411fd760a3a66e79b349630c2c6453f6210102c18d2faba4b42b65da16049632",
+  "reviewed": "2026-12-01"
+ },
+ "1683": {
+  "title": "Gregory the Great",
+  "fit": "minor",
+  "notes": "Serves its era. 'Not Angles but angels' is a story told in the Whitby Life and Bede, set before his papacy, so it is now told as a story; the chant 'that bears his name' is a later attribution, hedged. Lombard threat of 593 and the grain estates added.",
+  "check": [
+   "Whether the Angles story reflects a real event (his letter of 595 about buying English boys in Gaul is the nearest firm evidence)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; set the scene in plague-time Rome, told the Angles and angels pun as a story told later, hedged the chant, added the grain from Sicily, the Lombard king at the walls, his letters and his longing for the cloister.",
+  "original_sha256": "749e26be57e7b66e6dd077e16dbfc823f774330d9d69d8650a955daf24af5549",
+  "reviewed": "2026-12-01"
+ },
+ "1684": {
+  "title": "Khosrow Restored",
+  "fit": "minor",
+  "notes": "Serves its era. The poem said Khosrow would 'forget' Maurice's help; in fact he made revenge for Maurice his pretext for war in 602. Corrected. Coronation reframed as restoration (he was first crowned in 590). Territorial terms and the Saint Sergius gifts added.",
+  "check": [
+   "How much of Armenia and Iberia passed to Rome in 591 (accounts differ in detail)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; corrected the 'forget the help' error to the revenge pretext of 602, added the battle near Ganzak, the fortresses and Armenian lands handed over, Shirin and the gifts to Saint Sergius.",
+  "original_sha256": "6e228e8c74d8c36f7203745b8e6e5fa6765a53894b71b07649f4d55a06181dc0",
+  "reviewed": "2026-12-01"
+ },
+ "1685": {
+  "title": "An Empress Takes the Throne",
+  "fit": "minor",
+  "notes": "Serves its era. Suiko is the first historically accepted reigning empress (the legendary Jingu was a regent); her enthronement followed Sushun's murder by Soga no Umako, now included. Shotoku's role hedged; 'Asuka enlightenment' (not a standard term) removed. Repeated closing stanza removed.",
+  "check": [
+   "Reliability of the Nihon Shoki for Shotoku's personal role."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the non-standard 'Asuka enlightenment', added the murder of Sushun, the Soga minister, the Buddhist edict and cap ranks, and hedged Shotoku's role.",
+  "original_sha256": "c50c4b1d8500c4b09819696dc69028828bc7e113344a9f32a5b6f6fd56160a28",
+  "reviewed": "2026-12-01"
+ },
+ "1686": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Maurice's armies push Slavs and Avars back across the Danube — winning, until his own soldiers' greed undoes him.",
+     "corrected": "Maurice's generals push Slavs and Avars back across the Danube — winning, until pay cuts and winter orders turn the army against him."
+    }
+   },
+   "reason": "The fatal mutiny came from winter quarters beyond the Danube and pay cuts, not 'greed'; Maurice did not command in the field.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "Maurice's Balkan Wars",
+  "fit": "minor",
+  "notes": "Serves its era. Maurice did not command in person in the field there; generals Priscus, Peter and Comentiolus did. 'His own soldiers' greed' replaced with their real grievances (winter quarters, pay and supply cuts). The fatal mutiny was 602; earlier mutinies 593 and 594 noted. YAML short description corrected.",
+  "check": [
+   "Pace of Slav settlement after 602 (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; credited the generals, replaced 'greed' with the soldiers' grievances, added the Slav leader Ardagast, the Avar victories of 599 and the fatal winter order of 602.",
+  "original_sha256": "4ae5651407a04b7f87a737335aeaed9948bd4d55b44d84bc485f0d2c750ddc27",
+  "reviewed": "2026-12-01"
+ },
+ "1687": {
+  "title": "A Marriage at Mecca",
+  "fit": "minor",
+  "notes": "Serves its era. Ages 25 and 40 are traditional; other reports give her 28. Date traditional; hedged. Caravan to Syria and Maysara added; 'by all accounts' softened.",
+  "check": [
+   "Khadija's age at marriage (40 vs 28 in different reports)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; added the caravan to Syria, her proposal, their children, and hedged the traditional ages and date.",
+  "original_sha256": "ad89c62b685847a703ccb9cfc1d0d5c49137e477963e3ec9d504bbeaa8406c79",
+  "reviewed": "2026-12-01"
+ },
+ "1688": {
+  "title": "Augustine's Mission",
+  "fit": "fits",
+  "notes": "Fits its era and Bede's account. Turning back in Gaul, the open-air meeting, the cross and painted image, Bertha's church and bishop added. Repeated closing stanza removed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza, added the loss of nerve in Gaul and Gregory's refusal, the landing on Thanet, the open-air meeting for fear of magic and the procession with cross and painted Christ.",
+  "original_sha256": "be2980fc6b94a818efb92f37008bb35248a8e1cfa79d44c8b2354a5b1addeed0",
+  "reviewed": "2026-12-01"
+ },
+ "1689": {
+  "title": "Canterbury Founded",
+  "fit": "minor",
+  "notes": "Serves its era. The date of Ethelbert's baptism is not given by Bede; 597 is traditional and some argue up to 601; hedged. The river baptism and 'the language of prayer you're reading now' were invented colour; removed. Ten thousand Christmas baptisms (Gregory's letter), the pallium of 601 and the law code added.",
+  "check": [
+   "Exact year of Ethelbert's baptism (597 traditional; later dates argued)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the invented river baptism and the modern-reader line, hedged the date, added the cathedral and abbey, the Christmas baptisms, Gregory's advice on temples, the law code and the brief return to the old gods.",
+  "original_sha256": "e63efec7b8a0bc2727c994276f29542b215888db232b5485b71c136d62ef77d2",
+  "reviewed": "2026-12-01"
+ },
+ "1690": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Goguryeo repels Sui China's first great invasion — the small kingdom stands, and the great empire bleeds on Korean walls.",
+     "corrected": "Goguryeo faces Sui China's first great invasion — rain, disease and storms break the huge army before it reaches the walls; the small kingdom stands."
+    }
+   },
+   "reason": "In 598 the Sui army was destroyed by rain, floods, disease and storms at sea before any siege of Korean fortresses.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "Goguryeo Holds the Line",
+  "fit": "minor",
+  "notes": "Serves its era. The poem said the Sui armies 'broke on Korean fortresses'; in 598 they were destroyed by floods, disease, supply failure and storms at sea before any siege. Corrected in poem and YAML short description. Troop figures hedged.",
+  "check": [
+   "Size of the 598 expedition (300,000 in the Sui shu)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; replaced the fortress battle with what the sources describe: the Goguryeo raid that provoked it, rain, floods, disease, the wrecked fleet and the king's apology.",
+  "original_sha256": "951e481302bea18c572b9e3079d8313197d7c6ffd8657f4b98ec08194e898b8b",
+  "reviewed": "2026-12-01"
+ },
+ "1691": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The great Turk khaganate divides east and west — the steppe's unity always fragile; divide, and be ruled.",
+     "corrected": "Rival khagans claim the Turk empire and Sui China plays them off against each other — east and west go separate ways; when the split truly came is debated."
+    }
+   },
+   "reason": "The date of the split is disputed (582 to 584 civil war vs 603); 599 marks Tardu's bid for supremacy.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The Turk Khaganate Splits",
+  "fit": "minor",
+  "notes": "Serves its era. 'One khaganate, two sons' is not what happened; the rivalry was among cousins and uncles of the Ashina clan, east and west already semi-separate since Istami. The date of the split is disputed (582 to 584 vs 603); stated. YAML short description hedged. Repeated closing stanza removed.",
+  "check": [
+   "Whether the Tardu of Chinese sources is the khagan of Theophylact's letter to Maurice."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the repeated closing stanza and the 'two sons' error, added the Ashina cousins, Tardu's bid for supremacy, the Sui-backed rival, the Sogdian silk trade and the Chinese strategy of division.",
+  "original_sha256": "53e02d1e9c3a26bb2aa65fcee2a777bdf2c9d9189b83e2c023eddf588c16e2a7",
+  "reviewed": "2026-12-01"
+ },
+ "1692": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "A new dynasty raises Palenque toward its golden age — while Europe stumbles, the Maya build in the jungle light; in Palenque, morning.",
+     "corrected": "Lady Yohl Ik'nal holds Palenque through a Calakmul raid in 599 — the Maya city's golden age under Pakal is still to come; in Palenque, morning comes late."
+    }
+   },
+   "reason": "No new dynasty about 600 (founded 431); the Temple of the Inscriptions was built after about 675; Palenque was sacked by Calakmul in 599.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "Palenque Rising",
+  "fit": "misfit",
+  "notes": "Misfit as written: no new dynasty arose about 600 (the line goes back to 431); the Temple of the Inscriptions was built for Pakal after about 675, so it was not 'rising' in 600; about 600 Palenque was under Lady Yohl Ik'nal and was sacked by Calakmul in 599. The 'Europe stumbling through the dark' line repeats an outdated view. Poem rewritten around the real events; YAML short description corrected; title kept (the city did rise afterwards).",
+  "check": [
+   "Whether Lady Yohl Ik'nal was Pakal's grandmother (often proposed, not certain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a misfit fix; replaced the anachronistic Temple of the Inscriptions and the 'new dynasty' with Lady Yohl Ik'nal's reign and the Calakmul attack of 599, removed the 'dark Europe' line and the repeated closing stanza, and pointed to Pakal's later rebuilding.",
+  "original_sha256": "af10c130464ec7b0db06fc082327391bc58d8061598c973932649c1d0be34074",
+  "reviewed": "2026-12-01"
+ },
+ "1693": {
+  "title": "The Ancient World Closes",
+  "fit": "minor",
+  "notes": "Serves as a period marker. Two errors fixed: 'India was golden' (the Gupta age had ended by about 550) and 'the boy born in 570 was forty now' (in 600 he was about thirty; the first revelation is dated 610). The end of antiquity is a debated periodisation; stated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; corrected Muhammad's age and the 'golden India' claim, added the plague, the transformation-versus-decline debate as felt from the city, and kept the closing thought.",
+  "original_sha256": "7ae3dd89477e2e11a4caba7facc7d9838c6c146feccd6e87c84af0a6456465c7",
+  "reviewed": "2026-12-01"
+ },
+ "1694": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "600 CE",
+     "corrected": "6th to 7th century CE (disputed)"
+    },
+    "region": {
+     "original": "Mesoamerica",
+     "corrected": "Basin of Mexico"
+    },
+    "description": {
+     "original": "A traveler walks through freshly burned Teotihuacan, its great pyramids still standing over silent avenues, and keeps a child's whistle — the only voice left.",
+     "corrected": "A traveler walks Teotihuacan's burned centre, its pyramids standing over emptied avenues and a dwindled people, and keeps a child's whistle — the only voice that answers."
+    }
+   },
+   "reason": "Date of the burning disputed (about 550 by radiocarbon vs 650 to 750 in older work), matching entry 1655; the city was not emptied; Basin of Mexico.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The City That Fell Silent",
+  "fit": "minor",
+  "notes": "Serves its era, but the date is disputed (about 550 by radiocarbon, 650 to 750 in older work); YAML date changed to '6th to 7th century CE (disputed)', matching entry 1655. Region set to Basin of Mexico. The city was not emptied: the burning targeted the elite centre and a smaller population stayed; poem and short description adjusted.",
+  "check": [
+   "Current consensus on the radiocarbon date of the burning (same as 1655)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the child's whistle and the silent stones, made the fire targeted at temples and palaces, added the people who stayed, the smashed images, and the namelessness of its rulers.",
+  "original_sha256": "bcec84595688bd5b431c4e9835d3c6d982f67583d55f4aa8a03e80212391d1dd",
+  "reviewed": "2026-12-01"
+ },
+ "1695": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "601 CE",
+     "corrected": "c. 595 to 605 CE (traditional)"
+    },
+    "description": {
+     "original": "A caravan companion remembers young Muhammad's honesty on the trade roads, earning him the name \"the trustworthy\" before any revelation came.",
+     "corrected": "A caravan companion remembers young Muhammad's honesty on the trade roads and at the Kaaba, earning him the name \"the trustworthy\" before any revelation came."
+    }
+   },
+   "reason": "601 marks no event; caravan years and Kaaba rebuilding traditionally about 595 to 605.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The Trusted Trader",
+  "fit": "minor",
+  "notes": "Serves its era. 601 marks no event; YAML date changed to 'c. 595 to 605 CE (traditional)'. The Black Stone story (traditionally about 605) added; Crone's debate on Meccan trade added. Tradition hedged as tradition.",
+  "check": [
+   "Traditional date of the Kaaba rebuilding (about 605, when he was thirty five)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the honest tallies, the name al-Amin and the ordinary laugh, added the Syrian road and the Black Stone lifted on a cloak, and framed it as remembered tradition.",
+  "original_sha256": "ef5619068aebc370527d90d286039da01d25c60c871016e1eeb7187d456448df",
+  "reviewed": "2026-12-01"
+ },
+ "1696": {
+  "title": "The Centurion's Coup",
+  "fit": "minor",
+  "notes": "Serves its era. 'Lifted on their shields at dawn' is not attested for Phocas; replaced with the attested crowning at the Hebdomon. Execution of Maurice and his sons, the circus factions and Persian pretext added; hostile sources noted.",
+  "check": [
+   "Whether Phocas was raised on a shield (a known Late Roman rite, not reported for him in the sources consulted)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; replaced the unattested shield-raising with the march, the factions' riots, Maurice's flight and execution, and Persia's pretext.",
+  "original_sha256": "15067bbf501923eb0c81f52673f44406ab69f3e3c15be09d0759980a364689fd",
+  "reviewed": "2026-12-01"
+ },
+ "1697": {
+  "title": "A King Is Born",
+  "fit": "minor",
+  "notes": "Serves its era. 'The priests counted on their knotted cords' describes Inca khipu, not Maya practice; replaced with Maya day counts in stone and bark books. Birth date conversion hedged (GMT correlation). Note: some researchers have questioned whether skeletal age matches eighty years.",
+  "check": [
+   "Exact Gregorian day of Pakal's birth (23 or 26 March 603 depending on correlation constant)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; replaced the Inca knotted cords with Maya calendars and bark books, added the wounded city after the Calakmul attack, his mother and the meaning of his name, kept the sixty eight year reign.",
+  "original_sha256": "21bc814075fcc7a0223ca47387946abc6bdd061f987219b9deffa7d389fef6ee",
+  "reviewed": "2026-12-01"
+ },
+ "1698": {
+  "title": "Seventeen Articles",
+  "fit": "minor",
+  "notes": "Serves its era. 'Constitution' is a traditional translation of a set of moral injunctions, now explained. Authorship and date are disputed (Tsuda Sokichi); stated plainly. Specific articles summarised from the text.",
+  "check": [
+   "Current scholarly balance on the 604 date of the Seventeen Articles."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the brush and the garden stones, added the content of key articles, that it was written in Chinese, and the doubt over its date.",
+  "original_sha256": "8629fe6b01874acf8be9bf7d6fa5b90c09868c408d8d3170a5692eea3fa6e340",
+  "reviewed": "2026-12-01"
+ },
+ "1699": {
+  "title": "The Last Letter of Gregory",
+  "fit": "fits",
+  "notes": "Fits its era. 'Died as he had lived: writing' is poetic; his letters show long illness in his last years, so the poem now has him dictating from his bed. Epitaph 'consul of God' and Sabinian's grain legend added (hedged).",
+  "check": [
+   "Exact date of Augustine of Canterbury's death (604 or 605)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the scratching pen and the machine of mercy, added the gout and the bed, the grain estates, the epitaph and the hedged story of his successor.",
+  "original_sha256": "6a4d156553fe35ba3ae00afc8c5fd6b1886d48b4f22ee53a8426dca9d505f1b5",
+  "reviewed": "2026-12-01"
+ },
+ "1700": {
+  "title": "A Million Hands on the Canal",
+  "fit": "minor",
+  "notes": "Serves its era. The million figure is from the Sui shu, hedged as such. 'A thousand miles of water' was not built in 605; the full system was finished by 610 and was well over a thousand miles. 'Longest ditch ever cut' hedged. Hostile Tang sources noted.",
+  "check": [
+   "Total length of the Sui canal system (figures vary by route and source)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the line of diggers and the price in flesh, set the 605 work on the Tongji canal, added the later northern and southern sections, the dragon-boat fleet and the hostile histories.",
+  "original_sha256": "fb401e8dc9532c0cdbc3a42d3dd67ded80ee332aa3e209c9aee6f6f7e7e074a3",
+  "reviewed": "2026-12-01"
+ },
+ "1701": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Young Harsha builds India's last great Buddhist empire from a shattered throne, a ruler famous for giving away everything he owned.",
+     "corrected": "Young Harsha takes up a broken throne and builds the greatest north Indian empire of his age — a king remembered for giving away everything at Prayag."
+    }
+   },
+   "reason": "Harsha honoured Shiva as well as the Buddha, and the Buddhist Pala empire came later; 'last great Buddhist empire' wrong.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The Boy King of Thanesar",
+  "fit": "minor",
+  "notes": "Serves its era. 'India's last great Buddhist empire' and 'the color of a monk's robe' are wrong: Harsha honoured Shiva and Buddhism, and the Buddhist Palas came later. Corrected in poem and YAML short description. 'Sixteen years old' is a tradition (Xuanzang and later accounts), hedged; Narmada defeat date disputed.",
+  "check": [
+   "Harsha's age at accession (sixteen is the usual figure, from later accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the 'Buddhist empire' error, added the murdered brother, the rescued sister, the defeat on the Narmada, and kept the Prayag almsgiving as Xuanzang tells it.",
+  "original_sha256": "523f500d4ccda60c28bfb3ff384485bb95248d5b3b6e0dc2e68301622e7ff5fc",
+  "reviewed": "2026-12-01"
+ },
+ "1702": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Japan's first embassy to China arrives carrying a letter that addresses the Sui emperor as an equal — an island nation declaring itself.",
+     "corrected": "A Japanese envoy brings the Sui emperor a letter addressing him as an equal — the emperor is displeased; an island nation declares itself."
+    }
+   },
+   "reason": "Not Japan's first embassy to China (Himiko 239, the five kings of Wa, a mission in 600).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The Envoy to the Sui",
+  "fit": "minor",
+  "notes": "Serves its era. Not Japan's first embassy to China (Himiko 239, the five kings of Wa, and a Sui-era mission in 600 came earlier); YAML short description corrected. The emperor's displeasure is from the Sui shu; the follow-up missions and the lost reply added.",
+  "check": [
+   "Whether the 600 mission in the Sui shu is genuine (it is not in the Nihon Shoki)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the sunrise and sunset letter, added the emperor's displeasure as the Sui shu records it, the return envoy, the students who stayed, and the earlier embassies.",
+  "original_sha256": "b3fe91838228d3a7f89618b47920e2c2d2fda0e2bc6ac9b9b0b7486ecc8a52ba",
+  "reviewed": "2026-12-01"
+ },
+ "1703": {
+  "title": "The Wall Against the Sui",
+  "fit": "minor",
+  "notes": "Serves its era. No single event in 608; the date stands for preparations of about 607 to 611 (envoy at the Turk camp 607, Yongji canal 608, muster 611); explained. 'A million strong, they said' kept as rumour; Sui shu figures hedged as likely inflated.",
+  "check": [
+   "Whether particular Goguryeo fortress works can be dated to these years."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the stonemasons and the standing behind the wall, added the refused summons, the canal and ships for supplies and the memory of 598.",
+  "original_sha256": "6f66f34a7543adf992715ea5ca34e4c8cc96fa282a53ce2193e4a7b215b7edfb",
+  "reviewed": "2026-12-01"
+ },
+ "1704": {
+  "title": "Heraclius Takes the Helm",
+  "fit": "minor",
+  "notes": "Serves its era. 'Persia held the east' overstated for 610: Mesopotamia and Armenia were largely lost, but Syria, Jerusalem and Egypt fell between 611 and 621. Corrected. 'He would spend twenty years at war' kept loosely (610 to 628, then the Arab wars). African revolt, Nicetas, the execution and coronation added.",
+  "check": [
+   "Whether the 'icons on the masts' detail comes from contemporary sources or later chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the ships with holy images and the man who takes the helm in a storm, corrected how much of the east Persia held, added the African revolt, the execution of Phocas and the crowning and wedding on the same day.",
+  "original_sha256": "e9a32b2e3e01fa8d134adeef5eb6e7a9535b2487f204e95fc59a4b583b6a2590",
+  "reviewed": "2026-12-01"
+ },
+ "1705": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "General Eulji Mundeok annihilates a massive Sui invasion army at the Salsu River with a burst dam — one of history's great underdog victories.",
+     "corrected": "General Eulji Mundeok lures a huge Sui army deep into Goguryeo and routs it at the Salsu River — one of history's great underdog victories."
+    }
+   },
+   "reason": "The burst dam is a later Korean tradition not found in the Sui shu or Samguk sagi.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The River Runs Red",
+  "fit": "minor",
+  "notes": "Serves its era. The burst dam is a later Korean tradition not in the Sui shu or Samguk sagi; poem now tells it as legend. 'The water ran red for a day and a night' removed as invented. Figures (305,000; 2,700) are from the Sui shu, hedged. Feigned surrender, the poem and buried rations added.",
+  "check": [
+   "Origin of the Salsu dam story (later tradition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; replaced the dam as fact with the attested strategy (feigned retreat, the mocking verse, attack at the crossing), told the dam as later legend, removed the invented red water.",
+  "original_sha256": "330007783b8d786cf8b5bafd90901cb78b56cf25ca297b113d704fa27b91260a",
+  "reviewed": "2026-12-01"
+ },
+ "1706": {
+  "title": "The Canal Turns Bitter",
+  "fit": "minor",
+  "notes": "Serves its era. The 613 rising that shook the throne was led by the noble Yang Xuangan, not only by starving farmers; added. Peasant risings from 611 and Wang Bo's song added; hostile Tang sources noted.",
+  "check": [
+   "Wording and date of Wang Bo's song (from later histories)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the double payment in sweat and blood and the hungry who stop believing, added Yang Xuangan's revolt at Luoyang, the floods of 611 and the song against Liaodong.",
+  "original_sha256": "a5c84fd611007fa1e07c1451d653fb00aac08254698940a9981716cdb7fd152c",
+  "reviewed": "2026-12-01"
+ },
+ "1707": {
+  "title": "The City Changes Hands",
+  "fit": "minor",
+  "notes": "Serves its era. 'Fire-worshippers' is a hostile Christian term, now framed as such. Death toll and destruction disputed (manuscript variation; archaeology suggests less); stated. Jewish role hedged. Return of the Cross about 630 added.",
+  "check": [
+   "Date of the restoration of the Cross (629 or 630)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the weeping crowds and the carried-off Cross, framed 'fire-worshippers' as the Christians' word, added the siege, the patriarch's deportation and the doubt over how much was destroyed.",
+  "original_sha256": "eb5a0348ee4afae12e3c7b5f85af58870d49e391e98df8cab944ab357e7e2fe8",
+  "reviewed": "2026-12-01"
+ },
+ "1708": {
+  "title": "The Crossing to Abyssinia",
+  "fit": "minor",
+  "notes": "Serves its era. Date traditional (about 615); first party size and the Negus's identity hedged. Quraysh envoys, Jafar's recitation of Maryam added. 'Muslim community sheltered by Christians' kept.",
+  "check": [
+   "Identity of the Negus with a king known from Aksumite coinage (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the frightened landing and the king who would not hand them back, added the Quraysh envoys and their gifts, Jafar's recitation of the story of Mary, and the king's answer.",
+  "original_sha256": "e814903960a821855e1c3c89587b583b55073572a5169c29b31a5f7761a1041c",
+  "reviewed": "2026-12-01"
+ },
+ "1709": {
+  "title": "The Shrinking Empire",
+  "fit": "minor",
+  "notes": "Serves its era. 'Egypt falling' in 616 is a little early (invaded about 618 to 619); now foreseen. Melting church plate dates to 622; moved into the poem's future. Halved salaries, lighter coin, Senate letter and the Carthage idea added. Chronology varies by a year or two between sources.",
+  "check": [
+   "Exact year of the Persian army at Chalcedon (615 or 616)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the maps and the burning house and 'he had not stopped', corrected the Egypt and church-plate timing, added the Persians at Chalcedon, the begging letter, the halved pay and the lighter coin.",
+  "original_sha256": "27c8feaa6113e294d3b5e12df7619efb171f9fb3d25ecd6a5f9d97792fece19f",
+  "reviewed": "2026-12-01"
+ },
+ "1710": {
+  "title": "The Old General Rebels",
+  "fit": "minor",
+  "notes": "Serves its era. 'Grandfather' and 'dutiful, quiet' are not supported; he was about fifty and well connected. The dispute over Li Yuan's versus Li Shimin's role (Wen Daya vs official histories) stated. Turkish alliance, Princess Pingyang and the puppet emperor added. 'The people lined the roads; they joined' kept as recruits joining.",
+  "check": [
+   "Size of Li Yuan's army on entering Chang'an (figures vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; removed the unsupported 'grandfather', added the Turkish horses, the daughter's army, the puppet emperor and the later quarrel over whose rebellion it was.",
+  "original_sha256": "a4890b1c12f7edc3e5b6138f07b9f550e960a1a28d25779c8cb7c57b4695ef53",
+  "reviewed": "2026-12-01"
+ },
+ "1711": {
+  "title": "The Tang Begins",
+  "fit": "minor",
+  "notes": "Serves its era. 'Li Yuan took Chang'an and the Sui was done' conflates 617 and 618 and ignores the six years of civil war; corrected. Emperor Yang's murder and the formal abdication added. Tang dates and the Wu Zhou interruption noted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; separated the taking of Chang'an (617) from the proclamation (618), added the murder of Emperor Yang, the ritual abdication and the wars still to come, kept the dynasty as a gamble that paid.",
+  "original_sha256": "6ab08c0a4d3940555d4b853e5a287227147b5dbd37221ea828d102f38fc5158c",
+  "reviewed": "2026-12-01"
+ },
+ "1712": {
+  "title": "Counting the People",
+  "fit": "fits",
+  "notes": "Fits its era. 619 tax decree and 624 equal-field statutes distinguished; registers renewed every three years; surviving Dunhuang and Turfan registers added; debate over real land allotment noted. Poem lightly revised.",
+  "check": [
+   "Exact content of the 619 tax decree versus the 624 statutes."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Lightly revised; kept the clerk sharing rice and the men with lists, added the three-yearly registers, fields measured plot by plot, and the people who hid from the count.",
+  "original_sha256": "26e30b5e2cba156e2e1ab91a90f2395908ef352a0065b2cfdb70a570f8a01f60",
+  "reviewed": "2026-12-01"
+ },
+ "1713": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "620 CE",
+     "corrected": "c. 620 CE (traditional; dates vary)"
+    }
+   },
+   "reason": "Date traditional and varying in the reports (often about a year before the Hijra).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1674-1713 (delegated run)"
+  },
+  "title": "The Night Journey",
+  "fit": "minor",
+  "notes": "Serves its era. Date traditional and varying (often about a year before the Hijra); YAML date changed to 'c. 620 CE (traditional; dates vary)'. Bodily versus visionary debate, the Year of Sorrow and Abu Bakr's name added. Poem kept respectful of belief and framed as what followers believed.",
+  "check": [
+   "Range of dates in the early reports for the Isra."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten; kept the doubters, the believers and the faith set on stone, added the Year of Sorrow, the prayers, Abu Bakr's answer and framed the journey as he told it and as his followers believed.",
+  "original_sha256": "767dd8275f86d59aa8d3334e53c18e3d604c47ced5af373cfcb6d5143561e317",
+  "reviewed": "2026-12-01"
  }
 }
