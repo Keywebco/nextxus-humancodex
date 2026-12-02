@@ -10031,5 +10031,1130 @@
   "poem_change": "Rewritten in al-Juzjani's voice following his account: harsh self-treatment, the saying about the body's governor, alms and freed servants, the Quran read through, the memoir's claims held lightly, the open questions.",
   "original_sha256": "55f9e169061db3a325ea837ef3188859c6af22f0cae316097e220e9c70a38164",
   "reviewed": "2026-12-02"
+ },
+ "1914": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1040 CE",
+     "corrected": "c. 1041 to 1048 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Northern Song)"
+    },
+    "description": {
+     "original": "The craftsman Bi Sheng invents movable clay type — printing reinvented for mass pages — four centuries before Gutenberg, though China's thousands of characters keep the idea from catching fire.",
+     "corrected": "The commoner Bi Sheng makes the first known movable type, of baked clay, in the 1040s — recorded only by Shen Kuo, about four centuries before Gutenberg; in China woodblocks stay dominant."
+    }
+   },
+   "reason": "Shen Kuo gives the Qingli reign (1041-1048), no exact year.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Movable Type",
+  "fit": "minor",
+  "notes": "Only source is Shen Kuo's note of about 1088, which gives the Qingli reign (1041-1048), not 1040. 'Scholars yawned' and 'forty thousand characters' invented or overstated; woodblock stayed dominant for practical reasons. Rewritten around Shen Kuo's description of the method.",
+  "check": [
+   "Exact year unknown; only the reign period 1041-1048 is recorded."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an apprentice, following Shen Kuo's description: clay type fired hard, iron plate of resin, wax and paper ash, two plates in turn, type freed by heat; removed the invented scholars' scorn and the forty thousand characters.",
+  "original_sha256": "491c8e7662b7c4c05d5b767d328ab881fe983fdff17eeec3ed200d708f63eb01",
+  "reviewed": "2026-12-02"
+ },
+ "1915": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1042 CE",
+     "corrected": "1040 CE"
+    },
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Moray, near Elgin)"
+    },
+    "description": {
+     "original": "Macbeth seizes Scotland's throne in battle and rules seventeen orderly, pious years — history's most slandered king, undone five centuries later by Shakespeare's need for a villain.",
+     "corrected": "Macbeth of Moray defeats and kills King Duncan in August 1040 and becomes king of Scots — a seventeen-year reign far from the villain of Shakespeare's play."
+    }
+   },
+   "reason": "Duncan killed 14 August 1040; reign began 1040.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Macbeth Takes the Throne",
+  "fit": "misfit",
+  "notes": "Date misfit: Duncan was killed on 14 August 1040, so Macbeth's reign began in 1040, not 1042 (YAML date fixed). 'Killed Duncan in a fair fight' and 'seventeen years of peace' overstated: how Duncan died is uncertain, and the reign saw a revolt in 1045 and Siward's invasion in 1054. Poem rewritten.",
+  "check": [
+   "Bothnagowan (Pitgaveny) as the place of Duncan's death rests on later chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Moray man: Duncan's march north after Durham, his death in August 1040 (manner hedged), Gruoch's line, the Rome pilgrimage of 1050 with money scattered like seed, Crinan's revolt and the English war; the 'seventeen years of peace' claim removed.",
+  "original_sha256": "7cb96bf838fb5f00ab78a4821cdd5a0fa7f67759ecab6b9a8f5bbda2f714cbbf",
+  "reviewed": "2026-12-02"
+ },
+ "1916": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Kaifeng)"
+    },
+    "description": {
+     "original": "A Song military manual records the formula for gunpowder — the fire-drug, demonstrated as fireworks — the recipe that will eventually knock down every castle wall on earth.",
+     "corrected": "A Song military encyclopedia, the Wujing zongyao, records the earliest known written gunpowder formulas — the fire drug, used in incendiary balls and fire arrows, the first step toward guns."
+    }
+   },
+   "reason": "1044 recipes incendiary, not explosive fireworks; Kaifeng court.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Fire-Drug",
+  "fit": "minor",
+  "notes": "The 1044 recipes were low-nitrate incendiary and smoke mixtures used in fire balls and fire arrows, not explosive fireworks; the poem's bang demonstration removed. Fireworks and true explosive bombs came later. Rewritten.",
+  "check": [
+   "Date of the earlier Daoist warning text (often said 9th century) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an arsenal clerk copying the Wujing zongyao: the fire-drug as one recipe among siege engines, its real ingredients (saltpetre, sulphur, charcoal with resin, oil, wax), use in fire balls hurled by catapult; removed the explosive firework demonstration.",
+  "original_sha256": "2f7cedd9a1c9a1d6a8d2d8c04f910f8fe84915805985318e059bb441a2252e7f",
+  "reviewed": "2026-12-02"
+ },
+ "1917": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Italy (Sutri and Rome)"
+    },
+    "description": {
+     "original": "Emperor Henry III deposes three rival popes at Sutri and installs his own — cleansing the papacy, which will repay the favor by turning on his son within a generation.",
+     "corrected": "At Sutri and Rome, Emperor Henry III has three rival popes deposed and installs the German bishop Clement II — the start of the reform papacy that will later turn on his son."
+    }
+   },
+   "reason": "Sutri and Rome synods, December 1046.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Three Popes, One Throne",
+  "fit": "minor",
+  "notes": "Benedict IX was deposed at a Rome synod days after Sutri; Henry was about 29, not especially young. Order of depositions differs between sources. Rewritten with the real sequence and the Christmas coronation.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Roman canon's voice: the three claimants named and explained (Benedict, Sylvester, Gregory who paid), Sutri on 20 December, Benedict deposed in Rome, Clement II and the Christmas crowning, the young Hildebrand going into exile.",
+  "original_sha256": "068eb0386adfdf728ee5548943d621828715eb863640cd61584d4239b26a0aea",
+  "reviewed": "2026-12-02"
+ },
+ "1918": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1048 CE",
+     "corrected": "1048 CE (probable)"
+    },
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Nishapur, Khorasan)"
+    },
+    "description": {
+     "original": "Omar Khayyam is born at Nishapur — astronomer who will reform the calendar five centuries early, and poet whose wine-dark quatrains will conquer the English language.",
+     "corrected": "Omar Khayyam is born at Nishapur — mathematician of cubic equations and astronomer of the Jalali calendar, later famous for quatrains whose authorship is still debated."
+    }
+   },
+   "reason": "Birth year 1048 reconstructed from a horoscope; calendar and Rubaiyat claims hedged.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Tentmaker's Stars",
+  "fit": "minor",
+  "notes": "Birth 1048 is a modern reconstruction (widely accepted). 'More accurate than the Gregorian' depends on an unknown leap rule; authorship of the quatrains is disputed and their 'wine over dinner' composition is not documented. 'Most quoted poet in English' overstated. Rewritten.",
+  "check": [
+   "Jalali calendar's exact intercalation rule uncertain; accuracy comparisons hedged.",
+   "Number of genuine quatrains disputed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Nishapur student: the tentmaker's name, cubic equations solved with cones, the Jalali calendar for Malik Shah, quatrains passed hand to hand with their authorship left open; removed 'more accurate than the Gregorian' and 'most quoted poet' claims.",
+  "original_sha256": "0f3149eb07c058bc30cd3205fbc9d2e3b350caf0fa4ea613d21907fb0dc4c647",
+  "reviewed": "2026-12-02"
+ },
+ "1919": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1050 CE",
+     "corrected": "c. 1050 CE (approximate)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "North America (Chaco Canyon, New Mexico)"
+    },
+    "description": {
+     "original": "In Chaco Canyon, Pueblo builders raise the great crescent of Pueblo Bonito — six hundred rooms of stone, hub of a desert civilization of roads, turquoise, and ceremony.",
+     "corrected": "In Chaco Canyon, Ancestral Puebloans expand Pueblo Bonito, the largest great house — hub of a network of roads, turquoise, macaws and cacao."
+    }
+   },
+   "reason": "Pueblo Bonito built in stages c. 850-1120; 1050 approximate.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Chaco's Great Houses",
+  "fit": "minor",
+  "notes": "Pueblo Bonito was begun in the 800s and enlarged in stages; room counts are estimates (600-800). Timbers came from the Chuska Mountains and Mount Taylor; 'stand for a thousand years' fine as ruins. Rewritten in a carrier's voice.",
+  "check": [
+   "Room count and resident population are estimates."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a timber carrier: beams from the mountains carried without draft animals, cored masonry, the D-shaped arc, macaw feathers, cacao, turquoise and solar alignments; the drought kept as a later ending rather than a prophecy.",
+  "original_sha256": "dcb9d7773622bb8b4f2e9e5fbe0b2b7521298c0df032ad1808e7d52fecd528ad",
+  "reviewed": "2026-12-02"
+ },
+ "1920": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Jade Astronomer's Map",
+     "corrected": "The Star Watchers of Kaifeng"
+    },
+    "date": {
+     "original": "1052 CE",
+     "corrected": "c. 1049 to 1054 CE (approximate)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Kaifeng)"
+    },
+    "description": {
+     "original": "Song astronomers at Kaifeng keep their nightly watch, thickening the star catalogues year by year — charting the heavens with bronze instruments and infinite patience.",
+     "corrected": "Song court astronomers at Kaifeng measure the stars with bronze armillary spheres in official surveys — the long record that serves both Heaven's omens and later science."
+    }
+   },
+   "reason": "No jade map or 1052 event; Huangyou star survey 1049-1054; retitled.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Star Watchers of Kaifeng",
+  "fit": "minor",
+  "notes": "No jade map or event is recorded for 1052; retitled The Star Watchers of Kaifeng and dated as the continuous surveys of the mid 11th century (Huangyou 1049-1054). Rewritten.",
+  "check": [
+   "Dates and star counts of individual Song surveys vary between modern reconstructions."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a junior astronomer's voice: the bronze armillary, sighting tube, the rival bureau, omen reports and the secrecy of astronomy; the invented jade map dropped.",
+  "original_sha256": "b686769a53a595e37e568e6549448f067609a069d56d7431a6b9df4df1b3e2c2",
+  "reviewed": "2026-12-02"
+ },
+ "1921": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Skies",
+     "corrected": "Skies (recorded in China and Japan)"
+    },
+    "description": {
+     "original": "A guest star blazes for weeks, visible by day — the supernova whose expanding wreckage is still glowing a thousand years later as the Crab Nebula.",
+     "corrected": "A guest star near Zeta Tauri is seen by day for twenty-three days and recorded by Chinese astronomers — the supernova whose remnant is the Crab Nebula."
+    }
+   },
+   "reason": "Recorded in China and Japan; star was in Taurus, not the Crab.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Crab Star",
+  "fit": "minor",
+  "notes": "The star appeared near Zeta Tauri in the Bull, not 'the constellation of the Crab' (the nebula's name comes from Lord Rosse's 19th-century drawing). The nebula is about 10-11 light years across, not six. Fading took about 650 days, not two years exactly. Rewritten.",
+  "check": [
+   "Link between the Chaco Penasco Blanco pictograph and SN 1054 is unproven."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Song astronomer's report: near Tianguan in the Bull, seen by day 23 days and at night about 650 days, a guest star as omen; the misplaced 'constellation of the Crab' and six light-year size removed, the modern nebula kept as an afterword.",
+  "original_sha256": "15fffb0caee57d86bd11cd4b255cc0ed11da5005b9b1c801dd42357c45918aec",
+  "reviewed": "2026-12-02"
+ },
+ "1922": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Christendom",
+     "corrected": "Byzantium (Constantinople)"
+    },
+    "description": {
+     "original": "Pope and Patriarch excommunicate each other in the Hagia Sophia — the Great Schism splits Christendom East and West over bread, a word, and pride, a wound never healed.",
+     "corrected": "Papal legates lay a bull of excommunication on the altar of Hagia Sophia and the patriarch condemns them in turn — the symbol, though not the whole story, of the split between Catholic and Orthodox churches."
+    }
+   },
+   "reason": "Event in Constantinople; 1054 one moment in a long split.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Great Schism",
+  "fit": "minor",
+  "notes": "The patriarch condemned the legates, not the pope (Leo IX had died in April 1054). '1054 as the break' is now presented as one view; many historians see a gradual split hardened by 1204. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Greek deacon: the legates at the altar on 16 July, the patriarch's counter-condemnation of the legates, the dead pope behind the bull, and the issues of bread, creed and authority; the 'never healed' line now notes the 1965 lifting.",
+  "original_sha256": "b7619ee54e61028212df816a690e3c83d88bd86c5c6f771e0f990ab6e2494a85",
+  "reviewed": "2026-12-02"
+ },
+ "1923": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Lumphanan, Aberdeenshire)"
+    },
+    "description": {
+     "original": "Malcolm kills Macbeth at Lumphanan — the real king dies sword in hand after seventeen good years, while Shakespeare's villain gets the ending the winners wrote.",
+     "corrected": "Malcolm, son of Duncan, kills Macbeth, by tradition at Lumphanan — a capable king remembered later through chroniclers of the winning line and Shakespeare's play."
+    }
+   },
+   "reason": "Lumphanan by later tradition.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Macbeth Falls",
+  "fit": "minor",
+  "notes": "Place of death disputed (Lumphanan in later chronicles, Scone in the Prophecy of Berchan); 'backed by English swords' fits 1054 (Siward), less certain for 1057. 'Malcolm's line hired the playwrights' simplified to the chroniclers who served his line and Shakespeare writing under James VI and I. Rewritten.",
+  "check": [
+   "Day (15 August) and place (Lumphanan) rest on later chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a household man: the chase north, Lumphanan with the Scone tradition hedged, Lulach's brief reign, and the king's later reputation made by chroniclers and the play; 'hired the playwrights' removed.",
+  "original_sha256": "6bc11b0a9306724bf184ed750fd9f82607b45205200bd86c062924905180e193",
+  "reviewed": "2026-12-02"
+ },
+ "1924": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1060 CE",
+     "corrected": "c. 1040 to 1059 CE"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Western Sahara (Mauritania and southern Morocco)"
+    },
+    "description": {
+     "original": "The preacher Ibn Yasin founds the Almoravid movement in a desert ribat — stern warrior-monks who will sweep north to found Marrakesh and rule Spain's taifas.",
+     "corrected": "The preacher Ibn Yasin brings strict Maliki Islam to the Sanhaja Berbers of the western Sahara and founds the Almoravid movement — dying in battle in 1059 before its conquests of Morocco and Spain."
+    }
+   },
+   "reason": "Ibn Yasin's mission c. 1039-1040, died 1059; western Sahara.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Almoravid Call",
+  "fit": "misfit",
+  "notes": "Date misfit: Ibn Yasin's mission began about 1039-1040 and he died in 1059, so he did not found the movement in 1060 (YAML date fixed to c. 1040 to 1059 CE, now out of date order). The ribat-retreat story is late and debated. Region set to the western Sahara. Rewritten.",
+  "check": [
+   "Ribat etymology and the island-retreat tradition rest on later sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Lamtuna warrior's voice: the veiled Sanhaja, Yahya ibn Ibrahim's pilgrimage, Ibn Yasin's harsh discipline, Sijilmasa taken, his death fighting the Barghawata in 1059; the ribat legend kept as a question; conquests of Spain moved to the description.",
+  "original_sha256": "2c4ab8c80883d43d433a84e2ab979c9a79021f96b60e2f6884232b1cd89fc3a3",
+  "reviewed": "2026-12-02"
+ },
+ "1925": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1063 CE",
+     "corrected": "1063 to 1064 CE"
+    },
+    "region": {
+     "original": "Seljuk Lands",
+     "corrected": "Persia and the Caucasus (Seljuk realm)"
+    },
+    "description": {
+     "original": "Alp Arslan takes the Seljuk throne — the Heroic Lion whose Turkish horse-archers will push toward Byzantium and break it open at Manzikert.",
+     "corrected": "Alp Arslan succeeds Tughril Beg and wins the Seljuk throne, taking Ani from Byzantium in 1064 — the sultan who will win at Manzikert."
+    }
+   },
+   "reason": "Tughril died 1063; Alp Arslan sole ruler 1064 after defeating Qutlumush.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Alp Arslan's Bow",
+  "fit": "minor",
+  "notes": "Tughril died 1063; Alp Arslan's sole rule secured 1064 after defeating Qutlumush. 'Prayed like a dervish' anachronistic image removed; 'one afternoon at Manzikert' and the claim that he aimed at Anatolia hedged. Rewritten from an Armenian viewpoint at Ani.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an Armenian at Ani: Tughril's death, the kinsman Qutlumush defeated, Ani taken in 1064; removed the dervish image and the prophecy of Manzikert breaking Anatolia in an afternoon.",
+  "original_sha256": "75ff609dcb4822213e9a80a7d65e1a05c0bc48b2880ad481e2e39c50b1f0242e",
+  "reviewed": "2026-12-02"
+ },
+ "1926": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Skies",
+     "corrected": "Skies (seen over England and Europe)"
+    },
+    "description": {
+     "original": "Halley's Comet blazes over England in the spring of 1066 — sewn into the Bayeux Tapestry as an omen, believed by both sides, and fulfilled by autumn.",
+     "corrected": "Halley's Comet blazes over England in April 1066 — read as an omen and stitched into the Bayeux Tapestry as men marvelling at the star."
+    }
+   },
+   "reason": "Comet seen over England and Europe.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Comet of Conquest",
+  "fit": "minor",
+  "notes": "Anglo-Saxon Chronicle: first seen 24 April, shone a week. 'The Normans said it foretold William's triumph' is a post-conquest reading. Rewritten in a villager's voice with Eilmer's lament from William of Malmesbury.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Sussex villager's voice: first seen on the eve of the Greater Litany, a week of nights, the priest's warning, the old monk of Malmesbury's reported cry, and the tapestry's 'they marvel at the star' as a later reading; the 'Normans said' claim dropped.",
+  "original_sha256": "017ee5d7748bb3e659cbb73cbcb5e122f08a54000ec4b308fb967f7cb2b6c0ab",
+  "reviewed": "2026-12-02"
+ },
+ "1927": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Norman Yoke",
+     "corrected": "The Norman Conquest"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Pevensey, Hastings and Westminster)"
+    },
+    "description": {
+     "original": "William lands at Pevensey, wins Hastings, and is crowned at Westminster — England gets a French king, and the Norman Yoke remakes the country for three centuries.",
+     "corrected": "William of Normandy lands at Pevensey, wins at Hastings and is crowned at Westminster on Christmas Day — the Norman Conquest that remakes England's ruling class."
+    }
+   },
+   "reason": "'Norman Yoke' is a 17th-century idea; retitled.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Norman Conquest",
+  "fit": "minor",
+  "notes": "'The Norman Yoke, the English called it' is anachronistic: the phrase is a 17th-century political idea. Title changed to The Norman Conquest and the short description corrected. Hastings was about two and a half weeks after the landing; the stumble story is later. Rewritten.",
+  "check": [
+   "Landing date given as 28 or 29 September in different sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a thegn's son: Stamford Bridge, the landing at Pevensey, the shield wall at Hastings, the Christmas coronation with houses burning outside; the anachronistic 'Norman Yoke' line removed and the stumble story left out.",
+  "original_sha256": "16adcdb05ec17934eaf7954bce967efcf3a2e57996c6c7cd8e4fb98502236730",
+  "reviewed": "2026-12-02"
+ },
+ "1928": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1068 CE",
+     "corrected": "1069 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Kaifeng)"
+    },
+    "description": {
+     "original": "Wang Anshi launches his New Policies — state loans, fair taxes, granaries — the boldest reform gamble in Chinese history, undone by court faction before it can finish.",
+     "corrected": "Wang Anshi launches the New Policies — state loans to farmers, hired service, local militia and a land survey — the boldest reform of the Song, fought over by court factions."
+    }
+   },
+   "reason": "Summoned 1068; New Policies began 1069.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Reformer's Gamble",
+  "fit": "minor",
+  "notes": "Wang was summoned in 1068 but the New Policies began in 1069 (YAML date set to 1069 CE). There was no 'single fair tax'; the land survey and equitable field tax are described instead. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a county clerk's voice: Green Sprouts loans, hired service in place of labour duty, the baojia rolls, the land survey, the abuses and the court quarrel between Wang and Sima Guang; the 'single fair tax' removed.",
+  "original_sha256": "cd26cfd80a968636b0bf65fe1167769aff5bf8bebf5ef3123b15f1dcf4217f7b",
+  "reviewed": "2026-12-02"
+ },
+ "1929": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Anatolia (Manzikert, near Lake Van)"
+    },
+    "description": {
+     "original": "At Manzikert, Alp Arslan captures the Byzantine emperor and opens Anatolia to the Turks — one afternoon's battle that begins the end of Byzantine Asia.",
+     "corrected": "At Manzikert, Alp Arslan defeats and captures Emperor Romanos IV — a defeat whose aftermath, Byzantine civil war, opens Anatolia to Turkish settlement."
+    }
+   },
+   "reason": "Manzikert near Lake Van.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Manzikert",
+  "fit": "minor",
+  "notes": "Battle was 26 August 1071, not 19 August. 'One afternoon' and 'beginning of the end' hedged: losses were limited and the civil wars after the battle did more damage. Tent dialogue is a later story with versions. Rewritten.",
+  "check": [
+   "The tent conversation exists in several differing versions."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a captured soldier's voice: the army divided before battle, the feigned withdrawals, the evening order to fall back, Andronikos Doukas's rearguard leaving, the emperor's capture, the mild terms and the blinding at home; corrected the date and the 'one afternoon' claim.",
+  "original_sha256": "29a8000bec9aa1c966e5306c9b3ba76699600c0dd0dacc2021062939a61e4ce8",
+  "reviewed": "2026-12-02"
+ },
+ "1930": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Italy (Rome)"
+    },
+    "description": {
+     "original": "Hildebrand becomes Pope Gregory VII and declares the Church free of kings — the Dictatus Papae, the revolution that will bring an emperor to his knees in the snow.",
+     "corrected": "Hildebrand becomes Pope Gregory VII; in 1075 his register records the Dictatus Papae, claiming the power to depose emperors — the opening of the Investiture Controversy."
+    }
+   },
+   "reason": "Rome; Dictatus Papae 1075.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Gregory's Revolution",
+  "fit": "minor",
+  "notes": "The Dictatus Papae is of 1075, not 1073, and its purpose is debated; there is no evidence it reached the German court, so Henry 'laughing' was removed. Canossa came within four years of the election. Rewritten.",
+  "check": [
+   "Purpose of the Dictatus Papae (manifesto, index or notes) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a papal notary's voice: Hildebrand acclaimed at Alexander II's funeral, the 27 sentences copied into the register in 1075 with their purpose left open; the invented scene of Henry laughing removed.",
+  "original_sha256": "768cf9bc93b3573917e859776a3053f4bb33743a49b1e94f61e127060182f478",
+  "reviewed": "2026-12-02"
+ },
+ "1931": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1075 CE",
+     "corrected": "1070 CE"
+    },
+    "region": {
+     "original": "South India",
+     "corrected": "South India (Chola empire)"
+    },
+    "description": {
+     "original": "Kulothunga Chola I takes the throne at the empire's height — Chola ships ruling the eastern seas, Tamil merchants sailing to China, bronze gods dancing in temple firelight.",
+     "corrected": "Kulothunga Chola I comes to the throne — a fifty-year reign that lifted tolls on trade while Tamil merchants sailed to Sumatra and China."
+    }
+   },
+   "reason": "Kulothunga I acceded 1070.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Kulothunga's Reign",
+  "fit": "misfit",
+  "notes": "Date misfit: Kulothunga I came to the throne in 1070, not 1075 (YAML date fixed; it now sits out of date order before 1929). The Cholas lost Sri Lanka to Vijayabahu I around 1070, so 'armies in Ceylon' removed; 'fifty years' kept (about 52). Rewritten.",
+  "check": [
+   "Scope of the toll abolition debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a merchant of the Five Hundred guild: the king from Vengi, the tolls lifted, the 1077 embassy to the Song, the guild stone at Barus, the bronze Nataraja, and Lanka slipping away; 'armies in Ceylon' and the 'hundred ships' image removed.",
+  "original_sha256": "3d21e540dcfa4e2d0536fd711ef3ae0e7388286a9bb14163915de9a08f632599",
+  "reviewed": "2026-12-02"
+ },
+ "1932": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1076 CE",
+     "corrected": "1076 CE (disputed)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (Ghana, Wagadu)"
+    },
+    "description": {
+     "original": "Almoravid armies take Koumbi Saleh, and the golden empire of Ghana begins its long fade — while in the south, the powers that will become Mali are already stirring.",
+     "corrected": "Later Arabic writers say the Almoravids conquered or converted Ghana about 1076 — an event historians still debate as Ghana's gold trade passes toward new powers."
+    }
+   },
+   "reason": "Almoravid conquest of Ghana disputed (Conrad and Fisher).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Koumbi Saleh Falls",
+  "fit": "minor",
+  "notes": "An Almoravid conquest of Ghana is disputed (Conrad and Fisher argued none occurred); the 1076 date rests on al-Zuhri and Ibn Khaldun. YAML date marked as disputed and short description hedged. Rewritten to keep the dispute open.",
+  "check": [
+   "Whether the Almoravids conquered Ghana is unresolved; Koumbi Saleh's identification with the capital is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Soninke trader's voice: the two towns and twelve mosques of al-Bakri, the sacred groves, the veiled riders from the north, and an ending that leaves open whether the change came by sword or by prayer; Mali kept as a later horizon.",
+  "original_sha256": "a03fa9e9a06312881cf962ab605ea4167f279e5f1fb680afca3457c47df9c3d9",
+  "reviewed": "2026-12-02"
+ },
+ "1933": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Italy (Canossa, Emilia)"
+    },
+    "description": {
+     "original": "Excommunicated, Henry IV kneels barefoot in the snow at Canossa before Gregory VII — the humbling of an emperor that gives history its phrase for ultimate submission.",
+     "corrected": "Excommunicated, Henry IV stands three days in penitent's wool at the castle of Canossa in Italy until Gregory VII absolves him — the emperor's humbling, or his clever win."
+    }
+   },
+   "reason": "Canossa is in Italy.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Canossa",
+  "fit": "minor",
+  "notes": "Canossa is in Italy (Emilia), not Germany (YAML region fixed). Henry's penance kept as Gregory's own letter describes it; 'a thousand years later' adjusted to the Bismarck saying of 1872. Rewritten.",
+  "check": [
+   "Lampert of Hersfeld's vivid details are not all confirmed by Gregory's letter."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Matilda's servant: three days in wool and bare feet at the gate (from Gregory's letter), Matilda and Abbot Hugh pleading, the absolution, and the later war, sack of Rome and Bismarck's saying; added the question of who won.",
+  "original_sha256": "4d449febaa387a066735f76305d1d6ae5dd9932d24e83f8a965f03100c37f49a",
+  "reviewed": "2026-12-02"
+ },
+ "1934": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Byzantium",
+     "corrected": "Byzantium (Constantinople)"
+    },
+    "description": {
+     "original": "Alexios Komnenos seizes the Byzantine throne and begins the long recovery — rebuilding army, coinage, and diplomacy, the restoration that saves the empire for another century.",
+     "corrected": "The young general Alexios Komnenos seizes Constantinople and the throne — beginning thirty-seven years of rebuilding army, coinage and diplomacy."
+    }
+   },
+   "reason": "Constantinople.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Komnenian Dawn",
+  "fit": "minor",
+  "notes": "Alexios was about 24-25 in 1081, not 33. Debasement had begun decades earlier; Alexios reformed the coinage in 1092. Venetian treaty date debated. Rewritten.",
+  "check": [
+   "Venetian chrysobull date: 1082 or 1092 (disputed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a guard's voice: the gate opened by German mercenaries, the sack of the city, the old emperor turned monk, Anna Dalassene's rule, the Normans and Pechenegs, Levounion and the 1092 coin; corrected his age.",
+  "original_sha256": "757c5954c641ccb173f27931700fcbae80348fb7f13b0918dbe156ed9c1feb30",
+  "reviewed": "2026-12-02"
+ },
+ "1935": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Iberia",
+     "corrected": "Iberia (Toledo)"
+    },
+    "description": {
+     "original": "Alfonso VI retakes Toledo, and Christian scholars flood in to translate its Arabic libraries — the pipeline through which Europe recovers Aristotle, Ptolemy, and Avicenna.",
+     "corrected": "Alfonso VI takes Toledo, promising its Muslims their mosque and laws — the city later becomes the great centre for translating Arabic learning into Latin."
+    }
+   },
+   "reason": "Toledo; translations are 12th century.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Toledo Falls",
+  "fit": "minor",
+  "notes": "The translation movement is mainly 12th century (Gerard of Cremona, Gundissalinus), not 1085; 'scholars flooding in' that summer removed. The mosque was converted in 1086 against the terms. Rewritten.",
+  "check": [
+   "Story of the cathedral seizure in the king's absence comes from later chronicles."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Mozarab scribe's voice: al-Qadir's surrender, terms promising the mosque, its seizure the next year, a city of three faiths, and the translators placed in the next century; the invented flood of scholars that summer removed.",
+  "original_sha256": "e544ed7186c81e93fb97af6e003c27ef74f9df80c79fa3c0234e76d9b0a7e808",
+  "reviewed": "2026-12-02"
+ },
+ "1936": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "William's surveyors count every manor, plow, and pig in England — the Domesday Book, the most complete snapshot of any medieval country and the nakedest exercise of power ever bound.",
+     "corrected": "William's commissioners survey every manor in England, its land, people, ploughs, mills and value — the record later called the Domesday Book."
+    }
+   },
+   "reason": "Short description reworded (survey questions, later name).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Domesday Book",
+  "fit": "fits",
+  "notes": "Essentially accurate. 'Every beehive' is loose (bees appear occasionally); the name Domesday is from the 1170s. Rewritten in a reeve's voice with the actual questions.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a reeve's voice: the sworn jury of the hundred, the real questions (who held it in King Edward's day, how many hides, ploughs, villagers, slaves, mills, woodland for pigs, values then and now), and the later name Domesday; removed 'most naked exercise of power' phrasing.",
+  "original_sha256": "e4273313bb45a4c51034ba224e3e7c7b7cd9e4811cf8f9f942ddb781e6934741",
+  "reviewed": "2026-12-02"
+ },
+ "1937": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "Normandy (Rouen and Caen)"
+    },
+    "description": {
+     "original": "William the Conqueror dies at Rouen — his death a farce of looted rooms and a bursting coffin — and his sons divide the empire he built and spend twenty years fighting over it.",
+     "corrected": "William the Conqueror dies at Rouen and is buried at Caen amid scenes the chronicler Orderic made famous — and his sons divide and fight over his realm."
+    }
+   },
+   "reason": "Died at Rouen, buried at Caen (Normandy).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Conqueror Dies",
+  "fit": "minor",
+  "notes": "Died at Rouen (Saint-Gervais), buried at Caen: region set to Normandy, not England. Injury story and funeral farce are Orderic's (decades later); 'fat' and the pommel cause hedged. 'Twenty years fighting' (to 1106 is 19). Rewritten.",
+  "check": [
+   "Pommel-injury story only in Orderic; other sources speak of illness."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a monk of Caen: the burning of Mantes, death at Saint-Gervais, servants stripping the room, Ascelin's claim at the graveside and the bursting coffin as Orderic tells them, the three sons' shares; 'I was there, it was exactly that undignified' replaced with an honest witness of the burial only.",
+  "original_sha256": "624ed3124a295a22c12214dbd79e4057cbb38bdffcb5bd807ceb223ac1e3fb5f",
+  "reviewed": "2026-12-02"
+ },
+ "1938": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1088 CE",
+     "corrected": "1088 CE (traditional)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Bologna)"
+    },
+    "description": {
+     "original": "At Bologna, law students band together and hire their own teachers — the university is born from below, a guild for learning, with no king or pope yet involved.",
+     "corrected": "Bologna's traditional founding year: law students from across Europe gather to hear Roman law explained, the root of the first student-run university."
+    }
+   },
+   "reason": "1088 a traditional date chosen in 1888.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The First University",
+  "fit": "minor",
+  "notes": "1088 is a traditional date chosen in 1888; no founding event. Student-hired, fined teachers are documented in 13th-14th-century statutes, not 1088. YAML date marked traditional. Rewritten.",
+  "check": [
+   "Exact start of Irnerius's teaching uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a student's voice: the rediscovered Digest, Irnerius glossing it word by word, students far from home binding together for protection; the anachronistic hiring and fining of teachers in 1088 moved to the description as a later development.",
+  "original_sha256": "8a369bede89b604e25e3c888a5969ad8ef9db2bd4f8b93411293ad469e066090",
+  "reviewed": "2026-12-02"
+ },
+ "1939": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Alamut, Alborz Mountains)"
+    },
+    "description": {
+     "original": "Hassan-i Sabbah seizes the mountain fortress of Alamut, and the Nizari Ismailis begin their long shadow war — scholar-assassins whose daggers reach further than armies.",
+     "corrected": "The Ismaili missionary Hasan-i Sabbah takes the mountain fortress of Alamut — base of the Nizari state of castles that resists the Seljuks for over a century and a half."
+    }
+   },
+   "reason": "Alamut in the Alborz; 'Assassins' a hostile name.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Assassins' Mountain",
+  "fit": "minor",
+  "notes": "'Nothing is true, everything is permitted' has no medieval source and was removed. The Nizari split came in 1094, after Alamut. 'Old Man of the Mountain' was the crusaders' name for the Syrian leader Sinan. 'Crusader lords' killed later. Rewritten.",
+  "check": [
+   "Details of the takeover come from Juvayni and Rashid al-Din, who used a lost biography of Hasan."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a guard won over before the takeover: the quiet entry, the draft for three thousand dinars, Hasan's thirty-four years in the castle and his books; the modern motto and the legend-based 'Old Man of the Mountain' removed.",
+  "original_sha256": "f35aa1236062a74c19207c45bae024907e435d5d3d55c776aa0389d6761337fe",
+  "reviewed": "2026-12-02"
+ },
+ "1940": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Seljuk Lands",
+     "corrected": "Persia (near Nihavand)"
+    },
+    "description": {
+     "original": "The vizier Nizam al-Mulk is murdered, and within weeks the Seljuk empire begins fracturing — the division the crusaders will walk through seven years later.",
+     "corrected": "The great vizier Nizam al-Mulk is stabbed on the road to Baghdad, and weeks later Sultan Malik Shah dies — the Seljuk realm splits into feuding parts."
+    }
+   },
+   "reason": "Killed near Nihavand; responsibility disputed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Death of Nizam al-Mulk",
+  "fit": "minor",
+  "notes": "Killed near Nihavand on the road from Isfahan to Baghdad; who ordered it is disputed. The First Crusade crossed to Asia in 1097, five years later, and took Jerusalem in 1099. Rewritten.",
+  "check": [
+   "Responsibility for the killing disputed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a chancery scribe's voice: the man in Sufi wool with a petition, the death near Nihavand, the sultan's death weeks later, the suspects named and left open, and the realm splitting; 'they hit an empire' kept as an idea, not a claim of sole Nizari guilt.",
+  "original_sha256": "5cf2572b3d21490fb858a4e7f9f7b12876874ae6be70c619450dbc17ef1b4029",
+  "reviewed": "2026-12-02"
+ },
+ "1941": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Clermont, Auvergne)"
+    },
+    "description": {
+     "original": "At Clermont, Pope Urban II preaches the First Crusade — \"God wills it\" — and the roar of the crowd launches two centuries of holy war.",
+     "corrected": "At Clermont, Pope Urban II calls knights to aid eastern Christians and free Jerusalem, promising the journey in place of penance — the launch of the First Crusade."
+    }
+   },
+   "reason": "Clermont, Auvergne.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "God Wills It",
+  "fit": "minor",
+  "notes": "No text of the sermon survives; the five accounts differ and mostly postdate 1099. 'Refused the cathedral' simplified to the open-field sermon. 'Sins forgiven' adjusted to the council's decree that the journey replaced penance. Rewritten.",
+  "check": [
+   "Exact wording of the sermon unknown."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an Auvergne knight's voice: the field outside Clermont in late November, Urban's appeal for the eastern Christians and Jerusalem, the decree that the journey replaced penance, Adhemar first to kneel, crosses cut from cloth; added that the words were written down later and differently.",
+  "original_sha256": "2738e528115a1fdaf77ea07b8deece5296fecbe578503786d88cd14617dd9983",
+  "reviewed": "2026-12-02"
+ },
+ "1942": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rhineland",
+     "corrected": "Rhineland and Anatolia"
+    },
+    "description": {
+     "original": "Peasant armies march east for the crusade and turn first on the Rhineland's Jewish communities — the crusade's first victims, murdered by Christians in Germany before the Turks destroy the column.",
+     "corrected": "Popular crusading bands attack the Jewish communities of Speyer, Worms and Mainz, while Peter the Hermit's followers march east to destruction in Anatolia."
+    }
+   },
+   "reason": "Rhineland massacres by Emicho's band; Peter's column destroyed in Anatolia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The People's Crusade",
+  "fit": "minor",
+  "notes": "The main Rhineland massacres (Speyer, Worms, Mainz) are attributed to Emicho's band, not Peter the Hermit's column, which went through Hungary; the poem's framing corrected and the short description adjusted. Rewritten in the voice of a Mainz survivor.",
+  "check": [
+   "Numbers of victims and crusaders uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Mainz survivor: Speyer protected by its bishop, Worms, Mainz on 27 May with the archbishop's promise failing, martyrdom for the Name, forced baptisms; Peter's column placed in Hungary and Anatolia, separating it from Emicho's band.",
+  "original_sha256": "fcddc0085f9e26755d47c277036809c73a5b50164259e0af6d56a62775cae261",
+  "reviewed": "2026-12-02"
+ },
+ "1943": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Syria",
+     "corrected": "Syria (Antioch)"
+    },
+    "description": {
+     "original": "After an eight-month siege of starvation, crusaders storm Antioch through a traitor's gate — then, besieged in turn, break out behind the Holy Lance and march on Jerusalem.",
+     "corrected": "After a seven-month siege, crusaders enter Antioch through a betrayed tower, are besieged in turn, find the Holy Lance and defeat Kerbogha's army."
+    }
+   },
+   "reason": "Antioch; siege about seven and a half months.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Antioch Taken",
+  "fit": "minor",
+  "notes": "Siege about seven and a half months, not eight. Firuz commanded a tower; 'traitor's gate' simplified. 'Marched out barefoot' is a loose detail; the processions and fasting are recorded. The march on Jerusalem came in January 1099. Rewritten.",
+  "check": [
+   "Firuz's origin (Armenian convert or Turk) varies by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Provencal soldier's voice: winter famine, the climb at night by the tower of Firuz, the sack, the citadel still held, Kerbogha's arrival, the Lance found by Peter Bartholomew with doubts noted, the battle on 28 June and the long delay before Jerusalem.",
+  "original_sha256": "ff91861736df6eb9b7c33ec198a3e88406dfbbd448a489456f44c1a48f403c62",
+  "reviewed": "2026-12-02"
+ },
+ "1944": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Winchester and Westminster)"
+    },
+    "description": {
+     "original": "Henry I seizes the throne and issues the Charter of Liberties — promises made for politics, written down, and remembered a century later at Runnymede.",
+     "corrected": "Henry I seizes the throne after his brother's death in the New Forest and issues the Charter of Liberties — written promises the barons would invoke again at Runnymede."
+    }
+   },
+   "reason": "Winchester treasury, Westminster coronation.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Charter of Liberties",
+  "fit": "minor",
+  "notes": "'Nailed up' is invented; copies were sent to the counties. The Langton story is from Roger of Wendover. Magna Carta came 115 years later. Rewritten.",
+  "check": [
+   "Langton's use of the charter rests on Roger of Wendover."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a clerk's voice: the arrow in the New Forest, the ride to Winchester, the coronation three days later, the charter copied for each county, its promises on the Church, inheritance and King Edward's law, and the copy found again by the barons; 'nailed up' removed.",
+  "original_sha256": "43aa3f93a2fb463fc30c6a6eec15142a01ba63f067915915b27609c82610d195",
+  "reviewed": "2026-12-02"
+ },
+ "1945": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Jerusalem",
+     "corrected": "Holy Land (Bethlehem)"
+    },
+    "description": {
+     "original": "Baldwin is crowned king in Bethlehem — the Latin Kingdom of Jerusalem begins, a Frankish state in the Levant that will build great castles and last a century.",
+     "corrected": "Baldwin of Boulogne is crowned first Latin king of Jerusalem at Bethlehem on Christmas Day 1100 — turning a crusader conquest into a kingdom."
+    }
+   },
+   "reason": "Crowned at Bethlehem.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Crusader Kingdom",
+  "fit": "minor",
+  "notes": "Krak des Chevaliers is Hospitaller (from 1142) in the county of Tripoli, not built under Baldwin I. 'Last a hundred years' fixed: Jerusalem held 1099-1187, kingdom to 1291. Reason for Bethlehem disputed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Syrian Christian's voice: the Franks' crowning in Bethlehem, Godfrey's refusal of a golden crown, the patriarch's quarrel, Fulcher's Franks becoming easterners; Krak des Chevaliers removed and the kingdom's span corrected.",
+  "original_sha256": "a90b5f0098f8d71d8f75897e04fe9cd8fc9eebc1d993f4c93daf7a92b8098fcc",
+  "reviewed": "2026-12-02"
+ },
+ "1946": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Holy Land (Acre)"
+    },
+    "description": {
+     "original": "Crusaders take the great port of Acre — not a trophy but a lifeline, the window to the sea through which the crusader kingdom will survive for eighty years.",
+     "corrected": "With a Genoese fleet, Baldwin I takes the port of Acre after a short siege — the kingdom's lifeline to the sea, later its capital until 1291."
+    }
+   },
+   "reason": "Acre; siege about twenty days.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Acre Falls to the Franks",
+  "fit": "minor",
+  "notes": "Siege lasted about twenty days, not 'month after month'. 'The crusaders kept their word' adjusted: the king offered good terms but Italian sailors attacked some departing citizens. Acre held 1104-1187 (83 years). Rewritten.",
+  "check": [
+   "Scale of the violence against departing citizens varies by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Genoese sailor's voice: seventy ships, the twenty-day siege, the terms, the sailors who broke them and the king's anger, the price of a street and a market for Genoa; 'month after month' and the clean ending removed.",
+  "original_sha256": "4fdc908096d32ab9a19b9979ce3fe72b48095753d6d37a5bce42535076655313",
+  "reviewed": "2026-12-02"
+ },
+ "1947": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "Normandy (Tinchebray)"
+    },
+    "description": {
+     "original": "Henry I crushes his brother Robert at Tinchebray, reuniting England and Normandy — and keeps his brother caged in Cardiff Castle for twenty-eight years.",
+     "corrected": "Henry I defeats his brother Robert Curthose at Tinchebray in Normandy, reuniting England and Normandy, and keeps Robert prisoner for the rest of his life."
+    }
+   },
+   "reason": "Tinchebray is in Normandy.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Tinchebray",
+  "fit": "minor",
+  "notes": "Battle in Normandy, not England (YAML region fixed). Robert held first at Devizes, then Cardiff; died 1134 aged about 80. 'Dismounted knights' matches the priest of Fecamp's letter. Rewritten.",
+  "check": [
+   "Robert's birth year (about 1051-1054) and thus his age at death are approximate."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a dismounted knight's voice: the siege of William of Mortain's castle, Robert coming to relieve it, an hour's fight on foot, the captives including Edgar Atheling, and Robert's long imprisonment at Devizes and Cardiff; the 'tower' image corrected.",
+  "original_sha256": "b32bf67b40316798b8d7d3d0830a6affc06b962fff0d1d8bc9f57aaccbcfee22",
+  "reviewed": "2026-12-02"
+ },
+ "1948": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Orleans and the Ile-de-France)"
+    },
+    "description": {
+     "original": "Louis VI takes the French throne and begins taming his robber-barons castle by castle — the fat fighting king who makes the French crown mean something beyond Paris.",
+     "corrected": "Louis VI is crowned at Orleans and spends his reign subduing robber lords around Paris — the 'fat king' whose abbot Suger made him the protector of churches and the poor."
+    }
+   },
+   "reason": "Crowned at Orleans.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Fat King",
+  "fit": "fits",
+  "notes": "Essentially accurate. Crowned at Orleans by the archbishop of Sens on 3 August 1108; Suger's portrait is admiring. Rewritten in the voice of a peasant from Le Puiset's lands.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Beauce peasant: the castle of Le Puiset and its lord's raids, the young king coming with clergy and parish militias, Suger's view of the king as protector of churches and the poor, the weight that later kept him off a horse.",
+  "original_sha256": "f201fd7a6efe31f7bd49478040c6435f6c3323e44b0776059891f5b5410f39aa",
+  "reviewed": "2026-12-02"
+ },
+ "1949": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1110 CE",
+     "corrected": "1100 to 1126 CE (reign)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Kaifeng)"
+    },
+    "description": {
+     "original": "Huizong holds the Song throne — a genius painter and calligrapher, a disaster as emperor — ruling the loveliest court on earth right up to the Jurchen catastrophe.",
+     "corrected": "Huizong rules Song China as a gifted painter, calligrapher and collector — until a disastrous alliance with the Jurchen ends in the fall of Kaifeng in 1127."
+    }
+   },
+   "reason": "No 1110 event; reign 1100-1126.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Painter Emperor",
+  "fit": "minor",
+  "notes": "No event marks 1110; date now given as the reign. 'Dragged north in a cage' removed (taken captive, died 1135). Authorship of many 'Huizong' paintings debated. The disastrous Jurchen alliance of 1120 added. Rewritten.",
+  "check": [
+   "Attribution of individual paintings to Huizong's own hand is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an academy painter's voice: the painters' examination by lines of poetry, the slender-gold script, the cranes over the gate, the rock garden and its cost, the Jurchen alliance; the cage image removed and the verdict left open.",
+  "original_sha256": "e8ff743a8a75fbac8218fc84b3fef4b4aeea49a6cad864ce1960126f1571f274",
+  "reviewed": "2026-12-02"
+ },
+ "1950": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1113 CE",
+     "corrected": "c. 1113 CE"
+    },
+    "region": {
+     "original": "Cambodia",
+     "corrected": "Cambodia (Angkor)"
+    },
+    "description": {
+     "original": "Suryavarman II seizes the Khmer throne and begins the building program that will raise Angkor Wat — the largest religious monument on earth, a usurper's apology in stone.",
+     "corrected": "Suryavarman II wins the Khmer throne in battle and begins Angkor Wat, the vast west-facing temple of Vishnu often called the largest religious monument on earth."
+    }
+   },
+   "reason": "Accession c. 1113 from inscriptions.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Builder King",
+  "fit": "minor",
+  "notes": "Whether Suryavarman killed his great-uncle is debated; the inscription names a rival king. 'Largest religious monument' hedged as a common description. Angkor Wat's westward orientation and funerary role debated. Rewritten.",
+  "check": [
+   "Identity of the king killed in the accession fight is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a stone carver's voice: the prince on the elephant's head, the west-facing temple of Vishnu, the reliefs of the Churning of the Ocean and the royal procession, the moat; the 'usurper's apology' theory recast as a question.",
+  "original_sha256": "bf5381de88e6d9055f72d9d55a03378c0fc0679749aeee5e1a128f72d15e0887",
+  "reviewed": "2026-12-02"
+ },
+ "1951": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Champagne)"
+    },
+    "description": {
+     "original": "Bernard founds Clairvaux with twelve monks — the white monks of Citeaux, stripped to stone and silence, whose mother house will plant three hundred daughters across Europe.",
+     "corrected": "Bernard leads twelve monks from Citeaux to found Clairvaux in a valley of wormwood — the austere white monks whose order passes three hundred abbeys by his death."
+    }
+   },
+   "reason": "Clairvaux in Champagne; 300 is the whole order, not Clairvaux's daughters.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "Clairvaux",
+  "fit": "minor",
+  "notes": "'Within his lifetime, Clairvaux would mother three hundred daughter houses' conflates Clairvaux's family (about 68 direct foundations) with the whole Cistercian order (over 300 houses by 1153). Short description corrected. Rewritten.",
+  "check": [
+   "Counts of houses vary between lists; Berman's revisionist chronology is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of one of the twelve: Bernard's family brought into Citeaux, Stephen Harding's sending, the valley of wormwood renamed bright valley, beech-leaf soup and silence, the later crusade sermon and Abelard; the 'three hundred daughters' figure corrected.",
+  "original_sha256": "9ec03eb0ae19dda28cf6ab10ad89aebdc1a8a8b7d52b27df69fd02217fa5a7cc",
+  "reviewed": "2026-12-02"
+ },
+ "1952": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1118 CE",
+     "corrected": "c. 1119 CE (disputed)"
+    },
+    "region": {
+     "original": "Jerusalem",
+     "corrected": "Jerusalem (Temple Mount)"
+    },
+    "description": {
+     "original": "Nine knights vow to guard the pilgrim roads — the Poor Knights of Christ, who will become the Templars, bankers to kings, until a king burns them for their gold.",
+     "corrected": "Hugh of Payns and a few knights vow to guard pilgrims and are housed on the Temple Mount — the beginning of the Knights Templar."
+    }
+   },
+   "reason": "Founding 1118-1120 disputed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Poor Knights",
+  "fit": "minor",
+  "notes": "Founding date disputed (1118 in William of Tyre; 1119 or 1120 likely); nine knights is William of Tyre's figure, doubted. 'One horse between two' is the later seal image. 'Within a century' adjusted; the order's suppression (1312) and Molay's burning (1314) kept. YAML date marked disputed. Rewritten.",
+  "check": [
+   "Number of founding knights (nine or about thirty) uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a pilgrim's voice: the Jaffa road, the knights under vows, their lodging in the al-Aqsa they called Solomon's Temple, the later seal of two riders on one horse; the founding count and date hedged and the suppression kept as a coda.",
+  "original_sha256": "5f213e806b9d16c7090f7ffa8bb31f7e66b36ed662a409776a5a0d485b82193b",
+  "reviewed": "2026-12-02"
+ },
+ "1953": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Syria (Sarmada, west of Aleppo)"
+    },
+    "description": {
+     "original": "Ilghazi annihilates the army of Antioch at the Field of Blood — the crusader states reel, and the Franks learn that overconfidence in the east is suicide.",
+     "corrected": "Ilghazi of Aleppo destroys the army of Antioch near Sarmada, killing its regent Roger of Salerno — the Field of Blood, worst defeat yet of the crusader states."
+    }
+   },
+   "reason": "Battle near Sarmada, west of Aleppo.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1914-1953 (delegated run)"
+  },
+  "title": "The Field of Blood",
+  "fit": "minor",
+  "notes": "'Running red to the ankles' removed (no source); Antioch did not nearly fall, as Ilghazi did not advance and the patriarch organised the defence; Baldwin II's march led to the draw at Hab. Region set to Syria (Sarmada). Rewritten.",
+  "check": [
+   "Numbers and battle details differ between Walter the Chancellor and the Muslim sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a survivor's voice: Roger not waiting for the king, the camp in the pass at Sarmada, the dawn attack from three sides, the regent killed, prisoners' fate, the patriarch holding Antioch and Baldwin's march; the ankle-deep blood and the near fall of Antioch removed.",
+  "original_sha256": "afe4cf19346b5c0f32b354313c3549ff283eb40d313a4527ed5348235fa2349e",
+  "reviewed": "2026-12-02"
  }
 }
