@@ -7913,5 +7913,1031 @@
   "poem_change": "Rewritten: the death at Samoussy, the nobles riding to Corbeny, the widow's flight to Pavia, the returned Lombard bride, the wars to come.",
   "original_sha256": "498f03d9c6813b598d9df7df378df90ba22bdafd2bb238103ac6a53674dd44e1",
   "reviewed": "2026-12-02"
+ },
+ "1834": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Elephant Kings",
+     "corrected": "The Chosen King"
+    },
+    "date": {
+     "original": "775 CE",
+     "corrected": "c. 750 to 775 CE (disputed)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "India (Bengal)"
+    },
+    "description": {
+     "original": "Gopala founds the Pala Empire — Bengal's Buddhist age of great monasteries and universities, the Elephant Kings.",
+     "corrected": "The chiefs of Bengal choose Gopala as king to end the law of the fish — the Pala dynasty begins, patrons of Buddhist monastic universities for four centuries."
+    }
+   },
+   "reason": "Gopala's rise c. 750 to 770 (disputed); 'Elephant Kings' not a historical epithet; Vikramashila founded by Dharmapala.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Chosen King",
+  "fit": "minor",
+  "notes": "YAML date 775 is late for Gopala's rise (about 750 to 770, disputed); Vikramashila is Dharmapala's foundation, not Gopala's; 'Elephant Kings' is not a historical epithet; 'Europe's dark age' contrast removed. Date, title and short description corrected in the YAML pass.",
+  "check": [
+   "Rahma in the Akhbar al-Sin wa al-Hind (about 851) identified with the Palas, and its elephant figure",
+   "Exact years of Gopala's reign (chronologies differ by up to two decades)",
+   "Whether Odantapuri was founded by Gopala or Dharmapala (Taranatha is the main and late source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a village headman: the years of the law of the fish, the chiefs choosing Gopala, the hope of order and the monasteries his son would build.",
+  "original_sha256": "3b49ce0e49b895391584eb22aa168826b92c6a018be09d0949d50839b409d4ba",
+  "reviewed": "2026-12-02"
+ },
+ "1835": {
+  "title": "The Empress Regent",
+  "fit": "fits",
+  "notes": "Poem matches the record. Rewritten for more period detail: the regency for a nine year old, the plot of the uncles, the icon question, the blinding of 797.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a palace eunuch: the regency of 780, the forced tonsure of the uncles, the patient return of the icons, the blinding of her son and her lonely rule.",
+  "original_sha256": "b8d315b2b960656ab79a53e2373ea3adfc3cf2ed156552fb20d698542dd14461",
+  "reviewed": "2026-12-02"
+ },
+ "1836": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Day of the Saxons",
+     "corrected": "The Verdict at Verden"
+    },
+    "region": {
+     "original": "Saxony",
+     "corrected": "Saxony (Verden)"
+    },
+    "description": {
+     "original": "Charlemagne executes thousands of Saxon prisoners at Verden — the north submits in terror, and the stain never washes off.",
+     "corrected": "At Verden, the Frankish annals say, Charlemagne has four thousand five hundred Saxon prisoners beheaded in one day — the darkest stain on the great king's name."
+    }
+   },
+   "reason": "'Day of the Saxons' not a historical name; number from Royal Frankish Annals.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Verdict at Verden",
+  "fit": "minor",
+  "notes": "'The Day of the Saxons' is not a historical name; the poem's 'I was not there' witness voice replaced; number from the Royal Frankish Annals only. Title and short description corrected in the YAML pass.",
+  "check": [
+   "Scale of the killing (single annal source, figure of 4,500)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Frankish priest sent to baptise the survivors: the handing over of the men, the river, the capitulary, and his doubt.",
+  "original_sha256": "a6212472a030237a32e8df99ef3ececb1979ca8a78900b25831beef5aafc91cd",
+  "reviewed": "2026-12-02"
+ },
+ "1837": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Baghdad)"
+    },
+    "description": {
+     "original": "Harun al-Rashid takes the throne — the caliph of the Thousand and One Nights, ruling Baghdad at its zenith.",
+     "corrected": "Harun al-Rashid takes the throne — the caliph later made legend by the Thousand and One Nights, ruling a Baghdad growing toward its zenith."
+    }
+   },
+   "reason": "Baghdad is in Iraq; the Nights are later legend.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Thousand-and-One-Night Caliph",
+  "fit": "minor",
+  "notes": "Baghdad population of a million is a guess; 'envoys from China in the same audience hall' not supported (Tang records mention Abbasid envoys to China); Charlemagne's embassies came 797 to 802, later in the reign. Region corrected to Iraq (Baghdad).",
+  "check": [
+   "Baghdad population figures (no reliable count)",
+   "Tang records of Abbasid envoys in the 790s (date and number of embassies)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Baghdad bookseller: the night of the two caliphs, the Barmakid ministers, paper and books, and the gap between the man and the later legend.",
+  "original_sha256": "b6ca50ce4fbe6c4156ba65b5008232bd59016510dc3a53ba8e71d7bbfaa01bc2",
+  "reviewed": "2026-12-02"
+ },
+ "1838": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Byzantium",
+     "corrected": "Byzantium (Nicaea)"
+    },
+    "description": {
+     "original": "The Second Council of Nicaea restores the icons — whitewashed walls bloom again, and the painters come home.",
+     "corrected": "The Second Council of Nicaea restores the veneration of icons — the painters come home, though a second iconoclasm will follow before the final peace of 843."
+    }
+   },
+   "reason": "Iconoclasm resumed 815 to 843.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Icons Return",
+  "fit": "minor",
+  "notes": "Poem said a mosaic was hidden 'for sixty years' and 'a century of smashed images' ended; iconoclasm resumed in 815 and ended in 843, and the start date is disputed. Poem rewritten.",
+  "check": [
+   "Number of bishops at Nicaea (about 350 is the usual count)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an old icon painter: the hidden brushes, the council's distinction between honour and worship, and a closing doubt that the peace will last.",
+  "original_sha256": "fe33977051a43e5e867601bb285864132a6784782c446fbc32e1731c922de298",
+  "reviewed": "2026-12-02"
+ },
+ "1839": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "789 CE",
+     "corrected": "c. 787 to 789 CE (disputed)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Britain (Dorset)"
+    },
+    "description": {
+     "original": "Viking raiders strike Portland — the first recorded raid on England, three centuries of fire beginning on a Dorset beach.",
+     "corrected": "Northmen kill the king's reeve at Portland — the first recorded Viking raid on England, in the reign of Beorhtric, the year disputed."
+    }
+   },
+   "reason": "Chronicle files it under 787, reign 786-802; Portland is in Dorset.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The First Dragon Ships",
+  "fit": "minor",
+  "notes": "Year disputed (Chronicle entry 787, reign 786-802, often given as 789); dragon ships are a later image; Chronicle calls the men Danish but some versions say from Hordaland. Date and region corrected in the YAML pass.",
+  "check": [
+   "Exact year of the Portland raid"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the reeve's servant: the ride from Dorchester, the order to bring the strangers to the king's town, the killing, and the unknown future.",
+  "original_sha256": "4f941e878a215b655235e317f96e711b0aef1e8839f884bc0cec64aa937d7db2",
+  "reviewed": "2026-12-02"
+ },
+ "1840": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "790 CE",
+     "corrected": "c. 800 to 846 CE"
+    },
+    "description": {
+     "original": "Bai Juyi writes verses plain enough for a farmer — poetry tested on a peasant woman, for everyone.",
+     "corrected": "Bai Juyi writes ballads plain enough for anyone to understand — poems of taxes, forced labour and grief, sung across Tang China."
+    }
+   },
+   "reason": "Career 800 to 846; New Yuefu c. 809.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The People's Poet",
+  "fit": "minor",
+  "notes": "YAML date 790 is early (career 800-846, New Yuefu c. 809); old woman story is a Song dynasty anecdote; Li Bai and Du Fu were dead before his career, so the 'while' contrast is removed. Date corrected in the YAML pass.",
+  "check": [
+   "Source and date of the old woman anecdote (attributed to Song dynasty notes such as Huihong's Lengzhai yehua)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a charcoal seller's daughter hearing The Old Charcoal Seller sung: plain words that name a real injustice.",
+  "original_sha256": "45dc3358d15d4f05f4dd610edb997b22b4f29e6d9429515dbea4907a097feac5",
+  "reviewed": "2026-12-02"
+ },
+ "1841": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Britain",
+     "corrected": "Britain (Northumbria)"
+    },
+    "description": {
+     "original": "Vikings sack Lindisfarne — the holy island desecrated, and the Viking Age begins in blood and fire.",
+     "corrected": "Vikings sack the monastery of Lindisfarne — the holy island desecrated, and Alcuin writes that such terror has never been seen in Britain."
+    }
+   },
+   "reason": "Portland raid was earlier; Lindisfarne in Northumbria.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "Lindisfarne",
+  "fit": "minor",
+  "notes": "Lindisfarne was not the first recorded raid (Portland earlier); Alcuin's letter was not written from Aachen; date of month disputed (January or June). Poem rewritten with the correct sequence.",
+  "check": [
+   "Whether the Lindisfarne warrior grave marker depicts the 793 raid (disputed)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a young monk hiding in the dunes: the omens, the raid, the saint's shrine, and Alcuin's letter asking what sin had brought it.",
+  "original_sha256": "e4273121ed57ca379a81b844faffc902f0e9a24f71d9de1ab823183e36a52bce",
+  "reviewed": "2026-12-02"
+ },
+ "1842": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Charlemagne is crowned emperor in Rome on Christmas Day — the West has an emperor again, four centuries after Rome fell.",
+     "corrected": "Charlemagne is crowned emperor in Rome on Christmas Day — the West has an emperor again, about three centuries after the last one was deposed."
+    }
+   },
+   "reason": "Last western emperor deposed 476, about 324 years earlier.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Christmas Crown",
+  "fit": "minor",
+  "notes": "'Four hundred years after Rome fell' corrected to about 324 years after 476; 'Holy Roman Empire' is a later name. Short description corrected in the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Roman deacon at the altar: the pope's oath two days before, the crown, the acclamation, and the questions it raised in Constantinople.",
+  "original_sha256": "79f9b0a933407ecc08a348dbc02ab1f75b78d64e3345e4adbbc1b0e83b0555d3",
+  "reviewed": "2026-12-02"
+ },
+ "1843": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "802 CE",
+     "corrected": "802 CE (traditional; disputed)"
+    },
+    "description": {
+     "original": "Jayavarman II declares himself god-king on Phnom Kulen — the devaraja ritual that begins Angkor's age.",
+     "corrected": "Jayavarman II, the inscriptions say, holds a rite on Phnom Kulen to make one realm free of Java — the traditional start of Angkor, its date and meaning debated."
+    }
+   },
+   "reason": "802 is a modern reconstruction; devaraja meaning debated.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The God-King",
+  "fit": "minor",
+  "notes": "802 is a modern reconstructed date (disputed); 'god-king' reading of devaraja debated (Kulke); evidence written about 250 years later. Date marked disputed in the YAML pass.",
+  "check": [
+   "Date of Jayavarman II's consecration and death (802 and 835 are reconstructions)",
+   "Meaning of 'Java' in the Sdok Kak Thom inscription"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a priest of the family that kept the devaraja: the rite on Mahendraparvata, the break with Java, and how the story was remembered by the priests themselves.",
+  "original_sha256": "d642e77f656b4bb4a11b3da500836433d7ab75e5531da1cff14cc0b9863a41e8",
+  "reviewed": "2026-12-02"
+ },
+ "1844": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Saicho and Kukai sail to Tang China and return with Tendai and Shingon — the founders of Japanese Buddhism.",
+     "corrected": "Saicho and Kukai sail to Tang China and return with Tendai and Shingon — two great new schools of Japanese Buddhism."
+    }
+   },
+   "reason": "Buddhism reached Japan in the sixth century.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Monks Sail East",
+  "fit": "minor",
+  "notes": "Short description called them 'the founders of Japanese Buddhism'; Buddhism reached Japan in the sixth century. Corrected in the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a sailor on Kukai's ship: the storm that scattered the fleet, the landfall far south, the young monk who would return two years later with the True Word.",
+  "original_sha256": "d0bbe4ea1a68d794090b0608a96264fdf103fa9dbb6169e539f651716083ddc1",
+  "reviewed": "2026-12-02"
+ },
+ "1845": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "806 CE",
+     "corrected": "c. 800 CE (disputed)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Iona and Ireland (Kells)"
+    },
+    "description": {
+     "original": "Monks begin the Book of Kells — gold and knotwork on vellum, beauty made in the shadow of Viking axes.",
+     "corrected": "Iona's monks, driven by Viking raids, build a new house at Kells — and the Book of Kells, gold and knotwork on vellum, is made in these years."
+    }
+   },
+   "reason": "Book usually dated c. 800, Iona and/or Kells; 806 is the Iona raid.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Book of Kells",
+  "fit": "minor",
+  "notes": "YAML date 806 (raid) and region Britain: the book is usually dated about 800, linked to Iona (Scotland) and Kells (Ireland), place disputed. Date and region corrected in the YAML pass.",
+  "check": [
+   "Pigment sources (recent analyses debate imported lapis lazuli versus local dyes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a scribe carrying the unfinished gospel from Iona to Kells: the raid of 806, the half-painted pages, and work as prayer.",
+  "original_sha256": "8f807ab36a6a3c1f731f38c5fa8f0b2cb1175cf47fc0395b3a362f756fe8151c",
+  "reviewed": "2026-12-02"
+ },
+ "1846": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Khurasan (Tus)"
+    }
+   },
+   "reason": "Tus is in Khurasan.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Caliph Dies at Tus",
+  "fit": "fits",
+  "notes": "Poem matches the record. Region set to Khurasan (Tus). Rewritten for detail: the march east, the Mecca oaths, the burial later shared with Imam Ali al-Rida.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the court physician: the illness on the road east, the two absent sons, the oath in the Kaaba, and the grave that later became a shrine.",
+  "original_sha256": "4209321354f06cf9bd4536c5c93a40615e7304a1c76d94cdd2ec1404b67225a0",
+  "reviewed": "2026-12-02"
+ },
+ "1847": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Bulgaria"
+    },
+    "description": {
+     "original": "Khan Krum routs the Byzantines at Pliska, kills Nikephoros I, and drinks from his silver-lined skull.",
+     "corrected": "Khan Krum traps the Byzantine army in a mountain pass, kills Nikephoros I, and, the chronicle says, drinks from his silver-lined skull."
+    }
+   },
+   "reason": "Battle in the mountain passes after the sack of Pliska.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Emperor's Skull",
+  "fit": "minor",
+  "notes": "Battle was in the mountain passes after the sacking of Pliska, not at Pliska; skull cup from hostile source Theophanes. Region and short description corrected in the YAML pass.",
+  "check": [
+   "Exact location of the 811 battle (Varbitsa pass is the usual identification)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Slavic chief at Krum's feast: the burning of Pliska, the trap in the pass, the silver cup, and the meaning of drinking from it.",
+  "original_sha256": "de94631d463aa66efb7c5086dbbdbd035e76ea9216cc6fcb6239a270d9584e53",
+  "reviewed": "2026-12-02"
+ },
+ "1848": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Baghdad)"
+    },
+    "description": {
+     "original": "Al-Ma'mun wins the civil war and takes Baghdad — the scholar-caliph, whose reign will open the age of translation.",
+     "corrected": "Al-Ma'mun's generals take Baghdad and he wins the civil war — the caliph whose reign will see the translation movement at its height."
+    }
+   },
+   "reason": "Generals took Baghdad; al-Ma'mun entered in 819; translation movement began earlier.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "Al-Ma'mun Takes Baghdad",
+  "fit": "minor",
+  "notes": "Al-Ma'mun did not personally take Baghdad (his generals did; he entered in 819); translation movement began before him. Region corrected to Iraq (Baghdad); short description adjusted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a water carrier during the siege: the burning suburbs, the killing of al-Amin, and the absent caliph in Merv.",
+  "original_sha256": "d217c765bcac16ca1b7f0031b64219e5b138a09b73ee73b9c3707fd7cfdb9fa2",
+  "reviewed": "2026-12-02"
+ },
+ "1849": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "820 CE",
+     "corrected": "c. 820 CE (approximate)"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Baghdad)"
+    },
+    "description": {
+     "original": "Al-Khwarizmi writes his algebra in Baghdad — the book and the man behind every equation and every algorithm.",
+     "corrected": "Al-Khwarizmi writes his book of al-jabr in Baghdad — giving algebra its name, and through his own name, the word algorithm."
+    }
+   },
+   "reason": "Exact year unknown, within 813-833.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Man of Algebra",
+  "fit": "minor",
+  "notes": "Date approximate (within 813-833); 'every equation and every algorithm' overstated. Date and region corrected in the YAML pass.",
+  "check": [
+   "Exact year of the algebra (unknown)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a clerk learning the method: an inheritance problem, the unknown 'thing', completing the square, and the human uses of the book.",
+  "original_sha256": "9373a7a9fe135cfbb41f7152d42ddd766ae9c30520f7b108b13921dc830ee84e",
+  "reviewed": "2026-12-02"
+ },
+ "1850": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "825 CE",
+     "corrected": "c. 825 CE (approximate)"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Baghdad)"
+    }
+   },
+   "reason": "Career dates approximate.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Philosopher of Baghdad",
+  "fit": "minor",
+  "notes": "Date approximate (career c. 820s to 860s); 'first philosopher of the Islamic world' is a traditional label. Date and region corrected in the YAML pass.",
+  "check": [
+   "Al-Kindi's death year (c. 866 to 873)",
+   "Confiscation of his library under al-Mutawakkil (late biographers)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Christian translator in al-Kindi's circle: carrying Greek into Arabic, truth from distant peoples, the created world.",
+  "original_sha256": "4ded7001e1c3a3197a0c2f1a1733c48abe9aa4bdf388e1e3d8b779ed97b4b26b",
+  "reviewed": "2026-12-02"
+ },
+ "1851": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "829 CE",
+     "corrected": "c. 828 to 833 CE"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq and Syria"
+    },
+    "description": {
+     "original": "Al-Ma'mun's astronomers chart the heavens from the Baghdad observatory — measuring the earth, correcting Ptolemy.",
+     "corrected": "Al-Ma'mun's astronomers observe the heavens from Baghdad and Damascus — measuring the earth and testing Ptolemy's values."
+    }
+   },
+   "reason": "Observations c. 828 to 833 at Baghdad and Damascus.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Observatory",
+  "fit": "minor",
+  "notes": "Observing programmes at two sites, not one observatory building; dates approximate. Date and region corrected in the YAML pass.",
+  "check": [
+   "Length of the Arabic mile used (affects accuracy claims for the earth measurement)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a surveyor on the Sinjar plain: measuring a degree, the pole star rising, and testing Ptolemy.",
+  "original_sha256": "ae1a7adee4a2affa50081f0e74d2d39744e944cc99335f86a448c733fd326c39",
+  "reviewed": "2026-12-02"
+ },
+ "1852": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Giza)"
+    },
+    "description": {
+     "original": "Al-Ma'mun's men tunnel into the Great Pyramid — finding no gold, only empty chambers and four thousand years of awe.",
+     "corrected": "Al-Ma'mun's men, the stories say, tunnel into the Great Pyramid — finding no gold, only an empty chamber and some thirty four centuries of awe."
+    }
+   },
+   "reason": "Great Pyramid about 3,400 years old in 832; tunnel story from later writers.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Pyramid Opened",
+  "fit": "minor",
+  "notes": "Pyramid was about 3,400 years old in 832, not 4,000; who cut the tunnel is disputed and the story is from later writers. Short description corrected in the YAML pass.",
+  "check": [
+   "Whether al-Ma'mun's men cut or only extended the forced tunnel",
+   "Exactly what Dionysius of Tel Mahre recorded about the pyramids"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a stonecutter in the tunnel: fire and vinegar on the stone, the hidden passage, the empty chamber, and the later legend of the treasure.",
+  "original_sha256": "4dc62ddafe027fc36a66e3756b10820cf3cc215f3880e25a8797b56f8b93d911",
+  "reviewed": "2026-12-02"
+ },
+ "1853": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Byzantium",
+     "corrected": "Anatolia (Amorium)"
+    }
+   },
+   "reason": "Amorium in Anatolia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Sack of Amorium",
+  "fit": "fits",
+  "notes": "Poem matches the record. Region set to Anatolia (Amorium). Rewritten with the cause (Zapetra), Anzen, the siege and its afterlife in poetry and martyrdom.",
+  "check": [
+   "Zapetra as al-Mu'tasim's birthplace (only some sources say so)",
+   "Story that the Abbasid soldiers painted Amorium on their shields (reported in later accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a woman of Amorium taken captive: the news of Anzen, the breach, the march south, and the two stories each side would tell.",
+  "original_sha256": "30a2e74908bff5fa3683de252f5d0b9687bcab7df61a21fd5d4fc1bf8dad63ac",
+  "reviewed": "2026-12-02"
+ },
+ "1854": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Steppe",
+     "corrected": "Mongolia (Orkhon Valley)"
+    }
+   },
+   "reason": "Ordu-Baliq in Mongolia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Uyghurs Fall",
+  "fit": "fits",
+  "notes": "Poem matches the record. Region set to Mongolia (Orkhon Valley). Rewritten with the famine, the Kyrgyz attack, Manichaean scripture, and the move to the oases.",
+  "check": [
+   "Tamim ibn Bahr's visit date (often put about 821, uncertain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Uyghur scribe: the snow years, the burning city, the scriptures carried south, and the new life in the oases.",
+  "original_sha256": "92efe3fd3e0f745c2dee75b6f9e39b1f79435b449aa1f26c1fdd5fb1641bf5f9",
+  "reviewed": "2026-12-02"
+ },
+ "1855": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Treaty of Verdun carves Charlemagne's empire into three — lines drawn in a day that become France, Germany, and a millennium of borders.",
+     "corrected": "The Treaty of Verdun divides Charlemagne's empire among three grandsons — west, middle and east, after a year of counting and three years of war."
+    }
+   },
+   "reason": "Commission worked over a year.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Empire Split Three Ways",
+  "fit": "minor",
+  "notes": "Lines were not 'drawn in a day' (commission worked over a year); France and Germany are later states; poem had surveyors drawing lines. Short description corrected in the YAML pass.",
+  "check": [
+   "Exact size of the commission (sources give about 120)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a commissioner: counting estates, abbeys and counties for a fair share, the bloody field of Fontenoy behind them, and no idea of nations.",
+  "original_sha256": "b50d1282d696adf52352dd457cdf521b9e97e81abb0e4f6ce845fb852f2252a8",
+  "reviewed": "2026-12-02"
+ },
+ "1856": {
+  "title": "The Emperor Against the Monks",
+  "fit": "minor",
+  "notes": "Poem said 'two hundred thousand'; edict claims about 260,500 (official, possibly inflated). Poem rewritten; Ennin as witness.",
+  "check": [
+   "Accuracy of the edict's figures"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a monk returned to lay life: the edict figures, the Buddhas carted to the mint, Ennin's grief, and the survival of quieter schools.",
+  "original_sha256": "996859024ab7061dc5a26504d0add1fc99d4e10f1c43b6e34f05a5452c9e4574",
+  "reviewed": "2026-12-02"
+ },
+ "1857": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Library of Cordoba",
+     "corrected": "Books for Cordoba"
+    },
+    "date": {
+     "original": "848 CE",
+     "corrected": "c. 822 to 852 CE"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Cordoba)"
+    },
+    "description": {
+     "original": "Cordoba's librarians gather the books that will make it famous — hundreds of thousands of volumes, the light of the West.",
+     "corrected": "Abd al-Rahman II gathers books and scholars to Cordoba — the beginning of the learning that will make the city the light of the West."
+    }
+   },
+   "reason": "Great library belongs to al-Hakam II (961-976); 848 has no known library event.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "Books for Cordoba",
+  "fit": "misfit",
+  "notes": "Misfit: the famous library of hundreds of thousands of volumes is al-Hakam II's (961-976), over a century after 848, and 848 has no known library event. Rewritten around Abd al-Rahman II's court and book collecting. Title, date and short description corrected in the YAML pass.",
+  "check": [
+   "Ziryab's reforms of dining and dress (reported by later sources)",
+   "Reports that Abd al-Rahman II sent agents east to collect books (later writers such as al-Maqqari)",
+   "Size of al-Hakam II's library (400,000 is a late and likely exaggerated figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a book buyer sent east by Abd al-Rahman II: the markets of Baghdad, the journey home, and Alvarus's complaint; the later library is named as later.",
+  "original_sha256": "14268c9d4c259b71df1cea643d62e853ed7bf34e93e200803fc42d3f9c5ffdf3",
+  "reviewed": "2026-12-02"
+ },
+ "1858": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "850 CE",
+     "corrected": "c. 850 CE (approximate)"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Baghdad)"
+    },
+    "description": {
+     "original": "Baghdad's craftsmen perfect the astrolabe — the heavens in a brass disc, humanity's first pocket computer.",
+     "corrected": "Baghdad's astronomers and craftsmen refine the Greek astrolabe — the heavens in a brass disc, for time, prayer and the stars."
+    }
+   },
+   "reason": "Astrolabe Greek in origin; Baghdad refined it.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Star-Catcher",
+  "fit": "minor",
+  "notes": "Astrolabe is Greek in origin (Philoponus, Sebokht); Baghdad refined it; 'first pocket computer' is a modern metaphor; date approximate. Date, region and short description corrected in the YAML pass.",
+  "check": [
+   "When al-Farghani's astrolabe treatise was written (about 857 is usual)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a brass worker: the plates for each latitude, the star map, the uses for prayer and time, the inheritance from the Greeks.",
+  "original_sha256": "f31510e2ea4ef15173c587bccf0bb7707b444b4bc37a055b98b3e478837f2660",
+  "reviewed": "2026-12-02"
+ },
+ "1859": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "859 CE",
+     "corrected": "849 CE"
+    },
+    "description": {
+     "original": "Alfred is born at Wantage — the youngest son nobody expected to be king, England's future \"the Great.\"",
+     "corrected": "Alfred is born at Wantage in 849 — the youngest of five sons, whom nobody expected to be king, England's future 'the Great.'"
+    }
+   },
+   "reason": "Asser: born 849.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Boy Who Would Be Great",
+  "fit": "misfit",
+  "notes": "Misfit: Alfred was born in 849 (Asser), not 859. Poem rewritten; date corrected in the YAML pass.",
+  "check": [
+   "Whether Asser's 849 is exact (a year or two earlier has been argued)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Alfred's mother Osburh: the youngest of five sons, the book of English poems, and a life no one expected.",
+  "original_sha256": "2376259fd06674466f3e95e44610ae8004a505b576dea8a7707f41b0307e27d0",
+  "reviewed": "2026-12-02"
+ },
+ "1860": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "862 CE",
+     "corrected": "862 CE (traditional)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Northwest Russia (Ladoga and Novgorod)"
+    },
+    "description": {
+     "original": "The Slavs invite Rurik the Varangian to rule at Novgorod — the strangest founding of any nation, the first Russian state.",
+     "corrected": "The Primary Chronicle tells how the northern peoples invited Rurik the Varangian to rule — the founding legend of the Rus."
+    }
+   },
+   "reason": "Chronicle legend; dates before 900 unreliable; Ladoga or Novgorod.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Call of the Varangians",
+  "fit": "minor",
+  "notes": "Invitation is a chronicle legend (written c. 1113) with unreliable dates; Ladoga may have been Rurik's first seat; 'first Russian state' contested. Region and short description corrected in the YAML pass; date marked traditional.",
+  "check": [
+   "Whether Rurik was a historical person and his identification with Rorik of Dorestad (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Ves elder: the quarrelling peoples, the message across the sea, the strangers who came to stay, and the chronicler's later story.",
+  "original_sha256": "5a9165161a823a883c39bfadec32f653ba70b8cad76d9277d7127af11f060ef6",
+  "reviewed": "2026-12-02"
+ },
+ "1861": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Moravia",
+     "corrected": "Great Moravia"
+    }
+   },
+   "reason": "Great Moravia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Slavic Letters",
+  "fit": "fits",
+  "notes": "Poem matches the record. Region set to Great Moravia. Rewritten with Rastislav's request, the trilingual argument, and the later Cyrillic.",
+  "check": [
+   "Year of arrival (863 or 864)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Moravian student: learning the new letters, the first words of John's gospel in Slavic, and the argument over sacred languages.",
+  "original_sha256": "e349000d4dc3c554d41e26c18f5cc958ff5dc03a87f5d8a4938957084cd7cbb1",
+  "reviewed": "2026-12-02"
+ },
+ "1862": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "864 CE",
+     "corrected": "864 or 865 CE (disputed)"
+    },
+    "description": {
+     "original": "Boris I baptizes Bulgaria — the steppe horsemen become a Christian kingdom with a written Slavic faith.",
+     "corrected": "Boris I is baptised and Bulgaria turns Christian — the steppe khanate becomes a Christian kingdom, and Slavonic books will follow two decades later."
+    }
+   },
+   "reason": "Baptism 864 or 865 (disputed); Slavonic books after 886.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Baptism of Boris",
+  "fit": "minor",
+  "notes": "Baptism year disputed (864 to 866); 'written Slavic faith' arrived after 886, not at the baptism. Date marked disputed and short description corrected in the YAML pass.",
+  "check": [
+   "Number of noble families executed in 866 (52 is from later sources)",
+   "Report that the baptism was performed secretly at night"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Bulgar noblewoman: the baptism at night, the horse-tail standard, the revolt and the executions, and the long letters about trousers and fasting.",
+  "original_sha256": "c75b95c00a584fde56b379b343988f229d4847c7dec350d6868a12d3ed43a499",
+  "reviewed": "2026-12-02"
+ },
+ "1863": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Dunhuang)"
+    },
+    "description": {
+     "original": "The Diamond Sutra rolls off a Chinese woodblock press — the world's oldest dated printed book, made for free distribution.",
+     "corrected": "The Diamond Sutra is printed from woodblocks in 868 — the oldest surviving dated printed book, made for free distribution."
+    }
+   },
+   "reason": "Woodblock printing, no press; found at Dunhuang.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Diamond Sutra",
+  "fit": "fits",
+  "notes": "Poem matches the record; printing was by hand-rubbing woodblocks, not a press. Region set to China (Dunhuang); short description corrected in the YAML pass.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Wang Jie: the carver's blocks, the frontispiece, the gift for his parents, and the sutra's own lesson on impermanence.",
+  "original_sha256": "6a25a75bf4b9910a7527628432b6df20c6b9fd7d8f6ad1b67dcd9a996868c634",
+  "reviewed": "2026-12-02"
+ },
+ "1864": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Alfred defeats Guthrum at Edington — the Danelaw is born, Wessex survives, and England exists because of this day.",
+     "corrected": "Alfred defeats Guthrum at Edington — Wessex survives, Guthrum is baptised, and the long road to one English kingdom begins."
+    }
+   },
+   "reason": "Danelaw term is 11th century; treaty later.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "Alfred at Edington",
+  "fit": "minor",
+  "notes": "'Danelaw is born' anachronistic (term 11th century, treaty later); 'England exists because of this day' overstated. Short description corrected in the YAML pass.",
+  "check": [
+   "Location of Ethandun (Edington, Wiltshire, is the usual identification)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Somerset thegn: the winter in the marshes, the muster at Egbert's Stone, the shield wall, and Guthrum's baptism.",
+  "original_sha256": "2d45167762275ed5fefa4eaf3c547ad25c399eeda66452ac3c2852c31f39015d",
+  "reviewed": "2026-12-02"
+ },
+ "1865": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Francia",
+     "corrected": "Francia (Paris)"
+    }
+   },
+   "reason": "Paris.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Siege of Paris",
+  "fit": "fits",
+  "notes": "Poem matches the record. Region set to Francia (Paris). Rewritten with the bridges, the bishop's death, the emperor's payment, and Abbo's inflated numbers.",
+  "check": [
+   "Whether Rollo took part in the siege (Dudo of Saint-Quentin is late)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a defender in a bridge tower: the fire ships, the death of the bishop, the emperor's silver, and Odo's later crown.",
+  "original_sha256": "3b5dfa15de1605ea635bc9c3737af1fb1b330e219ba16c1a535bba5c77207ce9",
+  "reviewed": "2026-12-02"
+ },
+ "1866": {
+  "title": "The King Is Dead",
+  "fit": "minor",
+  "notes": "'Navy' and 'schools' overstated as institutions; he built new ships and a court school. Rewritten; death date accepted as 899 (Chronicle 901).",
+  "check": [
+   "Hyde Abbey pelvis fragment identification (possible, not proven)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Winchester priest-translator: the king's illness, the books, the burhs, and his will for learning.",
+  "original_sha256": "5deed04bd36845fc49d5c957790208b28ab4863d2cade2fce90231d2bdd1c60d",
+  "reviewed": "2026-12-02"
+ },
+ "1867": {
+  "title": "The Abbey of Cluny",
+  "fit": "minor",
+  "notes": "'Twelve monks' is tradition; charter date 910 (sometimes 909); poem's 'most powerful order' framed as later growth. Rewritten.",
+  "check": [
+   "Number of monks in the first community (traditionally twelve)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an early monk at Cluny: the duke's charter, freedom from lords and bishops, the work of prayer, and the later greatness.",
+  "original_sha256": "26f7ab895a2fa3c24d2873fa53eb4a0462a7560c58beebe84f6c06ff04dd5770",
+  "reviewed": "2026-12-02"
+ },
+ "1868": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Cordoba)"
+    }
+   },
+   "reason": "Cordoba.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Caliph of the West",
+  "fit": "fits",
+  "notes": "Poem matches the record. Region set to Spain (Cordoba). Rewritten with the Friday sermon, the Fatimid challenge and Bobastro.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the preacher in the great mosque: the new title in the sermon, the reasons behind it, and the city that would answer Baghdad.",
+  "original_sha256": "2b7775fe2368e8933721963ef274d32dccd0702724815bb9f72f30f40aa2da6a",
+  "reviewed": "2026-12-02"
+ },
+ "1869": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "950 CE",
+     "corrected": "c. 1000 CE (approximate)"
+    },
+    "region": {
+     "original": "Iberia",
+     "corrected": "Iberia (Cordoba)"
+    },
+    "description": {
+     "original": "In Córdoba's golden age, al-Zahrawi compiles his thirty-volume medical encyclopedia, inventing some two hundred surgical instruments and founding surgery as a discipline.",
+     "corrected": "In Córdoba around the year 1000, al-Zahrawi completes his thirty-part medical encyclopedia, whose illustrated surgery shaped medicine for centuries."
+    }
+   },
+   "reason": "Tasrif completed c. 1000; instruments not all his inventions.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Surgeon of Córdoba",
+  "fit": "misfit",
+  "notes": "Misfit: the Tasrif dates from about 1000, not 950 (when he was a boy); 'inventing some two hundred instruments' and 'founding surgery' overstated. Date and short description corrected in the YAML pass.",
+  "check": [
+   "Al-Zahrawi's birth and death years (both approximate)",
+   "Which instruments were his own innovations"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a student copying the instrument drawings: the hooks and scalpels, his warnings, and his debt to the Greeks.",
+  "original_sha256": "9a6aff982b492438282e4a41125b598acf1f0b328192a97c00fdf9da203180c2",
+  "reviewed": "2026-12-02"
+ },
+ "1870": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "952 CE",
+     "corrected": "949 CE"
+    },
+    "description": {
+     "original": "At Takkolam, Rashtrakuta forces crush the Chola army and kill its king, overturning the balance of power in South India in a single battle.",
+     "corrected": "At Takkolam in 949, Rashtrakuta and Ganga forces crush the Chola army and kill its crown prince, overturning the balance of power in South India."
+    }
+   },
+   "reason": "Battle in 949 per inscriptions.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Tide Turns at Takkolam",
+  "fit": "misfit",
+  "notes": "Misfit: Takkolam was fought in 949 (inscriptions), not 952. Date corrected in the YAML pass.",
+  "check": [
+   "Whether the battle was in 948 or 949"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Chola mahout: the prince on the elephant, the arrow, and how the Cholas remembered him.",
+  "original_sha256": "a3009869cc211ffabf440cbfe186da4b5fde991be80a2dbdb2773d70bf54dc1f",
+  "reviewed": "2026-12-02"
+ },
+ "1871": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (York)"
+    }
+   },
+   "reason": "York.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Last King of York",
+  "fit": "minor",
+  "notes": "Identity of Erik of York with Erik Haraldsson debated; Stainmore account from a 13th-century chronicler. Region set to England (York).",
+  "check": [
+   "Erik's identity and reign dates at York",
+   "Roger of Wendover's details of the betrayal (late source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a York moneyer: the sword on the coin, the turning of the lords, the death at Stainmore, and the new English master.",
+  "original_sha256": "fcdb7c59a05a414da98c0d876b2e62c79b28cf0825e2968ea0f58e9f040bcede",
+  "reviewed": "2026-12-02"
+ },
+ "1872": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "956 CE",
+     "corrected": "961 CE"
+    },
+    "description": {
+     "original": "Ani becomes the Armenian capital, its red walls and countless churches rising on the trade frontier — a golden city that will be remembered long after its fall.",
+     "corrected": "Ashot III makes Ani the Armenian capital in 961 — its red walls and churches rising on the trade frontier, a golden city remembered long after its fall."
+    }
+   },
+   "reason": "Capital moved to Ani in 961.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The City of a Thousand Churches",
+  "fit": "misfit",
+  "notes": "Misfit: Ani became the capital in 961, not 956; the cathedral and walls are later (c. 989-1001); 'thousand and one churches' a later poetic name; view of Ararat removed (uncertain). Date and short description corrected in the YAML pass.",
+  "check": [
+   "Peak population of Ani (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a mason: the king's coronation at the new capital, the gorge and plateau, the building of churches, and the city's later fall.",
+  "original_sha256": "8054987641a9c68398d6892d5c1e777543e825254c2b72c116da11e1266107a8",
+  "reviewed": "2026-12-02"
+ },
+ "1873": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "959 CE",
+     "corrected": "c. 945 to 959 CE"
+    },
+    "region": {
+     "original": "Byzantium",
+     "corrected": "Byzantium (Constantinople)"
+    },
+    "description": {
+     "original": "Constantine VII, the \"purple-born\" emperor, writes his great manuals of administration and ceremony — practical handbooks that preserve Byzantium's workings for a thousand years.",
+     "corrected": "Constantine VII, the 'purple-born' emperor, sponsors and writes his great manuals of government and ceremony — handbooks that preserve Byzantium's workings."
+    }
+   },
+   "reason": "Works span c. 945 to 959; 959 is his death.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1834-1873 (delegated run)"
+  },
+  "title": "The Purple-Born Scholar",
+  "fit": "minor",
+  "notes": "Poem's 'how to run the farms' points to the Geoponika, only dedicated to him; date 959 is his death, the works span about 945-959. Date corrected in the YAML pass.",
+  "check": [
+   "How much of the works Constantine wrote himself"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a palace secretary: the purple chamber, the years in Romanos's shadow, the manual for his son, and the books that outlived him.",
+  "original_sha256": "e7dcab52fbc6d10cb4b4ae84b1d05d412f77d92898c02018ad8cd7f6a952a262",
+  "reviewed": "2026-12-02"
  }
 }
