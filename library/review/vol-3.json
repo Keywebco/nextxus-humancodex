@@ -8939,5 +8939,1097 @@
   "poem_change": "Rewritten in the voice of a palace secretary: the purple chamber, the years in Romanos's shadow, the manual for his son, and the books that outlived him.",
   "original_sha256": "e7dcab52fbc6d10cb4b4ae84b1d05d412f77d92898c02018ad8cd7f6a952a262",
   "reviewed": "2026-12-02"
+ },
+ "1874": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Chenqiao, near Kaifeng)"
+    },
+    "description": {
+     "original": "General Zhao Kuangyin is proclaimed emperor by his own troops at Chenqiao, founding the Song dynasty — one of China's great cultural ages, begun almost by accident.",
+     "corrected": "General Zhao Kuangyin is proclaimed emperor by his own troops at Chenqiao, founding the Song dynasty — a mutiny the histories call a surprise and many historians think was planned."
+    }
+   },
+   "reason": "Planning of the mutiny disputed; Chenqiao near Kaifeng.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Yellow Robe",
+  "fit": "minor",
+  "notes": "Poem said Zhao 'hadn't planned it'; the planning is disputed and is now hedged. 'Three hundred years' is 319 years (960-1279). Rewritten in a soldier's voice with the period's details.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a soldier at Chenqiao: the robe that someone had packed, the orderly return, the child's abdication, the generals pensioned off in 961.",
+  "original_sha256": "22105fe6336bb419774aaae75e81aabad044d8d219b8c9c8673f0296128f1307",
+  "reviewed": "2026-12-02"
+ },
+ "1875": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Italy (Rome)"
+    },
+    "description": {
+     "original": "Otto I is crowned emperor in Rome, reviving the western imperial title — the birth of the Holy Roman Empire, which will endure for eight centuries.",
+     "corrected": "Pope John XII crowns the German king Otto I emperor in Rome, reviving the western imperial title — the start of the empire later called the Holy Roman Empire, which lasted until 1806."
+    }
+   },
+   "reason": "Coronation in Rome; 'Holy Roman Empire' name is 12th-13th century; empire ended 1806.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Otto's Crown",
+  "fit": "minor",
+  "notes": "'Holy Roman Empire' as a name is 12th to 13th century; the empire lasted to 1806 (844 years). Byzantine scorn is reported for 968, not 962.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Saxon spearman: from the Lechfeld to Rome, Candlemas coronation with Adelheid, the quarrel with the pope that followed, the Greek scorn.",
+  "original_sha256": "64495a56564c4f8458294fc3fd5090af8fe9e4260c12b3cdbd2782875b96ea48",
+  "reviewed": "2026-12-02"
+ },
+ "1876": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "964 CE",
+     "corrected": "10th century CE (approximate)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Heian-kyo)"
+    },
+    "description": {
+     "original": "Court ladies of Heian Japan write the first flowering of native literature in kana — diaries, poems, and pillow books that become the foundation of Japanese letters.",
+     "corrected": "Writing in kana, court ladies of Heian Japan begin a native prose literature — from the Kagero Diary, covering 954 to 974, to the Pillow Book and the Tale of Genji around 1000."
+    }
+   },
+   "reason": "No single 964 event; Kagero Diary covers 954-974; Tosa Diary c. 935 by a man.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Women's Words in Kana",
+  "fit": "minor",
+  "notes": "Date set to 10th century (approximate): 964 has no single event; the Kagero Diary covers 954-974 and was written after; the Tosa Diary (c. 935) is by a man; men also wrote waka in kana.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a waiting noblewoman in the manner of the Kagero Diary: the husband's carriage passing, layered robes, the clever public poem and the private written cost.",
+  "original_sha256": "8dd46de3ff96745e7f032ddf493a103e39bd838e04d3af54e94951311a4bac6d",
+  "reviewed": "2026-12-02"
+ },
+ "1877": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "966 CE",
+     "corrected": "10th century CE (approximate)"
+    },
+    "region": {
+     "original": "Sahara",
+     "corrected": "Sahara (Sijilmasa to Awdaghust)"
+    },
+    "description": {
+     "original": "Camel caravans cross the Sahara carrying slabs of salt south and gold dust north — the trans-Saharan trade that enriches empires on both sides of the desert.",
+     "corrected": "Camel caravans cross the Sahara carrying salt south and gold north — the trade that enriches Sijilmasa, Awdaghust and the kingdom of Ghana."
+    }
+   },
+   "reason": "Not a single-year event; Taghaza removed (first described 1352).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Salt Road",
+  "fit": "minor",
+  "notes": "Original poem reversed the flow ('Gold south. Salt north.'); salt went south and gold north. Taghaza is first described in 1352, so it was removed. Date set to 10th century (approximate); 966 is not a specific event.",
+  "check": [
+   "Ibn Hawqal's 42,000 dinar note: confirm wording in Levtzion and Hopkins before quoting exactly."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a desert guide; the direction of trade corrected (salt south, gold north); Taghaza removed as anachronistic; Sijilmasa to Awdaghust route and letters of credit added.",
+  "original_sha256": "d37a259cf2604917fafc0bb9f03a3b5d3ce3fb03f999ae96876135b69319010e",
+  "reviewed": "2026-12-02"
+ },
+ "1878": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Cairo)"
+    },
+    "description": {
+     "original": "The Fatimid general Jawhar conquers Egypt and founds al-Qahira — Cairo, the Victorious — with the mosque of al-Azhar that will make it a center of learning for a millennium.",
+     "corrected": "The Fatimid general Jawhar conquers Egypt and founds a new palace city, soon called al-Qahira, the Victorious — with the mosque of al-Azhar, begun in 970, later a great centre of learning."
+    }
+   },
+   "reason": "Al-Azhar begun 970; Mars naming story is later.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Victorious City",
+  "fit": "minor",
+  "notes": "The astrologer and Mars naming story is a later legend, now told as such; al-Azhar was begun in 970, not 969; 'oldest university' hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Kutama soldier: Fustat's surrender after famine, the walls dug north of the old city, the Mars story told as a story, al-Azhar begun the next year.",
+  "original_sha256": "8db6e19ebf2cd073d339a0f202e6514db1971abd6602f631cb34fde3f4b8e9e3",
+  "reviewed": "2026-12-02"
+ },
+ "1879": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "971 CE",
+     "corrected": "968 CE"
+    },
+    "region": {
+     "original": "Vietnam",
+     "corrected": "Vietnam (Hoa Lu)"
+    },
+    "description": {
+     "original": "Dinh Bo Linh defeats the twelve warlords, unifies the Red River delta, and proclaims the kingdom of Dai Co Viet — the founding act of Vietnamese independence.",
+     "corrected": "Dinh Bo Linh defeats the rival warlords, unifies the Red River delta and proclaims the kingdom of Dai Co Viet in 968 — a founding moment of independent Vietnamese kingship."
+    }
+   },
+   "reason": "Unification and Dai Co Viet proclaimed 968.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Dai Co Viet Is Born",
+  "fit": "misfit",
+  "notes": "Date misfit: unification and the name Dai Co Viet are 968, not 971 (YAML corrected). 'Founding act of independence' hedged against Ngo Quyen 938.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of one of the buffalo boys of the legend: reed flags to spears, Hoa Lu's cliffs, emperor at home and king to the north, the cauldron and the tigers.",
+  "original_sha256": "e9f4289bbf6e74e7c2011f799052fb0772592b8f8e1c01273ccb62510f638dec",
+  "reviewed": "2026-12-02"
+ },
+ "1880": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Christian King",
+     "corrected": "The Baptism of Mieszko"
+    },
+    "date": {
+     "original": "973 CE",
+     "corrected": "966 CE"
+    },
+    "region": {
+     "original": "Poland",
+     "corrected": "Poland (Greater Poland)"
+    },
+    "description": {
+     "original": "Mieszko I's baptism turns Poland Christian, binding the realm to Latin Europe — a political conversion that shapes a thousand years of Polish identity.",
+     "corrected": "Duke Mieszko I is baptised in 966, beginning Poland's conversion and binding the realm to Latin Europe — a political choice that shaped a thousand years of Polish identity."
+    }
+   },
+   "reason": "Baptism 966; Mieszko was a duke, first king Boleslaw 1025.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Baptism of Mieszko",
+  "fit": "misfit",
+  "notes": "Date misfit: the baptism is 966, not 973 (YAML corrected). Title 'The First Christian King' was wrong (he was a duke; first king Boleslaw 1025), retitled The Baptism of Mieszko. Mass river baptism in the poem was imagined; replaced with the court's baptism and slow change in villages.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of one of the three thousand armoured retainers: the marriage then the baptism, Latin like counted stones, the old grove still standing, the political point of the conversion.",
+  "original_sha256": "84e0dc1863f7a3bd3489344e905b152bd6c61ebb5564291e52ebc2336527667a",
+  "reviewed": "2026-12-02"
+ },
+ "1881": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "975 CE",
+     "corrected": "c. 981 to 982 CE"
+    },
+    "region": {
+     "original": "Baghdad",
+     "corrected": "Iraq (Baghdad)"
+    },
+    "description": {
+     "original": "The caliph's great hospitals and libraries keep Greek learning alive in Arabic — translators, physicians, and scholars running the world's memory while Europe sleeps.",
+     "corrected": "The Buyid emir Adud al-Dawla opens a great free hospital in Baghdad, with specialist physicians and a store of books — the city's medicine thriving under a powerless caliph."
+    }
+   },
+   "reason": "Adudi hospital founded by the Buyid emir c. 981-982, not the caliph in 975.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Book Hospital",
+  "fit": "misfit",
+  "notes": "Misfit: the great Baghdad hospital of this era was founded by the Buyid emir Adud al-Dawla in c. 981-982, not by the caliph, and not in 975 (YAML date corrected to c. 981 to 982 CE, region Iraq (Baghdad)). 'While Europe sleeps' trope removed. Title kept.",
+  "check": [
+   "Staff size of 24 physicians: confirm in Ibn Abi Usaybi'a before quoting a number."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a junior physician at the Adudi hospital: the book room, specialist wards, free care, a staff of Christians, Jews and Muslims, case notes copied for the future.",
+  "original_sha256": "a05e59926efc896a83270591d82e8238011e69c472ee1229b9af4ee16527dee5",
+  "reviewed": "2026-12-02"
+ },
+ "1882": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "977 CE",
+     "corrected": "c. 977 CE (approximate)"
+    },
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Tus, Khorasan)"
+    },
+    "description": {
+     "original": "Young Ferdowsi begins the thirty-year labor that will become the Shahnameh — sixty thousand verses preserving Persia's kings, heroes, and soul in poetry.",
+     "corrected": "Ferdowsi of Tus, a landowner in his late thirties, begins the long labour that will become the Shahnameh — about fifty thousand couplets preserving Persia's kings and heroes in Persian verse."
+    }
+   },
+   "reason": "Start c. 975-980; Ferdowsi born c. 935-940, not young; about 50,000 couplets.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Poet of Kings Arrives",
+  "fit": "minor",
+  "notes": "'Young Ferdowsi' corrected: he was about 37 to 42. 'Sixty thousand verses' hedged (about 50,000 couplets survive; he claimed 60,000). Date marked approximate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Ferdowsi's imagined voice: Daqiqi's murder and thousand couplets, the dehqans' tales, Kaveh's apron banner, the opening praise of God and wisdom, the thirty years ahead.",
+  "original_sha256": "b44092b8517968dd230f08d9ff2eaf18ff9ccffedc6ddda161e57a5162ca501e",
+  "reviewed": "2026-12-02"
+ },
+ "1883": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Song Unites the South",
+     "corrected": "The Song Reunites China"
+    },
+    "description": {
+     "original": "Song armies absorb the last southern kingdoms, reuniting China after fifty years of division — the foundation of the dynasty's golden age of commerce and culture.",
+     "corrected": "With Wuyue's surrender in 978 and the fall of Northern Han in 979, the Song end some seventy years of division — though the Sixteen Prefectures stay in Liao hands."
+    }
+   },
+   "reason": "Last kingdom was Northern Han in the north (979); division about 70 years.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Song Reunites China",
+  "fit": "minor",
+  "notes": "Retitled (was The Song Unites the South): the last kingdom taken in 979 was Northern Han in the north; Wuyue surrendered 978. Division lasted about 70 years, not 50.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Wuyue clerk: the peaceful surrender of thirteen prefectures, the captive poet king, the fall of Taiyuan, the emperor's flight from Gaoliang, the prefectures left uncounted.",
+  "original_sha256": "ad53714c93f5ed5753f8831f05985d5ad4e29dcde1eadd5b7f04569ef4c657c3",
+  "reviewed": "2026-12-02"
+ },
+ "1884": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "980 CE",
+     "corrected": "980 CE (traditional)"
+    },
+    "region": {
+     "original": "Central Asia",
+     "corrected": "Central Asia (Bukhara)"
+    },
+    "description": {
+     "original": "In Bukhara, the child prodigy Ibn Sina — Avicenna — masters medicine and philosophy before his teens, beginning the journey toward the Canon that will teach Europe for five centuries.",
+     "corrected": "Ibn Sina — Avicenna — is born near Bukhara; by his own account he knows the Quran by ten and treats patients by sixteen, the start of the road to the Canon."
+    }
+   },
+   "reason": "Birth 980 traditional (some argue c. 970); medicine at about 16 by his memoir.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "A Boy Named Ibn Sina",
+  "fit": "minor",
+  "notes": "'Masters medicine and philosophy before his teens' corrected: by his memoir he practised at about 16 and cured the amir at about 17. Birth year traditional (some argue c. 970). Bookseller and al-Farabi episode is from the memoir.",
+  "check": [
+   "Price of the al-Farabi book (three dirhams in the memoir): confirm in Gohlman before quoting in prose."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the bookseller from the memoir: forty readings of Aristotle, al-Farabi's cheap commentary, the alms of thanks, the amir's cure and the royal library.",
+  "original_sha256": "2523117f9d6e1a26880d9d2684b65b20c5eab9fb9476db5bce1dc2e50263b0c2",
+  "reviewed": "2026-12-02"
+ },
+ "1885": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "981 CE",
+     "corrected": "c. 982 to 986 CE"
+    },
+    "description": {
+     "original": "Exiled from Iceland, Erik the Red sails west and names the icy land Greenland — a marketing lie that draws Norse settlers to farm the edge of the ice cap for four centuries.",
+     "corrected": "Exiled from Iceland, Erik the Red explores the land to the west and names it Greenland, the sagas say to draw settlers — Norse farms that lasted about four and a half centuries."
+    }
+   },
+   "reason": "Exile c. 982; settlement 985 or 986 (Islendingabok).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Erik's Green Land",
+  "fit": "minor",
+  "notes": "Date corrected to c. 982 to 986 CE (exile about 982, settlement 985 or 986). 'Marketing lie' softened: Ari gives the naming reason, and the southwest fjords are green in summer.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Thjodhild's voice: the inherited outlawry, Erik's three summers away, the half true name, twenty five ships and fourteen, offerings to the land spirits.",
+  "original_sha256": "92b6b79e70f98cf8d899d1c9a6766016ed8b5905e3b8f431583d3983aa22d2ff",
+  "reviewed": "2026-12-02"
+ },
+ "1886": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "985 CE",
+     "corrected": "c. 950 to 1150 CE (approximate)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Tula, Hidalgo)"
+    },
+    "description": {
+     "original": "At Tula, the Toltecs raise their colossal stone warriors and the priests of Quetzalcoatl rule — the golden-age city the later Aztecs will claim as their ancestors.",
+     "corrected": "At Tula, the Toltecs raise their colossal stone warriors — a city the later Aztecs remembered as the golden age of craft and the home of the priest king Quetzalcoatl."
+    }
+   },
+   "reason": "Tula's height c. 950-1150; 985 is a chronicle legend date.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Feathered Serpent City",
+  "fit": "minor",
+  "notes": "Date widened to c. 950 to 1150 CE (approximate); 985 is a chronicle-derived legend date. 'Priests of Quetzalcoatl rule' hedged as later legend.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a carver's voice: the Atlantes' details (butterfly breastplate, spear thrower, incense bag, drum sections), friezes and skull rack, obsidian trade, the Quetzalcoatl legend told as hearsay.",
+  "original_sha256": "99ad5474469326841ede1b8412fcbf55864bb6e9f7de24b57de6e0c0a1987a71",
+  "reviewed": "2026-12-02"
+ },
+ "1887": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "985 CE",
+     "corrected": "c. 986 CE (saga tradition)"
+    },
+    "description": {
+     "original": "Blown off course, Bjarni Herjolfsson sights wooded shores west of Greenland — the first European glimpse of America — and sails home without landing.",
+     "corrected": "Blown off course, the Greenland Saga says, Bjarni Herjolfsson sights wooded lands west of Greenland and sails on without landing — the first European sighting of the American mainland in the sources."
+    }
+   },
+   "reason": "Story only in the Greenland Saga, tied to c. 986.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Bjarni's Drift",
+  "fit": "minor",
+  "notes": "Date marked as saga tradition (c. 986). Story only in the Greenland Saga; Erik's Saga omits Bjarni. 'First European glimpse of America' hedged (Greenland is geographically North American).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a sailor's voice following the saga: three lands seen and refused, the reason (reach his father before winter), Herjolf's smoke, the later mockery and Leif buying the ship.",
+  "original_sha256": "e7220e7e148de7891f34194de5faf0a1e18cdbebd48c93affa7e13ff7b26ee55",
+  "reviewed": "2026-12-02"
+ },
+ "1888": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "988 CE",
+     "corrected": "988 CE (traditional)"
+    },
+    "region": {
+     "original": "Kiev",
+     "corrected": "Kievan Rus (Kyiv)"
+    },
+    "description": {
+     "original": "Prince Vladimir baptizes Kiev in the Dnieper, choosing Orthodox Byzantium over Islam and Rome — the founding act of Russian Christianity, echoing in every onion dome since.",
+     "corrected": "Prince Vladimir of Kyiv accepts baptism from Byzantium and has the people of Kyiv baptised in the Dnieper — the founding act of the Orthodox Christianity of Ukraine, Belarus and Russia."
+    }
+   },
+   "reason": "988 traditional; place of baptism disputed; heritage shared by Ukraine, Belarus, Russia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Baptism of Rus",
+  "fit": "minor",
+  "notes": "'Founding act of Russian Christianity' widened to Ukraine, Belarus and Russia; onion domes are centuries later; the test of religions is a chronicle tale; date and place of baptism disputed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a boatman's voice following the Primary Chronicle: Perun dragged and thrown in the river, the prince's summons, the mass baptism, the envoys' story, the princess as the price of six thousand swords.",
+  "original_sha256": "230f9a5ca131883221f48e4e5a2d0d2989420fd6288fa8b1ad53aa512487dc96",
+  "reviewed": "2026-12-02"
+ },
+ "1889": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "990 CE",
+     "corrected": "c. 950 to 1100 CE (approximate)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "North America (Cahokia, Illinois)"
+    },
+    "description": {
+     "original": "At Cahokia, the Mississippian people raise Monk's Mound — the largest earthwork in the Americas — heart of a city of twenty thousand, greater than London.",
+     "corrected": "At Cahokia, the Mississippian people raise Monks Mound, the largest earthen mound in North America, at the heart of a town of perhaps ten to twenty thousand people by about 1050 to 1100."
+    }
+   },
+   "reason": "Mound building from c. 900-950, town peak c. 1050-1100; population estimates vary.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Great Mound Builders",
+  "fit": "minor",
+  "notes": "Date widened to c. 950 to 1100 CE (approximate); the town's growth peaks c. 1050. 'Twenty thousand' and 'greater than London' hedged; 'largest earthwork in the Americas' narrowed to North America.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a basket carrier's voice: borrow pits and layered earth, the leader's house raised toward the sky world, chunkey players, the post circle and the sun, newcomers from far up and down the rivers.",
+  "original_sha256": "0a075bd7197ac31d669ebef2c3279ce80123212a4de9b25b8932c866b58cde99",
+  "reviewed": "2026-12-02"
+ },
+ "1890": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "992 CE",
+     "corrected": "1000 CE (traditional)"
+    },
+    "region": {
+     "original": "Venice",
+     "corrected": "Venice and Dalmatia"
+    },
+    "description": {
+     "original": "Venice's doge defeats the Adriatic pirates, and the Republic begins its ceremonial Marriage of the Sea — the founding gesture of a thousand-year maritime empire.",
+     "corrected": "In 1000, by tradition on Ascension Day, Doge Pietro II Orseolo sails against the Narentine pirates and takes Dalmatia under protection — the voyage later honoured by Venice's Marriage of the Sea."
+    }
+   },
+   "reason": "Pirate expedition 1000 (John the Deacon); 992 is the Basil II chrysobull; ring ceremony later.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Sea Bride",
+  "fit": "misfit",
+  "notes": "Date misfit: the pirate expedition is 1000 (John the Deacon), not 992 (992 is the golden bull); date set to 1000 CE (traditional). The ring ceremony is later (tradition 1177). 'Thousand-year' empire corrected to about eight centuries.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an oarsman's voice: the blessing of the waters, the towns swearing to the Duke of the Dalmatians, no more tolls to the Narentines, and plainly no ring yet.",
+  "original_sha256": "f2403a012dbc1e7ac462280063383120584e6b728dfa20ef5cd80b7a1e0a8203",
+  "reviewed": "2026-12-02"
+ },
+ "1891": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "996 CE",
+     "corrected": "c. 995 to 1000 CE"
+    },
+    "description": {
+     "original": "Olaf Tryggvason lands to convert Norway by persuasion and sword — the violent Christianization of the last Viking heartland.",
+     "corrected": "Olaf Tryggvason returns to Norway as king and forces Christianity on the coast by persuasion and the sword — the start of a conversion that took decades and was finished by others."
+    }
+   },
+   "reason": "Reign c. 995-1000.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Cross Comes North",
+  "fit": "minor",
+  "notes": "Date widened to c. 995 to 1000 CE. 'Last Viking heartland' corrected (Sweden converted later). Saga violence hedged as later tradition.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a farmer's voice at a thing assembly: the king's ultimatum, the temple burning, an objector taken away, baptism in a line like a tax, and the house spirit still fed that night.",
+  "original_sha256": "706c08e629e112e26005b709382be9e6b900aecb980aaceb859268d9e9a07726",
+  "reviewed": "2026-12-02"
+ },
+ "1892": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "997 CE",
+     "corrected": "991 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Maldon, Essex)"
+    },
+    "description": {
+     "original": "Danish fleets return to raid England, and King Aethelred begins paying the Danegeld — silver tribute that only teaches the raiders England is worth conquering.",
+     "corrected": "Viking fleets return, defeat the East Saxons at Maldon, and in 991 King Aethelred's council pays them ten thousand pounds — the first of the great tributes later called Danegeld."
+    }
+   },
+   "reason": "Maldon and first payment 991, not 997.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Viking Wolves Return",
+  "fit": "misfit",
+  "notes": "Date misfit: the first great payment followed Maldon in 991, not 997 (YAML date set to 991 CE, region England (Maldon, Essex)). 'Danegeld' is a later term; contemporary word gafol.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a survivor of Maldon: the bared causeway, Byrhtnoth's pride and death, Byrhtwold's famous lines, the ten thousand pounds and its lesson.",
+  "original_sha256": "45672004aa3ca31c12408b86ba7c967b1fb68eef956cd24046154ba865b33caf",
+  "reviewed": "2026-12-02"
+ },
+ "1893": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "999 CE",
+     "corrected": "c. 1000 CE (disputed)"
+    },
+    "region": {
+     "original": "Christendom",
+     "corrected": "Latin Christendom"
+    },
+    "description": {
+     "original": "Millennial preachers warn the world will end in the year 1000 — crowds pray, kings tremble, and when the sun rises anyway, Christendom builds churches in relieved gratitude.",
+     "corrected": "Some preachers feared the world would end around the year 1000 — how widely is still debated — and afterward, the monk Raoul Glaber wrote, the world put on a white mantle of churches."
+    }
+   },
+   "reason": "Scale of millennial fear is disputed (Michelet vs Duby vs Landes).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Terror of the Year 1000",
+  "fit": "minor",
+  "notes": "The mass panic of 999 is largely a later (16th to 19th century) picture; now presented as a debate (Michelet, Duby and others vs Landes). Kings trembling and crowds giving away goods removed as unsupported. Date set to c. 1000 CE (disputed).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Burgundian priest's voice: Augustine's teaching against counting, a wandering preacher, people who mostly sowed their wheat, a calendar few used, and Glaber's white churches with a question about why.",
+  "original_sha256": "2c374bd1420853571ef3d8b527a9c9918049b5d4b4f8c30d8a7311b59bd165d8",
+  "reviewed": "2026-12-02"
+ },
+ "1894": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1000 CE",
+     "corrected": "c. 1000 CE (saga tradition)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "North America (Vinland, Newfoundland)"
+    },
+    "description": {
+     "original": "Leif Eriksson lands in Vinland — Europeans set foot on the American mainland five centuries before Columbus — and the short-lived colony enters the sagas as truth.",
+     "corrected": "Leif Eriksson reaches Vinland, the sagas say — and the Norse site at L'Anse aux Meadows, with wood cut in 1021, proves Europeans reached America five centuries before Columbus."
+    }
+   },
+   "reason": "Saga tradition; L'Anse aux Meadows occupied 1021 (tree rings).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Leif's Vinland",
+  "fit": "minor",
+  "notes": "Date marked as saga tradition; L'Anse aux Meadows is proven occupied in 1021 but is not necessarily Leif's camp, and 'walked that beach with him at L'Anse aux Meadows' was an over-identification. Vinland name meaning debated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Tyrkir's voice following the Greenland Saga: the foster father lost and found, purple hands, the naming, a mild winter, timber and grapes taken home, the later debate over the name.",
+  "original_sha256": "3d7fa9bcdbb32dce3b229eb26284d5395ad93a62b88c1aa656107c66a3f194a7",
+  "reviewed": "2026-12-02"
+ },
+ "1895": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Oxford and other towns)"
+    },
+    "description": {
+     "original": "Aethelred orders the St Brice's Day massacre of Danes in England — a revenge killing that brings Sweyn Forkbeard's conquering armies down on the island.",
+     "corrected": "Aethelred orders all the Danes in England killed on St Brice's Day, 13 November 1002 — a massacre of unknown extent that later writers said drew Sweyn Forkbeard's revenge."
+    }
+   },
+   "reason": "Extent unknown; revenge link is later chroniclers'.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "St Brice's Day",
+  "fit": "minor",
+  "notes": "Extent of the massacre unknown; the order probably targeted recent settlers and mercenaries. The link to Sweyn's revenge is from later chroniclers and hedged; Gunnhild story is 12th century.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an Oxford priest's voice drawing on the 1004 charter: Danes sheltering in St Frideswide's, the church burned, the charter's 'cockle among the wheat', the unnamed dead.",
+  "original_sha256": "50a8d671a6899805cbe5322f628ad67cf0a09a0be3f6e578d0cadf146bbebcc4",
+  "reviewed": "2026-12-02"
+ },
+ "1896": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1004 CE",
+     "corrected": "1004 to 1005 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Chanyuan, on the Yellow River)"
+    },
+    "description": {
+     "original": "The Treaty of Shanyuan ends the Song-Liao wars — China buys a century of peace with annual tribute of silk and silver, conceding the north it cannot retake.",
+     "corrected": "The Treaty of Shanyuan ends the Song-Liao wars — the Song pay a yearly hundred thousand taels of silver and two hundred thousand bolts of silk, and win more than a century of peace."
+    }
+   },
+   "reason": "Treaty sealed January 1005 (12th month of 1004).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Peace Bought With Silk",
+  "fit": "minor",
+  "notes": "Treaty concluded January 1005 (12th month of 1004 in the Chinese calendar); date given as 1004 to 1005 CE. 'Tribute' is the Liao view; the Song called it contributions. Peace about 120 years.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Song envoy's voice: Kou Zhun's stand, the emperor at Chanyuan, the crossbow bolt, the exact sums, the dispute over the word tribute, brother emperors, silver returning through markets.",
+  "original_sha256": "fe31bedf107be781db35ff1697ad91ad925e84960469bcfae7abae6e245cf3e3",
+  "reviewed": "2026-12-02"
+ },
+ "1897": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Skies",
+     "corrected": "Skies (seen from China to Europe)"
+    },
+    "description": {
+     "original": "A supernova blazes brighter than Venus for months — the brightest stellar event in recorded history, witnessed and recorded in China, Egypt, Japan, and Yemen.",
+     "corrected": "A supernova blazes in the southern sky far brighter than Venus — the brightest stellar event in recorded history, recorded in China, Egypt, Japan, Iraq, Yemen and Switzerland."
+    }
+   },
+   "reason": "Seen also in Iraq and Switzerland.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Brightest Star",
+  "fit": "fits",
+  "notes": "Fits the record. 'Brighter than Venus for months' kept; magnitude estimate hedged. Observers list widened (Iraq, Switzerland).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Ibn Ridwan's voice: the star in the Wolf over the Muqattam hills, measured against Venus, shadows on the ground, the problem for Aristotle's changeless heavens, the omen and the Chinese lucky reading.",
+  "original_sha256": "288e458f27505fe0d58e3a3fe2d3ed193e6b1bfd29c0a5d516c65f66ce80cf34",
+  "reviewed": "2026-12-02"
+ },
+ "1898": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Fatimid caliph al-Hakim orders the Church of the Holy Sepulchre destroyed — a shock that echoes through Christendom and will help fuel the crusading call.",
+     "corrected": "The Fatimid caliph al-Hakim orders the Church of the Holy Sepulchre destroyed — a shock across Christendom, remembered when the First Crusade was preached in 1095."
+    }
+   },
+   "reason": "",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Holy Sepulchre Falls",
+  "fit": "fits",
+  "notes": "Fits the record. Link to the crusades hedged (nearly 90 years later). French blame of Jews noted as false.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Jerusalem Christian: the caliph's letter read on the steps, the Easter fire remembered, the roof and columns pulled down, the rock tomb hacked, the Franks' false blame, lamps hidden.",
+  "original_sha256": "4263a00daa477cb48fb909294e67b3e3723702c8a00886d86fc56e49f81f173f",
+  "reviewed": "2026-12-02"
+ },
+ "1899": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Tus)"
+    },
+    "description": {
+     "original": "Ferdowsi completes the Shahnameh after thirty years — sixty thousand verses that preserve Persia's mythic history and save the Persian language itself.",
+     "corrected": "Ferdowsi completes the Shahnameh in 1010 after some thirty years — about fifty thousand couplets of Persia's legendary and historical kings, a pillar of the Persian language."
+    }
+   },
+   "reason": "Tus.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Book of Kings Finished",
+  "fit": "minor",
+  "notes": "'Sixty thousand verses' hedged (about 50,000 couplets). 'Save the Persian language itself' tempered. Mahmud gold story flagged as later legend.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Ferdowsi's imagined voice: Yazdegerd's death at the mill, his son dead at thirty seven, the dedication to a Turkish sultan, his own image of a palace of words untouched by wind and rain, the year four hundred.",
+  "original_sha256": "acbebb191f23eddc14815db8a9675ab740393e79dbcf60f0da7e269fc61350fb",
+  "reviewed": "2026-12-02"
+ },
+ "1900": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1012 CE",
+     "corrected": "c. 1000 to 1068 CE (approximate)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (Ghana, Wagadu)"
+    },
+    "description": {
+     "original": "The Soninke empire of Ghana grows rich on the gold trade at the Sahara's edge — gold dust weighed against salt in the markets of Koumbi Saleh.",
+     "corrected": "The Soninke kingdom of Ghana, Wagadu, grows rich taxing gold and salt at the Sahara's edge — described in 1068 by al-Bakri, its capital probably at Koumbi Saleh."
+    }
+   },
+   "reason": "Al-Bakri's account is of c. 1068; no 1012 event; Koumbi Saleh identification debated.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Gold of Wagadu",
+  "fit": "minor",
+  "notes": "Date widened to c. 1000 to 1068 CE (approximate); 1012 has no recorded event. Koumbi Saleh identification hedged. Gold came from fields outside Ghana's core.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an interpreter's voice following al-Bakri: the gold-decked court and dogs, kneeling and clapping, the twin towns and twelve mosques, the salt tax, nuggets for the king and dust for trade, the sacred grove and the serpent tale.",
+  "original_sha256": "5a339528cae25a212b2a566a561c2fd4309451de7e755e8a157e776d2950dc11",
+  "reviewed": "2026-12-02"
+ },
+ "1901": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ireland",
+     "corrected": "Ireland (Clontarf, Dublin)"
+    },
+    "description": {
+     "original": "At Clontarf, Brian Boru breaks Viking power in Ireland — and is killed in his tent after the victory, making the triumph a funeral in the same hour.",
+     "corrected": "On Good Friday 1014 at Clontarf, Brian Boru's army defeats Leinster and its Norse allies — and the old high king is killed in his tent, victory and funeral in one day."
+    }
+   },
+   "reason": "Dublin stayed Norse; battle largely Leinster vs Munster.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Clontarf",
+  "fit": "minor",
+  "notes": "'Breaks Viking power in Ireland' corrected: Dublin stayed Norse until 1170; the battle is now widely read as a Leinster-Munster war.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Brian's attendant, after the Cogad tradition of the king asking how the banners stand: the old king at prayer, Murchad's banner falling, the drowning at the weir, the death in the tent.",
+  "original_sha256": "c5df5661e9a41d490da000cd7b4c0212571637b17b916479eb096a062c76ccf0",
+  "reviewed": "2026-12-02"
+ },
+ "1902": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1015 CE",
+     "corrected": "1016 CE"
+    },
+    "description": {
+     "original": "Cnut takes England's throne and rules a North Sea empire of England, Denmark, and Norway — a Viking king who governs wisely and demonstrates, tide and all, that even kings have limits.",
+     "corrected": "After a year of war Cnut becomes king of all England in 1016, and later of Denmark and Norway — a Viking conqueror who ruled through English law and the Church."
+    }
+   },
+   "reason": "Cnut king of all England late 1016; invasion 1015.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Cnut's North Sea Empire",
+  "fit": "minor",
+  "notes": "Cnut became king of all England in late 1016, not 1015 (YAML date set to 1016 CE). Denmark c. 1018-19 and Norway 1028 came later. Tide story is Henry of Huntingdon's, a lesson in humility.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an English thegn's voice: defeat at Assandun, Edmund's death, Cnut's purges and fleet tax, marriage to Emma, Wulfstan's English laws, the long peace, the tide story told as deliberate humility.",
+  "original_sha256": "d5d70275ce0af7e94a14d667100f7c4c67ed5e556a4c077158c95f9bd8e7a470",
+  "reviewed": "2026-12-02"
+ },
+ "1903": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Bulgaria",
+     "corrected": "Bulgaria and Macedonia (Ohrid)"
+    },
+    "description": {
+     "original": "Basil II annexes Bulgaria after decades of war, climaxing in the blinding of fourteen thousand prisoners — the end of the First Bulgarian Empire and the peak of Byzantine power.",
+     "corrected": "Basil II annexes Bulgaria in 1018 after decades of war — four years after Kleidion, where the chronicler says some fifteen thousand captives were blinded — ending the First Bulgarian Empire."
+    }
+   },
+   "reason": "Blinding figure from Skylitzes, possibly inflated; Ohrid the last capital.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The End of the First Empire",
+  "fit": "minor",
+  "notes": "'Fourteen thousand' given as about fifteen thousand per Skylitzes (some versions 14,000) and hedged as possibly inflated. 'Bulgar-slayer' epithet is late 12th century.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a one-eyed guide after Kleidion: the counting, the march to Prespa, Samuel's collapse, four more years of surrenders, the widow at Ohrid, Basil's plain cloak, and the mercy of the settlement.",
+  "original_sha256": "a3767f8b5553f4c9723d837be36344752d7afe5195cb74a783a98e520245f9c5",
+  "reviewed": "2026-12-02"
+ },
+ "1904": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1021 CE",
+     "corrected": "1017 to 1021 CE"
+    },
+    "region": {
+     "original": "Levant",
+     "corrected": "Egypt and the Levant"
+    },
+    "description": {
+     "original": "In the Levant's mountains, followers of al-Hakim preach a new faith holding the caliph divine — the birth of the Druze, who will keep their sealed books and mountain homes for a thousand years.",
+     "corrected": "Preachers in Cairo proclaim al-Hakim a manifestation of the One God, and after he vanishes in 1021 the call lives on in the Levant's mountains — the birth of the Druze faith, its books closed to outsiders."
+    }
+   },
+   "reason": "Summons opened 1017; al-Hakim vanished 1021; origin in Cairo.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Druze Dawn",
+  "fit": "minor",
+  "notes": "Date widened to 1017 to 1021 CE (summons opened 1017; al-Hakim vanished 1021). Region now Egypt and the Levant. 'Holding the caliph divine' worded with care: al-Hakim's place in Druze belief is complex.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a villager's voice: night readings of the letters, al-Hakim's disappearance and the cut robes, persecution in Cairo, the hills as refuge, kept texts, rebirth of souls, the moral code of truth and loyalty.",
+  "original_sha256": "249826afdd3905632058f5d74809dba769536655fbdf9015dbb8f3f4b018f91f",
+  "reviewed": "2026-12-02"
+ },
+ "1905": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1023 CE",
+     "corrected": "c. 1011 to 1021 CE (disputed)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Cairo)"
+    },
+    "description": {
+     "original": "Under house arrest in Cairo, Ibn al-Haytham writes his Book of Optics — proving with pinhole experiments that vision works by light entering the eye, founding optics as a science.",
+     "corrected": "In Cairo Ibn al-Haytham writes his Book of Optics — the story says during years of feigned madness — showing by careful experiment that we see by light entering the eye."
+    }
+   },
+   "reason": "Optics written c. 1011-1021 or later (disputed); madness story is later.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Light-Bender",
+  "fit": "minor",
+  "notes": "Date marked c. 1011 to 1021 CE (disputed). The feigned madness and house arrest is a later biographers' story, now told as such. 'Proving' and 'founding optics' hedged.",
+  "check": [
+   "Doubts concerning Ptolemy: paraphrased, not quoted; check Sabra's translation before quoting directly."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Ibn al-Haytham's voice: the dark room as a madman's cover, the inverted street on the wall, the three-lamp test showing light runs straight, rejection of the eye-ray theory, testing over trusting.",
+  "original_sha256": "138c0127affd7001a48e6e470f17e147be1df45fc7379eed85aca3859d41eda0",
+  "reviewed": "2026-12-02"
+ },
+ "1906": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Byzantium",
+     "corrected": "Byzantium (Constantinople)"
+    },
+    "description": {
+     "original": "Basil II dies after a fifty-year reign, leaving Byzantium at its greatest extent in centuries — and with no strong heir, the long unraveling begins at the moment of the peak.",
+     "corrected": "Basil II dies in 1025 after some fifty years of real rule, leaving Byzantium at its greatest extent in centuries — but with no son, and weaker rulers to follow."
+    }
+   },
+   "reason": "Sole rule 976-1025 (about 49 years); co-emperor from 960.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Death of the Bulgar-Slayer",
+  "fit": "minor",
+  "notes": "'Fifty-year reign' clarified (co-emperor from 960, sole rule from 976). 'Unraveling begins at the moment of the peak' hedged as hindsight; the Bulgar-slayer epithet is later (see 1903).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a treasurer's voice following Psellos: vaults dug for the gold, the plain soldier emperor, the map at its widest, Sicily planned, burial outside the walls, the old brother and the corridor whispers.",
+  "original_sha256": "3c784140072f5a625a49ba4314d8fe4b275b53156ca6219d0ed9cf531a9de2cd",
+  "reviewed": "2026-12-02"
+ },
+ "1907": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1027 CE",
+     "corrected": "1027 CE (traditional)"
+    },
+    "description": {
+     "original": "The Kalachakra — the Wheel of Time — takes root in Tibet, binding calendar, cosmos, and meditation into one teaching, drawn in sand mandalas and swept away.",
+     "corrected": "The Kalachakra, the Wheel of Time, enters Tibet; Tibet's sixty-year calendar is counted from 1027, binding astronomy, cosmos and meditation in one teaching."
+    }
+   },
+   "reason": "1027 is the traditional calendar epoch.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Wheel of Time",
+  "fit": "minor",
+  "notes": "1027 marked traditional (calendar epoch); tantra composed c. 1025 to 1040 in India. Sand mandalas noted as coloured-powder mandalas, famous later.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a translator's voice: turning a Sanskrit word into Tibetan, the wheels of stars and breath, Shambhala as place or mind, the new calendar, the powder mandala swept into the river.",
+  "original_sha256": "2bbb5f77b4f036d4092298534bbc6a892b2719b7da38676986f5440ca2c26b76",
+  "reviewed": "2026-12-02"
+ },
+ "1908": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1029 CE",
+     "corrected": "c. 1012 to 1025 CE"
+    },
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Gurgan, Hamadan and Isfahan)"
+    },
+    "description": {
+     "original": "Avicenna completes his Canon of Medicine — five books systematizing all known medicine — the textbook European universities will teach from for five hundred years.",
+     "corrected": "Avicenna completes his Canon of Medicine, five books gathering the medicine of his age — a textbook taught in Latin in European universities into the seventeenth century."
+    }
+   },
+   "reason": "Canon begun c. 1012, finished c. 1025.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Canon Is Written",
+  "fit": "misfit",
+  "notes": "Date misfit: the Canon was finished c. 1025 (begun c. 1012), not 1029 (YAML date set to c. 1012 to 1025 CE; region Persia (Gurgan, Hamadan and Isfahan)). 'All known medicine' hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in al-Juzjani's voice: pages carried through four cities and the escape from Hamadan dressed as Sufis, night dictation, the five books, the rules for testing drugs, a scribe's hope.",
+  "original_sha256": "de9d01a5ff6a7308d95f310289aa428fc1965a5193f44848787c0006be537b78",
+  "reviewed": "2026-12-02"
+ },
+ "1909": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1030 CE",
+     "corrected": "1025 to 1026 CE"
+    },
+    "region": {
+     "original": "Punjab",
+     "corrected": "India (Somnath, Gujarat)"
+    },
+    "description": {
+     "original": "Mahmud of Ghazni sacks the great temple of Somnath and carries its gold to Ghazna — the raid that earns him the name Idol-Breaker and wounds Hindu memory for a millennium.",
+     "corrected": "Mahmud of Ghazni sacks the temple of Somnath on the coast of Gujarat in January 1026 and carries its treasure to Ghazni — a raid whose memory is still told and contested."
+    }
+   },
+   "reason": "Raid 1025-1026; Somnath is in Gujarat; 1030 is Mahmud's death.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Idol-Breaker",
+  "fit": "misfit",
+  "notes": "Date and place misfit: the Somnath raid was 1025 to 1026 (1030 is Mahmud's death) and Somnath is in Gujarat, not Punjab (YAML corrected). 'Wounds Hindu memory for a millennium' presented as a debate (Thapar and others).",
+  "check": [
+   "Chronicle detail that linga fragments were placed at Ghazni's mosque: confirm source (al-Biruni or later chroniclers) before stating as fact."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a temple dancer's voice: evening dance by the sea, eclipse pilgrims, the desert crossing, the king of Gujarat's withdrawal, the broken god and northbound carts, rebuilding and memory.",
+  "original_sha256": "c988ecef468ea8dce8ae93066643623de9dacfe08a0addd740883e4a7dbd3557",
+  "reviewed": "2026-12-02"
+ },
+ "1910": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Iberia",
+     "corrected": "Iberia (Cordoba)"
+    }
+   },
+   "reason": "Cordoba.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "The Caliphate Splinters",
+  "fit": "fits",
+  "notes": "Fits the record. Wallada's sleeve verses paraphrased, not quoted exactly; her father al-Mustakfi fled in disguise in 1025.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Wallada's voice: her father's flight in a woman's veil, her famous sleeve verses (paraphrased), the notables' quiet abolition of the caliphate, the ruined palace city, Ibn Zaydun's longing poem at al-Zahra.",
+  "original_sha256": "a348c406a6d8b5a7eecdfb35cc782dfa4335a570945b0b28b0b3f13a670b9630",
+  "reviewed": "2026-12-02"
+ },
+ "1911": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1033 CE",
+     "corrected": "1088 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Burgundy)"
+    },
+    "description": {
+     "original": "The abbey of Cluny begins its great third church — the largest in Christendom — the stone statement of the monastic empire that counsels kings and prays around the clock.",
+     "corrected": "The abbey of Cluny begins its third church in 1088 under Abbot Hugh — the largest church in Christendom until the new St Peter's, stone statement of a monastic network that counselled kings."
+    }
+   },
+   "reason": "Cluny III begun 1088 under Hugh; in 1033 Cluny II stood under Odilo.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Cluny's Third Church",
+  "fit": "misfit",
+  "notes": "Date misfit: Cluny's third church was begun in 1088 under Abbot Hugh, not 1033 (YAML date set to 1088 CE; 1911 now sits out of date order after 1913). In 1033 Odilo was abbot and Cluny II stood.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a monk's voice set in 1088 onward: the bargain of singing and building, Gunzo's dream and Hezelo's numbers, Alfonso's Spanish gold, Odilo's day for the dead, the great vault promised.",
+  "original_sha256": "8e84e22290b2a35ebc78e0fd9cf7bb89b4cc6a7c33a2af9fd0f215e829d2ea60",
+  "reviewed": "2026-12-02"
+ },
+ "1912": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Shaftesbury and Winchester)"
+    },
+    "description": {
+     "original": "Cnut dies at forty, and his North Sea empire of England, Denmark, and Norway cracks apart among his sons — the Danish age in England ends with its builder.",
+     "corrected": "Cnut dies at Shaftesbury in 1035, aged about forty; Norway is already lost, and his realm splits among his sons — by 1042 the Danish line in England is over."
+    }
+   },
+   "reason": "Norway lost before his death; age estimated.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Death of Cnut",
+  "fit": "minor",
+  "notes": "Norway was already lost (1034 to 1035) before Cnut died, so the empire did not crack only after his death; age about forty is an estimate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Winchester monk's voice: the body brought from Shaftesbury, Norway already lost, the New Minster drawing of Cnut and Emma with the cross, rival queens and sons, a hurried messenger.",
+  "original_sha256": "f7efd6a68c8cf9a076db87cbc6b603f980e9bcd0c40ced86939ae5a0d2dc495b",
+  "reviewed": "2026-12-02"
+ },
+ "1913": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Hamadan)"
+    },
+    "description": {
+     "original": "Avicenna dies at Hamadan — but his Canon and his philosophy outlive every king of his age, teaching European medicine for five centuries to come.",
+     "corrected": "Avicenna dies at Hamadan in 1037 — but his Canon and his philosophy outlive every king of his age, studied in Arabic and Latin for centuries."
+    }
+   },
+   "reason": "Hamadan.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1874-1913 (delegated run)"
+  },
+  "title": "Death of the Prince of Physicians",
+  "fit": "minor",
+  "notes": "Original poem said he 'memorized medicine at ten'; by his memoir he learned the Quran by ten and medicine by about sixteen to eighteen. Age 58 is lunar (about 57 solar).",
+  "check": [
+   "Details of repeated self-treatment and Quran recitation every three days follow al-Juzjani (Gohlman); confirm exact numbers before quoting in prose."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in al-Juzjani's voice following his account: harsh self-treatment, the saying about the body's governor, alms and freed servants, the Quran read through, the memoir's claims held lightly, the open questions.",
+  "original_sha256": "55f9e169061db3a325ea837ef3188859c6af22f0cae316097e220e9c70a38164",
+  "reviewed": "2026-12-02"
  }
 }
