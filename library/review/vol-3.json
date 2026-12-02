@@ -7055,5 +7055,863 @@
   "poem_change": "Rewritten: the march through Makran, the Bride mangonel at Debal, Dahir on his elephant, the temples left standing for a tax, Multan's gold, the recall and death in prison; removed 'sailing up the Indus'.",
   "original_sha256": "a542c330fce8f5104be61a4b1dfa4428d357a00341105a8b490ffbeb6939775a",
   "reviewed": "2026-12-01"
+ },
+ "1794": {
+  "title": "The Kojiki Is Written",
+  "fit": "fits",
+  "notes": "Date firm (preface of 712). Poem's 'I read it fresh' witness voice replaced; added Hieda no Are, the script problem and the political purpose.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Yasumaro's voice: Are's recitation, the problem of writing Japanese sounds in Chinese characters, the gods from the brine to Jimmu, the book offered to the empress.",
+  "original_sha256": "383d33dfb60d309f3d55ea0e0dab01468becb56a87743df45f0210b9b4c036ea",
+  "reviewed": "2026-12-02"
+ },
+ "1795": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Xuanzong takes the throne and the High Tang begins — the golden age of Chinese poetry, all light and promise.",
+     "corrected": "Xuanzong takes full power after the fall of Princess Taiping, and the Kaiyuan era begins — the high noon of the Tang, all light and promise."
+    }
+   },
+   "reason": "Accession 712; full power after Princess Taiping's fall in 713.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Bright Emperor",
+  "fit": "minor",
+  "notes": "Accession was 712; full power came with Princess Taiping's fall in 713, so the YAML date fits the second step. Short description changed from 'takes the throne' to 'takes full power'. Poem's 'forty years of glory' and Li Bai/Du Fu as active poets in 713 removed (both were children).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the fall of Princess Taiping, the father's yielding, the new era name, the ministers and the city; the later ruin only foreshadowed.",
+  "original_sha256": "db3739d90723f04f2071f7e8e72f03f0e2227abfaac7ac6033378e07d979143f",
+  "reviewed": "2026-12-02"
+ },
+ "1796": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Central Asia",
+     "corrected": "Central Asia (Ferghana)"
+    },
+    "description": {
+     "original": "Qutayba ibn Muslim dies in a soldiers' revolt — the eastward drive stalls, momentum dying with the man.",
+     "corrected": "Qutayba ibn Muslim, turning against the new caliph, is killed by his own troops in Ferghana — the eastward drive stalls, momentum dying with the man."
+    }
+   },
+   "reason": "Qutayba rebelled against Sulayman and his troops refused and killed him, in Ferghana.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Frontier General Falls",
+  "fit": "minor",
+  "notes": "Short description said he 'dies in a soldiers' revolt'; it was Qutayba who rebelled against the new caliph and his troops refused and killed him. Poem's 'Qutayba's cities stayed Muslim' simplified a long, contested consolidation; removed. Region given as Central Asia (Ferghana).",
+  "check": [
+   "Kashgar campaign: reported by al-Tabari, doubted by Gibb and later historians; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the news of the caliph's death, Qutayba's speech to the tribes, their refusal, his death in the camp; Sogdian cities left uneasy rather than settled.",
+  "original_sha256": "78ff1d60780193e7abdaf38809ffaeab29cd1540bb75ba918217e1f65f66d945",
+  "reviewed": "2026-12-02"
+ },
+ "1797": {
+  "title": "The Second Great Siege",
+  "fit": "fits",
+  "notes": "Date firm. Poem's 'greatest army Islam had ever assembled' kept out (numbers unreliable); 'empty granaries for the enemy' clarified as Leo's stored grain.",
+  "check": [
+   "Fleet size (Theophanes gives about 1,800 ships) and army size: not trusted; omitted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the trench and wall of the besiegers, the arriving fleet, the fire ships, the chain, the icon on the walls, the citizens' fear and the new emperor's calm.",
+  "original_sha256": "408b3d848cdc22cbd58b9e3b3b54581ea1a974f85f36764a6c2e8419dbadb47e",
+  "reviewed": "2026-12-02"
+ },
+ "1798": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "A brutal winter, Bulgar attacks, and Greek fire break the second siege — the Arab tide turns for good, and Europe is saved.",
+     "corrected": "A brutal winter, desertions, Bulgar attacks and Greek fire break the second siege — Constantinople survives, and the caliphate never mounts so great an attempt again."
+    }
+   },
+   "reason": "Arab armies reached Chrysopolis in 782 and the Ottomans took the city in 1453; 'Europe saved' is a debated framing.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Winter That Saved an Empire",
+  "fit": "minor",
+  "notes": "Poem claimed 'no Muslim army would ever come this close again' (Abbasid army reached Chrysopolis in 782; Ottomans took the city in 1453) and that the siege 'saved Europe' (a debated framing). Short description corrected to hedge. Bulgar ruler's name is a modern identification.",
+  "check": [
+   "Theophanes' claim that only five ships returned: unverified; hedged as 'a handful' and 'may be exaggerated'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the hundred days of snow, the starving camp, the Egyptian sailors crossing over, the Bulgar attack, Umar's order, the feast-day departure; removed the 'never again' and 'saved Europe' claims.",
+  "original_sha256": "524729cc2042ec64f27add37aa7468e8285dc6accd81e425b66adb526f185680",
+  "reviewed": "2026-12-02"
+ },
+ "1799": {
+  "title": "The Nihon Shoki",
+  "fit": "fits",
+  "notes": "Date firm. Poem's 'I compared the two in the Nara archives' witness voice replaced; added the Chinese-style annals, the variant versions and the artificial early chronology.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a court scholar's voice: Chinese prose, year by year, 'one writing says', Jimmu's impossible date, the lecture to the court; the closing aphorism kept in spirit.",
+  "original_sha256": "59308ca94c24adc3e040f7ac5531d4f79669f3e6dcbd4c646b935c48c3355ea3",
+  "reviewed": "2026-12-02"
+ },
+ "1800": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "722 CE",
+     "corrected": "712 CE"
+    }
+   },
+   "reason": "Du Fu was born in 712, not 722.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Poet of Sorrow Is Born",
+  "fit": "misfit",
+  "notes": "Date misfit: Du Fu was born in 712, not 722; YAML date corrected to 712 CE (logged in yaml_pass). The entry now sits out of date order before 1794. Poem's 'I never met the infant' witness voice replaced.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the birth in Gongyi in the year of Xuanzong's accession, the poet grandfather, the lost mother, and his later life foreshadowed through his own themes (army carts, red gates, Spring View).",
+  "original_sha256": "d540b8f45cc40dfd2194596272918c53ced7b268c4f6fbc3e2df8c39fa3752c9",
+  "reviewed": "2026-12-02"
+ },
+ "1801": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germania",
+     "corrected": "Germania (Hesse)"
+    },
+    "description": {
+     "original": "Saint Boniface fells Thor's sacred oak and builds a chapel from its wood — the pagans' god does not strike, and Germany converts.",
+     "corrected": "Saint Boniface fells the sacred oak at Geismar and builds a chapel from its wood — the pagans' god does not strike, and the long conversion of Hesse gathers pace."
+    }
+   },
+   "reason": "Felling at Geismar in Hesse; conversion was gradual.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Oak of Thor Falls",
+  "fit": "minor",
+  "notes": "Source calls it the oak of Jupiter (Donar); 'Thor' is the Norse equivalent, kept in the title as the familiar name. Short description said 'Germany converts'; conversion was gradual. Region refined to Germania (Hesse). Willibald says the tree fell almost at once, split in four, and Boniface built an oratory to Peter.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the crowd, the first notch, the wind and fall, the four pieces, the oratory; the 'Germany converted at the root' close replaced with a more honest ending.",
+  "original_sha256": "f7c489d5307dbefa48cdbb2caae78b6ba5f41648dc405650c49056ef347d7547",
+  "reviewed": "2026-12-02"
+ },
+ "1802": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The monk-astronomer Yi Xing builds a water-driven clockwork armillary sphere — the cosmos mechanized, a millennium before Europe's clocks.",
+     "corrected": "The monk-astronomer Yi Xing builds a water-driven armillary sphere with striking figures — the heavens turned by water, centuries before Europe's mechanical clocks."
+    }
+   },
+   "reason": "European mechanical clocks came about 550 years later, not a millennium.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Water Clock of Yi Xing",
+  "fit": "minor",
+  "notes": "Poem and short description said 'a thousand years before Europe's clocks'; European mechanical clocks came about 550 years later (late thirteenth century). Corrected. The escapement claim is Needham's and is debated; hedged.",
+  "check": [
+   "Needham's escapement interpretation of Yi Xing's sphere: debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the water wheel, the bronze rings, the drum and bell figures, Yi Xing's shadow survey and his double life as monk and astronomer; 'a thousand years' removed.",
+  "original_sha256": "1f0de01479b7d19fd0458501622c89160c4974b2e68d4016bc6467d5f511953e",
+  "reviewed": "2026-12-02"
+ },
+ "1803": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Leo III orders the icons destroyed — Byzantium begins a century-long quarrel over whether God can be pictured.",
+     "corrected": "Leo III turns against the veneration of icons, in the traditional account — Byzantium begins a century-long quarrel over whether God can be pictured."
+    }
+   },
+   "reason": "Scale of Leo III's iconoclasm disputed (Brubaker and Haldon).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "Iconoclasm Begins",
+  "fit": "minor",
+  "notes": "Short description said Leo 'orders the icons destroyed'; current scholarship doubts Leo ordered widespread destruction (Brubaker and Haldon). Hedged in description, short description and poem; Dating note gives both views.",
+  "check": [
+   "Chalke Gate icon removal: possibly a later legend; presented as 'later sources say'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the eruption at Thera as omen, the gate and its image, the patriarch's resignation, both sides' arguments, the uncertainty of what Leo actually did.",
+  "original_sha256": "9fe4968f8c04df269bc9097951b24bcbd062627cccb27d422a54bb122cfbaa05",
+  "reviewed": "2026-12-02"
+ },
+ "1804": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "727 CE",
+     "corrected": "c. 771 to 773 CE (disputed)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "India and Iraq (Baghdad)"
+    },
+    "description": {
+     "original": "Brahmagupta's numerals — and the daring zero — begin their journey west toward Baghdad, the most powerful idea in mathematics.",
+     "corrected": "An Indian astronomer brings a book of the heavens to al-Mansur's Baghdad — and with Indian astronomy come the nine numerals and the zero, on their slow journey west."
+    }
+   },
+   "reason": "No event known for 727; embassy to al-Mansur in Baghdad c. 771 or 773; numerals not Brahmagupta's invention.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "Numbers Travel West",
+  "fit": "misfit",
+  "notes": "Date misfit: no transmission event is known for 727; the embassy to al-Mansur in Baghdad (founded 762) is dated about 771 or 773. YAML date corrected to 'c. 771 to 773 CE (disputed)' and region to India and Iraq (Baghdad); short description corrected (numerals not Brahmagupta's invention). Entry now sits out of date order.",
+  "check": [
+   "Identification of the Sindhind with Brahmagupta's Brahmasphutasiddhanta: debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Indian visitor at al-Mansur's court, the translation, the nine signs and the empty circle, the long slow road to Europe.",
+  "original_sha256": "c06754ff6ea381adbec219bff15267fa5aa6a2aaa049adfce64ba9bf7b45b91c",
+  "reviewed": "2026-12-02"
+ },
+ "1805": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Basra)"
+    },
+    "description": {
+     "original": "Hasan al-Basri dies in Basra — the Weeping Preacher whose sermons plant the seed of Sufism, Islam's mystic heart.",
+     "corrected": "Hasan al-Basri dies in Basra — the Weeping Preacher whose sermons on death and renunciation later Sufis would claim as the root of their path."
+    }
+   },
+   "reason": "Basra is in Iraq; Sufi claim is retrospective.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Weeping Preacher",
+  "fit": "minor",
+  "notes": "Region corrected to Iraq (Basra). Short description said his sermons 'plant the seed of Sufism'; changed to say later Sufis claimed him. Authorship of letters attributed to him is debated; hedged.",
+  "check": [
+   "Letter to Umar II and treatise on free will: authenticity debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the sermon on the bridge of the world, his stance toward al-Hajjaj, the funeral that emptied the mosque; Sufi claim placed as later memory.",
+  "original_sha256": "6b44cb19d2afab635d0632ddf5a52cbff297cbaa407ffaa3d520de21ea842d8a",
+  "reviewed": "2026-12-02"
+ },
+ "1806": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "729 CE",
+     "corrected": "736 CE"
+    },
+    "description": {
+     "original": "The imperial examinations widen under Xuanzong — a peasant's son can write his way into office; merit over blood.",
+     "corrected": "The Tang moves the civil service examinations to the Ministry of Rites — the jinshi degree gains prestige, though birth still opens most doors."
+    }
+   },
+   "reason": "No event known for 729; exams moved to the Ministry of Rites in 736; 'peasant's son' overstated for the Tang.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Examination Hall",
+  "fit": "misfit",
+  "notes": "Date misfit: no examination event is recorded for 729; the transfer to the Ministry of Rites in 736 is a documented turning point. YAML date corrected to 736 CE (entry now sits out of date order). Short description said 'a peasant's son can write his way into office; merit over blood', overstated for the Tang; corrected.",
+  "check": [
+   "Details of the 736 quarrel (names of the examiner and candidates) left out as not verified here."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: candidates from the provinces, the scrolls sent to patrons, the cold hall, the few who pass, the move to the Ministry of Rites; the 'peasant's son' claim removed.",
+  "original_sha256": "09dafff4012c359181edb9c5850457c66aff77487a6d1a84413d73973582af73",
+  "reviewed": "2026-12-02"
+ },
+ "1807": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "730 CE",
+     "corrected": "c. 730 CE (approximate)"
+    }
+   },
+   "reason": "Zhang Xu's dates unknown; 730 is approximate.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Mad Calligrapher",
+  "fit": "minor",
+  "notes": "Date approximate; YAML date changed to 'c. 730 CE (approximate)'. Poem kept the famous anecdotes but now marks the hair-in-ink story as told later. Short description fine.",
+  "check": [
+   "Attribution of Four Ancient Poems scroll to Zhang Xu: debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Du Fu's own image (three cups, cap off before princes, clouds and mist), the sword dance, the discipline behind the wildness.",
+  "original_sha256": "83e3ba6c8f10b75bd60a199afc056f8e66a4cd294675221e82eb4043502726af",
+  "reviewed": "2026-12-02"
+ },
+ "1808": {
+  "title": "The Khazar Bride",
+  "fit": "fits",
+  "notes": "Date 732 standard (some prefer 733); Dating note added. Poem witness voice replaced; added baptism, the tzitzakion garment, the alliance against the caliphate.",
+  "check": [
+   "Khagan's name (Bihar) is a modern identification; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the princess's voice: the journey from the steppe, baptism as Irene, learning Greek letters, the dress the court copied, the alliance she embodied.",
+  "original_sha256": "ce576fcee9f33fbcc2f7bca818e48ec7c7b70eceb147f44edabbe861c2fc6228",
+  "reviewed": "2026-12-02"
+ },
+ "1809": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Charles Martel stops the Umayyad advance at Tours-Poitiers — the Hammer holds the line, and Europe's fate turns on it.",
+     "corrected": "Charles Martel stops an Umayyad army between Poitiers and Tours — the Hammer holds the line, in a battle whose meaning historians still debate."
+    }
+   },
+   "reason": "Significance of the battle debated.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Hammer at Tours",
+  "fit": "minor",
+  "notes": "Short description said 'Europe's fate turns on it'; this is a debated claim, now hedged. Dating note added (732 versus 733). The nickname Martel, the Hammer, is attested from the ninth century, so it is used in the title only.",
+  "check": [
+   "Precise battlefield location unknown; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the burned church of Saint Hilary, the waiting days, the wall of ice, the governor's death, the empty tents at dawn; the 'Europe's fate' claim replaced by the debate.",
+  "original_sha256": "d8bb99bc222e4d7e773d0a40e88356e4815a4822439f4d33e987b53054729121",
+  "reviewed": "2026-12-02"
+ },
+ "1810": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Last Satirist",
+     "corrected": "Farazdaq Falls Silent"
+    },
+    "date": {
+     "original": "732 CE",
+     "corrected": "c. 728 to 730 CE (disputed)"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Basra)"
+    },
+    "description": {
+     "original": "Al-Farazdaq dies — the age of the desert verse-duels ends, and even his old rival Jarir weeps.",
+     "corrected": "Al-Farazdaq dies in Basra — forty years of desert verse-duels end, and his old rival Jarir, it is said, mourns him."
+    }
+   },
+   "reason": "Died c. 728 to 730 (110 or 112 AH), in Basra; satire did not end with him.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "Farazdaq Falls Silent",
+  "fit": "misfit",
+  "notes": "Date misfit: al-Farazdaq died about 728 to 730, not 732; YAML date corrected to 'c. 728 to 730 CE (disputed)'. Title 'The Last Satirist' was inaccurate (satire continued) and is replaced with 'Farazdaq Falls Silent'. Region corrected to Iraq (Basra). Jarir's elegy is a reported anecdote; hedged.",
+  "check": [
+   "Ode to Zayn al-Abidin and the Kaaba anecdote: attribution debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Mirbad crowds, the naqa'id answered in the same rhyme, the tribe's honour, Jarir's grief at the news; 'last satirist' removed.",
+  "original_sha256": "3d6882395dfa9ee2d471117394cf5796ffc25930789d616a859312c2d27831e7",
+  "reviewed": "2026-12-02"
+ },
+ "1811": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Steppe",
+     "corrected": "Mongolia (Orkhon Valley)"
+    }
+   },
+   "reason": "Orkhon inscriptions are in Mongolia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Wise Khagan Dies",
+  "fit": "fits",
+  "notes": "Date firm (734, stele 735). Region refined to Mongolia (Orkhon Valley). Poem now echoes the inscription's own themes (Heaven, Otuken, the silk warning) instead of a witness voice.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the inscription's carver: the poisoning, the stone raised beside Kul Tegin's, the words of Heaven, Otuken and the silk warning.",
+  "original_sha256": "ed2a973df1f2dc782a323226c03c6ab44ab0b61e8e28b3df6177d8e8644febff",
+  "reviewed": "2026-12-02"
+ },
+ "1812": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "735 CE",
+     "corrected": "735 to 737 CE"
+    }
+   },
+   "reason": "The four Fujiwara brothers died in 737.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Smallpox Year",
+  "fit": "minor",
+  "notes": "The brothers died in 737, not 735; YAML date widened to '735 to 737 CE'. The Silla embassy link and the Prince Nagaya belief hedged. Short description otherwise accurate.",
+  "check": [
+   "Mortality estimate (25 to 35 percent): Farris's estimate, debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the fever coming up from Dazaifu, the court's instructions, the four brothers dying in one summer, the emperor's self-blame, the whispered name of Prince Nagaya.",
+  "original_sha256": "d166ce3fa89c5f7df4e483d16d80933f71162e08825694c5c5739edef0fad7c8",
+  "reviewed": "2026-12-02"
+ },
+ "1813": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The last Merovingian puppet dies and Charles Martel rules Francia with no king at all — the crown sitting empty, power undisguised.",
+     "corrected": "The Merovingian king Theuderic IV dies and Charles Martel rules Francia with no king at all — the crown sitting empty, power undisguised."
+    }
+   },
+   "reason": "Childeric III (743-751) was the last Merovingian king.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Kingless Years",
+  "fit": "minor",
+  "notes": "Short description called Theuderic IV 'the last Merovingian puppet'; Childeric III (743-751) was the last. Corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the long-haired king's death, the empty throne, charters dated from a dead king, Charles's campaigns, the question his sons would answer.",
+  "original_sha256": "7e75472f9168d77ae6d541ce2d84e2c0c026dfd2a492e6f67163b7eaa3bf8541",
+  "reviewed": "2026-12-02"
+ },
+ "1814": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Kufa)"
+    }
+   },
+   "reason": "Kufa is in Iraq.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Revolt of Zayd",
+  "fit": "minor",
+  "notes": "Region corrected to Iraq (Kufa). Dating note (740 or 739) added. Poem's details aligned with the sources (arrow, secret burial, crucifixion).",
+  "check": [
+   "Number of sworn supporters given in sources (about fifteen thousand in some): unreliable; omitted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the sworn thousands and the few hundred, the night of the rising, the arrow, the secret grave in the water channel, the crucified body, and the doctrine of rising with the sword.",
+  "original_sha256": "88d531dae781463b543265c75bb16f5ec70e5bec080cd229c70a5a574d5eec39",
+  "reviewed": "2026-12-02"
+ },
+ "1815": {
+  "title": "The Hammer's Sons",
+  "fit": "fits",
+  "notes": "Date firm. Poem now includes Grifo and the revolts, and the role of the Church; witness voice replaced.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the deathbed division, the excluded half-brother, the revolts on every border, the brothers' new Merovingian king and their alliance with the Church.",
+  "original_sha256": "6618c147d1a882957e5839cfa48ef9cafebea9c3bd53ab266c344e1881162e7b",
+  "reviewed": "2026-12-02"
+ },
+ "1816": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Emperor Shomu decrees a colossal bronze Buddha for Nara — a sixteen-meter prayer to guard the realm after the plague years.",
+     "corrected": "Emperor Shomu, at his Shigaraki palace, decrees a colossal bronze Buddha — a prayer for the realm after the plague years, later moved to Nara."
+    }
+   },
+   "reason": "Edict issued at Shigaraki; project moved to Nara in 745.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Great Buddha Is Decreed",
+  "fit": "minor",
+  "notes": "Edict was issued at Shigaraki and the project began there before moving to Nara in 745; short description corrected. Height hedged (about 15 m today). Poem draws on the edict's actual phrases.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the edict: the wealth and power of the realm, the twig of grass and handful of earth, Gyoki's preaching, the move to Nara after fires and earthquakes.",
+  "original_sha256": "1fd9ffa6616ed5469fa1181b203fd13accd16e2b25fdfb312612010ec3d0799c",
+  "reviewed": "2026-12-02"
+ },
+ "1817": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Syria"
+    }
+   },
+   "reason": "Coup and civil war in Syria.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Caliphate Unravels",
+  "fit": "minor",
+  "notes": "Region corrected to Syria. Al-Walid's reputation hedged as partly hostile propaganda. 'Black banners rise in the east' in the short description anticipates 747 but is framed as foreshadowing; kept.",
+  "check": [
+   "Attribution of Qusayr Amra and Khirbat al-Mafjar to al-Walid II: debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the poet-caliph in the desert, the cousin in Damascus, the siege of al-Bakhra, Yazid's promises and quick death, Marwan marching south.",
+  "original_sha256": "6a30ad545e98f0f0845abccd2c69f0e7b75bd8bbd7f462be65e9b9f822313ebd",
+  "reviewed": "2026-12-02"
+ },
+ "1818": {
+  "title": "Three Poets, One Wine Shop",
+  "fit": "fits",
+  "notes": "The wine shop is Du Fu's own memory in Qian Huai (Expressing My Feelings); the first meeting was probably in Luoyang and the wine shop days were in the Liang-Song region. Dates 744 to 745 noted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Du Fu's remembering voice: the meeting, the Chuitai terrace, the hunt, the wine, the parting; the 'golden moment' framing made concrete.",
+  "original_sha256": "01a2fbcd6cb12a7757df73d488ce2c6dc1a343d665bc06d28413f8ff317c3f32",
+  "reviewed": "2026-12-02"
+ },
+ "1819": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Steppe",
+     "corrected": "Mongolia"
+    },
+    "description": {
+     "original": "The Uyghur Khaganate takes the steppe after the Turks fall — merchant-warriors ruling the grass sea from Ordu-Baliq.",
+     "corrected": "The Uyghur Khaganate takes the steppe after the Turks fall — horse-rich lords of the grasslands, soon to build their capital Ordu-Baliq."
+    }
+   },
+   "reason": "Ordu-Baliq built in the following years; khaganate in Mongolia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Uyghurs Rise",
+  "fit": "minor",
+  "notes": "Region refined to Mongolia. Short description placed rule 'from Ordu-Baliq' at the founding; the capital was built in the following years. Corrected. Dating note (744 vs 745).",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the three peoples' rising, the Uyghur khagan turning on his allies, the head sent to Chang'an, the new capital still to be built, the silk-for-horses future.",
+  "original_sha256": "65f05fdb55746fcfc7aea6da166ec18d4dade186fd6e6cc78e5a9459ae371564",
+  "reviewed": "2026-12-02"
+ },
+ "1820": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Central Asia",
+     "corrected": "Khurasan (Merv)"
+    }
+   },
+   "reason": "Rising near Merv in Khurasan.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Black Banners",
+  "fit": "minor",
+  "notes": "Region refined to Khurasan (Merv). Abu Muslim's origin disputed; hedged. The Umayyad white versus Abbasid black contrast is conventional; hedged as 'commonly said'.",
+  "check": [
+   "Name of the village (Safidhanj or similar): left out as uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the night of the rising, the named banners, the slogan, the gathering villages, the fires on rooftops, the march west.",
+  "original_sha256": "4b2ad004f3440b20600dd30ff2ee76e63380509bb683690cac51186538d99e17",
+  "reviewed": "2026-12-02"
+ },
+ "1821": {
+  "title": "The River of Blood",
+  "fit": "minor",
+  "notes": "Date firm (January 750). The river of blood image now refers both to the Zab drownings and to the reported massacre at Abu Futrus, which is hedged as reported. Ninety years of rule: 661 to 750, correct.",
+  "check": [
+   "Abu Futrus massacre: number killed and details uncertain; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the bridge over the Zab, drowned soldiers, Marwan's flight to Egypt, the feast under safe-conduct, the vengeance claimed for Husayn.",
+  "original_sha256": "1512eed2934ec97dcb1127f538756091273aa2327956819e744142c667d4b55a",
+  "reviewed": "2026-12-02"
+ },
+ "1822": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Captured Chinese papermakers bring their craft west after Talas — paper mills rise in Samarkand and Baghdad, and knowledge becomes cheap.",
+     "corrected": "After the battle of Talas, a later story says Chinese prisoners taught papermaking in Samarkand — paper spreads west and knowledge grows cheaper, though historians doubt the tale."
+    }
+   },
+   "reason": "Papermaker-prisoner story is an eleventh-century claim doubted by Bloom and others.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Paper Prisoners",
+  "fit": "minor",
+  "notes": "Short description presented the Talas prisoners as bringing papermaking west as fact; this is an eleventh-century claim doubted by modern historians (Bloom). Hedged in description, short description and poem. Du Huan's real testimony (weavers and painters in Kufa) added.",
+  "check": [
+   "Al-Tha'alibi's papermaker story: legend or partial truth, debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the battle and the defecting Karluks, the march of the prisoners, Du Huan's real record of craftsmen in Kufa, the paper story told centuries later and the paper already there.",
+  "original_sha256": "5925ed9c7995d829a191034772fc78fe7675bd01549d1042ff9dca8bcf58cd58",
+  "reviewed": "2026-12-02"
+ },
+ "1823": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Great Buddha of Todai-ji is dedicated at Nara — the eye-opening ceremony wakes sixteen meters of bronze before the whole court.",
+     "corrected": "The Great Buddha of Todai-ji is dedicated at Nara — the eye-opening ceremony wakes some fifteen metres of bronze before the whole court."
+    }
+   },
+   "reason": "Statue about 15 m today.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Eye-Opening",
+  "fit": "fits",
+  "notes": "Date firm. Height in the short description ('sixteen meters') changed to 'about fifteen metres' (YAML). Poem rewritten around the brush and cords preserved in the Shosoin.",
+  "check": [
+   "'Ten thousand monks' is the annal's figure; presented as such."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the unfinished gilding, the brush and the long cords, the court holding them, the foreign musicians, the eyes opening.",
+  "original_sha256": "393a634ea99e200bdd037d9e2094d03ea7252bf9a3f8ce570f39e3389f270867",
+  "reviewed": "2026-12-02"
+ },
+ "1824": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "753 CE",
+     "corrected": "754 to 756 CE"
+    }
+   },
+   "reason": "753 was the pope's journey; promise 754, gift 756.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Donation of Pepin",
+  "fit": "minor",
+  "notes": "YAML date 753 was the pope's journey; the promise was 754 and the gift 756. Date widened to '754 to 756 CE' (entry now sits slightly out of date order). 'A thousand years' of papal rule: 756 to 1870 is over eleven centuries; fine as approximate.",
+  "check": [
+   "Extent of territory promised at Quierzy: debated (document lost)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the pope crossing the Alps in winter, the anointing, the two campaigns, the keys laid on the tomb, the refusal to the Byzantine envoys.",
+  "original_sha256": "d87459c8b648385fae0ef7a19cbcacd92c2b32a06a03b7a40a2384732351d80e",
+  "reviewed": "2026-12-02"
+ },
+ "1825": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The General Turns His Coat",
+     "corrected": "The General at Court"
+    },
+    "description": {
+     "original": "The frontier general An Lushan readies his veteran armies against the Tang throne — the golden age about to shatter.",
+     "corrected": "An Lushan comes to court, weeps before Xuanzong and is loaded with new honours — the last chance to restrain the frontier general passes."
+    }
+   },
+   "reason": "An Lushan rebelled in December 755; in 754 he came to court and was honoured.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The General at Court",
+  "fit": "misfit",
+  "notes": "Title misfit: 'The General Turns His Coat' placed the rebellion in 754; An Lushan rebelled in December 755 (next entry). Retitled 'The General at Court' and refocused on his documented visit to Xuanzong at Huaqing Palace in early 754. Short description corrected.",
+  "check": [
+   "An Lushan's intentions in 754: debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Yang Guozhong's prediction, An's arrival and tears, the emperor's gifts, the hurried return north.",
+  "original_sha256": "a39aaea41be55ac79ead8ff28ed0db026a4e731119c9c422242b24a947f460d6",
+  "reviewed": "2026-12-02"
+ },
+ "1826": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "An Lushan marches on Chang'an — the High Tang shatters in eight years of rebellion; the golden age ends in refugee columns.",
+     "corrected": "An Lushan rises at Fanyang and marches south — the High Tang shatters in eight years of rebellion; the golden age ends in refugee columns."
+    }
+   },
+   "reason": "He marched south from Fanyang; Luoyang fell first, Chang'an in summer 756.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "An Lushan Rebels",
+  "fit": "minor",
+  "notes": "Short description said he 'marches on Chang'an'; he marched south from Fanyang, took Luoyang first, and Chang'an fell in summer 756. Corrected. Census figures hedged (registration collapse).",
+  "check": [
+   "Army size (sources give 150,000 to 200,000): hedged as 'perhaps'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the drums at Fanyang, the march south, the fall of Luoyang, the emperor's flight, Mawei, and Du Fu's broken state; the 'refugee columns' kept as image.",
+  "original_sha256": "10ef883e2bdf32e807fc6cb704560b97708f77522d76718ad310a59ec9695f4b",
+  "reviewed": "2026-12-02"
+ },
+ "1827": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Falcon of Andalusia",
+     "corrected": "The Falcon of Quraysh"
+    },
+    "description": {
+     "original": "Abd al-Rahman I, last of the Umayyads, lands in Spain and founds the emirate of Cordoba — exile becoming empire.",
+     "corrected": "Abd al-Rahman, a surviving Umayyad prince, lands in Spain and founds the emirate of Cordoba — exile becoming a kingdom."
+    }
+   },
+   "reason": "Epithet is Falcon of Quraysh; other Umayyads survived.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Falcon of Quraysh",
+  "fit": "minor",
+  "notes": "Title said 'Falcon of Andalusia'; the epithet in the sources is Saqr Quraysh, Falcon of Quraysh. Retitled. Short description called him 'last of the Umayyads'; other Umayyads survived. Corrected. Landing in 755, victory 756.",
+  "check": [
+   "Escape anecdotes (Euphrates swim, brother's death): from later chronicles; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the river crossing, the years among the Berbers, Badr's mission, the landing, the battle outside Cordoba, the palm-tree poem.",
+  "original_sha256": "c940d5b781aee62946381fe6b32cbdf35c7f2e89343a24e57f4784c7b430f2a2",
+  "reviewed": "2026-12-02"
+ },
+ "1828": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "760 CE",
+     "corrected": "c. 760 CE (disputed)"
+    },
+    "description": {
+     "original": "Sibawayh is born — the Persian scholar whose Book will fix Arabic grammar for thirteen centuries.",
+     "corrected": "Sibawayh is born near Shiraz — the Persian scholar whose Book will fix Arabic grammar for more than twelve centuries."
+    }
+   },
+   "reason": "Birth year unknown; Book used for over twelve centuries.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "A Grammar Is Born",
+  "fit": "minor",
+  "notes": "Birth year unknown; YAML date changed to 'c. 760 CE (disputed)'. Short description said the Book would fix grammar 'for thirteen centuries'; changed to 'more than twelve'. Poem's witness voice replaced.",
+  "check": [
+   "Hornet Question debate: told in later sources, details legendary; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the boy from Fars, the move to Basra, al-Khalil's circle, the Book, the defeat in Baghdad and early death; the 'thirteen centuries' line removed.",
+  "original_sha256": "466a172cf90b33278814e504ff012076d6d9d2b0076b11cb4ecdf63ffa30e66c",
+  "reviewed": "2026-12-02"
+ },
+ "1829": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Al-Mansur founds Baghdad in a perfect circle — the City of Peace that will become the greatest city on earth.",
+     "corrected": "Al-Mansur founds Baghdad as a perfect circle — the City of Peace that will soon be one of the greatest cities on earth."
+    }
+   },
+   "reason": "Baghdad became one of the largest cities, alongside Chang'an and Constantinople.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Round City",
+  "fit": "minor",
+  "notes": "Date firm. Short description called it 'the greatest city on earth'; it became one of the largest, alongside Chang'an and Constantinople. Corrected. Dimensions and worker numbers hedged.",
+  "check": [
+   "Diameter of the Round City: reconstructions differ (about 2 to 2.6 km); hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the outline walked in ash, the astrologers' moment, the four gates named for the provinces, the green dome at the centre, the city spilling outside its circle.",
+  "original_sha256": "23a8e661870e6ec3a7ec0ecae267511538332831f53b11d42c8544510c3500b5",
+  "reviewed": "2026-12-02"
+ },
+ "1830": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "763 CE",
+     "corrected": "8th century CE (approximate)"
+    },
+    "description": {
+     "original": "Chenla builders raise brick temple towers along the Mekong — the first Khmer sacred architecture, before Angkor.",
+     "corrected": "Khmer builders raise brick temple towers along the Mekong — the pre-Angkorian tradition, begun at sites like Sambor Prei Kuk, that leads to Angkor."
+    }
+   },
+   "reason": "No event known for 763; brick towers of Sambor Prei Kuk are early seventh century; not the first Khmer sacred architecture.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Brick Towers of Sambor",
+  "fit": "misfit",
+  "notes": "Date misfit: no event is known for 763, and the best-known brick towers (Sambor Prei Kuk) are early seventh century. YAML date widened to '8th century CE (approximate)' and short description corrected ('first Khmer sacred architecture' was wrong; brick temples go back to the sixth and seventh centuries). Entry recast as the eighth-century temple-building tradition.",
+  "check": [
+   "Identification of Shambhupura with Sambor (Kratie): standard but based on inscriptions; hedged.",
+   "Jayadevi inscription of 713 'hard times': widely cited; check wording before quoting."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the brick kiln, the sandstone lintel, the Shiva linga inside, Sanskrit praise and Old Khmer lists of fields and workers, the river, Angkor still to come.",
+  "original_sha256": "0282a048785b855c888726d5de02d24d3c634cd69aa79b5408a5b6805bba2ae1",
+  "reviewed": "2026-12-02"
+ },
+ "1831": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Britain",
+     "corrected": "Britain (York)"
+    },
+    "description": {
+     "original": "Alcuin teaches at York's great library-school — the light of the North, keeping learning alive for a continent.",
+     "corrected": "Alcuin takes charge of York's cathedral school and library — the light of the North, which will soon help light Charlemagne's court."
+    }
+   },
+   "reason": "York school did not alone keep learning alive for a continent; region York.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1794-1833 (delegated run)"
+  },
+  "title": "The Schoolmaster of York",
+  "fit": "minor",
+  "notes": "Region refined to Britain (York). Short description and poem said York kept learning alive 'for a continent' and 'while the continent stumbled'; overstated, corrected. Dating note added (767 or 778).",
+  "check": [
+   "Exact list of authors in Alcuin's York poem: summarised, check against Godman's edition before quoting."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Aelberht's books, the library list, the pupils from Frisia, Easter tables and grammar, Alcuin's affection for his students; the 'continent stumbled' claim removed.",
+  "original_sha256": "b397a9c99e3d917f609f110bc5df5ac3d836f819065af20ce17972bd595ddbd4",
+  "reviewed": "2026-12-02"
+ },
+ "1832": {
+  "title": "Charlemagne Takes the Crown",
+  "fit": "minor",
+  "notes": "Date firm; birth year disputed, Dating note added. Poem said 'I watched the coronation' as if one ceremony; the brothers were made kings separately at Noyon and Soissons. 'He could barely write his name' adjusted to Einhard's account (could read, could not learn to write). Short description fine.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: two ceremonies in two cities, the divided map, the mother between the brothers, the Aquitaine revolt, Einhard's writing tablets.",
+  "original_sha256": "1e9de33d393fb3dfde0fc445f8e1cae7aaf98470ae08b0fef8622d87a27fdb7b",
+  "reviewed": "2026-12-02"
+ },
+ "1833": {
+  "title": "The Sole King",
+  "fit": "fits",
+  "notes": "Date firm. Poem's 'conveniently for history' hint of foul play removed (no source suggests it). 'Saracens' moved to their correct later date (778). Witness voice replaced.",
+  "check": [
+   "Fate of Carloman's sons after 774: unknown; stated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the death at Samoussy, the nobles riding to Corbeny, the widow's flight to Pavia, the returned Lombard bride, the wars to come.",
+  "original_sha256": "498f03d9c6813b598d9df7df378df90ba22bdafd2bb238103ac6a53674dd44e1",
+  "reviewed": "2026-12-02"
  }
 }
