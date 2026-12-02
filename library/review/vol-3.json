@@ -5566,5 +5566,732 @@
   "poem_change": "Rewritten; kept the doubters, the believers and the faith set on stone, added the Year of Sorrow, the prayers, Abu Bakr's answer and framed the journey as he told it and as his followers believed.",
   "original_sha256": "767dd8275f86d59aa8d3334e53c18e3d604c47ced5af373cfcb6d5143561e317",
   "reviewed": "2026-12-01"
+ },
+ "1714": {
+  "title": "The Pledges at Aqaba",
+  "fit": "minor",
+  "notes": "Serves its era. The poem folded two pledges (621 and 622) into one night and ended with a modern exaggeration ('a billion times a day'). Rewritten around both pledges and the kinship logic of protection.",
+  "check": [
+   "Numbers at the second pledge (seventy-three men and two women) are traditional."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: both pledges, the danger of a man without protection, Yathrib's feud and need for an arbiter; removed the modern 'billion times a day' line.",
+  "original_sha256": "21d7df73d29a71306e182824a37a5855b5699c83b21647d6a1d27c7143e46baf",
+  "reviewed": "2026-12-01"
+ },
+ "1715": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The flight from Mecca to Medina — hidden in a cave, crossing into a new city and a new calendar, Year One of Islam.",
+     "corrected": "The flight from Mecca to Medina — three nights hidden in a cave, then a new city; the Islamic calendar would later count its years from this journey."
+    }
+   },
+   "reason": "The Islamic calendar was adopted about 638 under Umar, not at the Hijra.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Hijra",
+  "fit": "minor",
+  "notes": "Serves its era. The spider's web is a later tradition and the calendar was adopted about 638 under Umar, not at once. Poem rewritten to mark both and keep the cave and the Emigrants.",
+  "check": [
+   "Exact arrival date at Quba (traditions vary within September 622)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Ali in the bed, three nights in the cave, the indirect coastal route, Quba; the spider's web marked as a later story; the calendar noted as counted from this journey later.",
+  "original_sha256": "954808fe0906b60f96d2d8b0861943e19c52e157b5a1acca12fb4bfe48902e3b",
+  "reviewed": "2026-12-01"
+ },
+ "1716": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "623 CE",
+     "corrected": "c. 622 to 627 CE (disputed)"
+    },
+    "description": {
+     "original": "Muhammad writes the Charter of Medina, binding tribes and faiths into one community — the unglamorous legal plumbing of a new society.",
+     "corrected": "A written pact binds the Emigrants, the clans of Medina and their Jewish allies into one community — the unglamorous legal plumbing of a new society; its date is debated."
+    }
+   },
+   "reason": "Date of the Medina document disputed (622/623 vs a compilation up to about 627).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The City of the Charter",
+  "fit": "minor",
+  "notes": "Serves its era. 'First constitution of the new faith' kept as a hedge only; the document's date is debated (622/623 vs a compilation up to about 627). YAML date widened.",
+  "check": [
+   "Whether the text is one document or several agreements joined together."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: blood money, ransoms, sanctuary, believers with their Jewish allies 'each to their own religion', and the open dating question; kept the plumbing image.",
+  "original_sha256": "893c144e8a08b692bf3c94a544d964f680e8d209c5d28206e0bc684c5954ff03",
+  "reviewed": "2026-12-01"
+ },
+ "1717": {
+  "title": "The Wells of Badr",
+  "fit": "fits",
+  "notes": "Fits its era. Light revision: the caravan raid that became a battle, the wells, the single combats, the Qur'anic 'Criterion'; numbers marked as traditional.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: caravan raid turned battle, the wells, the opening duels, casualties and captives, and the duty of revenge left to Mecca.",
+  "original_sha256": "e3f453747ce37f2d11dce835ccc30094ccef43cab32a02675caac05be6422f93",
+  "reviewed": "2026-12-01"
+ },
+ "1718": {
+  "title": "The Hill of Uhud",
+  "fit": "fits",
+  "notes": "Fits its era. Light revision: Khalid's cavalry, Hamza's death, Hind, the lesson of obedience; kept the plunder lesson.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: added the archers' order, Khalid's cavalry from behind, Hamza's death and Mecca's choice not to march on Medina.",
+  "original_sha256": "065d84edbd7462dab141fcead1e14c5a188c0f3f28fbfbbee0ae3ecf14acc4a6",
+  "reviewed": "2026-12-01"
+ },
+ "1719": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Avars and Persians besiege Constantinople together, but the triple walls and Greek fire hold — the city survives its darkest hour.",
+     "corrected": "Avars by land and Persians stranded across the strait besiege Constantinople; the walls and the fleet hold — the city survives its darkest hour."
+    }
+   },
+   "reason": "No Greek fire in 626 (first used about 672); the Persians could not cross from Chalcedon.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Walls Hold",
+  "fit": "minor",
+  "notes": "Serves its era, but Greek fire is anachronistic (first used about 672) and the Persians did not attack by sea; they were stranded at Chalcedon. Poem and YAML short description corrected.",
+  "check": [
+   "The Akathist Hymn's link to 626 is a later tradition; the hymn may be older."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: removed Greek fire; the Slav canoes sunk in the Golden Horn, the Persians stranded at Chalcedon, Sergius with the icon on the walls.",
+  "original_sha256": "6acab6967cd71e806f7b4fb65a52aac05619e23b86ce4803f33cc866a320dff7",
+  "reviewed": "2026-12-01"
+ },
+ "1720": {
+  "title": "The Trench",
+  "fit": "fits",
+  "notes": "Fits its era. Light revision; the siege's aftermath (Qurayza) added to the description with the scholarly debate; numbers marked as traditional.",
+  "check": [
+   "Year of the siege (627 in most sources; some put it in 626)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Salman's idea, the gap between lava fields, the single crossing by Amr ibn Abd Wudd, the cold wind and the coalition's quarrels; kept the shovel image.",
+  "original_sha256": "8f7cba23b7dd6139cc0382b9bc31a72294c7797d9db88b8cb3bc2fb4f8dad788",
+  "reviewed": "2026-12-01"
+ },
+ "1721": {
+  "title": "The Truce of Hudaybiyyah",
+  "fit": "fits",
+  "notes": "Fits its era. Light revision: pilgrims with sheathed swords rather than 'unarmed'; the oath under the tree; the returned fugitive; al-Zuhri's claim marked as a traditional estimate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: pilgrims with only sheathed swords, the oath under the tree, the struck-out title in the treaty, Abu Jandal sent back in chains; 'Muhammad smiled' replaced.",
+  "original_sha256": "ff144de476714bebf007a0ad51475925577358d0e64ca3ca3e094d26eb666e78",
+  "reviewed": "2026-12-01"
+ },
+ "1722": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "629 CE",
+     "corrected": "629 or 630 CE (disputed)"
+    },
+    "description": {
+     "original": "Heraclius crushes Persia and restores the True Cross to Jerusalem — the triumphant reversal of fifteen years of defeat.",
+     "corrected": "Heraclius defeats Persia and restores the True Cross to Jerusalem (630, some say 629) — a triumphant reversal of years of defeat, soon overshadowed."
+    }
+   },
+   "reason": "Restoration of the Cross dated 21 March 630 by most, 629 by some.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Cross Comes Home",
+  "fit": "minor",
+  "notes": "Serves its era. Restoration date debated (630 vs 629); 'bells from every church' is anachronistic. Poem rewritten; YAML date changed to '629 or 630 CE (disputed)'.",
+  "check": [
+   "Restoration date 630 vs 629."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Nineveh, Dastagerd, Khosrow's fall at his nobles' hands, the treaty, the procession through the Golden Gate of Jerusalem; bells replaced by wooden boards; ends on the coming storm from the south.",
+  "original_sha256": "533d39b0887adb36909551b5ee377ed85dae45baa7b5922f7cade8cdf4384f56",
+  "reviewed": "2026-12-01"
+ },
+ "1723": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Muhammad enters Mecca peacefully with ten thousand followers, clears the idols from the Kaaba, and forgives the city that exiled him.",
+     "corrected": "Muhammad enters Mecca with ten thousand followers, clears the idols from the Kaaba, and pardons nearly all of the city that exiled him."
+    }
+   },
+   "reason": "A few named people were excluded from the amnesty.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "Mecca Opens Its Gates",
+  "fit": "minor",
+  "notes": "Serves its era. 'He forgave them all' overstated: a short list of named people was excluded, though several were later pardoned. The 360 idols are traditional. Poem rewritten.",
+  "check": [
+   "Number of people excluded from the amnesty (lists differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the broken truce, Abu Sufyan's submission, a single skirmish, the idols destroyed, the near-total amnesty, Bilal on the roof, and Hunayn still ahead.",
+  "original_sha256": "e14a4109d0db586e85a16e5a38d94d3d549341d92907a009d38da141fda54d44",
+  "reviewed": "2026-12-01"
+ },
+ "1724": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Tribes stream into Medina from across Arabia to pledge allegiance — a peninsula choosing its leader after watching him conquer without cruelty.",
+     "corrected": "Tribes from across Arabia come to Medina to make terms — a peninsula weighing faith, fear and interest after Mecca and Tabuk."
+    }
+   },
+   "reason": "Submission came with pressure as well as persuasion; delegations spread over years 8 to 10.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Year of Delegations",
+  "fit": "minor",
+  "notes": "Serves its era. 'No one ordered them, no army forced them' oversimplified: the delegations came after Mecca, Hunayn and Tabuk, with pressure as well as persuasion, and some submissions proved shallow. Poem rewritten.",
+  "check": [
+   "Which delegations truly came in year nine (reports scatter them over years eight to ten)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: named delegations (Ta'if, Najran, Yemen, Musaylima's people), the mix of faith, fear and interest, and the hint of the rebellions to come.",
+  "original_sha256": "ce408183882b3cd7cf9772d3e8b181efdc02c2f0a1950438a0a05355e32b7a13",
+  "reviewed": "2026-12-01"
+ },
+ "1725": {
+  "title": "The Farewell Sermon",
+  "fit": "minor",
+  "notes": "Serves its era. The sermon survives in differing versions; the equality line is in some, not all; 'head on Aisha's lap' is the Sunni account, while Shia accounts give Ali a central place. Poem hedges both.",
+  "check": [
+   "Crowd size at Arafat (traditional figures vary widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the standing at Arafat, the end of blood feuds and interest, the equality passage marked as one telling among several, the death in June told without choosing between Sunni and Shia accounts.",
+  "original_sha256": "3f35c82dcb10ed120e34ab080bdeaf17f4a2dd6ecfd1fd6b2ef7819dc683511d",
+  "reviewed": "2026-12-01"
+ },
+ "1726": {
+  "title": "The First Successor",
+  "fit": "minor",
+  "notes": "Serves its era. Added the Saqifa meeting and both Sunni and Shia views of the succession, which the poem had omitted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Saqifa meeting, Umar's pledge, Ali's absence and the Shia view, the rival prophets and Yamama.",
+  "original_sha256": "d467b4583268592854adebb3e4b410be65ba987f36ffcda1f425349565d3adfb",
+  "reviewed": "2026-12-01"
+ },
+ "1727": {
+  "title": "The Sword of God",
+  "fit": "minor",
+  "notes": "Serves its era. Added al-Muthanna and the Persian collapse; the battle list is uncertain because Sayf ibn Umar's account is considered unreliable.",
+  "check": [
+   "Existence and order of the battles of Ullays and the River."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: al-Muthanna and the Shayban, the surrender of al-Hira, the Persian court in chaos, the desert crossing to Syria; legend and record distinguished.",
+  "original_sha256": "3d1995f29f54adf231d3bd3618447c4b88e241829f23a509f1cb57c7324b477a",
+  "reviewed": "2026-12-01"
+ },
+ "1728": {
+  "title": "The Just Caliph",
+  "fit": "minor",
+  "notes": "Serves its era. 'Justice, he said, is the foundation of the state' is an unsourced quote and removed; reforms credited to Umar may be partly later. Poem rewritten.",
+  "check": [
+   "Year of the diwan's founding (about 636 to 641)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the diwan and stipends by precedence, garrison towns, land kept as revenue, Persian and Greek clerks; removed an unsourced quotation.",
+  "original_sha256": "e9b587306e583a9eb4b017a043d166ff86deeffb653d8a9d7eb1b0187239426b",
+  "reviewed": "2026-12-01"
+ },
+ "1729": {
+  "title": "Damascus Falls",
+  "fit": "minor",
+  "notes": "Serves its era. 'Belonged to the caliphate for a thousand years' wrong: the caliphate left Damascus in 750; Muslim rule continued. 'Oldest city in the world' contested. The two-gate entry is a tradition. Poem rewritten.",
+  "check": [
+   "Exact surrender date (September 635 commonly given)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the two-gate tradition, the treaty keeping churches, the brief withdrawal before Yarmouk, the later mosque; removed 'thousand years' error.",
+  "original_sha256": "9dd45e0d846745d335256f17304b4ea5b73b21d42d00bf7f8301ab0f5a12f01a",
+  "reviewed": "2026-12-01"
+ },
+ "1730": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "In a dust storm at Yarmouk, the Byzantine army of the East is annihilated — Syria and Palestine pass to the Muslims in a single day.",
+     "corrected": "Over six days by the Yarmouk River the Byzantine army of the East is destroyed — Syria and Palestine pass to the Muslims."
+    }
+   },
+   "reason": "The battle lasted about six days.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Day of Yarmouk",
+  "fit": "minor",
+  "notes": "Serves its era. The battle lasted about six days, not a single afternoon; the dust storm and Heraclius's farewell are traditions. Poem rewritten.",
+  "check": [
+   "Army sizes (modern estimates vary widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: six days not one afternoon; Vahan, the Ghassanids, the ravines of the Raqqad, the women in the camp; storm and farewell marked as tradition.",
+  "original_sha256": "9795dc0226f8206c5e8902a224552e6e2fcff2ee8be0a026167bbff15125091d",
+  "reviewed": "2026-12-01"
+ },
+ "1731": {
+  "title": "The Elephants of Qadisiyya",
+  "fit": "minor",
+  "notes": "Serves its era. The year is disputed (636 to 638) and the elephant details are traditional; poem rewritten with Rustam, the royal banner and Ctesiphon to come.",
+  "check": [
+   "Year of the battle (636, 637 or 638)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Rustam and the envoy who would not bow, elephants and the cut girths, the captured royal banner, the road to Ctesiphon.",
+  "original_sha256": "f00624bed73fdc55854681ab7d2e1c7fc731aeab9ee78121dc7f746d7d7de0d0",
+  "reviewed": "2026-12-01"
+ },
+ "1732": {
+  "title": "The Caliph Walks In",
+  "fit": "minor",
+  "notes": "Serves its era. Date disputed (637 vs 638); the covenant's text and the patched-cloak and camel details are later traditions. Poem hedges them.",
+  "check": [
+   "Surrender year 637 or 638; authenticity of the covenant text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Sophronius, the camp at al-Jabiya, the covenant, the prayer outside the Holy Sepulchre marked as later tradition, Jews returning to pray.",
+  "original_sha256": "0d60f63e019cc3881f191cc27297305a2e425b1b8cb4cc9c6a3f559d793b86c5",
+  "reviewed": "2026-12-01"
+ },
+ "1733": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Amr ibn al-As takes the Babylon fortress and begins the conquest of Egypt — the Nile's grain about to feed a new empire.",
+     "corrected": "Amr ibn al-As crosses Sinai into Egypt and besieges the Babylon fortress, which falls in 641 — the Nile's grain about to feed a new empire."
+    }
+   },
+   "reason": "Babylon fortress fell April 641.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Road to Alexandria",
+  "fit": "minor",
+  "notes": "Serves its era. The fortress fell in April 641, not in 640; the army came overland across Sinai, not 'down the Nile'. The 'against orders' letter is a tradition. Poem and YAML short description corrected.",
+  "check": [
+   "Size of Amr's first force (about 3,500 to 4,000 in tradition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: across Sinai to Pelusium, Heliopolis, the long siege of Babylon into 641, the letter story marked as tradition, Copts divided from Constantinople.",
+  "original_sha256": "53cea1e3ccce67787417726fb44e5721a086f457c3d9c7dff538db3c9f323248",
+  "reviewed": "2026-12-01"
+ },
+ "1734": {
+  "title": "Alexandria Surrenders",
+  "fit": "minor",
+  "notes": "Serves its era. Added the eleven-month armistice, the evacuation in 642, the brief Byzantine recapture of 645 and the late, doubtful library-burning legend.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the patriarch-governor signing at Babylon, the year's armistice, the garrison sailing away in 642, the canal to Arabia, and the 645 return foreshadowed.",
+  "original_sha256": "78ced9cf3c082739f13e596e62f1afbfa25a06a0419222d380b5a972440c42ba",
+  "reviewed": "2026-12-01"
+ },
+ "1735": {
+  "title": "The Victory of Victories",
+  "fit": "fits",
+  "notes": "Fits its era. Light revision: al-Nu'man's death, the feigned retreat (traditional), the nobles making separate peace; 'four hundred years' kept (Sasanians from 224).",
+  "check": [
+   "Year (642 most common; 641 or 643 in some sources)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: entrenched Persians, feigned retreat, al-Nu'man's death and Hudhayfa's command, the provinces coming to terms one by one.",
+  "original_sha256": "41c00b1a0a4bf2e544e1d648c32b9f323fa200b65ce1de9c716b655c1ebf6cdd",
+  "reviewed": "2026-12-01"
+ },
+ "1736": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "643 CE",
+     "corrected": "645 CE"
+    },
+    "description": {
+     "original": "Xuanzang returns to Chang'an after sixteen years in India with 657 Buddhist scriptures — the treasure of a lifetime's pilgrimage.",
+     "corrected": "Xuanzang returns to Chang'an in 645 after about sixteen years abroad with 657 Buddhist texts — the treasure of a lifetime's pilgrimage."
+    }
+   },
+   "reason": "Xuanzang reached Chang'an in early 645 (643 is about when he left India).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Pilgrim Comes Home",
+  "fit": "misfit",
+  "notes": "Date misfit: Xuanzang reached Chang'an in early 645, not 643 (643 is roughly when he left India); Taizong received him at Luoyang. YAML date corrected to 645 CE; the entry now sits slightly out of date order (after 1735 at 642 and before 1737 at 644). Poem rewritten.",
+  "check": [
+   "Number of pack horses (biography gives about twenty)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the secret departure against the ban, Nalanda, the train of pack horses, Taizong at Luoyang offering office, the monk choosing translation.",
+  "original_sha256": "c3929b4066d461fcf116a94d286eb252de1be745b2af1fa56eba44ea124d472e",
+  "reviewed": "2026-12-01"
+ },
+ "1737": {
+  "title": "The Caliph Is Stabbed",
+  "fit": "minor",
+  "notes": "Serves its era. 'Poisoned dagger' is not in the main sources (a two-bladed dagger); the council of six added. The relief that the killer was no Muslim is from a report in al-Bukhari.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: two-bladed dagger, the slave's tax grievance, the council of six; the dying words given as a report.",
+  "original_sha256": "044d5943641ee27c5967bc276309d7e474f5603916f519d4d421a6f1992c1962",
+  "reviewed": "2026-12-01"
+ },
+ "1738": {
+  "title": "The Taika Reform",
+  "fit": "minor",
+  "notes": "Serves its era. The poem presented census, code and capital as instant; the reform edict's text is debated and much came later (670 register, 701 code). Poem rewritten.",
+  "check": [
+   "How much of the 646 edict is genuine (Taika Reform debate)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the killing during the Korean envoys' ceremony as told in the Nihon Shoki, Emishi's burning house, the first era name, the move to Naniwa, and the question of how much changed at once.",
+  "original_sha256": "853bef6f28b7fbc106511b1beac2cffe31c22baa347f83d28abf62519337a26f",
+  "reviewed": "2026-12-01"
+ },
+ "1739": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "646 CE",
+     "corrected": "646 to 648 CE"
+    },
+    "description": {
+     "original": "Emperor Taizong writes the preface to Xuanzang's travel record, and imperial favor sends Buddhism soaring across China.",
+     "corrected": "Xuanzang presents his travel record (646) and Emperor Taizong writes a preface for his translations (648) — imperial favour for the pilgrim's books."
+    }
+   },
+   "reason": "Taizong's preface (648) was for the translations, not the travel record (646).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Emperor's Eulogy",
+  "fit": "minor",
+  "notes": "Serves its era, but Taizong's preface (648) was for Xuanzang's translations, not for his travel record (presented 646). YAML date widened to 646 to 648 CE and short description corrected; 'monasteries rose like mushrooms' removed.",
+  "check": [
+   "Scale of Taizong's late ordinations (figures in the sources not checked here)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the 646 record presented and the preface first refused, the 648 preface for the translations, the crown prince's record, the later stele in Wang Xizhi's characters; removed the exaggerated monastery boom.",
+  "original_sha256": "5e4b66cba443f86ca58911ebb853f17be0e416b38075e3814499cbd9f0c75468",
+  "reviewed": "2026-12-01"
+ },
+ "1740": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Harsha holds his final almsgiving at Prayag, giving away everything, and dies — his empire dying with him.",
+     "corrected": "Harsha holds his last recorded almsgiving at Prayag about 643, giving away everything; at his death about 647 his realm falls apart."
+    }
+   },
+   "reason": "Last recorded assembly about 643; death about 647; Harsha was not the last Buddhist emperor.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "Harsha's Last Assembly",
+  "fit": "minor",
+  "notes": "Serves its era. The last recorded assembly was about 643, not just before his death about 647; 'India's last great Buddhist empire' is wrong (Harsha was eclectic; the Pala empire came later). Poem and YAML short description corrected.",
+  "check": [
+   "Death year 647 vs 648."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the assembly placed in 643 with Xuanzang present, gifts to Buddhists, Brahmins and the poor, the borrowed garment from his sister, his death four years later and the usurping minister; removed the 'last Buddhist empire' error.",
+  "original_sha256": "9e937f727a4e16af16bdfb09b6a787c916f54ea3b855a1b3986b406f818abb9f",
+  "reviewed": "2026-12-01"
+ },
+ "1741": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Queen Seondeok of Silla plays Tang China against her rival kingdoms — a woman ruler out-thinking warrior kings.",
+     "corrected": "Queen Seondeok of Silla seeks Tang help against her rivals, survives an emperor's scorn, and dies during Bidam's revolt, which her general Kim Yu-sin crushes."
+    }
+   },
+   "reason": "The Tang alliance was sealed in 648 after Seondeok's death.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Queen's General",
+  "fit": "minor",
+  "notes": "Serves its era, but the poem had her already 'letting China do the bleeding': the Tang alliance was sealed in 648 after her death, and she died during Bidam's revolt suppressed by Kim Yu-sin. Poem and YAML short description corrected.",
+  "check": [
+   "Cheomseongdae's dating to her reign is traditional; the burning-kite story is from Kim Yu-sin's biography in the Samguk sagi and may be legend."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the lost fortresses of 642, Taizong's insult, the Hwangnyongsa pagoda, Bidam's revolt and Kim Yu-sin, the alliance still to come.",
+  "original_sha256": "0980d8059c30be0ae92db531e0f910d75b1f5370035281d7db13b716710a477d",
+  "reviewed": "2026-12-01"
+ },
+ "1742": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Taizong, the model Tang emperor, dies — and in the palace shadows his widow Wu Zetian is already preparing her climb to power.",
+     "corrected": "Taizong, the model Tang emperor, dies; one of his low-ranking consorts, Wu, goes to a convent — and will return to the palace within two years."
+    }
+   },
+   "reason": "Wu was a low-ranking consort, not Taizong's widow-empress; 'already counting' is from hostile sources.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Good Emperor Dies",
+  "fit": "minor",
+  "notes": "Serves its era. Wu was a low-ranking consort, not 'his widow', and was sent to a convent; the claim she was 'already counting' comes from hostile later histories. Poem and YAML short description corrected.",
+  "check": [
+   "Year of Wu's return to the palace (650 to 652)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: death at the mountain palace, the Xuanwu Gate past, Wei Zheng's mirror, the failed Korean war, Wu sent to the convent, and a caution about later historians' bias.",
+  "original_sha256": "7e1c298afa59f7e44c6c39b971f184b4cf4d815d9c669147c0f980214fd238dd",
+  "reviewed": "2026-12-01"
+ },
+ "1743": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "650 CE",
+     "corrected": "c. 650 CE (disputed)"
+    },
+    "description": {
+     "original": "The Khazar khanate rises between the Black and Caspian seas, growing rich taxing the trade roads between East and West.",
+     "corrected": "The Khazar khanate rises between the Black and Caspian seas as the Western Turk empire breaks up, and defeats an Arab army at Balanjar."
+    }
+   },
+   "reason": "Khazar origin date disputed; trade wealth is later.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Khazars Rise",
+  "fit": "minor",
+  "notes": "Serves its era, but the poem placed later Khazar trade wealth in 650 and said they 'never needed a capital' (they had Balanjar, Samandar, later Atil); the abacus is anachronistic. YAML date marked c. 650 (disputed); poem rewritten.",
+  "check": [
+   "Date of the Battle of Balanjar (650 to 653)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Western Turk collapse, the Bulgars driven west, the Arab defeat at Balanjar, the winter and summer pastures; trade wealth placed later; removed the abacus and 'no capital' errors.",
+  "original_sha256": "c1fcbce5672f640360dc9fdc4180fac532a953543f0d138a5abd7decdb01ee8f",
+  "reviewed": "2026-12-01"
+ },
+ "1744": {
+  "title": "The Last Shah Falls",
+  "fit": "fits",
+  "notes": "Fits its era. Light revision: the governor's possible role, the son in China and the Yazdegerdi era; 'shah' kept as the YAML title.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the long flight east, the governor's betrayal, the mill, Peroz going to China, the Parsi calendar still counting from his reign.",
+  "original_sha256": "d5a81f435db2e81cc41b7c3326b59b56a754bfdca012c5fbe31a3ede5788b805",
+  "reviewed": "2026-12-01"
+ },
+ "1745": {
+  "title": "The Book Is Fixed",
+  "fit": "minor",
+  "notes": "Serves its era. 'A child in Jakarta and a scholar in Cairo read the same words' is true of the consonantal text but overlooks the canonical variant readings; date of the codex varies (about 650 to 656). Poem rewritten with hedges.",
+  "check": [
+   "Exact year of the Uthmanic recension (traditions vary from 645 to 653)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Hudhayfa's warning, Hafsa's sheets, Zayd's committee, Ibn Mas'ud's objection, the undotted script, copies sent out and others burned, the canonical readings that survive.",
+  "original_sha256": "09455761fa227a2329de2ba1c11eb3762c10320d1d6e7414bf83f8c77e8ae556",
+  "reviewed": "2026-12-01"
+ },
+ "1746": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "653 CE",
+     "corrected": "655 CE"
+    },
+    "description": {
+     "original": "Wu Zetian becomes empress and begins her patient, unstoppable climb toward the throne itself.",
+     "corrected": "Wu Zetian is raised to empress in 655 over the protests of senior ministers, and begins her climb toward the throne itself."
+    }
+   },
+   "reason": "Wu became empress in late 655.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Empress in Waiting",
+  "fit": "misfit",
+  "notes": "Date misfit: Wu became empress in late 655, not 653. YAML date corrected to 655 CE. The poem's 'concubine, one of many' framing kept, with the hostile sources marked. Poem rewritten.",
+  "check": [
+   "The infant daughter story (from hostile histories; many modern historians doubt it)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the deposition of Empress Wang and Consort Xiao, Chu Suiliang's protest on the palace steps, Gaozong's illness and her growing role, and the bias of the histories; kept the image of patient water.",
+  "original_sha256": "0bf429a64d2199f78a78c93a1f4c9c0310ef2a1c036bd139d79628621a7cc58f",
+  "reviewed": "2026-12-01"
+ },
+ "1747": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Muawiya's fleet destroys the Byzantine navy off Lycia — the Mediterranean is no longer Rome's lake.",
+     "corrected": "An Arab fleet defeats the Byzantine navy and the emperor himself off Lycia — the Mediterranean is no longer Rome's lake."
+    }
+   },
+   "reason": "Fleet commanded by Abdallah ibn Sa'd; Constans II present.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Battle of the Masts",
+  "fit": "minor",
+  "notes": "Serves its era. 'Muawiya's fleet' simplified: the commander was Abdallah ibn Sa'd; Constans II was present and fled in disguise; the year is 654 or 655. Poem rewritten.",
+  "check": [
+   "Year (654 or 655; some Arabic traditions earlier)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Egyptian and Syrian ships, Greek and Coptic sailors, ships lashed together, the emperor escaping in another man's cloak; the halt caused by civil war noted.",
+  "original_sha256": "83fcf4c97f24cca421bfe8ccd6efbdbf76afe5295cafbe5d6c746f64d3ee7f65",
+  "reviewed": "2026-12-01"
+ },
+ "1748": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Basra)"
+    }
+   },
+   "reason": "The Battle of the Camel was fought near Basra, Iraq.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Camel's Day",
+  "fit": "minor",
+  "notes": "Serves its era. The battle was at Basra in Iraq, not Arabia: YAML region corrected. Added Uthman's murder as cause, Talha and al-Zubayr, and Ali's treatment of Aisha.",
+  "check": [
+   "Casualty figures (traditional, widely varying)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Uthman's murder, the demand for vengeance, the men dying at the camel's bridle, Talha and al-Zubayr killed, Aisha sent home with honour.",
+  "original_sha256": "1f1d63ed7010d1f01a595ef850b9761626b36bd269477fda970a1e18f1e92508",
+  "reviewed": "2026-12-01"
+ },
+ "1749": {
+  "title": "The Arbitration at Siffin",
+  "fit": "fits",
+  "notes": "Fits its era. Light revision: added Ammar ibn Yasir, the Kharijite slogan and Nahrawan; arbitration date and place disputed.",
+  "check": [
+   "Arbitration date (658 or 659) and place (Dumat al-Jandal or Adhruh)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: weeks of skirmishing, Ammar's death, pages of the Qur'an on lances, the two arbitrators, the Kharijite cry 'no judgment but God's'.",
+  "original_sha256": "f7935dca047d716a2daa7ba6a8f29d760c7aa5b63be26de93c8278378f56db3e",
+  "reviewed": "2026-12-01"
+ },
+ "1750": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "Central Asia"
+    },
+    "description": {
+     "original": "Tang armies crush the Western Turks and plant garrisons at the Pamir Mountains — the dynasty at its greatest reach.",
+     "corrected": "Tang armies under Su Dingfang crush the Western Turks and plant garrisons in the Tarim oases — the dynasty's greatest reach, much of it on paper."
+    }
+   },
+   "reason": "Campaigns were in Central Asia; control was largely nominal.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Western March",
+  "fit": "minor",
+  "notes": "Serves its era. Added Su Dingfang and the Irtysh battle (657); Tang control beyond the Tarim was largely nominal and soon contested by Tibet. YAML region changed from China to Central Asia.",
+  "check": [
+   "Which site was the fourth garrison (Suyab or Karashahr; it changed over time)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Su Dingfang's winter campaign, the khagan handed over at Tashkent, the Four Garrisons, nominal protectorates, the Tibetans and Arabs on the horizon; kept the frostbitten hands.",
+  "original_sha256": "33b2ff1c047a5c6e6607dd0d8758a21c41c044341f3660ac1487ffbe112ce1eb",
+  "reviewed": "2026-12-01"
+ },
+ "1751": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Silla-Tang alliance crushes Baekje — Korea's three kingdoms begin their long road to becoming one.",
+     "corrected": "The Silla-Tang alliance crushes Baekje — of Korea's three kingdoms, only Goguryeo and Silla remain."
+    }
+   },
+   "reason": "After Baekje only Goguryeo remained to fall.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "Baekje Falls",
+  "fit": "minor",
+  "notes": "Serves its era, but credited the conquest to Queen Seondeok (died 647; the king was Muyeol) and ended 'Two to go' (only Goguryeo remained). Poem and YAML short description corrected.",
+  "check": [
+   "Army sizes (traditional and probably inflated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Tang fleet in the Geum estuary, Gyebaek at Hwangsanbeol, King Uija taken to Chang'an, the falling-flowers legend marked as legend, King Muyeol credited, 'one to go' and the later war with Tang.",
+  "original_sha256": "45a53c428a0d07e8bb3d92a75391e5a95181449ba65cd1971ec66c152a420dd6",
+  "reviewed": "2026-12-01"
+ },
+ "1752": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Kufa)"
+    },
+    "description": {
+     "original": "Ali is assassinated in the Kufa mosque; Muawiya founds the Umayyad dynasty — the caliphate becomes a hereditary kingdom.",
+     "corrected": "Ali is struck down in the mosque of Kufa; Muawiya is recognised as caliph and founds the Umayyad dynasty."
+    }
+   },
+   "reason": "Kufa is in Iraq; hereditary succession began with Yazid about 676.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Dagger in Kufa",
+  "fit": "minor",
+  "notes": "Serves its era. Kufa is in Iraq, not Arabia (YAML region corrected); the weapon was a poisoned sword and Ali died two days later; hereditary succession began only when Muawiya named Yazid about 676. Poem and YAML short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Ibn Muljam's poisoned sword and the Nahrawan revenge, the three-murder plot, al-Hasan's abdication, the Sunni and Shia views, and the later turn to hereditary rule.",
+  "original_sha256": "293e48f13116a8b408eb1ba25ef15f473327615968000519831e8c28d71db196",
+  "reviewed": "2026-12-01"
+ },
+ "1753": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "A Japanese rescue fleet is annihilated at Baekgang — Japan turns inward for centuries, abandoning foreign wars.",
+     "corrected": "A Japanese rescue fleet is destroyed at Baekgang — Japan fortifies its coasts and sends no army abroad again for over nine centuries."
+    }
+   },
+   "reason": "Japan kept embassies to Tang; no army abroad until 1592.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1714-1753 (delegated run)"
+  },
+  "title": "The Battle of Baekgang",
+  "fit": "minor",
+  "notes": "Serves its era. 'The court turned inward for centuries' overstated: embassies to Tang continued; the true change was that Japan sent no army to Korea again until 1592. Poem and YAML short description corrected.",
+  "check": [
+   "Ship and troop numbers (Chinese and Japanese figures unverified)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Tang fleet waiting in the estuary, four clashes and four hundred ships in the Chinese record, the refugees, the forts and beacons built at home; 'inward for centuries' replaced by 'no army abroad until Hideyoshi'.",
+  "original_sha256": "7bf6dfb486d6b9dcc8a38362c8df9d8225469967e6acc113df0ab0ebe6b11a37",
+  "reviewed": "2026-12-01"
  }
 }
