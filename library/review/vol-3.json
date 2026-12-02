@@ -6293,5 +6293,767 @@
   "poem_change": "Rewritten: the Tang fleet waiting in the estuary, four clashes and four hundred ships in the Chinese record, the refugees, the forts and beacons built at home; 'inward for centuries' replaced by 'no army abroad until Hideyoshi'.",
   "original_sha256": "7bf6dfb486d6b9dcc8a38362c8df9d8225469967e6acc113df0ab0ebe6b11a37",
   "reviewed": "2026-12-01"
+ },
+ "1754": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Synod of Whitby chooses Roman over Celtic Christianity — a debate about tonsures and Easter dates that steers England's church for a millennium.",
+     "corrected": "The Synod of Whitby: King Oswiu of Northumbria chooses the Roman reckoning of Easter over the Irish tradition of Iona — a debate about tonsures and calendars that ties his kingdom's church to Rome and the continent."
+    }
+   },
+   "reason": "Whitby decided Northumbria's practice; 'Celtic Christianity' is an outdated term.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "Whitby Chooses Rome",
+  "fit": "minor",
+  "notes": "Poem and short description used 'Celtic Christianity' and claimed a thousand years of English direction; Whitby decided Northumbria's practice only (southern England and much of Ireland already followed Rome). Short description corrected. Poem rewritten around Colman, Wilfrid, Peter's keys and the double Easter at court.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the queen fasting while the king feasts, Colman's appeal to Columba and John, Wilfrid's to Peter, the king's question about the keys, Colman's departure; removed the 'thousand years' and 'Irish sea' framing.",
+  "original_sha256": "edbdb7d84d6ae86407aa942021b7463254d452e012ab2f7979ca5bac68fd2ea8",
+  "reviewed": "2026-12-01"
+ },
+ "1755": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Xuanzang dies translating the scriptures he risked his life to bring home — his journey already becoming legend.",
+     "corrected": "Xuanzang dies at the Yuhua Palace after nearly twenty years translating the scriptures he risked his life to bring home — his journey already becoming legend."
+    }
+   },
+   "reason": "He fell ill and stopped translating weeks before he died.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Pilgrim Dies",
+  "fit": "minor",
+  "notes": "The original had him die 'at his desk, brush in hand'; his biography says he fell, stopped translating and died some weeks later. Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the fall, the unfinished Ratnakuta, the count of scrolls, the disciples, the hope of Tushita; removed the death-at-the-desk scene; kept the legend-to-come ending.",
+  "original_sha256": "e0e14ad8375fd54f15ee21aa2aebaa806bdb3d98c294de1f2c3f917a4d8dfa05",
+  "reviewed": "2026-12-01"
+ },
+ "1756": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "666 CE",
+     "corrected": "665 CE"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Basra and Kufa)"
+    },
+    "description": {
+     "original": "Ziyad ibn Abihi takes Kufa and rules Iraq with his famous speech of threats — order imposed by an iron hand.",
+     "corrected": "Ziyad ibn Abihi becomes governor of Basra (665) and later Kufa (670) and rules Iraq with his famous sermon of threats — order imposed by an iron hand."
+    }
+   },
+   "reason": "Ziyad governed Basra from 665 and Kufa from 670.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Iron Governor",
+  "fit": "minor",
+  "notes": "Date and place: Ziyad became governor of Basra in 665 and of Kufa in 670; YAML date 666 changed to 665 CE, region Arabia changed to Iraq (Basra and Kufa), short description corrected. Poem rewritten around the al-Batra sermon at Basra.",
+  "check": [
+   "Exact wording of the al-Batra sermon varies between al-Jahiz and al-Tabari; paraphrased only."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: set in Basra 665 with the sermon without praise of God, guardian for ward, night curfew, Kufa added later, Hujr's death; removed the claim that he took Kufa in 666.",
+  "original_sha256": "1da61c1c6c925a27eceb831a9d4f0c93a14dad088b8d68d079f7bc0dc1e0ed48",
+  "reviewed": "2026-12-01"
+ },
+ "1757": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Silla Unites the Peninsula",
+     "corrected": "The Fall of Goguryeo"
+    },
+    "description": {
+     "original": "Goguryeo falls to the Silla-Tang alliance — Korea stands nearly united for the first time in its history.",
+     "corrected": "Pyongyang falls to a Tang army with Silla support and Goguryeo ends — but Silla must fight its Tang ally for years before it holds the south of the peninsula."
+    }
+   },
+   "reason": "Tang took Pyongyang; Silla secured the south only after the Silla-Tang war (670-676).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Fall of Goguryeo",
+  "fit": "misfit",
+  "notes": "Pyongyang fell to the Tang army under Li Ji with Silla support; Tang, not Silla, took the city and set up a protectorate there, and Silla only secured the south of the peninsula after the Silla-Tang war of 670-676. Title 'Silla Unites the Peninsula' changed to 'The Fall of Goguryeo'; short description corrected; poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Tang banners over Pyongyang, Silla as junior ally, King Bojang's surrender, the protectorate, the foreshadowed Silla-Tang war and Balhae; removed the 'Silla banners' and 'Korea stood whole' claims.",
+  "original_sha256": "95b6fa5595725f5f2251b8867542c67c35d0806e618536ec634c81b635c6108e",
+  "reviewed": "2026-12-01"
+ },
+ "1758": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Syria and Anatolia"
+    }
+   },
+   "reason": "The expedition was launched from Syria and fought in Anatolia.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The First Siege Sails",
+  "fit": "minor",
+  "notes": "Poem fits in outline; 'Greek fire' foreknowledge kept as hindsight only. Added the dating dispute (667-669 versus 674-678). Region Arabia changed to Syria and Anatolia. Poem revised with Yazid, Chalcedon and Abu Ayyub.",
+  "check": [
+   "Abu Ayyub's death on this campaign rests on later tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Yazid in command, the fleet from Syrian yards, Chalcedon across the strait, Abu Ayyub's wish to be buried near the walls, the hunger that ended it; dropped the 'triple walls' and certainty about Greek fire.",
+  "original_sha256": "b5b2171aaf433750a7f78327f21264112b31d2b8d2d9de1f290e6c2a8143b26c",
+  "reviewed": "2026-12-01"
+ },
+ "1759": {
+  "title": "The City of Kairouan",
+  "fit": "fits",
+  "notes": "Fits. Snake legend marked as later story. Poem revised with the inland site, the Persian name and the legend's source.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the site chosen far from Byzantine fleets, the word karwan, the marked-out mosque, the snake legend told as a story, the long road west; kept the doorway image.",
+  "original_sha256": "86ad2c3fcd28339820edf7f55510d39898ade51c1e769714b272625e593cf322",
+  "reviewed": "2026-12-01"
+ },
+ "1760": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The monk Yijing sails the sea route to India for scriptures — proving the dharma can travel by water as well as land.",
+     "corrected": "The monk Yijing sails from Guangzhou by way of Srivijaya to India for scriptures and monastic rules — the dharma travelling the merchants' sea lanes."
+    }
+   },
+   "reason": "Faxian had already used the sea route; Srivijaya was a key stop.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Sea Pilgrim",
+  "fit": "minor",
+  "notes": "Poem and short description implied the sea route was untried for pilgrims; Faxian had already returned by sea. Poem rewritten with Srivijaya, Nalanda and his Vinaya concern.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Persian ship, twenty days to Srivijaya, Sanskrit lessons there, Tamralipti, Nalanda's rules, the companions who died, the return in 695; dropped the 'first to prove the sea route' claim.",
+  "original_sha256": "f7135a240fd28e1afbc9d6ce6938df9ec62cf382e1dbb37f7dbd67e125132719",
+  "reviewed": "2026-12-01"
+ },
+ "1761": {
+  "title": "The Venerable Child",
+  "fit": "minor",
+  "notes": "Poem said Bede 'taught England to count its years from Christ's birth'; he popularised Anno Domini dating, invented by Dionysius Exiguus. Birth year 672 or 673. Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the boy handed to Benedict Biscop at seven, the books from Rome, the plague year at Jarrow when a boy sang the psalms with the abbot, his own words on learning and writing, Anno Domini credited properly.",
+  "original_sha256": "2832e14d2037c19a10294662fad3c204f9b634bf4b89cc6ed6593127c856832d",
+  "reviewed": "2026-12-01"
+ },
+ "1762": {
+  "title": "Fire on the Water",
+  "fit": "minor",
+  "notes": "Fits in outline; the first-use date and the siege chronology are disputed (Jankowiak 2013); added. Poem revised to the siphon and Kallinikos.",
+  "check": [
+   "Composition of Greek fire unknown; petroleum base is the scholarly consensus, not proven."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Kallinikos the refugee, the bronze siphon and pump, fire that floats, the angel story as later belief, the lost secret; removed men leaping into burning water as a certainty.",
+  "original_sha256": "09875e45aaec65f0dbfb82ebef8b244ace6f3837980f06f80a8529f671facfeb",
+  "reviewed": "2026-12-01"
+ },
+ "1763": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Arab armies and fleets settle into a four-year siege of Constantinople — and the city, which knows how to wait, simply outlasts them.",
+     "corrected": "In the traditional account Arab fleets return to Constantinople season after season, wintering at Cyzicus — and the city, which knows how to wait, outlasts them; the dates are disputed."
+    }
+   },
+   "reason": "Seasonal campaigns, not a land siege; dates disputed (Jankowiak).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Long Siege Begins",
+  "fit": "minor",
+  "notes": "Poem described a classic land-and-sea encirclement to starve the city; the sources describe seasonal sea campaigns with winters at Cyzicus, and the siege's existence and dates are disputed. Short description corrected; poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: ships arriving each spring, fighting near the Golden Gate, withdrawal to Cyzicus each autumn, supply by sea, icons on the walls; removed the four-year starvation siege.",
+  "original_sha256": "001c157ad0ff4a192172797cd9da7a30b877a588a648b5df287d15afd1639640",
+  "reviewed": "2026-12-01"
+ },
+ "1764": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "676 CE",
+     "corrected": "late 7th century CE (disputed)"
+    },
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Basra)"
+    },
+    "description": {
+     "original": "Jarir and al-Farazdaq begin their legendary verse-duels at the Umayyad court — poetry as public combat, wit as weapon.",
+     "corrected": "Jarir and al-Farazdaq begin their legendary verse-duels in Basra — poetry as public combat, wit as weapon, for some forty years."
+    }
+   },
+   "reason": "Performed in Basra; start year unknown.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Satirists' War",
+  "fit": "minor",
+  "notes": "Setting: the contest was mainly performed in Basra (the Mirbad), not chiefly at the caliph's court, and its start year is unknown (traditionally about forty years before 728). YAML date 676 CE changed to 'late 7th century CE (disputed)', region Arabia changed to Iraq (Basra), short description corrected. Poem rewritten.",
+  "check": [
+   "Exact start year of the feud unknown."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: set at the Mirbad with partisans, same metre and rhyme answered line by line, al-Akhtal joining, the forty years and the story that Jarir mourned Farazdaq; removed the court setting.",
+  "original_sha256": "3eca0637596ca34813606be740d60b2001924b18f01c8951d9a7c25307d2e498",
+  "reviewed": "2026-12-01"
+ },
+ "1765": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Plague, Greek fire, and winter destroy the Arab siege — Constantinople holds, and the tide of conquest turns.",
+     "corrected": "Storm, defeat in Anatolia and Mardaite raids end the Arab campaign against Constantinople — the caliph pays tribute for peace, in the traditional dating."
+    }
+   },
+   "reason": "No plague or frozen camp in the sources; storm off Syllaeum and land defeat; tribute paid to Byzantium.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Siege Breaks",
+  "fit": "minor",
+  "notes": "Poem blamed plague and men frozen in their tents; the sources name a storm off Syllaeum, a land defeat in Anatolia and the Mardaite raids, followed by tribute paid to Byzantium. Short description corrected; poem rewritten.",
+  "check": [
+   "Treaty sums are given differently in the sources; not stated in figures."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the storm off Syllaeum, the three generals' victory, Mardaites in Lebanon, the caliph's envoy and the gold now flowing to Constantinople; removed plague and frozen tents.",
+  "original_sha256": "807c5d7819ada83a44e4106e4d49af3fd3bfc3da722dce5a257d42203e53a67c",
+  "reviewed": "2026-12-01"
+ },
+ "1766": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Steppe",
+     "corrected": "Lower Danube (Balkans)"
+    },
+    "description": {
+     "original": "Asparukh leads the Bulgars across the Danube and founds Bulgaria — a steppe people planting a state that will stand a millennium.",
+     "corrected": "Asparukh's Bulgars defeat a Byzantine army and cross the Danube — a steppe people planting the state that will become Bulgaria."
+    }
+   },
+   "reason": "The crossing was on the lower Danube, not the steppe.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Bulgars Cross the Danube",
+  "fit": "minor",
+  "notes": "Poem fits in outline. Region 'Steppe' changed to Lower Danube (Balkans). Dating dispute (679-681) added. Poem revised with the emperor's gout and the panic.",
+  "check": [
+   "Location of the Onglos debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Onglos marsh, the emperor leaving for his gout, the rumour and the panic, the pursuit over the Danube, Slavic villages already there; dropped 'a state for a thousand years' as a certainty.",
+  "original_sha256": "e43c6d9578cacdb549fe8088ef53deb034cf72706a37a67fe3b3104a598e0c5d",
+  "reviewed": "2026-12-01"
+ },
+ "1767": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Iraq (Karbala)"
+    },
+    "description": {
+     "original": "Husayn and his companions are slaughtered at Karbala — the grief that gives birth to Shi'a Islam, mourned for thirteen centuries.",
+     "corrected": "Husayn and his companions are slaughtered at Karbala — the grief that shapes Shi'a Islam, mourned every year at Ashura."
+    }
+   },
+   "reason": "Karbala is in Iraq; the Shi'a of Ali existed before 680.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Field of Karbala",
+  "fit": "minor",
+  "notes": "Region Arabia corrected to Iraq (Karbala). Poem and short description said Karbala 'gave birth to' Shi'a Islam; the Shi'a of Ali existed earlier, and Karbala shaped it into a religious community. Short description corrected; poem rewritten.",
+  "check": [
+   "Numbers of the Umayyad army vary in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Kufan letters, the river cut off, the thirst, the women and the sick son spared, the captive march to Damascus, Zaynab's voice, Ashura; kept the refusal to make the scene bearable.",
+  "original_sha256": "56bb18e032bf77a1ec6ff89c58b678dde40fd3c281299223f24ab85b0eb35ffc",
+  "reviewed": "2026-12-01"
+ },
+ "1768": {
+  "title": "Bulgaria Is Recognized",
+  "fit": "fits",
+  "notes": "Fits. Date 681 usual, some say 680. Poem revised with tribute, the council and the 'disgrace' comment.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the bishops of the council in the city while the envoys return, the yearly payment, Theophanes' sense of disgrace, the Slav villages under new lords; kept the map-in-ink close.",
+  "original_sha256": "2f152de378a4ac738461beb263559008cb0df85bd397c0def454849b8b141412",
+  "reviewed": "2026-12-01"
+ },
+ "1769": {
+  "title": "The Kaaba Burns",
+  "fit": "fits",
+  "notes": "Fits. Added the disputed cause of the fire and Ibn al-Zubayr's rebuilding. Poem revised.",
+  "check": [
+   "Cause of the fire disputed in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the mangonels on the hills, the burning roof and coverings, the two stories of how it caught, the news of Yazid's death, Ibn al-Zubayr's rebuilding with two doors; kept the closing on harder rebuilding.",
+  "original_sha256": "74af4d644b3577afb81683b4eb0e30207f89d12537239dbc8a589a24f88b011f",
+  "reviewed": "2026-12-01"
+ },
+ "1770": {
+  "title": "The Tide Turns at Tahuda",
+  "fit": "minor",
+  "notes": "Poem said it took 'fifty more years' to conquer the Maghreb; Ifriqiya was firmly held about twenty years later (c. 703). Atlantic scene marked as later tradition. Poem rewritten.",
+  "check": [
+   "Uqba at the Atlantic: later tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Atlantic legend told as a story, the divided army, Kusaila and the humiliation, the ambush, Kairouan lost, about twenty years to recover; replaced 'fifty more years'.",
+  "original_sha256": "4a99b0151fb2807fbd08ef7ab16e38b4dfe9062648bd682c1884e82f33ac2dc3",
+  "reviewed": "2026-12-01"
+ },
+ "1771": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Syria (Damascus)"
+    }
+   },
+   "reason": "Abd al-Malik ruled from Damascus.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Marwanids Take Hold",
+  "fit": "minor",
+  "notes": "Poem implied the Arabic edicts went out at once; the administrative reforms came mostly after 691. Region Arabia corrected to Syria (Damascus). Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: half an empire at accession, rival caliph in Mecca, Mukhtar in Kufa, years of war first, then the Arabic registers, coins and milestones; kept the army-to-civilisation idea.",
+  "original_sha256": "a927ff3d6c84106c9b3e0f0c238eeb5945389713506925a8172fae77b08b4003",
+  "reviewed": "2026-12-01"
+ },
+ "1772": {
+  "title": "The Avenger of Karbala",
+  "fit": "fits",
+  "notes": "Fits. Poem revised with Khazir, the mawali and the Mahdi idea.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Penitents' failure, the seizure of Kufa, the mawali in the army, the executions, Khazir and Ibn Ziyad's death, the siege and Mukhtar's end; kept the justice-or-vengeance question.",
+  "original_sha256": "e0599b998911ba89edf40c5f8130dd5a677890f1eda6e43526610d37a1aee30d",
+  "reviewed": "2026-12-01"
+ },
+ "1773": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "688 CE",
+     "corrected": "c. 686 to 689 CE (disputed)"
+    },
+    "description": {
+     "original": "Justinian II buys peace with Abd al-Malik through tribute — gold traded for the time Byzantium needs to rebuild.",
+     "corrected": "Abd al-Malik, still fighting a rival caliph, buys peace from Justinian II with tribute, and the emperor withdraws the Mardaites from Lebanon."
+    }
+   },
+   "reason": "Abd al-Malik paid tribute to Byzantium; treaty date disputed (686-689).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Emperor's Bargain",
+  "fit": "misfit",
+  "notes": "The poem and short description had Justinian II paying tribute to Damascus; the sources say Abd al-Malik paid tribute to Byzantium, and Justinian's concession was withdrawing the Mardaites. YAML date 688 CE widened to 'c. 686 to 689 CE (disputed)'; short description corrected; poem rewritten.",
+  "check": [
+   "Tribute figures differ between sources (weekly versus daily)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: gold now flows from Damascus to Constantinople, the shared taxes of Cyprus, Armenia and Iberia, the Mardaites marched out of Lebanon, Theophanes' bronze wall; reversed the original's direction of payment.",
+  "original_sha256": "140de8cbebf53b08edc4d42c6402d30ce44410326270321d51e4e6ca34583bad",
+  "reviewed": "2026-12-01"
+ },
+ "1774": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "The Asuka Kiyomihara Code gives Japan its first written legal system — law as text, meant to outlive any ruler.",
+     "corrected": "The Asuka Kiyomihara Code is distributed — the first Japanese law code whose issue is firmly recorded, law as text meant to outlive any ruler."
+    }
+   },
+   "reason": "A penal section is doubtful; earlier Omi Code disputed.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Law Is Written",
+  "fit": "minor",
+  "notes": "Poem listed 'crimes and punishments'; a penal section is doubtful (probably administrative statutes only). Short description corrected to 'first Japanese law code whose issue is firmly recorded'. Poem rewritten.",
+  "check": [
+   "Whether a penal code (ritsu) was issued with it."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Tenmu's order and death, Jito handing out the twenty-two scrolls, ranks and offices rather than punishments, the census that followed, the sun-goddess line; kept the outliving-rulers close.",
+  "original_sha256": "f1a66879e3fcd1b58e80584bc95a0d89b78f72317d4db29e8c10d73aa3f8ad7f",
+  "reviewed": "2026-12-01"
+ },
+ "1775": {
+  "title": "The Woman on the Throne",
+  "fit": "fits",
+  "notes": "Fits. Poem revised with the Zhou dynasty name, the Great Cloud commentary and the hostile-sources caution.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the son yielding, the new Zhou name, the Buddhist prophecy, the new character for her name, the examinations, the informers, the blank stele; kept 'patient as water' and the closing line in new form.",
+  "original_sha256": "6edaa0988b34e1c140259fa32807c8c29f0ecd2790393171acdaa45bf48a87bb",
+  "reviewed": "2026-12-01"
+ },
+ "1776": {
+  "title": "The Dome Rises",
+  "fit": "minor",
+  "notes": "Poem described 'blue tiles'; the exterior tiles are Ottoman (from the 1540s), the original exterior was glass mosaic. Dating of the inscription debated. Poem rewritten.",
+  "check": [
+   "Names of the overseers come from later sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the outcrop of rock, the octagon, Byzantine-trained mosaicists, gold vines and crowns, the inscription about Jesus and God's oneness, the year seventy-two; removed the blue tiles.",
+  "original_sha256": "0cbc57291a60683bb36a6634869ebabd947cc4b9080dafc2bc2c2e01b7fd2fd9",
+  "reviewed": "2026-12-01"
+ },
+ "1777": {
+  "title": "The Siege of Mecca Ends",
+  "fit": "fits",
+  "notes": "Fits. Poem revised with Abu Qubays, Asma's counsel and the gibbet.",
+  "check": [
+   "Asma's words are reported in varying forms."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the engines on Abu Qubays, the deserters, Asma's counsel, the last sortie, the gibbet, Asma's reported reply to al-Hajjaj; kept the scar-and-walls close.",
+  "original_sha256": "d185ab3340527835be4f61c6e7dc4656c4c66dc07b55416989fd05282eac09c3",
+  "reviewed": "2026-12-01"
+ },
+ "1778": {
+  "title": "The Iron Chancellor",
+  "fit": "minor",
+  "notes": "Poem said he 'built schools'; no source supports that (he was earlier a schoolteacher in Taif). Poem rewritten around the Kufa sermon, Wasit and the canals.",
+  "check": [
+   "His role in adding vowel and dot marks to the Quran is traditional."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the veiled arrival, the sermon of ripe heads, the deserter executed, Wasit and the canals, the Quran dots tradition, the revolt crushed; replaced 'schools' with documented works.",
+  "original_sha256": "2aada509a1485ddc759550cc5d76543578fd6803cf521d3dc527ab35fd52919e",
+  "reviewed": "2026-12-01"
+ },
+ "1779": {
+  "title": "The Emperor Deposed",
+  "fit": "minor",
+  "notes": "Poem said he was 'thrown in prison' and that there were 'three coronations in as many years'; he was exiled to Cherson, and Leontios reigned three years. Poem rewritten.",
+  "check": [
+   "The aqueduct entry in 705 rests on Nikephoros and Theophanes."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Leontios freed from prison then rebelling, the Hippodrome crowd, the slit nose, exile to Cherson, the ministers burned, the return foreshadowed with Khazar wife and Bulgar army; removed the three coronations.",
+  "original_sha256": "3c1b37061f5068d8fff72f222b4491714e38d2c86888e3c80e34124fa223b2fd",
+  "reviewed": "2026-12-01"
+ },
+ "1780": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Syria (Damascus)"
+    }
+   },
+   "reason": "Coins issued from Damascus (presumed).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Coins Change",
+  "fit": "minor",
+  "notes": "Poem's 'every market from Spain to Sindh' was anachronistic for 696 (Spain conquered 711-718, Sindh 711-714); mint at Damascus probable but not stated on the dinars. Region Arabia corrected to Syria (Damascus). Poem rewritten.",
+  "check": [
+   "Dinars of 77 AH carry no mint name; Damascus is presumed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the earlier coins with crosses and the standing caliph, the new inscriptions quoted from the Quran, the weight, Justinian's Christ coin, markets of the caliphate in 696; removed Spain and Sindh.",
+  "original_sha256": "5a4e855277ca94a3a87087648afa7e97fe97f6ec1921ddc588d741c14b14aee6",
+  "reviewed": "2026-12-01"
+ },
+ "1781": {
+  "title": "The End of Byzantine Africa",
+  "fit": "minor",
+  "notes": "Poem repeated the salted-earth legend as fact ('Rome had salted the earth, they say'). Dating of the first capture disputed. Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the city taken, lost to John's fleet, retaken; the fleet's mutiny; stones carried to Tunis; the salt legend named as a later tale; replaced the church bells with a quiet church.",
+  "original_sha256": "15cbe7d0ee9ef3d6de37cbefa38f46d6e7b2112edce2de8aaf326287341d93a2",
+  "reviewed": "2026-12-01"
+ },
+ "1782": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Qutayba ibn Muslim begins the campaigns beyond the Oxus — Islam's frontier about to leap into Transoxiana.",
+     "corrected": "Al-Muhallab ibn Abi Sufra crosses the Oxus and besieges Kish — opening the road that Qutayba will take into Transoxiana a few years later."
+    }
+   },
+   "reason": "In 699 the governor of Khurasan was al-Muhallab; Qutayba came in 705.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Road to the Oxus",
+  "fit": "misfit",
+  "notes": "Wrong commander for the date: Qutayba ibn Muslim governed Khurasan from 705; in 699 the governor was al-Muhallab ibn Abi Sufra, who crossed the Oxus and besieged Kish (c. 698-700). Entry refocused on al-Muhallab; short description corrected; title and date kept; poem rewritten.",
+  "check": [
+   "Length and outcome of the Kish siege vary in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: al-Muhallab, not Qutayba; the crossing, the two-year siege of Kish, tribute instead of conquest, the general's sons, Qutayba foreshadowed; removed 'a thousand miles in a decade'.",
+  "original_sha256": "01193609154433a73df24afe86c271c9a347463e4312e9574fc00fdf27f7fa9e",
+  "reviewed": "2026-12-01"
+ },
+ "1783": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "700 CE",
+     "corrected": "c. 700 to 1000 CE (disputed)"
+    },
+    "description": {
+     "original": "A poet in England begins the tale of Beowulf — the monster-slayer's epic, sung in a mead hall, outliving them all.",
+     "corrected": "Some time between about 700 and 1000 an English poet composes Beowulf — the monster-slayer's epic, surviving in a single manuscript."
+    }
+   },
+   "reason": "Composition date disputed, c. 700 to 1000.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Song of Beowulf",
+  "fit": "minor",
+  "notes": "Composition date strongly disputed (c. 700 to c. 1000; manuscript c. 975-1025); YAML date 700 CE changed to 'c. 700 to 1000 CE (disputed)', short description hedged. Poem rewritten in alliterative style, harp changed to lyre.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten with Old English half-line rhythm and alliteration: the lyre, Heorot, Grendel's arm, the mere, the dragon, Wiglaf, the barrow on the headland, the doubt over when it was first sung; removed 'sung before England was England' as a certainty.",
+  "original_sha256": "0eedea64a4bddd7799cbf7c83be8dd30e32a9885f11b26af6195cce5dd44921f",
+  "reviewed": "2026-12-01"
+ },
+ "1784": {
+  "title": "A Poet Is Born",
+  "fit": "minor",
+  "notes": "Poem said 'ten thousand poems, they say he wrote, a thousand survive'; the 'ten thousand' figure is not in the sources (Li Yangbing said most were lost). Birthplace disputed (Suyab or Sichuan). Poem rewritten.",
+  "check": [
+   "Birthplace and ancestry disputed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: born far west by the Chu River, carried to Sichuan, the Daoist mountains, the summons to court, He Zhizhang's name for him, the lost manuscripts and the thousand that survive; removed 'ten thousand poems'.",
+  "original_sha256": "a6d1d38751d488b995c367c503bba563a830f4e4c16e845407a96201541a0944",
+  "reviewed": "2026-12-01"
+ },
+ "1785": {
+  "title": "The Taiho Code",
+  "fit": "minor",
+  "notes": "Poem set the reading of the code 'in the archives at Nara', which was founded in 710; in 701 the capital was Fujiwara-kyo. Poem rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Fujiwara palace, the penal and administrative halves, ministries and the office of the gods, the embassy to China the same year, the text later lost and rebuilt from the Yoro code; removed Nara.",
+  "original_sha256": "e6aea2d64450c01afc27010ae0178630d8d2d9fe5f1f503e22637da7b2a63912",
+  "reviewed": "2026-12-01"
+ },
+ "1786": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "703 CE",
+     "corrected": "703 CE (disputed)"
+    }
+   },
+   "reason": "Death date disputed (c. 698 to 705).",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Warrior Queen Falls",
+  "fit": "minor",
+  "notes": "Death date disputed (c. 698 to 705); YAML date 703 CE changed to '703 CE (disputed)'. Scorched-earth story marked as Ibn Khaldun's, treated with caution. Poem rewritten.",
+  "check": [
+   "Scorched-earth policy and her religion rest on late sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: her victory over Hassan, the adopted Arab son, the burned orchards told as the chroniclers' story, her foreseeing, the sons sent to the enemy, the well; kept 'lost her kingdom and saved her children'.",
+  "original_sha256": "fc850decc72818053694192ee0b99dfbf1e07836d6085a9b7c6a8eb0fc6c4ac9",
+  "reviewed": "2026-12-01"
+ },
+ "1787": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Arabia",
+     "corrected": "Syria (Damascus)"
+    },
+    "description": {
+     "original": "Al-Walid I becomes caliph and builds — mosques, roads, wells, hospitals — giving the conquered empire its roofs.",
+     "corrected": "Al-Walid I becomes caliph and builds — the great mosques of Damascus and Medina, with care for the blind and lepers — giving the conquered empire its roofs."
+    }
+   },
+   "reason": "Ruled from Damascus; hospital claim uncertain.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Builder Caliph",
+  "fit": "minor",
+  "notes": "Poem stated 'hospitals for the blind and the lame' as fact; al-Tabari records allowances and guides, and the first-hospital claim is later and uncertain. Region Arabia corrected to Syria (Damascus). Poem rewritten.",
+  "check": [
+   "First hospital (bimaristan) attributed to al-Walid by later writers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: accession in 705, the three fronts of conquest, Damascus and Medina mosques, Umar ibn Abd al-Aziz at Medina, guides for the blind and stipends for lepers per al-Tabari; removed the hospital claim as fact.",
+  "original_sha256": "a19a206791f015f04c8105813eb2cb67c381c649d7d732224dd80cd1988e11da",
+  "reviewed": "2026-12-01"
+ },
+ "1788": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Craftsmen begin the Umayyad Mosque of Damascus — Roman columns under an Islamic dome, paradise in green and gold mosaic.",
+     "corrected": "Craftsmen begin the Umayyad Mosque of Damascus — Roman columns under a central dome, landscapes in green and gold mosaic that many read as paradise."
+    }
+   },
+   "reason": "Paradise reading of the mosaics debated.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Great Mosque Rises",
+  "fit": "minor",
+  "notes": "Poem said the mosque 'stands today, much as it stood then'; fires in 1069, 1401 and 1893 destroyed much of it. Paradise reading of the mosaics debated. Short description hedged. Poem rewritten.",
+  "check": [
+   "Byzantine craftsmen sent by the emperor: later Arab reports, debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the Roman precinct, the shared church taken down, John the Baptist's head kept, the mosaic river and trees without people, the debated meaning; replaced 'stands much as it stood' with an honest note of fire and repair.",
+  "original_sha256": "5b9d21a887aa4247c1ffb1e416b2193709896d27bc7396140ca16ac775087ddc",
+  "reviewed": "2026-12-01"
+ },
+ "1789": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Musa ibn Nusayr secures Tangier — the strait to Spain lies open, fourteen miles of blue water from a new world.",
+     "corrected": "Musa ibn Nusayr secures Tangier — the strait to Spain lies open, about nine miles of blue water from a new world."
+    }
+   },
+   "reason": "The strait is about 14 km (9 miles) at its narrowest.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "Musa's Harbor",
+  "fit": "minor",
+  "notes": "Poem and short description said 'fourteen miles' across the strait; the narrowest point is about fourteen kilometres (about nine miles). Tangier's capture is dated c. 705-709. Short description corrected; poem rewritten.",
+  "check": [
+   "Count Julian's identity and role."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Tangier taken, Tariq made governor, Berber garrison, Ceuta and Julian, the nine miles of water, the Visigothic succession quarrel, Tarif's raid; corrected the distance.",
+  "original_sha256": "99354090f010a9648ce29d2a074bd9359ab9ca500a11759f6f6eaedfbb0f8e31",
+  "reviewed": "2026-12-01"
+ },
+ "1790": {
+  "title": "The Cities Beyond the River",
+  "fit": "minor",
+  "notes": "Poem had 'Samarkand next, then Khwarizm'; Khwarazm and Samarkand both fell in 712, Khwarazm first. Poem rewritten with Paykand, Tughshada and Narshakhi's mosque account.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: years of failure before the walls, Paykand, the boy prince confirmed, the garrison in the houses, fire temples still lit, the later mosque with Persian recitation, Khwarazm then Samarkand; corrected the order.",
+  "original_sha256": "c69d0fc810c8cceb436610b4cd3d024ef6c08a588cefc0d84eb4f0c4ce349200",
+  "reviewed": "2026-12-01"
+ },
+ "1791": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Nara, the First Capital",
+     "corrected": "Nara, the Grid Capital"
+    },
+    "description": {
+     "original": "The Japanese court settles at Nara, its first permanent capital — laid out like Chang'an, built to last centuries.",
+     "corrected": "The Japanese court moves from Fujiwara to Heijo-kyo at Nara — a grid capital laid out like Chang'an, the home of Japan's classical age."
+    }
+   },
+   "reason": "Fujiwara-kyo was the first grid capital meant to be permanent.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "Nara, the Grid Capital",
+  "fit": "minor",
+  "notes": "Title 'Nara, the First Capital' and short description called Nara the first permanent capital; Fujiwara-kyo (694-710) was the first grid-planned capital meant to be permanent, and Shomu moved the court in 740-745. Title changed to 'Nara, the Grid Capital'; short description corrected; poem rewritten.",
+  "check": [
+   "Population of Heijo-kyo estimated variously."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the move from Fujiwara after sixteen years, the grid and the avenue, the southward-facing palace, temples moved in with the court, the mokkan clerks, Shomu's later wandering; removed 'no more moving the palace' as absolute.",
+  "original_sha256": "4987e3822d9230d42c66041ff38b2b6bb977ad56de10acd0dc7f13f51e50ac14",
+  "reviewed": "2026-12-01"
+ },
+ "1792": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Tariq ibn Ziyad lands at Gibraltar and crushes the Visigoths at Guadalete — Spain begins its eight centuries under Islam.",
+     "corrected": "Tariq ibn Ziyad lands at Gibraltar and defeats the Visigoths — the start of nearly eight centuries of Muslim rule in parts of the peninsula."
+    }
+   },
+   "reason": "Most of the peninsula was Christian-ruled by about 1250; Granada fell 1492.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Landing at Gibraltar",
+  "fit": "minor",
+  "notes": "Poem said 'King Roderick dead in the river' and repeated the boat-burning story; Roderic's fate is unknown and the burning story is late. Short description's 'eight centuries under Islam' qualified (most of the peninsula Christian by c. 1250). Short description corrected; poem rewritten.",
+  "check": [
+   "Battle site debated (Guadalete, Barbate, La Janda)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: Berber army crossing by stages, the rock named for Tariq, Roderic hurrying from the north, desertions, the king vanished, the burned boats and the speech told as later stories, Toledo; removed 'dead in the river'.",
+  "original_sha256": "d56ebf60803526b1bf65d4e4c13af0688a0f7477134e381c1839f9227dbde7c3",
+  "reviewed": "2026-12-01"
+ },
+ "1793": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "Sindh (Pakistan)"
+    },
+    "description": {
+     "original": "Seventeen-year-old Muhammad ibn Qasim takes Sindh — Islam reaches the Indian subcontinent and never leaves.",
+     "corrected": "The young general Muhammad ibn Qasim takes Sindh — Islam reaches the Indian subcontinent and never leaves."
+    }
+   },
+   "reason": "Sindh is in modern Pakistan; age seventeen is from later tradition.",
+   "corrected": "2026-12-01",
+   "pass": "Vol 3 batch 1754-1793 (delegated run)"
+  },
+  "title": "The Indus Frontier",
+  "fit": "minor",
+  "notes": "Poem said he came 'sailing up the Indus'; he marched overland through Makran with siege engines sent by sea. Age seventeen and the tolerance policy rest on the later Chachnama. Region India corrected to Sindh (Pakistan). Poem rewritten.",
+  "check": [
+   "His age and the details of the Chachnama."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten: the march through Makran, the Bride mangonel at Debal, Dahir on his elephant, the temples left standing for a tax, Multan's gold, the recall and death in prison; removed 'sailing up the Indus'.",
+  "original_sha256": "a542c330fce8f5104be61a4b1dfa4428d357a00341105a8b490ffbeb6939775a",
+  "reviewed": "2026-12-01"
  }
 }
