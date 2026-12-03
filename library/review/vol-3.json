@@ -12303,5 +12303,1159 @@
   "poem_change": "Rewritten in an envoy's voice: the feverish king in his tent, the treaty read, the king giving his hand rather than an oath, the terms, the two never meeting, Richard's captivity and Saladin's death; removed the generic 'honour kept' closure.",
   "original_sha256": "54ab3b945e2b2211805e0687d3d8df15ce58375dc35f64b8bf37ae0ed1c7f472",
   "reviewed": "2026-12-02"
+ },
+ "1994": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Syria",
+     "corrected": "Syria (Damascus)"
+    },
+    "description": {
+     "original": "Saladin dies at Damascus — his treasury holds one gold piece, his funeral is mourned by three faiths, and his empire divides among his kin before the body is cold.",
+     "corrected": "Saladin dies at Damascus in March 1193 — his treasury holds forty-seven silver dirhams and one gold piece, and the realm he shared among his sons and kin soon falls to their quarrels, until his brother al-Adil reunites most of it."
+    }
+   },
+   "reason": "Treasury per Ibn Shaddad; no interfaith mourning in sources; division arranged by Saladin.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Death of Saladin",
+  "fit": "minor",
+  "notes": "Ibn Shaddad gives forty seven dirhams and one gold piece, not forty silver pieces. Mourning by Christians, Jews and Franks across the lines is not in the sources and is removed. The division of the realm was Saladin's own arrangement, not a scramble 'before the body was cold'; the wars among heirs came over the following years. Region set to Syria (Damascus). Rewritten.",
+  "check": [
+   "Exact sum in the treasury follows Ibn Shaddad; Imad al-Din gives a similar account."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a treasury clerk's voice: the fever after meeting the pilgrims, the empty chest counted coin by coin, money borrowed for the shroud, the Quran reciter, the sons in three cities and the brother who waited; invented interfaith mourning removed.",
+  "original_sha256": "ef8f1ad23d81d8ec4a57dba757d3e977119b0e34032c0d575a66c25d52e48bde",
+  "reviewed": "2026-12-02"
+ },
+ "1995": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1200 CE",
+     "corrected": "c. 1050 to 1200 CE (peak; disputed)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "North America (Cahokia, Illinois, on the Mississippi)"
+    },
+    "description": {
+     "original": "Cahokia holds perhaps twenty thousand souls — the greatest city north of Mexico, mounds and plazas and sun-circles on the Mississippi — at a peak nobody knows won't last.",
+     "corrected": "Cahokia, the greatest city north of Mexico, rises suddenly around 1050 — Monks Mound, the Grand Plaza, the Woodhenge sun circles — and by about 1200 its peak is passing behind a new palisade."
+    }
+   },
+   "reason": "Peak c. 1050-1150; 1200 is after it.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Cahokia at Its Peak",
+  "fit": "minor",
+  "notes": "Twelve hundred is after the peak; the peak was about ten fifty to eleven fifty and the palisade suggests rising stress. 'Twenty thousand' is the high estimate; 'bigger than London' is an unreliable comparison. Date set to 'c. 1050 to 1200 CE (peak; disputed)'; region narrowed. Rewritten.",
+  "check": [
+   "Population range follows Pauketat and Milner; the flood studies (Munoz and colleagues, 2015; Rankin and colleagues, early 2020s) are cited from memory and not re-checked here."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Cahokian woman's voice at the solstice: the sun rising over the post, maize and baskets of earth, the chunkey game, the bird man, the new palisade as a sign of fear; the 'bigger than London' boast and the knowing hindsight removed.",
+  "original_sha256": "3f8b7c571bdab12177421716867b3a95b01cdaa742103bee917afe048c73a470",
+  "reviewed": "2026-12-02"
+ },
+ "1996": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1202 CE",
+     "corrected": "1201 to 1203 CE"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Venice and Zara (Zadar, Croatia)"
+    },
+    "description": {
+     "original": "Crusaders take the cross, can't pay Venice for ships, and the blind doge turns their swords toward Christians — the crusade for Jerusalem becomes the road to Constantinople.",
+     "corrected": "Crusaders contract with Venice for ships they cannot pay for, and the blind doge Dandolo turns them against Christian Zara in 1202 — the first step on the road to Constantinople."
+    }
+   },
+   "reason": "Treaty 1201, Zara 1202, offer at Zara 1203.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Fourth Crusade",
+  "fit": "minor",
+  "notes": "Poem broadly sound. 'Ninety years old' is the traditional age, uncertain. The offer of the Byzantine prince was made at Zara in January twelve oh three, after the city fell. Date widened to '1201 to 1203 CE'; region set to Venice and Zara. Rewritten.",
+  "check": [
+   "Dandolo's birth year is uncertain (often given as about eleven oh seven)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Venetian shipwright's voice: the year of building, the ships for thirty three thousand, a third arriving, the coins piled in the doge's palace not enough, Zara, the pope's anger, the Greek prince's offer; the closing quip about God's plans removed.",
+  "original_sha256": "76baee450d228dc0a45722b08d456899c57963fa39bb4028267c3a5d8f17a4d6",
+  "reviewed": "2026-12-02"
+ },
+ "1997": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Constantinople",
+     "corrected": "Constantinople (Istanbul)"
+    },
+    "description": {
+     "original": "Crusaders storm Constantinople and loot it for three days — the Queen of Cities stripped, Byzantium shattered into pieces, the crusade destroying what it was called to save.",
+     "corrected": "Crusaders and Venetians storm Constantinople in April 1204 and plunder it for three days — the Queen of Cities stripped, a Latin emperor crowned, Byzantium broken into rival Greek states."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Sack of the Queen of Cities",
+  "fit": "minor",
+  "notes": "Original poem contained a draft artefact ('burned for the parchment's... no, they just burned') and is replaced. 'Libraries burned' and 'nuns raped on the altars' generalise; Choniates reports violence against women, including nuns, and much was lost in the fires of twelve oh three. 'Never recovered' hedged. Region set to Constantinople (Istanbul). Rewritten.",
+  "check": [
+   "The bronze horses' exact original position in Constantinople (Hippodrome) is traditional and generally accepted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a deacon's voice: the ships at the Golden Horn, the altar broken for silver, the woman on the patriarch's throne (from Choniates), the bronze horses lowered to the ships, the burned quarters of the year before, the scattering to Nicaea; the draft artefact and the closing moral removed.",
+  "original_sha256": "cc22770e00107d9905651c44a567b2d9f1d2a361da462afc982640f3dd3b82ec",
+  "reviewed": "2026-12-02"
+ },
+ "1998": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Lahore and Delhi)"
+    },
+    "description": {
+     "original": "The ex-slave Qutb al-Din Aibak founds the Delhi Sultanate and begins the Qutb Minar — property become king, the first of history's strangest aristocracy.",
+     "corrected": "The former slave general Qutb al-Din Aibak takes power at Lahore in 1206 after his master's death, ruling the Indian conquests he had governed from Delhi, where he had begun the Qutb Minar."
+    }
+   },
+   "reason": "Aibak ruled from Lahore; Qutb Minar begun before 1206.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Slave Dynasty",
+  "fit": "minor",
+  "notes": "Aibak ruled from Lahore after twelve oh six; Delhi became the capital under Iltutmish. The Qutb Minar was begun before twelve oh six, probably about eleven ninety nine, and finished by Iltutmish; 'two hundred and forty feet' is close to its full height of about seventy two metres, which Aibak did not reach. 'Slave Dynasty' is a modern label. Region set to India (Lahore and Delhi); short description corrected. Rewritten.",
+  "check": [
+   "Start date of the Qutb Minar (about eleven ninety two to twelve hundred) is approximate."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a stonecutter's voice: temple stones reused, the Arabic bands carved round the first storey, the master who was bought and sold, the news from the Indus, Lahore rather than Delhi as his seat, the polo fall, the tower finished by his own slave; the 'strangest aristocracy' moral removed.",
+  "original_sha256": "108bf28699f1b4330b1a5845d8d57ed6e502589add74a049a269777b8050c0bf",
+  "reviewed": "2026-12-02"
+ },
+ "1999": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Languedoc, Beziers)"
+    },
+    "description": {
+     "original": "Innocent III turns crusade against the Cathars of southern France — \"Kill them all, God will know his own\" — twenty years of war grinding the Languedoc under the northern heel.",
+     "corrected": "Innocent III proclaims crusade against the Cathars of Languedoc — Beziers is massacred in July 1209, and twenty years of war bring the south under the French crown; the famous 'Kill them all' rests on later hearsay."
+    }
+   },
+   "reason": "'Kill them all' rests on Caesarius of Heisterbach.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Albigensian Crusade",
+  "fit": "minor",
+  "notes": "The saying 'Kill them all' rests only on Caesarius of Heisterbach and is doubtful; the poem no longer presents it as fact. 'Twenty thousand' is the legate's own figure, probably high. Montsegur fell in twelve forty four, after the crusade ended in twelve twenty nine. 'Two gods' simplified to two principles; southern 'tolerance' romanticised. Region set to France (Languedoc, Beziers). Rewritten.",
+  "check": [
+   "Death toll at Beziers (legate's figure about twenty thousand) is unverifiable and likely inflated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a survivor's voice: the feast day, the town's refusal to hand over its listed heretics, the camp followers breaking in first, the church of the Magdalene, the famous saying presented as a story told later, the long war after; the closing 'Christendom eating itself' slogan removed.",
+  "original_sha256": "554e7a26a1dd95a85875146db188384cc7bffc8472613155de4d7ef0031987f6",
+  "reviewed": "2026-12-02"
+ },
+ "2000": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Sierra Morena, Jaen)"
+    },
+    "description": {
+     "original": "Christian kings smash the Almohads at Las Navas de Tolosa — the Reconquista's turning point, after which Muslim Spain's fall becomes only a matter of time.",
+     "corrected": "Castile, Aragon and Navarre, with Portuguese knights and the military orders, defeat the Almohad caliph at Las Navas de Tolosa on 16 July 1212 — a turning point in the Christian conquest of al-Andalus."
+    }
+   },
+   "reason": "Portuguese knights, not the king; place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Las Navas de Tolosa",
+  "fit": "minor",
+  "notes": "Portugal's king was not there, only Portuguese knights; most French crusaders had left. The 'chained' guard and the chains of Navarre are later legend. 'Fall only a matter of time' hedged. Region set to Spain (Sierra Morena, Jaen). Rewritten.",
+  "check": [
+   "The shepherd guide appears in Christian accounts and may be partly legendary."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Castilian foot soldier's voice: the French gone home, the pass held, the shepherd's path at night, the three kings, the charge at dawn, the caliph's flight, the chain legend presented as a story told by Navarrese; the inevitability claim removed.",
+  "original_sha256": "8276d263a7111d07b19631f2ab61728595f114cba5e8c3d3d48d37a416c4065f",
+  "reviewed": "2026-12-02"
+ },
+ "2001": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Europe",
+     "corrected": "France and the Rhineland to Italy"
+    },
+    "description": {
+     "original": "Thousands of children march for the Holy Land behind shepherd boys — most never come home; the sea doesn't part, and the innocent learn what the age does with innocence.",
+     "corrected": "Young people and the poor follow the shepherd Stephen in France and Nicholas of Cologne over the Alps in 1212 — the sea does not part at Genoa, and the crowds scatter."
+    }
+   },
+   "reason": "Two movements; 'children' disputed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Children's Crusade",
+  "fit": "minor",
+  "notes": "'Thousands of children' and 'most never come home' are uncertain; the pueri were probably young people and poor labourers as well as children. Two separate movements, French and German. Region set to France and the Rhineland to Italy. Rewritten.",
+  "check": [
+   "The slave sale at Marseille rests on Alberic of Trois Fontaines alone."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Rhineland farmhand's voice: leaving the harvest, crossing the Alps, Nicholas's promise, the sea at Genoa not parting, the crowd dissolving, staying to work in Italy; the 'innocent learn what the age does with innocence' moral removed.",
+  "original_sha256": "f0847ae1cd35556043cb5f8b7fe9d5563711eb33cdb0804af0233ed21e9c127a",
+  "reviewed": "2026-12-02"
+ },
+ "2002": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Runnymede)"
+    },
+    "description": {
+     "original": "At Runnymede, barons force John to seal the Great Charter — sixty-three clauses hiding the sentences that become the foundation of liberty: no imprisonment without lawful judgment.",
+     "corrected": "At Runnymede in June 1215 King John seals the charter his barons force on him — annulled within weeks, reissued after his death, and later remembered for its promise of lawful judgement."
+    }
+   },
+   "reason": "Place narrowed; annulled within weeks.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Magna Carta",
+  "fit": "minor",
+  "notes": "'Foundation of liberty' is a later reading; at the time it was a failed peace treaty, annulled within ten weeks. 'Free men' were a minority. Region set to England (Runnymede). Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a royal clerk's voice: the tents in the meadow, the king's seal not his signature, copying clauses about widows, fish weirs and forests, clause thirty nine, the copies sent to the shires, the pope's annulment and the reissues after John died; the grand 'foundation of liberty' framing tempered.",
+  "original_sha256": "0ce03b871291e7ff8710d417214656a127d5ca3f37c9ca0564400dbdaece9dbd",
+  "reviewed": "2026-12-02"
+ },
+ "2003": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1217 CE",
+     "corrected": "1217 to 1221 CE"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Damietta and the Nile delta)"
+    },
+    "description": {
+     "original": "Crusaders take Damietta, refuse the sultan's offer of Jerusalem itself, march on Cairo instead — and the Nile rises and traps them; they surrender everything to get out alive.",
+     "corrected": "The Fifth Crusade takes Damietta in 1219, refuses the sultan's offer of Jerusalem, marches on Cairo in 1221 — and the rising Nile traps the army; they give back everything to get out."
+    }
+   },
+   "reason": "Crusade 1217-1221.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Fifth Crusade",
+  "fit": "minor",
+  "notes": "Poem's outline is sound; the siege and refusal belong to twelve eighteen to twelve twenty one, not twelve seventeen alone. Date set to '1217 to 1221 CE'; region narrowed. Rewritten.",
+  "check": [
+   "Whether al-Kamil's offer included the castles of Transjordan is reported differently in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Frisian sailor's voice: the chain tower, the long siege, the dead city taken, the sultan's offer and the legate's refusal, Francis crossing the lines, the march south and the Nile rising behind them; the moral close removed.",
+  "original_sha256": "fc8c73cde79510cc48f0588328699cfb91e972e1dcedf80decd7e6f2914c0a26",
+  "reviewed": "2026-12-02"
+ },
+ "2004": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1219 CE",
+     "corrected": "1219 to 1221 CE"
+    },
+    "region": {
+     "original": "Central Asia",
+     "corrected": "Central Asia (Khwarazm, Transoxiana and Khorasan)"
+    },
+    "description": {
+     "original": "Genghis Khan's armies shatter the Khwarezmian empire — Bukhara, Samarkand, Merv fall, cities vanish from the map, and the Mongol storm breaks over the world.",
+     "corrected": "After the killing of his merchants at Otrar, Genghis Khan destroys the Khwarazmian empire in 1219-1221 — Bukhara, Samarkand, Urgench and Merv fall, and Khorasan is devastated."
+    }
+   },
+   "reason": "Campaign 1219-1221.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Mongol Storm Breaks",
+  "fit": "minor",
+  "notes": "'Cities vanish from the map' overstated; Bukhara and Samarkand were rebuilt, though Merv and Urgench suffered terribly. Chronicle death tolls are exaggerated. Date set to '1219 to 1221 CE'; region narrowed. Rewritten.",
+  "check": [
+   "Genghis's speech in the Bukhara mosque comes from Juvayni, writing decades later."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Bukhara scholar's voice: the merchants killed at Otrar, the envoys, the Khan at the mosque, the Quran boxes emptied for horse fodder (from Juvayni), the craftsmen led away, the shah's flight; the cosmic 'storm breaks over the world' generalities removed.",
+  "original_sha256": "f49451fad4532ccb25cc767c5cd4b3f2e8ded856713cc53fe70496633b6da018",
+  "reviewed": "2026-12-02"
+ },
+ "2005": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1220 CE",
+     "corrected": "1220 to 1235 CE (disputed)"
+    },
+    "region": {
+     "original": "Mongolia",
+     "corrected": "Mongolia (Orkhon valley)"
+    },
+    "description": {
+     "original": "Genghis Khan founds Karakorum on the steppe — walls instead of tents, a polyglot capital of artisans, merchants, and priests where the empire's roads meet.",
+     "corrected": "Genghis Khan is said to choose the Orkhon valley as a base in 1220; his son Ogedei builds the walled city of Karakorum in 1235 — a small capital of merchants, craftsmen and temples where envoys from every land arrive."
+    }
+   },
+   "reason": "Walled city built under Ogedei in 1235.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Karakorum Founded",
+  "fit": "misfit",
+  "notes": "Genghis Khan did not build a walled capital; the walled city of Karakorum dates to Ogedei in twelve thirty five, and the twelve twenty camp is traditional. The poem is rewritten around the city as it really stood in the twelve fifties. Date set to '1220 to 1235 CE (disputed)'; region narrowed to the Orkhon valley; short description corrected. Rewritten.",
+  "check": [
+   "The twelve twenty founding tradition comes from later sources and cannot be confirmed archaeologically."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Guillaume Boucher's voice: taken from Belgrade, the silver tree with four pipes for wine, mare's milk, rice wine and mead, the city of temples, mosques and one church, the khans who rarely stayed, the walls Ogedei built; the claim that Genghis built walls removed.",
+  "original_sha256": "f23b48013223ccbe9879842855a16dc277bab9e9f25e4f15d23e3bf809045d54",
+  "reviewed": "2026-12-02"
+ },
+ "2006": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1221 CE",
+     "corrected": "c. 1181 to 1221 CE (traditional; disputed)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Ethiopia (Lalibela, Lasta)"
+    },
+    "description": {
+     "original": "The last of Lalibela's eleven rock-hewn churches is finished — forty years of cutting complete, a holy city excavated from the mountain, still standing eight centuries on.",
+     "corrected": "Eleven churches are cut down into the rock at Lalibela — tradition credits King Lalibela, who reigned to about 1221, and angels; archaeologists suggest a longer, disputed history."
+    }
+   },
+   "reason": "Dates traditional and disputed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Lalibela's Churches Stand",
+  "fit": "minor",
+  "notes": "'Last of eleven finished in twelve twenty one' and 'forty years of cutting' are not recorded; dating is disputed. Region narrowed. Date set to 'c. 1181 to 1221 CE (traditional; disputed)'. Rewritten.",
+  "check": [
+   "The phases proposed by Phillipson and later French studies differ in detail."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a stone cutter's voice: working downward from the surface, the trench, the cross shaped roof at ground level, the angels' night work as a story the cutters told, the Jordan stream, the king's vision; the 'eight centuries on' summary removed.",
+  "original_sha256": "571d2ffb2425b996fef87a0577bad448e8414d52a2e95272e9aa1c6620d3d43b",
+  "reviewed": "2026-12-02"
+ },
+ "2007": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1225 CE",
+     "corrected": "c. 1225 to 1235 CE (traditional)"
+    },
+    "region": {
+     "original": "Mali",
+     "corrected": "West Africa (Mema and the upper Niger)"
+    },
+    "description": {
+     "original": "The exiled Sundiata Keita begins gathering the Malinke clans — the Lion King's rise, Mali's founding epic, starting not with battle but with chiefs bending the knee one by one.",
+     "corrected": "In the Mande epic, the exiled Sundiata Keita returns from Mema around 1225-1235 to gather the clans against the Sosso king — the Lion King's rise, told by griots."
+    }
+   },
+   "reason": "Traditional dates; region West Africa.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Lion King Rises",
+  "fit": "minor",
+  "notes": "Poem fits the epic tradition; the date and events are from oral tradition, not documents. Date set to 'c. 1225 to 1235 CE (traditional)'; region set to West Africa (Mema and the upper Niger); title kept. Rewritten.",
+  "check": [
+   "All dates for Sundiata are approximate and derived largely from Ibn Khaldun."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a griot's telling: the boy who could not stand, the iron rod that bent, the exile in Mema, the envoys bringing baobab leaves from home, the gathering of chiefs, Fakoli's anger at his uncle; the 'chiefs bending the knee' summary made concrete.",
+  "original_sha256": "c7765a6b21a55e60ade679dfe8f6c892f828b4c386d190a86ebe52352f48e16f",
+  "reviewed": "2026-12-02"
+ },
+ "2008": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mongolia",
+     "corrected": "Northwest China (Western Xia) and Mongolia"
+    },
+    "description": {
+     "original": "Genghis Khan dies on campaign and is buried in secret — his empire splits among his sons into four khanates, the greatest land empire in history divided like an inheritance.",
+     "corrected": "Genghis Khan dies in August 1227 during the war on the Western Xia and is buried in secret in Mongolia — the empire, shared out among his sons' lines, stays united under Ogedei."
+    }
+   },
+   "reason": "Empire stayed united until c. 1260; died in Western Xia.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Death of Genghis Khan",
+  "fit": "minor",
+  "notes": "The empire did not split into four khanates at his death; it stayed united until about twelve sixty. Cause of death uncertain. Region set to Northwest China (Western Xia) and Mongolia; short description corrected. Rewritten.",
+  "check": [
+   "The killing of witnesses on the funeral route is reported by later writers, including Marco Polo, and is unconfirmed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a guard's voice: the fall from the horse the winter before, the Tangut city falling, the secret kept, the wagon across the Gobi, the burial in the forest, horses ridden over the grave, the sons waiting for the kurultai; the premature 'four khanates' removed.",
+  "original_sha256": "ccdf56f9704d153004d2f7e83232a0b46812f4daf2b4dc897b0042f6310d0a22",
+  "reviewed": "2026-12-02"
+ },
+ "2009": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1228 CE",
+     "corrected": "1228 to 1229 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Holy Land (Acre, Jaffa and Jerusalem)"
+    },
+    "description": {
+     "original": "The excommunicated Frederick II sails east and wins Jerusalem back by treaty, not battle — crowning himself in the Holy Sepulchre, the crusade that worked through diplomacy.",
+     "corrected": "The excommunicated Frederick II sails east in 1228 and regains Jerusalem by treaty with al-Kamil in 1229 — then wears his crown in the Holy Sepulchre with no clergy present."
+    }
+   },
+   "reason": "Crusade in the Holy Land 1228-1229, not Italy.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Frederick's Crusade",
+  "fit": "minor",
+  "notes": "'Crowning himself' is hedged: he wore the crown with no clergy, and whether it was a coronation is debated. The region is the Holy Land, not Italy. Date set to '1228 to 1229 CE'; region set to the Holy Land (Acre, Jaffa and Jerusalem). Rewritten.",
+  "check": [
+   "Accounts of the Muslim call to prayer being silenced, and Frederick objecting, come from Ibn Wasil and Sibt ibn al-Jawzi and may be embellished."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an interpreter's voice: questions of philosophy passed between the camps, the treaty terms, the Temple Mount kept by Muslims, the empty church and the self placed crown, mourning in Damascus, papal troops in Italy; the 'crusade that worked' slogan softened.",
+  "original_sha256": "d3e7d5374425abb9773c7f206056f22fa7875dbdaa3b6fcc37d5a159ceaffb07",
+  "reviewed": "2026-12-02"
+ },
+ "2010": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Castile and Leon; Benavente)"
+    },
+    "description": {
+     "original": "Ferdinand III joins Castile and Leon for good — the Reconquista's engine assembled, one king pointed south, and within eighteen years only Granada will remain.",
+     "corrected": "In 1230 two queens settle the inheritance of Leon at Benavente, and Ferdinand III joins Castile and Leon for good — within eighteen years Cordoba and Seville have fallen to him."
+    }
+   },
+   "reason": "Union negotiated at Benavente.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Castile and Leon United",
+  "fit": "minor",
+  "notes": "Poem's broad claim holds; the union was negotiated by the two mothers. 'Only Granada remains within eighteen years' is approximate: Seville fell in twelve forty eight and Granada became tributary in twelve forty six, but other Muslim lords held out longer. Region narrowed. Rewritten.",
+  "check": [
+   "Amounts of the pensions paid to Sancha and Dulce vary in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a lady in waiting's voice: the dead king's will for his daughters, two queens across a table at Benavente, pensions instead of war, the son crowned twice, the road south; the 'engine of reconquest' framing reduced.",
+  "original_sha256": "0ab7a46cc288edcd05d4bf3edf2966d4c2693dc88ff0b40cac22e66a5c34efb6",
+  "reviewed": "2026-12-02"
+ },
+ "2011": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kamakura)"
+    },
+    "description": {
+     "original": "The Kamakura shogunate issues the Goseibai Shikimoku — fifty-one articles of warrior law, the operating system of feudal Japan for seven hundred years.",
+     "corrected": "The Kamakura shogunate issues the Goseibai Shikimoku in 1232 — fifty-one articles of warrior law for land, inheritance and justice, a model for later warrior codes."
+    }
+   },
+   "reason": "Place narrowed; a model, not a 700-year code.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Samurai Law Code",
+  "fit": "minor",
+  "notes": "'Operating system of feudal Japan for seven hundred years' overstated; it was a model and a school text, not the sole law. Region set to Japan (Kamakura). Rewritten.",
+  "check": [
+   "Link of fifty one articles to Prince Shotoku's constitution is traditional interpretation."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a land steward's voice: the code read in plain script, articles on stewards, inheritance and women's lands, twenty years of possession, the oath to the gods, the court's law untouched; the seven hundred years claim removed.",
+  "original_sha256": "09325b83ca1be6a3139f0f861204c1dbee553220764b6275b3d2dca48abf2d2c",
+  "reviewed": "2026-12-02"
+ },
+ "2012": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1235 CE",
+     "corrected": "c. 1235 CE (traditional)"
+    },
+    "region": {
+     "original": "Mali",
+     "corrected": "West Africa (Kirina, upper Niger)"
+    },
+    "description": {
+     "original": "Sundiata crushes the sorcerer-king Soumaoro at Kirina — the Mali Empire is born, the lame boy become Mansa, ruler of the gold lands and the Niger trade.",
+     "corrected": "In the epic tradition, Sundiata defeats Soumaoro of Sosso at Kirina around 1235 — the Mali Empire begins, and the clans meet at Kouroukan Fouga to share out their duties."
+    }
+   },
+   "reason": "Traditional date.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Kirina",
+  "fit": "minor",
+  "notes": "'Lame boy become Mansa' and 'sorcerer king' follow the epic; event and date are from oral tradition. Date set to 'c. 1235 CE (traditional)'; region set to West Africa (Kirina, upper Niger). Rewritten.",
+  "check": [
+   "Kouroukan Fouga content as preserved varies by version."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a smith's voice: the Sosso king as a fellow smith, his iron power, the spur of the white cock, the graze, the flight into the mountains, the assembly at Kouroukan Fouga dividing duties; mythic framing kept as tradition.",
+  "original_sha256": "5ba22792b6de70b8ebc1836a3ebe5b136af620676e139812b4639758ed15ca1b",
+  "reviewed": "2026-12-02"
+ },
+ "2013": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Cordoba)"
+    },
+    "description": {
+     "original": "Ferdinand III takes Córdoba — the Great Mosque becomes a cathedral, five centuries of Muslim rule ending in the city of the caliphs, the Reconquista made stone.",
+     "corrected": "Ferdinand III takes Cordoba on 29 June 1236 — the Great Mosque is consecrated as a cathedral, and the bells of Santiago return to Galicia."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Córdoba Retaken",
+  "fit": "minor",
+  "notes": "'Taifa kings' is acceptable shorthand for the post Almohad local rulers; 'Cordoba the Victorious' as a new name is unsourced and removed. Region set to Spain (Cordoba). Rewritten.",
+  "check": [
+   "Whether the outer quarter was taken in December twelve thirty five or January twelve thirty six varies by account."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a lamp keeper's voice: the forest of arches, the lamps, leaving with what one can carry, the bishops' salt and water, the Compostela bells sent back on Christian shoulders as they came on Muslim ones, the elegies; the 'Reconquista made stone' slogan removed.",
+  "original_sha256": "995a41bc82ff0fc5ff44e78def1d9a238f1c06c26c66f0e7b203e0195f0ddb0d",
+  "reviewed": "2026-12-02"
+ },
+ "2014": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Rus (Ryazan principality)"
+    },
+    "description": {
+     "original": "Batu's horsemen burn Ryazan — \"none left to weep for the dead\" — and the long Tartar night begins for Russia: two and a half centuries of the Mongol yoke.",
+     "corrected": "Batu's army storms Ryazan in December 1237 — the first great city of Rus to fall, remembered in a later tale where 'none were left to weep for the dead.'"
+    }
+   },
+   "reason": "Golden Horde is a later name; quote from later tale.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Mongols Come West",
+  "fit": "minor",
+  "notes": "'Golden Horde' is a later name; in twelve thirty seven Batu led a family campaign. The famous sentence is literary, from a later tale. 'Two and a half centuries of the yoke' and the yoke concept are debated. Region set to Rus (Ryazan principality). Rewritten.",
+  "check": [
+   "Exact date of the storm (about twenty one December) follows the Laurentian Chronicle."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a later monk-writer: the demand for a tenth, the princes' refusal, help not coming, the frozen rivers, the storm, the tale's sentence presented as a writer's line, Kolovrat as legend; the 'long Tatar night' slogan removed.",
+  "original_sha256": "0b095affcb0712c9123c01fe50eae3d055fa67cd35065592a7e8b54e72fa7a6d",
+  "reviewed": "2026-12-02"
+ },
+ "2015": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Rus (Kiev, now Kyiv, Ukraine)"
+    },
+    "description": {
+     "original": "The Mongols storm Kiev — the mother of Russian cities falls, the center of Rus' moves north, and the lands bow to the Golden Horde for two centuries.",
+     "corrected": "The Mongols storm Kiev in December 1240 — the Church of the Tithes collapses under its last defenders, and the old capital of Rus becomes a tributary town."
+    }
+   },
+   "reason": "Kiev is now Kyiv in Ukraine; heritage shared.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Kiev Falls",
+  "fit": "minor",
+  "notes": "'Mother of Russian cities' and 'centre of Rus moves north' oversimplify: Kiev, now Kyiv in Ukraine, had already declined, and its heritage is shared. 'Golden Horde for two centuries' is later naming. Region set to Rus (Kiev, now Kyiv, Ukraine). Rewritten.",
+  "check": [
+   "Plano Carpini's figure of about two hundred houses is an impression, not a count."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a woman's voice: the noise of carts, camels and horses from the chronicle, the rams at the Polish Gate, the crowd on the church roof, the collapse, Dmitro spared; the broad 'Russian' framing replaced by Kiev's own setting.",
+  "original_sha256": "bdadb34e1fcee213c7aa5fb4bc3e86c047f6fcdb7e421e2fd079b297d2d9926e",
+  "reviewed": "2026-12-02"
+ },
+ "2016": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1241 CE",
+     "corrected": "1241 to 1242 CE"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Hungary and Poland"
+    },
+    "description": {
+     "original": "Ogedei Khan dies, and the Mongol armies wheel away from Hungary's edge for the kurultai — Europe spared by a death five thousand miles away, the tide that never returns.",
+     "corrected": "After Legnica and Mohi in April 1241, the Mongols ravage Hungary, then withdraw in spring 1242 — the death of Ogedei, poor pasture and a wet spring are all offered as reasons."
+    }
+   },
+   "reason": "Withdrawal 1242; cause debated.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Mongols Turn Back",
+  "fit": "minor",
+  "notes": "The withdrawal's cause is debated; the poem no longer presents Ogedei's death as the sole reason. 'Five thousand miles' is too far: Hungary to Mongolia is roughly four thousand miles by the routes. 'Tide that never returns' overstated: a second invasion came in twelve eighty five. Date set to '1241 to 1242 CE'; region set to Hungary and Poland. Rewritten.",
+  "check": [
+   "Population loss in Hungary is estimated very differently, from about fifteen to fifty percent in some regions."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Master Roger's voice: hiding in forests and ditches, Mohi, the burned villages, the frozen Danube crossed, the sudden withdrawal in spring with several explanations offered, the empty plain; the single cause story removed.",
+  "original_sha256": "f98c39c96f2387a7e55257b7ff86ec721909aa6c38fc42d692f836b12c49e479",
+  "reviewed": "2026-12-02"
+ },
+ "2017": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Lake Peipus (Estonia and Russia border)"
+    },
+    "description": {
+     "original": "Alexander Nevsky defeats the Teutonic Knights on the frozen Lake Peipus — the eastward crusade dies on the ice, and Russia gets the hero who bowed to the Mongols and turned back the west.",
+     "corrected": "Alexander of Novgorod defeats the Livonian Order on frozen Lake Peipus in April 1242 — a modest battle later made a national legend, the ice breaking added by film."
+    }
+   },
+   "reason": "Ice breaking from Eisenstein's film; Livonian Order.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Battle on the Ice",
+  "fit": "minor",
+  "notes": "Ice breaking and drowning is from Eisenstein's film, not the chronicles. 'Eastward crusade dies on the ice' overstated; the Order continued in Livonia. Teutonic Knights more precisely the Livonian Order. Region set to Lake Peipus (Estonia and Russia border). Rewritten.",
+  "check": [
+   "Numbers engaged are unknown; the Rhymed Chronicle's twenty dead brothers excludes their followers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Novgorod townsman's voice: Pskov lost, the prince called back after being sent away, the wedge of knights, the pursuit seven versts on firm ice, prisoners led behind the horses, the later legend and film acknowledged; the 'eastward crusade dies' claim removed.",
+  "original_sha256": "1da1cb0d9d7624a33a2d69c854da4bdc3d51594bc5a316bc52c8663d2e392fd2",
+  "reviewed": "2026-12-02"
+ },
+ "2018": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Holy Land (Jerusalem)"
+    },
+    "description": {
+     "original": "Khwarezmian horsemen sack Jerusalem — the crusaders never hold it again; the crusading age's one prize, gone forever in a week of blood.",
+     "corrected": "Khwarazmian horsemen allied to Egypt take Jerusalem in July 1244 and kill many who leave under terms — the crusaders never hold the city again."
+    }
+   },
+   "reason": "Siege of some weeks; place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Jerusalem Lost for Good",
+  "fit": "minor",
+  "notes": "'A week of blood' compresses a siege of some weeks and the killings on the road afterward; the Khwarazmians were Egypt's allies. Region set to Holy Land (Jerusalem); short description corrected. Rewritten.",
+  "check": [
+   "Numbers killed at Jerusalem and on the road vary widely in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an Armenian pilgrim's voice: a city without walls, the horsemen in July, the citadel holding, the march out under promise, the false Frankish banners on the walls that drew people back (as the patriarch's letter reports), the Sepulchre desecrated, La Forbie; slogan close removed.",
+  "original_sha256": "fd34339c0f5c465ff1dc3864448ee61dc2a0b4e9fd3ab63eb1681201a6030270",
+  "reviewed": "2026-12-02"
+ },
+ "2019": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1245 CE",
+     "corrected": "1245 to 1247 CE"
+    },
+    "region": {
+     "original": "Mongolia",
+     "corrected": "Mongolia (Sira Ordo, near Karakorum)"
+    },
+    "description": {
+     "original": "Friar John of Plano Carpini reaches Karakorum — Europe's first envoy to the Great Khan — and brings home the Khan's reply (submit or be destroyed) and the west's first real account of the Mongols.",
+     "corrected": "Friar John of Plano Carpini leaves Lyon in 1245, reaches the khan's camp near Karakorum in 1246, sees Guyuk enthroned, and brings back the demand for submission and Europe's first full account of the Mongols."
+    }
+   },
+   "reason": "Departed 1245, arrived 1246, returned 1247; not inside Karakorum.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Friar's Embassy",
+  "fit": "misfit",
+  "notes": "Carpini did not reach Karakorum in twelve forty five; he set out that year, arrived at Sira Ordo near Karakorum in July twelve forty six and saw Guyuk enthroned. Date set to '1245 to 1247 CE'; region set to Mongolia (Sira Ordo, near Karakorum); short description corrected. Rewritten.",
+  "check": [
+   "Carpini's age (about sixty) is approximate; his birth year is usually given as about eleven eighty five."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Carpini's own voice: setting out at Easter, the winter steppe, Batu's camp, the tent at Sira Ordo, the enthronement, Guyuk's letter demanding submission, the return to Lyon and the warning; the 'reaches Karakorum in twelve forty five' error removed.",
+  "original_sha256": "55ca97a59e0ce1e24fd9a528c17f44b353d7005803a5fab4aba71654e2a27eff",
+  "reviewed": "2026-12-02"
+ },
+ "2020": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Nile delta and Cairo)"
+    },
+    "description": {
+     "original": "Mamluk slave-soldiers seize Egypt — the Slave Kings, bought as boys and forged into the finest cavalry on earth, who will stop the Mongols and finish the crusaders.",
+     "corrected": "Mamluk slave soldiers kill the new sultan Turanshah in 1250 after capturing Louis IX — Shajar al-Durr rules briefly, then the Mamluk Aybak, beginning two and a half centuries of Mamluk rule."
+    }
+   },
+   "reason": "Place narrowed; Shajar al-Durr added.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Slave Kings",
+  "fit": "minor",
+  "notes": "Poem's outline sound; 'finest cavalry on earth' rhetorical. The seizure involved Shajar al-Durr, who is added. Region set to Egypt (Nile delta and Cairo). Rewritten.",
+  "check": [
+   "Shajar al-Durr's reign length (about eighty days) follows later Mamluk chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a young mamluk's voice: sold as a boy from the steppe, the island barracks, the sultan's death hidden by his widow, the French king captured, the new sultan's insults, the tower burned at Fariskur, a woman on the throne; moralising close removed.",
+  "original_sha256": "60bc77160f9d0e17e44d160ff1f7d15ebfb63690994536c930f284a72c431a74",
+  "reviewed": "2026-12-02"
+ },
+ "2021": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1251 CE",
+     "corrected": "1251 to 1259 CE"
+    },
+    "region": {
+     "original": "Mongolia",
+     "corrected": "Mongol Empire (Karakorum to China, Iran and Rus)"
+    },
+    "description": {
+     "original": "Mongke Khan orders the empire counted — every household from China to Persia inventoried, the nomad empire's most ambitious bureaucracy, tax rolls that outlast the khans.",
+     "corrected": "Mongke Khan, enthroned in 1251, orders the empire counted — households registered in China, Iran and Rus through the 1250s, the basis of tax and service for the Mongol states."
+    }
+   },
+   "reason": "Census through the 1250s.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Mongke's Census",
+  "fit": "minor",
+  "notes": "Poem's claims broadly fit; 'every household from China to Persia' overstated, and counting took years. Date set to '1251 to 1259 CE'; region set to the Mongol Empire (Karakorum to China, Iran and Rus). Rewritten.",
+  "check": [
+   "Exact years of registration in each region vary in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Uyghur scribe's voice: the new khan after the purges, the books of households, men counted for soldiers and relay horses, priests exempted, the riot at Novgorod, the numbers carried back; abstract 'operating bureaucracy' framing made concrete.",
+  "original_sha256": "73ee8ce899a97df03e9be4aaf9f20bfffc0b55fa6eed081654c3dbe4dc6bc4c9",
+  "reviewed": "2026-12-02"
+ },
+ "2022": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1253 CE",
+     "corrected": "c. 1253 to 1257 CE (disputed)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris, Left Bank)"
+    },
+    "description": {
+     "original": "Robert de Sorbon founds his college for poor theology students in Paris — the seed of the Sorbonne, seven centuries of French intellect from one chaplain's charity.",
+     "corrected": "Robert de Sorbon, chaplain to Louis IX, founds a college for poor theology students in Paris, endowed in 1257 — the seed of the Sorbonne."
+    }
+   },
+   "reason": "Documented foundation 1257.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Sorbonne's Seed",
+  "fit": "minor",
+  "notes": "Founded in twelve fifty seven by the documents; twelve fifty three is an earlier, uncertain date. 'Seven centuries of French intellect from one chaplain's charity' overstated. Date set to 'c. 1253 to 1257 CE (disputed)'; region set to France (Paris, Left Bank). Rewritten.",
+  "check": [
+   "Number of founding students (often given as sixteen) is traditional."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a poor scholar's voice: arriving from Normandy, rooms in the Rue Coupe Gueule, the shared table and chained books, the friars' quarrel, Master Robert's humble origins, years of study ahead; the grand seven centuries close removed.",
+  "original_sha256": "f30b264937a0a999c4954bebcf365adf03ff6835c89d1b66d5d261442a0a5548",
+  "reviewed": "2026-12-02"
+ },
+ "2023": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1254 CE",
+     "corrected": "c. 1254 CE (traditional)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Venice"
+    },
+    "description": {
+     "original": "Marco Polo is born in Venice — unremarked, a merchant's son in a canal house, with the whole of Asia waiting seventeen years down the road.",
+     "corrected": "Marco Polo is born, probably in Venice, around 1254 — a merchant's son whose father and uncle are already trading far to the east."
+    }
+   },
+   "reason": "Birth year inferred.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Traveler Is Born",
+  "fit": "minor",
+  "notes": "Birth year and place traditional and inferred; Korcula claim noted. Poem's idea fits. Date set to 'c. 1254 CE (traditional)'; region set to Venice. Rewritten.",
+  "check": [
+   "Mother's death and Marco's age at his father's return come only from his own book."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Marco's mother's voice: the husband and brother in law gone east, the baby, the Rialto, ledgers and saints, a mother who will not see him grown (from the book's statement that she died); the 'whole of Asia waiting' foreknowledge softened.",
+  "original_sha256": "f6582174e1a300fc8171b1aa992af3de4c0f8be5d65be6b3b7622870413b2e4b",
+  "reviewed": "2026-12-02"
+ },
+ "2024": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1257 CE",
+     "corrected": "1257 to 1258 CE"
+    },
+    "region": {
+     "original": "Vietnam",
+     "corrected": "Vietnam (Dai Viet, Thang Long)"
+    },
+    "description": {
+     "original": "Tran dynasty armies drive the Mongols out of Dai Viet — the first of three repelled invasions; the empire that took Hungary could not take Vietnam.",
+     "corrected": "A Mongol army sacks the Dai Viet capital Thang Long in 1258, then withdraws under heat, disease and counterattack — the first of three Mongol invasions of Vietnam."
+    }
+   },
+   "reason": "Invasion Dec 1257-Jan 1258.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Mongols Repelled",
+  "fit": "minor",
+  "notes": "Mongols took and sacked Thang Long before withdrawing; whether this was a Tran victory or a withdrawal followed by tribute is debated. 'The empire that took Hungary could not take Vietnam' is rhetorical; Hungary was not held either. Date set to '1257 to 1258 CE'; region set to Vietnam (Dai Viet, Thang Long). Rewritten.",
+  "check": [
+   "Length of the Mongol occupation of Thang Long (days or weeks) varies by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Tran soldier's voice: the envoys jailed, the defeat at the river crossing, the court leaving the capital, the regent's famous answer, the heat and fever, the return, tribute afterwards; the simple 'repelled' framing balanced.",
+  "original_sha256": "817e6d4ee1c0181c2964cfd51bf361080d858bc7280fdcf5f7b8f607e08265b1",
+  "reviewed": "2026-12-02"
+ },
+ "2025": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Palestine (Ain Jalut, Jezreel Valley)"
+    },
+    "description": {
+     "original": "The Mamluks crush the Mongols at Ain Jalut — the first pitched battle the Mongols ever lost, the high-water mark of their tide, broken by slave-soldiers at the Spring of Goliath.",
+     "corrected": "The Mamluks defeat Hulagu's general Kitbuqa at Ain Jalut on 3 September 1260 — ending Mongol advance into Syria and Egypt for the time; weeks later Baybars kills Qutuz and becomes sultan."
+    }
+   },
+   "reason": "Not the first Mongol defeat (Parwan 1221).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Ain Jalut",
+  "fit": "minor",
+  "notes": "'First pitched battle the Mongols ever lost' is incorrect; they lost at Parwan in twelve twenty one. 'High water mark' and 'tide broken' overstated; fighting in Syria continued for decades. Region set to Palestine (Ain Jalut, Jezreel Valley); short description corrected. Rewritten.",
+  "check": [
+   "Qutuz's cry and helmet episode come from Mamluk chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Kipchak mamluk's voice: sold because of the Mongols, Hulagu's letter, the envoys killed, the march past Acre, the feigned retreat, the cry of Qutuz, Kitbuqa's end, the sultan's murder on the road home; the 'first defeat ever' claim removed.",
+  "original_sha256": "fa55c447724f2b35c8d74bdc0fb486655db26e617c878bd3725312a9f1c45075",
+  "reviewed": "2026-12-02"
+ },
+ "2026": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Constantinople",
+     "corrected": "Constantinople (Istanbul)"
+    },
+    "description": {
+     "original": "Michael Palaiologos retakes Constantinople through an unguarded postern — Byzantium restored, diminished, beginning its long luminous two-hundred-year sunset.",
+     "corrected": "Alexios Strategopoulos slips into Constantinople with a small force in July 1261 while the Venetian fleet is away — Michael VIII enters behind the icon of the Virgin, and Byzantium is restored for nearly two centuries."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The City Retaken",
+  "fit": "minor",
+  "notes": "'Unguarded postern' is one version; accounts differ. 'Two hundred year sunset' rounded; it was about one hundred ninety two years. Region set to Constantinople (Istanbul). Rewritten.",
+  "check": [
+   "Number of troops with Strategopoulos (about eight hundred) follows Akropolites."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Greek market gardener: the Venetian ships gone to Daphnousia, the soldiers at night, the passage near the Gate of the Spring, the Latin emperor fleeing, the emperor's procession behind the icon; the 'luminous sunset' close made concrete.",
+  "original_sha256": "d9af5fe388cec44cf17449c2d01b0de0adf6a6d84702872f40d44cc48011d5bb",
+  "reviewed": "2026-12-02"
+ },
+ "2027": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Parliament",
+     "corrected": "Simon de Montfort's Parliament"
+    },
+    "date": {
+     "original": "1264 CE",
+     "corrected": "1264 to 1265 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Simon de Montfort summons knights and burgesses to Westminster — Parliament's first breath, commoners in the council of the realm, planted in a losing war by a desperate man.",
+     "corrected": "Simon de Montfort, ruling in the captive king's name, summons knights and, for the first time, burgesses to Westminster in January 1265 — months before his death at Evesham."
+    }
+   },
+   "reason": "Not the first parliament; summons Dec 1264, met Jan 1265; Simon at height of power.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Simon de Montfort's Parliament",
+  "fit": "misfit",
+  "notes": "The poem's 'losing war' and 'desperate man' do not fit January twelve sixty five, when Simon was at the height of his power after Lewes; defeat came in August. Not the first parliament, but the first with both knights and burgesses. Title changed to Simon de Montfort's Parliament; date set to '1264 to 1265 CE' (summons December twelve sixty four, met January twelve sixty five); region narrowed; short description corrected. Rewritten.",
+  "check": [
+   "List of towns summoned is incomplete in the surviving writs."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a York burgess's voice: the writ arriving, the ride south in winter, the earl at the height of his power with the king under guard, the hall at Westminster, being asked rather than told, the hint of trouble with the magnates; the 'losing war' premise corrected.",
+  "original_sha256": "48db1659eaebeae0b062597365ff83f9b750a0a2116ea7e897d5b2cf8a70ca7e",
+  "reviewed": "2026-12-02"
+ },
+ "2028": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Dante Alighieri is born in Florence — the moneylender's son who will write the Comedy, invent the Italian language, and turn a childhood glance at Beatrice into eternity.",
+     "corrected": "Dante Alighieri is born in Florence in late spring 1265, son of a modest moneylender, and baptised at San Giovanni — the poet of the Comedy, whose Florentine would shape Italian."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Dante Is Born",
+  "fit": "minor",
+  "notes": "'Invent the Italian language' overstated; Beatrice's identity as Bice Portinari is Boccaccio's identification. Father as moneylender is supported. Region set to Italy (Florence). Rewritten.",
+  "check": [
+   "Baptism date (Holy Saturday twelve sixty six) follows Dante scholarship based on Florentine custom of mass baptism, with his own reference to the baptistery."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a neighbour's voice: the mass baptism at San Giovanni on Holy Saturday, the moneylender father, the Guelfs returning, the boy's quiet; foreknowledge of the Comedy reduced to a light touch.",
+  "original_sha256": "154bc39213fcf0d40080f94b1c68c06a82adcd5b8549217f87b39b176f250cca",
+  "reviewed": "2026-12-02"
+ },
+ "2029": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Syria (Antioch, now Antakya, Turkey)"
+    },
+    "description": {
+     "original": "The Mamluk sultan Baybars storms Antioch and destroys it utterly — the queen of the crusader east emptied and smoking, the states bleeding out castle by castle.",
+     "corrected": "The Mamluk sultan Baybars storms Antioch on 18 May 1268 while its prince is away, killing and enslaving many — and writes a gloating letter to the absent prince."
+    }
+   },
+   "reason": "Antioch is in Syria (now Turkey).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Baybars Takes Antioch",
+  "fit": "minor",
+  "notes": "'Destroys it utterly' overstated; the city was sacked and depopulated but survived as a town. 'Queen of the crusader east' rhetorical. Region set to Syria (Antioch, now Antakya, Turkey). Rewritten.",
+  "check": [
+   "Casualty and captive figures from Mamluk sources are probably inflated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Baybars's secretary: dictating the mocking letter, the prince absent in Tripoli, the walls on the mountain, the churches, the slave market prices, the secretary's unease; the 'states bleeding out castle by castle' summary made concrete.",
+  "original_sha256": "5e31871d9f69ae551ce27ba22f91b930c770aaa8bf83d87d41933bae76e44be1",
+  "reviewed": "2026-12-02"
+ },
+ "2030": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1270 CE",
+     "corrected": "1270 CE (traditional)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Ethiopia (Amhara and Shewa)"
+    },
+    "description": {
+     "original": "Yekuno Amlak overthrows the Zagwe and restores Ethiopia's Solomonic line — claiming descent from Sheba and Solomon, founding seven hundred years of continuous monarchy.",
+     "corrected": "Yekuno Amlak overthrows the last Zagwe king in 1270 and founds the Solomonic dynasty — its descent from Solomon and Sheba later set out in the Kebra Nagast."
+    }
+   },
+   "reason": "Traditional date.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Solomonic Restoration",
+  "fit": "minor",
+  "notes": "'Seven hundred years of continuous monarchy' overstated; there were interruptions and puppet periods. Descent claim developed later in the Kebra Nagast. Date set to '1270 CE (traditional)'; region set to Ethiopia (Amhara and Shewa). Rewritten.",
+  "check": [
+   "The land grant to the church (often said to be a third of the kingdom) is a later tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a monk of Lake Hayq's voice: the young lord studying at the island monastery, the abbot's support, the fall of the Zagwe king, lands promised, the Sheba and Solomon story taking shape; the 'continuous monarchy' claim softened.",
+  "original_sha256": "f4c6296bca2b7168c84fb4306c7f6112db6195a723fb7efbeaf785780efd3a43",
+  "reviewed": "2026-12-02"
+ },
+ "2031": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Venice",
+     "corrected": "Venice and Acre (to Asia)"
+    },
+    "description": {
+     "original": "Marco Polo sets out with his father and uncle for Kublai Khan's court — three Venetians walking into the largest empire on earth, not to return for twenty-four years.",
+     "corrected": "Marco Polo, about seventeen, sets out with his father and uncle in 1271, by way of Acre and Armenia, carrying the new pope's letters to Kublai Khan — two friars turn back."
+    }
+   },
+   "reason": "Route via Acre and Layas.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Polos Depart",
+  "fit": "minor",
+  "notes": "They sailed first to Acre and Layas, then went overland; the hundred teachers never came. 'Walking into the largest empire on earth' simplified; the empire was divided into khanates. Region set to Venice and Acre (to Asia). Rewritten.",
+  "check": [
+   "Exact route east from Layas is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a turning back friar's voice: the oil from the Sepulchre, the new pope's letters, the war in Armenia, the friars' fear, the three merchants going on with the boy; the 'not to return for twenty four years' foreknowledge kept light.",
+  "original_sha256": "956a9280512fdc30ddee7e4e033de756611bf55fbc545da5c95d2ac0075d8a44",
+  "reviewed": "2026-12-02"
+ },
+ "2032": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Tsushima, Iki and Hakata Bay)"
+    },
+    "description": {
+     "original": "A typhoon shatters Kublai Khan's invasion fleet — the first kamikaze, the Divine Wind, saving Japan and becoming scripture: the gods protect these islands.",
+     "corrected": "Kublai Khan's fleet attacks Tsushima, Iki and Hakata Bay in November 1274, then withdraws and suffers in a storm — the first 'divine wind', though how far the storm decided it is disputed."
+    }
+   },
+   "reason": "Storm's role disputed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "The Divine Wind",
+  "fit": "minor",
+  "notes": "'Japan was losing' and 'samurai fighting the old way, duels' are later stereotypes; the storm's role in twelve seventy four is disputed. Kamikaze name used later for pilots in nineteen forty four, kept as fact. Region set to Japan (Tsushima, Iki and Hakata Bay); short description corrected. Rewritten.",
+  "check": [
+   "Fleet and troop numbers vary widely; Yuan Shi and Korean sources differ."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Takezaki Suenaga's voice: riding out with five men for glory, the drums and bombs, his horse shot, the invaders back on their ships, the storm disputed, the long wait for reward, the painted scroll; the 'machine' versus 'old way' stereotype and the 1944 close removed from the poem and kept in the description.",
+  "original_sha256": "03d44d6f8819d2fb0533825a643786f1994d16a0dfe876a5bd490069e325190c",
+  "reviewed": "2026-12-02"
+ },
+ "2033": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1275 CE",
+     "corrected": "c. 1275 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Shangdu, Inner Mongolia)"
+    },
+    "description": {
+     "original": "Marco Polo reaches Shangdu and enters Kublai Khan's service — paper money, burning black stones, post-horses — seventeen years of wonders, all written down for the book no one believes.",
+     "corrected": "The Polos reach Kublai Khan at Shangdu around 1275 — paper money, coal, the imperial post — and Marco enters the khan's service, by his own account for seventeen years."
+    }
+   },
+   "reason": "Arrival inferred from the book.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1994-2033 (delegated run)"
+  },
+  "title": "Marco at the Khan's Court",
+  "fit": "minor",
+  "notes": "Arrival date inferred; whether Marco reached China has been debated but is now generally accepted. 'The book no one believes' overstated; it was popular, though doubted by some. Seventeen years of service from his book. Date set to 'c. 1275 CE'; region set to China (Shangdu, Inner Mongolia). Rewritten.",
+  "check": [
+   "Marco's official roles at Yangzhou and his missions rest on his own book."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Persian speaking court official's voice: the summer palace and cane pavilion, the Venetians with the pope's letters and the oil, the khan's interest in the boy, paper money and coal, the boy learning, a skeptical note about his tall tales; the 'empire run like a machine' cliche removed.",
+  "original_sha256": "2ab13fc0af37632fd1b79a8667cd8a933fc3d0cd59e1bf86e75158ae158dc9be",
+  "reviewed": "2026-12-02"
  }
 }
