@@ -1963,5 +1963,1131 @@
   "poem_change": "Rewritten in a dyer's voice: the Pentecost march, the bronze tablet read aloud, the barons outside the walls, the brief peace on the streets, the battle at the gate, the tribune's growing pomp, and the flight in December.",
   "original_sha256": "c9eba9ab9fd26353cae88f72ccbb4550504c63891ec0516636a8797f87351dfe",
   "reviewed": "2026-12-03"
+ },
+ "2114": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Sicily",
+     "corrected": "Sicily (Messina)"
+    },
+    "description": {
+     "original": "Plague galleys limp into Messina and the pestilence comes ashore — the Black Death reaches Europe, and a third of the world begins to die.",
+     "corrected": "Genoese galleys bring plague to Messina in October 1347; from Sicily and other ports the Black Death spreads through western Europe, killing perhaps a third to over half its people."
+    }
+   },
+   "reason": "Constantinople and Caffa were struck before Messina; death toll hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Plague Ships Dock at Messina",
+  "fit": "minor",
+  "notes": "'The Black Death had reached Europe' corrected: Constantinople and Caffa were struck earlier in 1347; Messina was the first Sicilian and Italian landfall. 'A third of the world' hedged: European estimates range from about a third to about sixty percent. Added the twelve Genoese galleys and the city's expulsion of the ships from Michele da Piazza. Rewritten.",
+  "check": [
+   "Michele da Piazza's 'twelve galleys': the number is his and is widely repeated, but whether all came from the Black Sea or via Constantinople is not certain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a dock worker: the twelve galleys, the oarsmen dying, the rope thrown, the city driving the ships away too late, and the plague going ashore with refugees, without the claim that this was Europe's first case.",
+  "original_sha256": "d956ba103575516838dd4aff86a7c1db6ddfa7e86be27a42b6a698ada586f830",
+  "reviewed": "2026-12-03"
+ },
+ "2115": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1348 CE",
+     "corrected": "c. 1349 to 1353 CE (set in 1348)"
+    },
+    "region": {
+     "original": "Florence",
+     "corrected": "Italy (Florence and nearby hills)"
+    },
+    "description": {
+     "original": "Fleeing plague-ravaged Florence, Boccaccio begins his hundred tales — laughter as defiance, stories as a wall against the dark.",
+     "corrected": "In the years after the plague of 1348, Boccaccio writes the Decameron: ten young Florentines flee the dying city to the hills and tell a hundred tales over ten days."
+    }
+   },
+   "reason": "Boccaccio's story-tellers flee, not Boccaccio; composition about 1349 to 1353.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Boccaccio Begins the Decameron",
+  "fit": "minor",
+  "notes": "Original said Boccaccio fled Florence; it is his ten story-tellers who flee; his own whereabouts in 1348 are debated. Composition dated about 1349 to 1353, not 1348. 'Stepmother' removed (not confirmed); father's death 1349 hedged as possibly plague. Rewritten.",
+  "check": [
+   "Boccaccio's location during the Florentine epidemic of 1348 (Florence or elsewhere) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a friend reading the first pages: the plague introduction, the ten young people at Santa Maria Novella, the villa and the rule of a story each, and the choice to answer death with order and laughter.",
+  "original_sha256": "ebfc76524ce29cfffa5bdf18cfd8493bfb7f3cebe72041849853306550a24598",
+  "reviewed": "2026-12-03"
+ },
+ "2116": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Prague",
+     "corrected": "Bohemia (Prague)"
+    },
+    "description": {
+     "original": "In the plague year Charles IV founds Prague's university, the first in central Europe — planting learning while the world buries its dead.",
+     "corrected": "Charles of Luxembourg, king of Bohemia, founds a university at Prague by charter in April 1348, after a papal bull of 1347, the first university in central Europe."
+    }
+   },
+   "reason": "Charles was king of Bohemia, not yet emperor; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "A University for the Empire",
+  "fit": "minor",
+  "notes": "Poem's building site removed: the university had no building until the Carolinum (1383); masters taught in existing churches and houses. Charles was king of Bohemia and king of the Romans, not yet emperor (crowned 1355). Plague impact on Bohemia in 1348 hedged. Rewritten.",
+  "check": [
+   "Severity of the first plague wave in Bohemia (1348 to 1350) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a master who studied in Paris: the charter read out, lectures held in borrowed rooms, the four nations, and the king's wager that learning was worth planting in a dying year.",
+  "original_sha256": "59ccb94946272c19791291ca31e6f2b0c182b6c93c8099d58408cab77d203ebf",
+  "reviewed": "2026-12-03"
+ },
+ "2117": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1350 CE",
+     "corrected": "1351 CE (traditional)"
+    },
+    "region": {
+     "original": "Siam",
+     "corrected": "Siam (Ayutthaya, Chao Phraya basin; now Thailand)"
+    },
+    "description": {
+     "original": "King Ramathibodi founds Ayutthaya, the Siamese capital that will shine for four centuries — gold leaf and spires rising from the floodplain.",
+     "corrected": "By tradition in 1351, U Thong, as King Ramathibodi, founds Ayutthaya on a river island in the Chao Phraya plain, capital of a Siamese kingdom for over four centuries."
+    }
+   },
+   "reason": "Founding traditionally 1351, from later chronicles.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Ayutthaya Rises",
+  "fit": "minor",
+  "notes": "Founding date traditionally 1351 (YAML said 1350); founding date from later chronicles and the site occupied earlier; U Thong's origins debated. 'Gold leaf and spires' new in 1351 overstated; most great temples came later. Rewritten.",
+  "check": [
+   "The exact founding date in the chronicles (sixth year of the cycle, Friday in the fifth month) and its conversion to 4 March 1351, often quoted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a boatman: the three rivers meeting, the island in the floods, the king named for Rama, rice barges and Chinese junks, and the founding as a beginning rather than instant splendour.",
+  "original_sha256": "fbe1489ea4c150a4ce3b699143896dc557f8b10a35ee051bffccd44c426107ce",
+  "reviewed": "2026-12-03"
+ },
+ "2118": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1350 CE",
+     "corrected": "c. 1350 CE (approximate; early Inca dates unknown)"
+    },
+    "region": {
+     "original": "Andes",
+     "corrected": "Andes (Cuzco region, Peru)"
+    },
+    "description": {
+     "original": "Inca warriors push beyond Cuzco under Cápac Yupanqui — the long climb to empire beginning, one next valley at a time.",
+     "corrected": "In Inca tradition, the fifth ruler Capac Yupanqui first wins lands beyond the valley of Cuzco; his dates are unknown and the great expansion came generations later."
+    }
+   },
+   "reason": "Early Inca dates unknown; date marked approximate; conquests from later chronicles.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Inca Leave Their Valley",
+  "fit": "minor",
+  "notes": "Dates for early Inca rulers are unknown; 1350 is a rough estimate (date now approximate). Roads 'cut through the clouds' removed: the Qhapaq Nan is mostly 15th century. Conquests hedged as reported by Sarmiento and others; the ruler may be partly legendary. Rewritten.",
+  "check": [
+   "Exact list of places Sarmiento credits to Capac Yupanqui (Cuyumarca, Ancasmarca) and how other chroniclers differ."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an elder's telling: the small valley, the rival peoples on the ridges, the first raids beyond the pass, captured huacas brought home, and the knotted cords that keep the count, without the later road network.",
+  "original_sha256": "f363fac824f792654e92ef35554cf9ec9a4b3350ed0501deb59079f51fa26822",
+  "reviewed": "2026-12-03"
+ },
+ "2119": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster and the shires)"
+    },
+    "description": {
+     "original": "Parliament tries to freeze wages after the plague — and fails, because you can't legislate the value of arms when half the workers are dead.",
+     "corrected": "Parliament's Statute of Labourers of 1351 tries to hold wages at pre-plague levels and bind workers to their employers; enforced in many counties, it slows but does not stop rising pay."
+    }
+   },
+   "reason": "Statute was enforced; 'workers won' overstated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Statute of Labourers",
+  "fit": "minor",
+  "notes": "'Half the workers dead' hedged to a third to a half. 'The labourers laughed... the workers won' overstated: the statute was enforced with thousands of prosecutions in some counties; wages still rose, more slowly. Added the 1349 ordinance and the 1346 wage benchmark. Rewritten.",
+  "check": [
+   "Scale of prosecutions under the statute varied by county; figures quoted by Penn and Dyer apply to particular counties, not England as a whole."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a ploughman's voice: the justices reading out the rates of 1346, the fine for taking more, the landlord who quietly pays more anyway, and the slow arithmetic of empty cottages, without claiming the law simply failed.",
+  "original_sha256": "fc3c9c826e0c21e701502eb73117b2b7ced2f9c8fddc4bc5b4fd90f3b30da827",
+  "reviewed": "2026-12-03"
+ },
+ "2120": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Yellow River and Huai River regions)"
+    },
+    "description": {
+     "original": "Starving peasants tie red cloths round their heads and rise against the Mongol Yuan — hunger, the oldest revolutionary, losing its patience.",
+     "corrected": "Conscripted Yellow River labourers and White Lotus believers rise under Han Shantong and Liu Futong, wearing red turbans, and begin the revolt that ends Mongol rule in China."
+    }
+   },
+   "reason": "Rising began among conscripted river labourers and White Lotus believers, not only famine.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Red Turbans Rise",
+  "fit": "minor",
+  "notes": "Original made the rising only a famine army; added the Yellow River labour gangs, the one-eyed stone man prophecy and the White Lotus and Maitreya beliefs. 'Eighty years' of Yuan rule hedged (whole of China from 1279, about seventy two years). Rewritten.",
+  "check": [
+   "Whether the one-eyed stone figure story records a staged discovery or is a later tale; it is told in the Yuan History."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a river labourer's voice: the conscripted dike gangs, the stone man with one eye, the Maitreya prophecy, the red cloth, and the dynasty's flood as Heaven's sign.",
+  "original_sha256": "222d744886906c2eebe3827d0613281adf9c3d2da9cc165c6a54c166ed58694f",
+  "reviewed": "2026-12-03"
+ },
+ "2121": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1352 CE",
+     "corrected": "1351 to 1356 CE"
+    },
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Goryeo; Gaegyeong, now Kaesong)"
+    },
+    "description": {
+     "original": "King Gongmin moves to break the Mongols' grip on Korea — a small king with a long memory standing up to the greatest empire on earth.",
+     "corrected": "Goryeo's King Gongmin, raised at the Mongol court, casts off Mongol customs and in 1356 purges the pro-Yuan Gi clan and recovers lands from the Yuan."
+    }
+   },
+   "reason": "Decisive anti-Yuan measures came in 1356; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "A King Defies the Mongols",
+  "fit": "minor",
+  "notes": "The decisive anti-Yuan measures came in 1356, not 1352 (date widened to 1351 to 1356). 'Korea about to be Korea again' kept as hope but Red Turban invasions and his murder in 1374 noted. Added Princess Noguk, Gi Cheol, Ssangseong. Rewritten.",
+  "check": [
+   "The year Gongmin abandoned Mongol hair and dress (1352 in some accounts) should be checked in the Goryeosa."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a palace scribe's voice: the king raised at the Mongol court, his Mongol wife, the unbraided hair, the killing of Gi Cheol, the Yuan reign title struck from the documents, and the danger of it.",
+  "original_sha256": "69ef431f75c8e6f7f3a7a158bbe96f21397fa09b049450ccc4ac35e8219e5d7b",
+  "reviewed": "2026-12-03"
+ },
+ "2122": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Thrace",
+     "corrected": "Thrace (Gallipoli peninsula, now Gelibolu, Turkey)"
+    },
+    "description": {
+     "original": "An earthquake topples Gallipoli's walls and the Ottomans walk in — their first foothold in Europe, handed to them by the shaking earth.",
+     "corrected": "An earthquake in March 1354 throws down Gallipoli's walls; Orhan's son Suleyman occupies and resettles the town, the Ottomans' first major permanent base in Europe."
+    }
+   },
+   "reason": "Tzympe came first; Gallipoli was the first major permanent base.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Turks Cross Into Europe",
+  "fit": "minor",
+  "notes": "Gallipoli was not the Ottomans' first foothold in Europe: Tzympe (c. 1352) came first and Turkish mercenaries had been in Thrace for years; Gallipoli was the first important town held permanently. Added Kantakouzenos's request to buy it back. Rewritten.",
+  "check": [
+   "Suleyman's reply about the city coming by God's will is reported in Byzantine accounts; exact wording varies."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Greek refugee's voice: the night quake, the walls falling, the flight in the cold, the Turkish soldiers moving in and mending the walls, the emperor's offer of gold, and the reply that God had given the town.",
+  "original_sha256": "1ff5f20c37eb1f2a38ed35b066083feea7d395bca275431bd3974b14f6b5a45e",
+  "reviewed": "2026-12-03"
+ },
+ "2123": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Languedoc, from Bordeaux to Narbonne)"
+    },
+    "description": {
+     "original": "The Black Prince burns a black road across southern France — war as economics, and the terrible part is that it works.",
+     "corrected": "The Black Prince's Anglo-Gascon army raids from Bordeaux to Narbonne in autumn 1355, burning towns and crops to wreck the French king's revenues."
+    }
+   },
+   "reason": "Raid reached Narbonne, near the coast; 'it always works' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Black Prince's Burning March",
+  "fit": "minor",
+  "notes": "'Bordeaux to the Mediterranean' corrected to Narbonne, near the coast. 'It always works' removed; purpose of chevauchees debated (Rogers: to force battle). Black Prince name is 16th century; noted. Carcassonne: lower town burned, the walled city held. Rewritten.",
+  "check": [
+   "Army size estimates for 1355 (about five to six thousand, or more) vary between historians."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a miller's voice: the army's smoke on the horizon, the lower town of Carcassonne burning while the walled city held, the mill set alight, and the bitter knowledge that this was done to strike the French king's purse.",
+  "original_sha256": "7122552e1e9647cf4d023d643f348083e62a6d5344936a59c90d52a740d0a500",
+  "reviewed": "2026-12-03"
+ },
+ "2124": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (near Poitiers, Nouaille-Maupertuis)"
+    },
+    "description": {
+     "original": "The Black Prince captures John II of France at Poitiers — a kingdom without its king, and England holding the head.",
+     "corrected": "At Poitiers in September 1356 the Black Prince's smaller army defeats the French and captures King John II, plunging France into crisis."
+    }
+   },
+   "reason": "Region narrowed; 'England holding the head' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Poitiers: A King Captured",
+  "fit": "minor",
+  "notes": "'The dauphin hid' corrected: he was led from the field before the end; he then governed through the crisis. John was taken to Bordeaux first and to London only in 1357. Ransom figure belongs to Bretigny (1360). Army sizes hedged. Rewritten.",
+  "check": [
+   "Whether the dauphin's withdrawal was ordered by the king or was flight; chroniclers differ."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a squire's voice: the hedges and the marsh, the arrows, the Oriflamme falling with Charny, the boy Philip calling warnings, the king's surrender, and Paris left to argue without him.",
+  "original_sha256": "49886893b1eb34cd039d2ce739f8709899c8d7f139e5e7d5ffd8370f7614d034",
+  "reviewed": "2026-12-03"
+ },
+ "2125": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Holy Roman Empire (Nuremberg and Metz)"
+    },
+    "description": {
+     "original": "Charles IV's Golden Bull fixes how emperors are chosen — seven electors sealed in gold, and Germany's rules written for centuries.",
+     "corrected": "Charles IV's Golden Bull, proclaimed at Nuremberg and Metz in 1356, fixes the election of the king of the Romans by seven prince electors, a law that lasts until 1806."
+    }
+   },
+   "reason": "Proclaimed at Nuremberg and Metz; lasted until 1806.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Golden Bull",
+  "fit": "minor",
+  "notes": "Added Metz (December) as the second proclamation, the electors' names and the silence on papal approval. 'No more disputed elections' hedged: double elections and depositions recurred. Rewritten.",
+  "check": [
+   "List and number of surviving sealed originals of the Golden Bull."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a notary's voice: copying the chapters, the seven names, Frankfurt and Aachen, the order of seats and dishes, the missing word about the pope, and the gold seal hung on silk cords.",
+  "original_sha256": "96eb7f941eb80101f5b71130e8c12a8e75d1521cea6d6e3ae16cd0f757bc1afd",
+  "reviewed": "2026-12-03"
+ },
+ "2126": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Nanjing, then Jiqing, renamed Yingtian)"
+    },
+    "description": {
+     "original": "The peasant-rebel Zhu Yuanzhang seizes Nanjing — twelve years from beggar's bowl to emperor's seal, and the Yuan already a ghost.",
+     "corrected": "In 1356 the former beggar and Red Turban commander Zhu Yuanzhang takes Nanjing from the Yuan and makes it his base; twelve years later he founds the Ming."
+    }
+   },
+   "reason": "Twelve years from Nanjing to the Ming, not from begging.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Zhu Yuanzhang Takes Nanjing",
+  "fit": "minor",
+  "notes": "'Twelve years from beggar's bowl to emperor's seal' corrected: twelve years from Nanjing (1356) to the Ming (1368), about twenty from his begging years. 'Yuan already a ghost' hedged: the Yuan held the north until 1368. Added the renaming Yingtian and his rival states. Rewritten.",
+  "check": [
+   "Zhu's exact age at the capture of Nanjing (born 1328 by Chinese reckoning)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an old comrade's voice: the famine of 1344, the temple and the begging bowl, joining Guo Zixing, the walls of Jiqing, the new name Yingtian, and the warning that rivals still hold the river.",
+  "original_sha256": "fd3552495ce2a6a50ed0da40a973761a696c8bf33db41551da21d2949df521ed",
+  "reviewed": "2026-12-03"
+ },
+ "2127": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Lübeck",
+     "corrected": "Holy Roman Empire (Lübeck), Baltic and North Sea"
+    },
+    "description": {
+     "original": "The Baltic merchant towns meet at Lübeck and swear to sail and trade together — the Hansa, a league of cities with no king, only contracts.",
+     "corrected": "German merchant towns meet at Lübeck in 1356, usually counted as the first general Hanseatic diet, as the merchants' Hanse becomes a league of towns."
+    }
+   },
+   "reason": "First general diet by convention; 'no king, only contracts' softened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Hansa Finds Its Voice",
+  "fit": "minor",
+  "notes": "'One fleet, one law of the sea' removed: the Hanse had no standing fleet or single law. 'No king' hedged: towns had lords. The 1356 diet as 'first' noted as a convention; earlier regional meetings existed. Bruges dispute added. Rewritten.",
+  "check": [
+   "Whether the 1356 Lubeck meeting included delegates from all regions or mainly the Wendish and Bruges groups."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a clerk's voice: delegates arriving by cog, the Bruges grievances, no charter and no common purse, the agreement to act together and the threat of the boycott as their weapon.",
+  "original_sha256": "78675f347456be4e2c5d5103157d250bc613848e47b517a47a5eca31cf815ccb",
+  "reviewed": "2026-12-03"
+ },
+ "2128": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Beauvaisis and Ile-de-France)"
+    },
+    "description": {
+     "original": "French peasants rise in the Jacquerie, burn castles, and are drowned in blood — the poor speak, the rich answer, and France will hear it again.",
+     "corrected": "In the Jacquerie of May and June 1358, villagers north of Paris attack nobles and castles; within about two weeks the nobles crush them with savage reprisals."
+    }
+   },
+   "reason": "Rising lasted about two weeks; 'drowned in blood' kept as reprisals.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Jacquerie: The Peasants Rise",
+  "fit": "minor",
+  "notes": "'For weeks' corrected to about two weeks. 'Crying for bread' removed (no evidence); grievances were against nobles who failed to protect them. Chronicle atrocity tales and death tolls hedged. Added Guillaume Cale, Meaux and Mello. 'Four hundred years on' kept in spirit (1789) but not in the poem. Rewritten.",
+  "check": [
+   "The ordinance on fortifying castles as the spark at Saint-Leu is argued by Firnhaber-Baker and others; not certain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a village carpenter's voice: the soldiers' plunder and the lords who did not protect, the day at Saint-Leu, Guillaume Cale's banners, Meaux, the parley at Mello, the hangings and the long silence after.",
+  "original_sha256": "2435be42f3b9603b225369554219e6e73cb9875b82df2a196dab0a1d27a7aa12",
+  "reviewed": "2026-12-03"
+ },
+ "2129": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Brétigny near Chartres, and Calais)"
+    },
+    "description": {
+     "original": "England and France sign the Treaty of Brétigny — a truce neither believes, nine years of quiet bought by exhaustion.",
+     "corrected": "The Treaty of Brétigny of 1360 gives Edward III an enlarged Aquitaine and Calais and sets King John's ransom; the clauses renouncing crown and sovereignty are never exchanged."
+    }
+   },
+   "reason": "Renunciation clauses never exchanged; 'truce neither believes' replaced.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Treaty of Brétigny",
+  "fit": "minor",
+  "notes": "'A king's weight in gold' replaced with the actual ransom (three million ecus). 'Edward keeps his conquests' clarified: an enlarged Aquitaine in full sovereignty plus Calais, Guines and Ponthieu. Added the Calais ratification and the unexchanged renunciation clauses. 'Neither believed' hedged. Rewritten.",
+  "check": [
+   "Whether the hailstorm of Black Monday (13 April 1360) directly pushed Edward to negotiate, as later tradition says."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a clerk's voice: the hailstorm, the meeting near Chartres, the lists of provinces and ransom, and at Calais the renunciations moved to a separate sheet that was never exchanged.",
+  "original_sha256": "5118ee22d42caf6fae3a51345029ef739eecd1f23f83b57e45681900d51536c2",
+  "reviewed": "2026-12-03"
+ },
+ "2130": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "English Returns to Parliament",
+     "corrected": "English Enters the Law Courts"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Parliament orders English, not French, spoken in debates and laws — three hundred years after Hastings, the people's tongue takes power.",
+     "corrected": "The Statute of Pleading of 1362, itself written in French, orders that cases in the king's courts be pleaded in English, though records stay in Latin and law French survives."
+    }
+   },
+   "reason": "The 1362 statute concerns pleading in the courts, not Parliament's debates. Retitled.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "English Enters the Law Courts",
+  "fit": "misfit",
+  "notes": "Misfit: the 1362 act is the Statute of Pleading, ordering English for spoken pleading in the courts, with records still in Latin; it did not order English in Parliament's debates and laws, and the statute itself was in French. The English opening speech of the 1362 parliament is noted. 'England would never speak French in power again' removed: law French lasted centuries, parliament rolls stayed mostly French until the late 15th century. Retitled English Enters the Law Courts. Rewritten.",
+  "check": [
+   "Name of the official who gave the 1362 opening address in English (the roll records the speech; sources differ on who spoke)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a serjeant at law's voice: the statute written in French ordering English pleading, the records still in Latin, and the lawyers keeping their French in their books for centuries.",
+  "original_sha256": "4426eac7c5c8580cb972f9c299bd034608281bed96d19628dfd15e8fab8dc3fd",
+  "reviewed": "2026-12-03"
+ },
+ "2131": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1362 CE",
+     "corrected": "c. 1361 to 1371 CE (disputed)"
+    },
+    "region": {
+     "original": "Thrace",
+     "corrected": "Thrace (Adrianople, now Edirne, Turkey)"
+    },
+    "description": {
+     "original": "The Ottomans take Adrianople, planting their flag deep in Europe — Constantinople now an island in a Turkish sea, down to a city and a prayer.",
+     "corrected": "Ottoman forces take Adrianople, Edirne, in Thrace at a disputed date between about 1361 and 1371, giving them a base for conquest in the Balkans."
+    }
+   },
+   "reason": "Date disputed (about 1361 to 1371); 'down to a city and a prayer' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Adrianople Falls to the Ottomans",
+  "fit": "minor",
+  "notes": "Date disputed (about 1361 to 1362, 1369 or about 1371; date now marked disputed). Adrianople was not the second city of Byzantium; Thessalonica was. 'Mosques going up' at once removed; the Old Mosque is 1414. 'Ninety-one more years' corrected to 'until 1453'. Rewritten.",
+  "check": [
+   "Which Byzantine short chronicle entries Zachariadou used for 1369."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Greek notary's voice: the garrison beaten outside the walls, the surrender, the new governor using the old records, the poll tax, and the uncertainty even about the year.",
+  "original_sha256": "8a7e657b859c09ac070326641c119a938f902c801793f3feb24dc484abe28f31",
+  "reviewed": "2026-12-03"
+ },
+ "2132": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Lake Poyang, Jiangxi)"
+    },
+    "description": {
+     "original": "Two rebel fleets clash on Lake Poyang in one of history's greatest naval battles — the Ming dynasty decided on a burning lake before it had a name.",
+     "corrected": "On Lake Poyang in 1363, Zhu Yuanzhang's smaller ships and fire ships defeat Chen Youliang's great fleet; Chen is killed and Zhu's path to the throne is open."
+    }
+   },
+   "reason": "Region narrowed; 'decided before it had a name' replaced with outcome.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Lake Poyang: The Great River Battle",
+  "fit": "minor",
+  "notes": "'Three days' corrected: main fighting lasted several days in late August and early September, followed by a blockade of about a month; Chen died in early October. Fleet sizes from Ming sources hedged. 'Lake itself on fire' kept as image only for the burning ships. Rewritten.",
+  "check": [
+   "The seven fire ships with straw figures are from Ming accounts and may be embellished.",
+   "Exact days of the main engagement (often given as 30 August to 2 or 4 September 1363) and of Chen's death (early October)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a sailor's voice: the towering Han ships, the small boats, the fire ships on the wind, the long blockade at the lake mouth, and Chen's death in the breakout, without the battle compressed into three days.",
+  "original_sha256": "079c153a813bc5220341519c5b63e0d0c74685f04be11d53b0eccf2a1301ac0a",
+  "reviewed": "2026-12-03"
+ },
+ "2133": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Reims)"
+    },
+    "description": {
+     "original": "Charles V is crowned — the canny king who will win France back without great battles, outlasting where others bled.",
+     "corrected": "Charles V, frail and learned, is crowned at Reims in May 1364; with du Guesclin and careful taxation he will win back most English gains without seeking great battles."
+    }
+   },
+   "reason": "Region narrowed; 'without great battles' qualified.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Charles the Wise Takes the Throne",
+  "fit": "fits",
+  "notes": "Poem's main claims fit. 'Without great battles' kept with nuance (Cocherel and Pontvallain were battles). Added Cocherel, his regency, the Louvre library and Christine de Pizan's biography. 'Everyone underestimated him' softened. Rewritten.",
+  "check": [
+   "Nature of Charles V's illness (abscess or fistula on his arm; poisoning rumours) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a canon's voice: the oil of Reims, the pale young king with a weak hand, news of Cocherel, his books and counsellors, and the patience that would take back the provinces.",
+  "original_sha256": "0bdb77d2165c57c3ceed5940881e74360b943d881a36b405fb1bdfe15a2cd448",
+  "reviewed": "2026-12-03"
+ },
+ "2134": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Alexandria)"
+    },
+    "description": {
+     "original": "Peter I of Cyprus storms Alexandria in a last flash of crusading fire — magnificent, pointless, and already history by the time the sails go home.",
+     "corrected": "Peter I of Cyprus storms and sacks Alexandria in October 1365, plundering for several days before his crusaders sail away; Venetian trade and Egypt's Christians suffer for it."
+    }
+   },
+   "reason": "Crusading did not end in 1365; 'pointless' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "A King of Cyprus Sacks Alexandria",
+  "fit": "minor",
+  "notes": "'The crusades ended not with a trumpet but with a raid' corrected: Nicopolis (1396) and Varna (1444) came later. Poem told from the crusaders' side; rewritten from an Alexandrian merchant's view, as al-Nuwayri's account allows. Casualty and captive numbers hedged. Rewritten.",
+  "check": [
+   "That the governor of Alexandria was absent on pilgrimage during the attack, as reported in accounts based on al-Nuwayri.",
+   "Number of captives taken from Alexandria (figures of about five thousand are often quoted from sources)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an Alexandrian merchant: the strange sails, the landing, the gate left weakly guarded, the looting of warehouses and mosques, captives on the ships, the fleet leaving, and the Venetian traders' anger.",
+  "original_sha256": "143481557566f9da9220200208b81e65a252ce1e5e06bc6d3747340f10eaa732",
+  "reviewed": "2026-12-03"
+ },
+ "2135": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Castile",
+     "corrected": "Castile (from Aragon to Burgos; Najera and Montiel)"
+    },
+    "description": {
+     "original": "Henry of Trastámara invades Castile to tear the crown from his half-brother — brother against brother, and the throne changing hands like dice.",
+     "corrected": "Henry of Trastamara invades Castile in 1366 with French-paid free companies to oust his half brother Pedro; after Najera and Montiel, Henry kills Pedro and takes the crown."
+    }
+   },
+   "reason": "Region narrowed; outcome at Montiel added.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Bastard Invades",
+  "fit": "minor",
+  "notes": "Poem broadly right. Added du Guesclin's free companies and French and papal money, the coronation at Burgos, Najera and Montiel, and the bias of the chroniclers. 'Pedro the Cruel' marked as an enemies' epithet. Rewritten.",
+  "check": [
+   "Du Guesclin's role in Pedro's death at Montiel (the line 'I neither make nor unmake kings' is a later tradition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a town councillor's voice: Henry arriving with French companies, the town switching loyalties, Pedro back with the English prince, the switch again, and the killing in the tent at Montiel.",
+  "original_sha256": "f8b8e040b373649a27db3710e69d2281383d25c5efada61245cda7b1758f1830",
+  "reviewed": "2026-12-03"
+ },
+ "2136": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Nanjing and Dadu, now Beijing)"
+    },
+    "description": {
+     "original": "Zhu Yuanzhang drives out the Mongols and proclaims the Ming — the beggar boy on the dragon throne, China for the Chinese again.",
+     "corrected": "Zhu Yuanzhang proclaims the Ming dynasty at Nanjing in January 1368; his generals take Dadu that September, and the Yuan court flees to Mongolia."
+    }
+   },
+   "reason": "Yuan court fled to Mongolia; 'China for the Chinese' is a modern framing.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Ming Dynasty Is Born",
+  "fit": "minor",
+  "notes": "'Drove the last Mongols out' corrected: the Yuan court fled to Mongolia as the Northern Yuan, and Yunnan held out until 1382. 'China for the Chinese' marked as a modern framing; the 1367 proclamation's call to drive out the barbarians is given instead. 'Eighty years of the Yuan' corrected to about ninety (from 1279). Rewritten.",
+  "check": [
+   "Song Lian's authorship of the 1367 northern proclamation is traditional."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a palace drummer's voice: the New Year proclamation, the new name Bright, the new calendar, the beggar emperor, and the news months later that Dadu had fallen and the khan had ridden north.",
+  "original_sha256": "5ccb126901910504814b527622fe3e217ea039badd7aec6b772fabe851550052",
+  "reviewed": "2026-12-03"
+ },
+ "2137": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1369 CE",
+     "corrected": "1369 to 1380 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Poitou, Saintonge, Maine and Guyenne)"
+    },
+    "description": {
+     "original": "Bertrand du Guesclin takes France back castle by castle, avoiding open battle — ten years of slow, quiet winning while glory looks elsewhere.",
+     "corrected": "From 1369, Charles V's commanders under constable Bertrand du Guesclin retake most English-held France by sieges and persuasion, though Bordeaux and Bayonne stay English."
+    }
+   },
+   "reason": "Bordeaux and Bayonne stayed English; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Du Guesclin's Slow Reconquest",
+  "fit": "minor",
+  "notes": "'Ten years... Aquitaine was French again' corrected: the English kept Bordeaux and Bayonne until 1453. 'No great battles' qualified: Pontvallain (1370) was a battle. 'The English called him a coward' removed (no source). Date widened to 1369 to 1380. Rewritten.",
+  "check": [
+   "English casualty figures at Pontvallain vary between chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a garrison soldier's voice: no battle offered, towns opening their gates to French gold and Gascon grievances, the night attack at Pontvallain, the garrison sold out, and Bordeaux still English at the end.",
+  "original_sha256": "971895b65dc802e48ad76cf50c77b6db2d87728e82a039f624a9712e1fce732d",
+  "reviewed": "2026-12-03"
+ },
+ "2138": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Transoxiana",
+     "corrected": "Transoxiana (Balkh and Samarkand; now Afghanistan and Uzbekistan)"
+    },
+    "description": {
+     "original": "Timur seizes Samarkand and proclaims himself ruler — the lame boy beginning the long conquest the world will learn in ruins.",
+     "corrected": "At Balkh in 1370, Timur overcomes Amir Husayn, is recognised as lord of Transoxiana, rules as amir through a puppet khan, and makes Samarkand his capital."
+    }
+   },
+   "reason": "Timur was lamed by wounds in his twenties, not as a boy.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Timur Takes Samarkand",
+  "fit": "minor",
+  "notes": "'The lame boy' corrected: Timur was lamed by wounds in his twenties (consistent with 2101). The decisive event was at Balkh with Husayn's death; Samarkand became his capital. Added the puppet khan, Saray Mulk Khanum and the guregen title. Rewritten.",
+  "check": [
+   "Timur's physical injuries are confirmed by the 1941 Soviet exhumation led by Mikhail Gerasimov; the exact date of the wounds is uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a horseman's voice: the fall of Husayn at Balkh, the quriltai, the puppet khan, the princess married for her blood, the limp from old wounds, and the turn toward Samarkand.",
+  "original_sha256": "2096685305152efb9569423bfb5bf3531a96ef9f48252ea14fd4b34031317e45",
+  "reviewed": "2026-12-03"
+ },
+ "2139": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Edinburgh and Scone)"
+    },
+    "description": {
+     "original": "Robert II takes the throne, first Stuart king of Scots — a small spring in the hills, no hint of the ocean of history waiting downstream.",
+     "corrected": "On David II's death in 1371, his nephew Robert the Steward, grandson of Robert the Bruce, is crowned at Scone as Robert II, the first Stewart king of Scots."
+    }
+   },
+   "reason": "Region narrowed; Stewart spelling.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The House of Stuart Begins",
+  "fit": "fits",
+  "notes": "Poem fits. Added the 1318 succession act, Robert's age and guardianship, the Douglas challenge, and the Stewart spelling (Stuart is later and French). 'Quiet affair' kept. Rewritten.",
+  "check": [
+   "Nature and seriousness of the earl of Douglas's challenge at the 1371 succession."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an old knight's voice: David dead without a son, the grey haired Steward crowned at Scone, the memory of Bruce, the many sons, and a spring that will become a river, with the Stewart spelling.",
+  "original_sha256": "a8d4ac2e69e51d711faadda6e7fbc0ab5ba4b5d956b899c998c002c85ce4df9c",
+  "reviewed": "2026-12-03"
+ },
+ "2140": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "La Rochelle: France Takes Back the Sea",
+     "corrected": "Castile's Galleys at La Rochelle"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Bay of Biscay (off La Rochelle, France)"
+    },
+    "description": {
+     "original": "A French-Castilian fleet smashes the English at La Rochelle — thirty years of English sea-rule ending in an afternoon of smoke.",
+     "corrected": "Castilian galleys under Admiral Ambrosio Boccanegra defeat an English fleet off La Rochelle in June 1372, capturing the earl of Pembroke and his pay chests."
+    }
+   },
+   "reason": "Castilian, not French-Castilian, fleet; 'thirty years of English sea-rule' removed. Retitled.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Castile's Galleys at La Rochelle",
+  "fit": "minor",
+  "notes": "It was a Castilian fleet under Ambrosio Boccanegra, not a French-Castilian one; French forces fought on land afterwards. 'England's rule of the waves since Sluys' and 'the Channel wasn't English anymore' removed: La Rochelle is on the Bay of Biscay and England never ruled the sea in that sense. Title changed from 'La Rochelle: France Takes Back the Sea' to Castile's Galleys at La Rochelle. Rewritten.",
+  "check": [
+   "Numbers of English and Castilian ships (Castilian galleys usually given as twelve; English ships variously given)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Castilian oarsman's voice: the long galleys out of Seville, the English sailing ships in shallow water, two days of fighting, fire and boarding, the English earl taken with his pay chests, and the oarsman's own share.",
+  "original_sha256": "6ddee4cd676a86d0a01aae4c722e81f98560db527bb789d0caa43a52434813f8",
+  "reviewed": "2026-12-03"
+ },
+ "2141": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Norwich)"
+    },
+    "description": {
+     "original": "Near death in Norwich, Julian receives the visions she'll call her Showings — the first known book in English by a woman, gentleness out of a cell.",
+     "corrected": "In May 1373 a gravely ill woman of Norwich receives sixteen visions; later an anchoress, Julian writes them down in what is regarded as the earliest surviving book in English by a woman."
+    }
+   },
+   "reason": "She became an anchoress later; 'first book' hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Julian's Visions",
+  "fit": "minor",
+  "notes": "The original said she was already walled into a cell in 1373; she became an anchoress later (attested from the 1390s). 'First book in English by a woman' hedged as generally regarded. Quotation 'all shall be well' kept and given in full. Added Short and Long Text and Margery Kempe's visit. Rewritten.",
+  "check": [
+   "Whether Julian was a nun of Carrow Priory or a laywoman before enclosure is unknown."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a woman at the sickbed: the priest's crucifix, the dying woman's face changing, her recovery and her saying she has seen, and only later the cell at Saint Julian's and the full sentence of hope.",
+  "original_sha256": "09ca86d22d907ae960318c1637491ef5819590db98caccbedb4d38344efa5e76",
+  "reviewed": "2026-12-03"
+ },
+ "2142": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Arquà, near Padua)"
+    },
+    "description": {
+     "original": "Petrarch dies at Arquà with his head resting on a book — the laureate who tried to drag Rome back from the dead with nothing but words.",
+     "corrected": "Petrarch dies at his house in Arquà in July 1374, by tradition with his head on a book, the scholar-poet who sought to revive the learning of ancient Rome."
+    }
+   },
+   "reason": "Death over a book is traditional; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Petrarch Dies",
+  "fit": "minor",
+  "notes": "'Crowned himself with laurel' corrected: he was crowned on the Capitol in 1341 by a Roman senator. Death over a book marked as a traditional story. Added Arqua's patron, his daughter, and the tomb. Rewritten.",
+  "check": [
+   "Which book Petrarch is said to have died over (a Virgil manuscript is the usual story)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of his son in law: the house in the hills, the old man at his desk at night, the head on the open book, the laurel of 1341 remembered, and the ancient voices he had brought back.",
+  "original_sha256": "7a072f2eeb8a815ee2b9a073ce53ee1c38c068b838a9bfbe6a1e2cab988f2e1e",
+  "reviewed": "2026-12-03"
+ },
+ "2143": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1375 CE",
+     "corrected": "c. 1375 CE"
+    },
+    "region": {
+     "original": "Majorca",
+     "corrected": "Majorca (Palma), Crown of Aragon"
+    },
+    "description": {
+     "original": "Abraham Cresques draws Mansa Musa on his golden throne in the Catalan Atlas — Europe learning Africa's king by name, in gold on vellum.",
+     "corrected": "The Catalan Atlas, made in Majorca about 1375 and attributed to Cresques Abraham, shows Mansa Musa of Mali enthroned with gold, the richest king of his land."
+    }
+   },
+   "reason": "Attribution hedged; date approximate.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Atlas Paints a Golden King",
+  "fit": "minor",
+  "notes": "Attribution to Cresques Abraham hedged (widely accepted but rests on later documents); date about 1375. Added the caption 'Musse Melly', Majorca's trade links and the gold caravans. 'At the edge of the known world' adjusted; he is shown in West Africa. Rewritten.",
+  "check": [
+   "Identification of the atlas with the entry in the French royal library inventory and whether it was a gift from Aragon."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an apprentice's voice: grinding gold and lapis, the master drawing coasts from sailors' charts, the caravans' news of gold beyond the desert, and the king Musse Melly painted on his throne with gold in his hand.",
+  "original_sha256": "55478f46acdb32cf2b72f792eb36ad6ae6013e1fa486f9647251b859d2a872e7",
+  "reviewed": "2026-12-03"
+ },
+ "2144": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "The Commons rise against royal corruption in the Good Parliament — impeachment forged as a tool, a ghost that will live long after.",
+     "corrected": "In the Good Parliament of 1376, the Commons, led by Peter de la Mare, impeach corrupt royal officials for the first time; much of its work is reversed the next year."
+    }
+   },
+   "reason": "'Ghost' replaced with first Speaker and impeachments and the reversal.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Good Parliament",
+  "fit": "minor",
+  "notes": "'The first time the people's house bit the hand' hedged; the Commons had protested before, but this produced the first recorded Speaker and impeachments. Added de la Mare, Latimer, Lyons, Perrers, the Black Prince's death and the 1377 reversal. 'Gallery' removed (no public gallery). Rewritten.",
+  "check": [
+   "The Anonimalle Chronicle's authorship and how close its author was to the Commons' debates."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a knight of the shire's voice: the chapter house, de la Mare chosen to speak, the refusal of tax, the charges against Latimer and Lyons, the Black Prince's death, and Gaunt undoing it all months later.",
+  "original_sha256": "0c53528400ed61113f5d6152d142c8a63d37bae7d95db0adc314d23248c07584",
+  "reviewed": "2026-12-03"
+ },
+ "2145": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1376 CE",
+     "corrected": "c. 1375 to 1376 CE (traditional; sources vary)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Tenochtitlan, Lake Texcoco)"
+    },
+    "description": {
+     "original": "The Mexica elect Acamapichtli, first king of Tenochtitlan — wanderers no more, a city choosing a crown to give itself weight.",
+     "corrected": "Tenochtitlan's Mexica choose Acamapichtli, of Culhua royal lineage, as their first tlatoani, by tradition about 1375 or 1376, while still tributaries of Azcapotzalco."
+    }
+   },
+   "reason": "Accession date disputed; tlatoani; Tepanec overlordship.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Tenochtitlan Chooses Its First King",
+  "fit": "minor",
+  "notes": "Date disputed: sources range from about 1367 to 1383 (date now marked traditional). 'King' glossed as tlatoani, speaker. Added the Culhuacan lineage, the Tepanec overlords and the mat and seat. 'Elected' kept as chosen by elders and nobles. Rewritten.",
+  "check": [
+   "Acamapichtli's parentage varies between sources (Culhua mother and Mexica father in most accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an elder's voice: the island of reeds under Tepanec masters, the need for a ruler of Toltec blood, the young Culhua noble brought across the water, the mat and seat, and the hope of being taken seriously.",
+  "original_sha256": "e6df1bd19306e49ed5511a1f230c0a0255249337aa3d9d6e2968fcb34ffc24af",
+  "reviewed": "2026-12-03"
+ },
+ "2146": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Rome (from Avignon)"
+    },
+    "description": {
+     "original": "Gregory XI brings the papacy home from Avignon after seventy years — Rome's bells ringing, the old city breathing again, if only for a season.",
+     "corrected": "Pope Gregory XI enters Rome in January 1377, ending the papacy's residence at Avignon begun in 1309; he dies there about fourteen months later."
+    }
+   },
+   "reason": "Avignon period about 68 years; death about fourteen months later.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Pope Comes Home",
+  "fit": "minor",
+  "notes": "'Seventy years away' hedged (about sixty eight from 1309, and Urban V's brief return). 'He'd die within the year' corrected to about fourteen months. 'The Romans wept, the French cardinals sulked' softened. Added the sea journey, the Vatican residence and the war with Florence. Rewritten.",
+  "check": [
+   "Gregory XI's route and stops between Avignon and Rome (Genoa, Pisa, Corneto) as given in the papal itineraries."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a bell ringer's voice: the long silence of the bells, the pope's arrival by the road from the sea, the processions, the half-ruined city, the war with Florence, and the short time he lived.",
+  "original_sha256": "094053a74cf78c5e0390228ba3608f74d3099cda91fffcc5ffc68b5eef5f4a53",
+  "reviewed": "2026-12-03"
+ },
+ "2147": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster Abbey)"
+    },
+    "description": {
+     "original": "Richard II is crowned at ten, a beautiful boy with a dangerous pride — a child on the throne, and an invitation to every schemer in England.",
+     "corrected": "Ten-year-old Richard II, son of the Black Prince, is crowned at Westminster in July 1377; councils govern in his name while his uncle John of Gaunt looms large."
+    }
+   },
+   "reason": "'Dangerous pride' and 'invitation to schemers' replaced with facts.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Boy King Richard II",
+  "fit": "fits",
+  "notes": "Poem fits. 'That belief would kill him' hedged: he was deposed in 1399 and probably starved in 1400; his high view of kingship was one cause among several. Added Burley, the lost shoe (Walsingham) and the councils in place of a regency. Rewritten.",
+  "check": [
+   "The lost-shoe story at the coronation is from Walsingham and may be an after-the-fact omen."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a squire's voice: the long coronation, the anointing, the boy's exhaustion, carrying him out on Burley's shoulders, the lost shoe, the uncles, and the danger of a crown taught too early that it is holy.",
+  "original_sha256": "989b095a4a6ba80c78d7067bdaedc00c0bb7916cab444dce587fe15bd95766a9",
+  "reviewed": "2026-12-03"
+ },
+ "2148": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Christendom",
+     "corrected": "Western Christendom (Rome, Fondi and Avignon)"
+    },
+    "description": {
+     "original": "Rival popes in Rome and Avignon excommunicate each other, splitting Christendom — the fisherman's chair sawed in half for forty years.",
+     "corrected": "In 1378 cardinals elect Urban VI in Rome, then repudiate him and elect Clement VII, beginning the Great Western Schism, which lasts until the Council of Constance in 1417."
+    }
+   },
+   "reason": "Western Church only; about 39 years.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Great Schism: Two Popes",
+  "fit": "minor",
+  "notes": "Poem broadly right. 'Christendom' narrowed to Western (Latin) Christendom. 'Forty years' kept as about thirty nine (1378 to 1417). Added the Roman crowd at the conclave, Fondi, the line-up of kingdoms and the Council of Constance. Rewritten.",
+  "check": [
+   "Allegiance of some realms changed over time (Castile and Aragon declared for Clement only after some years)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a parish priest's voice: the news of two elections, two bishops for one diocese, the question of whose absolution is valid, saints on both sides, and the long wait for a council.",
+  "original_sha256": "dba2a34547e449660e4f0e246f009639c1ac8def72efd5e870329f9da024fcda",
+  "reviewed": "2026-12-03"
+ },
+ "2149": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Florence",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Florence's wool carders seize the city and rule for six wild weeks — the world turned over, then turned back, but never forgotten.",
+     "corrected": "Florence's unguilded wool workers, the Ciompi, seize the government in July 1378 and gain their own guild, until their former ally Michele di Lando and the guilds crush them at the end of August."
+    }
+   },
+   "reason": "Ciompi guild lasted about six weeks; Michele di Lando turned against them.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Ciompi: Wool Workers Seize Florence",
+  "fit": "minor",
+  "notes": "Poem broadly right. 'Six weeks' kept for the Ciompi's own guild (22 July to 31 August); the government with the dyers and doublet makers lasted until 1382. Added Michele di Lando, the three new guilds and his turn against the Ciompi. Rewritten.",
+  "check": [
+   "Authorship of the chronicle attributed to Gino Capponi is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a carder's voice: the wool guild's foreign judge, the palace taken, Michele di Lando raised, the new guilds, his turning against them, and the return to the carding combs.",
+  "original_sha256": "b13f09ea8ba740dd78a3c8782e1f077a4e98a52dfe1e7537ec52f7e520e1c157",
+  "reviewed": "2026-12-03"
+ },
+ "2150": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Kulikovo Field, upper Don, Tula region)"
+    },
+    "description": {
+     "original": "Dmitry Donskoy's Russians break the Golden Horde at Kulikovo — the Mongol yoke cracking after 140 years, the spell broken forever.",
+     "corrected": "Dmitry of Moscow defeats the Tatar commander Mamai at Kulikovo in September 1380; two years later Khan Tokhtamysh burns Moscow and tribute resumes."
+    }
+   },
+   "reason": "'Spell broken forever' corrected: Moscow burned 1382, tribute until 1480.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Kulikovo: The Yoke Cracks",
+  "fit": "minor",
+  "notes": "'Russia had stood up. It would not kneel again' corrected: Tokhtamysh burned Moscow in 1382 and tribute resumed until 1480. Mamai was a commander controlling puppet khans, not the khan. Army sizes and Sergius's blessing hedged as from later texts. Added the ambush reserve. Rewritten.",
+  "check": [
+   "Location of the battle within the Kulikovo Field area and the scale of armies are debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a reserve soldier's voice: the mist on the field, the long wait in the wood while the front ranks die, the charge, Mamai's flight, and the bitter coda of Moscow burning two years later.",
+  "original_sha256": "6f28e1c57cd10851cb8070466b32fd0b0652b54d5e740d8a59f87c9937d0c8c4",
+  "reviewed": "2026-12-03"
+ },
+ "2151": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Siena, Avignon and Rome)"
+    },
+    "description": {
+     "original": "Catherine of Siena dies — the dyer's daughter who scolded popes to their faces and moved them with plain, fierce letters.",
+     "corrected": "Catherine of Siena, dyer's daughter, Dominican laywoman, mystic and letter writer who urged popes to return to Rome and reform the Church, dies in Rome in April 1380."
+    }
+   },
+   "reason": "Her influence on Gregory's return hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "The Saint Who Scolded Popes",
+  "fit": "minor",
+  "notes": "'Gregory went home because of her letters' hedged: Gregory had planned the return before meeting her; her influence is debated. 'Unlearned' kept with the note that she dictated most of her work; whether she learned to write late is debated. Added the Mantellate, Raymond of Capua and the Dialogue. Rewritten.",
+  "check": [
+   "Tradition that Catherine learned to write miraculously late in life (about 1377)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a secretary's voice: taking dictation of letters to popes and soldiers at once, the sweet Christ on earth scolded, the journey to Avignon, the schism, the fasting, and her death in Rome.",
+  "original_sha256": "0e2d1f3ee54029b2d77805158a5ae86d95619212740b33fd2b7e0777f88fc0d7",
+  "reviewed": "2026-12-03"
+ },
+ "2152": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Kent, Essex and London)"
+    },
+    "description": {
+     "original": "Kentish peasants march on London behind Wat Tyler, burn palaces, and demand an end to serfdom — the revolt fails, but the point stands.",
+     "corrected": "Rebels from Kent and Essex, led by Wat Tyler and John Ball, march on London against the poll tax and serfdom in June 1381; Tyler is killed at Smithfield and the revolt is crushed."
+    }
+   },
+   "reason": "Essex as well as Kent; 'the point stands' replaced with outcome.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Wat Tyler's Revolt",
+  "fit": "minor",
+  "notes": "Poem broadly right. Added Essex alongside Kent, the poll tax, John Ball, the Savoy and the killing of Sudbury and Hales. 'Serfdom died anyway... of the plague's economics' hedged: historians debate the revolt's role. 'For days' kept as about three days. Rewritten.",
+  "check": [
+   "Exact wording of John Ball's 'When Adam delved' sermon is from chroniclers (Walsingham) and may be adapted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a thatcher's voice: the poll tax collectors, John Ball freed at Maidstone, Blackheath, the burning of the Savoy, the Tower, the king at Mile End, Tyler killed at Smithfield, the hangings, and the long fading of serfdom.",
+  "original_sha256": "97aefb7f532fc7f87685d907922140ecf91bc37352939716b786a8936b382d47",
+  "reviewed": "2026-12-03"
+ },
+ "2153": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1382 CE",
+     "corrected": "c. 1382 to 1395 CE (two versions; dates debated)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Oxford and Lutterworth)"
+    },
+    "description": {
+     "original": "Wycliffe's followers put the scriptures into plain English for common readers — the hardest contraband ever smuggled, and still winning.",
+     "corrected": "Followers of John Wycliffe translate the whole Bible from the Latin Vulgate into English in two versions, about 1382 to 1395; Church authorities later restrict it."
+    }
+   },
+   "reason": "Two versions, dates debated; 'still winning' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2114-2153 (delegated run)"
+  },
+  "title": "Wycliffe's English Bible",
+  "fit": "minor",
+  "notes": "Dating debated: Early Version mid 1370s to mid 1380s, Later Version about 1388 to 1395 (date widened). 'No priest required' removed as overstated; many orthodox owned copies. 'Hidden in carts and cloaks' kept as Lollard reading but ownership was not illegal until Arundel's Constitutions. 'A hundred years later men would still be dying' hedged: Lollards were burned into the early 16th century. Rewritten.",
+  "check": [
+   "The note attributing the Old Testament translation to Nicholas Hereford, found in a Bodleian manuscript, and its reliability."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a weaver's voice: a few gospel leaves copied in English, the plain words read aloud at night, the Oxford men silenced, the bishops' later ban, and the reading going on in kitchens.",
+  "original_sha256": "d8559178e2df67bca41d30547a11176b01e17711d58fe69e806824bd72cbec79",
+  "reviewed": "2026-12-03"
  }
 }
