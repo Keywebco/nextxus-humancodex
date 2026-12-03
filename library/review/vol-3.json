@@ -11156,5 +11156,1152 @@
   "poem_change": "Rewritten in a survivor's voice: Roger not waiting for the king, the camp in the pass at Sarmada, the dawn attack from three sides, the regent killed, prisoners' fate, the patriarch holding Antioch and Baldwin's march; the ankle-deep blood and the near fall of Antioch removed.",
   "original_sha256": "afe4cf19346b5c0f32b354313c3549ff283eb40d313a4527ed5348235fa2349e",
   "reviewed": "2026-12-02"
+ },
+ "1954": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "Normandy (Barfleur)"
+    },
+    "description": {
+     "original": "The White Ship sinks off Barfleur with Henry I's heir and three hundred souls — England's succession drowns in the Channel, and nineteen years of civil war begin with one drunken race.",
+     "corrected": "The White Ship sinks off Barfleur on 25 November 1120 with Henry I's only legitimate son — one survivor, a butcher of Rouen, and a succession crisis that will feed civil war after Henry's death."
+    }
+   },
+   "reason": "Wreck was off Barfleur in Normandy.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The White Ship",
+  "fit": "minor",
+  "notes": "Survivor Berold of Rouen and about three hundred aboard follow Orderic Vitalis; 'nineteen years of civil war started with one drunken race' overstated, as war began after 1135. Region set to Normandy (Barfleur). Rewritten.",
+  "check": [
+   "Number aboard (about 300) and the fifty oarsmen rest on Orderic Vitalis alone."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a harbour boy's voice: the king's ship gone ahead, the wine, priests laughed away, Stephen stepping ashore, the rock, Berold on the spar, the king's grief, the oath to Matilda; the direct line from the wreck to the civil war softened.",
+  "original_sha256": "b373f3d7f4e79c1fa5d81d0e4fe8f9c28d1bdf285e8d23cbc8189272a7e72647",
+  "reviewed": "2026-12-02"
+ },
+ "1955": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Worms)"
+    },
+    "description": {
+     "original": "At Worms, pope and emperor compromise on the appointment of bishops — ending fifty years of Investiture war with a settlement that teaches bishops to serve two masters.",
+     "corrected": "At Worms in 1122 pope and emperor divide a bishop's office from his lands — ring and staff to the church, the sceptre to the king — ending the Investiture Controversy."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Concordat of Worms",
+  "fit": "minor",
+  "notes": "Terms broadly right; 'fifty years of war' is loose (from the 1070s, about forty five to fifty years); the cynical closing about bishops charging both masters is an anachronistic quip. Rewritten around ring, staff and sceptre.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a canon's voice in the meadow: ring and staff given up, the sceptre kept for lands, elections in the king's presence, the legate's mass of peace; removed the modern quip and 'that's how these things always end'.",
+  "original_sha256": "0f5988a2bde36c9c4fc96280f8c8ec6bd77d42c4568f49d3ef49edf69e4cb81a",
+  "reviewed": "2026-12-02"
+ },
+ "1956": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1124 CE",
+     "corrected": "c. 1121 to 1125 CE (disputed)"
+    },
+    "region": {
+     "original": "North Africa",
+     "corrected": "Morocco (Igiliz and Tinmal, Atlas Mountains)"
+    },
+    "description": {
+     "original": "Ibn Tumart proclaims himself Mahdi in the Atlas Mountains — the Almohad spark, a stern reform movement that will topple the Almoravids and rule from Spain to Tunisia.",
+     "corrected": "Ibn Tumart is acclaimed Mahdi in the early 1120s and builds his Almohad community at Tinmal in the Atlas — the seed of an empire that will take Marrakesh in 1147."
+    }
+   },
+   "reason": "Acclamation usually 1121 at Igiliz; Tinmal c. 1123-1125.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Almohad Spark",
+  "fit": "minor",
+  "notes": "Proclamation as Mahdi is usually dated 1121 at Igiliz, the move to Tinmal c. 1123-1125; Marrakesh fell in 1147 (about 23-26 years later, not 'within twenty'); 'toppled the empire that had toppled Ghana' repeats a disputed claim. Region narrowed to Morocco (Igiliz and Tinmal). Rewritten.",
+  "check": [
+   "Exact years of the acclamation (1121) and the move to Tinmal vary between sources.",
+   "Identification of the Igiliz site with Ibn Tumart's first base is recent and argued."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a herdsman's voice: the creed taught in Berber, God without a body, wine jars broken, the oath as Mahdi, the climb to Tinmal, the defeat at Marrakesh and his death; removed the disputed Ghana claim and 'within twenty years'.",
+  "original_sha256": "0b2604595a0d5ae78c6653162b1cde6fdb6bb5c421a27c1684c38a7b77703b66",
+  "reviewed": "2026-12-02"
+ },
+ "1957": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1126 CE",
+     "corrected": "1126 to 1127 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Kaifeng)"
+    },
+    "description": {
+     "original": "Jurchen Jin sack Kaifeng and drag two emperors north in chains — the Jingkang Shame, the fall of northern China and the flight of the Song across the Yangtze.",
+     "corrected": "The Jurchen Jin take Kaifeng in 1126-1127 and march two Song emperors north with the court, craftsmen and treasures — the Jingkang humiliation that ends the Northern Song."
+    }
+   },
+   "reason": "Kaifeng fell January 1127 (Jingkang 1, 11th month); emperors taken north 1127.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Jingkang Shame",
+  "fit": "minor",
+  "notes": "Kaifeng's population of 'a million' is an estimate; the city fell in January 1127 (11th month of Jingkang 1) and the emperors went north in spring 1127; the Song court did not simply 'flee across the Yangtze' at once (Gaozong was enthroned north of it first). Date widened to 1126 to 1127 CE. Rewritten.",
+  "check": [
+   "Population of Kaifeng (about one million) is an estimate.",
+   "Number of captives taken north varies in sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a court musician's voice: the abdication, the ransom that could not be paid, the second siege in snow, the clock tower and bronzes carted off, the long march north; removed the oversimplified flight across the Yangtze.",
+  "original_sha256": "66725cee48242ee6fd619b2594c6578b4ab90d052b34ca91b5bd443f80eb5728",
+  "reviewed": "2026-12-02"
+ },
+ "1958": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1127 CE",
+     "corrected": "1127 to 1138 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Shangqiu and Hangzhou)"
+    },
+    "description": {
+     "original": "Gaozong proclaims the Southern Song at Hangzhou — the court in exile that becomes the richest, most cultured, most brilliant China there ever was, blooming on the memory of the lost north.",
+     "corrected": "Gaozong is enthroned in the north in 1127, flees south across the Yangtze and settles the Southern Song court at Hangzhou, made permanent in 1138 — a 'temporary residence' that flourishes."
+    }
+   },
+   "reason": "Enthroned at Yingtianfu (Shangqiu) 1127, not Hangzhou; Lin'an permanent 1138.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Southern Song",
+  "fit": "minor",
+  "notes": "Gaozong was proclaimed at Yingtianfu (Shangqiu, Henan) in 1127, not at Hangzhou; the court settled at Hangzhou (Lin'an) from 1129 and made it permanent in 1138. 'Richest China there ever was' overstated. Date widened to 1127 to 1138 CE; region China (Shangqiu and Hangzhou); short description corrected. Rewritten.",
+  "check": [
+   "Population figures for Hangzhou vary widely between estimates."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a refugee scholar's voice: enthronement in the north, flight across the river and to the sea, Hangzhou named only a temporary residence, West Lake, the war and peace debate; corrected the place of proclamation and removed the superlatives.",
+  "original_sha256": "18b0a31d1c7bef82b8abbb4261b8a4d2aa8f2d2c74ceb04463bc09e9b07f067d",
+  "reviewed": "2026-12-02"
+ },
+ "1959": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Sicily",
+     "corrected": "Sicily (Palermo)"
+    },
+    "description": {
+     "original": "Roger II is crowned king of Sicily — Norman, Arab, and Greek in one trilingual court, proof that three faiths could share a throne room under a clever king.",
+     "corrected": "Roger II is crowned king of Sicily at Palermo on Christmas Day 1130, under an antipope's grant, ruling Latins, Greeks and Arabic-speaking Muslims through a three-language government."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Roger Crowned",
+  "fit": "minor",
+  "notes": "The famous mantle with lions and camels was made in 1133-1134, after the coronation; al-Idrisi's geography belongs to 1154; the crown's Byzantine origin is not recorded. Crown came from antipope Anacletus II. Region narrowed to Sicily (Palermo). Rewritten.",
+  "check": [
+   "Details of the ceremony rest mainly on Alexander of Telese, a writer favourable to Roger."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a diwan clerk's voice: the antipope's grant, the silks, the anointing and crowning, the three languages of the chancery, the Christ-crowned image; moved the mantle and al-Idrisi's map to their later dates and removed 'His successors, less so'.",
+  "original_sha256": "f1ff052f3eb8ef63f1921b941917b5a9e243b2914edb92fb01f41962470fd5a5",
+  "reviewed": "2026-12-02"
+ },
+ "1960": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1132 CE",
+     "corrected": "1141 CE"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Disibodenberg, Rhineland)"
+    },
+    "description": {
+     "original": "Hildegard of Bingen begins writing her visions — abbess, composer, healer, and prophet, whose Scivias makes her the most famous woman in Germany, advising emperors and scolding popes.",
+     "corrected": "In 1141, aged forty-two, Hildegard at Disibodenberg is commanded to write her visions — the Scivias, approved by the pope at Trier, makes her one of the most consulted voices of her age."
+    }
+   },
+   "reason": "Scivias preface dates the command to write to 1141, aged 42.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Hildegard's Visions",
+  "fit": "misfit",
+  "notes": "Hildegard dates the command to write to 1141, aged 42 years and 7 months (Scivias preface), not 1132 aged 34; papal approval came at Trier 1147-1148. Date changed to 1141 CE (now out of date order; it belongs after 1964). 'Unlettered in Latin' softened (she wrote Latin, corrected by Volmar). Rewritten.",
+  "check": [
+   "Her letters to popes are admonitory, but 'scolding popes' is a summary judgement."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Volmar's voice: the year 1141 and her age, the fiery light, her wax tablets and his corrections, viriditas, the pope reading her book at Trier; corrected her age and the date, removed the claim she was unlettered.",
+  "original_sha256": "5f9addba01eef2ba27c62b97a80c26bb8faabc73065ca69e63dbaa331b9d3a85",
+  "reviewed": "2026-12-02"
+ },
+ "1961": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England and Normandy"
+    },
+    "description": {
+     "original": "Henry I dies, Stephen seizes the throne from Matilda, and nineteen years of civil war — the Anarchy — begin: castles sprouting, barons robbing, Christ and his saints asleep.",
+     "corrected": "Henry I dies in 1135, and Stephen of Blois seizes the crown from Henry's daughter Matilda, despite the barons' oaths — civil war follows from 1138-1139, the 'nineteen winters' of the chronicle."
+    }
+   },
+   "reason": "Henry died in Normandy; war fought in both lands.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Anarchy Begins",
+  "fit": "minor",
+  "notes": "Lampreys from Henry of Huntingdon; war did not start in 1135 but in 1138-1139; 'nineteen winters' covers Stephen's reign; 'coinage debased' simplified (coinage fragmented into regional issues); 'Anarchy' is a Victorian label. Region England and Normandy. Rewritten.",
+  "check": [
+   "Scale of disorder debated (Crouch, King)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Fenland villager's voice: the lampreys as hearsay, the broken oath, Stephen's quick crossing, castles built by forced labour, the chronicle's sleeping saints; corrected the timing of the war and removed the unsupported debasement claim.",
+  "original_sha256": "bece331c172d550cdf73254c50eeeb60605a79f317788cfdf8e2dfac601003f3",
+  "reviewed": "2026-12-02"
+ },
+ "1962": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Aquitaine, Bordeaux)"
+    },
+    "description": {
+     "original": "Fifteen-year-old Eleanor inherits Aquitaine — the richest prize in Europe — and marries the heir of France: the beginning of the most powerful woman of the Middle Ages.",
+     "corrected": "Eleanor, heiress of Aquitaine at thirteen or fifteen, marries the French heir at Bordeaux in July 1137 and is queen within weeks — but the duchy stays her own."
+    }
+   },
+   "reason": "Wedding at Bordeaux; duchy stayed hers.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Eleanor's Dowry",
+  "fit": "minor",
+  "notes": "Age given as fifteen assumes the older 1122 birth date (many now prefer c. 1124); Aquitaine was not 'folded into France' but stayed hers; 'courts of love' are a later literary invention. Region France (Aquitaine, Bordeaux). Rewritten.",
+  "check": [
+   "Eleanor's birth year (1122 or 1124) is disputed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a household lady's voice: the duke's death on pilgrimage, the quick match, the Bordeaux wedding, the old king's death days later, the duchy kept as hers; corrected the 'folded into France' line and the courts of love.",
+  "original_sha256": "223f89c8c0df7584f31d1576edb21395a9039366d70f6a72b37e5c7871906803",
+  "reviewed": "2026-12-02"
+ },
+ "1963": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Portugal",
+     "corrected": "Portugal (site disputed, probably Alentejo)"
+    },
+    "description": {
+     "original": "Afonso Henriques wins at Ourique and is hailed Portugal's first king — legend says Christ appeared in the sky; the kingdom that followed lasted eight hundred years.",
+     "corrected": "Afonso Henriques wins at Ourique on 25 July 1139 and soon calls himself king of Portugal — the vision of Christ and acclamation on the field are later legend; the site is disputed."
+    }
+   },
+   "reason": "Battle site disputed; miracle is later legend.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Ourique",
+  "fit": "minor",
+  "notes": "The miracle and the field acclamation are late legend (15th century; forged Alcobaca oath); site disputed (Alentejo vs near Santarem); kingship recognized 1143 (Zamora) and 1179 (pope). Monarchy to 1910 is about 770 years. Region marked site disputed. Rewritten.",
+  "check": [
+   "Location of the battle is disputed.",
+   "Scale of the battle (major battle or large raid) uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a veteran's voice: Saint James's day, the raid deep south, the victory, the new title in the charters, the miracle heard of only later; marked the vision and acclamation as legend and corrected 'eight hundred years'.",
+  "original_sha256": "51d0bb062d6cc8c4f68181b3e283dd7a26ea4edf6f8dcbf226e4bf5336a84465",
+  "reviewed": "2026-12-02"
+ },
+ "1964": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1140 CE",
+     "corrected": "1140 or 1141 CE (disputed)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Sens)"
+    },
+    "description": {
+     "original": "Abelard's teachings are condemned at Sens — the brilliant logician broken by Bernard, ending the Middle Ages' most famous love story in silence and separate cloisters.",
+     "corrected": "At Sens in 1140 or 1141 Bernard of Clairvaux has Abelard's teachings condemned — Abelard refuses to debate, appeals to Rome, and dies at Cluny's priory reconciled; Heloise outlives him."
+    }
+   },
+   "reason": "Year of the council disputed (1140 traditional, 1141 Mews).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Lover Condemned",
+  "fit": "minor",
+  "notes": "Year of Sens disputed (1140 traditional, 1141 argued by Mews); Abelard refused to debate and appealed to Rome; 'rock star' anachronism removed; Heloise was buried beside him (the tale she asked for his grave is tradition). Region France (Sens). Date marked disputed. Rewritten.",
+  "check": [
+   "Authenticity of the letters long debated; most scholars now accept them.",
+   "The drunken bishops story comes from Berengar of Poitiers, a hostile satirist."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a student's voice: the debate Abelard wanted, Bernard's night meeting with the bishops, the silent refusal and appeal, the pope's sentence, Cluny's shelter, Heloise at the Paraclete; removed the 'rock star' anachronism and corrected the burial tradition.",
+  "original_sha256": "7dfe2bccf53175c3493cc42fd70bafa1883ddaff7a178914b3730763ca9179dd",
+  "reviewed": "2026-12-02"
+ },
+ "1965": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Ebro valley)"
+    },
+    "description": {
+     "original": "Robert of Ketton translates the Qur'an into Latin at Toledo — the first time Europe reads Islam in its own tongue, beginning eight centuries of argument and occasional understanding.",
+     "corrected": "Robert of Ketton finishes the first Latin Qur'an in 1143 in the Ebro valley, for Peter the Venerable of Cluny — a hostile project that still gave Europe Islam's scripture to read."
+    }
+   },
+   "reason": "Translation made in the Ebro valley, not Toledo.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The First Qur'an in Latin",
+  "fit": "minor",
+  "notes": "Robert worked in the Ebro valley, not Toledo; the collection is called Toledan by convention. 'A Christian scholar in Paris' fine as consequence. Region set to Spain (Ebro valley); short description corrected. Rewritten in the voice of the Muslim collaborator.",
+  "check": [
+   "Little is known about the Muslim helper named Muhammad beyond Peter's letter."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the Muslim helper: the abbot's purpose, the hostile title, paraphrase and commentary, the gap between Arabic and Latin; corrected Toledo to the Ebro valley.",
+  "original_sha256": "6be1448b23e1a1fc295bc2f86003959858615658d2f792d8aa22d980c63e22b3",
+  "reviewed": "2026-12-02"
+ },
+ "1966": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Upper Mesopotamia (Edessa, now Sanliurfa, Turkey)"
+    },
+    "description": {
+     "original": "Zengi takes Edessa, the first crusader state — the shock that launches the Second Crusade, all because one count left his city unguarded.",
+     "corrected": "Zengi takes Edessa, capital of the first crusader state, on Christmas Eve 1144 while its count is away — the shock that launches the Second Crusade."
+    }
+   },
+   "reason": "Edessa is in upper Mesopotamia, not the Holy Land.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Edessa Falls",
+  "fit": "minor",
+  "notes": "Facts broadly right (mining, count away); the poem's 'streets ran with blood, the chronicles were right' flattens the record, which shows Zengi stopping the killing of native Christians. Region corrected from Holy Land to Upper Mesopotamia (Edessa, now Sanliurfa, Turkey). Rewritten.",
+  "check": [
+   "Casualty figures differ between Syriac, Armenian and Arabic accounts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an Armenian priest's voice: the count away, the miners under the wall, the crush at the citadel, the archbishop dead, Zengi halting the killing of native Christians, the news going west; replaced the generic slaughter lines.",
+  "original_sha256": "97afddc1833b1096bc635de963383e0f6996ccfd0ec340559b6e624d31fbd70e",
+  "reviewed": "2026-12-02"
+ },
+ "1967": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Vezelay, Burgundy)"
+    },
+    "description": {
+     "original": "Bernard of Clairvaux preaches the Second Crusade at Vezelay — kings take the cross on the spot, a hundred thousand march east, and most of them die.",
+     "corrected": "Bernard of Clairvaux preaches the Second Crusade at Vezelay on Easter 1146 — Louis VII takes the cross, the crosses run out, and Conrad III follows at Speyer that Christmas."
+    }
+   },
+   "reason": "Place narrowed; Conrad took the cross at Speyer.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Bernard Preaches War",
+  "fit": "minor",
+  "notes": "Conrad III took the cross at Speyer (Christmas 1146), not at Vezelay; the torn garments story is Odo of Deuil's; 'a hundred thousand' and 'most died' are unsupported numbers; 'literally shaking' invented. Region France (Vezelay, Burgundy). Rewritten.",
+  "check": [
+   "Crusader numbers unknown; chronicle figures likely inflated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a knight's voice: the hill outside the town, the pope's letter, the king already wearing the pope's cross, the queen, crosses running out and Bernard's garments torn, salvation as a bargain; removed Conrad at Vezelay and the invented numbers.",
+  "original_sha256": "892fda3cae4b242dc958e62233796e544d78aee08279a520f3c7b198eef6ff0d",
+  "reviewed": "2026-12-02"
+ },
+ "1968": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Syria (Damascus)"
+    },
+    "description": {
+     "original": "The Second Crusade breaks against Damascus's walls — four days of quarrel and thirst, then humiliating retreat — while a young Kurdish officer named Saladin watches and learns.",
+     "corrected": "The Second Crusade besieges Damascus, a former ally, for four or five days in July 1148, then retreats as relief armies approach — a humiliation that pushes Damascus toward Nur al-Din."
+    }
+   },
+   "reason": "Place narrowed; Saladin was a boy.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Damascus Holds",
+  "fit": "minor",
+  "notes": "Saladin was a boy of about ten in 1148, not a young officer; the 'Mount of Olives' vantage point is in the wrong country; quarrel over the city's lordship is in William of Tyre. Region narrowed to Syria (Damascus). Rewritten in a defender's voice.",
+  "check": [
+   "Bribery story in William of Tyre unconfirmed.",
+   "The Uthman Qur'an display is a later report.",
+   "Saladin's exact whereabouts in 1148 are not recorded."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Damascene defender's voice: the strange attack by former allies, fighting in the orchards, the old jurist's death, the move to the waterless east, relief armies coming, the withdrawal, a boy watching; removed Saladin as an officer and the wrong vantage point.",
+  "original_sha256": "a65c579a8777262c27b80c4b7ddf4f9c5bd90579f1843554e859c3f2e4b1bfcc",
+  "reviewed": "2026-12-02"
+ },
+ "1969": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1150 CE",
+     "corrected": "c. 1113 to 1150 CE"
+    },
+    "region": {
+     "original": "Cambodia",
+     "corrected": "Cambodia (Angkor)"
+    },
+    "description": {
+     "original": "Suryavarman's builders raise Angkor Wat — five lotus towers, half a mile of carved galleries, the largest religious monument on earth, rising out of the jungle heat.",
+     "corrected": "Under Suryavarman II (c. 1113-1150) the Khmer raise Angkor Wat to Vishnu — a stone model of the cosmos with eight hundred metres of carved galleries inside a vast moat."
+    }
+   },
+   "reason": "Built during Suryavarman II's reign; no foundation date.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Angkor Wat Rises",
+  "fit": "minor",
+  "notes": "Moat is about 5.5 km around, not 'a mile'; 'building his way to forgiveness' is invention; dates inferred, no foundation inscription; some reliefs 16th century. Date widened to c. 1113 to 1150 CE; region Cambodia (Angkor). Rewritten.",
+  "check": [
+   "Funerary function and astronomical readings debated.",
+   "Inscription account of the seizure of the throne is the king's own version."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a carver's voice: the stone barged from the hills, Meru and the ocean moat, the Churning relief, the king in procession under parasols, the west facing temple; removed the forgiveness motive and the wrong moat size.",
+  "original_sha256": "7d4b311b241bf54203d4488ce7c5630d6c0caac5f38769aafb4363767c2478ab",
+  "reviewed": "2026-12-02"
+ },
+ "1970": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Beaugency and Poitiers)"
+    },
+    "description": {
+     "original": "Eleanor's marriage to Louis is annulled; within eight weeks she weds Henry of Anjou — Aquitaine changes hands, and the most consequential divorce of the Middle Ages tilts the map of power.",
+     "corrected": "French bishops annul Eleanor's marriage to Louis VII at Beaugency in March 1152; eight weeks later she marries Henry of Anjou — Aquitaine passes to the future king of England."
+    }
+   },
+   "reason": "Annulment at Beaugency by bishops; wedding at Poitiers.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Eleanor Remarries",
+  "fit": "minor",
+  "notes": "The annulment was granted by a council of French bishops at Beaugency, not by the pope; Henry was 19 and Eleanor about 28 or 30 (birth year disputed); 'eleven years her junior' assumes 1122. Region France (Beaugency and Poitiers). Rewritten.",
+  "check": [
+   "Abduction attempts reported by chroniclers (Touraine chronicle); details uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an escort's voice: the bishops at Beaugency, the daughters left behind, the night rides avoiding two would be husbands, the Poitiers wedding to a young duke; corrected 'the pope dissolved it'.",
+  "original_sha256": "5fa7407e0f1cccf73a7ccd7c1f49d05d2ab183a09e6aa12ef0f828bcee43633d",
+  "reviewed": "2026-12-02"
+ },
+ "1971": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Winchester and Westminster)"
+    },
+    "description": {
+     "original": "Stephen and Henry make peace at Winchester — nineteen years of Anarchy settled with handshakes, peace through exhaustion, and the Plantagenets begin.",
+     "corrected": "Stephen and Henry of Anjou make peace at Winchester in November 1153 — Stephen keeps the crown for life, Henry is his heir, and the civil war ends in mutual exhaustion."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Treaty of Winchester",
+  "fit": "minor",
+  "notes": "Barons 'weeping' and bishops 'blessing everything' are invention; Henry was 20 and won more by the barons' refusal to fight than by battle ('unbeatable in the field' overstated); 'greatest dynasty' is opinion; Plantagenet name later. Region England (Winchester and Westminster); date kept. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a steward's voice: Wallingford where no one would charge, Eustace's death, the old king adopting the young duke, the castles to come down, the barons' arithmetic; removed the weeping barons and 'greatest dynasty'.",
+  "original_sha256": "cef976474a80acc9a3dc0ce7c7ae1beee413344657fcfb8d2cb50b35432e2558",
+  "reviewed": "2026-12-02"
+ },
+ "1972": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Henry II is crowned at twenty-one, ruling an empire from Scotland to the Pyrenees — the restless founder of the common law, whose greatness and impossibility arrive together.",
+     "corrected": "Henry II is crowned at Westminster on 19 December 1154, aged twenty-one, ruling from Scotland to the Pyrenees — his reign will shape English royal justice and the common law."
+    }
+   },
+   "reason": "Place narrowed; Becket chancellor from 1155.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Henry Plantagenet Crowned",
+  "fit": "minor",
+  "notes": "Becket became chancellor in January 1155, after the coronation, so 'arguing with his chancellor' that December is anachronistic; juries were not invented by Henry; 'Angevin empire' is a modern term; Plantagenet as a surname is 15th century. Region England (Westminster). Rewritten.",
+  "check": [
+   "Extent of Henry's personal role in legal reform debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a monk's voice: the late crossing in winter storms, the archbishop's crowning, Eleanor beside him, the restless king, castles ordered down, a new chancellor to come; removed the anachronistic chancellor quarrel.",
+  "original_sha256": "544248fb70f8b9cdd24d335edf4278171bd1227bd851e309358ea1685c934bae",
+  "reviewed": "2026-12-02"
+ },
+ "1973": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Bavaria, on the Isar)"
+    },
+    "description": {
+     "original": "Henry the Lion founds Munich on the Isar — monks, markets, and a salt toll bridge — the muddy market town that will become one of Europe's great cities.",
+     "corrected": "Henry the Lion moves the salt crossing of the Isar to his own market 'by the monks' — Barbarossa's charter of 14 June 1158, the first mention of Munich, gives the bishop a third."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Munich Founded",
+  "fit": "minor",
+  "notes": "Founding date is the 1158 charter (first mention), not a recorded foundation; 'a few dozen houses' invented; the beer halls and opera framed as future are fine. Region Germany (Bavaria, on the Isar). Rewritten with the bishop's share and the charter.",
+  "check": [
+   "Existence of an earlier settlement at the site debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a salt carter's voice: the bishop's bridge burned, the duke's new bridge and toll, the emperor's judgement giving the bishop a third, the monks in the name; removed invented details.",
+  "original_sha256": "d6dd1f569ae3ba18ef58b75213516035aab74d72b2f06743778ea75fb350b4d3",
+  "reviewed": "2026-12-02"
+ },
+ "1974": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1160 CE",
+     "corrected": "c. 1000 to 1300 CE (disputed)"
+    },
+    "region": {
+     "original": "Pacific",
+     "corrected": "Pacific (Eastern Polynesia)"
+    },
+    "description": {
+     "original": "Polynesian navigators settle the far Pacific — Hawaii, Rapa Nui — crossing thousands of miles of empty ocean by stars, swells, and memory, the greatest navigators in history.",
+     "corrected": "Polynesian voyagers in double-hulled canoes settle Hawaii, Rapa Nui and later New Zealand by stars, swells and birds — dates are disputed, roughly between 1000 and 1300."
+    }
+   },
+   "reason": "Settlement dates disputed (Wilmshurst 2011 vs earlier Hawaiian dates).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Great Canoes",
+  "fit": "minor",
+  "notes": "'Forty days' from the Societies to Hawaii is too long (Hokulea took about a month); outsider narrator's 'nobody in Europe knew' replaced with a Polynesian voice; settlement dates disputed (Wilmshurst short chronology vs earlier Hawaiian dates). Date set to c. 1000 to 1300 CE (disputed); region Pacific (Eastern Polynesia). Rewritten.",
+  "check": [
+   "Settlement dates of Hawaii and Rapa Nui debated.",
+   "Oral traditions of named voyagers are not datable."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a paddler's voice: the double hull loaded with pigs, plants and families, the star compass, swells felt through the hull, birds as guides, landfall; corrected the voyage length and removed the European framing and superlatives.",
+  "original_sha256": "6b1bdfa9242b7de202352596a8e565dc09ec1672ab384ed8d3d996b315e1a985",
+  "reviewed": "2026-12-02"
+ },
+ "1975": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1162 CE",
+     "corrected": "1162 CE (disputed)"
+    },
+    "region": {
+     "original": "Mongolia",
+     "corrected": "Mongolia (Onon River)"
+    },
+    "description": {
+     "original": "On the Mongolian steppe, a chief's son named Temujin is born — the abandoned boy who will become Genghis Khan and redraw the map of the world.",
+     "corrected": "Temujin, the future Chinggis Khan, is born by the Onon clutching a clot of blood, says the Secret History — his birth year (1155, 1162 or 1167) is disputed."
+    }
+   },
+   "reason": "Birth year disputed (1155, 1162, 1167).",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Boy Temujin",
+  "fit": "minor",
+  "notes": "Birth year disputed (1155, 1162, 1167); clot of blood from the Secret History; 'hunting rats' simplifies roots, fish and marmots; 'enslaved' is better 'held captive in a wooden collar'. Date marked disputed; region Mongolia (Onon River). Rewritten in Hoelun's voice.",
+  "check": [
+   "Composition date of the Secret History itself is debated (1228, 1240 or 1252 proposed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Hoelun's voice: the birth by the Onon, the clot of blood in the fist, the name taken from a captured enemy, the abandonment, roots and fish, the boy captive and escaping; removed the outsider narrator holding the baby.",
+  "original_sha256": "2e8bf53200b8bc18b2dd1a0c08246e47bdf5b7aaf74ea289a082e6419cbcc01c",
+  "reviewed": "2026-12-02"
+ },
+ "1976": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1163 CE",
+     "corrected": "1163 CE (traditional)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris, Ile de la Cite)"
+    },
+    "description": {
+     "original": "The first stone of Notre-Dame de Paris is laid on the Ile de la Cité — the beginning of a hundred years of building, and of Gothic's great cathedral statement.",
+     "corrected": "Bishop Maurice de Sully begins the new Notre-Dame of Paris around 1163 — choir first, nave, then towers and roses over the next century in the new Gothic style."
+    }
+   },
+   "reason": "1163 is the traditional date.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Notre-Dame Begins",
+  "fit": "minor",
+  "notes": "Notre-Dame is not where French kings were crowned and buried (Reims and Saint-Denis); Gothic began earlier at Saint-Denis (1140s); pope laying the stone is late tradition; rose windows and towers are 13th century. Date marked traditional; region France (Paris, Ile de la Cite). Rewritten.",
+  "check": [
+   "Whether Alexander III laid the first stone rests on later tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an apprentice's voice: the old church still standing, the bishop born poor, the pope perhaps present, the new pointed arch and light, a life's work that he will not see finished; removed the kings crowned and buried claim.",
+  "original_sha256": "6b4ab3f5a5d6d14e9d29bd4ae2026601aa62e581383c11b3e4facbf4cb8760a1",
+  "reviewed": "2026-12-02"
+ },
+ "1977": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1167 CE",
+     "corrected": "c. 1159 to 1161 CE"
+    },
+    "region": {
+     "original": "Northern Europe",
+     "corrected": "Northern Europe (Lubeck and Gotland)"
+    },
+    "description": {
+     "original": "Lubeck's merchants band together for protection — the seed of the Hanseatic League, the trading empire with no king that will one day count two hundred cities.",
+     "corrected": "Henry the Lion refounds Lubeck around 1159 and in 1161 makes peace between German and Gotland merchants — early roots of the Hanseatic League, which took shape much later."
+    }
+   },
+   "reason": "No event in 1167; Lubeck refounded c. 1159, Artlenburg privilege 1161.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Hanseatic Spark",
+  "fit": "misfit",
+  "notes": "No known event in 1167. Lubeck was refounded by Henry the Lion c. 1158-1159 and the Artlenburg privilege with the Gotlanders dates to 1161; the League (diet 1356) grew much later, reaching about seventy core towns and up to about two hundred associates in the 14th-15th centuries, with no flag of its own. Date changed to c. 1159 to 1161 CE (now out of date order; it belongs between 1973 and 1975); region Northern Europe (Lubeck and Gotland); short description corrected. Rewritten.",
+  "check": [
+   "Whether these years can be called the beginning of the Hansa is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Westphalian merchant's voice: the burned town handed over, the duke's privileges, the peace with the Gotlanders, the sworn company of merchants sailing to Visby; removed 'two hundred cities within a century', the flag, and the single handshake.",
+  "original_sha256": "efe8789f7807b21746a36956ca58eda2afdacb5d3cbd9455c8d56dc4962aa1e5",
+  "reviewed": "2026-12-02"
+ },
+ "1978": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ireland",
+     "corrected": "Ireland (Bannow Bay, Wexford)"
+    },
+    "description": {
+     "original": "Norman knights land in Ireland at Strongbow's side, hired by a deposed king — a mercenary contract on a Wexford beach that begins eight centuries of trouble.",
+     "corrected": "Hired by the deposed king of Leinster, Robert FitzStephen's small Anglo-Norman force lands at Bannow Bay in May 1169 — Strongbow follows in 1170 and Henry II in 1171."
+    }
+   },
+   "reason": "Landing at Bannow Bay; Strongbow came 1170.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Normans Land",
+  "fit": "minor",
+  "notes": "Strongbow did not land in 1169: FitzStephen's force landed at Bannow Bay in May 1169, Strongbow in August 1170 near Waterford; Henry II came in October 1171. 'Eight centuries of trouble' framed as later view. Region Ireland (Bannow Bay, Wexford). Rewritten.",
+  "check": [
+   "Gerald of Wales' numbers for FitzStephen's force are the only ones."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Welsh archer's voice: the small company under FitzStephen, the deposed king's bargain, Wexford taken, Strongbow coming the next year, the king following to hold his barons; corrected Strongbow's date.",
+  "original_sha256": "61118f76835addf2cf0b0c59831ac1942a19d8c9a6ae382fe93175c9a1f2489b",
+  "reviewed": "2026-12-02"
+ },
+ "1979": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Canterbury)"
+    },
+    "description": {
+     "original": "Four knights murder Thomas Becket at Canterbury's altar on the king's angry words — the martyr's shrine rises as Henry does barefoot penance, and kings learn to watch their words.",
+     "corrected": "Four knights kill Archbishop Thomas Becket in Canterbury Cathedral on 29 December 1170 after Henry II's angry words — he becomes a saint, and the king does penance in 1174."
+    }
+   },
+   "reason": "Place narrowed; quote and penance corrected.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Murder in the Cathedral",
+  "fit": "minor",
+  "notes": "'Will no one rid me of this turbulent priest' is a later paraphrase (Grim gives a different outburst); Becket was killed in the north-west transept, not on the steps; Henry's barefoot penance was in July 1174, not that winter. Region England (Canterbury). Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a monk's voice: vespers, the knights in mail, the archbishop refusing to bar the door, Grim's arm, the blows, the blood gathered by the townsfolk, the king's penance years later; replaced the famous misquote and corrected place and penance date.",
+  "original_sha256": "6de06c658efecabc9d8cf2d3ce80e79adfb352792a4971ded611b9eeab3bfe2a",
+  "reviewed": "2026-12-02"
+ },
+ "1980": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Cairo)"
+    },
+    "description": {
+     "original": "Saladin ends the Fatimid caliphate with a changed Friday sermon — Egypt, its grain and gold, becomes the base from which he will face the crusaders.",
+     "corrected": "Saladin has Cairo's Friday sermon read for the Abbasid caliph in September 1171 — the Fatimid caliphate ends as its last caliph, about twenty, lies dying."
+    }
+   },
+   "reason": "Place narrowed; al-Adid about twenty.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Saladin Takes Egypt",
+  "fit": "minor",
+  "notes": "Al-Adid was about twenty and dying, not 'a child'; the Fatimid caliphate dated from 909 (Egypt from 969), so 'two hundred years' is loose; the change was pressed by Nur al-Din. Region Egypt (Cairo). Rewritten.",
+  "check": [
+   "Sources differ on the exact Friday and who first read the Abbasid name."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a mosque attendant's voice: the preacher changing one name, the quiet city, the sick young caliph dying unaware, Nur al-Din's pressure, the palace library sold; corrected 'the old caliph was a child'.",
+  "original_sha256": "7acb04f167dfe1f235ce5704a554872c2095d421f96dc7c6f6cd2637c45c2cd6",
+  "reviewed": "2026-12-02"
+ },
+ "1981": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Syria",
+     "corrected": "Syria (Damascus)"
+    },
+    "description": {
+     "original": "Saladin takes Damascus, uniting Egypt and Syria — the Muslim counterweight to the crusaders grows, and the vise closes around the Frankish states.",
+     "corrected": "After Nur al-Din's death Saladin enters Damascus without a fight in autumn 1174 — the start of a twelve-year struggle to unite Egypt, Syria and Mesopotamia."
+    }
+   },
+   "reason": "Place narrowed; Aleppo and Mosul held out.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Saladin's Damascus",
+  "fit": "minor",
+  "notes": "Saladin entered Damascus in autumn 1174 without a fight, but Muslim Syria was not 'united for the first time in a century': Aleppo held out to 1183 and Mosul to 1186. Region Syria (Damascus). Rewritten.",
+  "check": [
+   "Exact day of the entry into Damascus varies between sources.",
+   "Size of Saladin's escort (about seven hundred riders in some accounts) uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a merchant's voice: the old lord's death, the boy taken to Aleppo, the quick desert ride, a peaceful entry, the claim to protect the boy, the long struggle still ahead with Aleppo and Mosul; removed the instant unity claim.",
+  "original_sha256": "cca5e3dd5c98e7799d9e2e7b922e52dc8f07e4c46f1f66368db62ef7c6015527",
+  "reviewed": "2026-12-02"
+ },
+ "1982": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Anatolia (Phrygia; site disputed)"
+    },
+    "description": {
+     "original": "The Seljuks ambush Manuel's army in the pass at Myriokephalon — Byzantium's last great eastern gamble fails, and Anatolia is never recovered.",
+     "corrected": "Kilij Arslan's Turks ambush Manuel I's army in a pass near Myriokephalon on 17 September 1176 — Byzantium survives and makes terms, but its hopes for central Anatolia end."
+    }
+   },
+   "reason": "Exact site disputed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Myriokephalon",
+  "fit": "minor",
+  "notes": "The poem's finality ('Anatolia would never be recovered... the empire didn't, quite') follows Choniates' hindsight; Manuel's army survived, made terms and fought on (Hyelion 1177). 'Turks did what Turks do' stereotype removed. Region Anatolia (Phrygia; site disputed). Rewritten.",
+  "check": [
+   "Location of the pass disputed.",
+   "Scale of losses disputed between Choniates and Manuel's own letter."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a baggage driver's voice: the long column, the narrow pass, Turks on the heights, the baggage and siege engines lost, Baldwin killed, the emperor making terms; removed the stereotype and the overstatement of a final collapse.",
+  "original_sha256": "83f001c4ee7c67ea333204dc92a6c25603b293863588ff37f700568bd087b8a7",
+  "reviewed": "2026-12-02"
+ },
+ "1983": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kyoto and Fukuhara)"
+    },
+    "description": {
+     "original": "Taira no Kiyomori rules Japan from behind the throne — the samurai age dawns in silk and ceremony, with the Minamoto sharpening their swords in the east.",
+     "corrected": "Taira no Kiyomori's grandson is born in 1178 and made emperor in 1180, after Kiyomori's 1179 coup — the Taira at the height of power, two years before the Genpei War."
+    }
+   },
+   "reason": "Kiyomori ruled from Kyoto and Fukuhara.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Taira Ascendant",
+  "fit": "minor",
+  "notes": "'Seven years of peace left' is wrong: the Genpei War began in 1180; Kiyomori's ascendancy was courtly, not a separate warrior regime; 'taxing everyone' is vague. Region Japan (Kyoto and Fukuhara). Rewritten.",
+  "check": [
+   "Tale of the Heike is a later literary work, not a chronicle."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a lady in waiting's voice: the birth of the prince, Kiyomori's joy, court life with armed men behind screens, the coup confining the retired emperor, the Heike bell of impermanence; corrected 'seven years of peace' to two.",
+  "original_sha256": "3a1130a84cc27ca8ade0c2a4b54ae841dc7e3eb58a1a2cfb1520402b9ccaf838",
+  "reviewed": "2026-12-02"
+ },
+ "1984": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1180 CE",
+     "corrected": "1179 to 1180 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Reims)"
+    },
+    "description": {
+     "original": "Fifteen-year-old Philip II is crowned at Reims — the boy king who will take Normandy, win Bouvines, and make France, the Plantagenets' doom freshly anointed.",
+     "corrected": "Fourteen-year-old Philip II is anointed at Reims on 1 November 1179, after an illness that sent his father to Becket's tomb — the future taker of Normandy and victor of Bouvines."
+    }
+   },
+   "reason": "First coronation 1 November 1179; sole rule from September 1180.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Philip Augustus Crowned",
+  "fit": "minor",
+  "notes": "First coronation was 1 November 1179 at Reims, when Philip was 14, delayed by illness after he was lost in the forest; Louis VII did not attend (stroke); second coronation May 1180 at Saint-Denis; sole king from September 1180. Date widened to 1179 to 1180 CE; region France (Reims). Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a canon's voice: the August date missed, the boy lost in the forest and sick, the father's pilgrimage to Canterbury and stroke, the uncle anointing him, the holy oil; corrected age to fourteen and the year.",
+  "original_sha256": "a9aa6ff595d4b08e6cb6372bd7b918d154cc4cb629fbdbb30b9343e76ebe6ebb",
+  "reviewed": "2026-12-02"
+ },
+ "1985": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Genpei Storm Gathers",
+     "corrected": "The Famine Years of the Genpei War"
+    },
+    "date": {
+     "original": "1182 CE",
+     "corrected": "1181 to 1182 CE"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kyoto and the eastern provinces)"
+    },
+    "description": {
+     "original": "Minamoto and Taira sharpen their swords — the Genpei storm gathers, ronin crowding the inns, five years of clan war brewing like weather before a typhoon.",
+     "corrected": "In 1181-1182 the Genpei War, begun in 1180, stalls in the Yowa famine — Kiyomori is dead, Kyoto's streets fill with corpses, and Yoritomo builds his power at Kamakura."
+    }
+   },
+   "reason": "War began 1180; 1181-1182 was the famine lull.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Famine Years of the Genpei War",
+  "fit": "misfit",
+  "notes": "In 1182 the Genpei War was not 'gathering': it began in 1180 (Mochihito, Ishibashiyama, Fujigawa; Nara burned; Kiyomori died 1181), and 1181-1182 was a lull caused by the Yowa famine. Yoritomo was no longer in exile. 'Ronin' as masterless samurai is anachronistic. Retitled The Famine Years of the Genpei War; date set to 1181 to 1182 CE; region Japan (Kyoto and the eastern provinces); short description corrected. Rewritten.",
+  "check": [
+   "The Hojoki's count of about 42,300 dead comes from one account."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Kyoto monk's voice: the war already begun, Nara burned, Kiyomori's death in fever, drought and famine in the capital, the monk counting the dead, Yoritomo building in the east; removed the 'storm gathering' frame and the ronin anachronism.",
+  "original_sha256": "2b96f0f6b826384e611ce36f830f644f19165d8ca249b9172b242c4c20a41084",
+  "reviewed": "2026-12-02"
+ },
+ "1986": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1184 CE",
+     "corrected": "c. 1181 to 1221 CE (reign; disputed)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Ethiopia (Lalibela, Lasta)"
+    },
+    "description": {
+     "original": "King Lalibela begins carving eleven churches from living rock at Roha — a new Jerusalem for Ethiopian Christians, faith expressed in negative space, cut down into the mountain.",
+     "corrected": "In the highlands of Lasta, churches are carved down into living rock at Roha under King Lalibela — a sacred landscape named for Jerusalem's holy places; their dating is debated."
+    }
+   },
+   "reason": "Reign dates approximate; Jerusalem still Frankish in 1184.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The New Jerusalem",
+  "fit": "minor",
+  "notes": "In 1184 Jerusalem was still held by the crusaders (Saladin took it in 1187), so 'when the Muslims held old Jerusalem' does not fit that date; Bete Giyorgis is traditionally the last church; dating of the churches disputed (Phillipson). Date set to c. 1181 to 1221 CE (reign; disputed); region Ethiopia (Lalibela, formerly Roha, Lasta); short description corrected. Rewritten.",
+  "check": [
+   "Lalibela's reign dates approximate.",
+   "Phillipson's earlier dates for some churches are argued."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a stone cutter's voice: carving downward, freeing a church from the rock, the stream named Jordan and the holy places named, angels by night in tradition, the king's purpose; removed the 1184 Jerusalem anachronism and the claim that Bete Giyorgis was underway.",
+  "original_sha256": "44d4d28138e20997b02764ec01d624a6637ea76cf068b8579c57cabf7debfdfc",
+  "reviewed": "2026-12-02"
+ },
+ "1987": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Shimonoseki Strait)"
+    },
+    "description": {
+     "original": "At Dan-no-ura the Minamoto destroy the Taira fleet — and the boy emperor drowns in his grandmother's arms, ending the Genpei War and beginning Japan's warrior age.",
+     "corrected": "At Dan-no-ura on 25 April 1185 the Minamoto destroy the Taira fleet — the six-year-old Emperor Antoku drowns in his grandmother's arms, ending the Genpei War."
+    }
+   },
+   "reason": "Battle in the Kanmon Strait.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Dan-no-ura",
+  "fit": "minor",
+  "notes": "Antoku was six (born December 1178), not eight; the tide theory is a 20th-century reconstruction, now challenged; samurai government lasted about seven centuries to 1867, not eight. Region Japan (Shimonoseki Strait). Rewritten.",
+  "check": [
+   "Tide explanation disputed.",
+   "The Heike's speeches are literary."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a rescued lady's voice: the ships on the strait, arrows, the allies turning, the grandmother taking the six year old emperor, 'a capital beneath the waves', the sword lost, the survivor's life as a nun; corrected the age, the tide certainty and the eight centuries.",
+  "original_sha256": "2720f50d83244ede15c2da78a404d0205372f8d4c17758db05b1be832b96911a",
+  "reviewed": "2026-12-02"
+ },
+ "1988": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Holy Land (Galilee, near Tiberias)"
+    },
+    "description": {
+     "original": "Saladin destroys the crusader army at the Horns of Hattin — the True Cross captured, the king taken — and Jerusalem falls within months, ending eighty-eight years of the kingdom.",
+     "corrected": "Saladin destroys the army of Jerusalem at the Horns of Hattin on 4 July 1187 — the True Cross taken, Reynald killed by Saladin's hand, Jerusalem surrendered by October."
+    }
+   },
+   "reason": "Place narrowed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Hattin",
+  "fit": "minor",
+  "notes": "Saladin killed Reynald himself (with guards finishing him), not 'had him beheaded'; he gave Guy iced water as a sign of protection; 'the pope died of the news' is a chronicler's report. Region Holy Land (Galilee, near Tiberias). Rewritten.",
+  "check": [
+   "Pope Urban III's death of grief is a chroniclers' report.",
+   "The captive sold for a pair of sandals is an anecdote from Ibn al-Athir."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a captured foot soldier's voice: the march from the springs, thirst, smoke from the burning grass, Raymond's breakout, the Cross taken, the iced water in the sultan's tent, Reynald's death, the military orders executed; corrected the manner of Reynald's death and hedged the pope.",
+  "original_sha256": "c61ccf8b7349f592b985d648fbcbd32da6d8920417564fdfe640c110a7ebc4d1",
+  "reviewed": "2026-12-02"
+ },
+ "1989": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1189 CE",
+     "corrected": "1188 to 1192 CE"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Europe and the Holy Land"
+    },
+    "description": {
+     "original": "Richard the Lionheart and Philip Augustus take the cross and sail for the Holy Land — the crusade of kings, glorious in song, that wins every battle and loses the war.",
+     "corrected": "After Jerusalem falls, Europe's kings take the cross in 1187-1188 — Barbarossa marches in 1189, Richard and Philip sail in 1190: the Third Crusade, which wins back the coast but not Jerusalem."
+    }
+   },
+   "reason": "Crusade 1188-1192; kings sailed in 1190.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Third Crusade",
+  "fit": "minor",
+  "notes": "Richard and Philip sailed from Marseille and Genoa in summer 1190, not 1189; Barbarossa marched overland from Regensburg; 'won every battle and lost the war' simplified (he took Acre and the coast). Date widened to 1188 to 1192 CE; region Europe and the Holy Land. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a knight's voice: the early vow, the kings at Gisors, the tithe, the old king's death, the emperor marching overland, the attacks on Jews at the coronation, the long wait until Vezelay in 1190; corrected the sailing date.",
+  "original_sha256": "365819c033cd09c0e1da0180628abaad09dfe8aa2f021d8f6c73b059a6fb03b6",
+  "reviewed": "2026-12-02"
+ },
+ "1990": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Cilicia (Saleph River, now Goksu, Turkey)"
+    },
+    "description": {
+     "original": "Barbarossa drowns in the Saleph River — the Third Crusade's greatest army dissolves, and legend sets the emperor sleeping in his mountain, beard growing through the table.",
+     "corrected": "Frederick Barbarossa drowns in the Saleph River in Cilicia on 10 June 1190 — his army breaks up, his son dies at Acre, and a later legend has him sleeping in a mountain."
+    }
+   },
+   "reason": "Barbarossa drowned in Cilicia, far from the Holy Land.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Emperor Drowns",
+  "fit": "minor",
+  "notes": "His son Frederick of Swabia did not die on the way: he reached Acre in October 1190 and died there in January 1191. Barbarossa about 68, not 'seventy'. The Kyffhauser legend was first told of Frederick II and transferred to Barbarossa later. Region Cilicia (Saleph River, now Goksu, Turkey). Rewritten.",
+  "check": [
+   "How he drowned (crossing or bathing) differs between sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a squire's voice: the long march, the victory at Konya, the hot river, the body pulled out, the army breaking up, the son dying at Acre, the sleeping emperor legend as a later story; corrected the son's death and the legend's origin.",
+  "original_sha256": "af5760234bbf3ef871bb203bddf53b819de1082b6d33cb890e27269c7be8ebc5",
+  "reviewed": "2026-12-02"
+ },
+ "1991": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1191 CE",
+     "corrected": "1189 to 1191 CE"
+    },
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Holy Land (Acre)"
+    },
+    "description": {
+     "original": "After a two-year double siege, Richard retakes Acre — the crusaders' great prize — then massacres the prisoners when the ransom stalls, a stain the plain remembers.",
+     "corrected": "After a two-year double siege, Acre surrenders to the crusaders in July 1191 — then Richard kills about 2,700 prisoners when the ransom is delayed."
+    }
+   },
+   "reason": "Siege 1189-1191.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "Acre Retaken",
+  "fit": "fits",
+  "notes": "Facts sound (two years, double siege, queens dying, about 2,700 killed per Ambroise). Minor: Saladin did not besiege from the start. Region Holy Land (Acre); date widened to 1189 to 1191 CE. Rewritten for depth.",
+  "check": [
+   "Numbers of prisoners killed differ (2,700 or 3,000)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a sailor's voice: ships bringing endless crusaders, the double ring, towers burned with naphtha, the queen dying of fever, the kings arriving, surrender terms, the delayed ransom and the killing on the plain; kept the remembering plain without repeating earlier lines.",
+  "original_sha256": "6df1330adb1394986956d89f9d8179cddabc1c63e94974aa4aa9af6fb216cb0c",
+  "reviewed": "2026-12-02"
+ },
+ "1992": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kamakura)"
+    },
+    "description": {
+     "original": "Minamoto no Yoritomo becomes shogun at Kamakura — Japan's warrior government begins, emperors reigning while shoguns rule, for seven hundred years.",
+     "corrected": "The court names Minamoto no Yoritomo sei-i taishogun in 1192, governing from Kamakura — though many historians now date his warrior government from 1185."
+    }
+   },
+   "reason": "Place narrowed; start of shogunate disputed.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The First Shogun",
+  "fit": "minor",
+  "notes": "Kamakura had been Yoritomo's base since 1180, with offices and shrine, not a 'tent-city' in 1192; the start of the shogunate is now often dated 1185; samurai government lasted about seven centuries; 'longest military government in history' removed. Region Japan (Kamakura). Rewritten.",
+  "check": [
+   "Whether Yoritomo resigned the title in 1194 or 1195 is uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a clerk's voice: the title arriving after the old cloistered emperor's death, the old meaning of the words, Kamakura's offices and shrine, the emperor still reigning in Kyoto; corrected the 'tent-city' and removed the superlative.",
+  "original_sha256": "25cbe17fa271112769c0858f1401a791333b92d87631b32b125aedeee43eba06",
+  "reviewed": "2026-12-02"
+ },
+ "1993": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Holy Land (Jaffa and Ramla)"
+    },
+    "description": {
+     "original": "Richard and Saladin make peace at Jaffa — the coast stays Frankish, Jerusalem stays Muslim — the crusade of kings ending in a handshake between legends who never met.",
+     "corrected": "Richard and Saladin agree the Treaty of Jaffa on 2 September 1192 — the coast to the Franks, Jerusalem open to pilgrims, sealed by the sick king's hand, the two leaders never meeting."
+    }
+   },
+   "reason": "Treaty concluded at Jaffa and Ramla.",
+   "corrected": "2026-12-02",
+   "pass": "Vol 3 batch 1954-1993 (delegated run)"
+  },
+  "title": "The Truce of Jaffa",
+  "fit": "minor",
+  "notes": "Truce was three years and eight months; Richard, a king, did not swear but gave his hand to the envoys; Saladin died within six months (March 1193); 'a handshake across the lines' fits that act. Joan refused al-Adil. Region Holy Land (Jaffa and Ramla). Rewritten.",
+  "check": [
+   "Gifts of fruit and snow reported by chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an envoy's voice: the feverish king in his tent, the treaty read, the king giving his hand rather than an oath, the terms, the two never meeting, Richard's captivity and Saladin's death; removed the generic 'honour kept' closure.",
+  "original_sha256": "54ab3b945e2b2211805e0687d3d8df15ce58375dc35f64b8bf37ae0ed1c7f472",
+  "reviewed": "2026-12-02"
  }
 }
