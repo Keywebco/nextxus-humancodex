@@ -3089,5 +3089,1135 @@
   "poem_change": "Rewritten in a weaver's voice: a few gospel leaves copied in English, the plain words read aloud at night, the Oxford men silenced, the bishops' later ban, and the reading going on in kitchens.",
   "original_sha256": "d8559178e2df67bca41d30547a11176b01e17711d58fe69e806824bd72cbec79",
   "reviewed": "2026-12-03"
+ },
+ "2154": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Poland",
+     "corrected": "Poland (Kraków)"
+    },
+    "description": {
+     "original": "Young Jadwiga is crowned king of Poland at ten — a child carrying two nations' future, and the union of Poland and Lithuania to come.",
+     "corrected": "Jadwiga of Anjou, about ten, is crowned ruler of Poland at Kraków in October 1384, opening the way to her marriage to Jogaila of Lithuania and the Polish-Lithuanian union."
+    }
+   },
+   "reason": "Title 'king' debated; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Jadwiga Crowned King",
+  "fit": "minor",
+  "notes": "'Crowned king, not queen' is widely repeated but debated: documents use both titles; hedged in the description and kept in the poem as what people said. Her age (about ten) depends on a birth year of 1373 or 1374. 'The greatest union in eastern Europe' softened to what the union became. Rewritten.",
+  "check": [
+   "Whether the coronation documents call her rex, regina or both, and which source first stresses the title king."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a cathedral choirboy close to her age: the crown too large, the lords who chose her, the whispered word king, and the marriage already being bargained, without stating the title as settled fact.",
+  "original_sha256": "f112052b5b2683cbe1e9646cd551d2bbd82e6b1ea8b0d7a916730ddce6a08a20",
+  "reviewed": "2026-12-03"
+ },
+ "2155": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Portugal",
+     "corrected": "Portugal (Aljubarrota, near Leiria)"
+    },
+    "description": {
+     "original": "Outnumbered Portuguese troops smash Castile at Aljubarrota — the one battle a small country can't afford to lose, won for six hundred years.",
+     "corrected": "John of Avis and Nuno Álvares Pereira defeat a larger Castilian and French army at Aljubarrota in August 1385, securing the Avis dynasty and Portugal's independence from Castile."
+    }
+   },
+   "reason": "Independence was not permanent (1580 to 1640); 'six hundred years' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Aljubarrota",
+  "fit": "minor",
+  "notes": "'Pikes' replaced: the Portuguese fought largely as dismounted men-at-arms with lances, with crossbowmen and a small English contingent of archers. 'Secured for good' and 'six hundred years still Portugal' corrected: the war lasted to 1411 and Portugal shared its king with Spain from 1580 to 1640. Numbers hedged. Rewritten.",
+  "check": [
+   "Size of the English contingent at Aljubarrota (often given as a few hundred) and whether the Portuguese used a square formation as traditionally described."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a foot soldier's voice: digging the ditch, the long wait in August heat, the French knights first, the break at evening, and the vow of a church, ending on the war still going on rather than a claim of permanent independence.",
+  "original_sha256": "8d06981d7dbf716e023ab5db5bb036987e2c63f5742e58db4c5ee8c445dec79b",
+  "reviewed": "2026-12-03"
+ },
+ "2156": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Holy Roman Empire (Heidelberg, Electoral Palatinate)"
+    },
+    "description": {
+     "original": "Germany's oldest university opens at Heidelberg — the plague emptied the towns, and the universities are filling the minds instead.",
+     "corrected": "The University of Heidelberg opens in 1386 under Elector Ruprecht I, the oldest university in today's Germany, founded on the Paris model as the Great Schism pushed scholars east."
+    }
+   },
+   "reason": "Oldest only in modern Germany; plague link removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Heidelberg Opens",
+  "fit": "minor",
+  "notes": "'Germany's oldest' kept only for modern Germany: Prague (1348) and Vienna (1365) were older in the empire. The plague link is the poem's idea, not an established cause; the Schism and princely policy were the main drivers. 'Whole wandering tribe' toned to a small founding staff. Rewritten.",
+  "check": [
+   "Number of masters and students at the first lectures in 1386 (records give small numbers; exact figures vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a student's voice: the borrowed hall, the rector from Paris, the first disputation, the Schism as the reason masters came east, and the student's own small reason for coming, without the plague-to-universities slogan.",
+  "original_sha256": "d8ed6097ccaf65440e88d11c5e65ae63863b82f361dc94bf8cb5b9c9690df049",
+  "reviewed": "2026-12-03"
+ },
+ "2157": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1387 CE",
+     "corrected": "c. 1387 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (London and the Canterbury road)"
+    },
+    "description": {
+     "original": "Chaucer begins the Canterbury Tales, giving the English tongue its great voice — pilgrims telling stories in the language of plowmen.",
+     "corrected": "In the later 1380s Chaucer begins the Canterbury Tales, pilgrims telling stories on the road to Canterbury in London English; the work was still unfinished at his death in 1400."
+    }
+   },
+   "reason": "Start date about 1386 to 1389; 'its great voice' softened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Chaucer Begins the Tales",
+  "fit": "minor",
+  "notes": "Start date hedged (later 1380s, about 1386 to 1389). 'Giving the English tongue its great voice' and 'English had found its poet' softened: Langland and Gower also wrote in English. Twenty four tales written, plan unfinished. Rewritten.",
+  "check": [
+   "Whether Harry Bailly is identifiable with the Southwark innkeeper Henry Bailly named in records."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a customs clerk: Chaucer's day of wool tallies and his evenings of tales, the pilgrims sketched from people he met, and the work left unfinished, without the claim that English had only one poet.",
+  "original_sha256": "74beb2570ff5c6249dfb1463d9b0be51deaaa23b0bac9f06dad4f0eccba9acbb",
+  "reviewed": "2026-12-03"
+ },
+ "2158": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Anglo-Scottish border (Otterburn, Northumberland, England)"
+    },
+    "description": {
+     "original": "Scots and English slaughter each other at moonlit Otterburn — a battle so bloody and pointless that only the ballads could make sense of it.",
+     "corrected": "At Otterburn in Northumberland in August 1388 a Scottish raiding army defeats Henry 'Hotspur' Percy in a battle fought into the night; the Earl of Douglas dies and the ballads remember it."
+    }
+   },
+   "reason": "Otterburn is in England; 'pointless' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Otterburn",
+  "fit": "minor",
+  "notes": "Region corrected: Otterburn is in Northumberland, England, not Scotland. Date hedged (5 or 19 August 1388). 'So pointless' replaced; the battle had a clear winner and lasting consequences. The quoted ballad line was not a verified quotation and was removed. Rewritten.",
+  "check": [
+   "Whether the moonlight in accounts of Otterburn is in Froissart or comes mainly from the ballads."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Redesdale woman's voice: the raiders camped near her valley, the night fighting heard but not seen, the dead earl, the captured Percy, and the ballads that came later, without the 'pointless' verdict or the unverified quoted line.",
+  "original_sha256": "814e69d1b7b95545b6084caa1645e2354921c4c4c484852d8154f78478f4d2bb",
+  "reviewed": "2026-12-03"
+ },
+ "2159": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Balkans (Kosovo Polje, near Pristina)"
+    },
+    "description": {
+     "original": "The Ottomans crush the Serbs at Kosovo; prince and sultan both die — the defeat that becomes a nation's soul for six hundred years.",
+     "corrected": "At Kosovo in June 1389 Prince Lazar's Serbian-led army meets Murad I's Ottomans; both rulers die, the outcome is debated, and the battle becomes the heart of Serbian memory."
+    }
+   },
+   "reason": "Outcome debated; 'crush' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Kosovo",
+  "fit": "minor",
+  "notes": "'The Ottomans crushed the Serbian host' and 'broken in an afternoon' hedged: the result is debated, early reports even claimed a Christian victory, and Serbia's subjection came in stages. Treachery story noted as later legend. Rewritten.",
+  "check": [
+   "When Miloš Obilić's name first appears in written sources (often given as the later fifteenth century)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Ravanica monk's voice: the prince's body brought home, the uncertain news of who had won, the sultan also dead, and the story growing into a sacred memory, without claiming a crushing Ottoman victory.",
+  "original_sha256": "82a688b87a5485e581ca0bccb19ac139f2364c46c6bba3c2cbb2dcb6b3708044",
+  "reviewed": "2026-12-03"
+ },
+ "2160": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Java",
+     "corrected": "Java (Majapahit, Trowulan)"
+    },
+    "description": {
+     "original": "Majapahit's great king Hayam Wuruk dies, and the island empire's golden age begins its slow, quiet fade.",
+     "corrected": "Hayam Wuruk, king of Majapahit in Java during its height, dies in 1389; a divided succession and civil war follow, and the empire's power slowly declines."
+    }
+   },
+   "reason": "Decline linked to divided succession; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Hayam Wuruk Dies",
+  "fit": "minor",
+  "notes": "'The oath fulfilled and the empire at its widest' hedged: the Palapa oath is later tradition and the Nagarakretagama's list of tributaries probably overstates real control. Gajah Mada died about 1364. Decline linked to the divided succession and the Paregreg war. Rewritten.",
+  "check": [
+   "Hayam Wuruk's exact death date within 1389 as given by the Pararaton."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a palace scribe's voice: copying the old praise poem's list of lands, the king's death, the two heirs, and the scribe's doubt about how many listed lands ever obeyed, without claiming the oath was fulfilled.",
+  "original_sha256": "98e8ac265f9a3e2b33ed848010920672cf54ee9fbbe9a8ae7412dd2d29fb8e24",
+  "reviewed": "2026-12-03"
+ },
+ "2161": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Castile and Aragon (Seville, then across Spain)"
+    },
+    "description": {
+     "original": "Mobs massacre Jews across Spain in the fury of 1391 — synagogues burned, thousands fleeing or dying, a wound that never closed.",
+     "corrected": "In June 1391 mobs stirred by the preacher Ferrant Martínez attack the Jews of Seville; the violence spreads across Castile and Aragon, with thousands killed and many forced to convert."
+    }
+   },
+   "reason": "Causes named; 'never closed' replaced with conversions.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Fury in Seville",
+  "fit": "minor",
+  "notes": "'The plague's old hatreds did the rest' replaced: the main causes were Martínez's preaching, a weak regency and local social tensions, though plague-era strains are part of the background. Numbers hedged. Rewritten.",
+  "check": [
+   "Exact day the Seville riot began (4 or 6 June 1391) and Hasdai Crescas's figures for Barcelona."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a woman forced to convert: the preacher's years of sermons, the day the quarter was broken open, the font, the new name, and the trap of a baptism the law would never undo, ending without the 'stayed in the blood' image.",
+  "original_sha256": "9d6e821c02f3a53d690bc46770320025f494a4274aa11d6423bea8904b37c374",
+  "reviewed": "2026-12-03"
+ },
+ "2162": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Gaegyeong, now Kaesong)"
+    },
+    "description": {
+     "original": "Yi Seong-gye founds the Joseon dynasty, which will rule Korea for five centuries — one general's decision, half a millennium of consequence.",
+     "corrected": "In 1392 the general Yi Seong-gye takes the throne from the last Goryeo king and founds the Joseon dynasty, which rules Korea for five centuries under Confucian scholar officials."
+    }
+   },
+   "reason": "Confucian officials added; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Joseon Is Founded",
+  "fit": "minor",
+  "notes": "Founding narrative filled out: Wihwado 1388, land reform, Jeong Mong-ju's murder, name Joseon only in 1393. 'One general's decision' broadened to the scholar officials who designed the state. Rewritten.",
+  "check": [
+   "Exact day of Yi Seong-gye's enthronement in 1392 (commonly given as the seventeenth day of the seventh lunar month).",
+   "The poem echoes the Dansimga, traditionally attributed to Jeong Mong-ju; the attribution comes from later collections."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a young scholar's voice: the general who turned back at the river, the land registers burned, the loyal minister killed on the bridge, and the scholar's divided loyalty between the old house and the new order.",
+  "original_sha256": "6f5705b4a5b490c5d2287e79bfe50a7d60afdda06d0ca82c44f72afc9d3de7ce",
+  "reviewed": "2026-12-03"
+ },
+ "2163": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (forest near Le Mans, Maine)"
+    },
+    "description": {
+     "original": "Charles VI goes mad in a forest, striking down his own men — and France drifts toward civil war on the wreck of one man's mind.",
+     "corrected": "In August 1392 Charles VI of France suffers his first attack of madness in a forest near Le Mans and kills several of his own men; his recurring illness opens the way to civil war."
+    }
+   },
+   "reason": "Region narrowed; 'several' men killed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The King Loses His Mind",
+  "fit": "fits",
+  "notes": "Fits its date and place. Filled out with the reason for the campaign, the ragged man, the dropped lance, and the uncles' return. Diagnosis hedged. 'Thirty years' corrected to recurrent attacks until 1422. Rewritten for depth and voice.",
+  "check": [
+   "Number of men the king killed in the forest (four is common; sources vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a page's voice: the heat, the ragged man at the bridle, the lance that fell, the king's sword turned on his own household, and the uncles closing round him afterward.",
+  "original_sha256": "87df9f48b5b192216f6bb9810cbfc02620ee5196f52f17e660af13e3ae5588ca",
+  "reviewed": "2026-12-03"
+ },
+ "2164": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Hanyang, renamed Hanseong; now Seoul)"
+    },
+    "description": {
+     "original": "Yi Seong-gye builds his new capital Hanseong — the city the world will call Seoul, its geomancers' lines holding for six hundred years.",
+     "corrected": "From 1394 King Taejo builds his new capital at Hanyang, renamed Hanseong, with palace, shrine and city wall; the city, later called Seoul, has been Korea's capital for most of six centuries."
+    }
+   },
+   "reason": "Capital interrupted 1399 to 1405; 'six hundred years' qualified.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "A Capital Named Hanseong",
+  "fit": "minor",
+  "notes": "'Six hundred years still the capital' qualified: the court returned to Gaegyeong 1399 to 1405. 'Twenty million people' corrected to the metropolitan region (the city itself is about nine and a half million). South Gate finished 1398. Rewritten.",
+  "check": [
+   "Number of conscripted labourers for the 1396 wall (figures near one hundred and eighteen thousand appear in accounts of the records)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a conscripted wall builder's voice: the winter work season, the ridges, the geomancers' stakes, the South Gate still a frame of timber, and the city that would later be called Seoul, without the exact population claim.",
+  "original_sha256": "f760cec75b149e96eb974c45b725565a57c624ab5d8cbb2e9df4d9cb7361a989",
+  "reviewed": "2026-12-03"
+ },
+ "2165": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Bulgaria (Nicopolis, now Nikopol, on the Danube)"
+    },
+    "description": {
+     "original": "The Ottomans annihilate the last great crusade at Nicopolis — chivalry's dream dying in the Danube mud, the crusading age's funeral.",
+     "corrected": "At Nicopolis on the Danube in September 1396 Bayezid I destroys a great crusading army under Sigismund of Hungary and John of Nevers; many prisoners are killed and others ransomed."
+    }
+   },
+   "reason": "Not the last great crusade (Varna 1444).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Nicopolis",
+  "fit": "minor",
+  "notes": "'The last great crusade' and 'Europe would never ride east again' corrected: Varna (1444) and later crusade efforts followed. Serbian vassal cavalry and the prisoner massacre added. Voice now Schiltberger, a real survivor who wrote a memoir; the poem's details stay general and do not quote him. Rewritten.",
+  "check": [
+   "Schiltberger's age at Nicopolis (usually given as about sixteen) and the number of prisoners executed (sources vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the captured squire Johann Schiltberger: the French charge against advice, the stakes, the reserves, the line of prisoners, and the long captivity, without the claim that crusading ended here.",
+  "original_sha256": "3bc91bda9b135db39e3da1a8b615e4a451d8c5461d86fd84b034d1255b449efe",
+  "reviewed": "2026-12-03"
+ },
+ "2166": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scandinavia",
+     "corrected": "Scandinavia (Kalmar, Sweden; for Denmark, Norway and Sweden)"
+    },
+    "description": {
+     "original": "Margaret I binds Denmark, Norway, and Sweden under a single crown — the whole north united not by raid but by law, under a queen.",
+     "corrected": "At Kalmar in June 1397 Eric of Pomerania is crowned king of Denmark, Norway and Sweden, the union built and ruled in fact by Queen Margaret I."
+    }
+   },
+   "reason": "Eric was crowned; Margaret ruled.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Kalmar Union",
+  "fit": "minor",
+  "notes": "Corrected: the person crowned at Kalmar in 1397 was Eric of Pomerania; Margaret held the power as regent and was not crowned union monarch there. 'United by law' hedged: the union letter is on paper and its legal force is debated. Rewritten.",
+  "check": [
+   "Number of seals on the union letter compared with those planned (accounts give ten of seventeen)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Swedish council lord's voice: the boy crowned, the queen standing beside him with the real power, the paper letter left half sealed, and the lord's doubt about Sweden's future in the union.",
+  "original_sha256": "8eac1ffe1bb63540fd29570dbbb82178e21a1ba15e1689e84bcfd934f5cdf87c",
+  "reviewed": "2026-12-03"
+ },
+ "2167": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Delhi)"
+    },
+    "description": {
+     "original": "Timur's horsemen storm Delhi and leave it in ruins and skulls — the conqueror who never stays, whose passing alone is enough to break an empire.",
+     "corrected": "In December 1398 Timur defeats the Tughluq sultan outside Delhi and sacks the city with great slaughter, breaking what was left of the Delhi Sultanate."
+    }
+   },
+   "reason": "Death toll hedged; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Timur Sacks Delhi",
+  "fit": "minor",
+  "notes": "'A hundred thousand dead' and 'towers of heads' hedged: the figure of 100,000 refers to captives killed before the battle and comes from Timurid historians; the death toll of the sack is unknown. 'He never stayed' kept but the deportation of craftsmen added. Tughluq end in 1413 added. Rewritten.",
+  "check": [
+   "Whether contemporary sources specifically record towers of heads at Delhi, as they do at other cities."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a deported stonemason's voice: the elephants, the surrender, the sack after the surrender, the march north in chains to build in Samarkand, and the sultanate never recovering, without stating a precise death toll as fact.",
+  "original_sha256": "29182bc288ee0734cefbdf7a310e1ab62aec653e1194315406b78d661fbc0562",
+  "reviewed": "2026-12-03"
+ },
+ "2168": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster; Pontefract)"
+    },
+    "description": {
+     "original": "Henry Bolingbroke deposes Richard II and seizes the throne as Henry IV — theft in ermine, and a century of England deciding if it was right.",
+     "corrected": "In 1399 Henry Bolingbroke returns from exile, deposes Richard II and takes the throne as Henry IV; Richard dies at Pontefract in 1400 and the Lancastrian title stays disputed."
+    }
+   },
+   "reason": "'Theft in ermine' and the century link replaced with facts.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Henry Takes the Crown",
+  "fit": "minor",
+  "notes": "'The beautiful boy king' corrected: Richard was thirty two in 1399. 'Starved' hedged: starved or refused food, contemporaries disagreed. 'The parliament that made it legal' qualified: whether the assembly was a parliament is debated. The century-long link to the Wars of the Roses noted as Shakespeare's framing. Rewritten.",
+  "check": [
+   "Exact date of Richard's death at Pontefract (about 14 February 1400 is commonly given; sources vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Westminster clerk's voice: copying out the record of abdication, the list of charges, the empty throne draped in cloth of gold, and the clerk's unease, with Richard as a grown man and his death left uncertain.",
+  "original_sha256": "18f2e2714fe0b5661fe5adb360fc66269f9b8ccddfc8f72ed89232ce9ea556b2",
+  "reviewed": "2026-12-03"
+ },
+ "2169": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Lion City of the Straits",
+     "corrected": "The Mouse-Deer of Malacca"
+    },
+    "date": {
+     "original": "1400 CE",
+     "corrected": "c. 1400 CE (debated; c. 1396 to 1402)"
+    },
+    "region": {
+     "original": "Malacca",
+     "corrected": "Malay Peninsula (Malacca, now Melaka, Malaysia)"
+    },
+    "description": {
+     "original": "A fleeing prince founds the harbor city that will command the spice lanes between East and West.",
+     "corrected": "About 1400 the fugitive prince Parameswara founds Malacca on the straits after the omen of a mouse-deer kicking his hound; it grows into Southeast Asia's greatest port."
+    }
+   },
+   "reason": "Lion City is Singapura, not Malacca. Retitled; date debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Mouse-Deer of Malacca",
+  "fit": "misfit",
+  "notes": "Misfit: the title 'The Lion City of the Straits' belongs to Singapura (Temasek), the city Parameswara fled, not to Malacca. Retitled The Mouse-Deer of Malacca. The omen corrected: in the Malay Annals a mouse-deer kicks the hunting dog into the river; it is not sleeping at the dog's feet. Founding date debated (about 1396 to 1402). Rewritten.",
+  "check": [
+   "Whether Parameswara and Iskandar Shah of the Ming records are the same person."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a local boatman's voice: the fugitive prince coming from Temasek, the mouse-deer kicking the dog into the river, the first stilt houses, and the first envoys and junks, without calling Malacca the Lion City.",
+  "original_sha256": "a48957ce0ee5cb1fe3b82f7a3ad68cd843548505e7b812d06a9c7ba17bcbacd2",
+  "reviewed": "2026-12-03"
+ },
+ "2170": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Wales",
+     "corrected": "Wales (Glyndyfrdwy and Pilleth)"
+    },
+    "description": {
+     "original": "Owain Glyndŵr raises Wales in revolt against English rule, and the dream of a free Wales never dies.",
+     "corrected": "In September 1400 Owain Glyndŵr is proclaimed Prince of Wales and raises a national revolt; he wins Pilleth, holds Harlech and calls parliaments, before the English slowly reconquer Wales."
+    }
+   },
+   "reason": "'Never dies' replaced with the course of the revolt.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Welsh Uprising",
+  "fit": "minor",
+  "notes": "'The castles held' corrected: Owain took Harlech and Aberystwyth in 1404, and they were retaken in 1408 to 1409. Pilleth dated 1402. End of the revolt and Owain's disappearance hedged. Rewritten.",
+  "check": [
+   "Date of the Tripartite Indenture (usually 1405) and who signed for the Percys."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a bard's voice: the proclamation at Glyndyfrdwy, Pilleth, the parliament at Machynlleth, Harlech taken and retaken, and Owain vanishing, keeping the song that outlives the war.",
+  "original_sha256": "1a92df44795f514b852c58a854f50acd92be5c819de6b7bbd81a1ba27e465947",
+  "reviewed": "2026-12-03"
+ },
+ "2171": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1400 CE",
+     "corrected": "1400 to 1401 CE"
+    },
+    "region": {
+     "original": "Syria",
+     "corrected": "Syria (Aleppo and Damascus)"
+    },
+    "description": {
+     "original": "Timur sacks Aleppo and Damascus, stacking the skulls of the fallen into towers of warning.",
+     "corrected": "In 1400 and 1401 Timur sacks Aleppo and Damascus, raising towers of heads at Aleppo and carrying Syria's craftsmen off to Samarkand."
+    }
+   },
+   "reason": "Damascus fell in 1401; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Towers of Skulls",
+  "fit": "minor",
+  "notes": "Date widened (Aleppo October 1400, Damascus early 1401). 'Lime' in the towers removed as unverified. Ibn Khaldun's meeting and the Mamluk withdrawal added. Numbers hedged. Rewritten.",
+  "check": [
+   "Whether sources record towers of heads at both Aleppo and Damascus or only at Aleppo."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a deported glassmaker's voice: news of the towers at Aleppo, the sultan's army leaving, the surrender and the burning, the mosque roof falling, and the long march east to blow glass for the conqueror.",
+  "original_sha256": "549584c06255886300952e53a60c3759289378dd9d37c5fc1161c9a3fbf84132",
+  "reviewed": "2026-12-03"
+ },
+ "2172": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Anatolia (Çubuk plain near Ankara)"
+    },
+    "description": {
+     "original": "Timur captures the Ottoman Sultan Bayezid at Ankara, and the Ottoman Empire reels on the brink of ruin.",
+     "corrected": "At Ankara in July 1402 Timur defeats and captures the Ottoman Sultan Bayezid I, plunging the Ottoman state into a decade of civil war."
+    }
+   },
+   "reason": "Ottoman civil war added; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Thunderclap at Ankara",
+  "fit": "fits",
+  "notes": "Fits. Date dispute (20 or 28 July) given. Water supply, defections and the Serbian contingent explained. The cage story kept as rumour, as the original poem did. Rewritten for depth and a clearer speaker.",
+  "check": [
+   "Which early source first records the iron cage story."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Serbian vassal knight's voice: the dry wells, the Tatars and the Anatolian lords riding over to the other side, the Serbs fighting on, and the sultan taken, with the cage left as rumour.",
+  "original_sha256": "335b403343fb36c25ca2c4b3660d0b30bc54533263ef1f0a26806a18c965ef66",
+  "reviewed": "2026-12-03"
+ },
+ "2173": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1403 CE",
+     "corrected": "1404 CE"
+    },
+    "region": {
+     "original": "Central Asia",
+     "corrected": "Central Asia (Samarkand to Otrar)"
+    },
+    "description": {
+     "original": "Timur turns his armies east, marching toward Ming China in the winter snows.",
+     "corrected": "In late 1404 Timur, about sixty eight, launches a winter campaign from Samarkand against Ming China, halting at Otrar on the Syr Darya."
+    }
+   },
+   "reason": "Campaign began late 1404, not 1403.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Eastward the Lame Giant",
+  "fit": "minor",
+  "notes": "Date corrected: the decision and march were late 1404, not 1403 (Clavijo's visit, then the winter march; Otrar reached early 1405). Columns formed at Samarkand, not Otrar; Otrar is where he halted. Army size hedged. Rewritten.",
+  "check": [
+   "Whether Timur crossed the Syr Darya on the ice or by an improvised crossing (accounts describe both)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a supply officer's voice: the feasts for the Castilian envoy, the detained Ming ambassador, the march begun in winter, the frozen river and the halt at Otrar, keeping the old man's sense of time running out.",
+  "original_sha256": "44ae177aaaa683ac3eac73b8988e04635920b27f3557d4c4a82b7b530be3bd7f",
+  "reviewed": "2026-12-03"
+ },
+ "2174": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1404 CE",
+     "corrected": "1404 to 1405 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Nanjing)"
+    },
+    "description": {
+     "original": "The Yongle Emperor puts Zheng He, a court eunuch, in command of the greatest fleet ever launched.",
+     "corrected": "Zheng He, a Muslim eunuch from Yunnan who served the Yongle Emperor since boyhood, receives his surname in 1404 and command of the treasure fleet in 1405."
+    }
+   },
+   "reason": "Surname 1404, command 1405; 'greatest fleet ever' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Eunuch Admiral",
+  "fit": "minor",
+  "notes": "Raised in the prince's household at Beiping, not the Nanjing palace. 'They laughed at first' removed as invented. Ship length and nine masts hedged: the Ming History figures are disputed. Date widened to 1404 to 1405 (surname 1404, command 1405). Rewritten.",
+  "check": [
+   "Year Zheng He was captured (1381 or 1382) and the source for his New Year 1404 surname grant."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an old eunuch's voice: the captive boy from Yunnan, the prince's war, the new surname at New Year, and the command of the fleet, with the ships' size given as rumour rather than fact.",
+  "original_sha256": "961f28b929a4a65d828935115285c9294ab93298b1f8c0b34469675d5f73efaf",
+  "reviewed": "2026-12-03"
+ },
+ "2175": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Central Asia",
+     "corrected": "Central Asia (Otrar, now Kazakhstan)"
+    },
+    "description": {
+     "original": "Timur dies on the march to China, and his vast empire shatters among his heirs.",
+     "corrected": "Timur dies of illness at Otrar in February 1405 on the march to China; his grandsons fight over the succession until his son Shah Rukh reunites much of the empire."
+    }
+   },
+   "reason": "Empire partly reunited by Shah Rukh; 'shatters' softened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Death of the World-Shaker",
+  "fit": "minor",
+  "notes": "'Fell apart' qualified: after the succession struggle Shah Rukh reunited much of the empire, and the Timurid dynasty lasted about a century. 'In a tent' removed: sources place him in winter quarters at Otrar. Cause of death hedged. Rewritten.",
+  "check": [
+   "Whether Timur died in a palace or quarters in Otrar town or in the camp outside."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a physician's voice: the fever, the cold, the remedies, the grandsons already moving, and the empire not ending at once but splitting and later rebuilding, without the 'fell apart over a dinner' image.",
+  "original_sha256": "b6dada652eadbdbd097fa2a8f72437bd47410804812129c04587c78d16e75dbe",
+  "reviewed": "2026-12-03"
+ },
+ "2176": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Nanjing and Liujiagang) to Calicut, India"
+    },
+    "description": {
+     "original": "Zheng He's treasure fleet leaves Nanjing with 27,000 men aboard, bound for Calicut and beyond.",
+     "corrected": "In 1405 Zheng He's first treasure fleet, given in Ming records as 62 great ships and about 27,800 men, sails from Nanjing for Calicut and returns in 1407."
+    }
+   },
+   "reason": "Fleet figures from Ming records; return 1407.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Treasure Fleet Sails",
+  "fit": "minor",
+  "notes": "'Silk for giraffes' removed: giraffes came to China only in 1414 and 1415, from Bengal and Malindi. 'The Emperor watched from the palace steps' removed as invented. Fleet numbers kept as Ming figures; ship size hedged. Route and the fight with Chen Zuyi added. Rewritten.",
+  "check": [
+   "Whether the 317 total ships refers to the first voyage specifically or is a figure attached to it by later writers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a young sailor's voice: waiting for the monsoon at Changle, praying to Tianfei, the size of the fleet as numbers the sailor was told, and the destination Calicut, without the giraffes or the watching emperor.",
+  "original_sha256": "cd12ae523689aeaab64c2e288ce91cfc3b7a215501e7867ec83da17f1a668f6e",
+  "reviewed": "2026-12-03"
+ },
+ "2177": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1406 CE",
+     "corrected": "1406 to 1420 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Beijing)"
+    },
+    "description": {
+     "original": "The Yongle Emperor sets a million workmen to raising his great palace at Beijing.",
+     "corrected": "From 1406 the Yongle Emperor gathers timber, stone and labour for a palace at Beijing; the Forbidden City is completed in 1420 and becomes the capital's heart."
+    }
+   },
+   "reason": "'A million workmen' is traditional; date widened to completion in 1420.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Forbidden City Begins",
+  "fit": "minor",
+  "notes": "'A million workmen' hedged as a traditional figure. 'Glazed tiles baked in the kilns of Suzhou' corrected: Suzhou made the floor bricks (golden bricks); glazed tiles came from kilns near Beijing. Date widened to 1406 to 1420. 'Eternity arrives five centuries early' replaced: the palace still stands. Rewritten.",
+  "check": [
+   "Whether the glazed tile kilns were at Liulichang in Beijing in the Yongle period specifically."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a timber cutter's voice: years in the Sichuan forests felling nanmu, the logs waiting for the summer floods to float them out, and a palace he would never see, without the uncheckable million or the Suzhou tile error.",
+  "original_sha256": "d50563acfca850620e4be5ed67da23058b3fa8bb001b25aa2eb5addd12d3f1fa",
+  "reviewed": "2026-12-03"
+ },
+ "2178": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Father of History Dies",
+     "corrected": "Ibn Khaldun Dies in Cairo"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Cairo)"
+    },
+    "description": {
+     "original": "Ibn Khaldun dies in Cairo, leaving the Muqaddimah — the first science of how empires rise and fall.",
+     "corrected": "Ibn Khaldun, historian, judge and author of the Muqaddimah with its theory of group solidarity and the rise and fall of dynasties, dies in Cairo in March 1406."
+    }
+   },
+   "reason": "'Father of history' belongs to Herodotus. Retitled; 'first science' hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Ibn Khaldun Dies in Cairo",
+  "fit": "misfit",
+  "notes": "Misfit in the title: 'The Father of History' is the traditional title of Herodotus; retitled Ibn Khaldun Dies in Cairo. 'Four generations, no more' corrected: he taught that dynasties usually last about three generations (about 120 years) and that prestige rarely outlasts four. 'The first science of how empires rise and fall' and 'the first to say' hedged. Rewritten.",
+  "check": [
+   "Exact age at death (seventy three or seventy four depending on lunar or solar years)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a law student's voice: the old judge's career, asabiyya explained, three generations not four, the meeting with Timur, and his habit of testing reports against what is possible, without calling him the father of history.",
+  "original_sha256": "bd878ac0f63d982f24f61af7e89dffcda8c1ec420b06051b43930480335949c9",
+  "reviewed": "2026-12-03"
+ },
+ "2179": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Nanjing)"
+    },
+    "description": {
+     "original": "The Yongle Encyclopedia — eleven thousand hand-copied volumes holding all of China's knowledge — is completed.",
+     "corrected": "In 1408 more than two thousand scholars complete the Yongle Encyclopedia, about 22,800 chapters in some 11,000 manuscript volumes; only about 400 volumes survive."
+    }
+   },
+   "reason": "Second copy made 1562 to 1567; survivors about 400 volumes.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Emperor's Encyclopedia",
+  "fit": "minor",
+  "notes": "'One copy only' corrected: a second copy was made in 1562 to 1567, and both were later lost or largely destroyed. 'No printing press allowed near it' corrected: China had long printed by woodblock; the work was simply too large and costly to print. 'Biggest library ever gathered' changed to the largest compilation of its time. 'Bound in yellow silk' removed as unverified for the original. Rewritten.",
+  "check": [
+   "Number of surviving volumes (about four hundred is the usual figure; counts vary as volumes are found)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a copyist's voice: years of copying in fine standard script, the arrangement by rhyme, the presentation to the emperor, the single manuscript locked away, and the later loss, without the printing-press or single-copy errors.",
+  "original_sha256": "67e8d1c52f458f90202a290c671d14c757dffbaeb97cd123a28c1a9d77d91967",
+  "reviewed": "2026-12-03"
+ },
+ "2180": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Pisa)"
+    },
+    "description": {
+     "original": "The Council of Pisa elects a third pope — deepening the schism it meant to heal.",
+     "corrected": "In 1409 the Council of Pisa deposes the Roman and Avignon popes and elects Alexander V, but neither accepts, leaving three rival popes."
+    }
+   },
+   "reason": "Deposition of both popes added.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Three Popes at Once",
+  "fit": "minor",
+  "notes": "'Avignon had its pope' qualified: Benedict XIII had left Avignon in 1403. 'Excommunicated the other two with great ceremony' kept as broadly true of the rival councils and bulls. Deposition of both popes and their own councils added. Rewritten.",
+  "check": [
+   "Exact opening and closing dates of Benedict XIII's council at Perpignan (1408 to 1409) and Gregory XII's at Cividale (1409)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a parish priest's voice: the cardinals arriving, the deposition of both popes, the election, the bells, and the priest's parishioners asking which pope's absolution counts, with Benedict no longer placed at Avignon.",
+  "original_sha256": "166fcbee0ef8d2bc606c5d0faa2eef15417c4204e768f4fd2e41921d9c4c625a",
+  "reviewed": "2026-12-03"
+ },
+ "2181": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Poland-Lithuania",
+     "corrected": "Prussia (Grunwald and Stębark, now Poland)"
+    },
+    "description": {
+     "original": "Polish and Lithuanian knights crush the Teutonic Order at Grunwald, breaking its power in the north.",
+     "corrected": "At Grunwald in July 1410 Poland and Lithuania defeat the Teutonic Order and kill its Grand Master, though the Order survives and its decline is gradual."
+    }
+   },
+   "reason": "Order survived; 'breaking its power' qualified.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Grunwald",
+  "fit": "minor",
+  "notes": "'Feigned their flight' hedged: whether the Lithuanian withdrawal was feigned or a real rout is debated. 'The Baltic would never be the knights' lake again' softened: the Order survived and decline was gradual. Region narrowed to Prussia. Rewritten.",
+  "check": [
+   "The contemporary letter sometimes cited for a planned feigned retreat, and Jan Žižka's presence at Grunwald."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Lithuanian boyar's voice: the heat and the long wait, the two swords, the withdrawal that he himself cannot say was planned, the return, and the Grand Master's death, without the claim of final victory over the Order.",
+  "original_sha256": "b95e6b5fac1638c29190f319c4226c52efd837830f2f3213a73ed4c77718ed21",
+  "reviewed": "2026-12-03"
+ },
+ "2182": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1411 CE",
+     "corrected": "1410 to 1411 CE"
+    },
+    "region": {
+     "original": "Ceylon",
+     "corrected": "Ceylon (Kotte, now Sri Lanka)"
+    },
+    "description": {
+     "original": "Zheng He captures the king of Ceylon and carries him home to Nanjing, where the Emperor pardons him.",
+     "corrected": "In 1410 to 1411 Zheng He captures a ruler of Kotte in Ceylon and takes him to Nanjing, where the Yongle Emperor releases him but orders another king chosen."
+    }
+   },
+   "reason": "Released but not restored; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Admiral Takes a King",
+  "fit": "minor",
+  "notes": "'Pardoned him and sent him home again' qualified: he was released and sent home, but the emperor ordered another member of the royal family made king. 'Through the jungle at night, took the palace by dawn' hedged to the Ming account of a strike on the capital while the army was away. Date widened to 1410 to 1411. Rewritten.",
+  "check": [
+   "Identity of 'Alieliekunaier' with Alagakkonara or Vira Alakeshvara, and the name of the king the Ming installed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a marine's voice: the trap on the road, the march on the empty capital, the king taken with his household, the voyage to Nanjing, and the emperor's release with a new king chosen, without the claim that the old king was simply restored.",
+  "original_sha256": "1615228ce37e89739601fa37703ceecdf5bde5560a1512480fcfe77ce35c5346",
+  "reviewed": "2026-12-03"
+ },
+ "2183": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1412 CE",
+     "corrected": "c. 1412 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Domrémy, Meuse valley)"
+    },
+    "description": {
+     "original": "Joan of Arc is born at Domrémy — a farmer's daughter no one notices, yet.",
+     "corrected": "Joan of Arc is born at Domrémy about 1412 to a farming family; the traditional birth date of 6 January rests on one letter of 1429."
+    }
+   },
+   "reason": "Birth date rests on one letter; date approximate.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "A Farmer's Daughter",
+  "fit": "minor",
+  "notes": "Birth date hedged: 6 January comes only from Boulainvilliers' 1429 letter; her trial testimony points to about 1412. Timeline corrected: within about nineteen years she lifted the siege (1429) and was burned (1431). 'Nobody wrote it down' kept as true of the parish record. Rewritten.",
+  "check": [
+   "Whether Domrémy lay in the duchy of Bar or partly in Champagne (the village was divided by the boundary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a neighbour testifying years later: the birth no one recorded, the stone house, the girl spinning and driving cattle, the soldiers' raids, and the later story of crowing cocks that the neighbour did not hear.",
+  "original_sha256": "42c956ccd29a7b88f2953b17d6258b9111aae5d0b6653d9d7c6da56d1299e58b",
+  "reviewed": "2026-12-03"
+ },
+ "2184": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Henry V takes the English throne — the tavern prince become the warrior king.",
+     "corrected": "Henry V becomes king of England in March 1413, an experienced soldier at twenty six despite later legends of a wild youth, and is crowned in a snowstorm."
+    }
+   },
+   "reason": "Wild prince is later legend; coronation snow added.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Warrior King",
+  "fit": "minor",
+  "notes": "'Drank with Falstaff's crew' corrected: Falstaff is Shakespeare's invention, and the wild-youth legend comes from later writers. 'Five short years of glory' corrected: nine-year reign (1413 to 1422), Agincourt 1415. His real experience at Shrewsbury and in Wales added. Rewritten.",
+  "check": [
+   "Which chronicler first records the coronation snowstorm."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Westminster monk's voice: the old king dying in the Jerusalem Chamber, the coronation in snow, the scar from Shrewsbury, the tavern stories set against his real experience, and the bill that came later with an infant king.",
+  "original_sha256": "9dc09482126fe1391242a97a8aa816cef038316401a5b83652067efe1a2bdae7",
+  "reviewed": "2026-12-03"
+ },
+ "2185": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Holy Roman Empire (Constance, on Lake Constance)"
+    },
+    "description": {
+     "original": "The Council of Constance opens — the whole of Christendom gathers to heal the broken church.",
+     "corrected": "The Council of Constance opens in November 1414, gathering churchmen and princes from across Latin Christendom under Sigismund to end the schism and reform the Church."
+    }
+   },
+   "reason": "Region corrected to the empire; purpose stated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Council Gathers",
+  "fit": "fits",
+  "notes": "Fits. 'Seventy thousand souls' hedged: attendance figures are estimates, from Richental's counts. Opening on 5 or 16 November and Sigismund's Christmas arrival added. Hus's arrival and arrest noted. Rewritten for depth and voice.",
+  "check": [
+   "Ulrich Richental's counts of visitors and of prostitutes (figures vary between manuscripts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an innkeeper's voice: the town overflowing with clergy, princes and their servants, prices fixed by the council, the nations arguing, the emperor arriving at Christmas, and the Bohemian guest arrested, keeping the original's sense of real hope.",
+  "original_sha256": "02d4571354647981a55eb60ccefe34c3796f7a5f9fc99d4c6e65daa9a7a5656e",
+  "reviewed": "2026-12-03"
+ },
+ "2186": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Morocco (Ceuta, North Africa)"
+    },
+    "description": {
+     "original": "Portugal seizes Ceuta — the first foothold of the age of exploration.",
+     "corrected": "Portugal captures the Moroccan port of Ceuta in August 1415, a crusading conquest in which Prince Henry, then twenty one, first sees Africa."
+    }
+   },
+   "reason": "'First foothold of exploration' hedged; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Gateway Falls",
+  "fit": "minor",
+  "notes": "'Old Prince Henry' corrected: Henry was twenty one. 'The Middle Ages ended' and 'first stone of an empire' hedged: Ceuta was a crusading conquest, and its link to the voyages is partly hindsight. Region narrowed. Rewritten.",
+  "check": [
+   "Whether the knighting of the princes took place in the converted mosque on the day after the capture or on the following Sunday."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a squire's voice: the queen's death before sailing, the landing, the city taken in a day, the princes knighted in the mosque turned church, and the question of whether to keep the city, without the 'old Prince Henry' or the end of the Middle Ages.",
+  "original_sha256": "b07e83b276a2443d31c3a392ab584014b7399e23d4c1f15f5c9a60d185ff6034",
+  "reviewed": "2026-12-03"
+ },
+ "2187": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Bohemia",
+     "corrected": "Holy Roman Empire (Constance); Hus was from Bohemia"
+    },
+    "description": {
+     "original": "Jan Hus burns at the stake at Constance, singing psalms in the flames — and prophesies a swan to come.",
+     "corrected": "Jan Hus, the Czech reformer, is condemned by the Council of Constance and burned on 6 July 1415, praying aloud; his death sparks the Hussite movement."
+    }
+   },
+   "reason": "Prayers, not certainly psalms; swan prophecy is later legend; region corrected.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Martyr's Fire",
+  "fit": "minor",
+  "notes": "'Burned in his priest's robes' corrected: he was ritually stripped of his vestments and wore a paper crown; books burned earlier. 'Psalms in Czech' hedged to prayers and singing recorded by Mladoňovice. Goose and swan prophecy hedged as later legend. Region corrected to Constance. Voice now Peter of Mladoňovice, the real eyewitness, without direct quotation beyond the prayer he reports. Rewritten.",
+  "check": [
+   "Language of the prayers Hus sang at the stake (Mladoňovice's Latin account quotes Latin; whether he also sang in Czech is uncertain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Peter of Mladoňovice's voice: the degradation in the cathedral, the paper crown, the books burning, the prayer at the stake, the ashes thrown into the Rhine, and the swan story heard later and doubted, without the 'priest's robes' error.",
+  "original_sha256": "90719929aa8b40f79c44cd583a92ed0fdff2f9944ec15cd777510233ae37b957",
+  "reviewed": "2026-12-03"
+ },
+ "2188": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Azincourt, Artois)"
+    },
+    "description": {
+     "original": "Henry V's outnumbered longbowmen shatter French chivalry in the mud of Agincourt.",
+     "corrected": "Henry V's smaller army defeats the French at Agincourt in October 1415, with archers, stakes and mud breaking the French attack; the numbers are still debated."
+    }
+   },
+   "reason": "Numbers debated; 'shatter chivalry' softened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Agincourt",
+  "fit": "minor",
+  "notes": "Numbers hedged: Anne Curry's revision (about 8,000 to 9,000 against about 12,000) set against the traditional and other views. 'Chivalry died that day' corrected: armoured knights mattered for another century. The killing of prisoners added. Rewritten.",
+  "check": [
+   "Proportion of archers to men-at-arms in the English army (often five to one; muster rolls vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an archer's voice: the dysentery march, the stakes, the rain and the ploughed field, the French columns crushed in the mud, the order to kill prisoners, and thanks to God, without the 'chivalry died' verdict or fixed numbers.",
+  "original_sha256": "fafe0afeb3a2bc007d9be9a0e7cdf320b3021e28c80c05cacc03b5f7e3ba2466",
+  "reviewed": "2026-12-03"
+ },
+ "2189": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1416 CE",
+     "corrected": "c. 1415 CE (debated; c. 1413 to 1425)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Brunelleschi demonstrates linear perspective in Florence — painting learns true depth.",
+     "corrected": "About 1415 Filippo Brunelleschi demonstrates linear perspective in Florence with a painted panel of the Baptistery, a peephole and a mirror."
+    }
+   },
+   "reason": "Date debated (about 1413 to 1425).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Painter's New Eye",
+  "fit": "minor",
+  "notes": "Date hedged (about 1413 to 1425; c. 1415 often given). 'The crowd gasped' replaced: the demonstration was for individual viewers. 'A thousand years and never once seen' softened: ancient and medieval painters had partial methods, and medieval optics helped. Rewritten.",
+  "check": [
+   "The size Manetti gives for the Baptistery panel and the hole (a half braccio square panel is often cited)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an apprentice's voice: standing in the cathedral doorway, looking through the hole at the mirror, the mirror lowered, the real Baptistery matching, and the master's silence about his method, without the gasping crowd.",
+  "original_sha256": "f868f7748c787115fa9f51a5a14cb084929bc46a52567792299ae0fccbf3f1ad",
+  "reviewed": "2026-12-03"
+ },
+ "2190": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Holy Roman Empire (Constance)"
+    },
+    "description": {
+     "original": "Martin V is elected at Constance — the Western Schism ends, and the church has one pope again.",
+     "corrected": "Martin V is elected at Constance in November 1417, ending the Great Western Schism for almost all of Latin Christendom."
+    }
+   },
+   "reason": "Benedict XIII never accepted; region corrected.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "One Pope Again",
+  "fit": "minor",
+  "notes": "'White smoke' removed: the custom is much later. 'Forty years' corrected to about thirty nine. 'Tired old cardinal' corrected: Colonna was about forty nine. 'Hus two years in the ground' corrected: his ashes were thrown into the Rhine. Benedict XIII's refusal added. Rewritten.",
+  "check": [
+   "Martin V's birth year (1368 or 1369), which sets his age at election.",
+   "Source for Sigismund kissing the new pope's foot (reported in accounts of the council; check Richental)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a warehouse porter's voice: the Kaufhaus emptied of bales, the cardinals and nation delegates locked in, the quick election, the emperor kneeling, and the Rhine that holds Hus's ashes, without the white smoke or the old cardinal.",
+  "original_sha256": "07f6eb5430b6a71c1c32105e0e9874546bdb35ca307b59103cc233b2f3ca537f",
+  "reviewed": "2026-12-03"
+ },
+ "2191": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Brunelleschi wins the contest to crown Florence's cathedral with an impossible dome.",
+     "corrected": "In 1418 Florence's cathedral board holds a contest for its unbuilt dome; Brunelleschi and Ghiberti are appointed jointly in 1420 and the dome is finished in 1436."
+    }
+   },
+   "reason": "Joint appointment with Ghiberti; 'wins' corrected.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "The Dome Contest",
+  "fit": "minor",
+  "notes": "'Goldsmith's son' corrected: Brunelleschi was a notary's son who trained as a goldsmith. The egg story hedged as Vasari's later legend. 'Laughter died one stone course at a time' kept as poetry, but competition outcome clarified (joint appointment with Ghiberti in 1420). Rewritten.",
+  "check": [
+   "Exact span of the dome (often given as about 42 to 45 metres, depending on whether the inner or outer octagon is measured)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a master mason's voice: the hole in the roof the city had lived with for decades, the models in the hall, Brunelleschi's secrecy, the egg story as gossip, and the joint appointment with Ghiberti, without the 'goldsmith's son' error.",
+  "original_sha256": "48baaaf7b32cd90fc0a8e3d15e2f14e379a790002483e58323b6cd0f8632a8a7",
+  "reviewed": "2026-12-03"
+ },
+ "2192": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Hanseong, now Seoul)"
+    },
+    "description": {
+     "original": "King Sejong of Korea begins his reign — the scholar-king who will give his people an alphabet.",
+     "corrected": "In 1418 King Taejong sets aside his eldest son and hands the throne to his third son Sejong, the scholar king whose reign gave Korea its alphabet."
+    }
+   },
+   "reason": "Third son; Taejong's handover added.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Sejong Takes the Throne",
+  "fit": "minor",
+  "notes": "'Fourth son' corrected: Sejong was Taejong's third son. 'Thirty years' corrected to thirty two (1418 to 1450). Taejong's retained power and the opposition of officials to the alphabet added. Rewritten.",
+  "check": [
+   "Exact date of Sejong's accession in 1418 (the tenth day of the eighth lunar month is commonly given)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a palace official's voice: the eldest son set aside, the third son chosen, the father ruling from behind, and thirty two years of rain gauges, books and the alphabet, with the officials' resistance included.",
+  "original_sha256": "6ef919e91c83ac7d179a267cc45f9d5eaf8c84737caabc2f9e2cbb22b73082c0",
+  "reviewed": "2026-12-03"
+ },
+ "2193": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The School by the Sea",
+     "corrected": "Prince Henry and the Islands"
+    },
+    "region": {
+     "original": "Portugal",
+     "corrected": "Portugal (Lisbon and the Algarve) and Madeira"
+    },
+    "description": {
+     "original": "Henry the Navigator gathers mapmakers and sailors at Sagres — the school that will unlock the oceans.",
+     "corrected": "About 1418 to 1420 Prince Henry's squires reach Porto Santo and Madeira, Portugal's first Atlantic islands; the 'school of Sagres' is a later legend."
+    }
+   },
+   "reason": "Sagres school is a later myth; Madeira voyages instead. Retitled.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2154-2193 (delegated run)"
+  },
+  "title": "Prince Henry and the Islands",
+  "fit": "misfit",
+  "notes": "Misfit: the 'school by the sea' at Sagres is largely a later myth, and Henry's Sagres settlement dates from about 1443, not 1419; caravels creeping south and Cape Bojador came later (1434). Poem rewritten around the 1418 to 1420 voyages to Porto Santo and Madeira by Henry's squires. Retitled Prince Henry and the Islands (was 'The School by the Sea'). 'Mapmakers from Mallorca' hedged (Jehuda Cresques identification debated). Rewritten.",
+  "check": [
+   "Year Henry became governor of the Algarve (often given as 1419) and the dates of Zarco's voyages."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a squire's voice: a storm driving the boat to Porto Santo, the dark cloud that was Madeira, the prince's questions on their return, and the long road south still ahead, without the school at Sagres.",
+  "original_sha256": "3274c6801a292fd34b7cf597170c7288798e5dacbaf4cbbacc03d3805fdf3cb7",
+  "reviewed": "2026-12-03"
  }
 }
