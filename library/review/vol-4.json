@@ -1,0 +1,860 @@
+{
+ "2044": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Italy (Rome)"
+    },
+    "description": {
+     "original": "Boniface VIII opens the first Jubilee, and pilgrims flood Rome in numbers no one has ever seen, all of them hungry for forgiveness.",
+     "corrected": "Boniface VIII proclaims the first Jubilee in February 1300, a full pardon for penitents who visit the basilicas of Peter and Paul — and pilgrims crowd Rome in numbers chroniclers could only guess."
+    }
+   },
+   "reason": "Place narrowed; pardon terms stated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The First Holy Year",
+  "fit": "minor",
+  "notes": "'A hundred thousand' and 'doors of heaven' are images rather than records; the holy door ritual is fifteenth century, so the poem no longer suggests a door. The pardon required confession and visits to the two basilicas; that is now explicit. Region kept as Rome. Rewritten.",
+  "check": [
+   "Villani's figure of two hundred thousand pilgrims at any time is an impression; no count exists."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a pilgrim woman's voice: hearing the news in her village, the walk over the Apennines, confession, the days counted at Saint Peter's and Saint Paul's, the crowd on the bridge going both ways, the veil of Veronica and the coins raked at the altar.",
+  "original_sha256": "6d0fc1acb82d1b30859fcc5d6691e39e05089223f5df1a6f0ea1a04b4d7498f6",
+  "reviewed": "2026-12-03"
+ },
+ "2045": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1300 CE",
+     "corrected": "c. 1300 CE (reign of Temur, 1294 to 1307)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Hangzhou and Dadu)"
+    },
+    "description": {
+     "original": "Under Kublai's heirs the Yuan rules all China — paper money, the Grand Canal, and cities of unmatched size — at the very crest of its power.",
+     "corrected": "Under Kublai's grandson Temur the Yuan rules all China at peace with the other khanates — paper money, the canal, the port of Quanzhou and the vast city of Hangzhou — though strains are already showing."
+    }
+   },
+   "reason": "'Height' is a judgement; date tied to Temur's reign.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Yuan at Its Height",
+  "fit": "minor",
+  "notes": "The poem's picture of Hangzhou is broadly right, but 'at the very crest of its power' is a judgement and strains were already visible (weak notes, the unreliable canal); now hedged. 'Cities bigger than any in the world' softened to among the largest. Date and region narrowed. Rewritten.",
+  "check": [
+   "Population of Hangzhou around thirteen hundred is estimated, not recorded; not given as a figure."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a noodle seller's voice: paper notes taken and spent fast, ships from the southern ports, a play in the pleasure quarter, the new khan who stopped the wars, and a quiet doubt about the worth of the paper.",
+  "original_sha256": "913e683ac9b1de141b1b8dedcfb8d7bf5e95cfd4b48de58c36d950432035d9ac",
+  "reviewed": "2026-12-03"
+ },
+ "2046": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Florence",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Florence exiles Dante Alighieri under sentence of burning, and the homeless poet begins the long road that will produce his great vision.",
+     "corrected": "Florence's Black Guelfs condemn the absent Dante Alighieri in 1302, first to exile and then to burning if caught — and the homeless poet begins the long road that will produce the Divine Comedy."
+    }
+   },
+   "reason": "Dante absent from Florence when condemned; place narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Dante Is Cast Out",
+  "fit": "minor",
+  "notes": "Dante was away, by tradition on an embassy to Rome, when the Blacks took Florence; he did not 'leave through the gate at dusk'. The cause was factional politics and charges of corruption, now stated. Region narrowed. Rewritten.",
+  "check": [
+   "Dante's embassy to Rome in autumn thirteen oh one rests on early biographers and is doubted by some scholars."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a notary's voice: copying the second sentence into the commune's book, the list of names, the charge of graft, the house to be torn down, the man absent in Rome, and his verses still sung in the street.",
+  "original_sha256": "70263b29f099858a282e9e549037a8f038b979530ecfdc4af82e85961e903bde",
+  "reviewed": "2026-12-03"
+ },
+ "2047": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris, Notre-Dame)"
+    },
+    "description": {
+     "original": "Philip IV gathers clergy, nobles, and townsmen into the first Estates-General — a king borrowing the people's voice to pay for his quarrels.",
+     "corrected": "Philip IV gathers clergy, nobles and townsmen in Notre-Dame in April 1302 to back him against Pope Boniface VIII — the assembly later counted as the first Estates-General."
+    }
+   },
+   "reason": "Assembly of 1302 called for support against the pope, not money.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The King Summons the Three Estates",
+  "fit": "minor",
+  "notes": "The assembly of thirteen oh two was called for support against Boniface the Eighth, not to raise money; the poem and short description now say so. 'First time a king of France asked the towns' is the usual view but debated; 'Estates General' is a later name. Region narrowed to Paris. Rewritten.",
+  "check": [
+   "Which towns sent delegates and how many is not fully recorded; no figure is given."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a town delegate's voice: the summons, the benches in Notre Dame, the chancellor's speech against the pope, the letter to the cardinals, and the realisation that he was asked to agree, not to decide.",
+  "original_sha256": "f8b17cd2990fdc9330c01f0804ca635053e8eaa57c73883e39f295262c438f4c",
+  "reviewed": "2026-12-03"
+ },
+ "2048": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Flanders",
+     "corrected": "Flanders (Kortrijk, Belgium)"
+    },
+    "description": {
+     "original": "Flemish townsmen and farmers crush the French knighthood at Kortrijk and hang the dead knights' golden spurs as trophies — the common man's day.",
+     "corrected": "Flemish town militias crush the French knighthood at Kortrijk on 11 July 1302 and, by tradition, hang hundreds of the dead knights' golden spurs in a church — infantry's great day."
+    }
+   },
+   "reason": "Spur count traditional; place narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Golden Spurs of Kortrijk",
+  "fit": "minor",
+  "notes": "'Five hundred pairs' is a traditional figure; now hedged. The Flemish army also had nobles and leaders of the count's family; the battle was not only weavers and farmers. 'The knights had laughed' is invented and removed. Region narrowed. Rewritten.",
+  "check": [
+   "The number of spurs hung in the church is traditional."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a fuller's voice: the line behind the brook, the goedendag, the crossbowmen, the order to take no prisoners, the knights foundering in the ditches, the dead count of Artois, and the spurs carried to the church.",
+  "original_sha256": "b9bf29cc4556e2f1cc29e43dc227428dcd92b469e6ab1c20260650be546febe0",
+  "reviewed": "2026-12-03"
+ },
+ "2049": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Anagni, Lazio)"
+    },
+    "description": {
+     "original": "French agents seize Pope Boniface VIII in his palace at Anagni; the humiliation breaks him, and he dies within weeks.",
+     "corrected": "Nogaret and Sciarra Colonna seize Pope Boniface VIII in his palace at Anagni; the townspeople free him after three days, but he dies in Rome about five weeks later."
+    }
+   },
+   "reason": "Boniface lived about five weeks after Anagni; townspeople freed him.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Outrage at Anagni",
+  "fit": "minor",
+  "notes": "Boniface lived about five weeks after the attack, not three, and the attackers were French agents with the Colonna and Italian troops, not only 'French roughs'. The townspeople's rescue is now included. The slap is not used. Region narrowed. Rewritten.",
+  "check": [
+   "Numbers of men in the attacking force vary in the sources; not given."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a baker's voice: the Colonna banner and the French lilies at dawn, the treasury looted, the old man held three days, the town rising, the pope carried to Rome and dead within weeks, and the excommunication that never went out.",
+  "original_sha256": "3489a403bc7c2232fb89bf8072527de4a74edf270d6f8ee9f08da787bcfc7f01",
+  "reviewed": "2026-12-03"
+ },
+ "2050": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Chittor, Rajasthan)"
+    },
+    "description": {
+     "original": "Alauddin Khalji storms Chittor, and the Rajput defenders choose the funeral fire over surrender — a fortress taken, a people unconquered.",
+     "corrected": "Alauddin Khalji takes Chittor after a seven-month siege; his court poet records a massacre, while Rajput tradition remembers the women's fire and the men's last charge."
+    }
+   },
+   "reason": "Jauhar of 1303 rests on later tradition; Khusrau records surrender and massacre.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Fall of Chittor",
+  "fit": "minor",
+  "notes": "The jauhar of thirteen oh three rests on later Rajput tradition; the contemporary account by Amir Khusrau describes the surrender and a massacre, not clearly a jauhar. The poem is now framed as a bard's telling, and the short description is hedged. Region narrowed. Rewritten.",
+  "check": [
+   "Khusrau's figure of thirty thousand killed is a court poet's number and cannot be checked."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a later bard's telling, marked as tradition: the seven months, the Mongols at Delhi's gates, the fire and the saffron charge as the songs remember them, and the court poet's colder account of the surrender and the killing.",
+  "original_sha256": "84d3d1229d92b0de163a477affdd2b012940a19f0d211a073a7fc6f22ab8c950",
+  "reviewed": "2026-12-03"
+ },
+ "2051": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Ilkhanate; near Qazvin and Tabriz)"
+    },
+    "description": {
+     "original": "Ghazan Khan, the Mongol ruler who made Islam the faith of his Persian realm, dies — conqueror turned believer.",
+     "corrected": "Ghazan Khan, the Ilkhan whose conversion turned Iran's Mongol rulers to Islam, dies at thirty-two and is buried in his tomb city outside Tabriz."
+    }
+   },
+   "reason": "Mongol rulers, not Persia, turned to Islam; death near Qazvin.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Death of the Mongol Ruler",
+  "fit": "minor",
+  "notes": "Persia was already Muslim; it was the Mongol ruling class that turned to Islam under Ghazan, so 'made Persia bow with him' is corrected. The death took place near Qazvin, not at Tabriz; burial was at Tabriz. 'The bazaars went quiet' is invented and removed. Region narrowed. Rewritten.",
+  "check": [
+   "Exact place of death is given as near Qazvin; sources vary on the camp."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a scribe's voice at Tabriz: the khan's body brought to his tomb city, his Buddhist childhood and his conversion, the history of the Mongols being written in his name, and the question of what a conversion means.",
+  "original_sha256": "cdfb51dde7aa45ec5a69aedaf7ad37a487f29dfd888c978599fb9452cac94c46",
+  "reviewed": "2026-12-03"
+ },
+ "2052": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Stirling)"
+    },
+    "description": {
+     "original": "Edward I's siege engines smash Stirling Castle, the last Scottish stronghold — and the Hammer mistakes a fallen fortress for a finished war.",
+     "corrected": "Edward I's engines batter Stirling Castle, the last great Scottish stronghold, and he refuses its surrender until his giant Warwolf has been tried — the Hammer mistakes a fallen fortress for a finished war."
+    }
+   },
+   "reason": "Place narrowed; Warwolf episode.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Stirling Falls",
+  "fit": "minor",
+  "notes": "'The garrison walked out barefoot with ropes around their necks' is not securely attested and is removed; the refusal to accept surrender until the Warwolf was tested is now the centre. Region narrowed. Rewritten.",
+  "check": [
+   "The exact surrender date (about the twentieth to twenty fourth of July) varies between accounts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a carpenter's voice: building the Warwolf, lead taken from church roofs, the queen's viewing place, the garrison asking to surrender, the king refusing until the engine had been tried, and the brief silence after.",
+  "original_sha256": "38b01930f6ed923889f2fb7ddbc1168b8a2f7962382113925410610f349b8f42",
+  "reviewed": "2026-12-03"
+ },
+ "2053": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1305 CE",
+     "corrected": "c. 1303 to 1305 CE"
+    },
+    "region": {
+     "original": "Padua",
+     "corrected": "Italy (Padua)"
+    },
+    "description": {
+     "original": "Giotto fills the Scrovegni Chapel with frescoes that give saints real bodies, real grief, real weight — heaven learning to look human.",
+     "corrected": "Giotto's workshop fills Enrico Scrovegni's chapel in Padua with frescoes, consecrated in March 1305, that give holy figures real bodies, real grief and real weight."
+    }
+   },
+   "reason": "Painting c. 1303-1305; consecration March 1305.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Giotto Paints the Chapel",
+  "fit": "minor",
+  "notes": "The blues of the chapel were mostly applied on dry plaster, so 'wet blue walls' is corrected. The work was a workshop project for a banker's chapel, now explained; 'before him holy figures floated flat' simplified the debt to Cimabue and Cavallini, now hedged. Date set to a range and region narrowed. Rewritten.",
+  "check": [
+   "How much of the cycle is by Giotto's own hand versus assistants is debated.",
+   "Halley's comet as the model for the star in the Adoration is a widely held but unproven reading."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a workshop boy's voice: the daily patch of wet plaster, the blue saved for dry days, the master making Mary hold her son like a mother, the usurer's son paying, and the Lamentation's grief.",
+  "original_sha256": "2544af8baf53790014b31982c8391712d69b1d3b65907955ac7310720b1819c5",
+  "reviewed": "2026-12-03"
+ },
+ "2054": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (London: Westminster and Smithfield)"
+    },
+    "description": {
+     "original": "William Wallace is executed in London with full medieval cruelty — and England makes him the martyr Scotland will never let die.",
+     "corrected": "William Wallace is tried at Westminster and executed at Smithfield in August 1305 with full medieval cruelty — and England makes him the martyr Scotland will never let die."
+    }
+   },
+   "reason": "Place narrowed to Westminster and Smithfield.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Death of Wallace",
+  "fit": "minor",
+  "notes": "Wallace won at Stirling Bridge but lost at Falkirk; 'had beaten England's armies' is softened. The poem is otherwise close to the record; the trial, the laurel crown and his denial of treason are added. Region narrowed. Rewritten.",
+  "check": [
+   "The story that a servant betrayed his hiding place at Robroyston comes from later Scottish tradition."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an apprentice's voice: the laurel crown at Westminster, the plea that he never swore to Edward, the dragging through the streets, the head on the bridge, and the apprentice's doubt.",
+  "original_sha256": "b0b0750db272c0942218439a2fe23733b9863d2115877e34a9d4233ee08c1509",
+  "reviewed": "2026-12-03"
+ },
+ "2055": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "Italy (Perugia) and France (Lyon)"
+    },
+    "description": {
+     "original": "Clement V, a Frenchman, becomes pope and never goes to Rome — the papacy's long captivity to France begins with a smile and a handshake.",
+     "corrected": "Bertrand de Got, a Gascon archbishop, is elected Pope Clement V after an eleven-month conclave, crowned at Lyon with Philip IV watching, and never goes to Rome."
+    }
+   },
+   "reason": "Elected at Perugia, crowned at Lyon; Gascon subject of the English king.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "A Frenchman Takes the Papacy",
+  "fit": "minor",
+  "notes": "Bertrand de Got was a Gascon and, as archbishop of Bordeaux, a subject of the English king's duchy, chosen as a compromise rather than simply as 'Philip's friend'; now explained. The coronation at Lyon and the cardinals he created are added. Region set to Perugia and Lyon. Rewritten.",
+  "check": [
+   "Villani's story of a secret pre-election bargain with Philip is generally rejected."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a servant's voice: eleven months of conclave in Perugia, two parties deadlocked, the name of a Gascon archbishop who was not there, the crowning at Lyon, the wall falling, and the new cardinals who all spoke French.",
+  "original_sha256": "2d562d9cbb49d611fbab1b6df546fc30b69a5804bb2607840c5252fe7f5f0c0d",
+  "reviewed": "2026-12-03"
+ },
+ "2056": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Dumfries and Scone)"
+    },
+    "description": {
+     "original": "Robert the Bruce murders his rival in a church, then seizes Scotland's crown — a kingdom's freedom founded on a sacrilege the Scots accept.",
+     "corrected": "Robert the Bruce kills his rival John Comyn in a Dumfries church, then is made king at Scone — Scotland's new fight for freedom begun with a sacrilege and a civil war."
+    }
+   },
+   "reason": "Killing at Dumfries, inauguration at Scone; began a civil war.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Bruce Takes the Crown",
+  "fit": "minor",
+  "notes": "The poem is broadly right; added that the killing may not have been planned (sources disagree) and that it began a civil war with the Comyns, so 'the Scots decided they could live with that' is softened: many did not. The second enthronement by Isabella MacDuff is added. Region narrowed and date set to the two events. Rewritten.",
+  "check": [
+   "The story that Roger Kirkpatrick finished Comyn with the words 'I mak siccar' is a later tradition and is not used."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a friar's voice: the two lords before the altar, the blow, the blood on the floor, the bishop's absolution, the crowning at Scone, and the Comyn kin who would not forgive.",
+  "original_sha256": "f4170f9ca9091aa004fed35c45cdcde654a5950d19cc3d093d9d952ca02913f5",
+  "reviewed": "2026-12-03"
+ },
+ "2057": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Burgh by Sands, near Carlisle)"
+    },
+    "description": {
+     "original": "Edward I dies on campaign against Scotland, and the weak Edward II inherits — the whole weight of an empire shifting in a single heartbeat.",
+     "corrected": "Edward I dies of illness on the Solway marsh while setting out against Scotland, and Edward II recalls Gaveston and turns the army home — the weight of a kingdom shifting in a single heartbeat."
+    }
+   },
+   "reason": "Died of illness in camp at Burgh by Sands.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Hammer of the Scots Dies",
+  "fit": "minor",
+  "notes": "Edward died of illness in camp, not marching 'in his armor'; now corrected. The 'Hammer of the Scots' title is a later tomb inscription, now explained. 'Soft hands' is a judgement, replaced by his recall of Gaveston and abandonment of the campaign. Region narrowed. Rewritten.",
+  "check": [
+   "Froissart's story of the bones carried into Scotland is late and uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a soldier's voice: the sick king carried in a litter across the marsh, two miles a day, the death in camp, the new king's friend recalled, the army turned for home, and the Scots hearing the news.",
+  "original_sha256": "f8f1f7488ee6c1524898da0dcd51bb5d542e22e060eec5d4b51902b282f0c4cc",
+  "reviewed": "2026-12-03"
+ },
+ "2058": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1307 CE",
+     "corrected": "c. 1299 to 1310 CE (approximate; disputed)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Anatolia (Bithynia, around Sogut)"
+    },
+    "description": {
+     "original": "Osman I's small frontier princedom quietly swallows Byzantine border forts one by one — the hairline crack nobody in Constantinople noticed.",
+     "corrected": "Osman's small frontier lordship beats a Byzantine force at Bapheus and takes border forts one by one — a crack the Byzantine historian Pachymeres noticed, though few foresaw what it would become."
+    }
+   },
+   "reason": "1307 not a known turning point; Bapheus 1302; early Ottoman chronology disputed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Ottoman Turks Rise",
+  "fit": "minor",
+  "notes": "Constantinople did notice: Pachymeres records Bapheus and the flight of refugees, so 'nobody in Constantinople noticed' is corrected. Thirteen oh seven is not a known turning point; date now a range with the disputed chronology stated. Region narrowed to Bithynia. Rewritten.",
+  "check": [
+   "Exact date of Bapheus (thirteen oh one or thirteen oh two) depends on Pachymeres' chronology."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Greek farmer's voice: the raiders who take the harvest and the fort, the emperor's soldiers beaten at Bapheus, the refugees to the city, the Christian lord who rides with Osman, and the farmer's choice to stay and pay.",
+  "original_sha256": "6c0bf71229923a02e9c74d9d3fa4954c8c97967067bdc827b3d073f5ad3a6d60",
+  "reviewed": "2026-12-03"
+ },
+ "2059": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Henry VII Elected Emperor",
+     "corrected": "Henry VII Elected King"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Rhens and Frankfurt)"
+    },
+    "description": {
+     "original": "Henry VII takes the imperial crown dreaming of restoring the empire's lost glory in Italy — one more generation chasing the old ghost.",
+     "corrected": "Henry of Luxembourg is elected King of the Romans in November 1308 and dreams of an imperial crown in Rome and peace in Italy — one more generation chasing the old ghost."
+    }
+   },
+   "reason": "Elected King of the Romans in 1308; crowned emperor only in 1312.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Henry VII Elected King",
+  "fit": "minor",
+  "notes": "In thirteen oh eight Henry was elected King of the Romans, not crowned emperor (imperial coronation June thirteen twelve); the title and short description are corrected. He rode south in thirteen ten, not right after the election. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a clerk's voice: the murdered Habsburg, the French king's brother refused, the archbishops' bargain for a modest count, the crowning at Aachen, and the old dream of Rome that the new king takes seriously.",
+  "original_sha256": "46e686c4daf8f3a0562ee4df5afbedecd3a5419dfa3b7f801160b06a6f41b366",
+  "reviewed": "2026-12-03"
+ },
+ "2060": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Avignon",
+     "corrected": "Provence (Avignon, France)"
+    },
+    "description": {
+     "original": "Clement V settles the papal court in Avignon, beginning seventy years of exile — Rome abandoned, heaven's machinery relocated to France.",
+     "corrected": "Clement V comes to Avignon in 1309, beginning about seventy years of popes on the Rhone — Rome left behind, the papal court settling on the edge of France."
+    }
+   },
+   "reason": "Avignon Provencal in 1309; palace built from 1335; 'seventy years' approximate.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Papacy Moves to France",
+  "fit": "minor",
+  "notes": "Clement did not build a palace; the Palace of the Popes was begun in thirteen thirty five, so 'as they built the palace up' is corrected. Avignon was Provencal, not French royal land, in thirteen oh nine. 'Seventy years' is approximate and now stated with the main counts. Region narrowed. Rewritten.",
+  "check": [
+   "Exact month of Clement's arrival (usually March thirteen oh nine) varies slightly between accounts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an innkeeper's voice: the pope's household crowding the town, the Dominicans' house instead of a palace, clerks and bankers buying rooms, the river border with France, and a look ahead to the palace that will come later.",
+  "original_sha256": "fc4d22b3e996a0d4179b00025ad2b1c636a61b0c4158d307491780499c2f8c47",
+  "reviewed": "2026-12-03"
+ },
+ "2061": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Arsenal's Assembly Line",
+     "corrected": "The Arsenal Expands"
+    },
+    "date": {
+     "original": "1310 CE",
+     "corrected": "c. 1303 to 1325 CE (approximate)"
+    },
+    "region": {
+     "original": "Venice",
+     "corrected": "Italy (Venice)"
+    },
+    "description": {
+     "original": "Venice expands its great Arsenal, the shipyard that assembles war galleys on a production line — organization as a weapon.",
+     "corrected": "Venice enlarges its state shipyard, the Arsenal, with a new basin for war galleys and the state's merchant galleys — the yard Dante compares to hell in winter, a century before its famous production line."
+    }
+   },
+   "reason": "Assembly line image is 15th century (Pero Tafur 1436); c. 1303-1325 expansion (Arsenale Nuovo).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Arsenal Expands",
+  "fit": "misfit",
+  "notes": "The assembly line image of galleys 'coming off the line like loaves' belongs to the fifteenth century (Pero Tafur, fourteen thirty six); around thirteen ten the Arsenal was being enlarged (Arsenale Nuovo, about thirteen oh three to thirteen twenty five). Retitled from 'The Arsenal's Assembly Line' to 'The Arsenal Expands', date set to the expansion, region narrowed. Rewritten around the expansion and Dante's winter scene.",
+  "check": [
+   "Exact dates of the Arsenale Nuovo expansion vary between historians (from about thirteen oh three to thirteen twenty five)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a caulker's voice: winter pitch boiling, oars, ropes and patched hulls as in Dante's image, the new basin being dug, the state's merchant galleys for Flanders, and a look ahead to a faster yard.",
+  "original_sha256": "74d5626d9d9768dde88430ad1f03c7f3e02265da7f709ffb564a18a31261a375",
+  "reviewed": "2026-12-03"
+ },
+ "2062": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1310 CE",
+     "corrected": "c. 1300 to 1325 CE (approximate)"
+    },
+    "region": {
+     "original": "Mali",
+     "corrected": "West Africa (Sahara routes to Mali)"
+    },
+    "description": {
+     "original": "Across the Sahara, salt trades weight for weight with gold, and Mali grows rich on the desert road — an empire built on thirst.",
+     "corrected": "Camel caravans carry Saharan salt south and Mali's gold north, and Mali grows rich on the desert road — salt so dear in the south that legend says it traded weight for weight with gold."
+    }
+   },
+   "reason": "'Weight for weight' is legend; Taghaza first described 1352; Timbuktu's rise later.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Roads of Gold and Salt",
+  "fit": "minor",
+  "notes": "'Weight for weight' is a legend; Ibn Battuta gives salt prices in gold, now quoted with hedging. Taghaza is first described in thirteen fifty two, so the poem now speaks of the salt mines of the north without dating Taghaza to thirteen ten. 'Timbuktu glittered' is anachronistic for thirteen ten and removed. Date set to a range, region narrowed. Rewritten.",
+  "check": [
+   "Ibn Battuta's salt prices (about eight to ten mithqals at Walata) follow the standard translation; the price in the capital varies by passage."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a guide's voice: finding water by memory, the salt slabs on the camels, the market at Walata, the gold that comes from fields no trader sees, and the guide's own measure of value.",
+  "original_sha256": "58e26164bf3644629e9c89dc87db9ffbe3c13d4651ae44ef9b045f5759459bce",
+  "reviewed": "2026-12-03"
+ },
+ "2063": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Greece",
+     "corrected": "Greece (Halmyros in Thessaly or the Kephissos in Boeotia; disputed)"
+    },
+    "description": {
+     "original": "Catalan mercenaries lure the Frankish knights of Athens into a marsh at Halmyros and annihilate them in a single morning — hired swords changing history.",
+     "corrected": "The Catalan Company, cheated of its pay, lures the Frankish knights of Athens onto a flooded field and destroys them in a single day — hired swords taking a duchy."
+    }
+   },
+   "reason": "Site disputed (Halmyros or Kephissos).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Slaughter at Halmyros",
+  "fit": "minor",
+  "notes": "The place of the battle is disputed (Halmyros in Thessaly or the Kephissos in Boeotia) and the date varies between the thirteenth and fifteenth of March; both now stated. 'Athens changed masters before noon' is shortened: the Company took Thebes and Athens in the following weeks. Region narrowed with the dispute. Rewritten.",
+  "check": [
+   "Whether the Catalans deliberately flooded the field rests on chronicle accounts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an almogavar's voice: years of war since Sicily, the murdered captain, the duke who would not pay, the water let into the field, the knights in the mud, and a soldier's view of loyalty.",
+  "original_sha256": "5d4192c98032d863334e973327d10a3e68fe9e35dc79d9dae81cda8248b6a180",
+  "reviewed": "2026-12-03"
+ },
+ "2064": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1311 CE",
+     "corrected": "1311 to 1312 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Vienne (on the Rhone, then in the Empire)"
+    },
+    "description": {
+     "original": "Bishops gather at Vienne to judge the age's scandals — the Templars dissolved, the Church's map of power redrawn under a watching king.",
+     "corrected": "Bishops gather at Vienne under a watching French king; Clement V suppresses the Templars without a verdict of guilt, and the council rules on beguines, Franciscan poverty and the teaching of languages."
+    }
+   },
+   "reason": "Council ran 1311-1312; Vienne was then in the Empire, not France; Molay burned 1314.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Council of Vienne",
+  "fit": "minor",
+  "notes": "'The Templars were already dead' is corrected: the order was suppressed at Vienne, and Jacques de Molay was burned only in thirteen fourteen (fifty four Templars had been burned in Paris in thirteen ten). Vienne was then outside France, in the Empire; region corrected. Date set to the council's span. Rewritten.",
+  "check": [
+   "Exact number of bishops attending varies in the sources; not given."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a secretary's voice: bishops who wanted the Templars heard, the French king's arrival, the pope's bull of suppression without a verdict, the other decrees on beguines and languages, and the grand master still in prison.",
+  "original_sha256": "01779d191a3cd0f25004b1902fd885b3e5620953a39395a4236fd3673d34f76a",
+  "reviewed": "2026-12-03"
+ },
+ "2065": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1312 CE",
+     "corrected": "c. 1312 CE (disputed; some say 1307)"
+    },
+    "region": {
+     "original": "Mali",
+     "corrected": "West Africa (Mali; site of the capital disputed)"
+    },
+    "description": {
+     "original": "Mansa Musa takes Mali's throne, inheriting a gold empire — and already dreaming of the journey that will carry his name across the world.",
+     "corrected": "Musa becomes mansa of Mali when his predecessor sails into the Atlantic and never returns — heir to a gold empire whose name he will carry across the world."
+    }
+   },
+   "reason": "Accession date disputed (c. 1312 or 1307); 'planning the journey' not attested.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Mansa Musa Takes the Throne",
+  "fit": "minor",
+  "notes": "Musa's accession date is disputed (about thirteen twelve or thirteen oh seven), now stated. Niani as capital is disputed and is removed from the poem. That he was 'already planning the journey' is not attested and is removed; the predecessor's Atlantic voyage, which Musa himself reported, is added. Date and region narrowed. Rewritten.",
+  "check": [
+   "The predecessor's name (often given as Abu Bakr) is uncertain in the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a praise singer's voice: the deputy left behind when the old mansa sailed west, the waiting, the new mansa taking the drum, the line from Sunjata, the gold, and the singer's duty to remember.",
+  "original_sha256": "da9294c0480a55801f781a2d2fb76b43e0d85324a87f955603cb2824d0c83a48",
+  "reviewed": "2026-12-03"
+ },
+ "2066": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Buonconvento, Tuscany)"
+    },
+    "description": {
+     "original": "Henry VII dies of fever on campaign in Tuscany — and Dante's dream of a united Italy is buried with him.",
+     "corrected": "Emperor Henry VII dies of fever at Buonconvento in August 1313 and is buried at Pisa — and Dante's hope of imperial peace for Italy is buried with him."
+    }
+   },
+   "reason": "Body taken to Pisa; Dante's hope was imperial peace, not a nation.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "An Emperor Dies in Tuscany",
+  "fit": "minor",
+  "notes": "The body was taken to Pisa, not through Siena, which was a Guelf enemy; corrected. Dante's hope was universal imperial peace, not 'a united Italy' in the modern national sense; corrected in poem and short description. The cause of death (fever or poison) is now presented as uncertain. Region narrowed. Rewritten.",
+  "check": [
+   "Modern study of the remains in the twenty tens reported arsenic; its source (medicine, embalming or poison) is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Pisan soldier's voice: the fever camp at Buonconvento, the rumour about the friar, the body carried to Pisa by back roads around Guelf country, the tomb, and the exiled poet who had hoped.",
+  "original_sha256": "41eaa586f9d06fc068b866ffd56a5913b3f8d9784826f01e3b06ef3e58a1f6ca",
+  "reviewed": "2026-12-03"
+ },
+ "2067": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Bannockburn, near Stirling)"
+    },
+    "description": {
+     "original": "Robert the Bruce's spearmen shatter Edward II's great army at Bannockburn — Scotland wins its freedom in two days of mud and courage.",
+     "corrected": "Robert the Bruce's spearmen shatter Edward II's larger army at Bannockburn in June 1314 — two days of mud and courage that secure Scotland's freedom in practice."
+    }
+   },
+   "reason": "Place narrowed; two-day battle.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Bannockburn",
+  "fit": "minor",
+  "notes": "Scots fought with long spears in schiltroms; 'pikes' is a later term. The battle lasted two days, as the short description says; the poem's 'a day' is corrected. 'No English king would ever take it back' is softened: recognition came in thirteen twenty eight and war resumed later. Region narrowed. Rewritten.",
+  "check": [
+   "Army sizes and the battlefield's exact location are debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a spearman's voice: the king's axe on Bohun, the first day's stand against cavalry, kneeling for the abbot's blessing, the advance on foot, the English trapped by the burns, and the king of England riding away.",
+  "original_sha256": "cc7bde6f843b8badf2a54b34f6ce7032fec23940bd21a7ba0a8fda4fc4e6281c",
+  "reviewed": "2026-12-03"
+ },
+ "2068": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Europe",
+     "corrected": "Northern Europe"
+    },
+    "description": {
+     "original": "Endless rains drown the harvests and the Great Famine begins — no enemy, no war, just a closed sky and bread worth more than gold.",
+     "corrected": "Endless rains drown the harvest of 1315 and the Great Famine begins — no enemy, no war, just a closed sky and grain prices rising several times over."
+    }
+   },
+   "reason": "Famine was northern European; prices, not 'more than gold'.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Great Hunger Begins",
+  "fit": "minor",
+  "notes": "'Bread worth more than gold' is hyperbole; grain prices rose several times over, now stated. The famine affected northern Europe; southern Europe was largely spared, so the region is narrowed. Rewritten to avoid overlapping with the 2070 and 2072 entries.",
+  "check": [
+   "Mortality estimates (about five to twelve percent in many areas) are broad and vary by region."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a reeve's voice: rain on the hay, the wheat lying flat, seed corn eaten, the lord's barn half full, the procession for dry weather, and the reeve's arithmetic for winter.",
+  "original_sha256": "8fd87475a1077ee17f0a98b278e8f28947353c8abdbf100ca1ba80199c922d14",
+  "reviewed": "2026-12-03"
+ },
+ "2069": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Switzerland",
+     "corrected": "Switzerland (Morgarten, by Lake Aegeri)"
+    },
+    "description": {
+     "original": "Swiss mountaineers crush Habsburg knights in the pass at Morgarten with rocks and halberds — the valleys' freedom born in an avalanche.",
+     "corrected": "Men of Schwyz ambush Duke Leopold's Habsburg army on the narrow lakeside path at Morgarten with rocks, logs and halberds — the first great victory of the Swiss confederates."
+    }
+   },
+   "reason": "Place narrowed; site disputed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Ambush at Morgarten",
+  "fit": "minor",
+  "notes": "'Fifteen hundred nobles' is not a reliable figure and is removed; casualty numbers are uncertain. 'The valleys would never kneel again' overstates; the Habsburg conflict continued for decades. The site is disputed, now stated. Region narrowed. Rewritten.",
+  "check": [
+   "Whether men of Uri fought alongside Schwyz is likely but not certain from the sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a herdsman's voice: the quarrel with the abbey, the duke's army on the lake path, the stones and logs, the halberd, the knights pushed into the water, and the oath renewed at Brunnen.",
+  "original_sha256": "23e2e08dbc42e116413556ce835c0559f515089e805adbf744833a4bff7f3610",
+  "reviewed": "2026-12-03"
+ },
+ "2070": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Europe",
+     "corrected": "Northern Europe"
+    },
+    "description": {
+     "original": "In the famine's worst year the starving dead outnumber any army's toll — Europe's quietest catastrophe, buried without trumpets.",
+     "corrected": "In 1316 the harvest fails a second time and the Great Famine reaches its worst — Ypres alone buries nearly 2,800 people in six months, Europe's quietest catastrophe."
+    }
+   },
+   "reason": "1316 was the second failed harvest; Ypres burial figures.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Hunger's Worst Year",
+  "fit": "minor",
+  "notes": "Thirteen sixteen saw the second failed harvest, not the third; corrected. 'More of its children than any war had ever taken' is a claim that cannot be measured; hedged with the Ypres figures and mortality estimates. Cannibalism reports are now presented with caution. Region narrowed to northern Europe. Rewritten.",
+  "check": [
+   "Ypres burial total (nearly two thousand eight hundred, May to November thirteen sixteen) follows the town accounts as cited by Lucas and Jordan.",
+   "Cannibalism reports are chronicle rumours and unverified."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a gravedigger's voice at Ypres: the town paying by the body, the cart in the mornings, the strangers from the countryside, the second failed harvest, rumours he will not repeat, and the clerk's ledger.",
+  "original_sha256": "25946e3d63cd155e8fc3741087856d29bdff7bf894de5d0fc7238dc8c7d54c06",
+  "reviewed": "2026-12-03"
+ },
+ "2071": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1316 CE",
+     "corrected": "1316 CE (traditional; disputed)"
+    },
+    "region": {
+     "original": "Ireland",
+     "corrected": "Ireland (Dundalk)"
+    },
+    "description": {
+     "original": "Edward Bruce is crowned High King of Ireland, carrying Scotland's war across the sea — a brave, doomed gamble for Irish freedom.",
+     "corrected": "Edward Bruce, invited by Domhnall O Neill, is made king of Ireland near Dundalk — a brave, divisive gamble in famine years that ends with his death at Faughart in 1318."
+    }
+   },
+   "reason": "Inauguration date disputed; place Dundalk; death at Faughart 1318.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "A Bruce Crowned Across the Sea",
+  "fit": "minor",
+  "notes": "Only some Irish lords supported Edward Bruce, chiefly O Neill; 'the Irish chiefs kneel' is corrected. The date of inauguration is disputed (May thirteen sixteen or earlier), now stated. Famine and plunder are added, as is his death at Faughart. Region narrowed. Rewritten.",
+  "check": [
+   "The inauguration date and place near Dundalk follow the usual account; some sources suggest thirteen fifteen."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an Ulster poet's voice: the Scottish ships at Larne, the letter of shared blood, the inauguration, the lords who stayed away, the burnt fields in the famine years, and the poet's hard final judgement.",
+  "original_sha256": "63c2b3bfb9f6cbcd569decb7fbdefdc0654974ef8569965399b2797be3607056",
+  "reviewed": "2026-12-03"
+ },
+ "2072": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1317 CE",
+     "corrected": "1317 to 1318 CE"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Northern Europe"
+    },
+    "description": {
+     "original": "After three years the rains relent and the famine breaks — Europe buries its dead, counts the terrible cost, and weeps over bread.",
+     "corrected": "The harvests of 1317 and 1318 break the Great Famine and bread prices fall — but a cattle plague follows, and Europe counts the terrible cost."
+    }
+   },
+   "reason": "Famine broke 1317-1318; cattle plague followed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Hunger Breaks",
+  "fit": "minor",
+  "notes": "The famine broke unevenly in thirteen seventeen and thirteen eighteen; added that the cattle plague followed and that war continued in Ireland and the north. 'A generation thinned' is hedged with the estimated mortality in the other entries. Date set to a range, region narrowed. Rewritten.",
+  "check": [
+   "The share of cattle lost in the bovine pestilence (more than half in England in some estimates) varies by study."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a widow's voice: the first full sheaf after two bad years, the empty houses in the lane, her son taking his father's strips, bread in the oven, and the oxen beginning to sicken the next year.",
+  "original_sha256": "7edf71023f68770fe40c5e455bbc8141a8c563f9fb84bf09ca22cd43b84ce9cc",
+  "reviewed": "2026-12-03"
+ },
+ "2073": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1318 CE",
+     "corrected": "c. 1317 to 1319 CE"
+    },
+    "region": {
+     "original": "Oxford",
+     "corrected": "England (Oxford)"
+    },
+    "description": {
+     "original": "William of Ockham teaches that the simplest answer is usually right — a razor that cuts dogma too, and the Church will not forgive him.",
+     "corrected": "William of Ockham teaches at Oxford that nothing should be posited without necessity — a rule later called his razor; his exile comes not from the razor but from a quarrel with the pope over poverty."
+    }
+   },
+   "reason": "Razor misdescribed; exile came from the poverty dispute; Oxford lectures c. 1317-1319.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Razor of Ockham",
+  "fit": "minor",
+  "notes": "Ockham's principle was a rule against positing needless entities, not 'the simplest answer is usually right', and the phrase 'Ockham's razor' is later; corrected. His exile came from the Franciscan poverty dispute and his break with John the Twenty Second, not from the razor 'cutting dogma'; corrected in poem and short description. 'Thin friar' is invented and removed. Date set to a range, region narrowed. Rewritten.",
+  "check": [
+   "Exact years of his Oxford lectures are approximate."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a student's voice: the cold hall, the Sentences, the friar's rule not to add things without need, universals as signs, the chancellor's anger, and a forward glance to Avignon and the poverty quarrel that drove him into exile.",
+  "original_sha256": "9708b871b5cbfd8ae95b67206cb1c7a6c7d183548fdfcb3745a4dc13eec0160f",
+  "reviewed": "2026-12-03"
+ }
+}

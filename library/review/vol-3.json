@@ -13457,5 +13457,295 @@
   "poem_change": "Rewritten in a Persian speaking court official's voice: the summer palace and cane pavilion, the Venetians with the pope's letters and the oil, the khan's interest in the boy, paper money and coal, the boy learning, a skeptical note about his tall tales; the 'empire run like a machine' cliche removed.",
   "original_sha256": "2ab13fc0af37632fd1b79a8667cd8a933fc3d0cd59e1bf86e75158ae158dc9be",
   "reviewed": "2026-12-02"
+ },
+ "2034": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Yamen, Guangdong coast)"
+    },
+    "description": {
+     "original": "Kublai Khan completes the conquest of Song China — the last boy emperor drowned off the coast, the Yuan dynasty begins, Mongol khans on the Dragon Throne.",
+     "corrected": "Kublai Khan's fleet destroys the last Song fleet at Yamen in March 1279 — the minister Lu Xiufu leaps into the sea with the boy emperor, and the Yuan dynasty, proclaimed in 1271, now rules all China."
+    }
+   },
+   "reason": "Yuan proclaimed 1271; Yamen 1279 completed the conquest; boy emperor about seven.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Yuan Dynasty",
+  "fit": "minor",
+  "notes": "Zhao Bing was about seven by Western count (born twelve seventy two); eight is East Asian reckoning, now explained. The Yuan dynasty was proclaimed in twelve seventy one; twelve seventy nine completed the conquest, so the short description now says so. 'The scholar-officials ... went back to work' oversimplified: the examinations were suspended until thirteen fifteen and many refused office. Region narrowed to Yamen. Rewritten.",
+  "check": [
+   "Later histories speak of very large numbers of bodies in the sea after Yamen; the figures cannot be checked and are not used."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a fisherman's voice at Yamen: the chained ships without water, the break in the line, Lu Xiufu and the child, the sea full of wreckage, and the choice facing the scholars; 'went back to work' replaced with the split between serving and withdrawing.",
+  "original_sha256": "2eb147cd256b0485b6d2b7f371df90b16f251ab468c1bd517b57f109d8774cf6",
+  "reviewed": "2026-12-03"
+ },
+ "2035": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1280 CE",
+     "corrected": "c. 1200 to 1300 CE (rise; dating disputed)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Southern Africa (Great Zimbabwe, near Masvingo)"
+    },
+    "description": {
+     "original": "Stone walls rise on the Zimbabwe plateau — Great Zimbabwe, mortarless granite enclosures ruling the gold trade, eighteen thousand people in a city of stone.",
+     "corrected": "Granite walls laid without mortar rise on the hill at Great Zimbabwe, capital of a state grown rich on cattle and the gold trade to the coast; the Great Enclosure in the valley follows in the next century."
+    }
+   },
+   "reason": "Great Enclosure mainly 14th century; chronology disputed (Huffman vs Chirikure); population estimates disputed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Great Zimbabwe Rises",
+  "fit": "minor",
+  "notes": "The Great Enclosure is mainly fourteenth century, so in twelve eighty building centred on the Hill Complex; the poem now says the valley wall is still to come. 'Eighteen thousand people' is the top of disputed estimates; removed from the poem and hedged. The modern line about Europeans was kept in the description, not the poem. Date set to a range and region narrowed. Rewritten.",
+  "check": [
+   "Population estimates (about ten to eighteen thousand at the peak) remain debated.",
+   "Meaning of the soapstone birds is not known; interpretations are later Shona analogies."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a waller's voice: splitting granite with fire and water, courses laid without mortar, the hill for the king and the ancestors, cattle and gold, coastal beads arriving; a forward glance to the great valley wall still to be built; the colonial denial moved to the description.",
+  "original_sha256": "3865a0e25367f8e7e8398a6edcdd98f000279350077c6b9be9730f215075e69c",
+  "reviewed": "2026-12-03"
+ },
+ "2036": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Hakata Bay and Takashima, Kyushu)"
+    },
+    "description": {
+     "original": "A second, greater Mongol armada — four thousand ships — breaks on Japan's shores in a second typhoon; the kamikaze twice proven, and Kublai never tries again.",
+     "corrected": "Kublai's second armada, recorded as more than four thousand ships though the numbers are disputed, is held off by Hakata's stone wall and wrecked by a typhoon at Takashima; a third invasion is planned and cancelled."
+    }
+   },
+   "reason": "Fleet totals from Yuan records, likely inflated; third invasion planned and cancelled 1286.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Second Divine Wind",
+  "fit": "minor",
+  "notes": "Ship and troop totals come from Yuan records and are widely thought inflated; 'the largest naval invasion until Normandy' is a popular modern comparison and is removed. Kublai did plan a third invasion (cancelled twelve eighty six), so 'never tried a third time' is softened. Region narrowed. Rewritten.",
+  "check": [
+   "Exact date of the typhoon in the Western calendar (about fifteenth or sixteenth of August) varies by conversion."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a warrior's voice: the wall, the night raids in small boats, the long summer, the fleets gathering at Takashima, the storm, the stranded men, and the temples claiming reward for their prayers while warriors waited for theirs.",
+  "original_sha256": "f394dcc773e6685d32d34430716419cebeac2d93b4c126137c9dc75f56203176",
+  "reviewed": "2026-12-03"
+ },
+ "2037": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1283 CE",
+     "corrected": "1283 to 1295 CE"
+    },
+    "region": {
+     "original": "Wales",
+     "corrected": "Wales (Gwynedd: Conwy, Caernarfon, Harlech and Anglesey)"
+    },
+    "description": {
+     "original": "Edward I's great castles close around Wales — Caernarfon, Conwy, Harlech, Beaumaris — conquest built in stone, the most beautiful subjugation ever raised.",
+     "corrected": "After conquering Gwynedd, Edward I begins Conwy, Caernarfon and Harlech in 1283, and Beaumaris in 1295 — conquest built in stone by Master James of St George."
+    }
+   },
+   "reason": "Beaumaris begun 1295, not 1283.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Ring of Stone",
+  "fit": "minor",
+  "notes": "Beaumaris was begun in twelve ninety five, not twelve eighty three; date now a range and the short description says so. 'Greatest fortresses in Europe' and the modern tourist lines are removed from the poem. Region narrowed to Gwynedd. Rewritten.",
+  "check": [
+   "How deliberate the Constantinople or Roman imagery at Caernarfon was is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Welsh labourer: the prince dead at Cilmeri, his brother hunted down, carrying stone for the English town he may not live in, the Savoyard master with his plans, and the castles as signs of a law that now speaks English.",
+  "original_sha256": "b9602ff487f106328219050a4f6c8308a7f5b9bce197d366abe7a814cffa2016",
+  "reviewed": "2026-12-03"
+ },
+ "2038": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1285 CE",
+     "corrected": "c. 1277 to 1333 CE (approximate)"
+    },
+    "region": {
+     "original": "East Africa",
+     "corrected": "East Africa (Kilwa Kisiwani, Tanzania)"
+    },
+    "description": {
+     "original": "The Kilwa sultanate mints its own gold coins — Swahili traders ruling the ocean's western shore, middlemen of the monsoon, one of the finest cities Ibn Battuta will ever see.",
+     "corrected": "Under the Mahdali sultans, Kilwa controls the Sofala gold trade and strikes its own copper coins — Swahili middlemen of the monsoon, in a town Ibn Battuta will call one of the most beautiful in the world."
+    }
+   },
+   "reason": "Kilwa coins are copper (a few silver), not gold; Husuni Kubwa early 14th century.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Kilwa's Golden Age",
+  "fit": "minor",
+  "notes": "Kilwa's known coins are copper, with a few silver; a gold coinage is not established, so 'minting gold coins' is corrected in the poem and short description. Husuni Kubwa is early fourteenth century, after twelve eighty five; the poem now looks ahead to it. Date set to the Mahdali era and region narrowed. Rewritten.",
+  "check": [
+   "Whether any Kilwa gold coin exists is not established; the text says the known coins are copper with a few silver.",
+   "Mahdali accession about twelve seventy seven rests on the Kilwa Chronicle."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a coin striker's voice: copper rounds struck with the sultan's name, gold arriving as dust from Sofala and leaving by dhow, the monsoon calendar, and the plan of a palace on the cliff still to come.",
+  "original_sha256": "6e6573a4d4421d264eea881a26f32f9e12b9b4a83ba97007b6e289f448978a68",
+  "reviewed": "2026-12-03"
+ },
+ "2039": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1288 CE",
+     "corrected": "1283 to 1293 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Shandong and Dadu, now Beijing)"
+    },
+    "description": {
+     "original": "Kublai Khan rebuilds the Grand Canal — a thousand miles of waterway pumping southern rice to the northern capital, the Yuan's great artery, empires running on logistics.",
+     "corrected": "Kublai's engineers cut a direct canal through Shandong and Guo Shoujing links it to Dadu in 1293 — the Grand Canal's modern line, though the sea route still carries most of the southern grain."
+    }
+   },
+   "reason": "Canal works 1283-1293; most grain went by sea.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Grand Canal Reborn",
+  "fit": "minor",
+  "notes": "The new line was built in stages, twelve eighty three to twelve ninety three; twelve eighty eight is within it, so the date is now a range. Most Yuan grain went by sea, not by canal; the poem and short description now say so. 'A million mouths' at Dadu is an unsupported figure and is removed; 'the Sui had dreamed' corrected (the Sui built a canal, by a western route). Region narrowed. Rewritten.",
+  "check": [
+   "Population of Dadu and the yearly grain totals by sea and by canal are uncertain; not given as figures."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a conscript's voice: digging the summit section in Shandong, water running short, barges grounding, the engineer from the capital, and the grain that still goes round by sea.",
+  "original_sha256": "cbed3cd2dfadf6140d8c17c50cef7746ede56ed880dfc00b7ba45007716ae63d",
+  "reviewed": "2026-12-03"
+ },
+ "2040": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London and the Channel ports)"
+    },
+    "description": {
+     "original": "Edward I expels the Jews from England — sixteen thousand people, property seized, the first complete expulsion in Europe, a shame that stands three and a half centuries.",
+     "corrected": "Edward I orders all Jews out of England by All Saints' Day 1290 — homes and debts seized by the Crown, perhaps two to three thousand people exiled, the first permanent expulsion from a medieval kingdom, lasting until 1656."
+    }
+   },
+   "reason": "Modern estimates two to three thousand, not sixteen thousand; first permanent expulsion, earlier ones local or reversed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Expulsion",
+  "fit": "minor",
+  "notes": "'Sixteen thousand' is an older chronicle figure; most modern estimates are two to three thousand, so the poem and short description now hedge. 'The first country in Europe to expel its Jews entirely' is refined to the first permanent expulsion from a medieval kingdom (earlier expulsions were local or reversed). The judgement 'about money, mostly' is now presented as a debate. Region narrowed. Rewritten.",
+  "check": [
+   "The Thames sandbank drowning is reported by chroniclers; details of the ship master's punishment vary."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a London Jewish woman: the writ read out, the house and the debt rolls taken by the king, what can be carried, the earlier hangings, the sandbank story, and the crossing to France.",
+  "original_sha256": "f9aa91ae0a4ca6c53e3d3f9c3a80e4ecdf2aedbf713224fafe6a71445baea30d",
+  "reviewed": "2026-12-03"
+ },
+ "2041": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holy Land",
+     "corrected": "Holy Land (Acre, now Akko, Israel)"
+    },
+    "description": {
+     "original": "The Mamluks take Acre and raze it — the last crusader stronghold falls, two hundred years of crusading ending not with a treaty but with a wrecking crew.",
+     "corrected": "The Mamluk sultan al-Ashraf Khalil takes Acre after a six-week siege, the Templars hold their sea fortress ten days more, and the city is razed — the end of the crusader states on the mainland."
+    }
+   },
+   "reason": "End of crusader states on the mainland; whether crusades ended is debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Acre Falls",
+  "fit": "minor",
+  "notes": "The Templar fortress fell on the twenty eighth of May, ten days after the city; 'to the last man' is softened. 'The crusades ended there' is now presented as a debate. 'Muslim again for six hundred years' is refined to Muslim rule until nineteen seventeen. Region narrowed. Rewritten.",
+  "check": [
+   "Army sizes on both sides vary widely between sources and are not given."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a sailor's voice in the harbour: the stones from the engines, the breach at the Accursed Tower, the crowd at the quay, the overloaded boats, the patriarch drowned, the Temple holding out ten more days, and the town pulled down.",
+  "original_sha256": "93053b00927dc08b1d8626c7f4b9fe0a1baeb608ffff23286c60f92542a4cf89",
+  "reviewed": "2026-12-03"
+ },
+ "2042": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Dadu, now Beijing)"
+    },
+    "description": {
+     "original": "Kublai Khan dies at Dadu — the empire he built begins its slow, stately unraveling into four khanates, one in name, four in fact.",
+     "corrected": "Kublai Khan dies at Dadu in February 1294, aged seventy-eight; his grandson Temur succeeds, while the khanates that went their own ways in the 1260s honor the Yuan only in name."
+    }
+   },
+   "reason": "Khanates split after 1260-1264 civil war, not at Kublai's death; succession of Temur smooth.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "Death of Kublai Khan",
+  "fit": "minor",
+  "notes": "The empire had already split into four khanates after the civil war of twelve sixty to twelve sixty four; Kublai's death did not begin that, so the poem and short description are corrected. The succession was settled fairly smoothly in twelve ninety four (Temur), not 'already quarreling'. 'Mourning crowds' of many peoples is not in the sources and is removed. Yuan rule lasted seventy four more years. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a physician's voice: gout, wine and grief, the empress and the heir dead, the failed fleets, the cart going north to an unmarked grave, and the four khanates that had gone their own ways long before.",
+  "original_sha256": "229c3c5aa45b0b901fb85151e8a0867a1524ed71f1bad71c7fa9c3f5061d5bbf",
+  "reviewed": "2026-12-03"
+ },
+ "2043": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1298 CE",
+     "corrected": "1298 to 1299 CE (traditional; disputed)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Genoa)"
+    },
+    "description": {
+     "original": "Prisoner in Genoa, Marco Polo dictates his travels to Rustichello — The Million, the book the scoffers call lies, that will sit annotated on Columbus's shelf two centuries later.",
+     "corrected": "A prisoner in Genoa, Marco Polo tells his travels to Rustichello of Pisa — the Description of the World, doubted by many, later owned and annotated by Columbus, though when he got it is disputed."
+    }
+   },
+   "reason": "Capture at Curzola 1298 is traditional (alternative Ayas 1296); Columbus's copy acquired possibly after 1492.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2034-2073 (delegated run)"
+  },
+  "title": "The Million Dictated",
+  "fit": "minor",
+  "notes": "Marco's capture at Curzola in twelve ninety eight is the traditional account; an alternative places it at Ayas in twelve ninety six; now hedged. Columbus's annotated copy survives, but whether he had it before twelve ninety two is disputed, so 'carried it across the Atlantic' is removed. 'Pisan hack' replaced. Region narrowed to Genoa. Rewritten.",
+  "check": [
+   "Origin of the name Il Milione (family nickname or the book's large numbers) is disputed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Rustichello's voice: fourteen years a prisoner, the Venetian's lists of prices and roads, the romance opening Rustichello gives the book, the marvels he is told to trust, and the readers who will laugh; the Columbus line moved to the description as a dispute.",
+  "original_sha256": "45d41a255e52f709aff6ead123806d7e52dfca38bd66f987112df6ed7c308b4c",
+  "reviewed": "2026-12-03"
  }
 }
