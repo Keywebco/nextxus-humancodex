@@ -856,5 +856,1112 @@
   "poem_change": "Rewritten in a student's voice: the cold hall, the Sentences, the friar's rule not to add things without need, universals as signs, the chancellor's anger, and a forward glance to Avignon and the poverty quarrel that drove him into exile.",
   "original_sha256": "9708b871b5cbfd8ae95b67206cb1c7a6c7d183548fdfcb3745a4dc13eec0160f",
   "reviewed": "2026-12-03"
+ },
+ "2074": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Myton on Swale, North Yorkshire)"
+    },
+    "description": {
+     "original": "Scots raiders rout a host of Yorkshire priests and levies at Myton — the White Battle, where war shows it doesn't spare holy men.",
+     "corrected": "Scottish raiders under Douglas and Randolph rout a hastily raised Yorkshire host of townsmen and clergy at Myton on Swale in September 1319, drawing Edward II away from his siege of Berwick."
+    }
+   },
+   "reason": "Region narrowed; short description adds leaders and purpose of the raid.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The White Battle",
+  "fit": "minor",
+  "notes": "The poem's details are broadly right. Added the archbishop, the smoke from burning hay, the river crossing, and the reason for the raid (the siege of Berwick). Casualty figures are not given because the chronicle numbers cannot be checked. Region narrowed. Rewritten.",
+  "check": [
+   "Whether the haystack smoke tactic is in the Lanercost Chronicle or only in later retellings."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a surviving priest: the call to arms from the archbishop, the smoke from burning hay, the crossing of the Swale, the rout, and the lesson that the king was far away at Berwick.",
+  "original_sha256": "1bcbde9033db36e671a1ee0a9f0486f1be9715d462e1c9bb65529153824e84f8",
+  "reviewed": "2026-12-03"
+ },
+ "2075": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Arbroath Abbey, Angus)"
+    },
+    "description": {
+     "original": "Scotland's lords write to the pope at Arbroath: they will never submit to England, under any king — a letter wielded like a weapon.",
+     "corrected": "Scotland's earls and barons write to Pope John XXII from Arbroath: they fight for freedom alone, and would replace even Robert the Bruce if he ever yielded to England."
+    }
+   },
+   "reason": "Original summary implied the barons rejected any king; the letter threatens to replace Robert only if he submitted.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Declaration of Arbroath",
+  "fit": "minor",
+  "notes": "The original said 'not under this king, not under any king', which reverses the letter's point; the letter says the barons would remove even Robert if he submitted to England. 'And it worked' overstates the letter's immediate effect. Both corrected. Region narrowed. Rewritten.",
+  "check": [
+   "Whether the seals were attached at Arbroath on one day or gathered over weeks.",
+   "Bernard of Kilwinning's role as author."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a clerk's voice: the Latin drafted for a pope, the ancient origin story, the famous lines on freedom given accurately, the threat to depose even Robert, the seals, and an honest ending about what the letter did and did not achieve.",
+  "original_sha256": "8e7fff1bfe1a01de128458e4273da1e74fe02881d16273cf2d163ed45d849a8b",
+  "reviewed": "2026-12-03"
+ },
+ "2076": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Delhi",
+     "corrected": "India (Delhi Sultanate; Delhi and Tughlaqabad)"
+    },
+    "description": {
+     "original": "Ghiyasuddin Tughlaq founds a new dynasty over Delhi, India's richest sultanate — another season turning in the city's long wheel of kings.",
+     "corrected": "Ghazi Malik, frontier governor, overthrows the usurper Khusrau Khan and takes Delhi's throne as Ghiyath al-Din Tughluq, founding the Tughluq dynasty and the fortress city of Tughlaqabad."
+    }
+   },
+   "reason": "Region narrowed; concrete founding details.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Tughlaqs Take Delhi",
+  "fit": "minor",
+  "notes": "'Richest sultanate in India' is loosely true but vague; the poem now gives concrete details (Dipalpur, the murder of the last Khalji, Tughlaqabad, the collapsed pavilion). The saint's saying is labelled a later story. Region narrowed. Rewritten.",
+  "check": [
+   "The exact date of accession in September thirteen twenty varies between sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a mason's voice: the frontier general who beat the usurper, the building of Tughlaqabad's sloping walls, the saint's saying as a story people tell, and the falling pavilion five years later.",
+  "original_sha256": "e1f009948be58d1a09e119b3f13cd93a9d30a82680080209534ac5e25a921e31",
+  "reviewed": "2026-12-03"
+ },
+ "2077": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris, Aquitaine and Languedoc) and Aragon"
+    },
+    "description": {
+     "original": "Peasant crusaders march south, then turn their crosses on Jews and priests — a holy dream curdling into a mob, put down in blood.",
+     "corrected": "A popular crusade of shepherds and poor folk marches from northern France to the south, massacring Jewish communities until royal forces scatter and hang them; the pope condemns it."
+    }
+   },
+   "reason": "Main violence was against Jews; 'put down in blood' kept as hanging.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Shepherds' Crusade",
+  "fit": "minor",
+  "notes": "The original's attack on priests is only partly supported; the main violence was against Jews. 'The way France does' was a modern jibe and is removed. The poem now names the massacres plainly, the royal tower at Verdun, and the pope's condemnation. Region narrowed. Rewritten.",
+  "check": [
+   "The names of the movement's leaders as given in the chronicles.",
+   "Numbers of Jews killed at Verdun-sur-Garonne."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a townsman's voice: the barefoot boys singing of Jerusalem, the cry against the Jews, the forced baptisms, the tower at Verdun, the pope's condemnation and the hangings, and the hatred that stayed.",
+  "original_sha256": "1441453f0956099a43446d789eeaf25c173b00348693f1b66ea3a478c42a2e40",
+  "reviewed": "2026-12-03"
+ },
+ "2078": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ravenna",
+     "corrected": "Italy (Ravenna)"
+    },
+    "description": {
+     "original": "Dante dies in Ravenna, still exiled from Florence — his great vision of hell and heaven complete, the homeless poet at rest at last.",
+     "corrected": "Dante dies in Ravenna in September 1321, still under sentence of death from Florence, his Divine Comedy complete; Ravenna keeps his bones, and its friars later hide them from Florence."
+    }
+   },
+   "reason": "Region narrowed; bones hidden by friars added.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Dante Dies in Exile",
+  "fit": "fits",
+  "notes": "The poem fits. The reference to 'that dusk at the gate' assumed an earlier poem; removed. Added the fever from the Venice journey, the hidden bones and their rediscovery. Region narrowed. Rewritten.",
+  "check": [
+   "Whether the fever was malaria is a modern inference."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a friar's voice: the return from Venice with a fever, the finished Paradise, the burial at San Francesco, Florence's later demands, and the friars who hid the bones.",
+  "original_sha256": "a6c769b6488c93c4edb800e25eda1a164d435a192c857ad5df793f1e79f9252c",
+  "reviewed": "2026-12-03"
+ },
+ "2079": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1322 CE",
+     "corrected": "1322 to 1328 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Reims and Paris)"
+    },
+    "description": {
+     "original": "Charles IV takes the French crown and the direct Capetian line runs out — three hundred years ending not with a battle but with no more sons.",
+     "corrected": "Charles IV succeeds his brother in 1322, the third son of Philip the Fair to reign; at his death in 1328 with no son, the direct Capetian line of more than three centuries ends."
+    }
+   },
+   "reason": "Direct line ended at Charles IV's death in 1328, not his accession; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Last Direct Capetian",
+  "fit": "minor",
+  "notes": "The original says the line runs out when Charles takes the crown; it actually ended at his death in thirteen twenty eight. Clarified in the poem and description. The Templar curse is labelled a later legend. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a canon's voice: three brothers anointed in eight years, the imprisoned queens, the search for a son, and the line ending at Charles's death in thirteen twenty eight.",
+  "original_sha256": "5cafc4437e52694d8bb26453627e82de4c8b260edf4961ae3852454c4e50dc5d",
+  "reviewed": "2026-12-03"
+ },
+ "2080": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Padua",
+     "corrected": "France (Paris; author from Padua)"
+    },
+    "description": {
+     "original": "Marsilius of Padua writes that the people, not the pope, should rule the city — the whole order of things questioned in clean sentences.",
+     "corrected": "In Paris the scholar Marsilius of Padua completes the Defender of the Peace, arguing that lawful power comes from the citizen body and that the pope has no coercive authority over rulers."
+    }
+   },
+   "reason": "Written in Paris; doctrine of the human legislator stated accurately.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Defender of Peace",
+  "fit": "minor",
+  "notes": "The original said the people should rule the city; Marsilius actually located authority in the citizen body or its 'weightier part', and his main target was papal coercive power. Clarified. Place corrected to Paris, where it was written. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a copyist's voice: the physician from Padua, the human legislator and the weightier part, the claim that priests have no coercive power, the author's flight to Louis of Bavaria, and the condemnation.",
+  "original_sha256": "31ecdf969723c11c6f5414b551da1c44148bf3c8b73eb285931dc5b014db9272",
+  "reviewed": "2026-12-03"
+ },
+ "2081": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1324 CE",
+     "corrected": "1324 to 1325 CE"
+    },
+    "region": {
+     "original": "Mecca",
+     "corrected": "West Africa (Mali), Cairo and Mecca"
+    },
+    "description": {
+     "original": "Mansa Musa crosses the desert to Mecca with a caravan of gold so vast it crashes the price of gold in Cairo — Africa's king revealed to the world.",
+     "corrected": "Mansa Musa of Mali reaches Cairo on pilgrimage to Mecca in 1324 with a vast retinue and so much gold that, a later writer reports, its value in Egypt fell for years."
+    }
+   },
+   "reason": "Gold price fall is a report by al-Umari, not a measured crash; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Mansa Musa's Golden Pilgrimage",
+  "fit": "minor",
+  "notes": "'Crashes the price of gold' overstates a report by al-Umari that gold's value fell and had not recovered twelve years later. Hedged. Added the meeting with the sultan, the borrowing on the way home, and al-Sahili as tradition. Region widened to include Mali and Cairo. Rewritten.",
+  "check": [
+   "Size of Musa's retinue and quantity of gold, which vary between Arabic sources.",
+   "Whether al-Sahili designed the Djinguereber mosque."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a money changer's voice: the caravan arriving in July, the king who would not kiss the ground, the gifts to everyone, the fall in gold's value as reported years later, and the king borrowing on the way home.",
+  "original_sha256": "63b885b9ca139933573e0dd80d0684494653c7902dbc6bef77c54cbca942dbd6",
+  "reviewed": "2026-12-03"
+ },
+ "2082": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1325 CE",
+     "corrected": "1325 CE (traditional; disputed)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Lake Texcoco, Basin of Mexico)"
+    },
+    "description": {
+     "original": "The Mexica raise Tenochtitlan on an island in Lake Texcoco — a muddy beginning for the city that will rule an empire.",
+     "corrected": "By tradition in 1325, the Mexica settle a marshy island in Lake Texcoco under Tepanec overlords, where their god's sign of an eagle on a cactus marks the site of Tenochtitlan."
+    }
+   },
+   "reason": "Founding date traditional and disputed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Tenochtitlan Is Founded",
+  "fit": "minor",
+  "notes": "The poem fits the tradition. The date is now marked as traditional and disputed, the dependence on Azcapotzalco is added, and the eagle sign is presented as the Mexica story. Region narrowed. Rewritten.",
+  "check": [
+   "The alternative founding year of thirteen forty five and its sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a reed cutter's voice: exile from Chapultepec and Culhuacan, the island no one wanted, the eagle sign as the priests tell it, the reed temple, tribute to the Tepanecs, and the chinampas.",
+  "original_sha256": "aa58f69099a421b0adeebcea2be5f5ca6bcfa803093b4d6bc564288b2259f53d",
+  "reviewed": "2026-12-03"
+ },
+ "2083": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Morocco (Tangier)"
+    },
+    "description": {
+     "original": "A young scholar leaves Tangier for Mecca and doesn't come home for thirty years — Ibn Battuta walks the whole known world and writes it down.",
+     "corrected": "Twenty-one-year-old Ibn Battuta leaves Tangier for Mecca in June 1325; he returns to Morocco only in 1349, after journeys from East Africa to India and, by his account, China."
+    }
+   },
+   "reason": "Returned to Morocco after about twenty-four years, not thirty.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Ibn Battuta Sets Out",
+  "fit": "minor",
+  "notes": "'Doesn't come home for thirty years' is inexact: he returned to Morocco after about twenty four years, though his travels including Granada and Mali spanned nearly thirty. 'Walks' replaced, since he rode and sailed. The debate over parts of the Rihla is noted. Region narrowed. Rewritten.",
+  "check": [
+   "The exact chronology of his Anatolian and Central Asian journeys."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the traveller's voice: his parents' grief, leaving alone on a Thursday, the plan only to reach Mecca, and an ending that hints at the decades ahead without exaggeration.",
+  "original_sha256": "eae610b00f537951eacf6754e7ffb626b86fa39fdb1066142c373b27aa5b504d",
+  "reviewed": "2026-12-03"
+ },
+ "2084": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1326 CE",
+     "corrected": "1326 to 1327 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Orwell, Suffolk, to Westminster)"
+    },
+    "description": {
+     "original": "Isabella of France lands with an army and topples her husband Edward II — a queen deposing her king, cleanly and forever after imitated.",
+     "corrected": "Queen Isabella and Roger Mortimer land in Suffolk with Hainault mercenaries; Edward II's support collapses, the Despensers are executed, and in January 1327 the king is forced to yield the crown to his son."
+    }
+   },
+   "reason": "Deposition's form debated; 'forever after imitated' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Queen Invades",
+  "fit": "minor",
+  "notes": "'Cleanly and forever after imitated' overstates; the deposition was messy and its legal form debated, though it did set a precedent. Hedged. Despenser executions and the boy prince added. Region narrowed. Rewritten.",
+  "check": [
+   "The size of the Hainault force, given differently by chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a fisherman's voice: the ships off the Orwell, the queen in widow's black, the prince and Mortimer, the king fleeing, the Despensers' deaths, and the crown passing to the boy.",
+  "original_sha256": "93deede286a7cfcd74a4e7bdaf00fdd577d9b10d5aaa9699d9406a74f7c925aa",
+  "reviewed": "2026-12-03"
+ },
+ "2085": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Anatolia (Bursa, Bithynia)"
+    },
+    "description": {
+     "original": "Orhan takes Bursa, giving the Ottoman Turks their first true capital — frontier raiders becoming a state with a throne-city.",
+     "corrected": "After a long blockade, Byzantine Prusa surrenders to Orhan in 1326; as Bursa it becomes the first Ottoman capital and the burial place of Osman."
+    }
+   },
+   "reason": "Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Bursa Falls to the Ottomans",
+  "fit": "fits",
+  "notes": "The poem fits. Added the long blockade, the starvation and surrender, Osman's burial, and the uncertain date of Osman's death. Region narrowed. Rewritten.",
+  "check": [
+   "The name of the Byzantine commander who surrendered the city."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a besieged baker's voice: the forts on every road, the empty ovens, the surrender, the Turks' entry, and the old ruler buried on the citadel.",
+  "original_sha256": "8d7690961d419b2f1f91abb167250850e4f75e33324059169b3c05e77c12d519",
+  "reviewed": "2026-12-03"
+ },
+ "2086": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Edward III is crowned at fourteen, with his mother and her lover ruling through him — a boy watching, learning, and counting the days.",
+     "corrected": "Fourteen-year-old Edward III is crowned while his deposed father lives; his mother Isabella and Roger Mortimer rule in his name through the Weardale fiasco and the peace with Scotland."
+    }
+   },
+   "reason": "Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "A Boy Becomes King",
+  "fit": "fits",
+  "notes": "The poem fits. Added the Weardale campaign, the marriage to Philippa, the shameful peace and the uncertainty about his father's death. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Edward's voice: the coronation while his father lived, his mother and Mortimer signing in his name, the Scots escaping at Weardale, news from Berkeley, and the patience of a boy who is counting.",
+  "original_sha256": "e20f3df7dfbb46d9f0df40c27e347769dc9ce9ac36a99028e9c57607d89e22e1",
+  "reviewed": "2026-12-03"
+ },
+ "2087": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1327 CE",
+     "corrected": "c. 1327 to 1328 CE (exact date unknown)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Cologne) and Avignon"
+    },
+    "description": {
+     "original": "Meister Eckhart dies — the mystic who preached that God lives in the soul's deepest ground, in plain German the Church couldn't silence.",
+     "corrected": "Meister Eckhart, the Dominican mystic tried for heresy at Cologne, dies around 1327 to 1328 while his appeal is heard at Avignon; the pope condemns twenty-eight of his propositions in 1329."
+    }
+   },
+   "reason": "Death date uncertain; the Church did condemn his propositions.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Death of the Mystic",
+  "fit": "minor",
+  "notes": "The original said the Church could not silence him; in fact he was tried and twenty eight propositions were condemned, though his teaching survived through disciples. The death date is uncertain and now hedged (late thirteen twenty seven or early thirteen twenty eight). Region widened to include Avignon. Rewritten.",
+  "check": [
+   "Place of Eckhart's death, unknown; often assumed to be Avignon."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Beguine's voice: the sermons in German, the ground of the soul and letting go, the trial at Cologne, the journey to Avignon, the unknown grave, the condemnation after death, and teaching carried on by disciples.",
+  "original_sha256": "617bc5296f3b66e348947c00f3545916e889b1c09c0f90336301a3d820dbe158",
+  "reviewed": "2026-12-03"
+ },
+ "2088": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Reims and Paris)"
+    },
+    "description": {
+     "original": "Philip VI is crowned, first of the Valois — a new house on the old throne, while across the Channel Edward III studies his own claim.",
+     "corrected": "When Charles IV's widow bears a daughter, the French nobles choose Philip of Valois as king over Edward III, whose claim came through his mother; Philip VI is crowned at Reims in May 1328."
+    }
+   },
+   "reason": "Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Valois Take the Crown",
+  "fit": "fits",
+  "notes": "The poem fits. Added the queen's pregnancy and the daughter's birth, the coronation at Reims, the homage at Amiens, and the note that the Salic law was cited only later. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an English envoy's voice: waiting for the queen's child, the barons' answer that a woman cannot pass on what she cannot hold, the coronation, and Edward's homage at Amiens with the claim folded away for later.",
+  "original_sha256": "11e4b942547183f08b7d0158dee61b9244a415fd9cef4189285152c70b60221b",
+  "reviewed": "2026-12-03"
+ },
+ "2089": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow and Vladimir; Golden Horde overlordship)"
+    },
+    "description": {
+     "original": "Ivan Kalita gathers the Mongols' tribute and quietly buys Moscow's rise — no battles, just money, patience, and the Khan's favor.",
+     "corrected": "Ivan Kalita of Moscow, having helped the Mongols crush Tver's revolt, receives the khan's patent as grand prince and builds Moscow's power by collecting the Horde's tribute."
+    }
+   },
+   "reason": "Ivan's rise began with the punishment of Tver; 'no battles' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Moscow Rises Under Ivan the Moneybag",
+  "fit": "minor",
+  "notes": "The original said 'no battles, just money'; Ivan's rise began with his part in the Mongol punishment of Tver. Corrected. The shared title until thirteen thirty one or thirty two is noted and the nickname's meaning is hedged. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a scribe's voice: the burning of Tver, the khan's patent, the tribute sacks counted and recounted, the bought villages, the metropolitan in Moscow, and the two meanings of the money bag.",
+  "original_sha256": "cd7bb946761a767086205db17229e1d9d22954cb97c189da1493f6530baadff1",
+  "reviewed": "2026-12-03"
+ },
+ "2090": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Flanders",
+     "corrected": "Flanders (Cassel, now in northern France)"
+    },
+    "description": {
+     "original": "French knights slaughter the Flemish rebels at Cassel, ending the peasants' rising — Kortrijk's triumph answered in blood.",
+     "corrected": "Philip VI's knights destroy the army of the maritime Flemish rebels under Nicolaas Zannekin at Cassel in August 1328, ending a five-year peasant rising."
+    }
+   },
+   "reason": "Cassel is now in France; region clarified.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Cassel: The Peasants Are Crushed",
+  "fit": "fits",
+  "notes": "The poem fits. Added Zannekin, the surprise attack on the French camp, the five year rebellion and the count's reprisals. Region narrowed: Cassel is now in French Flanders. Rewritten.",
+  "check": [
+   "Number of Flemish dead at Cassel."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a farmer's wife's voice: five years without the count's tax men, the march to the hill at Cassel, the surprise attack that almost reached the king, the slaughter, and the count's men returning with ropes and ledgers.",
+  "original_sha256": "658e6987c30a65d3ba741190ffc58c86cea923e1ed203f370862fff861b2b9f6",
+  "reviewed": "2026-12-03"
+ },
+ "2091": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Cardross, Dunfermline and Melrose) and Spain (Teba)"
+    },
+    "description": {
+     "original": "Robert the Bruce dies; his embalmed heart is carried toward the Holy Land by his knight — the king's last crusade, fought by his heart alone.",
+     "corrected": "Robert the Bruce dies at Cardross in 1329, his kingdom's independence recognised; Sir James Douglas carries his embalmed heart to war in Spain, dies at Teba, and the heart is buried at Melrose."
+    }
+   },
+   "reason": "Heart went to Spain and back to Melrose.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Bruce Dies",
+  "fit": "fits",
+  "notes": "The poem fits. Clarified that the heart went to Spain on the way to a crusade and came home to Melrose, and that the casting of the heart into battle is legend. Region narrowed. Rewritten.",
+  "check": [
+   "Whether the Melrose casket holds Bruce's heart is accepted but not provable."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a squire's voice: the dying king's request, the silver casket, the road to Spain instead of Jerusalem, Douglas's death at Teba, and the heart's return to Melrose.",
+  "original_sha256": "cb282b8069314600de9bc9eef1f7d66ca0e3f78dbf76c062cf3b9a0837059f21",
+  "reviewed": "2026-12-03"
+ },
+ "2092": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Balkans (Velbazhd, now Kyustendil, Bulgaria)"
+    },
+    "description": {
+     "original": "The Serbs crush the Bulgarians at Velbazhd and Serbia becomes the Balkans' great power — while across the strait, the Turks take notes.",
+     "corrected": "Stefan Uros III and his son Dusan defeat and kill the Bulgarian tsar Michael Shishman at Velbazhd in 1330, making Serbia the leading Balkan power."
+    }
+   },
+   "reason": "'Turks take notes' premature; removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Velbazhd: Serbia Breaks Bulgaria",
+  "fit": "minor",
+  "notes": "'Across the strait, the Turks take notes' was premature: the Ottomans were still in Anatolia and not yet a Balkan power. Softened to a later warning. Added the Bulgarian foraging, the setting of a nephew on the throne, and Dusan's role. Region narrowed. Rewritten.",
+  "check": [
+   "Whether Michael Shishman died on the field or soon after of wounds."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a miner's voice: the silver that paid for the army, the Byzantine ally who never came, the attack while the Bulgarians foraged, the tsar's fall, and an ending that looks ahead to Dusan's ambition.",
+  "original_sha256": "77bb36022158fc8a0efdc783cc2a459fc78e7a2428b1479e5bd9918b29abf402",
+  "reviewed": "2026-12-03"
+ },
+ "2093": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Nottingham Castle and London)"
+    },
+    "description": {
+     "original": "Edward III arrests his mother's lover Mortimer and seizes power — three years of watching ended in one night of action.",
+     "corrected": "Seventeen-year-old Edward III and his companions seize Roger Mortimer at Nottingham Castle by night in October 1330; Mortimer is hanged at Tyburn and the young king rules for himself."
+    }
+   },
+   "reason": "Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Young King Strikes",
+  "fit": "fits",
+  "notes": "The poem fits. Added the secret passage, Montagu, the queen's plea, Tyburn, Kent's execution and the Pater Sancte letter. Region narrowed. Rewritten.",
+  "check": [
+   "Which passage at Nottingham Castle was used."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a young knight's voice: the coded letter to the pope, the keeper's secret path through the rock, the door, the queen's cry for gentle Mortimer, and Tyburn in November.",
+  "original_sha256": "4e815fbc639c51632976aad77ad67eb605a5dcbe80f27c8533bdf34ea2571542",
+  "reviewed": "2026-12-03"
+ },
+ "2094": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Flemish weavers' settlements)"
+    },
+    "description": {
+     "original": "Edward III lures Flemish weavers to England, planting the looms that will clothe a nation — centuries of wealth, one immigrant shuttle at a time.",
+     "corrected": "Edward III grants a letter of protection to the Flemish weaver John Kempe and his workmen in 1331, part of a policy to draw Low Countries cloth workers to England."
+    }
+   },
+   "reason": "English cloth making existed before; 'clothe a nation' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Weavers Cross the Sea",
+  "fit": "minor",
+  "notes": "'Planting the looms that will clothe a nation' overstates; English cloth making already existed, and its later growth had several causes. Hedged. The thirteen thirty one letter of protection and the thirteen thirty seven measures added. Region narrowed. Rewritten.",
+  "check": [
+   "Where John Kempe settled; later traditions link him to Kendal, but this is not established."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an apprentice's voice: the king's letter, the crossing with loom parts in pieces, the English wool he once wove in Ghent now woven where it grew, the suspicious neighbours, and a hope rather than a boast.",
+  "original_sha256": "10077f474836bfb81db3b1d4fdd92f8b5a44f2e6f520a26825b22ae6a540a177",
+  "reviewed": "2026-12-03"
+ },
+ "2095": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1331 CE",
+     "corrected": "c. 1332 CE (some date the war from 1329)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Ethiopia (Christian highlands and the sultanate of Ifat)"
+    },
+    "description": {
+     "original": "Ethiopia's Christian king Amda Seyon campaigns south, widening his mountain empire — holy war in Africa while Europe fights its own.",
+     "corrected": "Ethiopia's Emperor Amda Seyon defeats the sultan of Ifat and a coalition of Muslim states in his great campaign of about 1332, recorded in the chronicle of his Glorious Victories."
+    }
+   },
+   "reason": "Campaign mainly east and south east against Ifat; date per chronicle.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Amda Seyon's Holy Wars",
+  "fit": "minor",
+  "notes": "'Campaigns south' is imprecise; the main campaign was mostly to the east and south east against Ifat. 'While Europe fights its own' is a modern frame. Corrected. Date set to about thirteen thirty two, with the chronicle's dating and wider range noted. Region narrowed. Rewritten.",
+  "check": [
+   "Exact chronology of the Ifat campaign; the chronicle's dates are debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a priest's voice: the burned churches that started the war, the long march east, the near rout, the emperor's charge, the captured sultan, and the monks at home who still rebuke the king.",
+  "original_sha256": "ea704419a945bce79c2ba39f47bb0710b39fc99a6f653e1d7f629ea8195e2138",
+  "reviewed": "2026-12-03"
+ },
+ "2096": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Tunis",
+     "corrected": "Ifriqiya (Tunis, now Tunisia)"
+    },
+    "description": {
+     "original": "In Tunis a boy is born who will invent the science of how civilizations rise and fall — Ibn Khaldun, the historians' historian.",
+     "corrected": "Ibn Khaldun is born in Tunis in 1332 to a family of scholars from Seville; the plague later takes his parents, and his Muqaddimah explains the rise and fall of dynasties."
+    }
+   },
+   "reason": "'Invent the science' hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Ibn Khaldun Is Born",
+  "fit": "minor",
+  "notes": "'Invent the science of how civilizations rise and fall' is now attributed to his own claim and hedged. Added the Seville ancestry, the plague of thirteen forty eight to forty nine that killed his parents, and the writing of the Muqaddimah. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in his father's voice: a scholar's household of exiles from Seville, the baby's name, hopes for a quiet career in law, and the father's unknowing gaze at a son who would outlive him and the plague.",
+  "original_sha256": "bcb73096803c0c7b770559b9097336e3d5318a98e0d44fd839261419d069bc75",
+  "reviewed": "2026-12-03"
+ },
+ "2097": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kamakura and Kyoto)"
+    },
+    "description": {
+     "original": "Kamakura falls and Emperor Go-Daigo briefly retakes the throne — a bright, brief restoration, doomed when the swords disagree.",
+     "corrected": "As Go-Daigo escapes exile and Ashikaga Takauji turns against the shogunate, Nitta Yoshisada storms Kamakura in 1333 and the Hojo regent and his followers take their own lives."
+    }
+   },
+   "reason": "Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Kamakura Falls",
+  "fit": "fits",
+  "notes": "The poem fits. Added the exile and escape of Go-Daigo, Takauji's change of sides, Nitta's attack along the shore, and the Toshoji suicides with the hedge on numbers. Region narrowed. Rewritten.",
+  "check": [
+   "The Taiheiki story that Nitta threw his sword into the sea to make the tide fall is legend."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a retainer's voice: the smoke over the city, the news that the Ashikaga lord had turned, Nitta's men coming along the beach, and the last gathering at the family temple, ending on impermanence.",
+  "original_sha256": "3f781f3fa6fe42fc0f4504b5fc1ece8dcd1dd0d14d269602549dfe8eef253ce7",
+  "reviewed": "2026-12-03"
+ },
+ "2098": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Anglo-Scottish border (Halidon Hill, near Berwick upon Tweed, now England)"
+    },
+    "description": {
+     "original": "English longbows mow down the Scots at Halidon Hill — Bannockburn's lesson reversed, and the border bleeds again.",
+     "corrected": "At Halidon Hill near Berwick in July 1333, Edward III's dismounted men-at-arms and archers destroy a Scottish army trying to relieve the town; Berwick surrenders the next day."
+    }
+   },
+   "reason": "Halidon Hill is near Berwick, now in England.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Halidon Hill",
+  "fit": "fits",
+  "notes": "The poem fits. 'Bannockburn's lesson reversed' kept as a theme, with the dismounted English men at arms and the archers both described. Added the conditional surrender of Berwick that forced the attack, and the hedge on casualties. Region corrected: Halidon Hill is near Berwick, now in England. Rewritten.",
+  "check": [
+   "Whether Seton's son was hanged during this siege, as Scottish chronicles say."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Scottish spearman's voice: the promise to relieve Berwick by a set day, the marsh at the foot of the hill, the arrows, the English on foot, the guardian's death, and the town's surrender.",
+  "original_sha256": "9282dbeb6d476721eb553d42695d1eeed1625fe584e97dd743f314bdd177bb5b",
+  "reviewed": "2026-12-03"
+ },
+ "2099": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Ilkhanate; Qarabagh, Tabriz and Sultaniyya)"
+    },
+    "description": {
+     "original": "The last strong Ilkhan dies and Persia's Mongol empire shatters — a hundred years of conquest dissolving like salt in rain.",
+     "corrected": "The heirless Ilkhan Abu Said dies on campaign in 1335; generals raise puppet khans and Mongol Persia splits into rival regional dynasties."
+    }
+   },
+   "reason": "Ilkhanate lasted about eighty years; 'hundred years of conquest' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Mongol Realm Crumbles",
+  "fit": "minor",
+  "notes": "'A hundred years of conquest' is loose; the Ilkhanate lasted about eighty years from Hulegu. Corrected. Added the death on campaign against the Golden Horde, the poison rumour, the puppet khans and the successor states. Region narrowed. Rewritten.",
+  "check": [
+   "Whether Baghdad Khatun poisoned Abu Said; a rumour reported by chroniclers."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a bureaucrat's voice: the news from Qarabagh, the empty cradle, a khan a year installed by generals, the provinces going their own way, and an image of salt dissolving restored more carefully.",
+  "original_sha256": "03f73db01276b7e565af92b1a160840358e3fdb90be771528826132a555c4a23",
+  "reviewed": "2026-12-03"
+ },
+ "2100": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Minatogawa, Kyoto and Yoshino)"
+    },
+    "description": {
+     "original": "Ashikaga Takauji seizes Kyoto, crushing the emperor's restoration and founding the shogunate that will rule Japan for two centuries.",
+     "corrected": "Ashikaga Takauji defeats Kusunoki Masashige at Minatogawa, takes Kyoto, installs a rival emperor and issues the Kenmu Code; Go-Daigo flees to Yoshino, splitting the imperial court."
+    }
+   },
+   "reason": "Shogunate's real power waned after the Onin War; 'two centuries' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Ashikaga Take Kyoto",
+  "fit": "minor",
+  "notes": "'Founding the shogunate that will rule Japan for two centuries' is roughly right formally, but real power waned after the Onin War; hedged. Added Minatogawa, Kusunoki's death, the rival emperor Komyo, the Kenmu Code, and the flight to Yoshino. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a monk's voice: the loyal general marching to a battle he expected to lose, the ships and the horsemen, Kusunoki's death, the new emperor in Kyoto and the old one in the mountains, and the question of which court a monk should pray for.",
+  "original_sha256": "94fdde2630434b8d3cec32a30cc1a0434b6861bad2d4c02a610bb1907ce84b54",
+  "reviewed": "2026-12-03"
+ },
+ "2101": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1336 CE",
+     "corrected": "1336 CE (traditional; disputed)"
+    },
+    "region": {
+     "original": "Transoxiana",
+     "corrected": "Transoxiana (Kesh, now Shahrisabz, Uzbekistan)"
+    },
+    "description": {
+     "original": "Near Samarkand a lame boy is born who will make the world tremble — Timur, history's most unlikely vessel, already walking toward his destiny.",
+     "corrected": "By tradition in 1336, Timur is born near Kesh to a minor Barlas noble; arrow wounds in his twenties will later lame him and give him the name Timur the Lame."
+    }
+   },
+   "reason": "Timur was lamed by wounds in his twenties, not born lame; date traditional.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Timur Is Born",
+  "fit": "minor",
+  "notes": "The original said a lame boy was born; Timur was lamed by arrow wounds in his twenties, confirmed by the opening of his tomb in nineteen forty one. Corrected in the poem and short description. The traditional birth date is hedged. 'History's most unlikely vessel' and destiny language removed. Region narrowed. Rewritten.",
+  "check": [
+   "Where Timur received his wounds; Sistan is the usual account."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an old neighbour's voice: an ordinary minor noble's son, quick and hard in boyhood games, the later arrow wounds that made him lame, and the gap between the boy and what he became.",
+  "original_sha256": "b337a0d2839ef24e13ce672fa4f48d6fbc232194860ed0cc4bb2d103da8c2cce",
+  "reviewed": "2026-12-03"
+ },
+ "2102": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1336 CE",
+     "corrected": "c. 1336 CE (traditional; from a later chronicle)"
+    },
+    "region": {
+     "original": "Java",
+     "corrected": "Java (Majapahit, East Java)"
+    },
+    "description": {
+     "original": "Gajah Mada vows to taste no spiced food until the whole archipelago bows to Majapahit — the Palapa Oath, an empire built on an empty stomach.",
+     "corrected": "According to the later Pararaton chronicle, Majapahit's new chief minister Gajah Mada vows to forgo palapa until a list of islands and kingdoms is brought under Majapahit."
+    }
+   },
+   "reason": "Oath known from the later Pararaton; meaning of palapa debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Gajah Mada Swears His Oath",
+  "fit": "minor",
+  "notes": "'Taste no spiced food' takes one reading of palapa as certain; its meaning is debated. The oath's source, the much later Pararaton, is now named and its date hedged. Region narrowed. Rewritten.",
+  "check": [
+   "The exact meaning of palapa.",
+   "Whether the laughing nobles and their removal are historical."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a court poet's voice: the hall, the list of lands spoken aloud, the debated meaning of palapa left open, the nobles' laughter and its price, and the satellites of a later nation in the last image.",
+  "original_sha256": "8912248ad0fbaa2418d467bc6f838d077abcd0b57d587fc1ddedc3dffea77eeb",
+  "reviewed": "2026-12-03"
+ },
+ "2103": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1336 CE",
+     "corrected": "1336 CE (traditional; disputed)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "India (Hampi, on the Tungabhadra, Karnataka)"
+    },
+    "description": {
+     "original": "Two brothers raise Vijayanagara, a new Hindu capital defying Delhi's sultans — the city of victory rising from river boulders.",
+     "corrected": "By tradition in 1336, the brothers Harihara and Bukka found Vijayanagara among the boulders by the Tungabhadra, a new southern kingdom rising as Delhi's power in the south breaks up."
+    }
+   },
+   "reason": "Founding date traditional and disputed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Vijayanagara Is Founded",
+  "fit": "minor",
+  "notes": "The poem fits the tradition. The date is now marked traditional and disputed, with the earliest inscriptions noted, and the debate over the brothers' origins and the sage Vidyaranya is stated. Region narrowed. Rewritten.",
+  "check": [
+   "Date of Harihara's earliest dated inscription."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a stonecutter's voice: the boulder hills by the river, the temple of Virupaksha, the brothers who had served fallen kings, the sage of the story, and walls cut from the hills themselves.",
+  "original_sha256": "66ba1ad6c34339ad4f5b9e3d11599b8117029a1f31b25b9949ad5b9fe473ee2b",
+  "reviewed": "2026-12-03"
+ },
+ "2104": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1337 CE",
+     "corrected": "1337 to 1340 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Gascony and Paris) and England"
+    },
+    "description": {
+     "original": "Philip VI seizes Aquitaine, Edward III claims the French throne — a century of war begins, and nobody understands what they've started.",
+     "corrected": "Philip VI confiscates Gascony from Edward III in May 1337; Edward defies 'Philip of Valois' and in 1340 formally claims the French crown, beginning what later historians call the Hundred Years War."
+    }
+   },
+   "reason": "Formal claim to the throne came in 1340; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Hundred Years' War Begins",
+  "fit": "minor",
+  "notes": "The original put Edward's claim to the French throne in thirteen thirty seven; he challenged Philip in letters that year but formally claimed the crown in thirteen forty. Clarified. The war's name is noted as a later invention. Region widened. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Bordeaux merchant's voice: the French king's herald proclaiming the duchy forfeit, the English king's letters calling Philip only 'of Valois', the wine trade caught between two crowns, and no one guessing the length of what began.",
+  "original_sha256": "c5f07d9a897e8f368e909c90b30e96d7bb11920b561e664b74f828831f4f7de9",
+  "reviewed": "2026-12-03"
+ },
+ "2105": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Cambresis and Thierache)"
+    },
+    "description": {
+     "original": "Edward III burns his way through northern France, daring Philip to fight — smoke on every horizon, and a countryside taught to hate for a century.",
+     "corrected": "Edward III's first campaign into France burns the Cambresis and Thierache in autumn 1339 to force Philip VI to fight; the armies face each other at Buironfosse but no battle comes."
+    }
+   },
+   "reason": "Region narrowed; no battle at Buironfosse.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Edward III Marches Into France",
+  "fit": "fits",
+  "notes": "The poem fits. Added the failed siege of Cambrai, the standoff at Buironfosse without battle, Edward's letter, and the debts. 'A countryside taught to hate for a century' softened to what sources support. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a peasant woman's voice: the smoke moving village to village, hiding in the woods, the two kings facing each other and not fighting, and the hunger left behind.",
+  "original_sha256": "12dfebefdbef896fc162803f9d85794d987ad48184213a0ba17852ed1b4ac3f2",
+  "reviewed": "2026-12-03"
+ },
+ "2106": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Sluys: England Rules the Waves",
+     "corrected": "The Sea Battle at Sluys"
+    },
+    "region": {
+     "original": "Flanders",
+     "corrected": "Flanders (Zwin estuary at Sluys, now Sluis, Netherlands)"
+    },
+    "description": {
+     "original": "English ships destroy the French fleet at Sluys — twenty thousand men and the sea itself, and England rules the Channel.",
+     "corrected": "Edward III's fleet destroys the French fleet drawn up in the Zwin estuary at Sluys in June 1340, ending the immediate invasion threat though French raids on England continue."
+    }
+   },
+   "reason": "'Rules the Waves' is an anachronistic slogan and overstates; French raids continued. Retitled.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Sea Battle at Sluys",
+  "fit": "minor",
+  "notes": "'Twenty thousand men' gives a chronicle figure as fact; hedged. 'England rules the Channel' overstates; French raids continued. Hedged. Added the chained lines, Barbavera's escape, the hanging of Behuchet and Edward's wound. Region narrowed: Sluys is now Sluis in the Netherlands. Rewritten.",
+  "check": [
+   "Whether the French ships were actually chained together, as chroniclers say."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an archer's voice: the French lines across the estuary like a wall, wind and tide behind the English, arrows then boarding, the admiral hanged from his mast, the Genoese galleys slipping away, and a modest last word about who rules the sea.",
+  "original_sha256": "57a104d3b2e152477ab9314cd82f315558a4e0a3e211621b76f666fc4502b56f",
+  "reviewed": "2026-12-03"
+ },
+ "2107": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Italy (Rome, the Capitol)"
+    },
+    "description": {
+     "original": "Petrarch is crowned poet laureate on the Capitol, Rome's first in a thousand years — the Renaissance beginning with a laurel wreath, not a painting.",
+     "corrected": "Petrarch is crowned with laurel on the Capitol on Easter Sunday 1341, after examination by King Robert of Naples, a revival of ancient custom that came to symbolise humanism."
+    }
+   },
+   "reason": "First Capitol coronation claim is Petrarch's own; Mussato crowned at Padua 1315.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Petrarch Crowned With Laurel",
+  "fit": "minor",
+  "notes": "'Rome's first in a thousand years' repeats Petrarch's own claim; Mussato had been crowned in Padua in thirteen fifteen. Hedged. Added the dual invitation, the examination by King Robert, the oration on Virgil, and the wreath laid at Saint Peter's. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a young Roman's voice: the ruined Capitol decorated for Easter, the poet in a borrowed royal robe, the senator lifting the laurel, the speech on Virgil, and the wreath carried to Saint Peter's.",
+  "original_sha256": "810099c6b9ed8346e5cc3433505b9c0d61cba005561489662618336adb22be3b",
+  "reviewed": "2026-12-03"
+ },
+ "2108": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Atlantic (Canary Islands, from Lisbon)"
+    },
+    "description": {
+     "original": "Portuguese and Genoese sailors raid the Canaries — Europe reaches past the map's edge for plunder and comes back with a horizon.",
+     "corrected": "A Portuguese-sponsored expedition led by Italian captains explores the Canary Islands in 1341 and returns with four captured islanders; Boccaccio writes an account of the voyage."
+    }
+   },
+   "reason": "Exploration as well as capture; region clarified.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Sailors Reach the Canaries",
+  "fit": "minor",
+  "notes": "'Raid' understates; the voyage was an exploration that also took captives. The poem now gives both. Added the sponsors and leaders, the return with four islanders, and Boccaccio's account. Region narrowed. Rewritten.",
+  "check": [
+   "The date of Lancelotto Malocello's earlier landing on Lanzarote."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a sailor's letter: the five day run from Lisbon, the islands seen from the sea, the islanders' houses, songs and goats, the four captured young men, and a sailor's uneasy last thought.",
+  "original_sha256": "99f2f4607f080b1599891d44e35576863fd13f6990418b8b2da5bc80ebfe2046",
+  "reviewed": "2026-12-03"
+ },
+ "2109": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Avignon",
+     "corrected": "Provence (Avignon, France)"
+    },
+    "description": {
+     "original": "Clement VI lives in Avignon like a king among kings — glittering, worldly, and yet the pope who will shield the Jews when the plague comes.",
+     "corrected": "Clement VI, elected in 1342, makes Avignon's papal court splendid, buys the city in 1348, and in the plague year issues bulls forbidding attacks on Jews."
+    }
+   },
+   "reason": "Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Magnificent Pope",
+  "fit": "fits",
+  "notes": "The poem fits. Added the new palace and its painter, the purchase of Avignon, the plague year and the substance of the bulls protecting the Jews. The famous saying is marked as reported. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Jewish physician's voice: the pope's splendour and feasts, the painted stag room, the plague's arrival, the accusations against the Jews, the pope's bulls, and the physician's careful gratitude.",
+  "original_sha256": "ac1794c63ef5da949014779bc4d9b761d444de402fe5e8f15ecdbc06e4d23004",
+  "reviewed": "2026-12-03"
+ },
+ "2110": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1345 CE",
+     "corrected": "1343 to 1346 CE"
+    },
+    "region": {
+     "original": "Florence",
+     "corrected": "Italy (Florence) and England"
+    },
+    "description": {
+     "original": "Edward III's unpaid debts sink the Bardi and Peruzzi, Florence's mightiest banks — kings borrow, bankers lend, kings don't pay.",
+     "corrected": "Florence's Peruzzi and Bardi banks fail between 1343 and 1346; the chronicler Villani blamed Edward III's unpaid war loans, but historians point to other causes too."
+    }
+   },
+   "reason": "Cause of failures debated; dates widened to 1343-1346.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "The Great Banks Fail",
+  "fit": "minor",
+  "notes": "The original made Edward's default the sole cause; historians dispute that and Villani's figures. Hedged and other causes added. Dates widened to thirteen forty three to forty six. Region narrowed. Rewritten.",
+  "check": [
+   "Villani's debt figures, which modern historians consider exaggerated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a clerk's voice: the ledgers of the English king's loans, the wool that came back instead of florins, the war at Lucca and the duke of Athens, the run on the bank, and the clerk's conclusion that there was more than one hole in the boat.",
+  "original_sha256": "f4a9c111f5a722750135a99a963be1dd0c1085e5918ec0e220cf50c164609ae9",
+  "reviewed": "2026-12-03"
+ },
+ "2111": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Crécy-en-Ponthieu, Picardy)"
+    },
+    "description": {
+     "original": "English yeomen with longbows shred French chivalry at Crécy — the age of the knight ends, though the knights take a century to notice.",
+     "corrected": "At Crécy in August 1346, Edward III's archers and dismounted men-at-arms defeat repeated French charges; the blind King John of Bohemia dies, and Calais is besieged next."
+    }
+   },
+   "reason": "'Age of the knight ends' debated; removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Crécy: The Longbow's Day",
+  "fit": "minor",
+  "notes": "'The age of the knight ends' is a debated claim; knights adapted and stayed central. Hedged. 'Clothyard arrows' is a later phrase and is removed. Added the Genoese, the repeated charges, the blind king, and the prince. Region narrowed. Rewritten.",
+  "check": [
+   "Whether English cannon were used at Crecy, reported by Villani.",
+   "Total French dead."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an archer's voice: the slope and the windmill, the rain shower before the battle, the Genoese falling back, the knights riding over their own crossbowmen, charges into the dark, the blind king, and a careful ending about what changed and what did not.",
+  "original_sha256": "bd72182151637d7a58aff122cc1c7493a383e317e3247f66f27ba113d10ec9cd",
+  "reviewed": "2026-12-03"
+ },
+ "2112": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Balkans (Skopje, now North Macedonia)"
+    },
+    "description": {
+     "original": "Stefan Dušan is crowned emperor of Serbs and Greeks at Skopje — Serbia's beautiful noon, nine years from its afternoon.",
+     "corrected": "Stefan Dušan is crowned emperor of the Serbs and Greeks at Skopje on Easter 1346 by a newly created Serbian patriarch; he rules about nine years, and the empire fragments after his death."
+    }
+   },
+   "reason": "Empire fragmented soon after Dušan's death, not nine years after.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Dušan Crowned Emperor",
+  "fit": "minor",
+  "notes": "The original said the empire would last nine years past his death; Dusan ruled as emperor for about nine years, and the empire fragmented soon after his death though his son kept the title until thirteen seventy one. Corrected in the poem and short description. Added the new patriarchate and the law code. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a chanter's voice: the Easter liturgy, the new patriarch, the double title of Serbs and Greeks, the empire built from Byzantium's civil war, the law code to come, and the noon image kept but with accurate timing.",
+  "original_sha256": "333f2b82b303c736d7791d0eaeddd02047f623d9c1ca816cd967653286348486",
+  "reviewed": "2026-12-03"
+ },
+ "2113": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Italy (Rome)"
+    },
+    "description": {
+     "original": "The young notary Cola di Rienzo seizes Rome and proclaims the republic reborn — one bright season of the ancient dream, then the nobles return.",
+     "corrected": "On Pentecost 1347 the Roman notary Cola di Rienzo takes power on the Capitol as tribune, restores order for a season, defeats the Colonna, then abdicates in December."
+    }
+   },
+   "reason": "Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2074-2113 (delegated run)"
+  },
+  "title": "Cola di Rienzo Seizes Rome",
+  "fit": "fits",
+  "notes": "The poem fits. Added Pentecost, the bronze law of Vespasian, the battle at Porta San Lorenzo, the abdication in December, and his later return and death. Region narrowed. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a dyer's voice: the Pentecost march, the bronze tablet read aloud, the barons outside the walls, the brief peace on the streets, the battle at the gate, the tribune's growing pomp, and the flight in December.",
+  "original_sha256": "c9eba9ab9fd26353cae88f72ccbb4550504c63891ec0516636a8797f87351dfe",
+  "reviewed": "2026-12-03"
  }
 }
