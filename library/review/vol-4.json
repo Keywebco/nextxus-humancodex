@@ -6441,5 +6441,1136 @@
   "poem_change": "Rewritten in the voice of a palace servant: the secret campaign, the sick sultan, the vizier hiding the death, the janissaries' riot, two princes racing for the city, and Cem's long exile among the Christians.",
   "original_sha256": "3e6cc0c05d91e7cbc40817524475b190257861191d23f0545521d1e9556516e9",
   "reviewed": "2026-12-03"
+ },
+ "2274": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Italy (Rome, the Vatican)"
+    },
+    "description": {
+     "original": "Painters cover the new Sistine Chapel's walls with the lives of Moses and Christ.",
+     "corrected": "Perugino, Botticelli, Ghirlandaio and Rosselli, with their workshops, paint facing cycles of Moses and Christ on the walls of Sixtus IV's new chapel in 1481 to 1482, under a vault then painted as a starry sky."
+    }
+   },
+   "reason": "Short description names all four workshops and the starry first vault. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Chapel Walls Begin",
+  "fit": "fits",
+  "notes": "Poem fits its time. Added that each painter worked with a team (Pinturicchio, Piero di Cosimo, Signorelli), that the first vault was a starry sky, and the 1483 consecration. Region narrowed.",
+  "check": [
+   "Whether Lorenzo de' Medici chose or recommended the Florentine painters (often stated, debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the facing Moses and Christ panels, the rivalry of the four workshops and the starry first vault; the foreshadowing of Michelangelo kept but quieter, and the closing restatement removed.",
+  "original_sha256": "8d2dbc3677898238a55603fced05b193769cfebc2ff4e3fd873f0f0e6618435a",
+  "reviewed": "2026-12-04"
+ },
+ "2275": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (Elmina, the Gold Coast, now Ghana)"
+    },
+    "description": {
+     "original": "Portugal raises São Jorge da Mina at Elmina — fortress, trading post, and future slave dungeon.",
+     "corrected": "Diogo de Azambuja builds São Jorge da Mina at Elmina in 1482 to trade for Akan gold; under later Dutch rule its cellars held enslaved Africans bound for the Atlantic crossing."
+    }
+   },
+   "reason": "The dungeon and Door of No Return belong to the later Dutch period; description says so. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Stone Castle on the Gold Coast",
+  "fit": "minor",
+  "notes": "'First European fortress in sub-Saharan Africa' hedged (often called the oldest standing; Arguin's earlier fort lay on the Saharan coast). The Door of No Return and the slave dungeons belong mainly to the later Dutch period; in the 1480s the Portuguese brought captives from Benin to sell for gold. Region narrowed.",
+  "check": [
+   "Identification of Caramansa with Kwamena Ansa (traditional, not certain).",
+   "Columbus's claimed visit to Mina."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the stones shipped from Portugal, the reluctant ruler and the sacred rock, and the gold traded for cloth, brass and captives from Benin; the later slave dungeon moved to the closing foresight instead of the founding year.",
+  "original_sha256": "e8e65ee11d2e8d01a96b73debe2ccc131635fd71fcf713ecdcb6ba522b3d34b7",
+  "reviewed": "2026-12-04"
+ },
+ "2276": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (the Tower of London)"
+    },
+    "description": {
+     "original": "Richard III takes the crown — his young nephews vanish into the Tower, never to emerge.",
+     "corrected": "Richard III takes the crown in 1483 and his nephews Edward V and Richard of York disappear in the Tower; their fate is still unproven and argued."
+    }
+   },
+   "reason": "The princes' fate is unproven; short description no longer states it. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Princes in the Tower",
+  "fit": "minor",
+  "notes": "Poem stated the bones were found 'under the stairs' as if identified; the 1674 bones are unproven and untested by modern methods. 'History has never forgiven him' kept as a sense of reputation, with the dispute stated. Region narrowed.",
+  "check": [
+   "More's report of Tyrell's confession (no record survives).",
+   "Exact find spot of the 1674 bones (accounts differ slightly)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Londoner's summer: the boys seen at the windows and at archery in the garden, then not at all, with the guilt left open and the 1674 bones described as unproven.",
+  "original_sha256": "6132ce2bc6970b6e3ce1fda18d80b0956246e32d4fad26b11584eb0f6c42aeb5",
+  "reviewed": "2026-12-04"
+ },
+ "2277": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Eisleben, county of Mansfeld, Saxony)"
+    },
+    "description": {
+     "original": "Martin Luther is born at Eisleben — the miner's son who will split the church in half.",
+     "corrected": "Martin Luther is born at Eisleben on 10 November, most likely in 1483, son of a copper smelting entrepreneur, and baptised the next day on Saint Martin's feast."
+    }
+   },
+   "reason": "Hans Luder was a smelter entrepreneur, not only a miner; birth year hedged. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Monk Born",
+  "fit": "minor",
+  "notes": "Hans Luder was more than a miner (smelter leaseholder, councillor). The thesis-nailing is debated; 'a thousand years of Rome's authority' and 'drown Europe in blood for a century' were too sweeping and are hedged. Luther was an Augustinian friar, commonly called a monk; title kept. Birth year 1483 is standard with 1484 noted. Region narrowed.",
+  "check": [
+   "Margarethe's reported memory of the day but not the year (from later recollection)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the birth and the next-day baptism on Saint Martin's feast in a copper town, with the future kept as an unknowing hint and the nailing and wars no longer stated as fact.",
+  "original_sha256": "7b77ba14a230edf232dee2efabed29b2bbdccb7d2201881cef5560d45d78c3fa",
+  "reviewed": "2026-12-04"
+ },
+ "2278": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1484 CE",
+     "corrected": "c. 1482 to 1486 CE (voyage dates debated)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Central Africa (Congo river mouth, Angola and Namibia)"
+    },
+    "description": {
+     "original": "Diogo Cão sails past the Congo, planting stone crosses down Africa's shore as Portugal's claim-markers.",
+     "corrected": "Diogo Cão reaches the Congo river mouth and sets up the first stone padrões down the coast to Namibia, opening contact with the Kingdom of Kongo; his voyage dates are debated."
+    }
+   },
+   "reason": "Voyage chronology debated; date widened to a range. Region set to West Central Africa.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "Crosses Down the Coast",
+  "fit": "minor",
+  "notes": "Poem said Cão thought he had found 'the sea's source'; the sources say the river's fresh water reached far out to sea, and he believed he was nearing the end of Africa. Voyage chronology disputed (date set to a range). Region set to West Central Africa. Stone padrões were Cão's innovation; earlier markers were wooden crosses.",
+  "check": [
+   "Martin Behaim on Cão's voyage (doubted).",
+   "Whether Cão died on the second voyage."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the fresh water far out at sea, the Lisbon-cut pillar with its Latin and Portuguese words, and the envoys sent inland to Kongo, ending on the coast still running south.",
+  "original_sha256": "7484747216c0c452deb2b5fb7c66854a934e95cb277f286c5b8ae6074c3087f5",
+  "reviewed": "2026-12-04"
+ },
+ "2279": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Bosworth, Leicestershire)"
+    },
+    "description": {
+     "original": "Henry Tudor kills Richard III at Bosworth — the crown found in a hawthorn bush, the Tudors begin.",
+     "corrected": "Richard III dies charging Henry Tudor at Bosworth in August 1485 when the Stanleys turn against him; the Tudor dynasty begins, though Yorkist risings continue."
+    }
+   },
+   "reason": "The hawthorn crown is a later tradition; Yorkist risings continued. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "Bosworth Field",
+  "fit": "minor",
+  "notes": "The crown in the hawthorn bush is a later tradition, not in the earliest accounts (Vergil says Stanley crowned Henry on the field). 'Thirty years of Roses over in a day' and 'the Middle Ages ended at Bosworth' are conventions, now hedged (Stoke Field 1487). Battlefield relocated by the 2009 survey. Region narrowed.",
+  "check": [
+   "The 'treason' cry attributed to Richard (reported by John Rous and later writers)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from inside Richard's army: the Stanleys waiting, the charge at Henry's banner, the death in the marsh, and the crown on Henry's head, with the hawthorn kept only as a story told afterwards.",
+  "original_sha256": "9bba8432cf04541cd6b8281ea6fa76beaab3a0dbac4dd514ff0af2cbad384496",
+  "reviewed": "2026-12-04"
+ },
+ "2280": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1486 CE",
+     "corrected": "1486 to 1487 CE"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Tenochtitlan, now Mexico City)"
+    },
+    "description": {
+     "original": "Ahuitzotl becomes the Aztecs' great conqueror-king — doubling the empire, dedicating the Great Temple in blood.",
+     "corrected": "Ahuitzotl becomes ruler of Tenochtitlan in 1486, rededicates the Templo Mayor in 1487 with mass sacrifice whose scale is debated, and extends Mexica tribute to the Soconusco coast."
+    }
+   },
+   "reason": "Accession 1486 and temple dedication 1487; date widened; sacrifice numbers debated. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Jaguar Throne",
+  "fit": "minor",
+  "notes": "'Doubling the empire' and 'down to Guatemala' hedged: his campaigns reached Xoconochco on the Guatemalan border. The poem's 'thousands' is safer than Durán's 80,400, which most historians reject; numbers remain debated. 'Jaguar throne' is poetic (rulers sat on a reed seat, often covered in jaguar skin). Date set to 1486 to 1487.",
+  "check": [
+   "Ahuitzotl's death from the aqueduct flood (reported in colonial sources)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the Mexica side: the coronation war, the tribute from the cacao coast, and the dedication as a sacred duty and a warning to rival rulers, with the death toll left uncounted.",
+  "original_sha256": "47d98cc552bbaf36d29082c31218cb2f99855cf1b8b082568e6f9f023b663be1",
+  "reviewed": "2026-12-04"
+ },
+ "2281": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1488 CE",
+     "corrected": "1487 to 1488 CE"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Southern Africa (Cape of Good Hope and Mossel Bay)"
+    },
+    "description": {
+     "original": "Bartolomeu Dias rounds the Cape of Good Hope — the sea road to India lies open.",
+     "corrected": "Bartolomeu Dias is blown past Africa's southern tip in 1488, lands at Mossel Bay, and sights the Cape of Good Hope on his way home, proving the sea route east exists."
+    }
+   },
+   "reason": "The voyage ran 1487 to 1488; the cape was seen on the return. Date widened, region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Cape of Storms Rounded",
+  "fit": "minor",
+  "notes": "Dias rounded the cape far out at sea without seeing it, landing at Mossel Bay; he sighted the cape on the return. Who gave which name is disputed (Barros against Duarte Pacheco Pereira); stated in context. Date set to 1487 to 1488. Region narrowed.",
+  "check": [
+   "Length of the storm drift (Barros gives about thirteen days)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the storm drift, turning north to find land on the left hand, the herders at Mossel Bay, the crew's signed refusal to go on, and the cape seen only on the way home.",
+  "original_sha256": "2862e82efc10a832955f60fd18c4f133627cdcfbee8d1eda991067229a9c6e7c",
+  "reviewed": "2026-12-04"
+ },
+ "2282": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Granada, Andalusia)"
+    },
+    "description": {
+     "original": "The last Muslim kingdom in Iberia surrenders — Granada falls, and the 781-year Reconquista ends.",
+     "corrected": "Boabdil surrenders Granada and the Alhambra to Ferdinand and Isabella on 2 January 1492, ending the last Muslim kingdom in Iberia under terms of tolerance that were soon broken."
+    }
+   },
+   "reason": "781 years and the single Reconquista are debated ideas; terms soon broken. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "Granada Falls",
+  "fit": "minor",
+  "notes": "The mother's rebuke ('weep like a woman') is a later legend, first written down long after; kept only as a tale. '781 years' and 'Spain was whole' hedged: the single Reconquista is a debated idea, Navarre was taken in 1512, and Portugal stayed separate. 'A signature' replaced: terms were signed in November 1491. Region narrowed.",
+  "check": [
+   "The precise ceremony of the handover (accounts differ on place and gestures)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the November terms, the handover of the keys at dawn, the promises of tolerance and the departure to the Alpujarras, with the mother's rebuke kept as a later story.",
+  "original_sha256": "e53603f75bc5424dc4628704f4ac0e75acb80b50368a6b254d522c7855009c60",
+  "reviewed": "2026-12-04"
+ },
+ "2283": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Bahamas (Guanahani, named San Salvador)"
+    },
+    "description": {
+     "original": "Columbus reaches the Americas on October 12 — thinking it Asia, finding a whole new world.",
+     "corrected": "On 12 October 1492 Columbus lands on Guanahani in the Bahamas, home of the Lucayan Taíno, and names it San Salvador, believing he has reached Asia."
+    }
+   },
+   "reason": "Landfall island disputed; short description names the Lucayan Taíno. Region set to the Bahamas.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Admiral of the Ocean Sea",
+  "fit": "minor",
+  "notes": "'Columbus wept' is not in the sources; removed. 'Thirty three days' is from losing sight of land; from the Canaries about 36. Landfall island disputed (stated). 'Never understood' softened: he held to Asia but in 1498 wrote of an unknown great land. Region narrowed to the Bahamas.",
+  "check": [
+   "Columbus's claim to have seen a light before Triana's sighting (his own account)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Triana's cry by moonlight, the Admiral's claim to the reward, the banner and notary on the beach and the Lucayans' gifts, with his belief in Asia shown rather than stated.",
+  "original_sha256": "71c194d349fb1de4b4ac7f07bbae43e90e9d800d1c54380f23aac29f199550b1",
+  "reviewed": "2026-12-04"
+ },
+ "2284": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Crowns of Castile and Aragon)"
+    },
+    "description": {
+     "original": "Spain's Jews are expelled — a people scatter across the world, carrying their house keys for five centuries.",
+     "corrected": "The Alhambra Decree of March 1492 forces Spain's Jews to convert or leave; tens of thousands go into exile, founding the Sephardic diaspora, though the numbers are debated."
+    }
+   },
+   "reason": "200,000 exiles is an old figure now doubted; numbers stated as debated. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Exile",
+  "fit": "minor",
+  "notes": "'Two hundred thousand exiles' is an old figure now widely doubted; modern estimates are lower and vary (stated). The keys tradition is kept as memory, not as a documented fact for every family. Region narrowed.",
+  "check": [
+   "The exact length of the deadline extension (accounts vary by a few days)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the decree, the forced sales, the ban on taking gold, the chance to convert, and the roads and ships of early August, with the keys kept as family memory.",
+  "original_sha256": "648bd9f1199ccb275637f8318de61b4bf06ca4a3ea92953f0fdffabc78e6d433",
+  "reviewed": "2026-12-04"
+ },
+ "2285": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (Gao and Timbuktu, now Mali)"
+    },
+    "description": {
+     "original": "Askia Muhammad seizes Songhai and builds an empire of scholars and gold, with Timbuktu's universities at its heart.",
+     "corrected": "The general Muhammad Ture seizes the Songhai throne in 1493 as Askia Muhammad, backs the Muslim scholars of Timbuktu and makes the pilgrimage to Mecca."
+    }
+   },
+   "reason": "No universities in Timbuktu; short description corrected. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "Askia the Great",
+  "fit": "minor",
+  "notes": "'Universities' is anachronistic; Timbuktu taught in mosques and scholars' homes. 'Manuscripts by the thousand' hedged: most surviving manuscripts date from later centuries. The Tarikh al-Fattash is partly a later reworking (noted). Region narrowed.",
+  "check": [
+   "Size of the gold carried on the pilgrimage (chronicles give large sums; not verifiable)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the battle at Anfao, the scholars' support, the pilgrimage and the new provinces, without universities or a European comparison.",
+  "original_sha256": "b5bc2f5fe3ae968bb18c27f7144488d7eaac524fda6d12a389e5f859197837c4",
+  "reviewed": "2026-12-04"
+ },
+ "2286": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1493 CE",
+     "corrected": "c. 1493 CE (traditional; debated)"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Andes (Cusco, and Tomebamba and Quito in Ecuador)"
+    },
+    "description": {
+     "original": "Huayna Capac takes the throne at the Inca Empire's height — its greatest extent, with the clock already ticking.",
+     "corrected": "Huayna Capac becomes Sapa Inca, by the usual dates about 1493, and fights long wars in the north; he dies of an epidemic, probably smallpox, before the Spaniards arrive."
+    }
+   },
+   "reason": "Inca chronology disputed (Rowe versus radiocarbon); date hedged. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Last Great Inca",
+  "fit": "minor",
+  "notes": "'Ten million people' hedged (estimates range widely). Chronology disputed (Rowe versus radiocarbon; death year 1524 to 1528) and stated; date set to 'c. 1493 CE (traditional; debated)'. Smallpox identification hedged. 'Into the forests' corrected: his main northern wars were in the highlands of Ecuador and southern Colombia. Region narrowed.",
+  "check": [
+   "Scale of the Yahuarcocha massacre (from later chronicles)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a runner and soldier of the empire: the roads and storehouses, the long northern wars, the lake of blood, and the sickness that came before the strangers.",
+  "original_sha256": "c17306bd96e110b711a7d811e3605e2843e13132e3150f50eacf4d1d79173c45",
+  "reviewed": "2026-12-04"
+ },
+ "2287": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Italy (Rome)"
+    },
+    "description": {
+     "original": "The pope draws a line splitting the undiscovered world between Spain and Portugal — continents divided like a pie.",
+     "corrected": "Pope Alexander VI's bull Inter caetera of 1493 grants Spain the lands west of a line a hundred leagues beyond the Azores and Cape Verde, a root of the later doctrine of discovery."
+    }
+   },
+   "reason": "The bull granted Spain the west; Portugal's claims rested on earlier grants. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Line in the Ocean",
+  "fit": "minor",
+  "notes": "The bull granted Spain lands west of the line; it did not formally give Portugal the east, whose claims rested on earlier bulls and Alcáçovas. Dates on the bulls do not always match issue (stated). 'The theft continued' kept as a voice but balanced with the period's legal thinking and later critics. Region narrowed.",
+  "check": [
+   "Whether Columbus suggested the line of demarcation (proposed by some historians)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a papal clerk's desk: the backdated drafts, the hundred leagues measured from islands no one could place exactly, and the charge to convert, with the people of the lands absent from the page.",
+  "original_sha256": "bbd3237700aa64def2b5cd0f1c457e263c005a4938134d7651b0e4bf35608cfe",
+  "reviewed": "2026-12-04"
+ },
+ "2288": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Spain (Tordesillas, Castile) and the Atlantic"
+    },
+    "description": {
+     "original": "Tordesillas shifts the dividing line west — Brazil falls to Portugal by a pen stroke on a map.",
+     "corrected": "The Treaty of Tordesillas of June 1494 moves the Spanish and Portuguese line to 370 leagues west of Cape Verde, which later puts eastern Brazil on Portugal's side."
+    }
+   },
+   "reason": "Line later broken and replaced (Madrid 1750); short description corrected. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Treaty Line Moves",
+  "fit": "minor",
+  "notes": "'Neither of them knew' hedged: historians debate whether Portugal suspected land in the south west Atlantic. 'Two diplomats' replaced with delegations. 'The treaty held for centuries' corrected: settlement pushed past it and the Treaty of Madrid (1750) replaced it. Region narrowed.",
+  "check": [
+   "Francis I's reported remark about Adam's will (recorded later; possibly apocryphal)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the delegations at Tordesillas, the 370 leagues measured from unnamed islands, the joint survey that never sailed, and Brazil falling inside the line, with the line's later breaking acknowledged.",
+  "original_sha256": "001d9fd1bac2c7a94eb0d1c76ebbdfbdb56cd0ed732dc0dd0c47b75ed42c786b",
+  "reviewed": "2026-12-04"
+ },
+ "2289": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Pocket Book Inventor",
+     "corrected": "Aldus Opens His Press"
+    },
+    "date": {
+     "original": "1494 CE",
+     "corrected": "c. 1494 to 1496 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Venice)"
+    },
+    "description": {
+     "original": "Aldus Manutius sets up his Venetian press — inventing the pocket book, the italic, and the modern reader.",
+     "corrected": "Aldus Manutius founds his Venetian press about 1494 to print the Greek classics, and in 1496 issues Bembo's De Aetna in the roman type that later inspired Garamond and Bembo."
+    }
+   },
+   "reason": "Pocket books and italic are 1501 (entry 2299); retitled Aldus Opens His Press; date set to c. 1494 to 1496.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "Aldus Opens His Press",
+  "fit": "minor",
+  "notes": "Title 'The Pocket Book Inventor' and the pocket Virgil and italic belong to 1501 (entry 2299); this entry now covers the press's founding, the Greek programme and the De Aetna roman of 1496. Retitled Aldus Opens His Press. 'Invented the paperback' and 'invented the semicolon' removed (he popularised the modern semicolon). Date set to 'c. 1494 to 1496 CE'.",
+  "check": [
+   "Exact founding year of the press (1494 or 1495)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Greek programme: the Cretan editors, Aristotle in five volumes, the new roman type and the semicolon in the De Aetna, leaving italic and pocket books to 1501.",
+  "original_sha256": "e8187cd43702df48beeb85cc652b619cb1ddf7c233af88ff57f2ed416f168f3a",
+  "reviewed": "2026-12-04"
+ },
+ "2290": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Atlantic",
+     "corrected": "North Atlantic (Bristol to Newfoundland or nearby; landfall debated)"
+    },
+    "description": {
+     "original": "John Cabot claims North America for England — eighteen men, a small ship, and waters thick with cod.",
+     "corrected": "John Cabot sails from Bristol in the Matthew in 1497 and lands on 24 June on a North American coast, probably Newfoundland, though the landfall is debated."
+    }
+   },
+   "reason": "Landfall disputed; region states it.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The New Found Land",
+  "fit": "minor",
+  "notes": "Poem called Cabot both Venetian and Genoese; he was a Venetian citizen of uncertain birthplace. 'Fifty days at sea' corrected: about five weeks out, roughly two back. Landfall location disputed (stated). The basket-of-cod image is from Soncino's letter and is kept as report. Region narrowed.",
+  "check": [
+   "Crew size (Day letter says about twenty; tradition eighteen)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the long June crossing, the brief landing with three banners, the felled tree and the snares that showed people nearby, and the cod reported by the Milanese envoy.",
+  "original_sha256": "e79b17697eec7d0e838d6eae452189a8a8189c0dd97794a989850e43b2059850",
+  "reviewed": "2026-12-04"
+ },
+ "2291": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Africa",
+     "corrected": "Southern Africa (Saint Helena Bay, Cape of Good Hope, Mossel Bay)"
+    },
+    "description": {
+     "original": "Vasco da Gama rounds the Cape of Good Hope in November — the voyage to India is truly underway.",
+     "corrected": "Vasco da Gama's fleet makes a three month arc through the South Atlantic and rounds the Cape of Good Hope on 22 November 1497."
+    }
+   },
+   "reason": "Dias had already rounded the Cape; the new part was the South Atlantic arc. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Cape Doubled",
+  "fit": "minor",
+  "notes": "'Seas no European ship had ever crossed' corrected: Dias had sailed past the Cape in 1488; the new part was the long South Atlantic arc. The Malindi pilot is moved to the next entry and his identity hedged. Region narrowed.",
+  "check": [
+   "Number of men on the fleet (estimates 148 to 170)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the three months out of sight of land, the landfall at Saint Helena Bay, the rounding in late November and the breaking of the store ship at Mossel Bay.",
+  "original_sha256": "8aeb1492bae8dee58eb122c9e18a391acdff6cb5ba0850fdb7c8ca2bc22d82d2",
+  "reviewed": "2026-12-04"
+ },
+ "2292": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Calicut, now Kozhikode, Malabar coast)"
+    },
+    "description": {
+     "original": "Da Gama reaches Calicut in May — the sea road to India is found, and the old spice roads tremble.",
+     "corrected": "Vasco da Gama reaches Calicut in May 1498 with a pilot from Malindi, finding a crowded trading world where his gifts are mocked; the voyage home costs half his men."
+    }
+   },
+   "reason": "Spices already travelled mostly by sea; the gifts were mocked. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Sea Road Found",
+  "fit": "minor",
+  "notes": "'Ten thousand miles by land' corrected: spices already came mostly by sea through the Red Sea and Gulf. 'Thirty thousand miles' and 'sixty times over' removed or hedged as unverified. 'The sea doesn't charge tolls' ironised by the cartaz system. Pilot identity hedged.",
+  "check": [
+   "The 'Christians and spices' exchange (recorded in the Roteiro; wording varies in translation)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Tunisian traders' greeting, the mocked gifts, the temple taken for a church and the Samudri's indifference, ending on the cartaz to come rather than a free sea.",
+  "original_sha256": "9b44ddd740d8227c619bf874af600bfcfa93f82a81862438e6153e5e5baba9a5",
+  "reviewed": "2026-12-04"
+ },
+ "2293": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence, Piazza della Signoria)"
+    },
+    "description": {
+     "original": "Savonarola burns at Florence — the bonfire of the vanities ends with the friar's own fire.",
+     "corrected": "Savonarola, who led Florence's bonfires of the vanities, is hanged and burned in the Piazza della Signoria on 23 May 1498 with two fellow friars."
+    }
+   },
+   "reason": "Two companions added. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Friar's Fire",
+  "fit": "minor",
+  "notes": "'Ruled Florence like a prophet' qualified: he held no office. Botticelli's burning of his own works hedged as Vasari's claim. Two companions named. Comparison with Joan of Arc's ashes kept (hers were thrown into the Seine). Region narrowed.",
+  "check": [
+   "Which paintings, if any, were burned in the bonfires."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to pair the boys collecting vanities door to door with the scaffold a year later, the altered confession, and the ashes in the Arno, with the art losses left as rumour.",
+  "original_sha256": "76daa9037d93895803ea36eb3e98e43b2a8643be5d968c0d1dfeb09d2a293c36",
+  "reviewed": "2026-12-04"
+ },
+ "2294": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Brazil",
+     "corrected": "Brazil (Porto Seguro, Bahia)"
+    },
+    "description": {
+     "original": "Portuguese ships land on Brazil's coast and claim the vast green land for their king, while the native people watch from the trees.",
+     "corrected": "Pedro Álvares Cabral's India fleet reaches the coast of Bahia in April 1500 and claims Brazil for Portugal, meeting the Tupiniquim, as recorded by Pero Vaz de Caminha."
+    }
+   },
+   "reason": "Pinzón touched Brazil earlier; the Tupiniquim came openly to trade. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The New Coast",
+  "fit": "minor",
+  "notes": "Poem implied Cabral was first and that the native people watched unseen; Pinzón and de Lepe touched the north east coast months earlier, and the Tupiniquim came down openly to trade and two slept aboard. 'Brazil was born mine' removed. Accident versus intent debated (stated). Region narrowed.",
+  "check": [
+   "Whether Duarte Pacheco Pereira reached Brazil in 1498 (claimed, unproven)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the beach with Caminha's details: the round mountain, the exchange of feathers for caps, the Mass on the islet, the great cross, and the two convicts left behind.",
+  "original_sha256": "adbcc6a8eba0b6e41d50839f911301daa58fbca5ecda1a9b026633ca28530e6b",
+  "reviewed": "2026-12-04"
+ },
+ "2295": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Portugal",
+     "corrected": "Portugal and India (Lisbon, Calicut, Cochin)"
+    },
+    "description": {
+     "original": "Cabral's fleet reaches India, locking in Portugal's long sea lane around Africa to the spice trade.",
+     "corrected": "Cabral loses four ships off the Cape, sees his Calicut trading post destroyed, and loads pepper at Cochin, setting up Portugal's annual India fleet."
+    }
+   },
+   "reason": "Only six ships reached Calicut and the trading post was destroyed. Region set to Portugal and India.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The India Road",
+  "fit": "minor",
+  "notes": "Poem said thirteen ships reached Calicut with a treaty; only six arrived, the factory was attacked and about fifty killed, and the pepper was bought mainly at Cochin and Cannanore. 'Thirteen guns, a treaty' removed. Region set to Portugal and India.",
+  "check": [
+   "Number of Portuguese killed at the Calicut factory (about fifty; accounts differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the storm that drowned Dias, the six ships at Calicut, the attack on the factory, the bombardment and the welcome at Cochin, ending on the annual fleets to come.",
+  "original_sha256": "2112508c1f524c979aa737ae2b87f203c3ffdef9fc7bc035281e1c87b40ac0e1",
+  "reviewed": "2026-12-04"
+ },
+ "2296": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1500 CE",
+     "corrected": "c. 1500 CE"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (Timbuktu, now Mali)"
+    },
+    "description": {
+     "original": "Under Askia the Great, Timbuktu's book markets and libraries make Songhai the pride of West Africa.",
+     "corrected": "Around 1500, under Askia Muhammad, Timbuktu's scholars teach in its mosques and homes and its merchants trade in manuscripts from North Africa."
+    }
+   },
+   "reason": "'Book worth a horse' unsourced; date set to c. 1500. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Scholar's City",
+  "fit": "minor",
+  "notes": "'A book is worth a horse' has no source found; replaced with Leo Africanus's remark on the profit from manuscripts. 'While Europe's presses were just learning' removed: printing was established in Europe by 1500. Surviving manuscripts mostly date from later centuries (stated). Date set to 'c. 1500 CE'.",
+  "check": [
+   "Date of Leo Africanus's visit (about 1510 or 1512 to 1513)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a student's day: a lesson read aloud under a master, the licence to teach, the book traders from the north, and the qadi's authority, without the unsourced horse saying or the European comparison.",
+  "original_sha256": "05e4209507b18ea5c4c7c430fc5cd812bdf8c0b80f8b3725837b81e6bc5b4f96",
+  "reviewed": "2026-12-04"
+ },
+ "2297": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Persia",
+     "corrected": "Persia (Tabriz, now Iran)"
+    },
+    "description": {
+     "original": "Young Shah Ismail seizes Tabriz and founds Safavid Persia, a Shi'ite empire born on the sword.",
+     "corrected": "Fourteen-year-old Ismail, head of the Safavid order, takes Tabriz in 1501, is proclaimed shah and makes Twelver Shi'ism the religion of his realm."
+    }
+   },
+   "reason": "Conversion of Iran took generations; coronation year 1501 or 1502. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Red Crown",
+  "fit": "minor",
+  "notes": "The soldiers' cry 'Shi'a!' is invented; replaced with the documented acts (sermon for the twelve imams, ritual cursing). 'Persia will pray' hedged: most Iranians were Sunni and conversion took generations. Coronation year 1501 or 1502 (stated). Region narrowed.",
+  "check": [
+   "The red cap's twelve folds (traditional description; first appears under his father Haydar)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from among the Qizilbash: the boy raised in hiding, the victory at Sharur, the new sermon in Tabriz, the cursing in the streets, and his own Turkish verses, ending on the conflict with the Ottomans to come.",
+  "original_sha256": "49f4d1f02c214ac8d3b005759f7b418c20ce8287d7e1778cd0df226de0b23c0e",
+  "reviewed": "2026-12-04"
+ },
+ "2298": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1501 CE",
+     "corrected": "1501 to 1504 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Michelangelo begins carving the seventeen-foot David in Florence — a boy carved from marble, staring down a giant.",
+     "corrected": "Michelangelo carves the David from an abandoned marble block in 1501 to 1504; it is set before Florence's town hall as a symbol of the republic."
+    }
+   },
+   "reason": "Carving ran 1501 to 1504; date widened. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Sleeping Giant",
+  "fit": "minor",
+  "notes": "Block height 'nineteen feet' removed (not reliably recorded). 'Seventeen feet' kept as about 5.17 m. 'Staring down Goliath' kept with the before-or-after debate noted. 'Two carvers had walked away' is accurate (Agostino di Duccio, Rossellino). Date set to '1501 to 1504 CE'.",
+  "check": [
+   "Whether Michelangelo worked behind a screen in the yard (Vasari's account)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the workshop yard: the abandoned block called the Giant, the contract and the screened shed, the committee of masters, and the slow move to the square, with David shown before the fight.",
+  "original_sha256": "359b408e65731eca54921508eebc0787f16210effe15e41987fbcbd1f14967f9",
+  "reviewed": "2026-12-04"
+ },
+ "2299": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Venice",
+     "corrected": "Italy (Venice)"
+    },
+    "description": {
+     "original": "Aldus Manutius prints the first pocket books in slanted italic type, made to be carried in saddlebags.",
+     "corrected": "In 1501 Aldus Manutius prints a small-format Virgil wholly in Francesco Griffo's new italic type, beginning a series of portable classics."
+    }
+   },
+   "reason": "Short description refined. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "Letters That Run",
+  "fit": "fits",
+  "notes": "Poem fits. Added that italic began as a text face, that Griffo quarrelled with Aldus, that small prayer books already existed, and that the octavos were not cheap paperbacks. 'Ran beside the cavalier' kept as image. Region narrowed.",
+  "check": [
+   "Bartolomeo Sanvito as the model for the italic (often stated, debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Griffo's punches, the April Virgil, the small page without commentary, the Senate's privilege and the Lyon counterfeits, with the reader's new freedom as the close.",
+  "original_sha256": "d0d64571343036c60b119c706894d114b3c7501f623a739f392b2f0f16b72e0a",
+  "reviewed": "2026-12-04"
+ },
+ "2300": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1502 CE",
+     "corrected": "1502 to 1504 CE"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Caribbean and Central America (Honduras to Panama; Jamaica)"
+    },
+    "description": {
+     "original": "Columbus sails his fourth and final voyage, ending stranded for a year in Jamaica, a broken admiral in the world he found.",
+     "corrected": "Columbus's fourth voyage of 1502 to 1504 explores the Central American coast and ends with a year stranded in Jamaica."
+    }
+   },
+   "reason": "Voyage ran 1502 to 1504; date widened. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Last Voyage",
+  "fit": "fits",
+  "notes": "Poem fits the record. Added the hurricane warning, the failed Belén settlement, the canoe crossing, the eclipse, and the rescue at the end of June 1504. Region narrowed.",
+  "check": [
+   "Columbus's age (birth year about 1451)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the hurricane warning ignored, the shipworm, the two hulks on the Jamaican beach, the canoe sent for help and the eclipse, ending with the Admiral still sure of Asia.",
+  "original_sha256": "1dcb75c35b7aa55463eba017e9d0d39d3321e1a5a927861dc9ee01cb5d15badd",
+  "reviewed": "2026-12-04"
+ },
+ "2301": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1503 CE",
+     "corrected": "c. 1503 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Leonardo begins painting Lisa del Giocondo — the portrait the world will call the Mona Lisa, and her unknowable smile.",
+     "corrected": "Leonardo begins a portrait of Lisa del Giocondo in Florence about 1503 and keeps working on it for years; it becomes the Mona Lisa."
+    }
+   },
+   "reason": "Begun about 1503 and worked on for years; date hedged. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Lady with the Smile",
+  "fit": "minor",
+  "notes": "'Thirty years of glances' corrected: Leonardo worked on it from about 1503 for many years, perhaps to near his death in 1519. Broken line 'kissed by paint' rewritten. Identity supported by the Vespucci note (2005). Date set to 'c. 1503 CE'. Region narrowed.",
+  "check": [
+   "How late Leonardo kept working on the portrait (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the sittings in Florence, the merchant's family, the smoke-soft shading, the official's margin note, and the painting that never went home, travelling with Leonardo instead.",
+  "original_sha256": "1fa5746d607f5b321e063b8555b3bfe0e5dde991762b022825f1e7945b2dd552",
+  "reviewed": "2026-12-04"
+ },
+ "2302": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Medina del Campo, Castile)"
+    },
+    "description": {
+     "original": "Isabella of Castile dies, leaving her unstable daughter Juana heir to the Spanish crown.",
+     "corrected": "Isabella of Castile dies in November 1504, leaving the crown to her daughter Juana, later called mad, and Ferdinand as governor; Juana's condition is still debated."
+    }
+   },
+   "reason": "Juana's madness is debated. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "A Queen's Death",
+  "fit": "minor",
+  "notes": "Poem stated Juana's mind 'slipping' and confinement as plain fact; her condition is debated (Aram). 'The queen who launched a thousand sails' toned down. Added the will's regency clause and the codicil on the Indigenous peoples. Region narrowed.",
+  "check": [
+   "How far the codicil on Indigenous peoples was acted on (generally judged limited)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the will and codicil, the absent heir in Flanders, the clause about rule if she could not, and the burial in Granada, with Juana's madness left as a judgement others made.",
+  "original_sha256": "c8b6e8554340def7328e148b325298f5f3a4d20d4d6cd4363cdf16cd7c897eac",
+  "reviewed": "2026-12-04"
+ },
+ "2303": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India and East Africa (Cochin, Cannanore, Kilwa, Mombasa)"
+    },
+    "description": {
+     "original": "Francisco de Almeida sails as Portugal's first viceroy of the Indies, to rule the pepper trade by cannon.",
+     "corrected": "Francisco de Almeida sails in 1505 as first viceroy of Portuguese India, sacking Mombasa, building forts and enforcing passes on Asian shipping."
+    }
+   },
+   "reason": "Short description adds Mombasa and the pass system. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The First Viceroy",
+  "fit": "minor",
+  "notes": "Poem's 'twenty ships' kept (about twenty to twenty two). 'No more quiet bargaining' and 'tax the Indian Ocean' framed: the cartaz system came in his time but control was partial. Added the violence at Kilwa and Mombasa and the sea-versus-forts debate. Region narrowed.",
+  "check": [
+   "Exact numbers of ships and men (sources give about 20 to 22 ships and 1,500 men)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier in the fleet: the commission read at Lisbon, the burning of Mombasa, the forts going up, the first licences sold to Asian captains, and the viceroy's letter preferring the sea to walls.",
+  "original_sha256": "6699bb960f9774fc1271a93531b613abf6029687064acdc1548c08983be60575",
+  "reviewed": "2026-12-04"
+ },
+ "2304": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Vatican",
+     "corrected": "Vatican (Rome, Saint Peter's)"
+    },
+    "description": {
+     "original": "Pope Julius II lays the first stone of a new St. Peter's Basilica, meant to dwarf old Rome.",
+     "corrected": "Julius II lays the foundation stone of Bramante's new Saint Peter's in April 1506; indulgences sold later to fund it helped provoke Luther."
+    }
+   },
+   "reason": "The indulgence crisis came under Leo X, after Julius died. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Grand Stone",
+  "fit": "minor",
+  "notes": "Poem said the indulgence sale 'would shake his crown'; Julius died in 1513 and it was Leo X's campaign that sparked Luther. 'Domes that would swallow the Pantheon' hedged as the later saying about Bramante. Region narrowed.",
+  "check": [
+   "Depth of the foundation pit (accounts vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the pope climbing down into the pit, the medals buried with the stone, Bramante's dome and the demolition of the ancient church, with the indulgences and Luther as a later reckoning.",
+  "original_sha256": "f76df545156353305bcca90616dad55f580f40c21723f0e2b7d7b8832be8b3b5",
+  "reviewed": "2026-12-04"
+ },
+ "2305": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1506 CE",
+     "corrected": "c. 1506 CE (some historians argue 1509)"
+    },
+    "region": {
+     "original": "Kongo",
+     "corrected": "Kongo (Mbanza Kongo, now northern Angola)"
+    },
+    "description": {
+     "original": "Afonso I takes the Kongo throne and writes to the pope as a Catholic king in Africa, even as the slave trade grows around him.",
+     "corrected": "Afonso I wins the Kongo throne about 1506, makes Kongo a Catholic kingdom and later writes to Portugal's king protesting traders who seize free people."
+    }
+   },
+   "reason": "Accession 1506 or 1509; his letters were to Portugal's kings in Portuguese. Date hedged, region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Christian King",
+  "fit": "minor",
+  "notes": "Poem said Afonso wrote to the pope in Latin; his surviving letters are in Portuguese, mostly to the kings of Portugal, written by secretaries, though he did send an embassy to Rome. Last line's meter broken; rewritten. His stance on slavery clarified (opposed unlicensed trade, not slavery itself). Accession 1506 or 1509 (stated). Region narrowed.",
+  "check": [
+   "The date of the battle for the throne (1506 or 1509)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from his court: the battle at the capital and the vision of Saint James, the son sent to Lisbon, and the letter to the Portuguese king complaining of traders seizing free people, with his own sale of captives acknowledged.",
+  "original_sha256": "02825312d86dc25ccdcf176483e155735fda13f76db1a216ecc82588e59d4742",
+  "reviewed": "2026-12-04"
+ },
+ "2306": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Lorraine (Saint-Dié, now in France)"
+    },
+    "description": {
+     "original": "A small German press prints the first map to call the New World \"America,\" after Amerigo Vespucci's letters.",
+     "corrected": "Martin Waldseemüller's world map, printed at Saint-Dié in Lorraine in 1507, first gives the name America to the new lands, after Amerigo Vespucci."
+    }
+   },
+   "reason": "Saint-Dié was in Lorraine, not a German town. Region corrected.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Name America",
+  "fit": "minor",
+  "notes": "'A small German town' corrected: Saint-Dié was in the Duchy of Lorraine (Holy Roman Empire), French speaking, now in France. Ringmann's probable role added. Vespucci letters' authenticity hedged. Region set to Lorraine.",
+  "check": [
+   "The print run of about 1,000 copies (from a later letter of Waldseemüller)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the scholars at Saint-Dié choosing the name by analogy with Europe and Asia, the twelve sheets, and the strip of land with an ocean beyond, ending on the name outliving the mapmaker's own second thoughts.",
+  "original_sha256": "77ca7206030bfedc3934c536a4c2d9c162f13643eaff7bead69251decd2f1144",
+  "reviewed": "2026-12-04"
+ },
+ "2307": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Vatican",
+     "corrected": "Vatican (Rome, Sistine Chapel)"
+    },
+    "description": {
+     "original": "Michelangelo climbs the Sistine scaffold and begins painting Genesis overhead, on his back, high above the chapel floor.",
+     "corrected": "Michelangelo signs for the Sistine ceiling in May 1508 and begins painting the vault from a scaffold of his own design, standing and painting upward."
+    }
+   },
+   "reason": "He did not paint on his back. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Ceiling of Heaven",
+  "fit": "minor",
+  "notes": "'On his back' corrected: he stood on a scaffold he designed and painted upward, as his sonnet describes. Twelve apostles plan and its expansion added. Start of painting debated (late 1508 or early 1509). 'Sixty-eight feet' kept as about twenty metres. Region narrowed.",
+  "check": [
+   "Bramante's role in proposing the commission (reported by Condivi; debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the receipt note, the scaffold bridged from wall to wall, the dismissed assistants, the wet plaster patch by patch and the sonnet's complaint, with the 'on his back' myth removed.",
+  "original_sha256": "e3caacf32cbc751e0c46de7a79301c883512d7381c438c785a08f2c0d9c896a2",
+  "reviewed": "2026-12-04"
+ },
+ "2308": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London, Greenwich and Westminster)"
+    },
+    "description": {
+     "original": "Seventeen-year-old Henry VIII takes the English throne — handsome, athletic, and hungry for glory.",
+     "corrected": "Henry VIII becomes king in April 1509, not yet eighteen, arrests his father's tax collectors, marries Catherine of Aragon and is crowned with her at midsummer."
+    }
+   },
+   "reason": "Short description adds the arrests and joint coronation. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Golden Boy King",
+  "fit": "fits",
+  "notes": "Poem fits. 'Fat old tyrant' kept as a hindsight image but the danger of reading the end into the beginning is noted. Added the hidden death, Empson and Dudley, the wedding and joint coronation. Greensleeves attribution noted as unsupported. Region narrowed.",
+  "check": [
+   "Henry's height (estimated from armour, about 6 ft 1 to 6 ft 2)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the two days of secrecy, the arrest of the tax men, the June wedding and the midsummer coronation, with the later king seen only as a shadow the crowd cannot see.",
+  "original_sha256": "0e937bb48da56e0bdb9d12565834c99a66513643a10019ce68aa9256e9bff832",
+  "reviewed": "2026-12-04"
+ },
+ "2309": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Diu, Gujarat)"
+    },
+    "description": {
+     "original": "Portugal smashes a Mamluk fleet off Diu and seizes mastery of the Indian Ocean in a single day of cannon fire.",
+     "corrected": "Francisco de Almeida destroys a Mamluk and Gujarati fleet off Diu in February 1509, avenging his son and strengthening Portuguese sea power in the western Indian Ocean."
+    }
+   },
+   "reason": "Diu did not give Portugal sole mastery of the ocean. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Battle of Diu",
+  "fit": "minor",
+  "notes": "'Turkish guns' hedged: the fleet had Ottoman materials and help. 'The ocean was Portugal's own' and 'in a single day... mastery' qualified: Ottoman rivalry and Asian trade continued. Gujarati and Calicut ships added; Almeida's cruelty to prisoners noted. Region narrowed.",
+  "check": [
+   "Ship and casualty figures (vary widely in the chronicles)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Portuguese gunner: the son killed at Chaul, the old viceroy refusing to hand over power, the anchored Mamluk ships, the boarding and the hangings after, ending on an ocean still contested.",
+  "original_sha256": "71d72da08bf47cb4b06c29b00c31d62b341ba91db05a91ce68bed505b63f2fbf",
+  "reviewed": "2026-12-04"
+ },
+ "2310": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1510 CE",
+     "corrected": "c. 1509 to 1511 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Vatican (Rome, Stanza della Segnatura)"
+    },
+    "description": {
+     "original": "Raphael paints philosophers debating in the Vatican — Plato and Aristotle at the center of the School of Athens.",
+     "corrected": "Raphael paints the philosophers of antiquity, led by Plato and Aristotle, on a wall of Julius II's library in the Vatican about 1509 to 1511."
+    }
+   },
+   "reason": "Painted about 1509 to 1511; date widened. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The School of Athens",
+  "fit": "minor",
+  "notes": "Poem fits in spirit. Added that the title is later, that most identifications are traditional and debated (only Plato and Aristotle are labelled by their books), and the late-added Heraclitus. Date set to 'c. 1509 to 1511 CE'. Region narrowed.",
+  "check": [
+   "Whether the room was Julius's library (widely held)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Raphael's workshop: the cartoon, the vault borrowed from Bramante, the two books, the brooding figure added after seeing the Sistine ceiling, and the painter's own face at the edge.",
+  "original_sha256": "d5028b6b7dd761759f748cec9b7615bab9802b81648663f1edceb8de9cad1f73",
+  "reviewed": "2026-12-04"
+ },
+ "2311": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Goa",
+     "corrected": "India (Goa)"
+    },
+    "description": {
+     "original": "Afonso de Albuquerque storms Goa and makes it Portugal's capital of the Indian Ocean.",
+     "corrected": "Afonso de Albuquerque takes Goa from Bijapur in 1510, loses it, and retakes it in November with a massacre of its Muslim inhabitants, making it Portugal's base in Asia."
+    }
+   },
+   "reason": "Massacre of the Muslim inhabitants added. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The City of Spices",
+  "fit": "minor",
+  "notes": "Poem's 'twice he took it' is right. Added the massacre of Muslim inhabitants, which Albuquerque reported himself, the monsoon trap, Timoja's role, and the horse trade. 'Capital' hedged: Goa became the main base quickly, the formal seat by about 1530. Goa traded more in horses than in spices; title kept. Region narrowed.",
+  "check": [
+   "Numbers killed in November 1510 (Albuquerque's own figure about 6,000; unverified)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the easy first capture, the loss in May and the months trapped by the monsoon, the Saint Catherine's day assault and massacre, and the city rebuilt as a base, without the rhymed celebration.",
+  "original_sha256": "8492201608f4abd798f2dca39f7b7120d574d0624be0be62f0c2d577a55e06c0",
+  "reviewed": "2026-12-04"
+ },
+ "2312": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Malacca",
+     "corrected": "Malay Peninsula (Malacca, now Melaka, Malaysia)"
+    },
+    "description": {
+     "original": "Albuquerque seizes Malacca, the great strait port where all of Asia's trade funnels through.",
+     "corrected": "Afonso de Albuquerque captures Malacca, the great port of the straits, in 1511; its sultan escapes and trade shifts partly to rival ports."
+    }
+   },
+   "reason": "Trade shifted partly to rival ports; sultanate survived. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Key of the East",
+  "fit": "minor",
+  "notes": "'Nineteen ships' adjusted to about eighteen. 'The key of the East, the traders called it' and the closing saying replaced with Tomé Pires's attested line about Venice. Added the two assaults, the sultan's survival at Bintan and Johor, the Flor de la Mar, and trade moving to rival ports. Region narrowed.",
+  "check": [
+   "Exact dates of the two assaults (sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the waiting monsoon ships, the bridge taken at the second assault, the sultan's withdrawal, the looting and the fortress built from mosque stones, ending on Pires's saying and the merchants sailing elsewhere.",
+  "original_sha256": "9ce47f983ec0f33959fe62d4574a210f0c4a53c11649fa5497350b663fd42151",
+  "reviewed": "2026-12-04"
+ },
+ "2313": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Vatican",
+     "corrected": "Vatican (Rome, Sistine Chapel)"
+    },
+    "description": {
+     "original": "Michelangelo uncovers the Sistine ceiling — nine scenes from Creation to Noah, painted in four years on his back.",
+     "corrected": "Michelangelo's Sistine ceiling is unveiled on the eve of All Saints 1512, with nine scenes from Genesis among prophets, sibyls and nude youths."
+    }
+   },
+   "reason": "Short description no longer says 'on his back'. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2274-2313 (delegated run)"
+  },
+  "title": "The Ceiling Finished",
+  "fit": "minor",
+  "notes": "'Four years on his back' corrected: he stood and painted upward. 'Rome gasped aloud' and 'the roar' toned down; the source records the chapel opened for vespers and Mass. Added the two campaigns and Julius's death soon after. 'God's finger reaching for man's hand' kept. Region narrowed.",
+  "check": [
+   "Vasari's story of Julius threatening Michelangelo over the finishing date (possibly embellished)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the last beams carried out, the full vault seen from the floor on All Saints' eve, the larger figures of the second half, and the pope's Mass, with the painter's exhaustion and no 'on his back' myth.",
+  "original_sha256": "69b7f5ec3a0dca2d96ac727491face687a9f961809c08dd064125c8b4e0bcf5b",
+  "reviewed": "2026-12-04"
  }
 }
