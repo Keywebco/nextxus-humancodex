@@ -8640,5 +8640,1084 @@
    "corrected": "2026-12-04",
    "pass": "Batch 2314-2353 (delegated run)"
   }
+ },
+ "2354": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Portugal",
+     "corrected": "Portugal (Lisbon, Évora and Coimbra)"
+    },
+    "description": {
+     "original": "King John III brings the Inquisition to Portugal to hunt heresy and secret Jews.",
+     "corrected": "Pope Clement VII grants John III an Inquisition for Portugal in 1531, aimed mainly at New Christians; it is suspended, and only Paul III's bull of 1536 sets it up for good."
+    }
+   },
+   "reason": "Short description now gives both founding bulls (1531 and 1536) and names the New Christians. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Holy Office",
+  "fit": "minor",
+  "notes": "Poem's mood fits, but it puts autos-da-fé and palace dungeons in 1531; the tribunal was suspended until 1536 and the first Lisbon auto-da-fé was in 1540. Founding dates (1531 bull and 1536 bull) explained in Dating. Region narrowed, short description corrected.",
+  "check": [
+   "Exact count of executions over the Inquisition's whole history (figures vary by source)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from inside a New Christian family: the grandmother's forced baptism, the Friday candles, the news from Rome, the long delay, and the fear of neighbours, with the first fires placed years later.",
+  "original_sha256": "aed61ba92e6dd63b8efa28bea4c00426f11acfd60166f26b9ef46dd3a9062df4",
+  "reviewed": "2026-12-04"
+ },
+ "2355": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Switzerland",
+     "corrected": "Switzerland (Kappel am Albis, between Zurich and Zug)"
+    },
+    "description": {
+     "original": "Ulrich Zwingli dies sword in hand at Kappel — the first reformer killed in war.",
+     "corrected": "Ulrich Zwingli, marching as Zurich's armed chaplain, is killed when the Catholic inner cantons win the Second War of Kappel in October 1531."
+    }
+   },
+   "reason": "Short description describes his role as armed chaplain and drops the 'first reformer killed in war' claim. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Reformer Falls",
+  "fit": "minor",
+  "notes": "Poem's facts broadly fit, but 'the battle was a feast' is wrong in tone and 'first reformer killed in war' needs care (Müntzer was executed after Frankenhausen, 1525). Dating note on the varying accounts of his death. Region narrowed, short description corrected.",
+  "check": [
+   "Details of Zwingli's last moments (accounts differ between Catholic and Protestant chroniclers)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Zurich soldier's view: the blockade, the late muster, the short fight, finding the preacher wounded after dark, his refusal to call on the saints, and the burning of his body, ending on Bullinger.",
+  "original_sha256": "856cf102c00f9fc81289d7730d82c251ce5e1c4b072e4dd1f8cc5484543ca82a",
+  "reviewed": "2026-12-04"
+ },
+ "2356": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Peru",
+     "corrected": "Peru (Cajamarca, northern Andes)"
+    },
+    "description": {
+     "original": "Pizarro ambushes the Inca Atahualpa at Cajamarca; a room filled with gold is set as the ransom.",
+     "corrected": "Pizarro's small force ambushes and captures the Inca Atahualpa in the square of Cajamarca in November 1532; Atahualpa soon offers a room of gold for his freedom."
+    }
+   },
+   "reason": "Atahualpa offered the ransom himself from captivity; it was not 'set' at the ambush. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Trap at Cajamarca",
+  "fit": "minor",
+  "notes": "Poem mostly fits, but the YAML short description says a room of gold 'is set as the ransom'; Atahualpa himself offered the ransom from captivity days later. Death toll disputed. Speaker changed to an Andean witness. Region narrowed, short description corrected.",
+  "check": [
+   "Whether Valverde's speech followed the Requerimiento text closely (accounts vary).",
+   "Number of Andeans killed (estimates range widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Andean attendant's view: the litter, the empty square, the friar and the book, the guns and horses from the buildings, the capture, and the first offer of the ransom.",
+  "original_sha256": "140f3dc36dde5b21975415ae65570fe0fc26d8c77aff1479b8398c96c8bae8d4",
+  "reviewed": "2026-12-04"
+ },
+ "2357": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Whitehall, London)"
+    },
+    "description": {
+     "original": "Henry secretly marries Anne Boleyn and breaks toward schism with Rome.",
+     "corrected": "Henry VIII secretly marries a pregnant Anne Boleyn, probably in January 1533, forcing the break with Rome; Cranmer declares the marriage valid in May."
+    }
+   },
+   "reason": "Short description notes the probable date and Cranmer's later judgment. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Boleyn Wedding",
+  "fit": "minor",
+  "notes": "Poem has Cranmer blessing the wedding; he was not yet archbishop and was not present. The closing line 'drown a queen in sin' blames Anne crudely. Dating note on November 1532 versus January 1533. Region narrowed, short description corrected.",
+  "check": [
+   "Who officiated at the secret wedding (traditionally Rowland Lee, not certain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant's view of the dawn ceremony: few witnesses, the hidden pregnancy, the king's case in Rome, and Cranmer's later judgment, without blaming Anne.",
+  "original_sha256": "c928c42d84f0e387d8284fabad65c0f1715c209cb49f1c52d26abdb62974cfb8",
+  "reviewed": "2026-12-04"
+ },
+ "2358": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Peru",
+     "corrected": "Peru (Cajamarca, northern Andes)"
+    },
+    "description": {
+     "original": "Atahualpa is strangled despite the ransom of gold; the Inca Empire's heart is cut out.",
+     "corrected": "In 1533, after a great ransom of gold and silver is gathered and melted, the Spaniards try Atahualpa and execute him by garrotte at Cajamarca."
+    }
+   },
+   "reason": "Short description describes the melting, the trial and the garrotte. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Ransom Paid in Blood",
+  "fit": "minor",
+  "notes": "Poem broadly fits, but says the room was filled 'to the ceiling' (it was to a marked line) and places the death 'in the square' as a secret night strangling; he was condemned and executed publicly after baptism. Dating note on 26 July versus 29 August. Region narrowed, short description corrected.",
+  "check": [
+   "Modern conversions of the ransom weights (sources vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman of his household: the line on the wall, the llama trains of gold, the furnaces, the order against Huascar, the rumour of an army, the trial, and the baptism chosen to save the body.",
+  "original_sha256": "62c01214b6b888028c6a4a144bebb19ccfcd0e1aa5f0c3309610bd2cd53b60d7",
+  "reviewed": "2026-12-04"
+ },
+ "2359": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Greenwich Palace, near London)"
+    },
+    "description": {
+     "original": "Anne Boleyn bears a daughter — the future Elizabeth I, unwanted by her father, destined for greatness.",
+     "corrected": "Anne Boleyn bears a daughter at Greenwich in September 1533, not the hoped-for son; the girl, Elizabeth, will become Queen Elizabeth I."
+    }
+   },
+   "reason": "'Unwanted by her father' rests on hostile reports; short description made neutral. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "A Princess Named Elizabeth",
+  "fit": "minor",
+  "notes": "Poem fits, but 'unwanted' and 'the king turned away in gloom' rest on hostile reports; Henry's public response was mixed. 'Her father's eyes' removed. Dating note on Henry's reaction. Region narrowed, short description corrected.",
+  "check": [
+   "Whether Anne's mother as well as Henry's mother lay behind the choice of name."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a midwife's view: the prepared letters, the altered word, the cancelled jousts, the christening at the friars' church, and the hope that sons would follow, closing on the unknown future.",
+  "original_sha256": "3d0c266a93ba55e912c74d4a5c45c73d42ea9f6116ad549508686326182a3241",
+  "reviewed": "2026-12-04"
+ },
+ "2360": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow, the Kremlin)"
+    },
+    "description": {
+     "original": "Three-year-old Ivan inherits Muscovy while the boyars feast on the regency — the Terrible is being made.",
+     "corrected": "Ivan IV becomes Grand Prince of Moscow at three in 1533; his mother Elena Glinskaya rules as regent until her death in 1538, then boyar factions fight over the boy."
+    }
+   },
+   "reason": "Short description adds the regency of Elena Glinskaya, who lived until 1538. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Child on the Throne",
+  "fit": "minor",
+  "notes": "Poem says his mother was already dead in 1533; Elena Glinskaya ruled as regent until 1538. 'Throw his tutors from the stair' is unsupported. Dating note on the disputed Kurbsky letters. Region narrowed, short description corrected.",
+  "check": [
+   "Whether Elena Glinskaya was poisoned (suspected by contemporaries, not proven)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Kremlin servant's view over five years: the father's death, the mother's regency, her sudden death, a Shuisky leaning on the dead prince's bed, and the hungry boy who would later remember it all.",
+  "original_sha256": "58345d97c3930f225e54ea7eace0a9331efab984f07f24efc7f1357b0b50cb27",
+  "reviewed": "2026-12-04"
+ },
+ "2361": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Parliament at Westminster)"
+    },
+    "description": {
+     "original": "Parliament declares Henry VIII supreme head of the Church of England — the break with Rome is law.",
+     "corrected": "In November 1534 Parliament passes the Act of Supremacy, recognising Henry VIII as supreme head on earth of the Church of England, with a new Treasons Act beside it."
+    }
+   },
+   "reason": "Short description gives the act's wording and the Treasons Act. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Supreme Head",
+  "fit": "fits",
+  "notes": "Poem fits its time. Added the 1531 'as far as the law of Christ allows' clause, the Treasons Act, and the debate over the speed of the Reformation. Region narrowed, short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a member of the Commons: the act read in English, the claim that it only recognised an old right, the treason law alongside it, the silent members, and the fear of what would follow for the abbeys.",
+  "original_sha256": "dee5016b2fd898867e15354baac12e2e661bf608fc34e0c24883895abdff10ce",
+  "reviewed": "2026-12-04"
+ },
+ "2362": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The River of Canada",
+     "corrected": "The Cross at Gaspé"
+    },
+    "region": {
+     "original": "Canada",
+     "corrected": "Canada (Gaspé and the Gulf of St. Lawrence)"
+    },
+    "description": {
+     "original": "Jacques Cartier sails up the St. Lawrence and claims the land for France.",
+     "corrected": "On his first voyage in 1534, Jacques Cartier explores the Gulf of St. Lawrence, raises a cross at Gaspé and carries off two sons of the Iroquoian leader Donnacona."
+    }
+   },
+   "reason": "Cartier did not sail up the St. Lawrence River until 1535; title, region and short description corrected to the 1534 voyage.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Cross at Gaspé",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem and short description send Cartier up the St. Lawrence past the site of Quebec and record the name Canada in 1534; that was the second voyage of 1535. Poem rewritten around the Gaspé cross and the taking of Donnacona's sons; retitled The Cross at Gaspé (was The River of Canada). 'Iroquois' corrected to St. Lawrence Iroquoians. Region and short description corrected.",
+  "check": [
+   "Exact wording of the inscription on the cross (given as Vive le Roy de France in the printed accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Iroquoian fisher's view at Gaspé: the summer fishing camp, the trade of furs for knives, the great cross, Donnacona's protest, and the trick that carried his two sons away, ending on their promised return.",
+  "original_sha256": "68e74da271c342bc541639013490a07ad2c550c0c6b3418e0c4db49d4910a728",
+  "reviewed": "2026-12-04"
+ },
+ "2363": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Paris",
+     "corrected": "France (Montmartre, outside Paris)"
+    },
+    "description": {
+     "original": "Ignatius of Loyola and six companions vow themselves to the pope in Paris — the Jesuits are born.",
+     "corrected": "At Montmartre in August 1534, Ignatius of Loyola and six companions vow poverty, chastity and a pilgrimage to Jerusalem, the seed of the later Society of Jesus."
+    }
+   },
+   "reason": "The Montmartre vows were poverty, chastity and Jerusalem, not a vow to the pope; the order came in 1540. Region given a country form.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Society of Jesus",
+  "fit": "minor",
+  "notes": "Poem has vows of 'obedience and a special vow to the pope' at Montmartre; the vows were poverty, chastity and Jerusalem, with the offer to the pope as a fallback; the order and fourth vow came in 1540. 'The Church's last best hope' and 'crypt below' softened. Region corrected from 'Paris' to a country form. Short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of the seven: the walk up the hill at dawn, Favre at the altar, the three promises including Jerusalem, the fallback offer to the pope, and the picnic by the spring afterwards, without calling it the birth of an army.",
+  "original_sha256": "00b37f135c0ebb8a5c12c4644de134972f1d6540fe11cec516f627be4449f8cd",
+  "reviewed": "2026-12-04"
+ },
+ "2364": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Münster, Westphalia)"
+    },
+    "description": {
+     "original": "Anabaptists seize Münster and crown a tailor king; the siege ends in cages and torture.",
+     "corrected": "Anabaptists take over Münster in 1534 and the tailor Jan van Leiden is proclaimed king; the bishop's siege takes the city in 1535 and the leaders' bodies hang in iron cages."
+    }
+   },
+   "reason": "Short description dates the fall of the city and the cages correctly. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Tailor King of Münster",
+  "fit": "minor",
+  "notes": "Poem fits in outline, but 'communism' is a modern word, and the cages came in January 1536 after the executions. Dating note on disputed numbers. Region narrowed, short description corrected.",
+  "check": [
+   "Number of Bockelson's wives (sources give about sixteen; varies).",
+   "Number of people killed when the city fell."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman inside the city: the rebaptism in the market, the burning of books, the common stores, the tailor crowned, the hunger of the siege, and the cages raised on the church tower.",
+  "original_sha256": "15864516aa8291eecf1d886c76e94450edf097566540ac41c8bef80b88670bb3",
+  "reviewed": "2026-12-04"
+ },
+ "2365": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Tower Hill, London)"
+    },
+    "description": {
+     "original": "Thomas More is beheaded for refusing Henry's supremacy; conscience dies with him on Tower Hill.",
+     "corrected": "Thomas More, who refused the oath and kept silent on Henry's supremacy, is convicted on disputed testimony and beheaded on Tower Hill in July 1535."
+    }
+   },
+   "reason": "Short description explains the charge and the disputed testimony. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Silent Chancellor",
+  "fit": "minor",
+  "notes": "Poem quotes the 'king's good servant, but God's first' line as certain; it comes from a Paris newsletter. 'Would not bend a bit' and 'England felt the worst' are flat. Added his pursuit of heretics as chancellor and the debate over his image. Region narrowed, short description corrected.",
+  "check": [
+   "Exact wording of More's scaffold speech (newsletter version only)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk in the crowd: the old man's beard grown in prison, the shaky scaffold and the reported joke about coming down, the short speech, and the clerk's memory that this man had also sent others to the fire.",
+  "original_sha256": "1bebc96ed8334472ed3e2ef5b20e70e72a07685fe49c35cd35161d49b686a15b",
+  "reviewed": "2026-12-04"
+ },
+ "2366": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Tower of London)"
+    },
+    "description": {
+     "original": "Anne Boleyn is executed in the Tower; Henry weds Jane Seymour days later.",
+     "corrected": "Anne Boleyn, convicted on charges most historians think false, is beheaded with a sword inside the Tower in May 1536; Henry marries Jane Seymour eleven days later."
+    }
+   },
+   "reason": "'Days later' made exact (eleven days) and the charges described. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Queen Loses Her Head",
+  "fit": "minor",
+  "notes": "Poem has her praying in French and her head in a velvet bag; her speech was in English and her body and head were put in an elm chest and buried in St Peter ad Vincula. 'Ended on a bench' is meaningless. Dating note on the scaffold site. Region narrowed, short description corrected.",
+  "check": [
+   "Exact scaffold site (traditional Tower Green against the area north of the White Tower)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of her ladies: the long wait in the queen's lodgings, the joke about her little neck, the swordsman from Calais, the dutiful speech, the arrow chest in the chapel, and the betrothal the next day.",
+  "original_sha256": "d80fbe0cd07b7f8ac81d68f7ff10006c5f3d0da181f69a10f1732babb635695d",
+  "reviewed": "2026-12-04"
+ },
+ "2367": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Switzerland",
+     "corrected": "Switzerland (Basel)"
+    },
+    "description": {
+     "original": "John Calvin publishes his Institutes of the Christian Religion in Basel — a theology of iron logic.",
+     "corrected": "In 1536 at Basel, the young French scholar John Calvin publishes the first, short edition of the Institutes of the Christian Religion, with a defence of French Protestants."
+    }
+   },
+   "reason": "Short description describes the short first edition; 'iron logic' belongs to later editions. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Institutes",
+  "fit": "minor",
+  "notes": "Poem stresses predestination and 'iron logic', which belong to later editions; the 1536 book was a short catechism-shaped work with a defence of French Protestants. Region narrowed, short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a French refugee in Basel: the small book, the letter to the king defending the persecuted, the catechism plan, the friends burned in Paris, and Calvin's hope to live quietly as a scholar, which Geneva would end.",
+  "original_sha256": "361e7289471980faf11375be55e8a08f107d517d9b3c679ce490e19e57779625",
+  "reviewed": "2026-12-04"
+ },
+ "2368": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Sinaloa and Culiacán, after crossing Texas and northern Mexico)"
+    },
+    "description": {
+     "original": "Cabeza de Vaca and three companions stumble into Mexico after eight lost years crossing the continent.",
+     "corrected": "Cabeza de Vaca, Dorantes, Castillo and the African Estevanico, last of the Narváez expedition, reach Spanish Mexico in 1536 after eight years on foot."
+    }
+   },
+   "reason": "Short description names Estevanico; the four were not all Europeans. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Walking Men Return",
+  "fit": "minor",
+  "notes": "Poem calls them 'the first Europeans to cross the continent'; one of the four was the African Estevanico, and they crossed from the Gulf to near the Gulf of California, not coast to coast. Dating note on the disputed route. Speaker changed to Estevanico. Region narrowed, short description corrected.",
+  "check": [
+   "The four's exact route across Texas and northern Mexico (long debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Estevanico's view: eight years from the rafts, slavery on the coast, the life of a healer, the crowds following them, the meeting with the slave hunters, and his own status, still a slave among the rescued.",
+  "original_sha256": "eb9c0143ab8f0c0d59699ce2d821e155484239ddaca08f38f5719fb97a67ebdd",
+  "reviewed": "2026-12-04"
+ },
+ "2369": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Flanders",
+     "corrected": "Brabant (Vilvoorde, near Brussels; now Belgium)"
+    },
+    "description": {
+     "original": "William Tyndale is strangled and burned for putting the Bible into English.",
+     "corrected": "William Tyndale, betrayed in Antwerp, is strangled and burned at Vilvoorde in Brabant in 1536 for heresy; his English Bible lives on in later translations."
+    }
+   },
+   "reason": "Vilvoorde is in Brabant, not Flanders; region and short description corrected.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Translator's Fire",
+  "fit": "minor",
+  "notes": "Region given as Flanders; Vilvoorde is in Brabant. 'As absurd' removed. The Great Bible statement narrowed (it drew on Tyndale through the Matthew Bible). Dating note on the traditional day. Region and short description corrected.",
+  "check": [
+   "Exact day of the execution (6 October traditional)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Antwerp merchant's view: the borrowed money and the friend who betrayed him, the cold cell where he asked for his Hebrew books, the strangling and the burning, the reported prayer, and the Bible chained in English churches three years on.",
+  "original_sha256": "bfbec4056bcdf4900c600fa66c511b2bef538a2d0aa7aafed0cb00ab2d35a3a5",
+  "reviewed": "2026-12-04"
+ },
+ "2370": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Hampton Court Palace)"
+    },
+    "description": {
+     "original": "Jane Seymour bears Henry a son, Edward — then dies twelve days later of childbed fever.",
+     "corrected": "Jane Seymour bears Henry VIII his son Edward at Hampton Court in October 1537 and dies twelve days later, probably of fever after the birth."
+    }
+   },
+   "reason": "Short description hedges the cause of death. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Prince at Last",
+  "fit": "fits",
+  "notes": "Poem fits. Line 'a king with half a soul' softened. Added the Pilgrimage of Grace, the christening procession, the disputed cause of Jane's death and the caesarean myth. Region narrowed, short description corrected.",
+  "check": [
+   "Medical cause of Jane Seymour's death (puerperal fever traditional; uncertain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of Jane's ladies: the long labour, the bells and guns, the night christening with the two princesses, the queen's brief recovery, the fever, and the black the court wore after.",
+  "original_sha256": "9bae9eb86f7154be7a127beea2b3cf92a62ea4b3485f61d574a8c63691d4cef9",
+  "reviewed": "2026-12-04"
+ },
+ "2371": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Venice and Urbino)"
+    },
+    "description": {
+     "original": "Titian paints the reclining Venus that teaches Europe a new way to look at a body.",
+     "corrected": "About 1538, Titian completes for Guidobaldo della Rovere a reclining nude who looks straight at the viewer, later called the Venus of Urbino."
+    }
+   },
+   "reason": "Short description names the buyer and drops the claim that it taught Europe a new way to look. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Venus of Urbino",
+  "fit": "minor",
+  "notes": "Poem's 'Europe had never seen a body rendered half so sweet' ignores Giorgione's Sleeping Venus, the model. Dating note on 1534 versus 1538 and the disputed meaning. Region narrowed, short description corrected.",
+  "check": [
+   "Whether the painting is linked to Guidobaldo's 1534 marriage (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an apprentice in the workshop: grinding colours, the master moving Giorgione's sleeping goddess indoors and waking her, the maids at the chest, the dog, and the prince's urgent letter, ending on the open question of who she is.",
+  "original_sha256": "b4b71db0a3b90205d679d4f37b6808f41f770ba9cd9ac61e0caec15587e14fb4",
+  "reviewed": "2026-12-04"
+ },
+ "2372": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "North America",
+     "corrected": "North America (the Southwest, the Plains and the Southeast of the present United States)"
+    },
+    "description": {
+     "original": "Coronado marches north for the Seven Cities of Cíbola while de Soto hunts gold through Florida — both find no gold, but map a continent.",
+     "corrected": "Coronado marches north in 1540 for the Seven Cities of Cíbola while de Soto's army crosses the Southeast; both find no gold and leave violence and disease behind."
+    }
+   },
+   "reason": "'Map a continent' removed; short description notes the violence and disease. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Golden Cities",
+  "fit": "minor",
+  "notes": "Poem has 'Seven Cities paved with gold' (the legend and Fray Marcos promised rich cities, not gold pavements) and says de Soto mapped the continent. Speaker changed to an Indigenous ally, who were the majority. Dating note on disputed routes. Region narrowed, short description corrected.",
+  "check": [
+   "Size of the expedition and of its Indigenous contingent (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Nahua ally's view: the long march north, the friar's promise, Hawikuh of stone and mud, the hunger, the canyon too deep to cross, the bison plains, and the Turk's false road, with de Soto glimpsed by rumour.",
+  "original_sha256": "7e3ec9f00c27065f7a90f1149d817ea3287dedcbe27d01a324c247afe57b2fc9",
+  "reviewed": "2026-12-04"
+ },
+ "2373": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Vatican",
+     "corrected": "Italy (Rome, Papal States)"
+    },
+    "description": {
+     "original": "Paul III formally approves the Society of Jesus — the Jesuits become Rome's shock troops.",
+     "corrected": "Pope Paul III approves the Society of Jesus with the bull Regimini militantis Ecclesiae in September 1540, limiting it at first to sixty professed members."
+    }
+   },
+   "reason": "The bull was issued in Rome; 'shock troops' framing removed from the short description. Region corrected.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Pope's Soldiers",
+  "fit": "minor",
+  "notes": "Poem's 'shock troops' framing and the scene of Ignatius kneeling for the blessing are later images; the bull's sixty-member limit and the mission vow added. Region given as Vatican; the bull was issued in Rome (Papal States). Region and short description corrected.",
+  "check": [
+   "Membership around 1556 (about a thousand is the usual figure)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a first companion in Rome: the long wait for approval, the doubting cardinal, the letter of approval with its limit of sixty, Xavier already gone to India, and work among the poor going on as before.",
+  "original_sha256": "471beb08a010cff202bae9d66111b3ac5c4a37c306f27b541caecde45d66d88b",
+  "reviewed": "2026-12-04"
+ },
+ "2374": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Peru",
+     "corrected": "Peru (Lima)"
+    },
+    "description": {
+     "original": "Almagro's partisans murder Francisco Pizarro in his Lima palace — the conqueror conquered.",
+     "corrected": "Supporters of the younger Diego de Almagro break into Francisco Pizarro's house in Lima in June 1541 and kill him, setting off more civil war in Peru."
+    }
+   },
+   "reason": "Short description names the killers' leader and the civil war that followed. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Conqueror's End",
+  "fit": "minor",
+  "notes": "Poem gives Pizarro's age as seventy (uncertain, sixties), says he killed two (accounts vary) and has his throat cut on the dining floor. Speaker changed to one of the plotters. Dating note on his birth year. Region narrowed, short description corrected.",
+  "check": [
+   "How many attackers Pizarro killed or wounded (accounts vary).",
+   "Story of the cross drawn in blood (possibly legend)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of Almagro's poor followers: the shared cloak, the insults in the square, the warning ignored, the Sunday attack, the old man fighting in the doorway, and the war that followed.",
+  "original_sha256": "0c392391caceeafa7d3fec7c9291b7312cc52dd6173e05ca1444fcbae36e7421",
+  "reviewed": "2026-12-04"
+ },
+ "2375": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Vatican",
+     "corrected": "Vatican (Sistine Chapel, Rome)"
+    },
+    "description": {
+     "original": "Michelangelo unveils the Last Judgment — Christ hurling the damned down, twenty-five years after the ceiling.",
+     "corrected": "Michelangelo's Last Judgment is unveiled on the Sistine Chapel altar wall in October 1541, almost thirty years after he finished the ceiling."
+    }
+   },
+   "reason": "'Twenty-five years after the ceiling' corrected (ceiling finished 1512, fresco unveiled 1541). Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The End of the World, Painted",
+  "fit": "minor",
+  "notes": "Poem and short description say 'twenty-five years after the ceiling'; the ceiling was finished in 1512, so the fresco was begun about 24 years and unveiled about 29 years later. Dating note on the gap and the Bartholomew self-portrait. Region narrowed, short description corrected.",
+  "check": [
+   "Whether Biagio da Cesena is Minos (the story comes from Vasari)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a choir singer: vespers before the uncovered wall, the beardless Christ, the saints with their wounds, Charon's oar, the master of ceremonies grumbling about the nudes, and the face on the flayed skin.",
+  "original_sha256": "d8077dcb138d9a08a7b983051ce3dfa0232e65dcf29f11d5e8beb13cc6075825",
+  "reviewed": "2026-12-04"
+ },
+ "2376": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Barcelona) and the Spanish Indies"
+    },
+    "description": {
+     "original": "Charles V issues the New Laws to protect the Indians — Las Casas's victory on paper, resisted in the colonies.",
+     "corrected": "Charles V signs the New Laws at Barcelona in 1542, banning the enslavement of Indigenous people and new encomienda grants; colonists resist, and Peru rises in revolt."
+    }
+   },
+   "reason": "Short description states what the laws actually banned. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The New Laws",
+  "fit": "minor",
+  "notes": "Poem says the Indians were 'freed from encomienda' (only new grants and inheritance were barred) and has the speaker reading the laws 'in Seville's archive', an archive founded in 1785. 'Viceroy murdered' made accurate (killed after Iñaquito, 1546). Region narrowed, short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a court scribe copying the laws: the friar waiting in the corridor, the clauses against slavery and new grants, the encomenderos' agents writing home, and the scribe's knowledge that the copies would cross an ocean to men who would not obey.",
+  "original_sha256": "cb2f59cb41d67bd786a98121cc78982fa3f7a75ccf87d55d3af86c81c9f14778",
+  "reviewed": "2026-12-04"
+ },
+ "2377": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Linlithgow Palace and Falkland Palace)"
+    },
+    "description": {
+     "original": "Mary Queen of Scots is born as her father dies; a six-day-old inherits a crown.",
+     "corrected": "Mary is born at Linlithgow in December 1542 and becomes Queen of Scots at about six days old when her father James V dies at Falkland."
+    }
+   },
+   "reason": "Short description makes clear she was crowned later; region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Queen of a Week",
+  "fit": "minor",
+  "notes": "Poem has the infant crowned at a week old (crowned at Stirling at nine months) and quotes James's last words as certain (from Pitscottie, written decades later). Dating note on 7 or 8 December. Region narrowed, short description corrected.",
+  "check": [
+   "James V's reported last words (Pitscottie only)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a household rider between the two palaces: the dying king hearing the news, the reported saying about the lass, the baby at Linlithgow, Arran and the cardinal, and Henry's demand for her hand.",
+  "original_sha256": "034194157957f0b3ec8dc80f6afbb0572b319fbf5af21f42e52c5bed21a5f61b",
+  "reviewed": "2026-12-04"
+ },
+ "2378": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Goa and the Fishery Coast)"
+    },
+    "description": {
+     "original": "Francis Xavier reaches Goa and begins the Jesuit mission along Asia's coasts.",
+     "corrected": "Francis Xavier reaches Goa in May 1542 and begins the Jesuit mission in Asia, working first among the Parava pearl fishers of the Fishery Coast."
+    }
+   },
+   "reason": "Short description names the Fishery Coast mission. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Missionary Lands",
+  "fit": "minor",
+  "notes": "Poem says he 'learned their tongues'; he worked through interpreters and memorised translated prayers. Speaker moved from Goa's shore to the Fishery Coast. Added the Inquisition request and debate over his legacy. Region narrowed, short description corrected.",
+  "check": [
+   "Meaning and dating of Xavier's letter asking for an Inquisition (usually dated 1546)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Parava diver's view: the earlier mass baptism for protection, the thin priest with the bell, the Tamil prayers learned by heart, the children sent to teach their parents, his anger at Portuguese captains, and the broken village shrines.",
+  "original_sha256": "f8eca90949287f9d6e29ded29c57bec14757d6bfdde5935eb51ffbcdd9df3a3b",
+  "reviewed": "2026-12-04"
+ },
+ "2379": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "California",
+     "corrected": "California (San Diego Bay, the Channel Islands and the coast to the north)"
+    },
+    "description": {
+     "original": "Cabrillo sails up the California coast — the first European to see it.",
+     "corrected": "Juan Rodríguez Cabrillo sails from New Spain in 1542, enters San Diego Bay and explores the coast of Alta California; he dies in the Channel Islands in January 1543."
+    }
+   },
+   "reason": "'First European to see it' narrowed to San Diego and Alta California; short description adds his death. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Upper Sea",
+  "fit": "minor",
+  "notes": "Poem calls Cabrillo 'the first European eyes to see it' (Ulloa had seen the outer coast of Baja California) and ends with him 'vanished in the dark'; he died on a Channel Island in January 1543 and the voyage returned. Dating note on the disputed northern limit, death site and birthplace. Region narrowed, short description corrected.",
+  "check": [
+   "Island where Cabrillo died (San Miguel, Santa Catalina or Santa Rosa are proposed).",
+   "Northern limit of the voyage."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sailor's view: the three small ships, San Diego Bay, the signs about bearded men inland, the Chumash canoes, the storms, Cabrillo's fall and death, and the pilot taking the ships north again.",
+  "original_sha256": "e42995fe9de783640e958f7ce36e6df0fc0b95f071d00f1d110a67715f3e2a0d",
+  "reviewed": "2026-12-04"
+ },
+ "2380": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Poland",
+     "corrected": "Poland (Frombork, Warmia) and Germany (Nuremberg)"
+    },
+    "description": {
+     "original": "Copernicus publishes his Sun-centered cosmos — and dies as the book comes off the press.",
+     "corrected": "Copernicus's On the Revolutions, setting the Earth in motion around a nearly central Sun, is printed in Nuremberg in 1543; he dies at Frombork that May."
+    }
+   },
+   "reason": "Short description says 'nearly central' Sun and separates printing and death. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Earth Moves",
+  "fit": "minor",
+  "notes": "Poem says he held the book back thirty years 'fearing the Church's frown'; his preface names fear of ridicule, and Church action came only in 1616. The deathbed copy story is from Giese's letter. Added Osiander's preface. Dating note on the reasons for the delay. Region narrowed, short description corrected.",
+  "check": [
+   "Giese's account that Copernicus saw the printed book on the day he died."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a cathedral servant at Frombork: the old canon's tower, the stroke, the young Lutheran scholar who carried the pages away, the parcel from Nuremberg arriving at the last, and the unsigned preface no one had asked for.",
+  "original_sha256": "903a4409fdc8b438b7859d8d2cf15cd58febf1004061f128a3e2bff4dea0361f",
+  "reviewed": "2026-12-04"
+ },
+ "2381": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Padua) and Switzerland (Basel)"
+    },
+    "description": {
+     "original": "Vesalius publishes the first true atlas of the human body, drawn from the dissecting table.",
+     "corrected": "Andreas Vesalius, professor at Padua, publishes the Fabrica at Basel in 1543, a great illustrated anatomy based on human dissection that corrects many of Galen's errors."
+    }
+   },
+   "reason": "'First true atlas' removed (earlier illustrated anatomies existed). Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Body Opened",
+  "fit": "minor",
+  "notes": "Poem has him 'stealing bodies from the gibbet' as routine (one student episode at Leuven; at Padua bodies came lawfully from the courts) and calls the Fabrica the 'first true map' (earlier illustrated anatomies existed). Dating note on the disputed artists. Region narrowed, short description corrected.",
+  "check": [
+   "Attribution of the woodcuts (van Calcar or Titian's workshop)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Padua student: the old way with the lecturer reading Galen, the young professor cutting himself, the hanged man from the court, the jaw in two pieces that should be one, the artists drawing, and the blocks carried over the Alps.",
+  "original_sha256": "a152682336e0828d35fc0d0aff8a9cb380ee406780eb2b518d31a654800cb953",
+  "reviewed": "2026-12-04"
+ },
+ "2382": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1543 CE",
+     "corrected": "1543 CE (traditional; some sources 1542)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Tanegashima, south of Kyushu)"
+    },
+    "description": {
+     "original": "Portuguese merchants land on Tanegashima with the first muskets Japan has ever seen.",
+     "corrected": "Portuguese merchants on a Chinese junk land on Tanegashima in 1543 (or 1542) with matchlock guns, which Japanese smiths quickly copy."
+    }
+   },
+   "reason": "Date shows the 1543 (Teppōki) against 1542 (Galvão) dispute; 'first muskets Japan has ever seen' hedged. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Guns Arrive",
+  "fit": "minor",
+  "notes": "Poem says guns would 'end the samurai age' (samurai used guns and led the armies that used them). Date changed to show the 1543 against 1542 dispute. Dating note on more than one route of arrival. Region narrowed, short description corrected.",
+  "check": [
+   "Identity of the Chinese on board (Wang Zhi is proposed).",
+   "Names of the Portuguese (Teppōki forms; later identifications vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fisherman's view: the big Chinese ship, the scholar writing in the sand, the strangers with long noses and iron tubes, the young lord's delight, the smith's trouble with the screw, and guns being made within a year.",
+  "original_sha256": "5ff9fbb12738f4ba362c5232a53dac92840e2e0c25486ffe295d53daf7a4fb84",
+  "reviewed": "2026-12-04"
+ },
+ "2383": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Prince Philip's court) and Guatemala (Verapaz)"
+    },
+    "description": {
+     "original": "Maya nobles present jars of frothing cacao to Prince Philip — Europe tastes chocolate for the first time.",
+     "corrected": "Q'eqchi' Maya nobles brought by Dominican friars present gifts to Prince Philip in 1544, including beaten chocolate, the earliest recorded chocolate in Spain."
+    }
+   },
+   "reason": "'Europe tastes chocolate for the first time' corrected to the earliest recorded chocolate in Spain; no reaction from Philip is recorded. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Bitter Gift",
+  "fit": "minor",
+  "notes": "Poem invents Philip frowning at the taste and the court adding sugar and vanilla (no reaction is recorded; vanilla was already a Mesoamerican flavouring); 'Europe tastes chocolate for the first time' is overstated. Speaker changed to a Maya noble. Dating note on the first-taste claim. Region narrowed, short description corrected.",
+  "check": [
+   "Exact list of gifts in the Dominican record."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Maya noble at court: the long voyage, the friars' purpose, the gifts unpacked one by one ending with the frothed cacao, the silence of the strangers, and the land of war renamed true peace.",
+  "original_sha256": "6fd01e9eda71c782abaa93553b9739199a71b07cd9d5ef62d78ec24494742b25",
+  "reviewed": "2026-12-04"
+ },
+ "2384": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Bolivia",
+     "corrected": "Bolivia (Potosí, then the province of Charcas in Spanish Peru)"
+    },
+    "description": {
+     "original": "The Cerro Rico at Potosí is found — a mountain of silver that will flood the world's coinage.",
+     "corrected": "Silver is found on the Cerro Rico at Potosí in 1545, traditionally by the Andean miner Diego Huallpa; its mines will pour silver into the world's trade at a heavy human cost."
+    }
+   },
+   "reason": "Short description names Diego Huallpa and the human cost. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Silver Mountain",
+  "fit": "minor",
+  "notes": "Poem has 'a shepherd' find the silver (tradition names Diego Huallpa, a mine worker) and calls Potosí 'the highest city on the earth'. Speaker changed to an Indigenous smelter. Added the huayra furnaces, the mita and the debate over the death toll. Dating note on the discovery tradition. Region narrowed, short description corrected.",
+  "check": [
+   "Details of the Huallpa discovery story (versions differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Andean smelter: the red hill, the wind furnaces burning at night, the crowds and the cold, the king's fifth, the city rising in mud and stone, and the mouth of the mountain, foreshadowing the later draft.",
+  "original_sha256": "3e60b68efec76b3b36d8f231f33381e069e3fad61d81645d4db8d926fc82238f",
+  "reviewed": "2026-12-04"
+ },
+ "2385": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Trent (Prince-Bishopric of Trent, Holy Roman Empire; now Trento, Italy)"
+    },
+    "description": {
+     "original": "The Council of Trent convenes to answer the Reformation — the Counter-Reformation begins.",
+     "corrected": "The Council of Trent opens in December 1545 with a few dozen bishops; over eighteen years it defines Catholic doctrine and orders reforms in answer to the Reformation."
+    }
+   },
+   "reason": "Short description gives the small opening and the council's eighteen-year span. Region corrected (Trent was an imperial prince-bishopric).",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Council Opens",
+  "fit": "minor",
+  "notes": "Poem has the Jesuits 'at its heart' at the opening (two Jesuit theologians came in 1546) and frames it simply as the start of the Counter-Reformation. Dating note on three periods and the term debate. Region given as 'Italy'; Trent was an imperial prince-bishopric, now Italy. Region and short description corrected.",
+  "check": [
+   "Number of bishops at the opening session (a few dozen; exact counts vary by source)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a council secretary: the long-awaited opening, the few bishops in the cold cathedral, the quarrel over reform first or doctrine first, the empty Protestant seats, and the long work ahead.",
+  "original_sha256": "f0878ec7a8034fb416c5ee9ea8e7e38db42ce20fbe85576cb46b1a722577960f",
+  "reviewed": "2026-12-04"
+ },
+ "2386": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Eisleben, county of Mansfeld)"
+    },
+    "description": {
+     "original": "Martin Luther dies in Eisleben, the town of his birth, worn out at sixty-two.",
+     "corrected": "Martin Luther dies at Eisleben, the town of his birth, in February 1546, aged sixty-two, after travelling there to settle a quarrel between the counts of Mansfeld."
+    }
+   },
+   "reason": "Short description adds the purpose of his journey. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Reformer's Death",
+  "fit": "minor",
+  "notes": "Poem lists 'gout' (his recorded illnesses were stones, heart trouble and headaches) and quotes 'I am a worm' (no known source). Replaced with the recorded question and answer and the 'we are beggars' note. Dating note on the birth year. Region narrowed, short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant in the Eisleben house: the old doctor arriving through floods to make peace between the counts, the jokes at supper, the chest pains, the warm cloths, his friends' question and his last yes, and the scrap of paper found after.",
+  "original_sha256": "8a5d7f76ac4a9635d548421d575f19bf5c4d50a663c10d02ea2b0eb9bf4401e5",
+  "reviewed": "2026-12-04"
+ },
+ "2387": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (the Tower and Smithfield, London)"
+    },
+    "description": {
+     "original": "Anne Askew is burned for heresy — the only woman tortured in the Tower, unbroken to the end.",
+     "corrected": "Anne Askew, racked in the Tower by the Lord Chancellor himself, is burned at Smithfield in July 1546 for denying the real presence in the Mass."
+    }
+   },
+   "reason": "'The only woman tortured in the Tower' corrected to the record; short description names the charge. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Woman Who Would Not Bend",
+  "fit": "minor",
+  "notes": "Poem calls her 'the only woman tortured' in the Tower (she is the only woman known to have been racked there) and ends with a forced rhyme. Speaker changed to Anne herself, drawing on her own Examinations without quoting invented words. Region narrowed, short description corrected.",
+  "check": [
+   "Whether the questioning aimed at Catherine Parr (Foxe's account; debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Anne's own voice: her Bible reading, the questions about the bread, the demand to name the queen's ladies, the lords turning the rack with their own hands, the chair to Smithfield, and the recanted bishop preaching.",
+  "original_sha256": "62607f712f36a0021d02721531384bf91684cac3b262992eafc366da3321a14f",
+  "reviewed": "2026-12-04"
+ },
+ "2388": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Rambouillet, near Paris)"
+    },
+    "description": {
+     "original": "Francis I dies; his sickly son Henry II takes the French crown and France slides toward religious war.",
+     "corrected": "Francis I dies at Rambouillet in March 1547; his son Henry II, a strong jouster, becomes king on his own birthday and takes a hard line against Protestants."
+    }
+   },
+   "reason": "Henry II was not sickly, and France did not slide into religious war until 1562; short description corrected. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The King of France Dies",
+  "fit": "minor",
+  "notes": "Poem and short description call Henry II 'sickly'; he was athletic and died from a jousting wound in 1559. The Wars of Religion began in 1562, after his death. Dating note on the cause of Francis's death. Region narrowed, short description corrected.",
+  "check": [
+   "Cause of Francis I's final illness (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a groom at Rambouillet: the old king's last hunt, the long illness, the son made king on his birthday, the woman who ruled the son, the effigy in robes at the funeral, and the young king's love of horses and lances.",
+  "original_sha256": "f12c1902b4dfbd8323f30dad4ba6e615ebb77f3f63200908599e06b364f09946",
+  "reviewed": "2026-12-04"
+ },
+ "2389": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London and Westminster)"
+    },
+    "description": {
+     "original": "Nine-year-old Edward VI inherits England; his uncles rule in his name and push the Reformation.",
+     "corrected": "Nine-year-old Edward VI inherits England in January 1547; his uncle Edward Seymour rules as Lord Protector, and his councillors push the Protestant Reformation."
+    }
+   },
+   "reason": "Northumberland, who later led the council, was not Edward's uncle; short description corrected. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Boy King",
+  "fit": "minor",
+  "notes": "Short description says 'his uncles rule in his name'; Somerset was his uncle, but Northumberland, who followed, was not. Poem's 'before the dark behind' takes one side on Mary's reign. Dating note on Edward's own role. Region narrowed, short description corrected.",
+  "check": [
+   "Exact cause of Edward VI's death (probably tuberculosis; debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London apprentice: the three days of secrecy, the procession and the acrobat on the rope, the uncle at the boy's side, the whitewashed church walls that followed, and both the joy of some and the grief of others.",
+  "original_sha256": "2dbbeda7fe5294bbaa1d4a96219fe99c77138805fb81f92503abdf721f4eb418",
+  "reviewed": "2026-12-04"
+ },
+ "2390": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow, the Kremlin)"
+    },
+    "description": {
+     "original": "Sixteen-year-old Ivan IV is crowned \"Tsar of All Rus\" — Ivan the Terrible begins.",
+     "corrected": "On 16 January 1547 Metropolitan Makary crowns sixteen-year-old Ivan IV in the Kremlin as tsar of all Rus, the first Muscovite ruler crowned with that title."
+    }
+   },
+   "reason": "'Ivan the Terrible begins' removed from the short description; title given exactly. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The First Tsar",
+  "fit": "minor",
+  "notes": "Poem fits in outline. 'Caesar of All Rus' slightly off (the title was tsar and grand prince of all Rus); 'the Terrible had begun his reign' reads later violence into 1547. Added the regalia, the bride-show, the fire, and the debate over who drove the coronation. Region narrowed, short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a cathedral singer: the cold cathedral, the metropolitan placing the Cap of Monomakh, the new title sung for the first time, the gold coins showered at the doors, the bride chosen, and the summer fire.",
+  "original_sha256": "bcc42a54b9b999d7014cf0406c9dfe5d489d607e224909eb9c57810e930816bd",
+  "reviewed": "2026-12-04"
+ },
+ "2391": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Mühlberg on the Elbe, Saxony)"
+    },
+    "description": {
+     "original": "Charles V crushes the Protestant princes at Mühlberg — the Reformation's darkest hour.",
+     "corrected": "Charles V's army crosses the Elbe and defeats the Schmalkaldic League at Mühlberg in April 1547, capturing Elector John Frederick of Saxony; the victory does not last."
+    }
+   },
+   "reason": "'The Reformation's darkest hour' removed from the short description; the victory's reversal noted. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Emperor's Victory",
+  "fit": "minor",
+  "notes": "Poem fits in outline; its closing rhyme repeats 'sung'. 'The Reformation's darkest hour' is a Protestant view and is now hedged. Speaker changed to a Saxon soldier. Dating note on later legends. Region narrowed, short description corrected.",
+  "check": [
+   "The ford story and the 'God conquered' saying (later reports)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Saxon soldier in the elector's army: Sunday morning on the Elbe, the mist, the Spanish swimmers and the ford, the retreat through the heath, the elector wounded and taken, and the Interim that followed.",
+  "original_sha256": "8632801fef38fcdeae917cd10d9e1f9b4a3be3f5cb76b03dab42c504ff480819",
+  "reviewed": "2026-12-04"
+ },
+ "2392": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Peru",
+     "corrected": "Peru (Jaquijahuana valley, near Cuzco)"
+    },
+    "description": {
+     "original": "Pedro de la Gasca defeats Gonzalo Pizarro; the age of the conquistadors ends in Peru.",
+     "corrected": "Pedro de la Gasca's pardons empty Gonzalo Pizarro's rebel army at Jaquijahuana in April 1548; Gonzalo is beheaded and royal rule returns to Peru."
+    }
+   },
+   "reason": "'The age of the conquistadors ends' removed; short description describes the desertions and execution. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Last Conquistador",
+  "fit": "minor",
+  "notes": "Poem has him beheaded 'in the Cuzco square' (he was executed at the camp on the plain the day after the battle) and calls him 'the last conquistador' as fact. Speaker changed to a deserting pikeman. Dating note on the label. Region narrowed, short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a rebel pikeman: two years of Gonzalo's rule, the priest with no army and a bag of pardons, the night before the battle, the captains riding across to the king's side, the surrender, and the executions on the plain.",
+  "original_sha256": "ab698c89e89da186e718ddec52819eaf1c2c9579b286cccb4a859d2c11b32fa3",
+  "reviewed": "2026-12-04"
+ },
+ "2393": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (all parishes; rising in Devon and Cornwall)"
+    },
+    "description": {
+     "original": "Cranmer's Book of Common Prayer gives England worship in its own tongue.",
+     "corrected": "Cranmer's first Book of Common Prayer brings a single English service to every parish in June 1549, and sets off a rising in Devon and Cornwall."
+    }
+   },
+   "reason": "Short description adds the Prayer Book Rebellion. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2354-2393 (delegated run)"
+  },
+  "title": "The Prayer Book",
+  "fit": "minor",
+  "notes": "Poem praises the book alone ('the most beautiful English ever prayed, for peasant and for king') and leaves out the rising it caused. Speaker changed to a Devon parish clerk who hears both its beauty and its loss. Region narrowed, short description corrected.",
+  "check": [
+   "Death toll of the Prayer Book Rebellion (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Devon parish clerk: the new book read for the first time at Whitsun, its plain beautiful English, the villagers' unease, the next day's demand for the old Mass at Sampford Courtenay, the march on Exeter, and the clerk's divided heart.",
+  "original_sha256": "0cc00360ca622071fe2002f055c48c94d1f579b14aac706a651c260fcd66ae8d",
+  "reviewed": "2026-12-04"
  }
 }
