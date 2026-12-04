@@ -7572,5 +7572,1073 @@
   "poem_change": "Rewritten around the last beams carried out, the full vault seen from the floor on All Saints' eve, the larger figures of the second half, and the pope's Mass, with the painter's exhaustion and no 'on his back' myth.",
   "original_sha256": "69b7f5ec3a0dca2d96ac727491face687a9f961809c08dd064125c8b4e0bcf5b",
   "reviewed": "2026-12-04"
+ },
+ "2314": {
+  "title": "The Grim Son",
+  "fit": "minor",
+  "notes": "Poisoning of Bayezid stated as fact in the original; it is a rumour without proof, now hedged. 'Eight brothers' sons strangled' replaced with 'several nephews'; exact numbers vary in the sources. Added the Janissaries' role, the Safavid threat and the meaning of Yavuz. Region narrowed.",
+  "check": [
+   "Exact number of nephews executed at Bursa (sources give different counts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Janissaries' choice, the old sultan's departure, the hunt for the brothers and Selim's Persian verse; the poisoning made a whisper, not a fact, and the closing restatement removed.",
+  "original_sha256": "5365d8f95c518a6bce7f5cf6ca56877d631658261ba8c5eeb797089250125688",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Ottoman Empire (Istanbul, Bursa and Anatolia)"
+    },
+    "description": {
+     "original": "Selim I seizes the Ottoman throne — cold, ruthless, and called \"the Grim,\" clearing rivals without mercy.",
+     "corrected": "Selim I forces his father Bayezid II from the throne in 1512 with Janissary backing, then has his brothers and nephews killed; he is remembered as Yavuz, the Stern."
+    }
+   },
+   "reason": "Short description names the army's role and drops the unproven poisoning implication. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2315": {
+  "title": "The Prince's Mirror",
+  "fit": "minor",
+  "notes": "Original fits the event. 'Keep promises when they pay' sharpened to his actual chapter eighteen claim. 'Five hundred years of rulers have found its counsel true' removed as opinion presented as fact. Added the arrest and torture, the Vettori letter and the late printing. Region narrowed.",
+  "check": [
+   "How much of the text, especially chapter twenty six and the dedication, was written after 1513 (debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Vettori letter: the day at the inn and the woods, the evening change into court robes, the conversation with the ancients, and the bruised shoulders from the strappado; the 'counsel true' closing removed.",
+  "original_sha256": "f5d9bab930979745d5f01be6b3ca199bb05abf35397da53952352c3cfddf1964",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Sant'Andrea in Percussina, near Florence)"
+    },
+    "description": {
+     "original": "Machiavelli writes The Prince in exile — cold counsel on how rulers keep power.",
+     "corrected": "Out of office, tortured and in exile on his farm, Machiavelli drafts The Prince in 1513, advice on how rulers win and keep power."
+    }
+   },
+   "reason": "Short description adds the arrest and torture. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2316": {
+  "title": "The South Sea",
+  "fit": "minor",
+  "notes": "'Ninety men' corrected: about 190 Spaniards set out and about 67 reached the summit, with hundreds of Indigenous guides and porters. Added the guides, the violence of the march and the dating difference (25 or 27 September). Region narrowed.",
+  "check": [
+   "Exact day of the sighting (25 or 27 September 1513; sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the viewpoint of a Cueva guide who knew the sea already: the climb, the Spaniards' prayers, the notary's act of possession on the shore, and the cost to the villages, replacing the triumphant original.",
+  "original_sha256": "0bdc1a34e9dbb8763629a41bc40160a1ac2b6a24f27c4f82da00b2a7476a873f",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Panama",
+     "corrected": "Panama (Darién and the Gulf of San Miguel)"
+    },
+    "description": {
+     "original": "Balboa wades into the Pacific and claims the whole ocean for Spain.",
+     "corrected": "Balboa, guided by Indigenous people of Darién, sights the Pacific in September 1513 and claims the South Sea for Castile."
+    }
+   },
+   "reason": "Short description credits the Indigenous guides. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2317": {
+  "title": "The Field of Chaldiran",
+  "fit": "minor",
+  "notes": "'The age of the holy sword was ending; the age of gunpowder had arrived' softened: both sides had firearms, numbers and logistics also mattered. 'By noon' removed. Added the barrier of carts, Ismail's poetry and the withdrawal from Tabriz. Region corrected to Iran.",
+  "check": [
+   "Whether Ismail was wounded (some accounts) and the Anatolian killings figure of 40,000 (chronicle figure, unverifiable)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Janissary gunner's view, with the carts, the charge, the loading drill and the defeated shah's legend of invincibility, and with a quieter ending than 'the age of gunpowder had arrived'.",
+  "original_sha256": "02d86827333b86bc791b6ac6ed7a98d8c0363b02f837e38fe7338bb04bdbef38",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Iran (Chaldiran, near Khoy, northwest Iran)"
+    },
+    "description": {
+     "original": "Selim crushes Shah Ismail at Chaldiran — Ottoman guns beat Safavid holy swords, and gunpowder wins the day.",
+     "corrected": "Ottoman guns and Janissary musketeers defeat Shah Ismail's Qizilbash cavalry at Chaldiran in 1514, fixing a long Ottoman-Safavid frontier."
+    }
+   },
+   "reason": "Battle was in northwest Iran, not Ottoman territory; region corrected. Short description no longer says gunpowder alone decided it.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2318": {
+  "title": "The Protector's Voice",
+  "fit": "minor",
+  "notes": "Place corrected: the conversion and first sermon were in Cuba (Sancti Spíritus), not Hispaniola or Santo Domingo. 'The first white voice in the New World' corrected: Montesinos preached in 1511. 'Fifty years' kept approximately (fifty-two). Added his later regretted proposal of African slavery. Region and short description corrected.",
+  "check": [
+   "Whether the 1514 conversion happened as suddenly as Las Casas later described it."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Pentecost reading, the giving up of the grant, the August sermon at Sancti Spíritus and the colonists' anger, crediting Montesinos and hinting at Las Casas's later regret, replacing 'first white voice'.",
+  "original_sha256": "6930ee4af966bc10e1c569ded44be763a0c9f7c40ddbb01b8a4cc480d87d024e",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Hispaniola",
+     "corrected": "Cuba (Sancti Spíritus)"
+    },
+    "description": {
+     "original": "Bartolomé de las Casas gives up his own slaves and begins a lifelong fight for the native peoples of the Americas.",
+     "corrected": "In Cuba in 1514, the priest Bartolomé de las Casas gives up his forced Indigenous labourers and begins a lifelong campaign for the peoples of the Americas."
+    }
+   },
+   "reason": "Conversion and first sermon took place in Cuba, not Hispaniola; region and short description corrected.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2319": {
+  "title": "The Boy King of France",
+  "fit": "fits",
+  "notes": "Poem fits. 'Handsomest prince in Christendom' kept as contemporaries' praise. Added the anointing, the royal touch, Marignano and the role of Louise of Savoy. Region narrowed.",
+  "check": [
+   "Whether Bayard knighted Francis at Marignano (a strong tradition, first recorded by sources close to the court)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the holy ampulla, the anointing and the crown, the healing touch, and the Alps already in view, with Louise of Savoy watching her son.",
+  "original_sha256": "1dac19c6f09355d06fdc742304c9195f561d92fe79be33da47dba999d9852c3c",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Reims, then Paris and Marignano)"
+    },
+    "description": {
+     "original": "Twenty-year-old Francis I is crowned at Reims — Europe's most dazzling prince.",
+     "corrected": "Francis I succeeds Louis XII on 1 January 1515 and is anointed at Reims at twenty, then wins Milan at Marignano that September."
+    }
+   },
+   "reason": "Short description adds the accession and Marignano. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2320": {
+  "title": "The Rhinoceros",
+  "fit": "fits",
+  "notes": "Poem fits. Clarified that Dürer designed the woodcut and a block cutter probably carved it; added the Lisbon fight, the shipwreck and the wrong year in Dürer's caption. Region set to Nuremberg and Lisbon.",
+  "check": [
+   "Whether the animal's body was recovered and stuffed after the wreck (reported, uncertain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as Dürer working from a letter and a rough sketch, adding armour by imagination, with Lisbon's crowds, the fleeing elephant and the drowning beast offstage.",
+  "original_sha256": "2c5361cc10f6aaab76fb9a8a8f6c97b00b1a35b70687451164cf3c9bab589ca8",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany and Portugal (Nuremberg and Lisbon)"
+    },
+    "description": {
+     "original": "Dürer carves his famous rhinoceros in wood — a beast he never saw, built from a sketch and a letter.",
+     "corrected": "An Indian rhinoceros reaches Lisbon in 1515; from a letter and a sketch, Dürer designs his famous woodcut of a beast he never saw."
+    }
+   },
+   "reason": "Short description clarifies Dürer designed the woodcut. Region set to Nuremberg and Lisbon.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2321": {
+  "title": "The Lion's Last Roar",
+  "fit": "fits",
+  "notes": "Poem fits. Added Khayr Bey's desertion, the uncertain cause of the sultan's death and the captured caliph. Region narrowed to northern Syria.",
+  "check": [
+   "Exact cause of Qansuh al-Ghawri's death (stroke, fall or wound; sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Mamluk horseman's view: the furusiyya training, the despised guns, Khayr Bey's wing riding away, and the old sultan vanishing in the dust.",
+  "original_sha256": "0d84b9f1f2d5b6d69eccad9c46882c9cf1aa829c58bf32c943fd6d5144e865e3",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Syria (Marj Dabiq, north of Aleppo)"
+    },
+    "description": {
+     "original": "Selim defeats the Mamluks at Marj Dabiq; Syria falls to the Ottomans and the old sultan dies on the field.",
+     "corrected": "Selim I defeats the Mamluks at Marj Dabiq in 1516 after the governor of Aleppo deserts; Sultan Qansuh al-Ghawri dies on the field and Syria falls."
+    }
+   },
+   "reason": "Battle took place in Syria; region corrected from Ottoman Empire. Short description adds Khayr Bey's desertion.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2322": {
+  "title": "An Island of Reason",
+  "fit": "fits",
+  "notes": "Poem fits. Clarified it was printed in Leuven in the Netherlands, in Latin, with Erasmus's help; added the slaves and other unsettling features of Utopia. Region set to England and the Low Countries.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the printing in Leuven, the made-up alphabet and map, the sheep that eat men, and the riddle of whether More meant it, rather than a simple 'perfect commonwealth'.",
+  "original_sha256": "d822d3db2a7b84edbf67d0dc62b5188cc30c7c74d0280af25098ca450cdb9c06",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England and the Low Countries (London, Leuven, Antwerp)"
+    },
+    "description": {
+     "original": "Thomas More publishes Utopia, dreaming of a perfect commonwealth on an imaginary island.",
+     "corrected": "Thomas More's Latin Utopia is printed at Leuven in 1516 with Erasmus's help, describing an imaginary island with common property and toleration."
+    }
+   },
+   "reason": "Book was printed in Leuven in the Netherlands; region widened. Short description adjusted.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2323": {
+  "title": "The Spark at Wittenberg",
+  "fit": "minor",
+  "notes": "Posting on the door hedged (Iserloh against Rörer's note; most now think it probable). Clarified the theses were Latin debate points sent with a letter to Albrecht, and that Luther still accepted the pope in 1517. Region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the letter to the archbishop, the Latin theses meant for debate, the possible hammer, and the printers who took the matter out of Luther's hands; 'set Europe alight' made a consequence, not the intent.",
+  "original_sha256": "1c3355bdf2230b40707a8039461e1f11e059fb17c43fe59b096206c7b8b7fa19",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Wittenberg, electoral Saxony)"
+    },
+    "description": {
+     "original": "Martin Luther posts 95 theses against indulgences at Wittenberg and sets Europe alight.",
+     "corrected": "Martin Luther sends ninety-five Latin theses against indulgences to the archbishop of Mainz on 31 October 1517 and probably posts them at Wittenberg."
+    }
+   },
+   "reason": "Short description hedges the posting and names the letter to Albrecht. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2324": {
+  "title": "The Fall of the Mamluks",
+  "fit": "minor",
+  "notes": "Poem's 'Mecca answers to Istanbul' kept, as the Sharif submitted in 1517. Any implication of a formal caliphate transfer avoided and noted as later legend. Added Ridaniya, street fighting, and Tuman Bay's capture and execution. Region narrowed.",
+  "check": [
+   "Exact day of Tuman Bay's execution in April 1517 (sources vary by a few days)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cairene's view through Ibn Iyas's grief: the trenches at Ridaniya, the street fighting, the last sultan at Bab Zuwayla, and the keys of Mecca brought north.",
+  "original_sha256": "25c00abb419348f6693af6c8a58cd26148205a47a3dfd474411fb5ed2e0c0c2a",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Cairo and Ridaniya) and the Hijaz"
+    },
+    "description": {
+     "original": "Selim rides into Cairo; the Mamluk sultans are finished, and Mecca answers to Istanbul.",
+     "corrected": "Selim I defeats the last Mamluk sultan at Ridaniya and takes Cairo in 1517; Tuman Bay is hanged at Bab Zuwayla and the Sharif of Mecca submits."
+    }
+   },
+   "reason": "Short description names Ridaniya and Tuman Bay; region adds the Hijaz.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2325": {
+  "title": "The Licenses of Chains",
+  "fit": "minor",
+  "notes": "'First mass shipments' clarified: the 1518 licence first permitted direct shipment from Africa; Africans had been taken to the Caribbean via Spain since 1501. Volume of early voyages uncertain. Added Las Casas's and the Jeronymites' role and the later asiento. Region set to Spain, West Africa and the Caribbean.",
+  "check": [
+   "Date and size of the first direct voyages from Africa under this licence (research ongoing)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as the licence itself being drafted and sold on: the clerk's numbers, the courtier who never sails, the Genoese buyers, and the unnamed people on the far coast, with no invented details of a voyage.",
+  "original_sha256": "b510f5a0c181f4f55afb0dadc49413982eb0f6bfdd151ee6acf258c5e2d7c041",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Atlantic (Spain, West Africa and the Spanish Caribbean)"
+    },
+    "description": {
+     "original": "Spain licenses the first mass shipments of enslaved Africans to the Americas — the slave trade's machinery begins.",
+     "corrected": "Charles I licenses Laurent de Gorrevod in 1518 to ship four thousand enslaved Africans directly from Africa to the Spanish Indies, starting the direct transatlantic trade there."
+    }
+   },
+   "reason": "Short description clarifies the licence allowed direct shipment from Africa; 'first mass shipments' removed. Region detailed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2326": {
+  "title": "Cortés Gets His Orders",
+  "fit": "fits",
+  "notes": "Poem fits. Added the instructions of 23 October 1518, the rush to sail on 18 November, the debts, and the limits of his licence. Region narrowed.",
+  "check": [
+   "Exact size of the fleet and company (sources vary, about 500 to 550 soldiers)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the governor's suspicion, the jester's warning remembered by Bernal Díaz, the debts, the butcher's meat taken at night and the dawn departure from Santiago.",
+  "original_sha256": "b843e4b32157d501640132656bcfeedccdcfb77c8ef4d36d14dc12487f384ecd",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Cuba",
+     "corrected": "Cuba (Santiago de Cuba, Trinidad and Havana)"
+    },
+    "description": {
+     "original": "Hernán Cortés receives command of the expedition to Mexico's mainland.",
+     "corrected": "Governor Velázquez gives Hernán Cortés command of a trading and exploring expedition in October 1518; Cortés sails early before he can be replaced."
+    }
+   },
+   "reason": "Short description adds the scope of the licence and the early sailing. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2327": {
+  "title": "The Round-the-World Gamble",
+  "fit": "fits",
+  "notes": "Poem fits. Added the two departure dates, the many nations aboard, the Tordesillas problem and the Castilian captains' distrust. Region narrowed to Seville and Sanlúcar.",
+  "check": [
+   "Exact number of men who sailed (lists vary, about 240 to 270)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around communion at Triana, the polyglot crew, Portuguese spies on the quay, the distrustful Castilian captains and a commander who thinks the Spice Islands are near, with irony about how far they truly are.",
+  "original_sha256": "9c3b383ee0ad0308da538208d44e1e5f7832566c866bec933dd1bd9ca4080159",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Seville and Sanlúcar de Barrameda)"
+    },
+    "description": {
+     "original": "Magellan sails from Seville with five ships to find the westward way to the Spice Islands.",
+     "corrected": "Magellan's five ships and a crew of many nations sail from Seville in August 1519 to find a western route to the Spice Islands."
+    }
+   },
+   "reason": "Short description adds the crew; region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2328": {
+  "title": "The Stranger on the Shore",
+  "fit": "minor",
+  "notes": "Poem's framing kept but the Quetzalcoatl belief, the burned ships and the lone conqueror story avoided. Added Malintzin and Aguilar, Cempoala, Tlaxcala and Cholula. Region narrowed.",
+  "check": [
+   "Exact landing date (21 or 22 April 1519; sources differ slightly)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Malintzin's voice, translating between Moctezuma's envoys and Cortés, choosing words for both sides, with the Totonac grievance and the grounded ships.",
+  "original_sha256": "e7696f7acb04656e7eea10d82bb90eb98ea07135192cc71280a8f320ee315832",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Gulf coast at Veracruz and Cempoala)"
+    },
+    "description": {
+     "original": "Cortés lands at Veracruz and marches inland toward Tenochtitlan with native allies at his side.",
+     "corrected": "Cortés lands on the Gulf coast in April 1519; with Malintzin interpreting and Totonac and later Tlaxcalan allies, he marches toward Tenochtitlan."
+    }
+   },
+   "reason": "Short description credits Malintzin and Indigenous allies. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2329": {
+  "title": "The Night of Sorrows",
+  "fit": "minor",
+  "notes": "Short description reframed: the Mexica rose after Alvarado's Toxcatl massacre. Added Moctezuma's disputed death, the dispute over the night and over Spanish losses, and the Mexica view. Region narrowed.",
+  "check": [
+   "Spanish and allied losses (Cortés says about 150 Spaniards; others 600 or more)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Mexica canoe warrior's view: the dancers killed at Toxcatl, the woman at the water who raised the alarm in the Florentine Codex, the gold that drowned its carriers, and the morning in the city.",
+  "original_sha256": "cb2cafe33e9268e84543b6b261d8a256df6128ae2458d0c3de68007abd64b883",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Tenochtitlan and the Tlacopan causeway)"
+    },
+    "description": {
+     "original": "The Mexica rise against the Spaniards; Cortés's men flee Tenochtitlan in a night of slaughter.",
+     "corrected": "After Alvarado's massacre at the Toxcatl festival and Moctezuma's death, the Mexica drive the Spaniards and their allies out of Tenochtitlan on the night of 30 June 1520."
+    }
+   },
+   "reason": "Short description adds the Toxcatl massacre that provoked the rising. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2330": {
+  "title": "The Bull in the Fire",
+  "fit": "minor",
+  "notes": "'Bull of excommunication' corrected: Exsurge Domine threatened excommunication; the formal excommunication bull came on 3 January 1521. Added the canon law books, Melanchthon's notice and the student procession. Region narrowed.",
+  "check": [
+   "Luther's exact words at the fire (reported in Latin by later accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student's view: Melanchthon's notice, the frozen morning by the carrion pit, the canon law books going in first, the bull thrown in, and the student parade, correcting the excommunication wording.",
+  "original_sha256": "cb8a4be267b55f4e5c87ebf20655843c4c07e07aab9cf870a5ebda2dac282786",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Wittenberg, Elster Gate)"
+    },
+    "description": {
+     "original": "Luther publicly burns the pope's bull of excommunication at Wittenberg's gates — the break with Rome is final.",
+     "corrected": "On 10 December 1520 Luther burns the papal bull Exsurge Domine, which threatened him with excommunication, with books of church law outside Wittenberg's Elster Gate."
+    }
+   },
+   "reason": "Exsurge Domine threatened excommunication; it was not the bull of excommunication. Short description corrected.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2331": {
+  "title": "The Field of Cloth of Gold",
+  "fit": "fits",
+  "notes": "Poem fits. Added Wolsey's role, the temporary palace, the meetings with Charles V before and after, and that the wrestling story is from a French memoir. Region narrowed to the Pale of Calais.",
+  "check": [
+   "The wrestling bout (reported by Fleuranges; not mentioned in English accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the canvas palace painted to look like brick and stone, the fountain of wine, the wrestling bout, Wolsey's Mass, and the king riding off to meet the emperor, rather than a simple 'scheming' close.",
+  "original_sha256": "de746ecebc29eafa53ea4da23d7c315dc7a78771de063398f31ee79e7b67af36",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Pale of Calais, between Guînes and Ardres)"
+    },
+    "description": {
+     "original": "Henry VIII and Francis I feast in tents of gold outside Calais — then return to scheming against each other.",
+     "corrected": "Henry VIII and Francis I meet near Calais in June 1520 for two weeks of tournaments and feasts arranged by Wolsey, then drift toward war."
+    }
+   },
+   "reason": "Meeting took place in the English Pale of Calais; region clarified. Short description adds Wolsey.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2332": {
+  "title": "The Magnificent",
+  "fit": "fits",
+  "notes": "Poem fits. Clarified that Magnificent is a European name and Kanuni an Ottoman one; added the uncertain birth date, Contarini's description and the debate over the golden age and decline. Region narrowed.",
+  "check": [
+   "Suleiman's birth date (November 1494 or April 1495)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the secret death of Selim, the ride from Manisa, the peaceful accession with no brothers, his poet name Muhibbi and the two names Europe and his subjects would give him.",
+  "original_sha256": "d3d60d97eabfede91dc1ba7e49911f3160f063589b5cfc1d740fa5924ffacf09",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Ottoman Empire (Istanbul, from Manisa)"
+    },
+    "description": {
+     "original": "Twenty-five-year-old Suleiman takes the Ottoman throne for a reign of nearly half a century.",
+     "corrected": "Suleiman, Selim's only son, takes the Ottoman throne in September 1520 at about twenty-five; his reign of nearly forty-six years begins without a civil war."
+    }
+   },
+   "reason": "Short description adds the peaceful succession. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2333": {
+  "title": "The Stand at Worms",
+  "fit": "minor",
+  "notes": "'Here I stand' hedged: early printed versions include it but many historians think it was added; the reliable transcripts end 'God help me, Amen.' Added Charles's own statement of 19 April and the Wartburg. Region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the table of books, the night of prayer, the answer in German and Latin, the emperor's reply, and the words historians are sure of, leaving 'Here I stand' as what the printers added.",
+  "original_sha256": "b84dfa8c79e90839f5fe0ff87dff0162c12bcb28ee8febd0b31d608707ddc017",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Worms)"
+    },
+    "description": {
+     "original": "Hauled before the emperor at Worms, Luther refuses to recant: \"Here I stand.\"",
+     "corrected": "Before Charles V at Worms in April 1521, Luther refuses to recant unless shown wrong by scripture or reason; the words 'Here I stand' may be a later addition."
+    }
+   },
+   "reason": "Short description hedges the 'Here I stand' quotation. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2334": {
+  "title": "The Fall of Tenochtitlan",
+  "fit": "minor",
+  "notes": "'An empire passes into Spanish hands' broadened: Indigenous allies did most of the fighting and kept local power. Added smallpox, the brigantines, Cuauhtemoc's capture and the disputed death toll. Region narrowed.",
+  "check": [
+   "Death toll of the siege (estimates range widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the voice of a Tlatelolco survivor, echoing the Nahua laments: the starving city, the brigantines, the sickness, Cuauhtemoc's canoe and the allied armies, replacing the original's Spanish frame.",
+  "original_sha256": "6aa0e5f628e1ee8d427c31845ca22aa38c8f561f5859856ea8c116dcf78838ff",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Tenochtitlan and Tlatelolco, Lake Texcoco)"
+    },
+    "description": {
+     "original": "After a brutal siege the Mexica capital falls; an empire passes into Spanish hands.",
+     "corrected": "After an eighty-day siege by Spanish soldiers and tens of thousands of Indigenous allies, Tenochtitlan falls on 13 August 1521 and Cuauhtemoc is captured."
+    }
+   },
+   "reason": "Short description credits Indigenous allies and names Cuauhtemoc. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2335": {
+  "title": "The Last Harbor",
+  "fit": "minor",
+  "notes": "'Skirmish' kept; added Lapulapu's role, Magellan's demand for submission, the wade over the reef, the Cebu massacre after, and the first Mass site debate. Region narrowed.",
+  "check": [
+   "Number of Lapulapu's warriors (Pigafetta's figure of about 1,500 cannot be checked)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Mactan warrior's view: the strangers wading in the shallows, the burning huts, the captain who refuses help, and his death in the water, with Lapulapu's refusal at the centre.",
+  "original_sha256": "a67140c50a21b1c3755e58ec14ec4f191272f3af31cf9dae3e80b95d617423cf",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Philippines",
+     "corrected": "Philippines (Mactan, off Cebu)"
+    },
+    "description": {
+     "original": "Magellan dies in a skirmish on Mactan; his expedition sails on without him.",
+     "corrected": "Lapulapu's warriors defeat Magellan's landing party on Mactan on 27 April 1521; Magellan is killed and his expedition sails on without him."
+    }
+   },
+   "reason": "Short description names Lapulapu. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2336": {
+  "title": "Belgrade Falls",
+  "fit": "fits",
+  "notes": "Poem fits. Added Šabac, the 1456 memory, Hungary's weakness, the deportation of Serbian inhabitants and the alternative date. Region set to Serbia (then Hungarian-held).",
+  "check": [
+   "Name of the commander of the Belgrade garrison in 1521 (not reliably established in sources consulted)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a garrison soldier's view: the memory of Hunyadi's victory, the letters to Buda unanswered, the mines and the blown tower, the surrender, and the march of townspeople to Istanbul.",
+  "original_sha256": "7619f60f58e90bbd2f72ead865d88d3adff0b4d51ee573c5072a57d6428a2401",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Serbia (Belgrade, then held by Hungary)"
+    },
+    "description": {
+     "original": "Suleiman takes Belgrade, the white fortress guarding the road to Hungary.",
+     "corrected": "Suleiman takes Hungarian-held Belgrade in August 1521, his first campaign, opening the Danube road into Hungary."
+    }
+   },
+   "reason": "Belgrade is in modern Serbia; region corrected from 'Balkans'. Short description adjusted.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2337": {
+  "title": "The First Circle",
+  "fit": "fits",
+  "notes": "Poem fits. Added Elcano, the eighteen survivors, the men left at Cape Verde, the Trinidad's fate, and Pigafetta's lost day. Region set to Spain (Sanlúcar and Seville).",
+  "check": [
+   "Exact numbers who sailed and who survived by other routes (sources vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the barefoot candle procession, the lost day, the hold of cloves, the men left behind at Cape Verde and in the Moluccas, and Elcano's coat of arms.",
+  "original_sha256": "58cd44f1cd8070afdcb2e99097376e1a2a91388fd514cb6d7c3e833f45a7fb57",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "World",
+     "corrected": "Spain (Sanlúcar de Barrameda and Seville), after the first circumnavigation"
+    },
+    "description": {
+     "original": "The Victoria staggers into Seville — the first ship to sail around the entire Earth.",
+     "corrected": "The Victoria, under Juan Sebastián Elcano, reaches Spain in September 1522 with eighteen survivors, the first ship to sail around the whole earth."
+    }
+   },
+   "reason": "Region 'World' replaced with the place of arrival. Short description names Elcano and the survivors.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2338": {
+  "title": "Rhodes Falls",
+  "fit": "fits",
+  "notes": "Poem fits. Added the September assault, the countermining engineer, the terms and the knights' later move to Malta. Region set to Greece (Rhodes).",
+  "check": [
+   "Size of the Ottoman army (contemporary figures exaggerated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a knight's view: the tongues guarding their walls, the miners underground, the September assault, the hard choice of terms, and the New Year departure with the relics.",
+  "original_sha256": "115222fb796d20a203daa0189221e6175ae0eb13e6274d963090d5282fa5b4ad",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mediterranean",
+     "corrected": "Greece (Rhodes, Dodecanese)"
+    },
+    "description": {
+     "original": "Suleiman takes Rhodes from the Knights Hospitaller after a six-month siege, and lets them sail away with honor.",
+     "corrected": "Suleiman takes Rhodes from the Knights Hospitaller after a six-month siege in 1522 and lets them sail away with honour."
+    }
+   },
+   "reason": "Region 'Mediterranean' narrowed to Rhodes. Short description kept close to the original.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2339": {
+  "title": "The Liberator King",
+  "fit": "minor",
+  "notes": "'Crowned king' corrected: elected 6 June 1523 at Strängnäs, crowned only in January 1528 at Uppsala. Added the Bloodbath, Lübeck's loans, and the caution about Peder Svart's legends. Region narrowed.",
+  "check": [
+   "Number executed in the Stockholm Bloodbath (sources give about 80 to 100)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the election in Strängnäs, the memory of the Bloodbath, the Lübeck debts, the Dalarna ski legend told as legend, and the Midsummer entry into Stockholm.",
+  "original_sha256": "8a17711faec6a93e381e4df3eba555ec6daaca867683c1346b0d8b609960136e",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Sweden",
+     "corrected": "Sweden (Strängnäs and Stockholm)"
+    },
+    "description": {
+     "original": "Gustav Vasa drives out the Danes and is crowned king of a free Sweden.",
+     "corrected": "After the Stockholm Bloodbath and a revolt from Dalarna, Gustav Vasa is elected king of Sweden on 6 June 1523, ending the Kalmar Union; he is crowned only in 1528."
+    }
+   },
+   "reason": "Gustav was elected in 1523 and crowned in 1528; short description no longer says 'crowned' in 1523. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2340": {
+  "title": "The Peasants Rise",
+  "fit": "fits",
+  "notes": "Poem fits. 'Fired by the Reformation' broadened to include long-standing grievances, earlier revolts and the princes' new demands. Added Stühlingen, the Twelve Articles, and the dispute over the start date. Region narrowed.",
+  "check": [
+   "Stühlingen tradition that the countess demanded snail shells be gathered on a holiday (reported in chronicles; possibly embellished)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Twelve Articles read aloud in a village: the pastor, the woods, the fish, the death tax, serfdom, and the promise to yield to scripture, rather than a general call to arms.",
+  "original_sha256": "df3c1882a6f2637b992bf769d901d2b0626e9e92b19641b687a82a0761a6d381",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Black Forest, Upper Swabia and Memmingen)"
+    },
+    "description": {
+     "original": "Fired by the Reformation, German peasants take up arms against their lords.",
+     "corrected": "Starting at Stühlingen in 1524, German peasants and townspeople rise against their lords, and in March 1525 adopt the Twelve Articles at Memmingen."
+    }
+   },
+   "reason": "Short description adds Stühlingen and the Twelve Articles, and names longer grievances. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2341": {
+  "title": "The Hammer of Pavia",
+  "fit": "fits",
+  "notes": "Poem fits. Added the hunting park, the masked artillery as a traditional view, the leading commanders and the real wording of Francis's letter. Region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Spanish arquebusier's view in the hedges of Mirabello park: the dawn breach in the wall, the king's charge, the volley, the Swiss breaking, the king on foot, and his letter home.",
+  "original_sha256": "6dc143768fea87dc5430e46f0a6ca031ef61ae961b58aaff71005b371c819112",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Pavia, Lombardy)"
+    },
+    "description": {
+     "original": "Imperial troops crush France at Pavia and drag King Francis I off as a prisoner.",
+     "corrected": "Imperial and Spanish forces crush the French army at Pavia on 24 February 1525 and capture King Francis I."
+    }
+   },
+   "reason": "Short description adjusted; region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2342": {
+  "title": "The Peasants Broken",
+  "fit": "fits",
+  "notes": "Poem fits. Added Böblingen and Saverne, the uncertainty of the death toll and the sequence of Luther's two pamphlets. Region narrowed.",
+  "check": [
+   "Total deaths in the Peasants' War (about 70,000 to 100,000 is often given; no reliable count)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Frankenhausen: the wagon fort on the hill, Müntzer's sermon, the rainbow banner, the princes' guns, the rout into the town, and Luther's pamphlet arriving after the dead, rather than a general statement.",
+  "original_sha256": "3cc4b95fb9d4797eac704825de06ed5e2ef6513c4f64d766d1d80f44eec6f8a3",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Frankenhausen in Thuringia, Württemberg, Franconia)"
+    },
+    "description": {
+     "original": "The Peasants' War is drowned in blood; Luther turns on the rebels he once inspired.",
+     "corrected": "The princes destroy the peasant armies in May 1525 at Böblingen and Frankenhausen; Müntzer is executed, and Luther urges the lords to strike the rebels down."
+    }
+   },
+   "reason": "Short description names the battles and Luther's pamphlet. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2343": {
+  "title": "The Tiger's Descent",
+  "fit": "fits",
+  "notes": "Poem fits. Added the cart barrier learned from the Ottomans, the flanking tactics, Babur's exaggerated numbers, and the later name Mughal. Region narrowed.",
+  "check": [
+   "Army sizes at Panipat (Babur's figures likely exaggerated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Babur's diarist voice: the carts tied with rawhide, the gunners, the flanking riders, the elephants turning, the dead sultan, and his longing for Kabul's melons.",
+  "original_sha256": "a31a25965925be15ae17d9a49d5a10fa7760fc1d6c5fdef7ec544e6018d71075",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Panipat, north of Delhi, now Haryana)"
+    },
+    "description": {
+     "original": "Babur's small army smashes the Delhi Sultanate at Panipat — the Mughal Empire is born.",
+     "corrected": "Babur, ruler of Kabul, defeats Sultan Ibrahim Lodi at Panipat on 21 April 1526 with guns and flanking cavalry, founding the Mughal Empire."
+    }
+   },
+   "reason": "Short description adds guns and flanking cavalry. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2344": {
+  "title": "The Field of Mohács",
+  "fit": "fits",
+  "notes": "Poem fits. Added the absent Zápolya army, the leading prelates killed, Brodarics's eyewitness account and the disputed army sizes. Region narrowed.",
+  "check": [
+   "Army sizes and numbers of dead (estimates vary widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the view of István Brodarics, the chancellor who survived: the council's quarrel, the archbishop's decision to fight, the charge into the guns, the king's flight and death in the stream.",
+  "original_sha256": "ddefbe65a7765f9c5e36ef1cab8271a9568013a23ea9dfacd61df91a3b38fec7",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Hungary",
+     "corrected": "Hungary (Mohács, southern Hungary)"
+    },
+    "description": {
+     "original": "Suleiman destroys Hungary's army in two hours at Mohács; a kingdom dies in an afternoon.",
+     "corrected": "Suleiman destroys the Hungarian army at Mohács on 29 August 1526 in about two hours; King Louis II drowns fleeing, and Hungary is soon divided."
+    }
+   },
+   "reason": "Short description adds the king's death and Hungary's division. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2345": {
+  "title": "The Princes' Peace",
+  "fit": "minor",
+  "notes": "'Lets each German prince choose his land's faith' clarified: the recess deferred enforcing the Edict of Worms, leaving each estate to act as it could answer to God and the emperor; it was read as permission. Added the Ottoman and League of Cognac pressures. Region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the drafting of the recess: the clerks, the absent emperor, the news from Hungary and Italy, and the single sentence each side would read its own way.",
+  "original_sha256": "d045bc2cfb618f51a76ed836c577156216bde92ee031b27b1e4c1a611ca83dca",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Speyer, Holy Roman Empire)"
+    },
+    "description": {
+     "original": "The Diet of Speyer lets each German prince choose his land's faith — for now, the wars pause.",
+     "corrected": "The Diet of Speyer's recess of 1526 leaves each estate to act on the Edict of Worms as it can answer to God and the emperor, which Lutheran princes read as leave to reform."
+    }
+   },
+   "reason": "Short description corrected: the recess deferred enforcement of the Edict of Worms rather than formally granting a choice of faith. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2346": {
+  "title": "The Sack of Rome",
+  "fit": "fits",
+  "notes": "Poem fits. 'Loot Rome for days' extended: the worst violence lasted more than a week and occupation continued until February 1528. Added Bourbon's death, the Swiss Guard and the Passetto. Region narrowed.",
+  "check": [
+   "Number of Swiss Guards killed (often given as 147 of 189) and total deaths."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Roman defender on the walls: the fog, Bourbon falling from his ladder, the pope running along the Passetto, the Swiss on the steps, and the months of looting and plague.",
+  "original_sha256": "5b8630aa83383e1abca366bc9698fc9d7b283812928fe0ca63cc60921f56e2c1",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Rome, the Borgo and Castel Sant'Angelo)"
+    },
+    "description": {
+     "original": "Mutinous imperial soldiers loot Rome for days; the Renaissance's proudest city is stripped bare.",
+     "corrected": "Mutinous, unpaid imperial soldiers storm and sack Rome from 6 May 1527; Pope Clement VII flees to Castel Sant'Angelo and the occupation lasts months."
+    }
+   },
+   "reason": "Short description: occupation lasted months, not days. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2347": {
+  "title": "The King's Great Matter",
+  "fit": "fits",
+  "notes": "Poem fits. Added the secret tribunal of May 1527, the Leviticus and Deuteronomy argument, the pope's captivity and the dispute over when Henry's doubts began. Region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Catherine's voice: Henry telling her in June that they must part, the Leviticus verse against her own testimony about Arthur, the pope in her nephew's hands, and her refusal.",
+  "original_sha256": "a7889eee32844753e4d4c611529e43b5576aad38c84c3f7ba23279febd38268d",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster, Greenwich and London)"
+    },
+    "description": {
+     "original": "Henry VIII asks the pope to annul his marriage to Catherine of Aragon — the King's Great Matter begins.",
+     "corrected": "In 1527 Henry VIII seeks to annul his marriage to Catherine of Aragon, starting with a secret tribunal at Westminster; the King's Great Matter begins."
+    }
+   },
+   "reason": "Short description names the secret tribunal. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2348": {
+  "title": "The Narváez Ruin",
+  "fit": "minor",
+  "notes": "'Only four men walk out alive' clarified: four of those who went ashore reached Mexico in 1536; a few others survived by other routes. Added the hurricane, the landing-place debate, Estevanico and Cabeza de Vaca's changed views. Region extended to the Gulf coast and Texas.",
+  "check": [
+   "Landing place (Tampa Bay most commonly proposed; debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Cabeza de Vaca's voice: the decision to leave the ships, the Apalachee arrows, the forge made from stirrups and crossbows, the horse-hide boats, and the long walk west ahead, naming the four survivors.",
+  "original_sha256": "fb0ad2f1792f11730788487ab650f55872daadac8f64f965231f2dcfdfe89ac5",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Florida",
+     "corrected": "Florida and the Gulf coast to Texas"
+    },
+    "description": {
+     "original": "Pánfilo de Narváez's expedition collapses in Florida; only four men will walk out alive.",
+     "corrected": "Pánfilo de Narváez's expedition collapses in Florida and on the Gulf coast in 1528; only four of those who went ashore reach Mexico, eight years later."
+    }
+   },
+   "reason": "Short description clarifies the four survivors were those who went ashore. Region extended to the Gulf coast and Texas.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2349": {
+  "title": "The Ladies' Peace",
+  "fit": "fits",
+  "notes": "Poem fits. 'Peace made by women while kings made war' softened: the kings were exhausted and set the terms; the women negotiated them. Added the ransom, the hostage princes and the marriage. Region narrowed.",
+  "check": [
+   "The passage between the two houses (a common tradition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the two women in neighbouring houses, their long acquaintance and family link, the hostages, the ransom counted out, and the boys waiting in a Spanish castle.",
+  "original_sha256": "3eb04e09a1f964cd0eb4f2655aa29267291618e18e80f519e5322bf4bbc7167f",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Europe",
+     "corrected": "France (Cambrai, then an imperial city)"
+    },
+    "description": {
+     "original": "Two royal women sign the Treaty of Cambrai — peace made by women while kings made war.",
+     "corrected": "Louise of Savoy and Margaret of Austria negotiate and sign the Treaty of Cambrai in August 1529, ending a phase of the war between Francis I and Charles V."
+    }
+   },
+   "reason": "Short description notes the kings set the terms. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2350": {
+  "title": "The Gates of Vienna",
+  "fit": "minor",
+  "notes": "Region corrected: Vienna is in Austria, Habsburg territory, not the Ottoman Empire. 'Ottoman high-water mark' hedged: Ottomans besieged Vienna again in 1683 and held much of Hungary. Added the rain, the left-behind guns, the mining war and the disputed start date.",
+  "check": [
+   "Start date of the siege (23 to 27 September 1529; sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Viennese defender's view: the burned suburbs, the mines heard underground, water bowls on drums, the old count on the wall, the last assault, and the snow that came early.",
+  "original_sha256": "e1cf59ea1d87d6d4985ab956ab0e8c02a3ad5fae4cb6801708c317b46a9e9a12",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Austria (Vienna, Habsburg lands)"
+    },
+    "description": {
+     "original": "Suleiman's army reaches Vienna, but winter and high walls turn it back — the Ottoman high-water mark.",
+     "corrected": "Suleiman besieges Vienna from late September to mid October 1529; rain, distance, mines and stubborn defenders force him to withdraw before winter."
+    }
+   },
+   "reason": "Vienna was Habsburg, not Ottoman; region corrected. Short description adds the causes of withdrawal.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2351": {
+  "title": "The Name \"Protestant\"",
+  "fit": "minor",
+  "notes": "'The emperor demanded that the Lutherans all recant' corrected: Charles was absent; the Catholic majority revoked the 1526 recess and banned further change; the protesters objected that a majority could not bind conscience. Explained the legal meaning of protestation. Region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the reading of the protestation in the diet, the legal meaning of the word, the six princes and fourteen cities, the quiet acceptance of the Anabaptist decree, and the opponents' nickname.",
+  "original_sha256": "9b5235687a29607a39afd50024ab1e1dda6651e98b3410bc1d994af7b5c14d59",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Speyer, Holy Roman Empire)"
+    },
+    "description": {
+     "original": "Princes who defy the emperor at Speyer earn the name Protestants — the ones who protest.",
+     "corrected": "At the second Diet of Speyer in April 1529, six princes and fourteen cities formally protest that a majority vote cannot bind conscience, and are called Protestants."
+    }
+   },
+   "reason": "The emperor was absent and did not demand recantation; the majority revoked the 1526 recess. Short description corrected. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2352": {
+  "title": "The Confession",
+  "fit": "minor",
+  "notes": "Reader corrected: Christian Beyer, the Saxon chancellor, read the confession aloud; Melanchthon wrote it. Added Luther at the Coburg, the twenty one and seven article structure, the Confutation and the emperor's deadline. Region narrowed. Title kept.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten with Melanchthon listening while Beyer reads, the crowd outside the windows, the articles on faith and abuses, Luther waiting at the Coburg, and the emperor's cold response.",
+  "original_sha256": "1807ffe4c84499e7910a86c340f7eafc869b15651f70606dd701973e8a61ff26",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Augsburg, Holy Roman Empire)"
+    },
+    "description": {
+     "original": "Melanchthon reads the Augsburg Confession; Lutheranism gains its founding charter.",
+     "corrected": "On 25 June 1530 the Saxon chancellor reads Melanchthon's Augsburg Confession to Charles V; Lutheranism gains its founding statement of faith."
+    }
+   },
+   "reason": "Christian Beyer, not Melanchthon, read the confession; short description corrected. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
+ },
+ "2353": {
+  "title": "The Virgin of Guadalupe",
+  "fit": "minor",
+  "notes": "Poem kept as tradition but now framed as tradition; added the gap between the traditional date of 1531 and the first full written accounts of 1648-1649, the 1550s shrine, Zumárraga's silence, and the scholarly debate. YAML date marked traditional. Region narrowed.",
+  "check": [
+   "Authorship and date of the Nican mopohua (traditionally Antonio Valeriano; debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Nahua storyteller telling the tradition in the manner of the Nican mopohua, with the Virgin's gentle Nahuatl, the bishop's doubt, the roses in the tilma, and an honest closing note that the story was written down later.",
+  "original_sha256": "bbb570e600ad5c8e4d87dd56215671e44b3f2bbaca4cb388b34c91fa522aeb22",
+  "reviewed": "2026-12-04",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1531 CE",
+     "corrected": "1531 CE (traditional; first full accounts 1648 to 1649)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Tepeyac, north of Mexico City)"
+    },
+    "description": {
+     "original": "An Indian convert reports a vision of Mary on Tepeyac hill; a new shrine rises and millions will come.",
+     "corrected": "Tradition holds that in December 1531 Mary appeared to the Nahua convert Juan Diego on Tepeyac hill; the first full written accounts date from 1648 and 1649."
+    }
+   },
+   "reason": "Date marked as traditional; earliest full accounts 1648-1649. Short description reframed as tradition. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2314-2353 (delegated run)"
+  }
  }
 }
