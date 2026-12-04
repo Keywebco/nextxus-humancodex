@@ -5333,5 +5333,1113 @@
   "poem_change": "Rewritten in the voice of a Venetian sailor: the night before, the bells and the procession, the assault at dawn, Giustiniani carried off, the breach, the emperor lost in the crowd, and escape by ship.",
   "original_sha256": "596c6dd55c529e70bda7c49b986e7626956a2a2968bc90b2c33931ea61afe5da",
   "reviewed": "2026-12-03"
+ },
+ "2234": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Castillon, Gascony)"
+    },
+    "description": {
+     "original": "Castillon falls — the Hundred Years' War ends; England keeps only Calais.",
+     "corrected": "At Castillon in July 1453 French guns and cavalry destroy Talbot's army; Bordeaux falls and England is left with Calais, though no treaty ever formally ends the Hundred Years' War."
+    }
+   },
+   "reason": "No treaty ended the war; the 1453 end is a convention. Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Hundred Years End",
+  "fit": "minor",
+  "notes": "No treaty ended the war; the name Hundred Years War and the 1453 end date are later conventions (Picquigny 1475, Calais to 1558, title to 1801). Talbot's attack was mainly men-at-arms and archers charging a fortified gun park; Breton cavalry finished it. 'The longbow's century was over' hedged. Region narrowed.",
+  "check": [
+   "Number of French guns at Castillon (chronicle figures of about three hundred include small pieces)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the charge into the gun park, Talbot's death and the surrender of Bordeaux, with the war ending in silence rather than a treaty; removed the claim that both crowns were worthless and the closing restatement.",
+  "original_sha256": "134107ff679740563e798dfe175852ccac0d9080ad1c1b9eb1773ca1f72bac53",
+  "reviewed": "2026-12-03"
+ },
+ "2235": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1454 CE",
+     "corrected": "1454 to 1455 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Lodi, Lombardy)"
+    },
+    "description": {
+     "original": "The Italian states agree to the Peace of Lodi — forty years of calm, and the Renaissance at full flower.",
+     "corrected": "Milan and Venice make peace at Lodi in April 1454, and the Italic League of 1454 to 1455 binds the five leading Italian powers in a fragile balance that lasts, with wars inside it, until 1494."
+    }
+   },
+   "reason": "Lodi was signed by Milan and Venice; the league followed into 1455. Date widened, region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Peace of Lodi",
+  "fit": "minor",
+  "notes": "Only Milan and Venice signed at Lodi (April 1454); Florence, Naples and the Pope joined the league later in 1454 to 1455. 'Forty years of calm' qualified: Pazzi War, War of Ferrara. Date widened to 1454 to 1455.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Venetian secretary at Lodi: only two signatures at the table, the league that followed, the balance as a scale of weights, and the wars that still broke out inside the peace.",
+  "original_sha256": "de90081d955871be90001ad82ec9a41c283ce7992b49c110e5ca634060cdc5cb",
+  "reviewed": "2026-12-03"
+ },
+ "2236": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (St Albans, Hertfordshire)"
+    },
+    "description": {
+     "original": "York and Lancaster clash at St Albans — the Wars of the Roses begin, cousin against cousin.",
+     "corrected": "At St Albans in May 1455 York and the Nevilles attack the king's household; Somerset is killed and Henry VI wounded, and many date the Wars of the Roses from here."
+    }
+   },
+   "reason": "Short description restates the battle accurately; start of the wars debated. Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Roses' First Blood",
+  "fit": "minor",
+  "notes": "The battle was short and small; 'nobility methodically exterminating itself' is an older view now challenged (McFarlane, Pollard). The wars were intermittent, start date debated (1455 or 1459). The roses label is later; red rose largely Tudor.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a St Albans townsman: barricades in the street, Warwick's men coming through the gardens, Somerset dead at the Castle inn, the wounded king in a tanner's house, and York kneeling to him.",
+  "original_sha256": "4cf578a66052f5532d24e507948c0da1dca40a77c1288c225159e37dc6af4bcc",
+  "reviewed": "2026-12-03"
+ },
+ "2237": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Hungary",
+     "corrected": "Kingdom of Hungary (Belgrade, now Serbia)"
+    },
+    "description": {
+     "original": "Hunyadi hurls Mehmed's army back from Belgrade — the noon bell still rings for it.",
+     "corrected": "Hunyadi and Capistrano's crusaders break Mehmed II's siege of Belgrade in July 1456; the papal noon bell, ordered before the battle to pray for the crusade, comes to be remembered for the victory."
+    }
+   },
+   "reason": "The noon bell was ordered before the victory. Region set to the Kingdom of Hungary (Belgrade, now Serbia).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Belgrade Holds",
+  "fit": "minor",
+  "notes": "The noon bell was ordered by Callixtus III on 29 June 1456, before the victory, to pray for the crusade; its link to the victory is later memory. 'Every church in the world' and the Angelus identification removed. Hunyadi and Capistrano died within months.",
+  "check": [
+   "Nature of Mehmed's wound (sources differ: thigh or other)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a peasant crusader: the river battle, the friar's preaching, the unordered sortie, the empty camp, the bell ordered before the battle, and Hunyadi's death of plague weeks later.",
+  "original_sha256": "662809c93f3fb6b9168c1e97d0fd5a84a55f8a9a8012d9717e7dac79e7df3e3c",
+  "reviewed": "2026-12-03"
+ },
+ "2238": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c.1457 CE",
+     "corrected": "1455 to 1462 CE"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Mainz, Holy Roman Empire)"
+    },
+    "description": {
+     "original": "Gutenberg's press is seized for debt — his scattered workmen carry the printing secret across Europe.",
+     "corrected": "Fust wins his lawsuit against Gutenberg in 1455 and prints on with Schoeffer; the sack of Mainz in 1462 scatters printers who carry the craft across Europe."
+    }
+   },
+   "reason": "The 1455 lawsuit did not scatter the printers; the 1462 sack of Mainz did. Date widened, region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Printers Scatter",
+  "fit": "minor",
+  "notes": "Conflated the 1455 Fust lawsuit with the 1462 sack of Mainz, which is what scattered many workmen; Fust and Schoeffer kept printing in Mainz (Psalter 1457). Gutenberg's later printing debated. 'Presses in a hundred cities within twenty years' tied to the usual estimate of more than a hundred towns by about 1480. Date widened to 1455 to 1462.",
+  "check": [
+   "Exact sum and terms of the Fust loans as read from the Helmasperger Instrument."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a journeyman: the lawsuit and the new masters, the dated Psalter, the archbishop's sack of the city in 1462, and the men who carried the craft away in their hands.",
+  "original_sha256": "97192ed0b017e4593e7362b73f581aae55140db5ed1e2876f51c95f0ca97fcc6",
+  "reviewed": "2026-12-03"
+ },
+ "2239": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Rome, the Vatican)"
+    },
+    "description": {
+     "original": "The humanist Aeneas Silvius — novelist, poet, diplomat — becomes Pope Pius II.",
+     "corrected": "The humanist Aeneas Silvius Piccolomini, author of the Tale of Two Lovers, poet laureate and diplomat, is elected Pope Pius II in August 1458."
+    }
+   },
+   "reason": "Novel named; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Pope Who Wrote Novels",
+  "fit": "minor",
+  "notes": "His single famous novel is the Tale of Two Lovers (1444), a love story rather than a 'dirty novel'; title kept as a playful label. Ancona death moved to 2249 to avoid overlap. Election story comes from his own Commentaries.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a papal secretary: the vote switch in the conclave, the new name from Virgil, the old love story the cardinals had read, and his later plea to reject Aeneas and accept Pius; Ancona left to 2249.",
+  "original_sha256": "b1138e0260487fb5e3ac0f6248c53b06352532b2680c5f5c8e2c83be72a1ae9e",
+  "reviewed": "2026-12-03"
+ },
+ "2240": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c.1459 CE",
+     "corrected": "c. 1448 to 1459 CE (debated)"
+    },
+    "region": {
+     "original": "Venice",
+     "corrected": "Venice (Murano, monastery of San Michele)"
+    },
+    "description": {
+     "original": "Fra Mauro completes his great circular world map — drawn by a monk who never traveled, from sailors' tales.",
+     "corrected": "Fra Mauro's workshop on Murano makes a great south-up world map from Ptolemy and travellers' reports; a copy goes to Portugal in 1459, and its notes suggest Africa can be sailed around."
+    }
+   },
+   "reason": "Map made over the 1450s, Portuguese copy 1459; Fra Mauro's death and completion debated. Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Monk's World Map",
+  "fit": "minor",
+  "notes": "Removed the invented quotation ('Here the ships of the south sail around Africa'); the map's real inscription reports a ship from India passing a southern cape around 1420. 'Never travelled' hedged (his early life is unknown). Date widened, completion and Fra Mauro's death debated.",
+  "check": [
+   "Exact wording of the inscription about the ship from India near the Cape of Diab."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a lay brother in the workshop: sailors at the gate, Ptolemy questioned, Jerusalem moved off centre, the inscription about the Indian ship, and the copy sent to Portugal.",
+  "original_sha256": "1d80c2d209fb4ba037089b3ee146b140eed0f39c55718240ec3884b4264a3be7",
+  "reviewed": "2026-12-03"
+ },
+ "2241": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Portugal",
+     "corrected": "Portugal (Sagres, the Algarve)"
+    },
+    "description": {
+     "original": "Henry the Navigator dies at Sagres — the man who never sailed far, but sent the world to sea.",
+     "corrected": "Prince Henry of Portugal, later called the Navigator, dies near Sagres in November 1460, deep in debt, having sponsored the Atlantic voyages without sailing on them."
+    }
+   },
+   "reason": "'Navigator' is a later nickname; death near Sagres, in debt. Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Navigator Dies",
+  "fit": "minor",
+  "notes": "Fits its date and place; 'the Navigator' is a later nickname and the Sagres school a myth (see 2193). Added his North African campaigns, his debts, the slave trade and burial at Lagos then Batalha.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a servant at his deathbed: the debts, the hair shirt, the captains' reports, the shared profit of gold and captives, and the ships that went on without him.",
+  "original_sha256": "0d41b7bd26569236d3b0ea86bc0ca19c51b67836e5f119e187b63bb8111ef72b",
+  "reviewed": "2026-12-03"
+ },
+ "2242": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1460 CE",
+     "corrected": "c. 1456 to 1462 CE (debated)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Atlantic (Cape Verde islands)"
+    },
+    "description": {
+     "original": "Diogo Gomes claims the Cape Verde islands — the last safe harbor on the road south.",
+     "corrected": "Portuguese and Italian captains find the uninhabited Cape Verde islands between about 1456 and 1462; who came first is disputed, and Santiago becomes a waystation and slave market."
+    }
+   },
+   "reason": "Discovery credit and dates disputed (Cadamosto 1456; Gomes and Noli about 1460). Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Cape Verde Found",
+  "fit": "minor",
+  "notes": "Discovery credit and date disputed (Cadamosto 1456; Noli and Gomes about 1460); settlement of Santiago from about 1462. 'Ten volcanic jewels' kept but the islands are dry; 'on their way to India' anachronistic for 1460, moved to significance (da Gama 1497). Date widened.",
+  "check": [
+   "Wording of the December 1460 royal charter naming the first islands."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a sailor on the landing: dry hills, no people, goats set loose, the Genoese captain's claim, and the island's later use as a market for captives.",
+  "original_sha256": "10a5e95af11f4daf4db5ff5b5d71469f40cade4961374664fcefca01ae1ea3a4",
+  "reviewed": "2026-12-03"
+ },
+ "2243": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Towton, Yorkshire)"
+    },
+    "description": {
+     "original": "Towton — the bloodiest battle on English soil — makes Edward IV king in a snowstorm of slaughter.",
+     "corrected": "Towton, fought in snow on Palm Sunday 1461, secures Edward IV's crown; the heralds counted about 28,000 dead, a figure modern historians think too high."
+    }
+   },
+   "reason": "28,000 is the heralds' figure; modern estimates lower. Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Towton",
+  "fit": "minor",
+  "notes": "28,000 dead is the herald's count reported in letters; modern estimates lower and uncertain. 'Rivers ran red for days' is legend, hedged. 'Not battles, but exterminations' removed; quarter refused here is reported. Region narrowed.",
+  "check": [
+   "Exact source wording for the no-quarter order before Towton."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Yorkist archer: the snow in the enemy's faces, shooting and stepping back, the long press of hand fighting, Norfolk's arrival, and the Cock Beck choked with the fleeing; ends on the burial pits rather than a restated line.",
+  "original_sha256": "83cae950a7bc4998f1247a3593038a567399081f01810bccb2af0b72fc4854d4",
+  "reviewed": "2026-12-03"
+ },
+ "2244": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Anatolia (Trebizond, now Trabzon, Turkey)"
+    },
+    "description": {
+     "original": "Trebizond, the last Byzantine splinter, surrenders to Mehmed II — Rome's eastern story ends with a signature.",
+     "corrected": "After a short siege Emperor David Komnenos surrenders Trebizond to Mehmed II in 1461, ending the Greek empire of the Pontos; he is executed with his sons in 1463."
+    }
+   },
+   "reason": "There was a short siege; 'with a signature' simplified. Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Trebizond Falls",
+  "fit": "minor",
+  "notes": "There was a siege of some weeks and a negotiated surrender; David was executed in 1463 with sons and a nephew. 'Last splinter of Byzantium' hedged: Theodoro in Crimea lasted to 1475. 'Eleven centuries of Rome' removed from the poem. Region narrowed.",
+  "check": [
+   "Exact day of Trebizond's surrender (August or September 1461)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a monk of Trebizond: the fleet off the harbour, the vizier's terms, the emperor riding out, the boys taken for the palace, the exile, and the later news of the executions.",
+  "original_sha256": "66e5b397e18a8ed5049982df9ccec035f511ce5896950c280540e80316524b3a",
+  "reviewed": "2026-12-03"
+ },
+ "2245": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow)"
+    },
+    "description": {
+     "original": "Ivan III takes Moscow's throne and begins gathering the Russian lands.",
+     "corrected": "Ivan III becomes Grand Prince of Moscow in 1462 and over 43 years brings Novgorod, Tver and other Russian lands under Moscow."
+    }
+   },
+   "reason": "Accurate; region unchanged in substance.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Ivan the Great",
+  "fit": "minor",
+  "notes": "'He never lost a war he started' removed (unsupported). Tribute ended around 1480, not at his accession; Italian Kremlin rebuilding began in the 1470s. 'Gathering of the Russian lands' is a later label.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a chancery clerk: the blind father's funeral, the young prince's patience, the bell of Novgorod taken down, Tver's surrender, the Italians building in brick, and the new title on the charters.",
+  "original_sha256": "eeee4f8a84c8ce7bd4350447cb1ac579fcfdfd5703ab9c5044da90bd32453790",
+  "reviewed": "2026-12-03"
+ },
+ "2246": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1462 CE",
+     "corrected": "c. 1462 to 1469 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Careggi and Florence)"
+    },
+    "description": {
+     "original": "Ficino translates Plato for the Medici — antiquity walks the streets of Florence again.",
+     "corrected": "Cosimo de' Medici sets Marsilio Ficino to translate Hermes and then all of Plato into Latin at Careggi; the first complete Latin Plato is finished by about 1469."
+    }
+   },
+   "reason": "Hermetica first; first complete (not first) Latin Plato. Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Academy Reborn",
+  "fit": "minor",
+  "notes": "Not 'for the first time in a thousand years': Bruni and medieval translators had rendered some dialogues; Ficino made the first complete Latin Plato. Hermetica came first (1463). 'The Republic in council' removed. The 'Academy' was probably an informal circle (Hankins).",
+  "check": [
+   "Exact year of the Careggi house gift (1462 or 1463)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a pupil at Careggi: Hermes translated first, Plato read to the dying Cosimo, Ficino's lute, the birthday banquet for Plato, and the scholarly doubt about whether there was an academy at all.",
+  "original_sha256": "09ad42a883752eed98242c19c46691f876166ea3deded93c071d1f67ae4a09c7",
+  "reviewed": "2026-12-03"
+ },
+ "2247": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Wallachia",
+     "corrected": "Wallachia (near Târgoviște, now Romania)"
+    },
+    "description": {
+     "original": "Vlad the Impaler raids the Sultan's camp by night — missing Mehmed's tent, but shaking an empire.",
+     "corrected": "Vlad the Impaler raids Mehmed II's camp by night in June 1462, missing the sultan's tent; Mehmed finds a field of impaled prisoners at Târgoviște, but Vlad soon loses his throne."
+    }
+   },
+   "reason": "Accurate; added Târgoviște and his loss of the throne. Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Impaler's Night Attack",
+  "fit": "fits",
+  "notes": "Fits; the account rests on hostile or interested sources and numbers are uncertain. Added that the raid hit the viziers' tents, the forest of the impaled at Târgoviște, Radu's takeover and Vlad's arrest by Matthias.",
+  "check": [
+   "Exact date of the night attack (16 to 17 June is most cited)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Wallachian horseman: the torches, the wrong tents, the withdrawal at dawn, the field of stakes the sultan found, and the prince's fall to his own brother.",
+  "original_sha256": "14f5791a83049126335dac83d4219af202d5f1405171bf2d7f85e8f15cb5c6ac",
+  "reviewed": "2026-12-03"
+ },
+ "2248": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Lion King of Songhai",
+     "corrected": "Sunni Ali of Gao"
+    },
+    "date": {
+     "original": "1464 CE",
+     "corrected": "c. 1464 CE (reign c. 1464 to 1492; dates debated)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (Gao, Timbuktu and Djenné, now Mali)"
+    },
+    "description": {
+     "original": "Sunni Ali takes Gao's throne — the Lion King — and an empire rises on the Niger.",
+     "corrected": "Sunni Ali becomes ruler of Songhay at Gao in about 1464 and conquers Timbuktu and Djenné, building an empire on the Niger; Timbuktu's scholars remember him as a tyrant."
+    }
+   },
+   "reason": "'Lion King' is not an attested epithet; retitled. Reign and conquest dates debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Sunni Ali of Gao",
+  "fit": "minor",
+  "notes": "'Lion King' is not an attested epithet; retitled Sunni Ali of Gao (YAML title change logged). Timbuktu was already a centre of learning before him, so 'it would soon carry learning' corrected. Dates of his reign and conquests vary in the sources.",
+  "check": [
+   "Whether any source gives Sunni Ali an epithet meaning lion."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Niger boatman: the canoe fleet, Timbuktu taken from the Tuareg, the scholars fleeing, the long siege of Djenné, the king remembered two ways, and his drowning.",
+  "original_sha256": "88621aa5d28393315553e5ed40a54ea9ede6b98f44c68247030c947fc6d1597d",
+  "reviewed": "2026-12-03"
+ },
+ "2249": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Ancona)"
+    },
+    "description": {
+     "original": "Pius II dies at Ancona, waiting on the docks for a crusade fleet that never comes.",
+     "corrected": "Pius II dies at Ancona in August 1464 just as the doge's galleys arrive, and his crusade dissolves before it can sail."
+    }
+   },
+   "reason": "The Venetian galleys did arrive, just before his death. Region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Crusade That Never Sailed",
+  "fit": "minor",
+  "notes": "The Venetian galleys did arrive (12 August 1464), two days before Pius died; the crusade dissolved rather than the ships failing to appear. Age corrected to 58 (original: sixty). 'The last crusade' hedged (Lepanto 1571 and later crusade bulls).",
+  "check": [
+   "Source for the saying attributed to Pius at Ancona, that the fleet would now lack him (reported in later lives; wording varies)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a papal servant at Ancona: the litter over the mountains, the ragged crusaders and the plague, the doge's galleys finally sighted, the pope too weak to rise, and the cardinals leaving.",
+  "original_sha256": "1225402c284cab3c9a16d3efd16d899452707afa8a9466ffe5cb4f5f01d301b2",
+  "reviewed": "2026-12-03"
+ },
+ "2250": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1465 CE",
+     "corrected": "1464 to 1465 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Subiaco, near Rome)"
+    },
+    "description": {
+     "original": "German printers set up at Subiaco — Italy learns movable type, and soon outprints all Europe.",
+     "corrected": "The German clerics Sweynheym and Pannartz bring printing to Italy at Subiaco in 1464 to 1465; the Lactantius of October 1465 is the first dated book printed in Italy."
+    }
+   },
+   "reason": "Printers were clerics, not monks; first books 1464 to 1465. Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Press Crosses the Alps",
+  "fit": "minor",
+  "notes": "Sweynheym and Pannartz were clerics, not monks of the house. 'Within twenty years Italy printed more books than the rest of Europe combined' overstated; Italy and the German lands led, Venice the largest single centre by 1500. Date set to 1464 to 1465.",
+  "check": [
+   "Whether Sweynheym worked with Fust and Schoeffer in Mainz before 1464."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a lay brother at Subiaco: the two Germans unpacking, the first Cicero and Lactantius, the cardinal's interest, the move to Rome, and the full warehouse of unsold sheets.",
+  "original_sha256": "1f4a037c1d161bd1cb5804309a0ee896b4751bc6ed1f13ebd0690fb95834aebb",
+  "reviewed": "2026-12-03"
+ },
+ "2251": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1466 CE",
+     "corrected": "c. 1466 CE (birth year debated: 1466, 1467 or 1469)"
+    },
+    "region": {
+     "original": "Holland",
+     "corrected": "Holland (Rotterdam, Burgundian Netherlands)"
+    },
+    "description": {
+     "original": "Erasmus of Rotterdam is born — the scholar who will mock popes and princes with laughter.",
+     "corrected": "Erasmus of Rotterdam, the illegitimate son of a future priest, is born on an October night in a year still debated, 1466, 1467 or 1469."
+    }
+   },
+   "reason": "Birth year disputed (1466, 1467 or 1469).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Fool's Champion Born",
+  "fit": "minor",
+  "notes": "Birth year disputed (1466, 1467 or 1469) and the original's firm 1466 and witness 'I held him as a baby' replaced. He was illegitimate and orphaned; the original's 'nobody's heir' kept in spirit. YAML date changed to show the dispute.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Erasmus's own imagined voice: the uncertain year, the priest father, the plague that took his parents, the monastery, the Greek, and Folly's laughter; replaced the repeated 'I held him as a baby' formula used in several entries.",
+  "original_sha256": "e88eb4f1a347c24901a396e1893f30fcfc5e5c1a06dca04fe4c3c7611e41271a",
+  "reviewed": "2026-12-03"
+ },
+ "2252": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1467 CE",
+     "corrected": "1467 to 1477 CE"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kyoto)"
+    },
+    "description": {
+     "original": "The Onin War begins — Kyoto burns, and Japan slides into a century of warring states.",
+     "corrected": "The Ōnin War of 1467 to 1477 wrecks Kyoto in a feud of great houses and a shogunal succession dispute, and Japan moves toward the age of warring states."
+    }
+   },
+   "reason": "War lasted 1467 to 1477; Sengoku start debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Onin War Begins",
+  "fit": "minor",
+  "notes": "Removed 'I watched it burn for ten years' framing in favour of the war's real course; added the Hatakeyama and Shiba feuds, ashigaru looting, both commanders' deaths in 1473 and the war's end without victor. Sengoku start date debated (1467 or 1493). Date widened to 1467 to 1477.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a temple servant in Kyoto: the two camps east and west, the hired foot soldiers looting, the shogun at his tea, the generals dying in the same year, and the armies leaving without a winner.",
+  "original_sha256": "171d82f67d5ad1f8d69280051ee5433a07777edeeb2079506b2e3a14d1408b7e",
+  "reviewed": "2026-12-03"
+ },
+ "2253": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Valladolid, Crown of Castile)"
+    },
+    "description": {
+     "original": "Isabella and Ferdinand wed in secret — the marriage that will make Spain.",
+     "corrected": "Isabella of Castile, eighteen, and Ferdinand of Aragon, seventeen, marry secretly at Valladolid in October 1469, against her half brother's wishes and with a dispensation that was not genuine."
+    }
+   },
+   "reason": "Ferdinand was seventeen; dispensation not genuine.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Marriage That Made Spain",
+  "fit": "minor",
+  "notes": "Ferdinand was seventeen, not sixteen. 'The founding of Spain' hedged: the crowns stayed separate; 'empire on which the sun never set' moved to significance as a later outcome. Dispensation: the bull used was not genuine; valid one 1471.",
+  "check": [
+   "Whether Ferdinand travelled disguised as a muleteer or as a servant of merchants (chronicles differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a servant of the princess: Ferdinand arriving in disguise, the archbishop's doubtful bull, the borrowed money for the feast, the king's anger, and two separate crowns joined only in two people.",
+  "original_sha256": "b5dc78b7fd279e2b1a7bfad894a14a323914295253801dd46a282f7984b6960f",
+  "reviewed": "2026-12-03"
+ },
+ "2254": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Venice)"
+    },
+    "description": {
+     "original": "Nicolas Jenson cuts the clear roman type that books still wear today.",
+     "corrected": "Nicolas Jenson prints his first book in Venice in 1470 in a roman type so clear that later designers revived it; modern book faces descend from Venetian romans like his."
+    }
+   },
+   "reason": "Modern faces descend from Venetian romans; Jenson perfected rather than invented roman type.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Roman Letter",
+  "fit": "minor",
+  "notes": "Jenson perfected rather than invented roman type (earlier Italian romans); the Mainz mission story is doubtful. 'This is the letter you are reading now' hedged: modern faces descend from Venetian romans via Griffo and Garamond. 'A thousand copies' replaced by a few hundred, the usual early edition size.",
+  "check": [
+   "Number of Jenson editions (about 150 is an estimate)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a compositor: the steel punches, the humanist hand copied in metal, the even grey of the page, the doubtful Mainz story, and the later life of the letter.",
+  "original_sha256": "5d51dbc55ba1baab77c5ded0e7e81236808db8610f50827fcf7d21c2fa527ff1",
+  "reviewed": "2026-12-03"
+ },
+ "2255": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Young Botticelli opens his Florence workshop — the painter of Spring is coming.",
+     "corrected": "Botticelli, about 25, has his own Florence workshop by 1470 and paints Fortitude for the merchants' court; his Primavera and Birth of Venus come in the following decade."
+    }
+   },
+   "reason": "Added the Fortitude commission; birth year 1444 or 1445.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Painter of Spring",
+  "fit": "fits",
+  "notes": "Fits. Added the Fortitude commission, training with Lippi, debated birth year, Primavera date and patrons, and his later eclipse and revival. 'I was there for the first commissions' framing replaced by an apprentice's voice.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an apprentice: the Fortitude panel, Lippi's teaching, the line drawn before the colour, the Medici cousins, and the spring paintings still years away.",
+  "original_sha256": "70112f98d856ba1d7452688cd2636034ec3b026d5216bc73c001d91ae0d67a3d",
+  "reviewed": "2026-12-03"
+ },
+ "2256": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1471 CE",
+     "corrected": "1471 CE (traditional; debated)"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Andes (Peru, Ecuador, Bolivia, Chile and Argentina)"
+    },
+    "description": {
+     "original": "Topa Inca Yupanqui carries the Inca Empire to its greatest reach — north to Quito, south past the desert.",
+     "corrected": "Topa Inca Yupanqui, by the traditional chronology Sapa Inca from 1471, carries the Inca empire north to Quito and south into Chile, though radiocarbon dates suggest an earlier timeline."
+    }
+   },
+   "reason": "Inca dates are traditional; radiocarbon suggests earlier expansion.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Inca's Heir Marches",
+  "fit": "minor",
+  "notes": "Inca dates are traditional (Rowe) and radiocarbon suggests earlier expansion. 'Roads straighter than any Roman's' removed (Inca roads follow terrain). 'No writing' hedged (khipu debated). 'Largest realm the southern hemisphere had seen' changed to largest state in the Americas.",
+  "check": [
+   "Population estimates for the Inca empire (range very wide)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a khipu keeper: knots for warehouses and men, the roads climbing in steps, the conquered gods carried to Cuzco, labour owed instead of coin, and the chroniclers' later dates.",
+  "original_sha256": "2a3c327710b7ccfda6b327fb048f94e1845f941ea06a34589e79d3e649d874df",
+  "reviewed": "2026-12-03"
+ },
+ "2257": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Barnet, Hertfordshire; Tewkesbury, Gloucestershire)"
+    },
+    "description": {
+     "original": "Edward IV destroys the Lancastrian cause at Barnet and Tewkesbury — the red rose is trampled.",
+     "corrected": "Edward IV wins at Barnet in fog on Easter Sunday 1471, where Warwick dies, and at Tewkesbury in May, where the Lancastrian Prince of Wales is killed."
+    }
+   },
+   "reason": "Warwick died at Barnet, Prince of Wales at Tewkesbury. Regions named.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Barnet and Tewkesbury",
+  "fit": "minor",
+  "notes": "Warwick was not killed by his own men; the mistaken attack was Montagu's men on Oxford's returning troops (star with streams mistaken for the sun in splendour). Margaret was captured days after Tewkesbury, not merely 'in flight'. Henry VI's death added.",
+  "check": [
+   "Manner of the Prince of Wales's death at Tewkesbury (sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Lancastrian soldier: the fog on Easter morning, Oxford's men returning, the star taken for the sun, the cry of treason, Warwick running for his horse, and the killing in Tewkesbury abbey.",
+  "original_sha256": "16b7644085307d7abfaa81aa3ad31799725d58fe57006c14990cd0fc82e5ccae",
+  "reviewed": "2026-12-03"
+ },
+ "2258": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Siena)"
+    },
+    "description": {
+     "original": "The Monte dei Paschi opens at Siena — the world's oldest surviving bank, open ever since.",
+     "corrected": "Siena founds a Monte di Pietà in 1472 to lend to the poor against pledges; reorganised and joined by the Monte dei Paschi in 1624, it is often called the world's oldest bank still operating."
+    }
+   },
+   "reason": "Reorganised over time; Monte dei Paschi proper from 1624; 'open ever since' qualified.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Bank That Never Closed",
+  "fit": "minor",
+  "notes": "'Never closed, not once' and 'Siena's ledger never lied' removed: the fund was reorganised, the Monte dei Paschi proper dates from 1624, and the modern bank had a scandal and state rescue (2017). The 'oldest bank' claim kept as widely made but hedged. Added the Franciscan movement and its anti-Jewish preaching.",
+  "check": [
+   "Details of the reorganisations of the Sienese Monte di Pietà between 1472 and 1624."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Sienese weaver: the friars' sermon, the pledge of a cloak, the small charge that was not called usury, the shadow over the moneylender, and the bank's later changes of name.",
+  "original_sha256": "38556ca71b82faaa537b5d82c2059e7e5672b80f11959901216634bdd8b785a3",
+  "reviewed": "2026-12-03"
+ },
+ "2259": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow)"
+    },
+    "description": {
+     "original": "Ivan III weds the Byzantine princess Sophia — Moscow claims the mantle of the fallen empire.",
+     "corrected": "Ivan III marries Sophia Palaiologina, niece of the last Byzantine emperor, in Moscow in 1472; the idea of Moscow as the Third Rome comes decades later."
+    }
+   },
+   "reason": "Third Rome idea is later (Filofei, 1510s or 1520s).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Byzantine Bride",
+  "fit": "minor",
+  "notes": "'Moscow the Third Rome, a fourth there shall not be' is Filofei's later formula (1510s or 1520s), not voiced at the wedding; Sophia's role in court ritual and the double eagle is debated. Rewritten so the wedding no longer proclaims the Third Rome.",
+  "check": [
+   "Date of Filofei's Third Rome epistles (1510s or 1520s)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Greek lady in Sophia's train: the Roman upbringing, the long journey, the legate's Latin cross turned away, the wooden church, and the later stories of what she brought.",
+  "original_sha256": "b8fb2d0e8a57cb610a5be82be1b3177708d0fdda84b2d85de64d313331e94732",
+  "reviewed": "2026-12-03"
+ },
+ "2260": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Poland",
+     "corrected": "Poland (Toruń, Royal Prussia)"
+    },
+    "description": {
+     "original": "Nicolaus Copernicus is born at Toruń — the baby who will move the earth around the sun.",
+     "corrected": "Nicolaus Copernicus is born at Toruń in Royal Prussia in February 1473; his sun-centred system is printed in 1543, the year he dies."
+    }
+   },
+   "reason": "Accurate; Royal Prussia named.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Astronomer Born",
+  "fit": "minor",
+  "notes": "'The church waited seventy years to forgive him' reversed the facts: the book was suspended in 1616 (73 years after) and removed from the Index only in 1835. Deathbed publication legend hedged (Giese's letter). 'I held him as a baby' formula replaced.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Copernicus's own imagined voice: the river town, the copper merchant father, the bishop uncle, the canon's duties, the long delay, the young Lutheran who made him publish, and the preface he did not write.",
+  "original_sha256": "bea9506d60c2698ec339a311b901372ddbf16628fe3c607a3b9c5f7980bf6bdf",
+  "reviewed": "2026-12-03"
+ },
+ "2261": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1473 CE",
+     "corrected": "c. 1473 to 1474 CE"
+    },
+    "region": {
+     "original": "Flanders",
+     "corrected": "Flanders (Bruges, Burgundian Netherlands)"
+    },
+    "description": {
+     "original": "Caxton prints the first book in English at Bruges — the mongrel tongue gets its press.",
+     "corrected": "William Caxton prints his English translation of the Recuyell of the Historyes of Troye at Bruges in about 1473 to 1474, the first book printed in English."
+    }
+   },
+   "reason": "Recuyell undated, about 1473 to 1474. Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Englishman Prints",
+  "fit": "minor",
+  "notes": "Recuyell undated (late 1473 or 1474) and printing partners debated. 'Every English book descends from that Bruges shop' hedged; 'mongrel tongue' replaced with the real dialect problem Caxton himself described. Caxton's epilogue paraphrased, not quoted.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Caxton's imagined voice: the duchess's request, the tired hand, learning the press in Cologne, the first English pages, and the trouble of English words that change from shire to shire.",
+  "original_sha256": "4b56f956376169dca7ab929d180746e9e3c7bdd865109dfa14bf8fadce031821",
+  "reviewed": "2026-12-03"
+ },
+ "2262": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Segovia, Crown of Castile)"
+    },
+    "description": {
+     "original": "Isabella takes Castile's throne at twenty-three — a disputed heir who seizes her crown with both hands.",
+     "corrected": "Isabella has herself proclaimed queen of Castile at Segovia in December 1474, and wins the succession war against her niece Juana and Portugal by 1479."
+    }
+   },
+   "reason": "The claimant was Juana; the war lasted to 1479.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "A Queen Crowned",
+  "fit": "minor",
+  "notes": "The claimant was Juana, backed by her uncle Afonso V; Toro (1476) was indecisive and the war ended only in 1479. Proclamation was not a coronation; title kept as a common label. Juana's illegitimacy is unproven, hedged.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a courtier at Segovia: the news of the king's death, the proclamation in the square, the sword carried point down, Ferdinand's anger, the war with Portugal, and Juana in her convent.",
+  "original_sha256": "94eeab2d8bfcddbd8131215a3d0410e914b2d81883d88d89384c1944abcc0592",
+  "reviewed": "2026-12-03"
+ },
+ "2263": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Caprese, Florentine territory)"
+    },
+    "description": {
+     "original": "Michelangelo is born at Caprese — the baby whose hands will free David from the stone.",
+     "corrected": "Michelangelo Buonarroti is born at Caprese on 6 March 1475, a date old Florentine documents write as 1474."
+    }
+   },
+   "reason": "Florentine calendar note added.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Carver Born",
+  "fit": "fits",
+  "notes": "Fits. Added the Florentine calendar point (1474 in documents), the father's office, the Settignano wet nurse, and the debate over Condivi's self-portrait. 'I held him as a baby' formula replaced with the wet nurse's voice.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the wet nurse at Settignano: the magistrate's baby, the stone dust in the house, the child among the chisels, the father's pride, and the boy going off to a painter's shop.",
+  "original_sha256": "e9df93cb61ea7483fbe2d81ec7126f84cdd71be13b26f1bad44d5ad458a522c1",
+  "reviewed": "2026-12-03"
+ },
+ "2264": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Switzerland",
+     "corrected": "Switzerland (Grandson and Murten, Swiss Confederation)"
+    },
+    "description": {
+     "original": "Swiss pikemen crush Charles the Bold at Grandson and Morat — the age of the pike square begins.",
+     "corrected": "Swiss pikemen and their allies rout Charles the Bold at Grandson and Murten in 1476, and he dies at Nancy in 1477; Swiss infantry become the most sought-after soldiers in Europe."
+    }
+   },
+   "reason": "Swiss columns of pikes and halberds; dominance lasted decades, not centuries.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Swiss Pike",
+  "fit": "minor",
+  "notes": "'Eighteen foot pikes' hedged (about five metres); Swiss columns also used halberds and missile troops. 'Stayed that way for centuries' corrected: Marignano 1515, Bicocca 1522. Cavalry decline debated. Numbers at Murten uncertain.",
+  "check": [
+   "Number of Burgundian dead at Murten (sources vary widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Bernese pikeman: the hanged garrison at Grandson, the duke's army running, the plunder, the rain and the palisade at Murten, the lake, and the later hiring of Swiss by every king.",
+  "original_sha256": "38b11c1c0383fca045af353f911fe47eaf4158d4f5dd6c12b9fb753a7e6efec8",
+  "reviewed": "2026-12-03"
+ },
+ "2265": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1476 CE",
+     "corrected": "1476 to 1477 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Caxton sets up his press at Westminster — the first English press prints Chaucer.",
+     "corrected": "Caxton sets up England's first press at Westminster in 1476; an indulgence of December 1476 and the Dictes of November 1477 are the first dated items, with Chaucer's Canterbury Tales among the first books."
+    }
+   },
+   "reason": "Canterbury Tales not certainly the first; indulgence and Dictes are the first dated items. Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Printer Comes Home",
+  "fit": "minor",
+  "notes": "The Canterbury Tales was among the first Westminster books, not certainly the first: the indulgence of 13 December 1476 is the first dated item and the Dictes (18 November 1477) the first dated book. 'They bought it by the hundreds' removed (sales unknown). Red Pale sign is from his advertisement; date of that shop uncertain.",
+  "check": [
+   "When Caxton occupied the Red Pale premises in the Almonry."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an apprentice: the shop by the abbey, the abbot's indulgence printed for coins, Chaucer in type, the earl's book of philosophers, and the Red Pale handbill.",
+  "original_sha256": "dfad1f1551dc9ec0db85b3392e0d55cac8c76bf186fc5d3166ad1dfa370ee169",
+  "reviewed": "2026-12-03"
+ },
+ "2266": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Burgundy",
+     "corrected": "Burgundian Netherlands (Ghent) and Burgundy"
+    },
+    "description": {
+     "original": "Mary of Burgundy inherits at nineteen — the great duchy is carved up between France and the Habsburgs.",
+     "corrected": "Charles the Bold dies at Nancy in 1477 and his daughter Mary, nineteen, loses Burgundy to France, but holds the Low Countries and marries Maximilian of Habsburg."
+    }
+   },
+   "reason": "Low Countries went to the Habsburgs; Mary not merely passive.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Duchess Alone",
+  "fit": "minor",
+  "notes": "The Netherlands passed to the Habsburgs, not to 'Austria' as such; Mary was not wholly alone (Margaret of York, the Estates, Maximilian). Body details come from differing accounts, hedged. She died after a hawking fall.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a lady in waiting: news from Nancy, the French king's seizures, the Ghent burghers' charter, the councillors beheaded despite her plea, the Habsburg bridegroom, and the hawking accident.",
+  "original_sha256": "8c447bd75eaf85c18a21d830e698f1e24034f8db16eadfc2bf8b12acdd03c0aa",
+  "reviewed": "2026-12-03"
+ },
+ "2267": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Crown of Castile; Seville)"
+    },
+    "description": {
+     "original": "Ferdinand and Isabella win papal leave for the Spanish Inquisition — three centuries of terror begin.",
+     "corrected": "Sixtus IV's bull of November 1478 lets Ferdinand and Isabella set up a crown-controlled Inquisition against conversos; the first auto de fe follows in Seville in 1481."
+    }
+   },
+   "reason": "Bull 1478, first auto de fe 1481; 'three centuries of terror' made specific.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Inquisition Begins",
+  "fit": "minor",
+  "notes": "Bull 1478, first tribunal 1480 and first auto de fe February 1481 (the original placed autos in 1478). 'Three hundred years' kept as roughly right (abolished 1834). Death toll and converso sincerity debated; numbers given as historians' estimates.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a converso merchant of Seville: baptised grandfather, neighbours' envy, the edict of grace, the denunciations, the first burning outside the city, and the question of what sincere faith can prove.",
+  "original_sha256": "4c033cbf21b5d2c6eb70495aea45e250b144c8ec99a7862e75e52640b4fa54c8",
+  "reviewed": "2026-12-03"
+ },
+ "2268": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence, cathedral of Santa Maria del Fiore)"
+    },
+    "description": {
+     "original": "The Pazzi stab Giuliano de' Medici at Easter Mass — murder at the altar, with Rome's blessing.",
+     "corrected": "The Pazzi conspirators stab Giuliano de' Medici at High Mass in Florence cathedral on 26 April 1478; Lorenzo escapes and the plotters, backed by the pope's circle, are hanged."
+    }
+   },
+   "reason": "Not Easter Mass (26 April 1478); pope's role hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Blood in the Cathedral",
+  "fit": "minor",
+  "notes": "It was not Easter Mass but High Mass on Sunday 26 April 1478 (Easter that year was 22 March). The pope's 'blessing' hedged: Montesecco's confession says Sixtus wanted the regime changed but no one killed. Moment of the attack debated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a woman in the congregation: the April Sunday, the bell, Giuliano falling, Lorenzo behind the bronze doors, the archbishop at the palace window, and the city's revenge.",
+  "original_sha256": "3b03e0a7b486a3ed5e257fb261523801a35c0604856fcf48ea2cc37178dcdddb",
+  "reviewed": "2026-12-03"
+ },
+ "2269": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Crown of Aragon and Crown of Castile)"
+    },
+    "description": {
+     "original": "Ferdinand inherits Aragon — Spain stands united under two monarchs, and the world is about to feel it.",
+     "corrected": "Ferdinand inherits the Crown of Aragon in January 1479, so one couple now rules both Castile and Aragon, two crowns that stay separate states."
+    }
+   },
+   "reason": "Two crowns stayed separate states.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "Two Crowns, One Throne",
+  "fit": "minor",
+  "notes": "Two crowns stayed separate states with two thrones; 'one Spain' hedged (title kept as the familiar label). Court at Toledo was the Cortes of 1480. Added the Crown of Aragon's own composite nature and the oath-taking.",
+  "check": [
+   "Day of John II's death (19 or 20 January 1479)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a notary of Saragossa: the old king's death, the new king's oath to Aragon's liberties, the separate laws and coins, the yoke and arrows, and the queen's Castile beside it.",
+  "original_sha256": "a13c17e9624e14ee9cbd182ea5488384db246094cd112c8f7593c9f26bc953ba",
+  "reviewed": "2026-12-03"
+ },
+ "2270": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1479 CE",
+     "corrected": "1471 to 1482 CE"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (the Mina coast, now Ghana) and Portugal"
+    },
+    "description": {
+     "original": "Portuguese caravels haul Guinea gold home — the Mina trade booms, and pays for the age of discovery.",
+     "corrected": "From 1471 Portuguese ships trade cloth, brass and captives for Akan gold on the Mina coast; Alcáçovas secures the monopoly in 1479 and the fort of São Jorge da Mina follows in 1482."
+    }
+   },
+   "reason": "Trade from 1471, fort 1482; captives sold to Akan traders as well as shipped. Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Gold of Mina",
+  "fit": "minor",
+  "notes": "'The king's fifth' removed (the Guinea trade was leased, then a crown monopoly). Added that the Portuguese also sold captives from Benin to Akan traders at Mina, so the human trade there ran both ways. Fort built 1482. Date widened to 1471 to 1482.",
+  "check": [
+   "Gold quantities shipped from Mina in the 1470s and 1480s (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a clerk on the Mina coast: Akan merchants setting the price, cloth and brass for gold dust, the scales, captives from Benin sold on the same beach, and the stone fort brought in pieces from Portugal.",
+  "original_sha256": "bd9fd176f99186081d5c05d6eb7b8f245bf262ba5adbcbb10485b084b9593501",
+  "reviewed": "2026-12-03"
+ },
+ "2271": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Ugra River, south west of Moscow)"
+    },
+    "description": {
+     "original": "Ivan III faces the Horde at the Ugra — it melts away, and two centuries of Mongol rule end without a battle.",
+     "corrected": "Ivan III's army faces Khan Akhmat across the Ugra River in autumn 1480; after fighting at the fords and a long standoff the Horde withdraws, ending Moscow's subjection."
+    }
+   },
+   "reason": "Fighting at the fords before the standoff; rule lasted about 240 years.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Mongol Yoke Breaks",
+  "fit": "minor",
+  "notes": "Not 'two hundred years' but about 240 (from 1237 to 1240); fighting at the fords for several days before the standoff, so 'without a battle' means no general battle. 'Unpaid, unfed' and the overnight disappearance simplified; Ivan also withdrew from the river as it froze. Sharpness of the 1480 end debated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Muscovite gunner: the fords defended with guns, the long stare across the river, the archbishop's letter, the ice, both armies pulling back, and the khan's death that winter.",
+  "original_sha256": "bc76f6ce16eab449875a4657f678ce563efc63c009f3417af94d4f5ef88fe57f",
+  "reviewed": "2026-12-03"
+ },
+ "2272": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c.1480 CE",
+     "corrected": "c. 1482 to 1513 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Milan)"
+    },
+    "description": {
+     "original": "Leonardo fills his notebooks with flying machines, war engines, and anatomy — the future, in mirror-writing.",
+     "corrected": "From about 1482 in Milan and for decades after, Leonardo fills his mirror-written notebooks with flying machines, war engines and later anatomy, most of them never built or published."
+    }
+   },
+   "reason": "Leonardo reached Milan about 1482; notebooks span decades. Date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Flying Machines Dreamed",
+  "fit": "minor",
+  "notes": "Leonardo moved to Milan about 1482, so c. 1480 in Milan is too early; flight studies mainly late 1480s to 1505, anatomy of heart and fetus about 1510 to 1513. 'Five thousand pages' corrected to about seven thousand surviving. 'Living in the twenty-first century' removed. Date widened.",
+  "check": [
+   "Count of surviving notebook pages (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Milan apprentice: the letter to the duke, the bird wings pinned on the bench, the backwards writing, the war machines for the duke, the clay horse, and the master's later anatomy.",
+  "original_sha256": "724e1be40ab1198acd9ec99b075783c5b6e4140524ed058d34e1841370dd06f1",
+  "reviewed": "2026-12-03"
+ },
+ "2273": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Ottoman Empire (near Gebze, Anatolia)"
+    },
+    "description": {
+     "original": "Mehmed II dies — the Conqueror gone, his sons tear the court apart over the succession.",
+     "corrected": "Mehmed II dies on campaign near Gebze in May 1481, aged 49; Bayezid II wins the throne and his brother Cem flees to become a hostage of the Knights and popes."
+    }
+   },
+   "reason": "Age 49; Cem's hostage years summarised.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2234-2273 (delegated run)"
+  },
+  "title": "The Conqueror of Constantinople Dies",
+  "fit": "minor",
+  "notes": "Age 49, not fifty. 'It learned: the throne needs a law' reversed: Mehmed's own code already contained the fratricide clause (authenticity debated), and the 1481 war followed it. Cem's flight and hostage years summarised; cause of death and campaign target debated.",
+  "check": [
+   "Authenticity of the fratricide clause in Mehmed II's kanunname."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a palace servant: the secret campaign, the sick sultan, the vizier hiding the death, the janissaries' riot, two princes racing for the city, and Cem's long exile among the Christians.",
+  "original_sha256": "3e6cc0c05d91e7cbc40817524475b190257861191d23f0545521d1e9556516e9",
+  "reviewed": "2026-12-03"
  }
 }
