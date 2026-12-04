@@ -4219,5 +4219,1119 @@
   "poem_change": "Rewritten in a squire's voice: a storm driving the boat to Porto Santo, the dark cloud that was Madeira, the prince's questions on their return, and the long road south still ahead, without the school at Sagres.",
   "original_sha256": "3274c6801a292fd34b7cf597170c7288798e5dacbaf4cbbacc03d3805fdf3cb7",
   "reviewed": "2026-12-03"
+ },
+ "2194": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1419 CE",
+     "corrected": "c. 1419 to 1425 CE (debated)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Atlantic (Madeira and Porto Santo, Portugal)"
+    },
+    "description": {
+     "original": "Portuguese sailors claim Madeira — and the sugar plantations plant the seeds of the slave economy.",
+     "corrected": "Portuguese settlers begin colonising uninhabited, forested Madeira in the 1420s; wheat comes first, then sugar from the 1450s, worked partly by enslaved Canary Islanders, Moors and Africans."
+    }
+   },
+   "reason": "Discovery and settlement dates debated; sugar and slavery placed later; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Wooded Isles",
+  "fit": "minor",
+  "notes": "Original said Madeira was found 'by accident' (one tradition among several), gave the seven-year fire as fact, and moved sugar and African slaves to the first settlement, when wheat came first and sugar spread from the 1450s; enslaved workers included Canary Islanders and Moors as well as Africans. Rewritten.",
+  "check": [
+   "How large a share of Madeira's sugar labour was enslaved in the 1450s to 1500 (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a settler's daughter: the forest cleared by fire, wheat shipped home, then the first cane and the mill, and the captive workers from the Canaries and Africa, without the seven-year fire as fact or the invoice line.",
+  "original_sha256": "de84c11a886f279eb5aeb0f16cd5809c29c105ea19623a1ba68ad67dce140400",
+  "reviewed": "2026-12-03"
+ },
+ "2195": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1420 CE",
+     "corrected": "1420 to 1421 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China (Beijing)"
+    },
+    "description": {
+     "original": "The Forbidden City is finished — Beijing becomes the capital of Ming China.",
+     "corrected": "In early 1421 the Yongle Emperor formally moves the Ming capital to Beijing and the new Forbidden City; a Timurid embassy watches, and lightning burns three great halls that May."
+    }
+   },
+   "reason": "Refocused on the formal move of 1421; date widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Palace Complete",
+  "fit": "minor",
+  "notes": "Original repeated 2177's topic and gave nine hundred and eighty buildings and a million hands as fact; refocused on the formal move of early 1421, the Timurid embassy and the lightning fire of May 1421. Counts given as later traditions. Rewritten.",
+  "check": [
+   "Exact wording of Ghiyath al-Din's description of the fire in the Hafiz-i Abru text (translations differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Ghiyath al-Din Naqqash, painter of the Timurid embassy: the cold dawn audience, the endless courts, the kneeling officials, and the lightning fire months later, read in Beijing as Heaven's warning.",
+  "original_sha256": "39019a097b582c88dfdfb81a8c8848fe42afdc00ff9526d8866236053de0bb3a",
+  "reviewed": "2026-12-03"
+ },
+ "2196": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1420 CE",
+     "corrected": "1419 to 1420 CE"
+    },
+    "region": {
+     "original": "Bohemia",
+     "corrected": "Bohemia (Prague and Vítkov hill)"
+    },
+    "description": {
+     "original": "The Hussite Wars begin — Bohemian peasants march under the chalice banner against church and empire.",
+     "corrected": "After the Prague defenestration of 1419, Hussite Bohemia defies pope and emperor; in July 1420 Jan Žižka holds Vítkov hill and the first crusade against the Hussites breaks up."
+    }
+   },
+   "reason": "Defenestration 1419 to Vítkov 1420; Žižka's eye corrected; region narrowed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Hussite Storm",
+  "fit": "minor",
+  "notes": "Original said Žižka was one-eyed and beat five crusades; he was one-eyed in 1420, fully blind from 1421, and died in 1424, so the last two crusades were beaten under Prokop. 'Peasants' only: the movement included nobles, townsmen and clergy. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Taborite wagon driver at Vítkov: the chalice painted on the wagon boards, the hymn, the chained wagons, the one-eyed captain, and the crusading army breaking at the vineyard wall.",
+  "original_sha256": "16ef3c59d34a12513ce6b932e63c3e9717c9866017b1d7890cb0b047de123db3",
+  "reviewed": "2026-12-03"
+ },
+ "2197": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1421 CE",
+     "corrected": "1421 to 1422 CE"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "China to the Indian Ocean (Hormuz, Aden, Mogadishu, Brava)"
+    },
+    "description": {
+     "original": "Zheng He's fleet sails its sixth voyage — to Hormuz and down Africa's Swahili coast.",
+     "corrected": "Zheng He's sixth voyage, 1421 to 1422, carries foreign envoys home; detached squadrons reach Hormuz, Aden, and Mogadishu and Brava on the Somali coast."
+    }
+   },
+   "reason": "Voyage dates 1421 to 1422; Malindi, Mombasa and giraffes removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Sixth Voyage",
+  "fit": "minor",
+  "notes": "Original placed Malindi and Mombasa on this voyage (records name Mogadishu and Brava), had the giraffes brought back on it (they came on earlier voyages), and said 'China closed the door' as the voyage's result (a seventh voyage followed in 1431). Rewritten.",
+  "check": [
+   "Whether any sixth-voyage squadron reached Malindi (some modern writers say so; Ming records name Mogadishu and Brava)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a sailor in a detached squadron: the fleet splitting, the envoys going home, the white town of Mogadishu, and news on return that the voyages are stopped.",
+  "original_sha256": "fe6b9a23a87d8f787f65b4cbc82ea647422a2dc7cffab523043d8b6bc3d88481",
+  "reviewed": "2026-12-03"
+ },
+ "2198": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England-France",
+     "corrected": "France and England (Vincennes, Paris; Windsor)"
+    },
+    "description": {
+     "original": "Henry V and Charles VI both die — the infant Henry VI inherits the crowns of England and France.",
+     "corrected": "Henry V dies at Vincennes in August 1422 and Charles VI in Paris in October; the nine-month-old Henry VI inherits England and is proclaimed king of France."
+    }
+   },
+   "reason": "Died at Vincennes, not in a field; region refined.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "Two Crowns, One Baby",
+  "fit": "minor",
+  "notes": "Original had Henry V die 'in a French field' (he died at the castle of Vincennes) and gave his age as a certain thirty five; birth year is 1386 or 1387. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of the infant king's nurse: the news of the father's death in France, then the French king's, the lords coming to kneel to a child, and the nurse's fear for him.",
+  "original_sha256": "ee3ace073b46ceec619cbe35a0892cc98e4aae034ce0994a55f2f665328c0504",
+  "reviewed": "2026-12-03"
+ },
+ "2199": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Verneuil, on the Normandy border)"
+    },
+    "description": {
+     "original": "England's archers win a second Agincourt at Verneuil, and the road to Paris lies open.",
+     "corrected": "At Verneuil in August 1424 Bedford's English army defeats the French, Scots and Lombards in a hard fight; the Scottish army in France is destroyed and the English push into Maine."
+    }
+   },
+   "reason": "Road to Paris claim removed (Paris already English).",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "Verneuil the Bloody",
+  "fit": "minor",
+  "notes": "Original said the road to Paris lay open after Verneuil; Paris had been held by the English and Burgundians since 1418 to 1420. The seven thousand dead given as fact; hedged. Rewritten.",
+  "check": [
+   "Bedford's letter giving enemy dead (figures differ by source)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Scottish survivor: the old alliance, the Lombards riding off to loot the baggage, the English line holding, the Scottish lords dead, and the long road home.",
+  "original_sha256": "97a2c8735562a1ced233d5fa104f2ad0140ac9375875406c3008fd7989a19e04",
+  "reviewed": "2026-12-03"
+ },
+ "2200": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1425 CE",
+     "corrected": "c. 1424 to 1428 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence, Santa Maria del Carmine)"
+    },
+    "description": {
+     "original": "Masaccio's Brancacci Chapel frescoes show real bodies and human grief — painting grows up.",
+     "corrected": "Masaccio, working with Masolino in the Brancacci Chapel about 1424 to 1428, paints figures of new weight and feeling in steady light; he dies in Rome at twenty six."
+    }
+   },
+   "reason": "Masolino's share; work dated about 1424 to 1428; age at death twenty six.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The First Modern Painter",
+  "fit": "minor",
+  "notes": "Original gave his age in 1425 as twenty four (he was twenty three or twenty four), death at twenty seven (he died at twenty six), and ignored Masolino's share. 'Nobody had painted sorrow like that before' softened. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a friar of the Carmine: the two painters on the scaffold, the wet plaster each day, light falling from the real window, Adam and Eve's grief, and the young painter's leaving for Rome.",
+  "original_sha256": "0ef5d8fbdd49cbd43f089442e5083a7e62444acb66c86c371eaa208ee27841dc",
+  "reviewed": "2026-12-03"
+ },
+ "2201": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1427 CE",
+     "corrected": "1427 to 1428 CE"
+    },
+    "region": {
+     "original": "Vietnam",
+     "corrected": "Vietnam (Chi Lang pass and Đông Quan, now Hanoi)"
+    },
+    "description": {
+     "original": "Le Loi's rebels break a decade of Chinese rule and free Vietnam.",
+     "corrected": "Lê Lợi's forces destroy a Ming relief army at Chi Lang in 1427; the Ming withdraw in 1428 and Lê Lợi founds the Later Lê dynasty of an independent Đại Việt."
+    }
+   },
+   "reason": "Chi Lang 1427, withdrawal 1428; investiture hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Ming Driven Out",
+  "fit": "minor",
+  "notes": "Original had Le Loi 'crown himself without the Emperor's leave' as a simple fact; he took the throne but sent tribute and sought Ming investiture, gaining partial recognition. Ten years is 1418 to 1428. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a hill soldier: ten years of hiding and hunger, the ambush in the pass at Chi Lang, the Ming leaving the citadel, and the new king sending tribute anyway.",
+  "original_sha256": "b61e9dbfe4993e95fada2cbd1cd64b25f33faa99a70ae7c2f6d1d921ce6f6d48",
+  "reviewed": "2026-12-03"
+ },
+ "2202": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1428 CE",
+     "corrected": "1428 CE (debated; alliance c. 1428 to 1433)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Valley of Mexico: Tenochtitlan, Texcoco, Tlacopan)"
+    },
+    "description": {
+     "original": "Itzcoatl binds three cities into the Triple Alliance — the Aztec Empire is born, and the old histories burn.",
+     "corrected": "After defeating Azcapotzalco in 1428, Tenochtitlan, Texcoco and Tlacopan form the Triple Alliance; later sources say Itzcoatl had the old histories burned and rewritten."
+    }
+   },
+   "reason": "Alliance date debated; book burning from later sources.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Triple Alliance",
+  "fit": "minor",
+  "notes": "Original presented the book burning as witnessed fact and the alliance as 'bound in blood' with one altar; the burning rests on later colonial sources and the alliance date is debated. Rewritten.",
+  "check": [
+   "Exact wording of the Florentine Codex passage on Itzcoatl's burning of the histories (translations differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Mexica book painter: the victory over Azcapotzalco, the three cities sharing tribute, and the order to burn the old painted histories and paint the Mexica larger.",
+  "original_sha256": "76b00b259743fcb2f63f1f81fb9a6b6cbf75e0877a7e4b714f488b333a4f60e6",
+  "reviewed": "2026-12-03"
+ },
+ "2203": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Orléans, on the Loire)"
+    },
+    "description": {
+     "original": "Joan of Arc lifts the siege of Orléans in nine days — a seventeen-year-old girl in white armor turns the war.",
+     "corrected": "Joan of Arc, about seventeen, enters besieged Orléans in April 1429; within ten days the English forts fall and the siege is lifted on 8 May."
+    }
+   },
+   "reason": "Banner and wound; 'never struck a blow' hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Maid of Orléans",
+  "fit": "minor",
+  "notes": "Original said 'the English guns fell silent' and she 'never struck a blow' as fact; she was wounded at the Tourelles and said she carried her banner so as not to kill. White armour kept out (her armour was plain plate). Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a townswoman of Orléans: seven months of hunger, the girl riding in at dusk, the forts falling one by one, her wound at the bridge, and the English line leaving on a Sunday.",
+  "original_sha256": "7c1f80475cc0bb161da7997e490e5c06f565f5f999c848e3dc8a3377f4e0164a",
+  "reviewed": "2026-12-03"
+ },
+ "2204": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Reims)"
+    },
+    "description": {
+     "original": "Charles VII is crowned at Reims with Joan's banner beside him — her promise fulfilled.",
+     "corrected": "Charles VII is anointed and crowned at Reims on 17 July 1429, with Joan of Arc and her banner beside the altar."
+    }
+   },
+   "reason": "Region narrowed to Reims.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The King Crowned",
+  "fit": "minor",
+  "notes": "Original described Joan's inner feelings during the anointing as witnessed fact and an organ 'thundering'; replaced with the father's outsider view and the trial answer about the banner, hedged as the record gives it. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of her father Jacques, a farmer at the back of the crowd: the long walk, the oil and the crown, his daughter by the altar with her banner, and his fear of what comes next.",
+  "original_sha256": "05fe22b1ce6681fc2514b80e76a3c3cc96817f7b9c511b6f44e4cacff9ef2e66",
+  "reviewed": "2026-12-03"
+ },
+ "2205": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Compiègne, on the Oise)"
+    },
+    "description": {
+     "original": "Joan is captured at Compiègne and sold to the English — the king she crowned does nothing.",
+     "corrected": "Joan of Arc is captured at Compiègne in May 1430 when the bridge is raised behind her; she is later sold to the English, and no rescue or ransom by Charles VII is recorded."
+    }
+   },
+   "reason": "Flavy and the king's inaction hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Maid Taken",
+  "fit": "minor",
+  "notes": "Original said the king 'lifted not one finger' as settled fact and spoke of a sortie 'failed, the gate shut too soon'; no ransom attempt is recorded, but historians debate what Charles could have done, and whether Flavy acted by necessity or treachery. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a gatekeeper at Compiègne: the retreat over the meadow, the order to raise the bridge, the Maid outside in her red cloak, and his doubt ever after.",
+  "original_sha256": "a6e0196a99ca02bdcaa6227565ebef68f5c9860937caf844fc8d7b1375499e9f",
+  "reviewed": "2026-12-03"
+ },
+ "2206": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Woman of Letters Dies",
+     "corrected": "The Woman Who Lived by the Pen"
+    },
+    "date": {
+     "original": "1430 CE",
+     "corrected": "c. 1430 CE (debated)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Poissy, near Paris)"
+    },
+    "description": {
+     "original": "Christine de Pizan dies — the first woman to earn her living by the pen, leaving The Book of the City of Ladies.",
+     "corrected": "Christine de Pizan, who supported her family by writing and defended women in The Book of the City of Ladies, dies about 1430 after praising Joan of Arc in her last poem."
+    }
+   },
+   "reason": "'First woman of letters' inaccurate. Retitled; death date uncertain.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Woman Who Lived by the Pen",
+  "fit": "minor",
+  "notes": "Original title 'The First Woman of Letters' is inaccurate (Sappho, Murasaki, Hildegard and others came before); retitled. It also said she died 'as the Maid's trial began', which cannot be known; death date uncertain, about 1430. Rewritten.",
+  "check": [
+   "Any documentary evidence fixing Christine's death year (none is known; about 1430 is conventional)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Christine's own voice at Poissy: widowhood and debts, the pen as a trade, the city of ladies built from argument, and her joy at the news of Joan in 1429.",
+  "original_sha256": "eb764ba7761c81c77c0167ec928ece652f5038ea66663c19e9804095eb294402",
+  "reviewed": "2026-12-03"
+ },
+ "2207": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Rouen, Normandy)"
+    },
+    "description": {
+     "original": "Joan of Arc burns at Rouen, aged nineteen — her ashes thrown in the Seine, her memory made into legend.",
+     "corrected": "Joan of Arc, about nineteen, is burned as a relapsed heretic at Rouen on 30 May 1431; her ashes are thrown into the Seine, and the verdict is annulled in 1456."
+    }
+   },
+   "reason": "Last moments from 1456 testimonies.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Fire at Rouen",
+  "fit": "minor",
+  "notes": "Original stated the details of her last moments as the narrator's own sight; they come from the 1456 testimonies and are now given as what witnesses said. 'Her last word was Jesus, three times' softened. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an English soldier in the guard: the crowd, the cap with its charges, her asking for a cross, the stick he bound for her, and the ashes in the Seine.",
+  "original_sha256": "fca43177e1b1580be8dbb0a3018ee7f2818dfe78735bdcc32fd521f08b68b8a4",
+  "reviewed": "2026-12-03"
+ },
+ "2208": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1431 CE",
+     "corrected": "c. 1427 to 1432 CE (debated)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Atlantic (the Azores: Santa Maria and São Miguel)"
+    },
+    "description": {
+     "original": "Portuguese sailors find the Azores far out in the Atlantic — stepping stones toward an unknown world.",
+     "corrected": "Portuguese sailors reach the uninhabited Azores between about 1427 and 1432; who found them first is debated, and settlement begins after 1439."
+    }
+   },
+   "reason": "Discoverer and date debated; Flores and Corvo only 1452.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Western Isles",
+  "fit": "minor",
+  "notes": "Original had all nine islands found at once in 1431 (Flores and Corvo came in 1452) and gave the discovery as settled; date and discoverer are disputed. Rewritten.",
+  "check": [
+   "The current accepted reading of the damaged Vallseca legend (name and year)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a sailor swinging wide out to sea on the way home from Africa: the unexpected islands, the smoking ground, the sheep set ashore, and the doubt about who saw them first.",
+  "original_sha256": "72ebcd32f137cfcf370a0a1eaf43d0e52d9e0542ebe3a07266c3b5ddf0f53a42",
+  "reviewed": "2026-12-03"
+ },
+ "2209": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Admiral Dies at Sea",
+     "corrected": "The Admiral's Last Voyage"
+    },
+    "date": {
+     "original": "1433 CE",
+     "corrected": "1431 to 1433 CE (death debated; 1433 or c. 1435)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Indian Ocean (Calicut) and China (Nanjing)"
+    },
+    "description": {
+     "original": "Zheng He dies on the homeward voyage — and China turns its back on the ocean forever.",
+     "corrected": "Zheng He's seventh and last voyage returns in 1433; the admiral probably died on the way home, though some argue for 1435, and no great fleets sail again."
+    }
+   },
+   "reason": "Place and year of death debated. Retitled; 'forever' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Admiral's Last Voyage",
+  "fit": "minor",
+  "notes": "Original title said he died at sea as fact and that China 'turned its back on the ocean forever'; place and year of death are debated (1433 at or near Calicut, or 1435 in Nanjing), and private trade continued. Retitled The Admiral's Last Voyage. 'Greatest navy in history' removed. Rewritten.",
+  "check": [
+   "Source of the 1433 Calicut death tradition (later genealogy) versus the 1435 Nanjing view."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a sailor on the flagship: the old admiral ill on the way home, the prayers to the sea goddess, the uncertain burial, and the fleet laid up afterwards.",
+  "original_sha256": "52a3a2de126587ed81c5c0c52c7666ef8352072fb2acf2d3f470e228bd479634",
+  "reviewed": "2026-12-03"
+ },
+ "2210": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Africa (Cape Bojador, Western Sahara coast)"
+    },
+    "description": {
+     "original": "Gil Eanes rounds Cape Bojador, breaking the sailors' terror of sailing south.",
+     "corrected": "In 1434 Gil Eanes sails past Cape Bojador, the headland Portuguese sailors had feared, opening the West African coast to Prince Henry's voyages."
+    }
+   },
+   "reason": "Cape's identity debated; Zurara's fifteen attempts hedged.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Dread Cape Passed",
+  "fit": "minor",
+  "notes": "Original repeated sailors' legends as the cape's description and said 'no too far left on any map'; the fear is real in sources but Zurara magnifies it, and the cape's identity is debated. Rosemary changed to the chronicle's roses of Saint Mary. Rewritten.",
+  "check": [
+   "Which plant Zurara's 'roses of Saint Mary' were (often said to be a rosemary-like plant)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a sailor: last year's turning back, the fog and shoals, the cape slipping behind them, the calm sea beyond, and the flowers brought home to the prince.",
+  "original_sha256": "5338195a050cd45904470fb915f0712fe706b43d13ce6b156057c470a4331326",
+  "reviewed": "2026-12-03"
+ },
+ "2211": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence)"
+    },
+    "description": {
+     "original": "Cosimo de' Medici takes quiet power in Florence — ruling a republic from a banker's back room.",
+     "corrected": "Cosimo de' Medici returns from exile in 1434 and leads Florence without a title for thirty years, through allies, control of offices, patronage and his bank."
+    }
+   },
+   "reason": "Did not fund the dome; methods described.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Banker Rules Florence",
+  "fit": "minor",
+  "notes": "Original said Cosimo funded Brunelleschi's dome (paid for by the cathedral works and wool guild) and 'bought elections with loans' as plain fact; his methods included controlling the lot lists and emergency councils, and the bribery claims come from critics. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a bank clerk: the year of exile, the return through crowds, the ledgers, the friends and the favours, and how the republic stayed a republic in name.",
+  "original_sha256": "a92bfe0fd120dcabc15a014837288de4221bc9a7ee98ed9f82a9803cb8288366",
+  "reviewed": "2026-12-03"
+ },
+ "2212": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1434 CE",
+     "corrected": "1434 to 1468 CE"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Ethiopia (Aksum and the highland court)"
+    },
+    "description": {
+     "original": "Zara Yaqob takes Ethiopia's throne and rebuilds church and law in the highland Christian kingdom.",
+     "corrected": "Zara Yaqob becomes king of Ethiopia in 1434 and is crowned at Aksum; he reforms the Church, persecutes dissenters and defeats Adal in a powerful, harsh reign."
+    }
+   },
+   "reason": "Florence delegates came from Jerusalem; reign dates widened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Emperor of the Highlands",
+  "fit": "minor",
+  "notes": "Original said he 'made the priests answer to the law like anyone' and 'sent envoys to the Council of Florence'; the Florence delegates came from the Ethiopian monastery in Jerusalem, not from the king, and his rule was marked by harsh persecution as well as reform. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a royal scribe: the coronation at Aksum, the books the king writes, his war on idols and dissenters, the victory over Adal, and the scribe's fear of the king's suspicion.",
+  "original_sha256": "dd10c2472f4fc1fcb74de184ea041426d33a05fc6a3812498aebc1b296aba43d",
+  "reviewed": "2026-12-03"
+ },
+ "2213": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence, Santa Maria del Fiore)"
+    },
+    "description": {
+     "original": "Brunelleschi's cupola crowns Florence's cathedral — the Renaissance gets its roof.",
+     "corrected": "In 1436 Florence Cathedral is consecrated and Brunelleschi's dome, built without full centring, is closed at the top; the lantern follows later."
+    }
+   },
+   "reason": "Lantern later; dome closed in summer 1436.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Dome Complete",
+  "fit": "minor",
+  "notes": "Original had the narrator look out 'from the lantern' (begun only in 1446) and the masons finishing in spring (the dome was closed in summer 1436, after the March consecration). Rewritten.",
+  "check": [
+   "Exact day in summer 1436 the dome was closed (sources give dates in August)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a mason at the top: sixteen years of climbing, the herringbone bricks, the ox-driven hoist, the empty eye where the lantern will go, and Brunelleschi's silence.",
+  "original_sha256": "bb57f71d98c804b96409ae7a045390cf5c842eab282f237f70f075377f7d376c",
+  "reviewed": "2026-12-03"
+ },
+ "2214": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Perth, Blackfriars)"
+    },
+    "description": {
+     "original": "James I of Scotland — the poet king — is murdered at Perth.",
+     "corrected": "James I of Scotland, poet and hard ruler, is murdered at the Perth friary in February 1437 by conspirators linked to the Earl of Atholl."
+    }
+   },
+   "reason": "Region narrowed; one-sided judgment removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Poet King Slain",
+  "fit": "minor",
+  "notes": "Original called him 'the one ruler who might have civilized the kingdom, stabbed by the barbarism he fought', a one-sided judgment; his own harsh rule made the enemies who killed him. 'Love poems' kept as The Kingis Quair, attribution noted. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of one of the queen's ladies: the king's verses and tennis games, the noise in the night, the door with no bar, the drain, and the queen's revenge.",
+  "original_sha256": "681d27409f7c1433913f98190c75810c89d853f6e5fea5c00c0beae727d0a1e3",
+  "reviewed": "2026-12-03"
+ },
+ "2215": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1438 CE",
+     "corrected": "1438 CE (traditional; debated)"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Peru (Cuzco)"
+    },
+    "description": {
+     "original": "Pachacuti becomes Sapa Inca — the Earth-Shaker — and the great Inca expansion begins.",
+     "corrected": "By tradition in 1438, Pachacuti defeats the Chanka, takes power at Cuzco, and begins the Inca expansion; radiocarbon dates suggest an earlier start."
+    }
+   },
+   "reason": "1438 is Rowe's traditional date, debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Earth-Shaker",
+  "fit": "minor",
+  "notes": "Original stated 1438 and 'in twenty years he forged the largest realm' as fact; the 1438 date is debated against radiocarbon evidence, and the largest expansion came under his son and grandson. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a khipu keeper: the old king fleeing, the young prince staying, the stones that stood up as warriors, the new name, and the cords that record the empire's rise.",
+  "original_sha256": "a3af7af24f376f90c48e26aeff8bf9cf88d9fabf18daf679d6ef91cd80e088ef",
+  "reviewed": "2026-12-03"
+ },
+ "2216": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Gaeta, at Alfonso of Aragon's court)"
+    },
+    "description": {
+     "original": "Lorenzo Valla proves the Donation of Constantine a forgery — one essay cracks eight centuries of papal claims.",
+     "corrected": "In 1440 Lorenzo Valla shows by its language that the Donation of Constantine is a forgery, a founding work of historical source criticism."
+    }
+   },
+   "reason": "Forged in the 8th or 9th century, not the 4th; region set to Gaeta.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Forgery Exposed",
+  "fit": "minor",
+  "notes": "Original called it a 'fourth-century forgery' (the document claims the fourth century but was forged in the eighth or ninth), counted eight hundred years of claims (about seven centuries at most by 1440), and invented a quotation from Valla. Earlier doubters added. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Valla's own voice: the document's claims, the anachronistic words that betray it, his king's war with the pope, and the risk he runs, without invented quotation.",
+  "original_sha256": "69218c63ec758489febdef993ac6d0ffaadabdd6b115cfee5d7147c3cf8c3898",
+  "reviewed": "2026-12-03"
+ },
+ "2217": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c.1440 CE",
+     "corrected": "c. 1440 CE (traditional; debated)"
+    },
+    "region": {
+     "original": "Benin",
+     "corrected": "West Africa (Benin City, now southern Nigeria)"
+    },
+    "description": {
+     "original": "Oba Ewuare raises Benin City's great walls; its bronze casters flourish in the forest kingdom.",
+     "corrected": "By Edo tradition, Oba Ewuare takes Benin's throne about 1440, rebuilds Benin City with its great moat and organises the brass casters' guilds."
+    }
+   },
+   "reason": "Earthworks older than Ewuare; dates from oral tradition.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The City of Bronze",
+  "fit": "minor",
+  "notes": "Original said Ewuare raised all the walls, 'the largest in the world', and that the heads drew the Portuguese across an ocean; the earthworks were built over centuries, the size claim is an estimate, most surviving brasses are later, and the Portuguese came for trade. Benin 'bronzes' are mostly brass. Date from oral tradition, hedged. Rewritten.",
+  "check": [
+   "Which parts of the Benin earthworks archaeology can date to Ewuare's reign."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an apprentice caster: the burned city rebuilt, the long ditch dug by the people, the lost-wax work for the ancestor altars, and the king's ordering of the guilds.",
+  "original_sha256": "c4dc453a7b40ffb0af9000d0b360cea2fcae1f3e79d7c6d28d473448115ec59a",
+  "reviewed": "2026-12-03"
+ },
+ "2218": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Portugal",
+     "corrected": "West Africa (Rio de Oro, Western Sahara coast) and Portugal"
+    },
+    "description": {
+     "original": "The first captives land at Lagos — the Atlantic slave trade's dark dawn.",
+     "corrected": "In 1441 Antão Gonçalves and Nuno Tristão seize about a dozen people on the Saharan coast and bring them to Portugal, a beginning of the Portuguese trade in African captives."
+    }
+   },
+   "reason": "1441 captives went to Prince Henry; the Lagos sale was 1444. Region corrected.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The First Cargo of Captives",
+  "fit": "misfit",
+  "notes": "Original placed the landing of Antão Gonçalves's 1441 captives at Lagos and called it the first cargo there; the 1441 captives (about a dozen, mostly Berbers) were brought to Prince Henry, and the Lagos landing and sale of about 235 people came in August 1444 under Lançarote de Freitas. 'Twelve million souls' tied to the database estimate. Rewritten around the 1441 raid; region corrected in the YAML.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a captive taken in the night raid on the Saharan coast: the camp, the strangers, the ship, the cold country, the prince's questions, and one captive's ransom.",
+  "original_sha256": "842a58d627a0b9a74730623b7f9f1b3809f5e089448a121db5ae73096d2e0381",
+  "reviewed": "2026-12-03"
+ },
+ "2219": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Flanders",
+     "corrected": "Flanders (Bruges, Burgundian Netherlands)"
+    },
+    "description": {
+     "original": "Jan van Eyck dies — the master whose oil paint taught Europe to see light.",
+     "corrected": "Jan van Eyck, court painter of Burgundy and master of oil glazing, dies in Bruges in 1441, leaving the Ghent Altarpiece and the Arnolfini Portrait."
+    }
+   },
+   "reason": "Did not invent oil painting.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Oil Master Dies",
+  "fit": "minor",
+  "notes": "Original implied he invented the oil recipe that Europe copied; oil painting is older, and his contribution was perfecting glazes. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an apprentice: grinding pigments, the slow layers of glaze, the master's motto and signature, the mirror in the Arnolfini room, and the funeral bells of Bruges.",
+  "original_sha256": "aa1fed0d4bf2ebe84e33d147b991e18ed9d003f83a04d459b36ec5f658bde5c5",
+  "reviewed": "2026-12-03"
+ },
+ "2220": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Naples)"
+    },
+    "description": {
+     "original": "Alfonso of Aragon storms Naples and makes it his glittering humanist court.",
+     "corrected": "Alfonso V of Aragon captures Naples in 1442, enters in Roman-style triumph in 1443, and makes it his capital and a centre of humanist learning."
+    }
+   },
+   "reason": "Triumphal arch built later.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "Naples Falls",
+  "fit": "minor",
+  "notes": "Original said he 'built the triumphal arch' at the time; the Castel Nuovo arch was begun in the 1450s. 'Not sacked' kept as hedged tradition; aqueduct entry given as tradition. Rewritten.",
+  "check": [
+   "How far Alfonso's troops plundered Naples on 2 June 1442 (sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Neapolitan onlooker: the siege, the men coming up through the aqueduct, the French duke fleeing, and the Roman-style triumph through the broken wall, with scholars and debts in its train.",
+  "original_sha256": "d59dd8987744b738c9a5203176e951326c2b6b65356b6c0a8171eda32f4c3e45",
+  "reviewed": "2026-12-03"
+ },
+ "2221": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1443 CE",
+     "corrected": "1443 to 1446 CE"
+    },
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Hanseong, now Seoul)"
+    },
+    "description": {
+     "original": "King Sejong invents Hangul — an alphabet so simple a farmer can learn it in a day.",
+     "corrected": "King Sejong announces 28 new letters for Korean at the end of 1443, published in 1446 as the Hunminjeongeum, so ordinary people can read and write."
+    }
+   },
+   "reason": "Created 1443, published 1446; invented quotation removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Alphabet of the People",
+  "fit": "minor",
+  "notes": "Original invented a quotation from Sejong ('I am giving them a voice') and an outburst from scholars, said the letters were circles for sun and moon (the vowels stand for heaven, earth and humankind; consonants for speech organs), and called it the most scientific alphabet as fact. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a palace maid: the king's tired eyes, the new letters shaped like the mouth and tongue, heaven earth and person in the vowels, learning before noon, and writing her first letter home.",
+  "original_sha256": "5cad00057bbbab84e821d67ba6994e944803340bd3c708a3ff018aa872cb5a4e",
+  "reviewed": "2026-12-03"
+ },
+ "2222": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Bulgaria (Varna, on the Black Sea)"
+    },
+    "description": {
+     "original": "The last crusade dies at Varna — the young king's head on a pike, the Balkans lost to the Ottomans.",
+     "corrected": "At Varna in November 1444 the young King Władysław dies charging the Janissaries and the crusading army is destroyed by Murad II."
+    }
+   },
+   "reason": "Not the last crusade; Balkans not lost 'beyond dispute'.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "Varna",
+  "fit": "minor",
+  "notes": "Original called Varna 'the last crusade' and said the Balkans were the sultan's 'beyond dispute' with the road to Constantinople open; Hunyadi fought on and Belgrade held in 1456. 'Head on a pike' and fog are not in the sources as stated; the head was taken as a trophy and preserved. Rewritten.",
+  "check": [
+   "Whether Władysław formally swore the 1444 peace in person (sources disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Polish guardsman: the broken truce, the fleet that failed, Hunyadi's warning, the king's charge into the Janissaries, and the head carried away.",
+  "original_sha256": "9582cfb5b41e2a89d7f57e9aa6cbcd32d6db12b82652785f80799d390578c43b",
+  "reviewed": "2026-12-03"
+ },
+ "2223": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c.1445 CE",
+     "corrected": "c. 1450 CE (debated)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Valley of Mexico and the Puebla valley: Tlaxcala, Huexotzinco)"
+    },
+    "description": {
+     "original": "Aztec ritual Flower Wars feed captives to the gods under Moctezuma I.",
+     "corrected": "Under Moctezuma I, probably after the famine of the early 1450s, the Triple Alliance begins arranged flower wars with Tlaxcala and its neighbours to take captives for sacrifice."
+    }
+   },
+   "reason": "Origin linked to the famine of about 1450 to 1454; purpose debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Flowery Wars",
+  "fit": "minor",
+  "notes": "Original gave c. 1445 as settled and condemned the practice from outside ('Some gardens should never have been planted'); the sources link the wars to the famine of about 1450 to 1454, and their purpose is debated. Rewritten from inside the belief of the time, with the description giving the debate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a young Mexica warrior: the famine years, the priests' teaching that the sun hungers, the arranged field against Tlaxcala, his first captive, and the thought that he too may be someone's offering.",
+  "original_sha256": "554a40a4a822bf692b159e5944831dd698190b4b40cf3275cb8c1c6007c94061",
+  "reviewed": "2026-12-03"
+ },
+ "2224": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Rome, the Vatican)"
+    },
+    "description": {
+     "original": "Nicholas V becomes pope and founds the Vatican Library — rescuing Greek manuscripts as Byzantium falls.",
+     "corrected": "Tommaso Parentucelli becomes Pope Nicholas V in 1447, gathers manuscripts and translators, and lays the foundation of the Vatican Library."
+    }
+   },
+   "reason": "Library formally founded 1475; Greek studies already decades old.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Pope of Books",
+  "fit": "minor",
+  "notes": "Original said Greek texts arrived that 'no Latin eye had seen in a thousand years', and that he founded the library outright; Greek studies were already decades old in Italy, and the library was formally founded in 1475. His bulls authorising Portuguese enslavement added for balance. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a keeper of books: crates from monasteries and the Greek East, translators paid by the page, the pope reading late, plans for a new Rome, and the bad news from Constantinople.",
+  "original_sha256": "cc7440a923f670fbe844b264bcc9b4eb3e72ee64bac681a9e214fa37ab54c750",
+  "reviewed": "2026-12-03"
+ },
+ "2225": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Balkans (Kosovo Polje, Serbia)"
+    },
+    "description": {
+     "original": "Murad II crushes the crusaders at the second battle of Kosovo — no army will march to save Constantinople.",
+     "corrected": "At the second battle of Kosovo in October 1448 Murad II defeats John Hunyadi's army, ending Hungary's offensive campaigns before the fall of Constantinople."
+    }
+   },
+   "reason": "'No third crusade' and 'forever' removed.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "Kosovo Again",
+  "fit": "minor",
+  "notes": "Original said there 'would be no third crusade' and the Balkans belonged to the sultan 'forever'; Hunyadi held Belgrade in 1456 and Skanderbeg fought on. Branković's capture of Hunyadi added. Rewritten.",
+  "check": [
+   "Whether the Wallachian contingent defected (some sources say so; others are silent)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Bohemian mercenary handgunner: the wagon fort, two days of smoke, the Wallachians crossing over, the retreat, and news that the Serbian lord had seized Hunyadi.",
+  "original_sha256": "6d7efa749f5864df67292e57a3c6dc2b21e9859aac97134bc0515dac4e19fb07",
+  "reviewed": "2026-12-03"
+ },
+ "2226": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1449 CE",
+     "corrected": "1448 to 1449 CE"
+    },
+    "region": {
+     "original": "Constantinople",
+     "corrected": "Byzantium (Mistra in the Morea, then Constantinople)"
+    },
+    "description": {
+     "original": "Constantine XI takes the throne of a dying Byzantium — emperor of a city, with four years left.",
+     "corrected": "Constantine XI is proclaimed Byzantine emperor at Mistra in January 1449 and reaches Constantinople in March, ruler of a shrunken empire with four years left."
+    }
+   },
+   "reason": "Western help came later; coronation uncertain.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Last Emperor",
+  "fit": "minor",
+  "notes": "Original had the West send 'a few hundred Genoese and a cardinal's blessing' at his accession; those came in 1452 and 1453 (Giustiniani's force was about seven hundred). His coronation is uncertain. Rewritten.",
+  "check": [
+   "Whether a coronation rite was performed at Mistra in January 1449 (sources unclear)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of George Sphrantzes: the news of John's death, the uncertain ceremony at Mistra, the ship to the city, the empty treasury and divided churches, and the emperor's resolve.",
+  "original_sha256": "d19b44e5421ff99422ec30f5fa56b66dfe970b2686d7ec41d85b2fdf4968bfa6",
+  "reviewed": "2026-12-03"
+ },
+ "2227": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c.1450 CE",
+     "corrected": "c. 1420 to 1450 CE (debated)"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Peru (Machu Picchu, above the Urubamba)"
+    },
+    "description": {
+     "original": "Machu Picchu rises in the clouds — the Inca's royal mountain estate, built stone to stone without mortar.",
+     "corrected": "Machu Picchu, an Inca royal estate linked to Pachacuti, is built on a ridge above the Urubamba; radiocarbon dates show it was in use from about 1420."
+    }
+   },
+   "reason": "Mortar used in most buildings; radiocarbon from about 1420.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Mountain City",
+  "fit": "minor",
+  "notes": "Original said the whole site was fitted 'no mortar' (only the finest buildings; most use clay mortar), and gave c. 1450 as settled; radiocarbon dates show occupation from about 1420. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a mason doing labour service: the ridge in the clouds, splitting granite, fine fitted stone for the temples and clay for the houses, the sun stone, and the estate built for a lord who rarely comes.",
+  "original_sha256": "a99ca04ac308a73236c4025d9a4a0376b69ac0acdb038f8fe8b41d715102ca9c",
+  "reviewed": "2026-12-03"
+ },
+ "2228": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c.1450 CE",
+     "corrected": "c. 1454 to 1468 CE (debated)"
+    },
+    "region": {
+     "original": "Siam",
+     "corrected": "Siam (Ayutthaya)"
+    },
+    "description": {
+     "original": "Trailokkanat of Ayutthaya writes laws binding princes and peasants alike.",
+     "corrected": "Trailok of Ayutthaya reorganises government and, by tradition, issues laws ranking every subject by sakdina, from slave to prince; the dates of the laws are debated."
+    }
+   },
+   "reason": "Laws ranked people rather than equalising them; dates debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Law-Giving King",
+  "fit": "minor",
+  "notes": "Original said the laws bound princes and peasants 'alike' and gave c. 1450 as settled; the sakdina laws ranked everyone, with penalties by rank, and their dates (1454, 1458 or about 1468, possibly later revision) are debated. Rewritten.",
+  "check": [
+   "Current consensus on the date of the Palatine Law (1458, 1468, or later revision)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a court scribe: writing every person's number in rice land, the slave's five and the prince's thousands, the rules even for punishing princes, and the king's piety.",
+  "original_sha256": "65fad86f202b9909190aa506458d23bbd3aad2921e89debc735414e6ebf9ec58",
+  "reviewed": "2026-12-03"
+ },
+ "2229": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Ottoman Empire (Edirne)"
+    },
+    "description": {
+     "original": "Mehmed II, nineteen, takes the Ottoman throne — dreaming of Constantinople, building cannons.",
+     "corrected": "Mehmed II, eighteen, takes the Ottoman throne for the second time in February 1451 and soon turns to the conquest of Constantinople."
+    }
+   },
+   "reason": "He was eighteen, not nineteen.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Young Sultan",
+  "fit": "minor",
+  "notes": "Original gave his age as nineteen (he was eighteen) and had him 'start building cannons' at once; Urban came to him in 1452. 'Read Greek' hedged as claims about his languages vary; red apple marked as later tradition. Rewritten.",
+  "check": [
+   "Which languages Mehmed actually read (sources and later admirers differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of an old vizier: the father's death, the son's swift ride from Manisa, the infant brother, the raised pay, and the quiet young man asking about the City's walls.",
+  "original_sha256": "6561e5aa6f494e04e79d41c21ee75e331485ca9600773db7847005e7a9c46913",
+  "reviewed": "2026-12-03"
+ },
+ "2230": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Castile (Madrigal de las Altas Torres)"
+    },
+    "description": {
+     "original": "Isabella of Castile is born — the baby who will fund a voyage to a new world and finish the Reconquista.",
+     "corrected": "Isabella, daughter of John II of Castile, is born at Madrigal de las Altas Torres in April 1451, second in line at birth and raised far from court."
+    }
+   },
+   "reason": "Father alive at her birth; second in line at birth.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "A Queen Is Born",
+  "fit": "minor",
+  "notes": "Original said she was born 'to a widowed queen' and 'third in line'; her father was alive until 1454, and she was second in line at birth, third after her brother's birth in 1453. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a nursemaid at Madrigal: the birth in the plain town, the king far off, the half-brother heir, the move to Arévalo, and a small girl who watches everything.",
+  "original_sha256": "1d10120a8ef13ce4d5e993abb61c5d80509c39d12182846a1b5ded6162ef812c",
+  "reviewed": "2026-12-03"
+ },
+ "2231": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Vinci, Tuscany)"
+    },
+    "description": {
+     "original": "Leonardo da Vinci is born at Vinci — the century's most restless mind, crying in a farmhouse.",
+     "corrected": "Leonardo da Vinci is born at or near Vinci on 15 April 1452, the illegitimate son of the notary Ser Piero and Caterina, whose identity is debated."
+    }
+   },
+   "reason": "Farmhouse is tradition; mother's identity debated.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "A Genius Born",
+  "fit": "minor",
+  "notes": "Original said he was born 'in a farmhouse' as fact and treated him only as a notary's son; the farmhouse at Anchiano is tradition, and his mother's identity is debated (local peasant girl or freed enslaved woman). Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of his grandfather Antonio: writing the birth in the family book, the hour and the godparents, the mother whose name is all the record gives, and the old man's hopes for a boy who cannot be a notary.",
+  "original_sha256": "b12ed32d7561efd48b1db08c022a1951fd3d5d06f69d8a21903a785a9a42eb2b",
+  "reviewed": "2026-12-03"
+ },
+ "2232": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Bosphorus",
+     "corrected": "Bosphorus (European shore, north of Constantinople)"
+    },
+    "description": {
+     "original": "Mehmed builds Rumeli Hisarı on the Bosphorus — the Throat-Cutter — strangling Constantinople's lifeline.",
+     "corrected": "In 1452 Mehmed II builds Rumeli Hisarı, the Strait-Cutter, on the Bosphorus in about four and a half months, cutting Constantinople off from the Black Sea."
+    }
+   },
+   "reason": "Built in about four and a half months; Rizzo's ship.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The Throat-Cutter",
+  "fit": "minor",
+  "notes": "Original said every ship 'paid the Sultan's toll or fed the fishes' and 'four months'; construction took about four and a half months, and the famous sinking was the Venetian ship of Antonio Rizzo in November 1452. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Greek fisherman: the stones arriving, the church columns taken, the towers rising, the young sultan watching, and the Venetian ship sunk and its captain on a stake.",
+  "original_sha256": "4eab37ca0f935b793f5286686834807593c58390e0ff1aa53a504b1f38bb90b7",
+  "reviewed": "2026-12-03"
+ },
+ "2233": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Constantinople",
+     "corrected": "Constantinople (now Istanbul)"
+    },
+    "description": {
+     "original": "Mehmed II's cannons breach the walls on May 29 — Byzantium ends, and fleeing scholars carry Greek learning west.",
+     "corrected": "On 29 May 1453 Mehmed II's army storms Constantinople after a 53-day siege; Constantine XI dies in the fighting and the Byzantine Empire ends."
+    }
+   },
+   "reason": "Emperor's death and the eagles story are uncertain; Renaissance link softened.",
+   "corrected": "2026-12-03",
+   "pass": "Batch 2194-2233 (delegated run)"
+  },
+  "title": "The City Falls",
+  "fit": "minor",
+  "notes": "Original stated the emperor 'throwing off his purple' and identified 'by the golden eagles on his boots' as fact, and said the Renaissance was born from the wreckage; these are later accounts or legend, and Greek learning had reached Italy decades earlier. Rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a Venetian sailor: the night before, the bells and the procession, the assault at dawn, Giustiniani carried off, the breach, the emperor lost in the crowd, and escape by ship.",
+  "original_sha256": "596c6dd55c529e70bda7c49b986e7626956a2a2968bc90b2c33931ea61afe5da",
+  "reviewed": "2026-12-03"
  }
 }
