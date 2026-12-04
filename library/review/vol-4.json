@@ -9719,5 +9719,1137 @@
   "poem_change": "Rewritten from a Devon parish clerk: the new book read for the first time at Whitsun, its plain beautiful English, the villagers' unease, the next day's demand for the old Mass at Sampford Courtenay, the march on Exeter, and the clerk's divided heart.",
   "original_sha256": "0cc00360ca622071fe2002f055c48c94d1f579b14aac706a651c260fcd66ae8d",
   "reviewed": "2026-12-04"
+ },
+ "2394": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kagoshima, Satsuma, southern Kyushu)"
+    },
+    "description": {
+     "original": "Francis Xavier reaches Kagoshima — the first Christian missionary in Japan.",
+     "corrected": "Francis Xavier lands at Kagoshima on 15 August 1549 with Cosme de Torres, Juan Fernández and the Japanese convert Anjirō, beginning the first Christian mission in Japan."
+    }
+   },
+   "reason": "Short description names the companions and date. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Cross Lands",
+  "fit": "minor",
+  "notes": "Poem calls Xavier 'the first priest in Japan's land' (fair) but has 'Kyoto's monks' debating him; his debates with Buddhist monks were mainly in Yamaguchi and Kagoshima, and in Kyoto he found no hearing. 'Nothing would be fair' is vague. Rewritten from a local witness with the Dainichi confusion. Region narrowed.",
+  "check": [
+   "Exact number of Xavier's converts in Kagoshima (sources give about one hundred to one hundred and fifty)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Kagoshima fisherman's son: the foreign ship, Anjirō returning, the lord's welcome, the stranger's halting Japanese, the word Dainichi that made him seem a Buddhist from India, the change to Deus, and the monks' question about the ancestors.",
+  "original_sha256": "60721670af951d5c89d40f7eb6934dbdc88ac581ce75705496088e1806ca30ea",
+  "reviewed": "2026-12-04"
+ },
+ "2395": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1550 CE",
+     "corrected": "1550 to 1551 CE"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Valladolid, Castile)"
+    },
+    "description": {
+     "original": "At Valladolid, Las Casas and Sepúlveda argue whether the Indians have souls and rights — the first great human-rights debate.",
+     "corrected": "At Valladolid in 1550 and 1551, Las Casas and Sepúlveda argue before a royal panel whether war against the Indigenous peoples of the Americas can be just; no clear verdict is given."
+    }
+   },
+   "reason": "'Whether the Indians have souls' corrected (a modern myth; the question was just war); 'first great human-rights debate' removed. Date widened to both sessions. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Great Debate",
+  "fit": "minor",
+  "notes": "Poem asks 'Do the Indians have souls?'; that was not the question (a common modern myth); both sides accepted they had souls. 'First great debate on human rights' is a modern framing. Rewritten around the real question of just war. Date widened to cover both sessions; region narrowed; short description corrected.",
+  "check": [
+   "Exact number of panel members present at each session (fourteen is the usual figure; attendance varied)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Dominican novice in the hall: the real question of just war, Aristotle's natural slaves against Las Casas's long reading, the suspended conquests, and the absence of any verdict.",
+  "original_sha256": "ebdb8dfa3ee62444a6bece0ad620fe315a71c0bdb94335a5a1468896bc733c89",
+  "reviewed": "2026-12-04"
+ },
+ "2396": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Florence, Duchy of Florence)"
+    },
+    "description": {
+     "original": "Vasari publishes his Lives — the first art history, turning painters into legends.",
+     "corrected": "Giorgio Vasari publishes his Lives of the Artists in Florence in 1550, the most influential early history of Italian art, enlarged in 1568."
+    }
+   },
+   "reason": "'The first art history' corrected (earlier writing on artists existed). Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Lives of the Artists",
+  "fit": "minor",
+  "notes": "Poem calls it 'the first art history ever made' and says the artist had no history before; earlier writing on artists existed (Pliny, Ghiberti, Manetti). The Torrentino press detail is correct. Rewritten from an apprentice who notices both the glory and the gossip. Region narrowed; short description corrected.",
+  "check": [
+   "Charles Hope's argument on the share of Borghini and others in the 1568 text (scholars differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an apprentice in a Florentine workshop: the master reading the new book aloud, the three ages, the divine Michelangelo, the stories that might not be true, and the dream of having one's own life written.",
+  "original_sha256": "5673fd1c9e8a5d671b19ca1b3f7126e7ce717503ff95adede945725aa4a551eb",
+  "reviewed": "2026-12-04"
+ },
+ "2397": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The New World's First University",
+     "corrected": "The University of Mexico Is Chartered"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico (Mexico City, New Spain)"
+    },
+    "description": {
+     "original": "The Royal University of Mexico opens — the New World's first university, older than Harvard by eighty years.",
+     "corrected": "A royal decree of September 1551 founds the University of Mexico, which begins teaching in 1553; Lima's San Marcos was decreed months earlier, so which came first is disputed."
+    }
+   },
+   "reason": "'New World's first university' corrected (Lima's decree came first; Santo Domingo claims 1538); retitled; teaching began 1553. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The University of Mexico Is Chartered",
+  "fit": "minor",
+  "notes": "Title and poem claim 'the New World's first university'; Lima's San Marcos decree (May 1551) is earlier and Santo Domingo claims 1538, so priority is disputed. Classes began in 1553, not 1551. Retitled The University of Mexico Is Chartered; dating dispute stated; short description corrected; region narrowed.",
+  "check": [
+   "Exact list of chairs taught in the first term of 1553 (sources differ slightly)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a settler's son at the opening of 1553: the decree, the borrowed rooms, Latin disputation over a city built on a fallen one, the Nahua scholars of Tlatelolco, and the rivalry with Lima.",
+  "original_sha256": "11ef3ea98e186b48009faae2d8479a06229b5d8933e9197c4d187bb6248e416b",
+  "reviewed": "2026-12-04"
+ },
+ "2398": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Kazan, middle Volga)"
+    },
+    "description": {
+     "original": "Ivan the Terrible storms Kazan; the Tatar khanate falls and Russia turns east.",
+     "corrected": "Ivan IV's army storms Kazan on 2 October 1552 after mining its walls; the Tatar khanate falls and Moscow gains the middle Volga."
+    }
+   },
+   "reason": "'Ivan the Terrible' (a later name) replaced with Ivan IV; date given. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "Kazan Falls",
+  "fit": "minor",
+  "notes": "Poem's outline is sound (mines, breaches, khan taken, Volga opened), but 'Ivan the Terrible' is a later name, the 'Kremlin's banners' rising over Kazan is loose, and 'it would take it all' is a later view. Rewritten from a gunner, with the Tatar defenders and captives given their place. Region narrowed.",
+  "check": [
+   "Casualty and captive numbers at Kazan (chronicle figures vary and are not reliable)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Russian gunner: the six weeks' siege, the tunnels under the walls, the blast at dawn, the street fighting and killing, the freed Russian captives, the captured khan, and the gunner's unease at the price.",
+  "original_sha256": "d633e2ea0f6ffb056efa06ef4960a18b1f8bdc44bf27b425a3792d9aca5f4fb6",
+  "reviewed": "2026-12-04"
+ },
+ "2399": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "China (Shangchuan Island, off Guangdong)"
+    },
+    "description": {
+     "original": "Francis Xavier dies on Shangchuan Island, within sight of the China he never entered.",
+     "corrected": "Francis Xavier dies of fever on Shangchuan Island off Guangdong in December 1552, waiting for a smuggler to carry him into Ming China."
+    }
+   },
+   "reason": "Short description gives the month and the reason for the wait. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Saint on the Shore",
+  "fit": "fits",
+  "notes": "Poem fits the event; 'a saint unmet' and the dream of 'baptizing the whole land' are fair. Rewritten from Antonio's point of view, with the smuggler, the fever and the burial in lime. Region narrowed.",
+  "check": [
+   "Antonio's account of the date of death (2 or 3 December) as preserved in later Jesuit texts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Antonio, the Chinese companion: the island of traders, the smuggler who never came, the cold hut, the fever, prayers in the language of the priest's childhood, the death before dawn, and the lime in the coffin.",
+  "original_sha256": "5a345e872b5b0125de18b41c5b9daee75e21c7cab0f39decc52cc46a5e8e3ae3",
+  "reviewed": "2026-12-04"
+ },
+ "2400": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London, the Tower; Framlingham, Suffolk)"
+    },
+    "description": {
+     "original": "Lady Jane Grey reigns nine days before Mary Tudor seizes the throne.",
+     "corrected": "Lady Jane Grey is proclaimed queen on 10 July 1553 under Edward VI's Device; Mary Tudor rallies East Anglia and is proclaimed on 19 July, and Jane becomes a prisoner."
+    }
+   },
+   "reason": "Short description gives the dates and the Device. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Nine Days' Queen",
+  "fit": "fits",
+  "notes": "The original poem fits the event; the count of nine days is a convention (about thirteen if counted from Edward's death). Rewritten from a waiting-woman with the Device, Framlingham and the Council's change of side. Region narrowed.",
+  "check": [
+   "Jane's year of birth (usually 1537; some argue 1536)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a waiting-woman in the Tower: the dead king's paper, Jane's fainting and acceptance, the crown she would not let them make for her husband, the news from Framlingham, the Council's turn, and the cloth of state taken down.",
+  "original_sha256": "654153f7f68333bbf01b40d39fdb50081a722f1948e05fd90d923160f9915503",
+  "reviewed": "2026-12-04"
+ },
+ "2401": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1553 CE",
+     "corrected": "1553 to 1558 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (London, Canterbury and the south-east)"
+    },
+    "description": {
+     "original": "Mary I takes the throne and drags England back to Rome; the burnings follow and she becomes \"Bloody Mary.\"",
+     "corrected": "Mary I takes the throne in 1553 and restores the Catholic Church; England is reconciled to Rome in November 1554, and about 280 Protestants are burned from 1555."
+    }
+   },
+   "reason": "'Drags England back to Rome' (reunion came in 1554) and the later name 'Bloody Mary' corrected; date widened to the reign. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Catholic Restoration",
+  "fit": "minor",
+  "notes": "Poem says she dragged England back to Rome at once and calls her 'Bloody Mary', a name from later Protestant writing. Reunion with Rome came in November 1554 and burnings began in February 1555. Rewritten from a churchwarden who welcomes the Mass and is shaken by the fires. Region narrowed; short description corrected.",
+  "check": [
+   "Exact total of those burned (about 280 to 290 in most counts, mainly from Foxe)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Kentish churchwarden: the bells for the new queen, the stone altar dug out of the churchyard and set up again, the Latin back on Sunday, the legate's absolution, and then a weaver neighbour burned at Canterbury.",
+  "original_sha256": "669240a5ce7486264916016e37f7dfad31c964efccf2972ae474220fb2b9da8f",
+  "reviewed": "2026-12-04"
+ },
+ "2402": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Winchester Cathedral)"
+    },
+    "description": {
+     "original": "Mary marries Philip of Spain; England is yoked to the Spanish crown.",
+     "corrected": "Mary I marries Philip of Spain at Winchester on 25 July 1554; a marriage treaty limits his power, but England later joins his war with France."
+    }
+   },
+   "reason": "'England is yoked to the Spanish crown' corrected (the treaty limited Philip). Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Spanish Marriage",
+  "fit": "minor",
+  "notes": "Poem and short description say England was 'yoked to the Spanish crown'; the marriage treaty kept Philip from power and from any claim if Mary died childless, though England did join his war in 1557. Rewritten from a choirboy at the wedding. Region narrowed; short description corrected.",
+  "check": [
+   "Philip's actual influence on English policy (historians disagree)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Winchester choirboy: the rain, the Spanish lords, the crown of Naples, the gold cloth, the Latin and English vows, the treaty read in the market, and the Kentish men hanged after Wyatt's rising.",
+  "original_sha256": "870ac45b2063414d645f64c54a0003ee88908c5388f640a3f749112f7878db4f",
+  "reviewed": "2026-12-04"
+ },
+ "2403": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Brazil",
+     "corrected": "Brazil (Piratininga plateau, São Paulo)"
+    },
+    "description": {
+     "original": "Jesuit priests found São Paulo in the Brazilian wilderness — a mission that will become a megacity.",
+     "corrected": "Jesuits led by Manuel da Nóbrega, with José de Anchieta, found a mission school at Piratininga on 25 January 1554, with the Tupiniquim chief Tibiriçá as ally; it grows into São Paulo."
+    }
+   },
+   "reason": "'Wilderness' corrected (Indigenous land and allies); 'megacity' removed. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Jesuit Village",
+  "fit": "minor",
+  "notes": "Poem calls the plateau 'wilderness'; it was Indigenous land with villages and allies (Tibiriçá) and a nearby Portuguese settler. 'Megacity' is a later outcome. Rewritten from a Tupiniquim girl. Region narrowed; short description corrected.",
+  "check": [
+   "Exact number of Jesuits present at the first Mass (accounts give about a dozen)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Tupiniquim girl: the climb of the black robes from the coast, her uncle Tibiriçá's alliance, the hut of mud and thatch, the Mass in a strange tongue, the young brother who learns their language and writes it down, and her fear of the settlers who take people.",
+  "original_sha256": "38254b9e75c0a20918effa3957bddddf36dff330d3febb4953c632430bea715f",
+  "reviewed": "2026-12-04"
+ },
+ "2404": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany (Augsburg, Holy Roman Empire)"
+    },
+    "description": {
+     "original": "Each German prince chooses his land's faith — cuius regio, eius religio; the wars pause for sixty years.",
+     "corrected": "The Peace of Augsburg of 25 September 1555 lets each German prince choose between the Catholic and Lutheran faiths for his land; Calvinists are left out, and the famous Latin slogan for it came later."
+    }
+   },
+   "reason": "'Cuius regio, eius religio' marked as a later phrase; Calvinists' exclusion added. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Peace of Augsburg",
+  "fit": "minor",
+  "notes": "Poem quotes 'cuius regio, eius religio' as if in the treaty; the phrase was coined later (about 1600). 'The wars pause for sixty years' is broadly fair but the peace left Calvinists out and stored up quarrels. Rewritten from a clerk at the Diet. Region narrowed; short description corrected.",
+  "check": [
+   "Which jurist first used the phrase cuius regio, eius religio and in what year (usually credited to Joachim Stephani, about 1599 to 1612)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Lutheran clerk at the Diet: copying the decree by night, two faiths named and others left out, the prince's choice and the subject's right to leave, the absent emperor, and the clerk's doubt that a peace of rulers is a peace of hearts.",
+  "original_sha256": "c1c05f20f8dd2ae2340b506fbf4279789dd59c4a0bc361d913c9532b990d5dab",
+  "reviewed": "2026-12-04"
+ },
+ "2405": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Oxford, Broad Street)"
+    },
+    "description": {
+     "original": "Bishops Latimer and Ridley burn at Oxford; Latimer's candle \"shall never be put out.\"",
+     "corrected": "Bishops Hugh Latimer and Nicholas Ridley are burned for heresy at Oxford on 16 October 1555; Latimer's famous words about a candle are reported only later, by John Foxe."
+    }
+   },
+   "reason": "Latimer's candle words marked as reported by Foxe in 1570, not certain. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Oxford Martyrs",
+  "fit": "minor",
+  "notes": "Poem quotes Latimer's candle words as certain; they first appear in Foxe's 1570 edition and some historians doubt them. Rewritten from a student in the crowd, with the bad fire and the gunpowder, and the words given as a report. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Cranmer actually watched from the Bocardo (reported by Foxe)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Oxford student: the ditch by Balliol, the old man in a shroud and the younger bishop in his furred gown, the sermon, the chain, the green wood, the gunpowder, the long death, and the candle words heard only by report.",
+  "original_sha256": "3d8802c9533bc31696c596d7b5ace556082e1bf1666b7124436a290e2249746c",
+  "reviewed": "2026-12-04"
+ },
+ "2406": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Two Sultans' Peace",
+     "corrected": "The Peace of Amasya"
+    },
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Ottoman Empire (Amasya, northern Anatolia)"
+    },
+    "description": {
+     "original": "Suleiman and Persia sign the Peace of Amasya — the first Ottoman-Safavid treaty.",
+     "corrected": "Suleiman I and Shah Tahmasp I make the Peace of Amasya on 29 May 1555, the first formal Ottoman-Safavid treaty; the Ottomans keep Baghdad and Iraq."
+    }
+   },
+   "reason": "Retitled (Tahmasp was a shah, not a sultan); short description gives date and terms. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Peace of Amasya",
+  "fit": "minor",
+  "notes": "Title calls them 'Two Sultans'; Tahmasp was a shah, so retitled The Peace of Amasya. Poem broadly fits. Rewritten from a Persian scribe. Region narrowed; short description corrected.",
+  "check": [
+   "Exact border lines of the 1555 treaty (historians reconstruct them differently)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Persian scribe in the embassy: the long road west, the Ottoman camp, the gifts, the clause on cursing the caliphs, the pilgrims' road, Baghdad given up, and the foreign envoy watching.",
+  "original_sha256": "67e1bb136392ceeecc4b6c063e8f2787a07d6d9cd698b53b9c5df169b3c8d6be",
+  "reviewed": "2026-12-04"
+ },
+ "2407": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Kalanaur, Punjab)"
+    },
+    "description": {
+     "original": "Thirteen-year-old Akbar inherits the Mughal throne; a regent holds it for him while he grows.",
+     "corrected": "Humayun dies after a fall in January 1556, and his thirteen-year-old son Akbar is enthroned at Kalanaur on 14 February; Bairam Khan rules as regent."
+    }
+   },
+   "reason": "Short description gives Humayun's death, place and date. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Boy on the Throne",
+  "fit": "fits",
+  "notes": "The original poem fits; 'thirteen-year-old' is right by the usual birth date (15 October 1542). Rewritten from a groom in the camp, with the hidden death and the brick platform. Region narrowed; short description corrected.",
+  "check": [
+   "Akbar's birth date (Abul Fazl's 15 October 1542 is usual; some scholars have argued for a slightly different day)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a groom of the camp: the rider from Delhi, the news held back, the fall on the library stairs, the brick platform in a garden, the boy who would rather hunt, and the hard old soldier who holds the kingdom for him.",
+  "original_sha256": "6e9f8f2fccc38cf31db6585fce44179490c82dede6a47b62d2d2132095238c41",
+  "reviewed": "2026-12-04"
+ },
+ "2408": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Panipat, north of Delhi)"
+    },
+    "description": {
+     "original": "Akbar's regent Bairam Khan crushes Hemu at Panipat; the boy keeps his crown.",
+     "corrected": "At Panipat on 5 November 1556, Bairam Khan's Mughal army defeats Hemu after an arrow strikes him in the eye; Akbar regains Delhi."
+    }
+   },
+   "reason": "Short description gives the date and the chance arrow. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Second Panipat",
+  "fit": "minor",
+  "notes": "Poem has the boy watching Bairam 'crush' Hemu; the battle turned on a chance arrow, and the young Akbar and Bairam stayed in the rear; who struck Hemu dead is disputed. Rewritten from a Mughal soldier. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Hemu formally took the title Vikramaditya (later sources say so; contemporary evidence is thin)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier of the Mughal centre: the famine-dry plain, the lost guns, the elephants, the chance arrow, the empty howdah, the prisoner brought to the boy, and the tower of heads.",
+  "original_sha256": "add881527741203e25d54f4eaf41e73fcc9ff0a1e98ddc6d127da1fb6bacc383",
+  "reviewed": "2026-12-04"
+ },
+ "2409": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1556 CE",
+     "corrected": "1555 to 1556 CE (empire formally 1558)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Low Countries (Brussels) and Spain"
+    },
+    "description": {
+     "original": "Charles V gives up his thrones and retires to a monastery; his empire splits between Spain and Austria.",
+     "corrected": "Charles V hands the Netherlands to Philip at Brussels on 25 October 1555 and the Spanish crowns in January 1556; his brother Ferdinand becomes emperor, formally in 1558."
+    }
+   },
+   "reason": "'Retires to a monastery' corrected (a house beside it); the abdication's stages and dates given. Date widened. Region corrected (was 'Europe').",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Emperor Abdicates",
+  "fit": "minor",
+  "notes": "Poem implies one act; the abdication ran from October 1555 (Netherlands) and January 1556 (Spain) to 1558 (Empire), and Charles did not live in a monastery cell but in a house built beside the monastery of Yuste. Rewritten from a nobleman in the hall. Date and region made exact; short description corrected.",
+  "check": [
+   "Exact words of the Brussels speech (known only from reports by those present)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Brabant nobleman in the hall: the black-clad emperor on the young prince of Orange's arm, the list of his journeys, the gout-swollen hands, his apology, the son who spoke no French well, and the hall in tears.",
+  "original_sha256": "5b721e444b206da94479e9e7192281ca4aa44a30a10d86c9e92c93fb64f771eb",
+  "reviewed": "2026-12-04"
+ },
+ "2410": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Castile) and the money markets of Antwerp, Augsburg and Genoa"
+    },
+    "description": {
+     "original": "Philip II's Spain goes bankrupt — even silver mountains cannot pay for endless war.",
+     "corrected": "In 1557 Philip II suspends payments to his bankers and turns their loans into long-term bonds, despite his victory at Saint-Quentin; historians debate whether to call it a bankruptcy."
+    }
+   },
+   "reason": "'Silver mountains' corrected; the bankruptcy debate noted. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The King's Bankruptcy",
+  "fit": "minor",
+  "notes": "Poem has 'silver mountains' failing to pay; the royal share of American silver was real but smaller than the war debts, and the great Potosí boom came after the 1570s. Many historians now call these suspensions renegotiations rather than true bankruptcies. Rewritten from a banker's agent. Region narrowed; short description corrected.",
+  "check": [
+   "The exact month and wording of the 1557 decree (sources describe it differently)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Fugger agent in Antwerp: the letters from Spain, the asientos turned into juros, the great victory at Saint-Quentin that no one can pay for, the silver already promised, and the bankers deciding they will lend again.",
+  "original_sha256": "4001c61dc36c4f86e3346fa895c36c777539615553d5f5239ce5bc872165a162",
+  "reviewed": "2026-12-04"
+ },
+ "2411": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Virgin Queen",
+     "corrected": "The Queen at Hatfield"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Hatfield, Hertfordshire)"
+    },
+    "description": {
+     "original": "Elizabeth I takes the throne — twenty-five, brilliant, Protestant England's hope.",
+     "corrected": "Elizabeth, aged twenty-five, becomes queen on 17 November 1558, hears the news at Hatfield, and names William Cecil her Secretary; she is crowned on 15 January 1559."
+    }
+   },
+   "reason": "Retitled (the Virgin Queen image is later); short description gives Hatfield, Cecil and the coronation. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Queen at Hatfield",
+  "fit": "minor",
+  "notes": "Title 'The Virgin Queen' is a later image (built from the 1570s); retitled The Queen at Hatfield. The oak and psalm are traditions recorded later. Rewritten from a Hatfield servant. Region narrowed; short description corrected.",
+  "check": [
+   "The Hatfield oak story and the psalm (later tradition; earliest source not confirmed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Hatfield servant: the riders from London, the reported psalm, the first Council and Cecil, the uncertainty of a weary country, and the young queen's sharp, guarded eye.",
+  "original_sha256": "975954b3c4aecd41950f205e79cb9587372c99872a5b204e87d3fc9b1e85850a",
+  "reviewed": "2026-12-04"
+ },
+ "2412": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Calais and the English Pale)"
+    },
+    "description": {
+     "original": "France seizes Calais; England's last foothold on the continent is gone.",
+     "corrected": "The Duke of Guise takes Calais in a winter attack in January 1558; England loses its last possession on the European mainland, held since 1347."
+    }
+   },
+   "reason": "Short description gives the date, Guise and 1347. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "Calais Retaken",
+  "fit": "fits",
+  "notes": "The original poem fits the event; Mary's 'Calais in my heart' saying is a later report. Rewritten from a merchant's wife expelled with her household. Region narrowed; short description corrected.",
+  "check": [
+   "Mary's 'Calais lying in my heart' (reported by Holinshed, not confirmed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a wool merchant's wife: New Year in a town with too few soldiers, the frozen marsh, the guns, the forts falling, the surrender, the walk out with what she can carry, and the two hundred years behind her.",
+  "original_sha256": "87608eb38fa6c35424195a0c28d624f61ca81569f78018759b4ec6365c63fe99",
+  "reviewed": "2026-12-04"
+ },
+ "2413": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Monk Emperor's End",
+     "corrected": "The Emperor Dies at Yuste"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Yuste, Extremadura)"
+    },
+    "description": {
+     "original": "Charles V dies in his monastery cell at Yuste — the monk emperor's end.",
+     "corrected": "Charles V dies of fever on 21 September 1558 in the house he had built beside the monastery of Yuste, holding his late wife's crucifix."
+    }
+   },
+   "reason": "Retitled (he was not a monk, and lived in a house beside the monastery, not a cell); short description corrected. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Emperor Dies at Yuste",
+  "fit": "minor",
+  "notes": "Title and poem call him 'the monk emperor' in a 'cell'; he lived in a house beside the monastery with a household of servants and was not a monk. Retitled The Emperor Dies at Yuste. The rehearsed funeral is a later legend. Rewritten from a friar. Region narrowed; short description corrected.",
+  "check": [
+   "The rehearsed funeral story (later monastic tradition; doubted by many historians)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Hieronymite friar: the emperor's house against the church, the window onto the altar, his clocks, his letters against heretics, the fever, the archbishop at the bed, the empress's crucifix, and the bells at night.",
+  "original_sha256": "f9654a7879fa76b681fcf005f4d4bc177c8bb4011105a7c8a85546ae175c0263",
+  "reviewed": "2026-12-04"
+ },
+ "2414": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris, rue Saint-Antoine)"
+    },
+    "description": {
+     "original": "Henry II dies of a splintered lance in a tournament; France slides toward religious war.",
+     "corrected": "Henry II of France is wounded through the visor by Montgomery's shattered lance at a Paris tournament on 30 June 1559 and dies on 10 July, leaving a boy king and rival factions."
+    }
+   },
+   "reason": "Short description names Montgomery and the dates; 'slides toward religious war' made precise. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Joust That Killed a King",
+  "fit": "fits",
+  "notes": "The original poem fits; the Nostradamus link is later and is noted as such. Rewritten from a page in the stands. Region narrowed; short description made precise.",
+  "check": [
+   "Use of executed criminals' heads to test the wound (reported in later accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a royal page: the wedding feast and the peace, the king in his lady's colours, the queen's plea to stop, the last course with Montgomery, the shattered lance, the surgeons and the famous anatomist, and the boy king left behind.",
+  "original_sha256": "e6fa004e554b22fe10e5c1d47b6fb177c3da25c5ded3d6cb233f402d7b3a274b",
+  "reviewed": "2026-12-04"
+ },
+ "2415": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Leith and Perth)"
+    },
+    "description": {
+     "original": "John Knox returns to Scotland and preaches the Kirk into revolution.",
+     "corrected": "John Knox returns to Scotland in May 1559 and preaches against idolatry at Perth; a riot follows, and the Protestant Lords of the Congregation rise against the regent Mary of Guise."
+    }
+   },
+   "reason": "Short description names Perth and the Lords of the Congregation, so the rising is not Knox's alone. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Trumpet of the Kirk",
+  "fit": "minor",
+  "notes": "Poem has Knox alone preaching the Kirk into revolution; the rising was led by Protestant lords, rested on resentment of French rule, and won with English help. Rewritten from a Perth burgess at the sermon and the riot. Region narrowed; short description corrected.",
+  "check": [
+   "Whether the riot at Perth began with a boy throwing a stone at a priest (Knox's own account; not confirmed elsewhere)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Perth burgess: the preacher back from Geneva, the sermon on idols, the priest opening the tabernacle, the stone thrown and the images broken, the friaries sacked, and his own doubts at the looting.",
+  "original_sha256": "61ed6d3a71e867e23c8d42471c9ace5a8e0e21c437e5e4e83912e46e7e43d952",
+  "reviewed": "2026-12-04"
+ },
+ "2416": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Edinburgh)"
+    },
+    "description": {
+     "original": "Scotland's parliament adopts the Protestant confession; the old faith is outlawed and the Kirk is born.",
+     "corrected": "The Reformation Parliament adopts the Scots Confession in August 1560, abolishes papal authority and forbids the Mass; the queen never assents, and the acts are ratified only in 1567."
+    }
+   },
+   "reason": "Short description notes the lack of royal assent until 1567. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Kirk Is Born",
+  "fit": "minor",
+  "notes": "Poem says the old faith was outlawed and the Kirk born at once; the acts lacked royal assent until 1567, and enforcement and parish building took decades. Rewritten from a laird in the Parliament. Region narrowed; short description corrected.",
+  "check": [
+   "How many lairds and burgesses attended the 1560 Parliament (estimates vary, often about one hundred)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Fife laird: the crowded Tolbooth, the six Johns' Confession read aloud, the few bishops who would not speak, the penalties for hearing Mass, the queen's absence, and his uncertainty about his own old mother's beads.",
+  "original_sha256": "98cd573db2b64218e2443b5d5dc3fcdae7639f5fcfb97a279e2f482a8edb077a",
+  "reviewed": "2026-12-04"
+ },
+ "2417": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Bay Retaken",
+     "corrected": "Fort Coligny Falls"
+    },
+    "date": {
+     "original": "1560 CE",
+     "corrected": "1560 CE (French finally expelled 1567)"
+    },
+    "region": {
+     "original": "Brazil",
+     "corrected": "Brazil (Guanabara Bay, Rio de Janeiro)"
+    },
+    "description": {
+     "original": "Portugal drives the French from Guanabara Bay, ending France's Antarctic dream in Brazil.",
+     "corrected": "Mem de Sá takes and destroys the French Fort Coligny in Guanabara Bay in March 1560; the French and their Tamoio allies fight on until 1567."
+    }
+   },
+   "reason": "Retitled; the 1560 fall of the fort separated from the final French defeat in 1567; date shows both. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "Fort Coligny Falls",
+  "fit": "minor",
+  "notes": "Short description and title imply Portugal retook the bay and ended France's colony in 1560; the fort fell in 1560, but the French and their Tamoio allies held on until 1567. Retitled Fort Coligny Falls; date shows both. Rewritten from a French interpreter. Region narrowed; short description corrected.",
+  "check": [
+   "Length of the 1560 assault and numbers on each side (accounts vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a French interpreter living among the Tamoio: the fort on the rock, the Geneva ministers and their quarrel, the Portuguese ships and guns, the flight to the mainland, and the Tamoio friends who stayed to fight on.",
+  "original_sha256": "1007536c7597030ea34f71a0616e064a4bce80ae5b47cf7d89d4f502a245ab73",
+  "reviewed": "2026-12-04"
+ },
+ "2418": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow, the Kremlin)"
+    },
+    "description": {
+     "original": "Ivan buries his beloved wife Anastasia; the gentle years of his reign end and the terror begins.",
+     "corrected": "Ivan IV's first wife, Anastasia Romanovna, dies in August 1560; Ivan suspects poison and turns on his advisers, a change later writers saw as the start of his terror."
+    }
+   },
+   "reason": "'The gentle years end and the terror begins' hedged as a later writers' view. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Widowed Tsar",
+  "fit": "minor",
+  "notes": "Poem draws a sharp line: 'the gentle years end and the terror begins'. That two-period picture comes from Kurbsky and later writers; many historians see a slower change. The mercury finding is noted with its caution. Rewritten from a servant of her household. Region narrowed; short description corrected.",
+  "check": [
+   "The modern analysis of Anastasia's remains and its interpretation (high mercury; cause disputed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant of the tsaritsa: her long illness, the alms to the poor, the funeral crowds, the tsar weeping and stumbling behind the coffin, the whispers of poison, the fall of the priest and the counsellor, and the household's fear.",
+  "original_sha256": "1fbb07d41e8ce7fe26eae9a67b109dad9313c27ddc7bc5c8f658864e2a08bfae",
+  "reviewed": "2026-12-04"
+ },
+ "2419": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Wassy, Champagne)"
+    },
+    "description": {
+     "original": "Catholic troops slaughter Huguenots at prayer at Vassy; France's Wars of Religion begin.",
+     "corrected": "The Duke of Guise's men kill about fifty Huguenots worshipping in a barn at Vassy on 1 March 1562; within weeks the first French War of Religion begins."
+    }
+   },
+   "reason": "Short description gives the date and death toll and dates the war's start loosely. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Massacre at Vassy",
+  "fit": "minor",
+  "notes": "The original poem's outline fits; the start of the wars is dated by some to April 1562 (Orléans), and the death count varies. Rewritten from a survivor, with the edict and the barn inside the walls. Region narrowed; short description corrected.",
+  "check": [
+   "Death toll at Vassy (sources give from about twenty-five to over sixty; about fifty is common)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Huguenot wool carder: the Sunday psalms in the barn, the trumpets of the duke's men, the quarrel at the door, the stones and shots, the roof broken open, the dead, and the psalm sung again at the burial.",
+  "original_sha256": "6e65302c4f39356a99f9d0826ff8cf643c04467fb64988bcf47f19f5dc4b8c77",
+  "reviewed": "2026-12-04"
+ },
+ "2420": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1562 CE",
+     "corrected": "1562 to 1563 CE"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Atlantic (Sierra Leone coast to Hispaniola)"
+    },
+    "description": {
+     "original": "John Hawkins sails the first English slaving voyage to the Spanish Caribbean — England joins the trade in souls.",
+     "corrected": "John Hawkins sails in 1562 on the first English slaving voyage, seizing at least 300 Africans near Sierra Leone and selling them on Hispaniola in 1563."
+    }
+   },
+   "reason": "Short description gives the numbers and route; date widened. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The First Slave Run",
+  "fit": "minor",
+  "notes": "Poem's outline fits; 'first English slaving voyage' is hedged (earlier English contacts took a few Africans but did not sell them in the Americas). The speaker is changed from an English sailor to an enslaved woman, with no invented names. Region narrowed; short description corrected.",
+  "check": [
+   "Exact number of captives carried and how they were taken (Hakluyt's account says at least 300; Spanish sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved woman: the raid on the river, the Portuguese ship taken by the English, the crossing below deck, the deaths, the sale on a strange beach, and her refusal to forget her own name.",
+  "original_sha256": "ea58764579c168c15b8535f23db508cc647bb9b886c26a7eb846b857cd389389",
+  "reviewed": "2026-12-04"
+ },
+ "2421": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Trent (imperial prince-bishopric, now Italy)"
+    },
+    "description": {
+     "original": "The Council of Trent ends, having redrawn Catholic doctrine for four centuries.",
+     "corrected": "The Council of Trent closes on 4 December 1563 after eighteen years and three periods of sessions, defining Catholic doctrine and reform for about four hundred years."
+    }
+   },
+   "reason": "Short description gives the date and the three periods. Region corrected (Trent was an imperial prince-bishopric).",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Council Closes",
+  "fit": "fits",
+  "notes": "The original poem broadly fits; 'for four centuries' is fair. Rewritten from a bishop's secretary at the closing session, with the last decrees and the absence of the Protestants. Region narrowed.",
+  "check": [
+   "Exact number of prelates who signed at the close (usually given as about two hundred and fifty-five with proxies; about two hundred bishops)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bishop's secretary: the cold Alpine town, eighteen years of sessions, the rush of the final decrees on purgatory and images, the shouts of acclamation, the absent Protestants, and the work of making it real in every parish.",
+  "original_sha256": "3e76d1d5f46f5f469edacf331ae375efead168e72429ca5db5d907efd432e7e5",
+  "reviewed": "2026-12-04"
+ },
+ "2422": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Italy (Rome, Macel de' Corvi; buried in Florence)"
+    },
+    "description": {
+     "original": "Michelangelo dies in Rome at eighty-eight; the Renaissance's great hand is stilled.",
+     "corrected": "Michelangelo dies in Rome on 18 February 1564, weeks short of eighty-nine, still carving the Rondanini Pietà; his nephew carries his body secretly to Florence."
+    }
+   },
+   "reason": "Short description gives the date and the Rondanini Pietà. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Great Hand Is Stilled",
+  "fit": "fits",
+  "notes": "The original poem fits; 'eighty-eight' is right (born 6 March 1475). The Florentine-style year (1563) is noted. Rewritten from a servant of the house, with the Rondanini Pietà and the secret journey to Florence. Region narrowed.",
+  "check": [
+   "Exact list of those present at the death (Daniele da Volterra's letter and others differ slightly)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant of the house: the old man in the rain, the last marble he kept cutting away, the friends at the bed, the will in few words, the nephew's secret journey with the body, and the hand at rest.",
+  "original_sha256": "9d7ac386fe0e1cb56d1b93c50304a0d1ca672a6c393911448a017a79375f1625",
+  "reviewed": "2026-12-04"
+ },
+ "2423": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Stratford-upon-Avon, Warwickshire)"
+    },
+    "description": {
+     "original": "William Shakespeare is born in Stratford-upon-Avon — the glover's son who will remake the world's stage.",
+     "corrected": "William Shakespeare, son of a Stratford glover, is baptised on 26 April 1564; his birth is traditionally kept on 23 April, and plague strikes the town that summer."
+    }
+   },
+   "reason": "Birth date marked as traditional; the baptism is the recorded date. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Swan of Avon Is Born",
+  "fit": "minor",
+  "notes": "Poem gives his birth as a certain fact on 23 April; only the baptism (26 April) is recorded. 'Swan of Avon' is Ben Jonson's later phrase (1623), noted. Rewritten from a midwife, with the plague of that summer. Region narrowed; short description corrected.",
+  "check": [
+   "Plague deaths in Stratford in 1564 (estimates vary; often given as over two hundred)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Stratford midwife: the birth in the house on Henley Street, the glover's pride, the baptism three days later, the plague in July, the houses marked, the babies she buried, and the one in the glover's house who lived.",
+  "original_sha256": "7ca5d0b16323442d071100f306920ba9dcc01ef21e0b6bc0a933b35c680b5eb9",
+  "reviewed": "2026-12-04"
+ },
+ "2424": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1564 CE",
+     "corrected": "1564 to 1565 CE"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow and Aleksandrovskaya Sloboda)"
+    },
+    "description": {
+     "original": "Ivan abandons Moscow in a staged abdication, then returns with absolute power and the Oprichnina.",
+     "corrected": "Ivan IV leaves Moscow in December 1564 and threatens to abdicate; begged to return, he comes back in February 1565 and creates the Oprichnina, his own domain and terror guard."
+    }
+   },
+   "reason": "'Absolute power' narrowed to the Oprichnina; dates given. Date widened. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Tsar Walks Away",
+  "fit": "minor",
+  "notes": "Poem's outline fits; the date runs from December 1564 to February 1565, and 'absolute power' overstates what was a split of the realm into Oprichnina and zemshchina. Rewritten from a Moscow trader. Date widened, region narrowed, short description corrected.",
+  "check": [
+   "The dogs' heads and brooms of the oprichniki (reported by foreign witnesses; details vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Moscow trader: the sledges leaving with the icons and treasure, the empty Kremlin, the two letters read in the square, the people's fear of a land without a tsar, the delegation, the return, and the black riders.",
+  "original_sha256": "76bfdfda68377ecd18cd56a7395e61dc863bab2fea60a6722949c8b357febfbd",
+  "reviewed": "2026-12-04"
+ },
+ "2425": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Pacific",
+     "corrected": "Pacific Ocean (Cebu, Philippines, to Acapulco, New Spain)"
+    },
+    "description": {
+     "original": "Urdaneta finds the return sailing route from Asia to Mexico — the Manila galleon run is born.",
+     "corrected": "In 1565 the San Pedro, guided by Andrés de Urdaneta, finds the return route from the Philippines to Mexico by sailing north into the westerlies; Arellano's San Lucas had arrived first."
+    }
+   },
+   "reason": "Short description notes Arellano's earlier arrival; 'Manila galleon run is born' removed (the regular trade began in 1571). Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Road Home",
+  "fit": "minor",
+  "notes": "Poem credits Urdaneta alone and calls it 'the Manila galleon run born'; Arellano's San Lucas reached Mexico first, and the regular galleon trade began from Manila in 1571. Rewritten from a ship's boy. Region narrowed; short description corrected.",
+  "check": [
+   "Number of deaths on the San Pedro (sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a ship's boy: the friar with his astrolabe, the long climb north into cold seas, the westerly winds, hunger and scurvy, the burials at sea, the sight of land, and the news in Acapulco that another ship had come first.",
+  "original_sha256": "c7c7aeb0a9ea5ec27b11f70c5e99edfd5367d231703da49dbf968b45c9490700",
+  "reviewed": "2026-12-04"
+ },
+ "2426": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1565 CE",
+     "corrected": "1565 CE (18 May to 8 September)"
+    },
+    "region": {
+     "original": "Malta",
+     "corrected": "Malta (Grand Harbour: Fort St Elmo, Birgu and Senglea)"
+    },
+    "description": {
+     "original": "Suleiman's fleet besieges Malta; the Knights hold, and the Ottoman tide turns.",
+     "corrected": "The Ottomans besiege Malta from 18 May to September 1565; Fort St Elmo falls, but the Knights under Valette hold Birgu and Senglea until a relief force arrives."
+    }
+   },
+   "reason": "'Suleiman's fleet' and 'the Ottoman tide turns' corrected. Date and region made exact.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Great Siege",
+  "fit": "minor",
+  "notes": "Poem has 'Suleiman's fleet' and 'the Ottoman tide turns'; Suleiman was not present, and historians caution that the Ottomans took Cyprus and rebuilt their navy afterwards. Rewritten from a Maltese woman of Birgu. Date and region made exact; short description corrected.",
+  "check": [
+   "Ottoman and defenders' numbers (estimates vary widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Maltese woman of Birgu: the fleet filling the sea, the fall of Saint Elmo, the bodies floated on crosses and the heads fired back, the summer of thirst and assault, the women on the walls, the relief from Sicily, and the empty camp.",
+  "original_sha256": "14b68090ce6981b4d28b2d2d212dd0d2f16f0daff300e4ad65fb71f52a3878ab",
+  "reviewed": "2026-12-04"
+ },
+ "2427": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Florida",
+     "corrected": "Florida (St. Augustine, at the Timucua town of Seloy)"
+    },
+    "description": {
+     "original": "Spain founds St. Augustine — the oldest lasting European city in North America.",
+     "corrected": "Pedro Menéndez de Avilés founds St. Augustine on 8 September 1565, then destroys French Fort Caroline; it becomes the oldest continuously occupied European-founded city in the continental United States."
+    }
+   },
+   "reason": "'Oldest lasting European city in North America' narrowed to the continental United States; Fort Caroline added. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Oldest City",
+  "fit": "minor",
+  "notes": "Short description calls it 'the oldest lasting European city in North America'; it is the oldest continuously occupied European-founded city in the continental United States; Mexico City and Caribbean cities are older. The poem ignored Fort Caroline and Matanzas. Rewritten from a Timucua woman. Region narrowed; short description corrected.",
+  "check": [
+   "Number of French executed at Matanzas (accounts give about two hundred to over three hundred)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Timucua woman of Seloy: the strangers' ships, the cross and the singing, the gifts and the demands for food, the march north through rain against the other strangers, the killing on the beach, and her uncertainty about guests who stay.",
+  "original_sha256": "3854a57755a3a92b4d1edc203e607be9ab4477f5b80e3af83396b05f857dbe93",
+  "reviewed": "2026-12-04"
+ },
+ "2428": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Low Countries (Westkwartier of Flanders, Antwerp, then north to Holland and Groningen)"
+    },
+    "description": {
+     "original": "Calvinist mobs smash church statues across the Low Countries — the Beeldenstorm, the breaking of the images.",
+     "corrected": "From 10 August 1566 Calvinist groups smash church images, first in western Flanders, then in Antwerp and the north: the Beeldenstorm."
+    }
+   },
+   "reason": "'Mobs' replaced; start date and spread given. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Breaking of the Images",
+  "fit": "minor",
+  "notes": "Poem calls the breakers 'Calvinist mobs'; many groups were small, organised and methodical, sometimes paid, with crowds watching. Rewritten from a stonemason's apprentice in Antwerp. Region narrowed (began in the Westkwartier, now in France); short description corrected.",
+  "check": [
+   "How many of the breakers were paid, and by whom (evidence is patchy)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a stonemason's apprentice: the hymn-singing crowd at dusk, the hammers and ropes, the Virgin pulled from her pillar, the organ, the men who forbade looting, his master's carvings broken, and his confusion at who was right.",
+  "original_sha256": "3695be629bee80104d30e0812836400c5c6534ad8631464a214585650ed6b8ec",
+  "reviewed": "2026-12-04"
+ },
+ "2429": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Hungary (Szigetvár, on the Ottoman-Habsburg frontier)"
+    },
+    "description": {
+     "original": "Suleiman dies campaigning in Hungary; the Ottoman peak passes with him.",
+     "corrected": "Suleiman I dies in his camp during the siege of Szigetvár in Hungary in September 1566; the fortress falls after Zrinski's last sortie, and the Grand Vizier hides the death until Selim II is secure."
+    }
+   },
+   "reason": "'The Ottoman peak passes' removed (the decline thesis is disputed); death in the siege camp. Region corrected (was 'Ottoman Empire').",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Magnificent Falls",
+  "fit": "minor",
+  "notes": "Poem calls his death the passing of 'the Ottoman peak'; many historians now reject the decline thesis. Short description said he died 'campaigning'; he died in camp during the siege. Rewritten from a janissary. Region corrected (was 'Ottoman Empire'; Szigetvár is in Hungary); short description corrected.",
+  "check": [
+   "Exact night of death (sources give 5/6 to 6/7 September)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a janissary: the old sultan carried in a litter, the burning fortress, the last sortie of the Christian lord, the sultan's tent kept closed, the orders written in his hand by others, and the march home behind a living ruler who was dead.",
+  "original_sha256": "ef1d44695ab51fc634a43db08b40222e9eb827ad251607b526f03946bb533187",
+  "reviewed": "2026-12-04"
+ },
+ "2430": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Lochleven Castle, Kinross; Stirling)"
+    },
+    "description": {
+     "original": "Mary Queen of Scots is forced to abdicate; her infant son James VI is crowned.",
+     "corrected": "Imprisoned at Lochleven after Carberry Hill, Mary Queen of Scots is forced to abdicate on 24 July 1567; her son is crowned James VI at Stirling five days later."
+    }
+   },
+   "reason": "Short description names Lochleven, Carberry and the dates. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Queen in Chains",
+  "fit": "fits",
+  "notes": "The original poem fits; 'chains' is figurative (she was confined on an island). Rewritten from a serving woman on Lochleven, with the reported miscarriage and the forced signature. Region narrowed; short description corrected.",
+  "check": [
+   "Mary's reported miscarriage of twins at Lochleven (from Nau's memorials; not independently confirmed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a serving woman: the island prison, the queen's illness and lost twins as reported, the lords with the papers, the threat, the signature, the bonfires on the shore for the baby king, and the queen saying it was forced.",
+  "original_sha256": "e351dc40e5d0601c6ca0a488202cbf45d25600bf552061c8c3512b3ab24daf6b",
+  "reviewed": "2026-12-04"
+ },
+ "2431": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Netherlands (Heiligerlee, Groningen; Brussels; Jemmingen on the Ems)"
+    },
+    "description": {
+     "original": "William of Orange raises the revolt; the Dutch fight for freedom begins and will last eighty years.",
+     "corrected": "Louis of Nassau wins at Heiligerlee on 23 May 1568, but Alba beheads Egmont and Hoorn and crushes the rebels; Dutch tradition dates the Eighty Years War from this year."
+    }
+   },
+   "reason": "'Will last eighty years' reframed as later Dutch tradition; Heiligerlee, Egmont and Hoorn added. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Beggars' War",
+  "fit": "minor",
+  "notes": "Poem has William 'raising the revolt' and the Dutch knowing they would 'fight for eighty years'; the 1568 campaigns failed, the start date is a convention, and the Eighty Years War is a later name. Rewritten from a Groningen farmhand at Heiligerlee. Region narrowed; short description corrected.",
+  "check": [
+   "Authorship and date of the Wilhelmus (often credited to Marnix of Sint-Aldegonde; uncertain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farmhand at Heiligerlee: the marsh by the monastery, the Spanish veterans lured into the bog, the dead duke and the dead count, the news of Egmont and Hoorn beheaded, and the rout at Jemmingen that followed.",
+  "original_sha256": "c67c93067412fe292c8eb52c60d838d58936dd4694617dae903e67221c025585",
+  "reviewed": "2026-12-04"
+ },
+ "2432": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Madrid, the Alcázar)"
+    },
+    "description": {
+     "original": "Philip's heir Don Carlos dies a prisoner in Madrid; the succession darkens and rumors haunt the court.",
+     "corrected": "Philip II arrests his son Don Carlos in January 1568; the prince dies in confinement in July, probably of illness made worse by self-starvation, and rumours of murder spread."
+    }
+   },
+   "reason": "Short description gives the arrest, the probable cause of death and the rumours. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Prince's Death",
+  "fit": "minor",
+  "notes": "Poem calls Carlos 'deformed' and suggests murder as an open question; he was frail and unstable after a head injury, and most historians who have studied the documents think he died of illness worsened by self-harm. Rewritten from a guard at his door. Region narrowed; short description corrected.",
+  "check": [
+   "Exact cause of death (illness, starvation and self-harm are recorded; murder is alleged but unproven)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a guard on the prince's door: the king in armour at midnight, the nailed windows, the prince's rages and fasts, the ice in his bed, the confession, the death in high summer, and the rumours in the street.",
+  "original_sha256": "722af420b716ebd462596ff8fba9a9e7291eecb5a1ec5ee02f9ccd9bc04352d8",
+  "reviewed": "2026-12-04"
+ },
+ "2433": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1568 CE",
+     "corrected": "1568 to 1571 CE"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Alpujarras, kingdom of Granada)"
+    },
+    "description": {
+     "original": "The Moriscos of Granada rise against forced conversion; Spain answers with fire and Don John crushes them.",
+     "corrected": "The Moriscos of the Alpujarras rise at Christmas 1568 against a decree banning their language and customs; Don John of Austria crushes them by 1571, and they are deported across Castile."
+    }
+   },
+   "reason": "'Against forced conversion' corrected to the 1567 decree; deportation added. Date widened. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2394-2433 (delegated run)"
+  },
+  "title": "The Mountain Revolt",
+  "fit": "minor",
+  "notes": "Poem says the Moriscos rose 'against forced conversion's chain'; the conversions were in 1500-1502, and the revolt answered the 1567 decree banning their language, dress and customs. The rebels' own killings, the deportation of 1570 and the 1571 end are added. Rewritten from a Morisco woman. Date widened; region narrowed; short description corrected.",
+  "check": [
+   "Numbers deported from Granada in 1570 (estimates run from about fifty thousand to eighty thousand)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Morisco woman of the Alpujarras: the decree against her clothes, speech and bath, the old man's plea in Granada, the bonfires on Christmas Eve, the killings in the church, the royal army, Galera, and the long march north in the snow.",
+  "original_sha256": "961dc9a2ab54bf6565b433d8edeb548a2b7982d94bfdd22e6b23e5a9cfbcc795",
+  "reviewed": "2026-12-04"
  }
 }
