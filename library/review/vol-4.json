@@ -10851,5 +10851,1131 @@
   "poem_change": "Rewritten from a Morisco woman of the Alpujarras: the decree against her clothes, speech and bath, the old man's plea in Granada, the bonfires on Christmas Eve, the killings in the church, the royal army, Galera, and the long march north in the snow.",
   "original_sha256": "961dc9a2ab54bf6565b433d8edeb548a2b7982d94bfdd22e6b23e5a9cfbcc795",
   "reviewed": "2026-12-04"
+ },
+ "2474": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "West Africa",
+     "corrected": "Songhai Empire (Tondibi on the Niger, near Gao; now Mali)"
+    },
+    "description": {
+     "original": "Moroccan musketeers crush the mighty Songhai Empire at Tondibi in a single afternoon — West Africa's golden age ends in gunpowder smoke.",
+     "corrected": "Moroccan musketeers under Judar Pasha rout the army of Askia Ishaq II at Tondibi on 13 March 1591; Gao and Timbuktu fall, but Songhai resistance goes on for years."
+    }
+   },
+   "reason": "Short description no longer says the empire ended in an afternoon; names Judar Pasha and Askia Ishaq II. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Tondibi",
+  "fit": "minor",
+  "notes": "The original said the empire became a Moroccan province by evening; resistance went on from Dendi for years and the Moroccans never held it all. The scholars were arrested in 1593, not at the battle. Rewritten from a Songhai horseman; the cattle stampede added. Region narrowed; short description corrected.",
+  "check": [
+   "Size of the Songhai army at Tondibi (chronicle figures thought too high).",
+   "Exact number of Moroccan troops who survived the desert crossing."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Songhai horseman: the cattle driven at the guns, the herd turning back, the rout, and the long war that went on afterwards, with the 1593 arrest of the scholars kept in its place in time.",
+  "original_sha256": "1540e17fc8e081b07acb6f7331afbc6ec552880c0c5aad7d88458467e0b424aa",
+  "reviewed": "2026-12-04"
+ },
+ "2475": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Busan and Dongnae, Joseon)"
+    },
+    "description": {
+     "original": "Hideyoshi's armies storm ashore at Busan — Japan's great invasion of Korea begins at dawn.",
+     "corrected": "Japanese troops under Konishi Yukinaga land at Busan on 23 May 1592; Busan and Dongnae fall and the Imjin War begins."
+    }
+   },
+   "reason": "Short description names the commander and Dongnae. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Invasion Begins",
+  "fit": "minor",
+  "notes": "The original called Yi Sun-sin a 'one-eyed admiral'; he was not one-eyed. 'Peasant's son' for Hideyoshi is a common simplification (his father was probably a foot soldier and farmer). Rewritten from a boy near Busan; Dongnae and the king's flight kept. Region narrowed; short description corrected.",
+  "check": [
+   "Exact strength of the nine Japanese divisions (paper totals versus men landed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fisherman's son near Busan: the sails at dawn, the fall of Busan and Dongnae, the magistrate in his robes, the guns, the flight north, and the king leaving the capital; the 'one-eyed admiral' removed.",
+  "original_sha256": "a98e5d172ef7299574ad3fa544818b6fba5cf4d3ea9f03b293426b6d6cab8dcd",
+  "reviewed": "2026-12-04"
+ },
+ "2476": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Hansan Island, near Tongyeong, Joseon)"
+    },
+    "description": {
+     "original": "Admiral Yi Sun-sin smashes the Japanese fleet at Hansan with his armored turtle ships — cutting the invaders' lifeline in a single day.",
+     "corrected": "Admiral Yi Sun-sin lures a Japanese fleet out of the Gyeonnaeryang strait and destroys most of it off Hansan Island on 14 August 1592."
+    }
+   },
+   "reason": "Short description describes the lure and crane wing; drops the 'lifeline cut in a single day' claim. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Turtle Ships at Hansan",
+  "fit": "minor",
+  "notes": "The original made the turtle ships the whole fleet and said the invaders' lifeline was cut 'in a single day'; most of Yi's fleet were panokseon, the iron plating is disputed, and the effect on supply is debated. Rewritten from a gunner; the lure and the crane wing kept. Region narrowed; short description corrected.",
+  "check": [
+   "Whether the turtle ships' roofs were iron-plated.",
+   "Japanese losses at Hansan (Korean versus Japanese records)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Korean gunner: the lure from the narrow strait, the turn into the crane wing, the cannon at range, the burning hulls, and the admiral writing it all down that night; the iron plating hedged.",
+  "original_sha256": "b703e08121d7a2b2de9f627d4f2d75291a9bc47560f39452ffac70a8743f385f",
+  "reviewed": "2026-12-04"
+ },
+ "2477": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Paris Is Well Worth a Mass",
+     "corrected": "The King Turns Catholic at Saint-Denis"
+    },
+    "date": {
+     "original": "1593 CE",
+     "corrected": "1593 to 1594 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Saint-Denis and Paris)"
+    },
+    "description": {
+     "original": "Henry IV converts to Catholicism — \"Paris is well worth a Mass\" — and the city opens its gates, ending thirty years of religious war.",
+     "corrected": "Henry IV abjures Protestantism at Saint-Denis on 25 July 1593; Paris opens its gates to him in March 1594. The 'well worth a Mass' saying is a later legend."
+    }
+   },
+   "reason": "Retitled: the 'Paris is well worth a Mass' saying is a later legend. Date widened (abjuration 1593, Paris opened 1594); the wars did not end in 1593. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The King Turns Catholic at Saint-Denis",
+  "fit": "minor",
+  "notes": "Retitled (was 'Paris Is Well Worth a Mass'); the saying is a later legend. The original had the gates open the day he converted and the wars end then; Paris opened in March 1594 and the wars ended in 1598. 'Baptism' was wrong (he abjured; he was already baptised). Rewritten from a Paris shopkeeper. Date widened, region narrowed, short description corrected.",
+  "check": [
+   "Earliest printed source of 'Paris vaut bien une messe' (generally placed in the 1620s)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris shopkeeper: the hunger of the 1590 siege, the news from Saint-Denis, the doubts, the coronation at Chartres, and the gates opening in March 1594; the legendary line marked as a story.",
+  "original_sha256": "5feb82f260dc65d0b1c6af413bf8d0798ec0cc09549a60c4124b8c6091b565c5",
+  "reviewed": "2026-12-04"
+ },
+ "2478": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Tulips",
+     "corrected": "Clusius's Tulips at Leiden"
+    },
+    "date": {
+     "original": "1593 CE",
+     "corrected": "1593 to 1594 CE"
+    },
+    "region": {
+     "original": "Holland",
+     "corrected": "Dutch Republic (Leiden, Holland)"
+    },
+    "description": {
+     "original": "Botanist Carolus Clusius plants the first tulips at Leiden — neighbors steal the bulbs, and a flower begins its conquest of Holland.",
+     "corrected": "Carolus Clusius brings his tulips to the new Leiden botanical garden in 1593; they flower there in 1594 and help spread the tulip among Dutch growers."
+    }
+   },
+   "reason": "Retitled: tulips were grown in the Low Countries before 1593. Date widened (arrival 1593, first Leiden flowering 1594). Region corrected to the Dutch Republic.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Clusius's Tulips at Leiden",
+  "fit": "minor",
+  "notes": "Retitled (was 'The First Tulips'); tulips were grown in the Low Countries before 1593. The theft story is reported but unproven, and the 'bubble' of 1636 to 1637 is now judged much smaller than the legend. Rewritten from a gardener's boy. Date widened, region narrowed, short description corrected.",
+  "check": [
+   "Source and reliability of the story that bulbs were stolen from Clusius's garden."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a gardener's boy at Leiden: the old professor's bulbs from Vienna, the beds laid out in 1594, the striped flowers, the night theft as a story told, and no claim of a great bubble.",
+  "original_sha256": "2d71546ebc8c5d0956e57a18d47588989af3e92dc132ebdd39c8bd11fb208370",
+  "reviewed": "2026-12-04"
+ },
+ "2479": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Deptford Strand, near London)"
+    },
+    "description": {
+     "original": "Christopher Marlowe — Tamburlaine, Faustus — is stabbed dead in a Deptford tavern at twenty-nine, over a reckoning no one can explain.",
+     "corrected": "Christopher Marlowe is stabbed above the eye by Ingram Frizer at a widow's house in Deptford on 30 May 1593; the inquest finds self-defence, and the motive is still debated."
+    }
+   },
+   "reason": "Short description: a widow's house, not a tavern; names the killer and the inquest. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "A Poet Murdered",
+  "fit": "minor",
+  "notes": "The original called the house a tavern (it was a widow's house hiring rooms and meals) and had the speaker see Faustus at the Rose before 1593 (the first recorded Rose performance is 1594). Rewritten from a serving girl; the quarrel, the wound and the inquest kept, and the dispute about motive left open. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Doctor Faustus had been staged before Marlowe's death (its date is disputed, 1588 to 1592)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a serving girl at Deptford: four men in the garden all day, the bill, the knife, the coroner's jury, and the questions no one answered; no claim of a tavern or of seeing Faustus at the Rose.",
+  "original_sha256": "47a3ea8cf5d8c8de793bfeffcf9269637bcd95f815ba09cb90b261edfdef5c87",
+  "reviewed": "2026-12-04"
+ },
+ "2480": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Venice",
+     "corrected": "Venice (Cannaregio; Madonna dell'Orto)"
+    },
+    "description": {
+     "original": "Jacopo Tintoretto — Il Furioso, the furious painter of light and storm — dies in Venice after a lifetime covering its walls.",
+     "corrected": "Jacopo Tintoretto, the Venetian painter of the San Rocco cycle and the Paradise, dies on 31 May 1594 and is buried in his parish church, the Madonna dell'Orto."
+    }
+   },
+   "reason": "Short description names his major works and his burial church. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Tintoretto Dies",
+  "fit": "minor",
+  "notes": "The original had him buried 'under his own Last Judgment' and called the Paradise 'the biggest painting in the world' with the old man still on the ladders; he is buried in the Madonna dell'Orto, where the Last Judgment hangs, the size claim is a traditional one, and the late work was largely by the workshop. Rewritten from an apprentice. Region narrowed; short description corrected.",
+  "check": [
+   "Exact place of Tintoretto's tomb within the Madonna dell'Orto."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a workshop apprentice: the paint-smelling house, the speed of the master, the Paradise done with his son and the assistants, Marietta's death, the fever and the burial in his parish church.",
+  "original_sha256": "8de418c5046865fdc244c9c2e2724f0484dd08311ca7283eafd001e55b09646c",
+  "reviewed": "2026-12-04"
+ },
+ "2481": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South America",
+     "corrected": "Guiana (Trinidad and the Orinoco, now Venezuela)"
+    },
+    "description": {
+     "original": "Walter Raleigh sails up the Orinoco hunting El Dorado, the golden city — and finds only jungle, fever, and a story England wanted to believe.",
+     "corrected": "Walter Ralegh captures the Spanish governor of Trinidad and takes boats up the Orinoco in 1595 searching for El Dorado; he finds no city and writes a book that many doubted."
+    }
+   },
+   "reason": "Short description: England did not simply believe him. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Search for El Dorado",
+  "fit": "minor",
+  "notes": "The original said England believed Ralegh and launched 'a hundred ships' after the city; many doubted him and only a few voyages followed. Rewritten from a sailor in the boats; Berrío, Topiawari and the floods kept, and the headless-men story marked as hearsay. Region narrowed; short description corrected.",
+  "check": [
+   "How far up the Orinoco Ralegh's boats actually went."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an English sailor: the captured Spanish governor, the boats in the delta, the rowing, the old chief, the stones that glittered, the floods, and the book that promised more than they found.",
+  "original_sha256": "c468c6a3ff0ab9cba996996257d3e6822cdd1960e592662350b17d87effa1087",
+  "reviewed": "2026-12-04"
+ },
+ "2482": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Panama",
+     "corrected": "Panama (off Portobelo, Caribbean coast)"
+    },
+    "description": {
+     "original": "Francis Drake dies of fever off Portobelo and is buried at sea in a lead coffin — the sea that made him takes him back.",
+     "corrected": "Francis Drake dies of dysentery off Portobelo on 28 January 1596 and is buried at sea, after the failure of his last Caribbean expedition with John Hawkins."
+    }
+   },
+   "reason": "Short description: lead coffin and age left to the text; expedition context added. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Drake's Last Harbor",
+  "fit": "minor",
+  "notes": "The original said the Spanish fired a salute; the guns were the English fleet's own. Age and burial distance hedged. Rewritten from a sailor on the Defiance; Hawkins's death, the failed march on Panama, and the calendar note added. Region narrowed; short description corrected.",
+  "check": [
+   "Reliability of the lead coffin detail.",
+   "Drake's birth year (about 1540 to 1544)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sailor on the Defiance: Hawkins dead off Puerto Rico, the failed march on Panama, the flux in the ships, the admiral's last night in armour as reported, and the coffin and the guns; the Spanish salute removed.",
+  "original_sha256": "fbe132a3b3babe7169f0441cbf60870289d5afbf90c670a3f1dd1db86568fa3f",
+  "reviewed": "2026-12-04"
+ },
+ "2483": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Cádiz, Andalusia)"
+    },
+    "description": {
+     "original": "Essex and Howard storm Cádiz and burn the Spanish fleet in its harbor — Spain scuttles its own treasure ships rather than yield them.",
+     "corrected": "An English and Dutch fleet under Howard and Essex takes Cádiz in 1596; the Spanish burn their own loaded merchant fleet rather than let it be captured."
+    }
+   },
+   "reason": "Short description: the burned ships were the outbound merchant fleet, not treasure ships. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Cádiz Burned Again",
+  "fit": "minor",
+  "notes": "The original said millions in silver went to the bottom and that 'nothing much changed'; the burned ships were the outbound merchant fleet loaded with trade goods, and Spain's payments crisis and the wrecked Armada of 1596 followed. Rewritten from a Cádiz clerk. Region narrowed; short description corrected.",
+  "check": [
+   "Value of the burned fleet (about twelve million ducats is often cited)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Spanish shipping clerk: the enemy fleet in the bay, the galleons taken, the city entered, the duke's order to burn the loaded merchant ships, and the weeks of plunder; the silver myth removed.",
+  "original_sha256": "8ccb1b1f7bffe4b3a984cc356f391e5282d236eb8b74adc2e06634436b4c587f",
+  "reviewed": "2026-12-04"
+ },
+ "2484": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ming China",
+     "corrected": "Ming China (Qizhou, Hubei; printed in Nanjing)"
+    },
+    "description": {
+     "original": "After twenty-seven years of work, Li Shizhen's Compendium of Materia Medica is published — nearly two thousand medicines, honestly cataloged.",
+     "corrected": "Li Shizhen's Compendium of Materia Medica (Bencao Gangmu), about 1,892 substances in fifty-two scrolls after some twenty-seven years of work, is printed in Nanjing about 1596, after his death."
+    }
+   },
+   "reason": "Short description: 'nearly two thousand' replaced by the count, scrolls not volumes, printing date hedged. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Great Herbal",
+  "fit": "minor",
+  "notes": "The original gave eight thousand prescriptions (there are over eleven thousand), invented red-marked doses, and said he 'made it honest'; the work also keeps folk lore. Fifty-two 'volumes' are juan (scrolls). Rewritten from an herb gatherer. Region narrowed; short description corrected; printing date hedged in the text.",
+  "check": [
+   "Whether the first printing was completed in 1593 or 1596."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an herb gatherer: the doctor asking questions on the hillside, tasting and drawing, correcting old books, the long years, and the book printed after his death; the invented details removed.",
+  "original_sha256": "727aa65e356a46807d3b666b75c68e9f64d42367196a35a3452c257e8e706b51",
+  "reviewed": "2026-12-04"
+ },
+ "2485": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Gyeongsang, Jeolla and Chungcheong provinces, Joseon)"
+    },
+    "description": {
+     "original": "Hideyoshi launches a second invasion of Korea — a hundred and forty thousand men sent by a dying man who won't admit the first one failed.",
+     "corrected": "After peace talks fail, Hideyoshi sends about 140,000 men back to Korea in 1597; the Korean fleet is lost at Chilcheollyang and Namwon falls before the advance is stopped at Jiksan."
+    }
+   },
+   "reason": "Short description: Hideyoshi was not yet dying in 1597. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Second Invasion",
+  "fit": "minor",
+  "notes": "The original called Hideyoshi a dying man who would not admit it; his fatal illness came in 1598, not 1597. Rewritten from a woman of Namwon; Chilcheollyang, the noses and the captives added. Region narrowed; short description corrected.",
+  "check": [
+   "Number of Koreans taken to Japan (estimates range widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman of Namwon: the second coming of the ships, the fleet lost at sea, the siege of the walled town, the noses taken, the potters and children carried off, and the stopping of the advance; the 'dying man' line removed.",
+  "original_sha256": "af078212d8ea9ac359205be7c088372f5c09a532ac2b8f79e6441d655360d180",
+  "reviewed": "2026-12-04"
+ },
+ "2486": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Korea",
+     "corrected": "Korea (Myeongnyang Strait, between Jindo and Haenam, Joseon)"
+    },
+    "description": {
+     "original": "At Myeongnyang, the disgraced Admiral Yi returns with 13 ships against 133 — and wins without losing one, the current fighting beside him.",
+     "corrected": "At the Myeongnyang Strait on 26 October 1597, Admiral Yi Sun-sin, restored to command, beats a fleet of about 133 Japanese warships with 13 ships, using the turning tidal current."
+    }
+   },
+   "reason": "Short description: the 'without losing one' claim and the 'disgraced' framing moved to hedged text. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Thirteen Against One Hundred Thirty-Three",
+  "fit": "minor",
+  "notes": "The original said thirteen ships beat 133 'without losing one', with whirlpools doing half the killing; the diary records no ships lost but some men killed, and the numbers rest on Yi's own account. Rewritten from an oarsman; the captains who hung back, the current and Kurushima's death added. Region narrowed; short description corrected.",
+  "check": [
+   "How many Japanese ships entered the narrows at once.",
+   "Korean casualties at Myeongnyang."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an oarsman on the flagship: the admiral's words before battle, the flagship alone in the narrows, the captains holding back, the current turning, the enemy commander's body, and the cost.",
+  "original_sha256": "2181e0beb57e48b2b0150ec14ad898d8631e7b5a1e0f6a5aad06a308d2313961",
+  "reviewed": "2026-12-04"
+ },
+ "2487": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London; Gerard's garden in Holborn)"
+    },
+    "description": {
+     "original": "John Gerard's Herball describes the potato for English readers — a humble root that will one day feed millions, and starve them too.",
+     "corrected": "John Gerard's Herball of 1597 describes and illustrates the potato, which he wrongly calls the potato of Virginia; it later becomes a staple and, in Ireland, a famine's cause."
+    }
+   },
+   "reason": "Short description: Gerard's Virginia origin was mistaken. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Humble Potato",
+  "fit": "minor",
+  "notes": "The original had the gentry scorning it as 'pig food, fit for the Irish'; that attitude belongs to later centuries. Gerard's 'Virginia' origin was mistaken, and his book borrowed from Dodoens. Rewritten from a garden boy in Holborn; the frontispiece, the sweet potato confusion and the later famine kept. Region narrowed; short description corrected.",
+  "check": [
+   "When and by what route the potato first reached England."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a garden boy in Holborn: the master's beds, the roots said to come from Virginia, the pale flowers in his portrait, the sweet potato from Spain, and a glance forward to the famine; the anachronistic 'pig food' scorn removed.",
+  "original_sha256": "e6d6005482e587f8f9016760822eaa29b07df201b6adeeb07addc9e5d169ee47",
+  "reviewed": "2026-12-04"
+ },
+ "2488": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Nantes, Brittany)"
+    },
+    "description": {
+     "original": "Henry IV's Edict of Nantes grants French Protestants the right to worship — ending thirty years of religious war with a signature.",
+     "corrected": "Henry IV's Edict of Nantes of April 1598 grants Huguenots freedom of conscience and worship in named places, ending the French Wars of Religion until its revocation in 1685."
+    }
+   },
+   "reason": "Short description: worship was limited to named places, not everywhere. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Edict of Nantes",
+  "fit": "minor",
+  "notes": "The original made the edict 'freely worship' everywhere; public worship was limited to named places and banned in Paris. The tearful handshake is replaced with a plainer scene. 'Eighty-seven years' and the grandson are correct. Rewritten from a Huguenot weaver's wife. Region narrowed; short description corrected.",
+  "check": [
+   "Exact signing day of the edict (traditionally 13 April 1598)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Huguenot woman in the south: the reading of the edict, the limits on where they may worship, the guarded towns, the priest returning, and the uneasy peace with neighbours.",
+  "original_sha256": "4d03b30b282bab579bb4537a06ee0749035923677ceb0cb69ed20abb6f5cc7f0",
+  "reviewed": "2026-12-04"
+ },
+ "2489": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Fushimi Castle, Kyoto)"
+    },
+    "description": {
+     "original": "Hideyoshi dies at Osaka Castle, leaving a child heir and feuding regents — his generals quietly begin pulling the armies home from Korea.",
+     "corrected": "Toyotomi Hideyoshi dies at Fushimi Castle on 18 September 1598, leaving a five-year-old heir and two councils; his death is kept secret while the armies are recalled from Korea."
+    }
+   },
+   "reason": "Short description: he died at Fushimi Castle, not Osaka, and the withdrawal was ordered by the councils. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Taiko Dies",
+  "fit": "minor",
+  "notes": "The original placed his death at Osaka Castle with a funeral procession through Osaka; he died at Fushimi Castle, his death was kept secret, and the withdrawal from Korea was ordered by the councils. Rewritten from a lady-in-waiting at Fushimi; the oaths, the letter and the dew poem added. Region narrowed; short description corrected.",
+  "check": [
+   "Authenticity of the dew death poem (attributed by tradition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lady-in-waiting at Fushimi: the long illness, the oaths sworn by the lords, the letter begging them to care for the boy, the dew poem, the secret kept, and the armies called home; the Osaka funeral removed.",
+  "original_sha256": "4dbf688a353061d9d7cd5f4983f213fef54ece51251bbf9707e0d4c35917feda",
+  "reviewed": "2026-12-04"
+ },
+ "2490": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Seville, Andalusia)"
+    },
+    "description": {
+     "original": "Diego Velázquez is born in Seville — the boy who will paint kings as they truly are, and light as it truly falls.",
+     "corrected": "Diego Velázquez is baptised in the church of San Pedro in Seville on 6 June 1599; apprenticed to Francisco Pacheco, he becomes court painter to Philip IV."
+    }
+   },
+   "reason": "Short description: only the baptism date is recorded; names his master. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "A Painter Is Born",
+  "fit": "minor",
+  "notes": "The original fits loosely; the father as 'notary' is uncertain and removed, and the birth date is unknown (only the baptism is recorded). Rewritten from a neighbour at the baptism, with the city of the Indies trade around them. Region narrowed; short description corrected.",
+  "check": [
+   "Father's occupation (sometimes given as notary or lawyer; records are thin)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a neighbour at the font: the parish of San Pedro, the June heat, the city of ships and silver, the mother's name, and what the boy later saw, kept to what is known.",
+  "original_sha256": "5f646d537333d5ff68f0190d2af771d025eef24dea6387407814981885ebbe39",
+  "reviewed": "2026-12-04"
+ },
+ "2491": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Rome (Campo de' Fiori, Papal States)"
+    },
+    "description": {
+     "original": "Giordano Bruno — who taught of infinite worlds around infinite suns — is burned at the stake in Rome's Campo de' Fiori.",
+     "corrected": "Giordano Bruno, who taught an infinite universe of many worlds and denied core Christian doctrines, is burned as a heretic in Rome's Campo de' Fiori on 17 February 1600."
+    }
+   },
+   "reason": "Short description adds the theological charges. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Philosopher Burned",
+  "fit": "minor",
+  "notes": "The original said the statue went up 'two hundred years later' (it was 1889, almost three hundred) and implied he died for infinite worlds alone; the charges were chiefly theological. Rewritten from a flower seller in the square; the gag, the turned-away crucifix and the reported words at sentencing kept. Region narrowed; short description corrected.",
+  "check": [
+   "The exact list of charges in the final sentence (full trial record lost)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a flower seller in the square: the procession at dawn, the gagged man, the crucifix turned away, his reported words to the judges, the charges, and the statue that came almost three centuries later.",
+  "original_sha256": "25378a26375506ecd67e55be8d79c33ebb5443db74cee64301bfd0d664e4f281",
+  "reviewed": "2026-12-04"
+ },
+ "2492": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Spanish Netherlands (Nieuwpoort, Flanders; now Belgium)"
+    },
+    "description": {
+     "original": "Maurice of Nassau's Dutch army beats the feared Spanish tercios on the dunes at Nieuwpoort — proving the new way of war works.",
+     "corrected": "Maurice of Nassau's Dutch army defeats Archduke Albert's Army of Flanders on the beach and dunes at Nieuwpoort on 2 July 1600, a famous victory with little strategic result."
+    }
+   },
+   "reason": "Region corrected: Nieuwpoort is in Flanders (Spanish Netherlands, now Belgium). Short description: strategic result small, 'proved' claim removed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Nieuwpoort",
+  "fit": "minor",
+  "notes": "The original said the Dutch were outnumbered and came to relieve a siege; numbers were roughly equal and Maurice was besieging Nieuwpoort on his way to Dunkirk. The battle was in Flanders (now Belgium), not the Netherlands. 'Proving the new way of war' is debated. Rewritten from an English pikeman. Region corrected; short description corrected.",
+  "check": [
+   "Casualty figures for both armies."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an English pikeman under Vere: the news from Leffinge, the tide, the fight in the dunes, Vere wounded, the cavalry charge at evening, the captured admiral, and the campaign that went nowhere afterwards.",
+  "original_sha256": "68e0cdad10311fa487c83e5b7bb9b73a6e852ab07664c1ec3a4e265f35ce86f4",
+  "reviewed": "2026-12-04"
+ },
+ "2493": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Sekigahara, Mino Province; now Gifu Prefecture)"
+    },
+    "description": {
+     "original": "Tokugawa Ieyasu crushes his rivals in the mist at Sekigahara — one October day that decides the next two and a half centuries of Japan.",
+     "corrected": "Tokugawa Ieyasu's Eastern Army defeats the Western coalition at Sekigahara on 21 October 1600 after Kobayakawa Hideaki's defection, opening the way to the Tokugawa shogunate."
+    }
+   },
+   "reason": "Short description names Kobayakawa's defection; 'two and a half centuries decided in one day' left to the hedged text. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Sekigahara",
+  "fit": "minor",
+  "notes": "The original said the heads were counted in Kyoto by evening; heads were inspected on the field, and Mitsunari and Konishi were executed in Kyoto about two weeks later. Numbers, length of battle and Kobayakawa's timing are disputed. Rewritten from a Western foot soldier. Region narrowed; short description corrected.",
+  "check": [
+   "Timing of Kobayakawa's defection (traditional midday versus start of battle).",
+   "Army sizes."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Western foot soldier: the rain and fog, the long morning, the hill that did not move, the turn of Kobayakawa's banners, the flight, and the executions in Kyoto later; the same-evening Kyoto head count removed.",
+  "original_sha256": "317ac03078c60465b2705f6d19c378030b97324b9c22e736370d70506f246973",
+  "reviewed": "2026-12-04"
+ },
+ "2494": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (London)"
+    },
+    "description": {
+     "original": "Elizabeth I charters the East India Company — two hundred merchants, a few ships, and a piece of parchment that will one day rule an empire.",
+     "corrected": "Elizabeth I charters the Governor and Company of Merchants of London trading into the East Indies on 31 December 1600: 218 members, a fifteen-year monopoly, and a first voyage under James Lancaster."
+    }
+   },
+   "reason": "Short description: the 1600 charter gave trade rights, not rule; names the 218 members and Lancaster. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Company Chartered",
+  "fit": "minor",
+  "notes": "The original had the news spread through 'the coffeehouses' (England had none until about 1650) and gave the 1600 charter the right to make war and peace (that came with later charters). Rewritten from a draper who subscribed; the 218 names, Smythe, Lancaster and the pepper kept. Region narrowed; short description corrected.",
+  "check": [
+   "Exact capital of the first voyage (about 68,000 pounds is the usual figure)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London draper: the subscription meeting of 1599, the Dutch pepper news, the charter's terms, the four ships, the long wait and the pepper; coffeehouses and war powers removed.",
+  "original_sha256": "7738ea2488366ccf0a16645ebcb8983d29440fb0e4b34e82ef2c7222ff12e123",
+  "reviewed": "2026-12-04"
+ },
+ "2495": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (London; Tower of London)"
+    },
+    "description": {
+     "original": "The Earl of Essex, Elizabeth's fallen favorite, is beheaded on Tower Green after his foolish rebellion — charm without judgment.",
+     "corrected": "After a failed march into the City of London on 8 February 1601, the Earl of Essex is tried for treason and beheaded inside the Tower on 25 February."
+    }
+   },
+   "reason": "Short description names the rising and the private execution inside the Tower. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Essex Loses His Head",
+  "fit": "minor",
+  "notes": "The original had the queen sign the warrant 'with a hand that shook, then wept, then raged' and an open crowd at the axe; her reactions are reported unreliably, and it was a private execution inside the Tower. Rewritten from an apprentice who saw the march and heard of the execution. Old Style year noted. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Elizabeth revoked and reissued the death warrant (reported, not certain).",
+   "The three strokes of the axe."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London apprentice: the play at the Globe, the earl riding with his sword out shouting of murder, the shut doors, the chain at Ludgate, the flight by water, and the private death inside the Tower; the queen's tears removed.",
+  "original_sha256": "91cd0c6727c83b4fcf9000e8b444496c4379ea477a61610606db53eac049f3b3",
+  "reviewed": "2026-12-04"
+ },
+ "2496": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ireland",
+     "corrected": "Ireland (Kinsale, County Cork)"
+    },
+    "description": {
+     "original": "England crushes the Irish and their Spanish allies at Kinsale — breaking Gaelic Ireland's last great hope in a winter morning.",
+     "corrected": "An English army under Mountjoy routs the Irish lords O'Neill and O'Donnell outside Kinsale on 24 December 1601 (3 January 1602 New Style); the Spanish garrison surrenders on terms."
+    }
+   },
+   "reason": "Short description: the Spanish landed in the south; both calendar dates given. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Kinsale",
+  "fit": "minor",
+  "notes": "The original had 'Spanish gold and Spanish musketeers' come down from the north with the Irish; the Spanish landed in the south at Kinsale and the Irish marched to meet them. Rewritten from a horse boy with O'Donnell; the winter march, the dawn rout and the Spanish surrender added. Date note added; region narrowed; short description corrected.",
+  "check": [
+   "Irish casualties at Kinsale (about 1,200 is often given)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from O'Donnell's horse boy: the march south over frozen mountains, the camp in the rain, the dawn advance, the English horse, the flight, and O'Donnell sailing for Spain; the Spanish-from-the-north error removed.",
+  "original_sha256": "b320c4fda7ad2dea8127e8f2371bffb25605e9b2810d5a3839c53191594e601d",
+  "reviewed": "2026-12-04"
+ },
+ "2497": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Amsterdam",
+     "corrected": "Dutch Republic (Amsterdam and the other chamber cities)"
+    },
+    "description": {
+     "original": "The Dutch East India Company is founded — the first public stock offering, a company with its own fleets, forts, and armies.",
+     "corrected": "The States General charters the Dutch East India Company (VOC) on 20 March 1602, merging rival firms; any resident can buy shares, and it may make treaties and build forts in Asia."
+    }
+   },
+   "reason": "Short description: 'first public stock offering' and 'own armies' hedged; chartered by the States General. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The VOC Is Born",
+  "fit": "minor",
+  "notes": "The original said the company 'answered to shareholders, not to any king', minted coins from the start, was 'the richest corporation in history', and gave exact staff and ship counts; it was chartered by and acted for the States General, shareholders had little say, and the size claims are later estimates. Rewritten from a housemaid subscriber. Region narrowed; short description corrected.",
+  "check": [
+   "The housemaid subscriber often cited from the Amsterdam register (name not used here; check against the register)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a housemaid who subscribed: the book at the director's house, the small sum, the six chambers, the long wait for any dividend, the share sold on the bridge, and the guns that went with the ships; the 'answered to no king' and 'richest company' lines removed.",
+  "original_sha256": "5ebbf9e09e8fb2fe364e25ded5c6438e57198b1113e66a821150ff5c377c5155",
+  "reviewed": "2026-12-04"
+ },
+ "2498": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Richmond Palace and London)"
+    },
+    "description": {
+     "original": "Elizabeth I dies childless after forty-five years — and James VI of Scotland rides south to become James I of England, cheered by strangers.",
+     "corrected": "Elizabeth I dies at Richmond on 24 March 1603 after more than forty-four years on the throne; James VI of Scotland is proclaimed James I of England the same morning."
+    }
+   },
+   "reason": "Short description: forty-four years, not forty-five; proclamation the same morning. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Queen Is Dead",
+  "fit": "minor",
+  "notes": "The original said forty-five years on the throne (it was forty-four years and four months) and had James 'cheered by strangers' on the road at once, with England's new king proclaimed 'by dinnertime'. The proclamation was the same morning; the cheering was real but came during his slow journey in April and May. Rewritten from a law student, in the manner of John Manningham's diary entry for that day. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Elizabeth named or signalled James on her deathbed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a law student: the queen's weeks on the cushions, the night of her death, the proclamation at Whitehall and Cheapside, the quiet streets, Carey's ride north, and the strange new name; the 'forty-five years' corrected.",
+  "original_sha256": "07627c62ef3e19c28182cc7515162dbc0701b302153d17880e2993b37552b554",
+  "reviewed": "2026-12-04"
+ },
+ "2499": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Fushimi and Kyoto; Edo)"
+    },
+    "description": {
+     "original": "Tokugawa Ieyasu takes the title of shogun — opening two and a half centuries of Tokugawa peace, built on control.",
+     "corrected": "Tokugawa Ieyasu is appointed shogun by Emperor Go-Yōzei on 24 March 1603, founding the shogunate that rules Japan until 1867; its tightest controls come decades later."
+    }
+   },
+   "reason": "Short description: the controls came later; 'two and a half centuries' given as the dated span. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Shogunate",
+  "fit": "minor",
+  "notes": "The original put the whole Tokugawa system in place at once in 1603 (hostage rotation, ports narrowed, Christians watched, 'closed country'); those came in the 1610s to 1630s, and 'closed country' is debated. Rewritten from a carpenter in Edo, with the news of the title from Kyoto. Region narrowed; short description corrected.",
+  "check": [
+   "Whether the envoy conferred the title at Fushimi Castle, as most accounts say, and the date of Ieyasu's thanksgiving visit to the palace."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a carpenter in Edo: the marsh being filled, the lords' labour gangs, the news of the title from Kyoto, the old meaning of the word, the boy in Osaka, and the slow peace; the later controls removed from 1603.",
+  "original_sha256": "4ca504165ba40f8c4da00b1908e72fbdb427f565f14ec0d722b16aae939d9f5a",
+  "reviewed": "2026-12-04"
+ },
+ "2500": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (Somerset House and Whitehall, London)"
+    },
+    "description": {
+     "original": "The Treaty of London ends nineteen years of Anglo-Spanish war — the privateers come home to an England that has moved on.",
+     "corrected": "The Treaty of London, signed at Somerset House in August 1604, ends the Anglo-Spanish war that began in 1585 and restores trade; England promises not to aid the Dutch."
+    }
+   },
+   "reason": "Short description: dated, placed at Somerset House; privateer line dropped. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Peace With Spain",
+  "fit": "minor",
+  "notes": "The original fits; 'the privateers paid off and sent home' is loose (James recalled their licences in 1603, a year before the treaty). Rewritten from a privateer in Wapping, with the Constable's banquet, the Dutch clause and the pirate turn. Region narrowed; short description corrected.",
+  "check": [
+   "Whether James swore to the treaty at the Whitehall banquet itself or the same day (accounts of the ceremony vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a former privateer in Wapping: the lost licence of 1603, the Spaniards feasted at Whitehall, the treaty's terms as sailors heard them, the Dutch left to themselves, and shipmates gone to the Barbary coast.",
+  "original_sha256": "4d07eadd8bed6f7c20d062ae14f149935ade648e1b571e3fd71adcbc92806b6a",
+  "reviewed": "2026-12-04"
+ },
+ "2501": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (Westminster, London)"
+    },
+    "description": {
+     "original": "Guy Fawkes is caught in the cellars under Parliament with thirty-six barrels of gunpowder — and England gets its bonfire night forever.",
+     "corrected": "Guy Fawkes is arrested around midnight on 4 to 5 November 1605 in the undercroft beneath the House of Lords with thirty-six barrels of gunpowder; the plotters are hunted down."
+    }
+   },
+   "reason": "Short description: an undercroft, not a deep cellar; Bonfire Night line moved to text. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Gunpowder Plot",
+  "fit": "minor",
+  "notes": "The original said Fawkes was 'tortured on the rack' and that the children have chanted 'remember, remember' every year since; the rack is not certain (the warrant allowed gentler tortures first) and the rhyme is later. 'Cellars under Parliament' is loose (a ground-level undercroft). Rewritten from a watchman with the search party. Region narrowed; short description corrected.",
+  "check": [
+   "Which tortures were used on Fawkes.",
+   "Whether the powder had decayed enough to fail."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a watchman with Knyvet's search: the woodpile, the man in a cloak and boots with matches and a watch, the barrels, the false name, the king's order, the shaky signature, and the later bonfires; the rack and the old-rhyme claim removed.",
+  "original_sha256": "eb47971aa6744f7eb41ecfdd83a1eefb535e3e769df9bf18c28cb81ed3f75b56",
+  "reviewed": "2026-12-04"
+ },
+ "2502": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Madrid; Valladolid; La Mancha)"
+    },
+    "description": {
+     "original": "Cervantes publishes the first part of Don Quixote — the gaunt knight and his round squire ride out of cheap paper into world literature.",
+     "corrected": "The first part of Cervantes's Don Quixote, printed in Madrid by Juan de la Cuesta at the end of 1604, goes on sale in early 1605 and is soon pirated in Lisbon and Valencia."
+    }
+   },
+   "reason": "Short description: printing and sale dates; pirated editions. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Don Quixote Rides Out",
+  "fit": "minor",
+  "notes": "The original had the speaker buy it near the Puerta del Sol (unsupported detail) and call it 'the first modern novel' without hedging. Rewritten from Robles's shop boy; the cheap paper, misprints, Valladolid court, pirated editions and the comic first reading added. Region narrowed; short description corrected.",
+  "check": [
+   "Which Seville prison, if any, Cervantes meant in his prologue."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bookseller's boy: the bundles from the printer, the poor paper and misprints, the laughing buyers, the old soldier with one good hand, the pirated copies, and the knight's readers who laughed first and thought later.",
+  "original_sha256": "861c1375c773b4d15bdbfb6914132df270ddea14ba0fb5d105feb2282656d9f6",
+  "reviewed": "2026-12-04"
+ },
+ "2503": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1605 CE",
+     "corrected": "c. 1600 CE (disputed; before 1602)"
+    },
+    "region": {
+     "original": "Brazil",
+     "corrected": "Brazil (Serra da Barriga, Pernambuco; now Alagoas)"
+    },
+    "description": {
+     "original": "Escaped enslaved Africans found Palmares in Brazil's forests — a hidden free kingdom that will defy the slavers for nearly a century.",
+     "corrected": "Escaped enslaved Africans form settlements in the Serra da Barriga, later the federation of Palmares; its start is undated but before 1602, and it stands until 1694."
+    }
+   },
+   "reason": "Date changed from 1605 (no firm source) to a disputed range before 1602. Short description no longer says 'kingdom' at its foundation. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Palmares Founded",
+  "fit": "minor",
+  "notes": "The original gave 1605 as the founding date and spoke of 'choosing their king' at the start; the beginning is undated (before 1602), and kings are known only from later decades. Rewritten from an early runaway; the 1602 expedition, the hill villages and the mixed population added. Date changed to a disputed range; region narrowed; short description corrected.",
+  "check": [
+   "Date and source of the first Portuguese mention of Palmares.",
+   "Population estimates."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an early fugitive: the mill, the escape at night, the hills of palms, the first villages, the 1602 soldiers, and the hope that others would follow; no claim of a king or a fixed founding year.",
+  "original_sha256": "0117b8a84ff0cd62b24ee8134256afd0320345409a43f9c44d59876034f927cd",
+  "reviewed": "2026-12-04"
+ },
+ "2504": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Virginia",
+     "corrected": "Virginia (Jamestown Island, James River; Tsenacommacah)"
+    },
+    "description": {
+     "original": "Three English ships land on the James River — the first lasting English colony in America takes root in a swamp, on hunger and hope.",
+     "corrected": "One hundred and four English settlers land at Jamestown on the James River on 14 May 1607, in the land of the Powhatan paramount chiefdom; by the next January only about thirty-eight are alive."
+    }
+   },
+   "reason": "Short description: 'on hunger and hope' replaced with dated facts and the death toll. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Jamestown",
+  "fit": "minor",
+  "notes": "The original speaker 'came ashore with the second supply' (late 1608) yet described the first summer as all hope; the first summer brought an attack within two weeks, fever and heavy deaths. Rewritten from one of the boys among the first settlers; the sail-cloth church (from Smith's own description), the attack, the deaths and the drought added. Region narrowed; short description corrected.",
+  "check": [
+   "Smith's Pocahontas rescue story (told only in 1624)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a boy among the first settlers: the landing, the old sail hung for a church, the gentlemen who would not dig, the attack, the bad water and fevers, the deaths, the corn brought by Powhatan's people, and the drought; the second-supply confusion removed.",
+  "original_sha256": "91f13d2e8e0953e413b209853c5de88187ef0c14fa7b978a3925dee1d7c655c3",
+  "reviewed": "2026-12-04"
+ },
+ "2505": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Canada",
+     "corrected": "New France (Quebec, on the St. Lawrence; now Canada)"
+    },
+    "description": {
+     "original": "Samuel de Champlain builds a trading post where the St. Lawrence narrows — the seed of French Canada, bought with furs and frostbite.",
+     "corrected": "Samuel de Champlain founds the Habitation at Quebec, where the St. Lawrence narrows, on 3 July 1608; of twenty-eight men who winter there, eight survive."
+    }
+   },
+   "reason": "Short description gives the date and the winter toll. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Quebec Founded",
+  "fit": "fits",
+  "notes": "The original fits well: twenty-eight men stayed and eight lived, as Champlain records. 'Not with conquest but with trade' is softened, since the alliances also brought war. Rewritten from one of the eight survivors; the Duval plot and the scurvy added. Region narrowed; short description corrected.",
+  "check": [
+   "Meaning of the word Kébec (traditional explanation)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of the eight survivors: the cliff and the narrows, the building of the Habitation, the hanged locksmith, the long winter of scurvy, the Montagnais who came starving across the ice, and the spring.",
+  "original_sha256": "d4c9e67b7e57287e8bc6254aba76ffa2ac46becd9a17304786e4b1e6bd5f5f62",
+  "reviewed": "2026-12-04"
+ },
+ "2506": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Holland",
+     "corrected": "Dutch Republic (Middelburg, Zeeland, and The Hague)"
+    },
+    "description": {
+     "original": "Hans Lippershey patents the spyglass — a tube of lenses, a fairground toy that will soon be turned on the heavens.",
+     "corrected": "Hans Lipperhey, a Middelburg spectacle-maker, asks the States General for a patent on a spyglass on 2 October 1608; it is refused because others already know the device."
+    }
+   },
+   "reason": "Short description: he applied for a patent and was refused; he did not patent it. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Spyglass",
+  "fit": "minor",
+  "notes": "The original said Lippershey 'filed the patent' and set the first look at a Middelburg fair; he applied and was refused, and the demonstrations were at The Hague. Rewritten from a States General clerk; the military interest, Spinola, the Siamese pamphlet and the rival claims added. Region narrowed; short description corrected.",
+  "check": [
+   "Spinola's remark to Frederick Henry, reported only in the 1608 Siamese embassy pamphlet."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk of the States General: the spectacle-maker's request, the look from the tower, the generals' interest, the order for a pair for both eyes, the refusal of the patent because others knew it, and the news spreading.",
+  "original_sha256": "c0b8dc9f897d1103acc1531d028c04072ed53c12acd370a9d22d4dec7bb55599",
+  "reviewed": "2026-12-04"
+ },
+ "2507": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1609 CE",
+     "corrected": "1609 to 1610 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Republic of Venice (Padua and Venice; now Italy)"
+    },
+    "description": {
+     "original": "Galileo turns his telescope to the night sky — and finds mountains on the moon, moons around Jupiter, a universe remade in one night.",
+     "corrected": "Galileo builds his own telescopes in 1609 and, from late November 1609 to January 1610, finds mountains on the Moon and four moons around Jupiter; the Starry Messenger follows in March 1610."
+    }
+   },
+   "reason": "Date widened: the observations ran from 1609 to 1610, not 'one night'. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Galileo Looks Up",
+  "fit": "minor",
+  "notes": "The original made it all happen 'in one night' on a rooftop, with the Milky Way, Moon and Jupiter at once; the observations ran from late November 1609 to March 1610. Rewritten from a student lodger in Padua, with the senators on the bell tower and Harriot noted. Date widened to 1609 to 1610; region narrowed; short description corrected.",
+  "check": [
+   "Exact dating of the first Moon drawings (late November to December 1609)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student lodger: the rumour of the Dutch tube, the grinding of lenses, the senators on the bell tower, the weeks of Moon drawing, the four new stars by Jupiter on successive nights, and the book printed in haste.",
+  "original_sha256": "020b230da1efda3b485bee85b1b41949457b5638c3372a3a353b366dc023d539",
+  "reviewed": "2026-12-04"
+ },
+ "2508": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Prague",
+     "corrected": "Bohemia (Prague, Holy Roman Empire; printed at Heidelberg)"
+    },
+    "description": {
+     "original": "Johannes Kepler publishes his first two laws of planetary motion — the planets move in ellipses, proven on eight un-fudged minutes of arc.",
+     "corrected": "Kepler's Astronomia Nova, printed at Heidelberg in 1609 from his work in Prague on Tycho Brahe's Mars data, shows that planets move in ellipses and sweep equal areas in equal times."
+    }
+   },
+   "reason": "Region corrected: the book was printed at Heidelberg; Kepler worked in Prague. Short description: 'un-fudged' removed (Donahue found computed figures).",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Kepler's Laws",
+  "fit": "minor",
+  "notes": "The original placed publication in Prague (it was printed at Heidelberg) and said he 'tried seventy shapes' (he repeated one calculation about seventy times). The 'un-fudged' claim is complicated by Donahue's finding of computed figures. Rewritten from an assistant. Region corrected; short description corrected.",
+  "check": [
+   "Exact wording of the eight-minutes passage (Astronomia Nova, chapter nineteen)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Kepler's assistant: the cold room, Tycho's books, the calculation done seventy times, the eight minutes, the oval, the equal areas, the printing far away at Heidelberg, and the few who believed it at first.",
+  "original_sha256": "d99344d8835724a0597c19f0d61a05b636d888c6241bb42fc2a38aec22eaaf03",
+  "reviewed": "2026-12-04"
+ },
+ "2509": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1609 CE",
+     "corrected": "1609 to 1614 CE"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Valencia, Aragon, Castile, Andalusia, Catalonia, Murcia; ports such as Dénia and Alicante)"
+    },
+    "description": {
+     "original": "Spain expels the Moriscos — three hundred thousand baptized Christians of Muslim descent — cutting out its own craftsmen to purify its blood.",
+     "corrected": "Philip III orders the Moriscos of Valencia out of Spain on 22 September 1609; by 1614 about 300,000 people of Muslim descent, baptised Christians, have been expelled from all the Spanish kingdoms."
+    }
+   },
+   "reason": "Date widened (expulsions ran 1609 to 1614). Short description: 'a third of its craftsmen' replaced (Valencia lost about a third; Spain about four per cent). Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Moriscos Expelled",
+  "fit": "minor",
+  "notes": "The original said Spain cut out 'a third of its own skill' (Valencia lost about a third of its population; Spain as a whole about four per cent) and called it 'the greatest expulsion Europe had seen' (hedged). The rosemary 'for remembrance' is an English stage image; replaced. Rewritten from a Morisco girl at Dénia. Date widened to 1609 to 1614; region narrowed; short description corrected.",
+  "check": [
+   "Total number expelled (estimates 270,000 to over 300,000).",
+   "Deaths on arrival in North Africa."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Morisco farmer's daughter: the herald's decree, the few days allowed, the goods they could carry, the land left to the lord, the children's fate, the ships at Dénia, and the fear of the landing; the English rosemary image removed.",
+  "original_sha256": "d4f379dad21ec6f1626ee1b6e06db3c90303424e902ec8c8910cac25b3199b20",
+  "reviewed": "2026-12-04"
+ },
+ "2510": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1609 CE",
+     "corrected": "1609 CE (town's founding disputed: 1609, about 1618, or the 1630s)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "New Spain (mountains near Córdoba, Veracruz; now Mexico)"
+    },
+    "description": {
+     "original": "Gaspar Yanga — African rebel, thirty years free in the Veracruz highlands — founds the free town of San Lorenzo after forcing Spain to treat with him.",
+     "corrected": "After a Spanish expedition against his free community in the Veracruz mountains in 1609, the maroon leader Yanga negotiates terms that lead to a recognised free town, San Lorenzo de los Negros."
+    }
+   },
+   "reason": "Date notes the disputed founding of the town. Short description: 'Gaspar' and 'thirty years' moved to hedged text; 'forcing Spain to treat' kept as negotiation. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "Yanga's Free Town",
+  "fit": "minor",
+  "notes": "The original said the town was founded in 1609 by 'the first treaty of its kind', and ended with chocolate; the founding date is disputed, earlier maroon agreements existed, and the terms included returning future runaways. The name 'Gaspar' is not in the main source and is uncertain. Rewritten from a member of the band. Date widened; region narrowed; short description corrected.",
+  "check": [
+   "Date of the town's formal founding (1609, about 1618, or the 1630s).",
+   "Source of the name 'Gaspar'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a man in Yanga's band: the long years in the hills, the raids, the soldiers burning the village, the letter of terms, the hard price of the bargain, and the hope of a church and a town of their own.",
+  "original_sha256": "00f93f9076808444b724f9211da63da2bef64008ae8899b1528de29e5c8ad3ae",
+  "reviewed": "2026-12-04"
+ },
+ "2511": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Paris",
+     "corrected": "France (Paris, Rue de la Ferronnerie)"
+    },
+    "description": {
+     "original": "Henry IV is knifed in his carriage in Paris — the king who ended the religious wars dies, and a nine-year-old inherits the throne.",
+     "corrected": "Henry IV is stabbed by François Ravaillac in his halted carriage in the Rue de la Ferronnerie, Paris, on 14 May 1610; his eight-year-old son becomes Louis XIII under Marie de' Medici's regency."
+    }
+   },
+   "reason": "Short description: Louis XIII was eight, not nine. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The King Is Stabbed",
+  "fit": "minor",
+  "notes": "The original made Louis XIII nine (he was eight) and gave Henry fourteen years of peace (twelve, from 1598). Rewritten from a carter whose wagon blocked the street; the coronation the day before, the war plans, and the doubts about a plot added. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Ravaillac had accomplices (Escoman's accusations)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a carter: the jam of carts by the Innocents, the red-haired man on the wheel, the two blows, the lords in the carriage, the city's grief and fury, the terrible execution, and the boy king; the ages and years corrected.",
+  "original_sha256": "7bfa25488359fdb92ceb225079af32ee7655d34cbc930583b951bcabc0278809",
+  "reviewed": "2026-12-04"
+ },
+ "2512": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1610 CE",
+     "corrected": "1610 to 1611 CE"
+    },
+    "region": {
+     "original": "Hudson Bay",
+     "corrected": "Hudson Bay and James Bay (now Canada)"
+    },
+    "description": {
+     "original": "Henry Hudson sails into the vast frozen bay that will bear his name — and the next summer his mutinous crew sets him adrift to vanish.",
+     "corrected": "Henry Hudson enters Hudson Bay in August 1610 and winters in James Bay; in June 1611 mutineers set him, his son and seven others adrift in a small boat."
+    }
+   },
+   "reason": "Date widened (bay entered 1610, mutiny 1611). Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The Icy Bay",
+  "fit": "minor",
+  "notes": "The original fits broadly; 'the greatest discoverer of his age' is hedged, and the original speaker heard it later in London. Rewritten from a sick sailor aboard who watched the boat cast off; the James Bay winter, the Cree visitor and the trial added. Date widened to 1610 to 1611; region narrowed; short description corrected.",
+  "check": [
+   "Where in James Bay the ship wintered."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sick sailor spared the boat: the wide sea in August, the months of searching south, the frozen ship, the Cree visitor, the hoarded bread as charged, the night of the mutiny, the shallop cut loose, and the trial at home.",
+  "original_sha256": "38798c9fa26b3e3b0ff9381987efeb4c039776f12d222565556f5d384cf9fec7",
+  "reviewed": "2026-12-04"
+ },
+ "2513": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London; Westminster, Oxford and Cambridge)"
+    },
+    "description": {
+     "original": "King James's scholars publish their great English Bible — fifty-four men, seven years, and the book that will shape the language for centuries.",
+     "corrected": "Robert Barker prints the King James Bible in 1611, the work of about fifty scholars in six companies since the Hampton Court Conference of 1604, drawing heavily on Tyndale."
+    }
+   },
+   "reason": "Short description: 'fifty-four men' corrected to about fifty in six companies. Region narrowed.",
+   "corrected": "2026-12-04",
+   "pass": "Batch 2474-2513 (delegated run)"
+  },
+  "title": "The King James Bible",
+  "fit": "minor",
+  "notes": "The original fixed the translators at fifty-four (about forty-seven took part) and said the speaker bought one; the 1611 folio was a large church Bible. 'He Bible' is correct, but calling Ruth 3:15 a 'misprint' is hedged: the 1611 'he' follows the Hebrew text, and later printings read 'she'. Rewritten from a parish clerk reading the new folio; the earlier translations, the Geneva rival and Tyndale's share added. Region narrowed; short description corrected.",
+  "check": [
+   "Exact share of Tyndale's wording in the King James New Testament (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a parish clerk: the great book chained to the lectern, the old Bishops' Bible put aside, the Geneva Bible at home, the 'he' and 'she' of Ruth, the cadence read aloud, and Tyndale's voice inside it; the single-buyer scene removed.",
+  "original_sha256": "23aca9c8d2c677b96193226af8dffe8d95829c527cc11ecb5c1811aeafca5dd9",
+  "reviewed": "2026-12-04"
  }
 }
