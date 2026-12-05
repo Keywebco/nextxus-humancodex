@@ -16406,5 +16406,1115 @@
   "poem_change": "Rewritten from a street boy: the fair at Saint-Germain, the Armenian in his long robe, the pot and lamp, the Turkish envoy remembered as a fashion, the cheap customers who prefer wine, and the shop's failure; the 'whole city' claim removed.",
   "original_sha256": "6a790f218760e3f48489af2a7c82b1cc9af134d88175566f1f8baf183fe49b98",
   "reviewed": "2026-12-05"
+ },
+ "2634": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Palais-Royal theatre and rue de Richelieu, Paris)"
+    },
+    "description": {
+     "original": "Molière collapsed on stage during The Imaginary Invalid and died hours later — comedy's greatest actor exiting mid-performance.",
+     "corrected": "Molière is seized by a coughing fit while playing The Imaginary Invalid in February 1673, finishes the play, and dies at home that night."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Molière's Last Bow",
+  "fit": "minor",
+  "notes": "Fits its era. The original said comedy's king 'went out in flame' and fell 'mid-cough' on stage; he finished the performance and died at home a few hours later. 'Buried at the edge of ground' echoes a later story that he lay in the part of the cemetery kept for unbaptised infants, which is not certain. Rewritten from an actor of the troupe. Region narrowed; short description corrected.",
+  "check": [
+   "Exact burial spot in the Saint-Joseph cemetery and the authenticity of the remains moved to Père Lachaise in 1817 are uncertain; the text says so."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young actor of the troupe: the ceremony scene, the cough hidden in a laugh, the finished play, the death at home, the priests who did not come in time, and the night burial; the false on-stage death removed.",
+  "original_sha256": "5c0e8c62b6a7844d0dfadabfe328c85142b4f72325df179794ec8b9ec992d632",
+  "reviewed": "2026-12-05"
+ },
+ "2635": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "Maratha kingdom (Raigad fort, western Ghats, Maharashtra)"
+    },
+    "description": {
+     "original": "Shivaji was crowned Chhatrapati at Raigad, founding the Maratha kingdom that would humble the mighty Mughals.",
+     "corrected": "Shivaji is consecrated Chhatrapati at Raigad in June 1674, giving the Maratha state a sovereign king recognised by Vedic rite."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Maratha Crowned",
+  "fit": "minor",
+  "notes": "Fits its era. The original called it a kingdom 'newly made'; the state already existed in practice and the coronation gave it sovereign standing. 'A people's king' and 'free man's crown' are later romantic framings; the text now explains the Kshatriya genealogy, Gaga Bhatt, the second coronation and the debated meaning. Region narrowed; short description corrected.",
+  "check": [
+   "Exact calendar day of the June 1674 coronation as converted from the Hindu calendar varies slightly between sources; 6 June is the most common."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier of the Raigad garrison: the monsoon clouds, the weighing in gold, the sacred waters, the Brahmin's doubt about the genealogy, the English envoy, and the death of Jijabai twelve days later.",
+  "original_sha256": "0d6a65cc902984e78ec1a1ee52f20b26fe32e4138672dd84d309dee36e6926a2",
+  "reviewed": "2026-12-05"
+ },
+ "2636": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Greenwich Park, east of London)"
+    },
+    "description": {
+     "original": "Greenwich Observatory was founded to map the heavens and solve the puzzle of longitude at sea.",
+     "corrected": "Charles II founds the Royal Observatory at Greenwich in 1675 to chart the stars for finding longitude at sea; the answer took another century."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Star Observatory",
+  "fit": "minor",
+  "notes": "Fits its era. The original raised 'the dome'; Wren's building had a tall octagon room with large windows and no dome (the domes at Greenwich are later). The poem also implied the observatory solved longitude; it did not, Harrison's clocks and the lunar tables did, a century later. Rewritten from a mason. Region narrowed; short description corrected.",
+  "check": [
+   "The figure for the building's cost (often quoted as about £520) and the gunpowder-sale funding are from Flamsteed's and later accounts; the text gives only the funding source, hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a mason on Greenwich hill: the old tower's foundations, bricks from Tilbury fort and the spoiled powder money, the tall windows of the star room, Flamsteed's small salary and borrowed clocks, and the long unsolved question of longitude.",
+  "original_sha256": "c73e9740539170c3a0484cb56b82db11054ebefbab2d6bf03c834436c3966b33",
+  "reviewed": "2026-12-05"
+ },
+ "2637": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1675 CE",
+     "corrected": "1675 to 1676 CE (fighting in Maine to 1678)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "New England (Plymouth Colony, Narragansett country, Massachusetts Bay and Maine)"
+    },
+    "description": {
+     "original": "The Wampanoag sachem Metacom led a desperate uprising that burned New England and destroyed a tenth of its towns.",
+     "corrected": "Metacom's war against the New England colonies devastates both sides and ends Native independence in southern New England."
+    }
+   },
+   "reason": "Date widened to 1675 to 1676 CE with Maine fighting to 1678 (end date disputed). Region narrowed; short description corrected ('a tenth of its towns' was too low).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "King Philip's War",
+  "fit": "minor",
+  "notes": "Fits its era. The short description's 'a tenth of its towns' is too low: of about ninety English towns more than half were attacked and about a dozen destroyed. 'The blood was on the white man's hand' flattened a war with heavy losses and atrocities on all sides, though Native losses were far greater. The end date is disputed (1676 or 1678). Rewritten from a Christian Native woman. Date widened to 1675 to 1676 CE (Maine to 1678); region narrowed; short description corrected.",
+  "check": [
+   "Population and casualty figures vary by study; the text gives only approximate colonial population and the town counts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Christian Wampanoag woman of a praying town: suspicion from both sides, the boats to Deer Island, the winter of hunger, the news of Metacom's death and his head on the Plymouth pole, and the sale of captives over the sea.",
+  "original_sha256": "d366cda53dfa10534709b67712c28d30938b6e35d5c0c2d5ac30931a908e6e78",
+  "reviewed": "2026-12-05"
+ },
+ "2638": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "Mughal Empire (Chandni Chowk, Delhi)"
+    },
+    "description": {
+     "original": "Guru Tegh Bahadur was beheaded in Delhi for defending the right to worship — a martyrdom the Sikhs never forgot.",
+     "corrected": "Guru Tegh Bahadur is beheaded in Delhi in November 1675; Sikhs remember him as a martyr for others' freedom of belief."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Martyr on the Scaffold",
+  "fit": "minor",
+  "notes": "Fits its era. 'Hear the clock' was a padding rhyme with no meaning; Chandni Chowk was a market street, not a square. 'The martyr showed the steel the way' links forward to the Khalsa of 1699, which is a later tradition-backed reading; the text gives it as such. Motive and the day of execution are debated. Rewritten from a Delhi shopkeeper. Region narrowed; short description corrected.",
+  "check": [
+   "Day of execution: 11 November (common historical date) against 24 November (Nanakshahi calendar observance); both given."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Delhi shopkeeper: the shuttered stalls, the companions killed first, the Guru's calm, the hidden carrying of the head and the burning house, and the market reopening; the meaningless 'clock' line removed.",
+  "original_sha256": "2c139a4be8f333c5fadd0196a84a2e741705f46a65246642f7b1fd27d061e572",
+  "reviewed": "2026-12-05"
+ },
+ "2639": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Dutch Republic (Delft, Holland)"
+    },
+    "description": {
+     "original": "Vermeer died young and poor in Delft, leaving luminous interiors — milkmaids and map-rooms full of northern light.",
+     "corrected": "Vermeer dies in debt in Delft at forty-three after the 1672 war ruins the art market, leaving a small body of luminous paintings."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Vermeer's Quiet Rooms",
+  "fit": "minor",
+  "notes": "Fits its era. 'Died young, poor' is overstated: he died at forty-three, and his family was comfortable until the 1672 war ruined the art market; at death he was deep in debt. 'Milkmaids' plural: there is one Milkmaid. Rewritten in the widow's voice drawing on her 1676 petition. Region narrowed; short description corrected.",
+  "check": [
+   "Catharina's petition wording is paraphrased, not quoted; the number of children (eleven, ten minors) follows Montias."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of his widow Catharina Bolnes: the war year, the paintings left unsold, the baker paid in pictures, the day and a half of his dying, the creditors and Leeuwenhoek's inventory, and the light left in the rooms.",
+  "original_sha256": "a612ae44dc90feafbef5dade3df82a2772c96699081d2ff5f03f8ba5e661afa6",
+  "reviewed": "2026-12-05"
+ },
+ "2640": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1676 CE",
+     "corrected": "1676 CE (last rebels surrendered January 1677)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Virginia (Jamestown and the James and Potomac frontier)"
+    },
+    "description": {
+     "original": "Bacon's rebels — poor whites and enslaved blacks fighting together — burned Jamestown before the planters crushed and divided them.",
+     "corrected": "Nathaniel Bacon's rebels attack Native peoples, defy Governor Berkeley and burn Jamestown, before the rising collapses after his death."
+    }
+   },
+   "reason": "Date annotated: the rebellion was 1676, with the last rebels surrendering in January 1677. Region narrowed; short description corrected ('against the crown' was wrong).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Bacon's Rebellion",
+  "fit": "minor",
+  "notes": "Fits its era. 'Against the crown' is wrong: Bacon claimed loyalty to the king and rebelled against the governor. 'Side by side' overstates black and white unity; enslaved and servant holdouts joined late, at the end. The poem omitted the rebellion's war on Native peoples, including friendly ones. Interpretive claim ('divide the poor') is Morgan's debated thesis; the text presents it as debated. Date annotated (last rebels surrendered January 1677); region narrowed; short description corrected.",
+  "check": [
+   "Number of rebels executed by Berkeley (about 23 in most accounts) varies; the text says 'some twenty or more'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an English indentured servant: the frontier killings, the attack on the friendly Occaneechi, Bacon's claim to serve the king, the burning of Jamestown, the promise of freedom made late, and the surrender to Captain Grantham with African holdouts beside him.",
+  "original_sha256": "20e428c63d01c256062fd89950b528ec3bf8ffcf4054023065dfe39931391c67",
+  "reviewed": "2026-12-05"
+ },
+ "2641": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris Observatory and the Royal Academy of Sciences)"
+    },
+    "description": {
+     "original": "Ole Rømer timed Jupiter's moons and proved light travels at a finite speed — fast, but not instantaneous.",
+     "corrected": "Ole Rømer predicts a late eclipse of Jupiter's moon Io and argues that light takes time to travel, the first evidence of its finite speed."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Light Has a Speed",
+  "fit": "minor",
+  "notes": "Fits its era. The original said Rømer 'proved' finite speed; his argument was strong evidence but was not generally accepted until Bradley's aberration of 1729. 'Speed limit' is a modern relativity idea. Rewritten from an observatory assistant. Region narrowed; short description corrected.",
+  "check": [
+   "Huygens's figure is often quoted as about 212,000 km/s (in modern units); his own was expressed in terms of Earth diameters per second."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an observatory assistant: the pendulum clock and the telescope on the terrace, Io stepping out of Jupiter's shadow late, the Academy's doubt and Cassini's caution, and the idea that sunlight is old by the time it arrives; the modern 'speed limit' removed.",
+  "original_sha256": "b7932a96288297c51bd82a593b13469784b9d19e150d0d097b38de5d889535bb",
+  "reviewed": "2026-12-05"
+ },
+ "2642": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Dutch Republic (The Hague and Amsterdam)"
+    },
+    "description": {
+     "original": "Spinoza's Ethics, published after his death, argued God and nature are one — scandalizing every pulpit in Europe.",
+     "corrected": "Spinoza's Ethics, published after his death without his name, argues that God and Nature are one substance and is soon banned."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Ethics",
+  "fit": "minor",
+  "notes": "Fits its era. 'Every pulpit in Europe' overstates speed; the scandal grew over decades, and the ban came from the States of Holland in 1678. 'The universe is ours, and ours' had no clear sense and is not Spinoza's idea (he denied the world was made for humans). Rewritten from a print shop journeyman. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a journeyman in Rieuwertsz's print shop: the manuscript arriving after the funeral, setting definitions and propositions in type, the initials only on the title page, the anticipated ban, and Spinoza's lens grinding and quiet life.",
+  "original_sha256": "ecc135684d4490fa750f45fa251f6580648dd63935ca100406a1c98ba59fdf37",
+  "reviewed": "2026-12-05"
+ },
+ "2643": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Republic of Venice (Castello district, Venice)"
+    },
+    "description": {
+     "original": "Antonio Vivaldi was born in Venice — the sickly boy who would make violins sing like weather.",
+     "corrected": "Antonio Vivaldi is born in Venice in March 1678, baptised at home in haste, the red-haired son of a barber-violinist."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Red Priest Is Born",
+  "fit": "minor",
+  "notes": "Fits its era. The original said the speaker heard 'his first small concert'; there was no concert at birth. The earthquake story attached to his birth is uncertain and is hedged. 'Like the autumn corn' is an odd image for Venice. Rewritten from the midwife. Region narrowed; short description corrected.",
+  "check": [
+   "The earthquake on the day of his birth is reported in some biographies but is uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the Castello midwife: the weak breath and emergency baptism, the barber-fiddler father, the red hair, the formal rite at San Giovanni in Bragora in May, and a glimpse forward hedged as her hope.",
+  "original_sha256": "987ab1d1dbc97a8146c179617a561701efb4294346da6e510acb8b14f770ef32",
+  "reviewed": "2026-12-05"
+ },
+ "2644": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1678 CE",
+     "corrected": "1678 to 1681 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (London and Westminster)"
+    },
+    "description": {
+     "original": "Titus Oates invented a Catholic conspiracy, and panicked London hanged innocent men before the lie collapsed.",
+     "corrected": "Titus Oates invents a Jesuit plot against Charles II; panic leads to more than twenty innocent executions before belief fades."
+    }
+   },
+   "reason": "Date widened to 1678 to 1681 CE (revelations 1678, last execution 1681). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Popish Plot",
+  "fit": "minor",
+  "notes": "Fits its era. 'The king half-dead' is wrong: Charles was not harmed or ill. 'Before the lie collapsed' compresses events; the panic ran to 1681 and Oates was convicted of perjury only in 1685. Rewritten from a London Catholic shopkeeper. Date widened to 1678 to 1681 CE; region narrowed; short description corrected.",
+  "check": [
+   "Exact number executed varies by count (about 22 to 24 executed, others died in prison); the text says 'more than twenty'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London Catholic shopkeeper: the night watch, the pope-burning procession, Godfrey's body on Primrose Hill, Oates's sworn tale, neighbours turning, the executions at Tyburn and the slow end of belief.",
+  "original_sha256": "18e011aa889949be2967c5e754b727a5656d644d25c8da66ddf3011b48040512",
+  "reviewed": "2026-12-05"
+ },
+ "2645": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Bedford; printed in London)"
+    },
+    "description": {
+     "original": "Imprisoned tinker John Bunyan published The Pilgrim's Progress — the allegory every English cottage would own.",
+     "corrected": "John Bunyan, a tinker jailed for preaching, publishes The Pilgrim's Progress, which becomes one of the most widely read books in English."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Pilgrim's Road",
+  "fit": "minor",
+  "notes": "Fits its era. 'Every English cottage would own' is an exaggeration; it became extremely widely owned. 'The book that taught the poor to fly' is vague. The poem places the writing in Bedford jail, which is likely but debated (long 1660s imprisonment or short 1676 to 1677 one). Rewritten from a member of his Bedford congregation. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bedford lacemaker of his congregation: his twelve years in the county gaol making laces, the book arriving from London, her own Slough of Despond and Doubting Castle, the ban on meeting, and reading it aloud to those who could not read.",
+  "original_sha256": "3de4a6de33c00234af50683199a4f47ffe41f00643c62ce034888106747c28b8",
+  "reviewed": "2026-12-05"
+ },
+ "2646": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Parliament's Habeas Corpus Act forbade imprisonment without charge — a leash on arbitrary power, written into law.",
+     "corrected": "The Habeas Corpus Act of 1679 tightens the old writ with deadlines, penalties and a ban on hiding prisoners beyond the seas."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Habeas Corpus",
+  "fit": "minor",
+  "notes": "Fits its era. The short description said the Act forbade imprisonment without charge; strictly it tightened the procedure of the writ, with deadlines, penalties and a ban on sending prisoners beyond the seas. 'The law had learned its noblest art' and 'bind the king' overstate it; the Act had limits and was often suspended. Rewritten from a King's Bench clerk. Region narrowed; short description corrected.",
+  "check": [
+   "Burnet's 'fat lord counted as ten' story is reported only by him; hedged in the text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a King's Bench clerk: the Latin wording of the writ, jailers who once stalled, prisoners shipped to Jersey and Tangier, the deadlines and fines, Burnet's miscount story, and the limits of the Act.",
+  "original_sha256": "114f81a3671c8c0e197bbfe2906b44e6980529371bb0a7c6a7eb6e8f58a78f74",
+  "reviewed": "2026-12-05"
+ },
+ "2647": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "England (the Royal Society, London)"
+    },
+    "description": {
+     "original": "Denis Papin built his steam digester — a rattling pressure cooker carrying the future of engines.",
+     "corrected": "The Huguenot exile Denis Papin shows the Royal Society his steam digester with a safety valve, ancestor of the pressure cooker."
+    }
+   },
+   "reason": "Region corrected from France to England: Papin showed the digester to the Royal Society in London. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Steam Pot",
+  "fit": "minor",
+  "notes": "The region was wrong: Papin demonstrated the digester to the Royal Society in London, not in France; he was a French Huguenot exile. 'The age of iron had grown' is muddled. The link to steam engines is real but indirect and debated. Rewritten from Boyle's laboratory servant. Region corrected to England (London); short description corrected.",
+  "check": [
+   "The date Papin died (about 1712) and the Weser boat story are uncertain; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Boyle's laboratory servant: the screw-down lid, the weighted valve, beef bones turned to jelly, the Society's supper, the exile who could not go home, and the hint of a piston to come.",
+  "original_sha256": "56916a63a70ca99fb31f64a5c18ba5d5bf2baf92f4ccbbb2693eb5af3c16e7e6",
+  "reviewed": "2026-12-05"
+ },
+ "2648": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "Mughal Empire (Delhi)"
+    },
+    "description": {
+     "original": "Aurangzeb reimposed the jizya tax on non-Muslims, and the Mughal empire's old tolerance began to crack.",
+     "corrected": "Aurangzeb reimposes the jizya tax on non-Muslims in 1679, a step historians still debate as religious policy or political need."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Jizya Returns",
+  "fit": "minor",
+  "notes": "Fits its era. The poem's 'tolerance began its fall' and 'what Akbar's wisdom won, his great-grandson came to undone' present one side of a live debate as settled and have a broken line; historians disagree about Aurangzeb's motives and the policy's effects. 'Great-grandson' is correct. Rewritten from a Delhi cloth merchant. Region narrowed; short description corrected.",
+  "check": [
+   "The elephant episode is reported in the Maasir-i-Alamgiri; casualty numbers are not given in the text.",
+   "Authorship of the protest letter attributed to Shivaji is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Delhi cloth merchant: the proclamation, the three rates, the crowd near the fort, the elephants, the collector at the shop, his Rajput customers going to war, and a memory of Akbar's abolition held as hearsay.",
+  "original_sha256": "1f86a929f24728d3e58c3de467f34b7da60c372e83aa9f6e145105d7d5827145",
+  "reviewed": "2026-12-05"
+ },
+ "2649": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1680 CE",
+     "corrected": "1680 CE (Pueblo independence to 1692)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "New Mexico (Santa Fe, Taos and the Rio Grande pueblos)"
+    },
+    "description": {
+     "original": "Popé led the Pueblo peoples in revolt, driving the Spanish from Santa Fe for twelve years.",
+     "corrected": "Po'pay and the Pueblo peoples rise together in August 1680 and drive the Spanish out of New Mexico until 1692."
+    }
+   },
+   "reason": "Date annotated: revolt 1680, Pueblo independence to 1692. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Pueblo Revolt",
+  "fit": "minor",
+  "notes": "Fits its era. 'The desert's own democracy' is an anachronistic framing; the revolt restored religious and town authority, not a democracy. 'Santa Fe stood free' is loose: Pueblo people occupied Santa Fe. The twelve years are counted to 1692; fighting went on to 1693 and 1696. Rewritten from a Taos runner. Date widened to 1680 to 1692 CE; region narrowed; short description corrected.",
+  "check": [
+   "Population figures for colonists and Pueblos in 1680 are estimates and vary."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Taos runner: the knotted cord, the captured runners, the early rising, the drought and the hanged medicine men of 1675, the siege of Santa Fe, the washing off of baptism, and the uncertain years after.",
+  "original_sha256": "31e56c3021545258085c90187e09af04bdae0777b4e41adc5c1d2945fb34c215",
+  "reviewed": "2026-12-05"
+ },
+ "2650": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Papal States (Rome; Santa Maria Maggiore)"
+    },
+    "description": {
+     "original": "Gian Lorenzo Bernini died in Rome — the sculptor who made marble breathe and stone fly.",
+     "corrected": "Gian Lorenzo Bernini, the sculptor-architect who shaped Baroque Rome, dies at eighty-one and is buried under a plain slab."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Bernini's Farewell",
+  "fit": "minor",
+  "notes": "Fits its era. 'I touched the stair he carved' is vague (the Scala Regia is his, but the line implies a carved stair). The images of marble that breathes and stone that flies are traditional and fine. Rewritten from a workshop carver. Region narrowed; short description corrected.",
+  "check": [
+   "The bust of the Saviour intended for Queen Christina: identification of the surviving version is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an old carver in Bernini's workshop: the drills and rasps that made skin and leaves, Daphne's fingers turning to laurel, the colonnade's embracing arms, the master's daily Mass, the plain slab at Santa Maria Maggiore, and changing taste.",
+  "original_sha256": "98e203f34425eafbb190c182d1cfa8b12e56580a5aceb357d75dbdf531a91f89",
+  "reviewed": "2026-12-05"
+ },
+ "2651": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "North America",
+     "corrected": "Pennsylvania (Delaware valley, Lenape land; charter granted at Westminster)"
+    },
+    "description": {
+     "original": "William Penn founded Pennsylvania as a colony promising religious freedom to all comers.",
+     "corrected": "Charles II grants William Penn the charter for Pennsylvania, a Quaker 'holy experiment' in religious liberty on Lenape land."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Holy Experiment",
+  "fit": "minor",
+  "notes": "Fits its era. 'The streets of brotherly love' and 'religious freedom bought with trees' compress events; Philadelphia was laid out only in 1682, and freedom of worship was limited to believers in one God, with office for Christians. 'Germans' came from 1683. The poem omitted the Lenape, whose land it was. Rewritten from a Quaker weaver. Region narrowed; short description corrected.",
+  "check": [
+   "The debt is usually given as about £16,000; the exact figure varies slightly by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bristol Quaker weaver: jail for refusing an oath, the king's debt paid in land, the name Penn disliked, the Frame of Government read aloud, the Lenape whose land it was, and the limits and hopes of the experiment.",
+  "original_sha256": "e2ac25def5ca2979aad5c243abbb7b7ca531601375765f1f6fafb85c6470cf42",
+  "reviewed": "2026-12-05"
+ },
+ "2652": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1681 CE",
+     "corrected": "1681 CE (begun 1667; finishing works to 1694)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Languedoc, from Toulouse to the Étang de Thau near Sète)"
+    },
+    "description": {
+     "original": "The Canal du Midi opened, joining the Atlantic to the Mediterranean across southern France.",
+     "corrected": "The Canal du Midi opens in 1681, linking the Garonne to the Mediterranean across Languedoc, months after its creator Riquet dies."
+    }
+   },
+   "reason": "Date annotated: opened May 1681, begun 1667, finishing works to 1694 (completion date varies). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The King's Canal",
+  "fit": "minor",
+  "notes": "Fits its era. 'Two oceans joined' is slightly loose: the canal joins the Garonne (to the Atlantic) and the Mediterranean; boats then used the river to Bordeaux. 'No sail, no wind' is fine (boats were horse-drawn). 'Through France alone' is fine. Rewritten from a woman labourer. Date annotated (begun 1667, opened 1681, finishing works to 1694); region narrowed; short description corrected.",
+  "check": [
+   "Worker numbers (about 12,000) and length (about 240 km) follow standard accounts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Lauragais woman labourer: the wages, the baskets of earth, the water from the Black Mountain, the great dam, Riquet's death before the opening, the first boats drawn by horses, and who gets remembered.",
+  "original_sha256": "68cf0e646fbe543afa1abb20c234298008109676ab9e1d16afbf1cf0d552ab9e",
+  "reviewed": "2026-12-05"
+ },
+ "2653": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "North America",
+     "corrected": "Mississippi River delta (Gulf of Mexico; now Louisiana)"
+    },
+    "description": {
+     "original": "La Salle reached the Mississippi's mouth and claimed the entire vast basin for Louis XIV.",
+     "corrected": "La Salle reaches the mouth of the Mississippi in April 1682 and claims its whole basin for Louis XIV as Louisiana."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Louisiana Claimed",
+  "fit": "minor",
+  "notes": "Fits its era. 'Beneath a hot Louisiana sun' is anachronistic (the name was being created that day) and 'an empire bought in a leather bag' had no clear meaning; nothing was bought. 'North to snow' exaggerates; the claim covered the river's drainage, roughly to the Great Lakes divide. Rewritten from a Native paddler. Region narrowed; short description corrected.",
+  "check": [
+   "Party composition figures (about 23 French and 18 Native men) follow Membré and the notary's record; numbers vary slightly by account."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of the Native paddlers in the party: the long river, the towns of the Taensa and Natchez, the salt water, the cross and column, the notary's paper, the Te Deum, and the question of whose land it was.",
+  "original_sha256": "52803bb3417185e0d0431dc6aa6b02901c8df9e7ee8ef825e7b147de323647f6",
+  "reviewed": "2026-12-05"
+ },
+ "2654": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Austria",
+     "corrected": "Habsburg Austria (Vienna and the Kahlenberg)"
+    },
+    "description": {
+     "original": "The Ottomans besieged Vienna until Polish lancers broke them at the Kahlenberg — and Europe exhaled.",
+     "corrected": "A relief army under Jan Sobieski and Charles of Lorraine breaks the two-month Ottoman siege of Vienna at the Kahlenberg."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Siege of Vienna",
+  "fit": "minor",
+  "notes": "Fits its era. 'The Kahlenberg ran red' misplaces the bloodshed (the fighting was on the slopes down to the Ottoman camp), and 'watched an empire start to fall' overstates it; the Ottoman Empire lost Hungary by 1699 but endured for more than two centuries. 'Crescent's high tide' is a later framing, debated. Rewritten from a militia burgher. Region narrowed; short description corrected.",
+  "check": [
+   "Troop numbers for both armies vary widely between sources; the text uses round figures with 'roughly' and 'perhaps'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a burgher of the city militia: the burned suburbs, the trenches creeping to the walls, the mines and counter-mines, dysentery and hunger, the signal rockets from the Kahlenberg, the charge, the plunder of the Ottoman camp, and a sober ending.",
+  "original_sha256": "033db9f2b2938662983a357b1cb3063633df7e60093a94ab8874685fe63c6564",
+  "reviewed": "2026-12-05"
+ },
+ "2655": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1683 CE",
+     "corrected": "1683 CE (legendary setting; story first printed in the twentieth century)"
+    },
+    "region": {
+     "original": "Austria",
+     "corrected": "Austria (Vienna, in legend) and France (Paris, the real croissant)"
+    },
+    "description": {
+     "original": "Legend says Viennese bakers invented the crescent roll to mock the defeated Ottoman crescent — victory you can eat.",
+     "corrected": "A legend says Vienna's bakers invented the crescent roll in 1683; the story is twentieth-century and the croissant is from Paris."
+    }
+   },
+   "reason": "Date annotated as a legendary setting: no 1683 source tells the story, which is first printed in the twentieth century. Region widened to name Paris, where the croissant was developed. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Croissant Legend",
+  "fit": "misfit",
+  "notes": "The entry presents a legend under the date 1683; no source from 1683 tells it, and the flaky croissant is a nineteenth- and twentieth-century French development. The original poem placed a 'flaky and golden' croissant in a 1683 Vienna setting and ended with 'breakfast remembers Waterloo', a battle of 1815 with no link to Vienna or the Ottomans. Rewritten from a present-day baker who tells the legend and its real history. Date annotated as legendary setting; region narrowed; short description corrected.",
+  "check": [
+   "The earliest Kipferl reference (often said to be thirteenth century) is hedged.",
+   "The 1938 Larousse Gastronomique version (siege of Buda, 1686) follows food historians' accounts; the first printed Vienna version needs a source check."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a modern Viennese baker: the legend told to tourists, the night bakers and the tunnels, the older Kipferl, August Zang in Paris, the butter folded in by French hands, and an honest close; the anachronistic Waterloo line removed.",
+  "original_sha256": "17b1d0638cd29384baebaf7a5ae551bb3afe0c36c648e3f1a1e054924f963b38",
+  "reviewed": "2026-12-05"
+ },
+ "2656": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "Taiwan Strait (Penghu Islands and Tainan, Taiwan)"
+    },
+    "description": {
+     "original": "Qing admiral Shi Lang conquered Taiwan, completing Kangxi's China from the steppe to the sea.",
+     "corrected": "Qing admiral Shi Lang defeats the Zheng fleet at Penghu, and the Zheng kingdom on Taiwan surrenders to the Kangxi Emperor."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Taiwan Falls",
+  "fit": "minor",
+  "notes": "Fits its era. 'From the steppe to the southern rain' and 'China's map was whole again' overstate: the Qing were still fighting on the steppe (Galdan and the Dzungars) and Taiwan had never before been ruled from the mainland. 'Sailed west' is wrong; Shi Lang sailed east from Fujian. Rewritten from a Zheng soldier. Region narrowed; short description corrected.",
+  "check": [
+   "Fleet and troop numbers for the Penghu battle vary between sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Zheng garrison soldier at Tainan: the Ming loyalty of his grandfather, the fleet lost at Penghu, the boy king and the regent, the shaving of heads in the Manchu style, and the debate whether the Qing would keep the island.",
+  "original_sha256": "82fb1ed6fb12e9d1e211a9b007c8df14f262ea1f7d3734d8d7d1b10c28ba6f95",
+  "reviewed": "2026-12-05"
+ },
+ "2657": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Dijon, Burgundy)"
+    },
+    "description": {
+     "original": "Jean-Philippe Rameau was born in Dijon — the organist who would write the rulebook of Western harmony.",
+     "corrected": "Jean-Philippe Rameau is born in Dijon; his later Treatise on Harmony gave tonal harmony its first systematic theory."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Theorist of Harmony",
+  "fit": "minor",
+  "notes": "Fits its era. The original made the baby speaker hear 'his treatise change the game' and said he 'found the harmony's own flaw and fixed it'; he systematised existing practice into a theory (the 'rulebook') that was influential but debated, and the treatise came in 1722. Rewritten from his father at the baptism, with hopes not facts about the future. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from his father Jean Rameau at the baptism: the organ of Saint-Étienne, the third, fifth and octave sounding in one pipe, a father's wish that the boy study law, and the family of eleven; forward glances kept as hopes.",
+  "original_sha256": "2f2d9de31190f5647296f68c6131b9a86bdcab743f3a5f4137e59d3917baf78b",
+  "reviewed": "2026-12-05"
+ },
+ "2658": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Valenciennes, Hainaut; newly French)"
+    },
+    "description": {
+     "original": "Antoine Watteau was born — the painter of fêtes galantes, elegant parties that never quite happened.",
+     "corrected": "Antoine Watteau is born in newly French Valenciennes; he later invents the fête galante, elegant and wistful scenes of leisure."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Watteau Is Born",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'lovers who were never there' and 'the happiest paintings ever had' are loose; the fêtes galantes are often melancholy and drew on real fashions and theatre. Valenciennes had only just become French (1677 to 1678), which the poem omitted. Rewritten from a neighbour at the baptism. Region narrowed; short description corrected. This entry also had an older October 2026 overlay in revised-4.json, which the build replaces.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Valenciennes neighbour: the town newly French after the siege, the roofer father with his temper, the Flemish baptism amid French soldiers, the fairground players in the square, and a hope, not a prophecy, for the thin child.",
+  "original_sha256": "dc9b8ae2781fdc9e92eabf6a5c65b33939217208d5baab7febdb078910be8b73",
+  "reviewed": "2026-12-05"
+ },
+ "2659": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Fontainebleau; Protestant regions of the south and west)"
+    },
+    "description": {
+     "original": "Louis XIV revoked the Edict of Nantes, and hundreds of thousands of Huguenots fled — carrying their skills abroad.",
+     "corrected": "Louis XIV revokes the Edict of Nantes in 1685; perhaps 150,000 to 200,000 Huguenots flee France despite a ban on leaving."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Revocation",
+  "fit": "minor",
+  "notes": "Fits its era. 'Fled, one and all' is wrong: most Protestants stayed, many under forced conversion; perhaps 150,000 to 200,000 left. 'France bled its best for twenty years' presents one side of a debated economic question as settled. 'That fall' is right (October 1685). Rewritten from a Nîmes silk weaver. Region narrowed; short description corrected.",
+  "check": [
+   "Emigrant numbers vary between estimates (commonly 150,000 to 200,000, some higher); the text uses a range."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Nîmes silk weaver: the dragoons billeted in the house, the forced signature of conversion, the temple pulled down, the edict read in the square, the night crossing with guides and a hidden Bible, and Geneva's welcome; the 'one and all' exaggeration corrected.",
+  "original_sha256": "f799e4dcd6646430e24e08bca95d0ce67f56db4ff7ee60707b3be4de24ebb79d",
+  "reviewed": "2026-12-05"
+ },
+ "2660": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1685 CE",
+     "corrected": "1685 CE (23 February and 21 March, Julian calendar)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Holy Roman Empire (Halle, Duchy of Magdeburg; Eisenach, Thuringia)"
+    },
+    "description": {
+     "original": "Bach and Handel were born weeks apart in Germany — one for the church organ, one for the world's stage.",
+     "corrected": "Handel and Bach are born twenty-six days apart in Protestant central Germany, in Halle and Eisenach."
+    }
+   },
+   "reason": "Date annotated with the Julian calendar days (Gregorian 5 and 31 March). Region corrected from 'Germany' to the Holy Roman Empire. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Two Geniuses Born",
+  "fit": "minor",
+  "notes": "Fits its era. Dates are Julian (23 February and 21 March 1685; Gregorian 5 and 31 March). 'Weeks apart' is right (26 days). 'Twin stars igniting in one night' implies the same day. 'Bach for the organ, Handel for the world's stage' is a fair simplification. Rewritten from an imagined travelling bell-hanger present at both christenings. Region narrowed to the Holy Roman Empire (Halle and Eisenach); short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a travelling sexton and bell-founder's man present at both christenings: the old barber-surgeon in Halle, the town-piper's family in Eisenach, Luther's view of music, the calendar of the time, and no prophecy beyond hope.",
+  "original_sha256": "583735395ce1f842415d947af49800579a9c64034e7fb5e8b7f5760ba4595db0",
+  "reviewed": "2026-12-05"
+ },
+ "2661": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Kingdom of Naples (Spanish viceroyalty; Naples)"
+    },
+    "description": {
+     "original": "Domenico Scarlatti was born in Naples — the keyboard acrobat who would write 555 sonatas.",
+     "corrected": "Domenico Scarlatti is born in Naples, son of the opera composer Alessandro; his later keyboard sonatas are counted at 555."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Scarlatti Is Born",
+  "fit": "minor",
+  "notes": "Fits its era. The poem said he was born 'with 555 sonatas in him'; the number is Kirkpatrick's modern catalogue count, not fixed, and the sonatas were mostly written after about 1738 in Spain. 'No hand before had dared so much' is a judgement, now hedged. Rewritten from his mother. Region narrowed to the Kingdom of Naples (Spanish viceroyalty); short description corrected.",
+  "check": [
+   "The exact year of the Ottoboni contest (about 1708 to 1709) rests on Mainwaring's later account."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from his mother Antonia Anzalone: the busy house of an opera composer, Vesuvius smoking over the bay, the father's plans for every child, the harpsichord in the next room, and a mother's wish that he will find his own music.",
+  "original_sha256": "ea361dd60beed26fb3ff51902167d430f116e913e7c2d4aa1f42fafae282d140",
+  "reviewed": "2026-12-05"
+ },
+ "2662": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster; Lyme Regis, Sedgemoor and Taunton in the West Country)"
+    },
+    "description": {
+     "original": "James II took the throne; Monmouth's rebellion was crushed at Sedgemoor, and the Bloody Assizes hanged the rest.",
+     "corrected": "James II becomes king; Monmouth's rising is crushed at Sedgemoor and the Bloody Assizes execute and transport hundreds."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Catholic King",
+  "fit": "minor",
+  "notes": "Fits its era. 'Judge Jeffreys hanged the common man' and the short description's 'hanged the rest' overstate it: of about 1,400 tried, perhaps 150 to 300 were executed and many more transported. 'Rule by Rome's command' is the Protestant fear of the time rather than fact. Dates are Julian. Rewritten from a Taunton weaver. Region narrowed; short description corrected.",
+  "check": [
+   "Execution and transportation figures for the Bloody Assizes vary by source; the text gives ranges."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Taunton serge weaver: the girls of Taunton with their banners, the march in the rain, the night attack across the rhines at Sedgemoor, the hiding in the ditches, Jeffreys's court, transport to Barbados, and the tarred heads at the crossroads.",
+  "original_sha256": "31f8a799dd8288f2ac4528e263276b697901af8eb6cab91a9ef00635f6f42a68",
+  "reviewed": "2026-12-05"
+ },
+ "2663": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Polish-Lithuanian Commonwealth (Danzig, now Gdańsk, Poland)"
+    },
+    "description": {
+     "original": "Daniel Fahrenheit was born in Danzig — the man who would put numbers on hot and cold.",
+     "corrected": "Daniel Gabriel Fahrenheit is born in Danzig; he later makes the first thermometers that reliably agree with one another."
+    }
+   },
+   "reason": "Region corrected from 'Germany' to the Polish-Lithuanian Commonwealth: Danzig was a German-speaking city under the Polish crown. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Thermometer's Father",
+  "fit": "minor",
+  "notes": "Region was wrong for the time: Danzig was a self-governing German-speaking city under the Polish crown, not 'Germany'. 'The thermometer's father' and 'before him, heat was guess and feel' overstate; sealed thermometers existed from the 1650s, but Fahrenheit made them reliable and comparable. The poem's speaker held his glass at birth, an impossibility. Rewritten from a Danzig midwife and neighbour, with the later life told as hindsight in the description only. Region corrected to the Polish-Lithuanian Commonwealth (Danzig, now Gdańsk); short description corrected.",
+  "check": [
+   "The mushroom poisoning of his parents in 1701 is reported in biographies; the cause is traditional."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Danzig midwife and neighbour: the grain ships, the merchant house on the Long Market, the Baltic cold, how people judged warmth by hand and breath and by guesswork, and a father's barometer on the wall; the impossible 'held his glass' line removed.",
+  "original_sha256": "670a877089e43a2bee0559c5802d5631a97892bf8ae6c1b52e5c1beb130cb2e1",
+  "reviewed": "2026-12-05"
+ },
+ "2664": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Conductor's Cane",
+     "corrected": "The Conductor's Staff"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (church of the Feuillants, Paris)"
+    },
+    "description": {
+     "original": "Lully struck his own foot with his conducting staff; the wound festered, and France's musical dictator died of gangrene.",
+     "corrected": "Lully strikes his foot with his time-beating staff while conducting a Te Deum for the king, and dies of the infection."
+    }
+   },
+   "reason": "Retitled The Conductor's Staff (was 'The Conductor's Cane'; Lully beat time with a long staff, not a cane). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Conductor's Staff",
+  "fit": "minor",
+  "notes": "Fits its era. The 'cane' was a long time-beating staff, not a walking cane. 'France's musical dictator' is an opinion, now framed as debated. 'I stood beside the maestro's bed' is acceptable for a musician of his circle. Rewritten from a violinist of the king's band. Retitled The Conductor's Staff; region narrowed; short description corrected.",
+  "check": [
+   "The refusal of amputation and the burned score are reported in early accounts (Le Cerf de la Viéville) and are hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a violinist of the king's band: the Te Deum for the king's recovery, the staff striking the floor, the foot, the infection, the refused amputation, the confessor and the burned score, and the discipline he left behind.",
+  "original_sha256": "224d73f4377f323b0bb927008f8a7b44a1e81841eccb29e1f19b0cf13a48570a",
+  "reviewed": "2026-12-05"
+ },
+ "2665": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1688 CE",
+     "corrected": "1688 to 1689 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Torbay, Devon, to London)"
+    },
+    "description": {
+     "original": "William of Orange landed, James II fled, and Parliament remade the monarchy — the Glorious Revolution.",
+     "corrected": "William of Orange lands at Torbay, James II flees, and Parliament offers the crown to William and Mary with a Declaration of Rights."
+    }
+   },
+   "reason": "Date widened to 1688 to 1689 CE (landing 1688, settlement 1689). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Glorious Revolution",
+  "fit": "minor",
+  "notes": "Fits its era. 'No battle fought' and 'the people won without a fight' ignore skirmishes in England (Wincanton, Reading) and the wars in Scotland and Ireland; 'bloodless' is the Whig framing historians now debate. James's dropping of the Great Seal in the Thames is traditional and fits. Dates are Julian. Rewritten from a Brixham fisherman. Date widened to 1688 to 1689 CE; region narrowed; short description corrected.",
+  "check": [
+   "Army and fleet sizes vary by source (about 15,000 soldiers; often over 400 ships including transports)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Brixham fisherman: the Protestant wind, the fleet filling the bay, the Dutch soldiers on the beach, the date read as providence, the king's army melting away, the Seal in the Thames, and the war that went on in Ireland.",
+  "original_sha256": "0b8784241389ad7a7ac34ae4d8aa7603a73e077a3e680a52c29a95b51aec3aee",
+  "reviewed": "2026-12-05"
+ },
+ "2666": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London; story set in Surinam and the Gold Coast)"
+    },
+    "description": {
+     "original": "Aphra Behn, England's first professional woman writer, published the antislavery tale Oroonoko.",
+     "corrected": "Aphra Behn publishes Oroonoko, the tale of an enslaved African prince in Surinam; whether it is antislavery is still debated."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Oroonoko",
+  "fit": "minor",
+  "notes": "Fits its era. 'She named the slave trade's sin by name' and 'antislavery tale' overstate: the narrative condemns colonists' cruelty to a royal African but does not reject slavery itself; its antislavery reputation came mostly through Southerne's 1695 play and later readers. 'England's first professional woman writer' is a common, broadly fair claim, now hedged. Rewritten from a bookseller's apprentice. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Behn visited Surinam (about 1663 to 1664) is debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London bookseller's apprentice: the slim volume, Mrs Behn's reputation, the prince's story, the master's and customers' reactions, the sugar in their own tea, and the book's mixed message about slavery.",
+  "original_sha256": "3e164ab78f30cb14264210ab38ac6eb733e3a37cd73e442e09a44bbde4cc7a99",
+  "reviewed": "2026-12-05"
+ },
+ "2667": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Tower Street, City of London)"
+    },
+    "description": {
+     "original": "Edward Lloyd's coffeehouse became the sailors' and insurers' haunt — the seed of Lloyd's of London.",
+     "corrected": "Edward Lloyd's coffeehouse in Tower Street first appears in a 1688 newspaper notice; ship insurers gather there, the seed of Lloyd's."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Coffeehouse of Ships",
+  "fit": "minor",
+  "notes": "Fits its era. 'Lloyd's of London slowly grew' and 'the market of all hearts' are loose; Lloyd kept a coffeehouse and provided shipping news, and the insurance market organised there gradually. The original omitted that the earliest record is a stolen-watch advertisement and that the trade included insuring slave ships. Dating note on Old Style year added. Rewritten from a waiter. Region narrowed; short description corrected.",
+  "check": [
+   "The exact Gazette issue (February 1687/8) and the move to Lombard Street (about 1691) follow standard histories."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a waiter at Lloyd's in Tower Street: the dish of coffee for a penny, the captains' news at the long tables, the signing under the policy, the stolen watches advertisement, wagers, a ship lost, and a Guinea ship's cargo insured like any other.",
+  "original_sha256": "465530bbd3ae16e06bf43b728254c890b592b7d348ceda24d75bacc6ca834d60",
+  "reviewed": "2026-12-05"
+ },
+ "2668": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Plough Court, Lombard Street, London)"
+    },
+    "description": {
+     "original": "Alexander Pope was born in London — the sickly boy who would sharpen English verse to a razor's edge.",
+     "corrected": "Alexander Pope is born to a Catholic family in London months before the revolution brings new laws against Catholics."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Poet Is Born",
+  "fit": "minor",
+  "notes": "Fits its era. The original had the speaker watching 'the twisted frame' at birth; his spinal tuberculosis developed in childhood. 'The smallest poet of the age would set the standard' is fair hindsight, kept for the description. The revolution months after his birth, and its penal laws for Catholics, are now included. Rewritten from his mother. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from his mother Edith: the Catholic house in Plough Court, the healthy baby in May, the Mass said quietly, the news of the Dutch prince and the king fleeing in winter, the new laws against Catholics, and a mother's hopes held without prophecy.",
+  "original_sha256": "1c310bafcd7904781c53373b248fe088858c9b855f2c23eee0b5c0319bc903c4",
+  "reviewed": "2026-12-05"
+ },
+ "2669": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1688 CE",
+     "corrected": "1688 CE (January; Kangxi year 26 in the Chinese calendar)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Qing China (Forbidden City, Beijing)"
+    },
+    "description": {
+     "original": "The Empress Dowager Xiaozhuang died — the steady grandmother's hand behind Kangxi's throne.",
+     "corrected": "The Grand Empress Dowager Xiaozhuang, the Mongol-born grandmother who helped raise and steady the Kangxi Emperor, dies."
+    }
+   },
+   "reason": "Date annotated: January 1688, still Kangxi year 26 in the Chinese calendar. Region narrowed; short description corrected to Grand Empress Dowager.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Grandmother's Counsel",
+  "fit": "minor",
+  "notes": "Fits its era. By 1688 she was Grand Empress Dowager (grandmother of the reigning emperor), not 'Empress Dowager'. 'I stood before her quiet tomb' is anachronistic for 1688: her coffin stayed in a temporary hall and the tomb was built in the 1720s. 'China's fate was his alone' overstates (Kangxi was 33 and had ruled in person for years). Rewritten from a palace maid. Title kept; region narrowed; short description corrected to 'Grand Empress Dowager'.",
+  "check": [
+   "Exact day of death (often given as 27 January 1688) should be checked against the Qing veritable records."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a palace maid: the winter illness, the emperor kneeling at the bedside and tasting medicines, the Tibetan prayers, her Mongol speech, her wish to lie near her son and grandson, and the white of mourning.",
+  "original_sha256": "ce5da11f1bbd7049880ee7ab57c65476d56588ac911c3c4d745cec40b00d326c",
+  "reviewed": "2026-12-05"
+ },
+ "2670": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster; Banqueting House, Whitehall)"
+    },
+    "description": {
+     "original": "Parliament's Bill of Rights barred Catholic kings and standing armies — the contract that made monarchs answerable.",
+     "corrected": "The Bill of Rights turns the Declaration of Right into law, limiting the crown's powers and barring Catholics from the throne."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "The Bill of Rights",
+  "fit": "minor",
+  "notes": "Fits its era. 'I watched them sign' is wrong: an Act receives royal assent; the Declaration was read and accepted, not signed. 'Monarchs answerable, subjects free' and 'roots of liberty' overstate; rights were mainly Parliament's and Protestants', and further limits on the crown came later. Rewritten from a parliamentary clerk. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a parliamentary clerk: copying the list of James's abuses, the reading under Rubens's ceiling at the Banqueting House where Charles the First had walked to his death, the crown offered with conditions, the December assent, and the limits of whose rights they were.",
+  "original_sha256": "824716e269a3a5d33f42bde6ab72f74f15db229d4f292e178234cfbfd44fac22",
+  "reviewed": "2026-12-05"
+ },
+ "2671": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1689 CE",
+     "corrected": "1689 CE (title page 1690)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (London)"
+    },
+    "description": {
+     "original": "John Locke's Two Treatises argued governments exist only by the people's consent — the pamphlet that would arm two revolutions.",
+     "corrected": "John Locke's anonymous Two Treatises argue that government rests on consent and may be resisted when it breaks its trust."
+    }
+   },
+   "reason": "Date annotated: published late 1689 with 1690 on the title page. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Locke's Two Treatises",
+  "fit": "minor",
+  "notes": "Fits its era. The short description's 'pamphlet that would arm two revolutions' overstates: it is a substantial book, its influence on 1776 is real but debated, and on France indirect. 'Resist, resist' turns a careful argument into a slogan. Rewritten from a bookseller's porter. Date annotated (title page 1690); region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bookseller's porter: the unsigned book, the rumour of its author, the argument against Filmer's Adam, the state of nature and property from labour, the right to replace a government that breaks its trust, and the contradictions of the colonial trade.",
+  "original_sha256": "9955fcd260e8a136b7a69c2d11e83aa8bfcf2f02e7f8b59bbc760693d666fb10",
+  "reviewed": "2026-12-05"
+ },
+ "2672": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "Eastern Siberia (Nerchinsk on the Shilka; Amur borderlands between Russia and Qing China)"
+    },
+    "description": {
+     "original": "China and Russia signed the Treaty of Nerchinsk, drawing a Siberian border with Jesuits translating between empires.",
+     "corrected": "Qing and Russian envoys sign the Treaty of Nerchinsk, with Jesuits interpreting in Latin, fixing the Amur frontier."
+    }
+   },
+   "reason": "Region corrected from China: Nerchinsk is a Russian fort in eastern Siberia. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Nerchinsk",
+  "fit": "minor",
+  "notes": "Region was given as China; Nerchinsk is a Russian fort in eastern Siberia, on the Shilka. 'Frozen ground' and 'cold air' are wrong for late August. 'The first great treaty, east to west' is broadly right (first treaty between China and a European power). Rewritten from a Cossack guard. Region corrected; short description corrected.",
+  "check": [
+   "Sizes of the delegations and escorts (the Qing escort is often put at several thousand) vary by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cossack of the Nerchinsk garrison: the late summer river, the Qing escort outnumbering the fort, the tents and the Jesuits speaking Latin, the giving up of Albazin, and the line drawn through Evenki land.",
+  "original_sha256": "9c05e3c20800a7b44d7f48b1fc20855df9ec8b3c35f9eb6cb49505688d6a9b4f",
+  "reviewed": "2026-12-05"
+ },
+ "2673": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow, Preobrazhenskoye and the Trinity-Saint Sergius Monastery)"
+    },
+    "description": {
+     "original": "Peter the Great seized the throne from his sister Sophia and began dragging Russia toward the sea.",
+     "corrected": "Young Tsar Peter flees to the Trinity Monastery, wins over the boyars and regiments, and ends his sister Sophia's regency."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2634-2673 (delegated run)"
+  },
+  "title": "Peter Takes Power",
+  "fit": "minor",
+  "notes": "Fits its era. 'Seized the throne from kin' is wrong: Peter had been co-tsar since 1682; he ended Sophia's regency. 'I watched him through those early days: a giant with an axe in hand, remaking an entire land' is hindsight; the reforms came after 1694 to 1696. 'Being free of Moscow's bearded ways' anticipates the beard decrees of 1698. Rewritten from a play-regiment soldier. Region narrowed; short description corrected.",
+  "check": [
+   "Whether the August 1689 night alarm reflected a real streltsy plot is debated; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a play-regiment soldier: the midnight warning, the barefoot flight to the Trinity monastery, the boyars and regiments arriving, the foreign general riding in, Sophia sent to the convent, and a tsar who still preferred boats to governing.",
+  "original_sha256": "1bc662d88e28c5f600af57dd140eec647c629b990f52beda59e6139b3fa1420b",
+  "reviewed": "2026-12-05"
  }
 }
