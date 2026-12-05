@@ -14180,5 +14180,1121 @@
   "poem_change": "Rewritten from a Grand Secretariat clerk: the news from beyond the Wall, the imperial funeral honours, the clerk copying titles, the accusations two months later, the same clerk copying the disgrace, and his reflection on writing history to order.",
   "original_sha256": "536ec2507e453d537e02a5afb8d8f7fadf9996a78191f3cd70d71bc35fc5909f",
   "reviewed": "2026-12-05"
+ },
+ "2594": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1650 CE",
+     "corrected": "1649 to 1650 CE"
+    },
+    "region": {
+     "original": "Ireland",
+     "corrected": "Ireland (Drogheda and Wexford, Leinster)"
+    },
+    "description": {
+     "original": "The sieges of Drogheda and Wexford in 1650, where Cromwell's campaign turned a war into a wound Ireland carried for centuries.",
+     "corrected": "Cromwell's New Model Army storms Drogheda and sacks Wexford in 1649; the campaign opens a conquest and land settlement Ireland remembered for centuries."
+    }
+   },
+   "reason": "Date corrected to 1649 to 1650 CE: Drogheda (September 1649) and Wexford (October 1649) fell in 1649, not 1650. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Cromwell's Shadow",
+  "fit": "minor",
+  "notes": "The original fits its era but misdates the sieges: Drogheda and Wexford fell in September and October 1649, not 1650, and Drogheda stands on the Boyne, not the Shannon. 'God's Englishman' is the title of Christopher Hill's 1970 biography, not a seventeenth-century phrase. 'Sixty years gone' had no clear meaning. Rewritten from a townswoman. Date widened to 1649 to 1650 CE; region narrowed; short description corrected.",
+  "check": [
+   "Civilian deaths at Drogheda and Wexford are disputed (Reilly against Ó Siochrú); no figure is given in the text beyond Cromwell's own report of about 2,000 defenders killed at Drogheda."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Drogheda townswoman: the guns on the walls, the breach, the refusal of quarter, St Peter's church steeple, the friars, the later reading of Cromwell's letter, and the land taken afterwards; the river corrected to the Boyne and the year to 1649.",
+  "original_sha256": "e2580eaa2a18bb05f49c9f6c1f1ef89fcaf8528bb731120469b0497d736598dd",
+  "reviewed": "2026-12-05"
+ },
+ "2595": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris; the Uxelles household)"
+    },
+    "description": {
+     "original": "François Pierre de La Varenne's Le Cuisinier françois made French cooking a written art, changing how the world eats.",
+     "corrected": "La Varenne's Le Cuisinier françois of 1651 sets out roux, broths and fast-day dishes, often seen as the start of classical French cooking."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Cook Writes It Down",
+  "fit": "minor",
+  "notes": "Fits its era. The line 'before him, cooking died with every cook' is wrong: written cookbooks go back to the medieval Viandier and to Scappi's Opera of 1570. 'Changing how the world eats' overstates the reach. Rewritten from a kitchen boy with the roux, fast days and the printed book; the claim of a first written cuisine removed. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a kitchen boy: the stock pots, the roux of flour and lard, the fast-day fish, the quill and the bookseller, with the claim that earlier cooking was never written down removed.",
+  "original_sha256": "31727c4723e0f6e6368d4b19ce5e47c14552d5cb0a62a2f7ecda826fd7fca3c0",
+  "reviewed": "2026-12-05"
+ },
+ "2596": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster; the Rump Parliament)"
+    },
+    "description": {
+     "original": "Parliament's trade monopoly law that choked Dutch shipping and helped ignite three Anglo-Dutch wars.",
+     "corrected": "England's 1651 Navigation Act limits colonial and Asian trade to English ships, striking at Dutch carriers and feeding the first Anglo-Dutch War."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Navigation Acts",
+  "fit": "minor",
+  "notes": "Fits its era, but the original has the first shots of war in 1651; fighting began only in May 1652, and the act was one cause among several. 'Every barrel pays the lords' is loose. Rewritten from a Dutch skipper with the act's real terms, the failed union mission and the coming war named as a debate. Region narrowed; short description corrected.",
+  "check": [
+   "Benjamin Worsley's role in drafting the 1651 act is debated; hedged in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Dutch skipper on a London quay: the terms of the act (Asian, African and American goods in English hulls; European goods in English ships or the maker's), the snub to the Hague envoys, Grotius's free sea, and war as a possibility not yet begun.",
+  "original_sha256": "d98989aabec8dd50a9762dcbe5bee123f643fd464cb4c9628daa39cbe1c96b2e",
+  "reviewed": "2026-12-05"
+ },
+ "2597": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Coffeehouse",
+     "corrected": "London's First Coffeehouse"
+    },
+    "date": {
+     "original": "1652 CE",
+     "corrected": "c. 1652 CE (traditional; possibly 1653 or 1654)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (St Michael's Alley, Cornhill, City of London)"
+    },
+    "description": {
+     "original": "London's first coffeehouse opened the age of the \"penny universities,\" where news, science, and revolution were argued over coffee.",
+     "corrected": "Pasqua Rosée, a Levant merchant's servant, sells coffee from a shed in Cornhill, London's first coffeehouse; Oxford had one a little earlier."
+    }
+   },
+   "reason": "Retitled (was 'The First Coffeehouse'): Oxford had a coffeehouse in about 1650, so this is London's first. Date marked traditional (1652; possibly 1653 or 1654). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "London's First Coffeehouse",
+  "fit": "minor",
+  "notes": "Fits its era. The title 'The First Coffeehouse' overstates: Oxford had one in about 1650, so this is London's first, and the year is traditional (1652, possibly 1653 or 1654). 'Penny universities' is a later nickname. Rewritten from a scrivener. Retitled London's First Coffeehouse; date marked traditional; region narrowed; short description corrected.",
+  "check": [
+   "Founding year 1652 is traditional; some evidence suggests 1653 or 1654. Rosée's birthplace (Ragusa or Smyrna) is uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a scrivener: the shed in the churchyard, the merchant Edwards's servant, the handbill's medical claims, the penny, talk of ships and politics, and the absence of women at the tables; 'penny universities' removed as a later phrase.",
+  "original_sha256": "ad1dd40d064561b0ffa9f5c2b2ede5a586793420c1b464d83ddedbba311bf82a",
+  "reviewed": "2026-12-05"
+ },
+ "2598": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1652 CE",
+     "corrected": "1652 to 1654 CE"
+    },
+    "region": {
+     "original": "North Sea",
+     "corrected": "English Channel and North Sea (Dover to the Texel)"
+    },
+    "description": {
+     "original": "England and the Dutch Republic fought the first of three naval wars over trade routes and naval pride.",
+     "corrected": "A dispute over a salute off Dover opens the first Anglo-Dutch War, fought in great fleet battles until the Treaty of Westminster in 1654."
+    }
+   },
+   "reason": "Date widened to 1652 to 1654 CE (Battle of Dover May 1652 to Treaty of Westminster April 1654). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The First Dutch War",
+  "fit": "minor",
+  "notes": "Fits its era. 'Two merchant peoples killing with hired hands' is loose: both navies used pressed and paid sailors, and the Dutch also hired merchant ships. 'The field of greed' simplifies a debated cause. Rewritten from an English gunner's mate. Date widened to 1652 to 1654 CE; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an English gunner's mate: the flag not struck off Dover, the guns run out, the smoke, the surgeon, the Dutch sailors as fellow Protestants, and the line of battle; the 'field of greed' verdict replaced by the sailors' own view.",
+  "original_sha256": "b0d3a685e0d382fec2bcd73aaebbbe0afa16eae5d336a14249866e4726342366",
+  "reviewed": "2026-12-05"
+ },
+ "2599": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1653 CE",
+     "corrected": "c. 1653 CE (whole complex; tomb largely complete by about 1643)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Mughal Empire (Agra, on the Yamuna)"
+    },
+    "description": {
+     "original": "The Taj Mahal was completed at Agra — a grieving emperor's monument that became the world's most famous building.",
+     "corrected": "The Taj Mahal complex at Agra is finished about 1653, a Mughal paradise garden and tomb for Mumtaz Mahal; its exact completion date is debated."
+    }
+   },
+   "reason": "Date annotated: the whole complex about 1653; the tomb largely complete by about 1643 (completion dates debated). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Taj Completed",
+  "fit": "minor",
+  "notes": "Fits its era, but 'twenty years, twenty thousand hands' repeats Tavernier's uncheckable figures, 'on the sands' misplaces a tomb built on the Yamuna bank, and by 1653 Shah Jahan's capital was Shahjahanabad (Delhi), so nightly visits at dusk are unlikely. The completion date is itself debated (about 1643 for the tomb, 1653 for the complex). Rewritten from an inlayer. Date annotated; region narrowed; short description corrected.",
+  "check": [
+   "Completion date: tomb largely complete by about 1643; gateway inscription 1647 or 1648; whole complex by about 1653. Tavernier's 20,000 workers and 22 years are unverified; given as his claim only."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a pietra dura inlayer: cutting carnelian and jasper into marble flowers, the Quranic verses in black stone, the river below the platform, the emperor now mostly in Delhi, and grief and empire held together.",
+  "original_sha256": "84163a7d56b2f416751d258226add3f2da9f03937e251758b787be343a3eb4cc",
+  "reviewed": "2026-12-05"
+ },
+ "2600": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster Hall, London)"
+    },
+    "description": {
+     "original": "Oliver Cromwell dissolved Parliament and ruled as Lord Protector — a republic with a king in everything but name.",
+     "corrected": "After expelling the Rump and the failure of a nominated assembly, Cromwell becomes Lord Protector under the Instrument of Government."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Lord Protector",
+  "fit": "minor",
+  "notes": "Fits its era. The original compresses the dissolution of the Rump (April 1653) and the Protectorate (December 1653), skips the Nominated Assembly, and calls it 'a republic with a king in everything but name', a fair contemporary jibe but not the constitutional fact. Rewritten from a soldier of the guard. Region narrowed; short description corrected.",
+  "check": [
+   "The words of Cromwell's April 1653 speech to the Rump come from later accounts; given as such."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier of the guard: the April expulsion of the Rump, the Nominated Assembly's surrender of power, the reading of the Instrument, the black suit instead of a crown, and the soldier's uncertainty about what he is guarding.",
+  "original_sha256": "6215941696f10df3c19a94c63aa065596a022c9cde50453d002c78098887eaaa",
+  "reviewed": "2026-12-05"
+ },
+ "2601": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Sweden",
+     "corrected": "Sweden (Uppsala Castle)"
+    },
+    "description": {
+     "original": "Queen Christina of Sweden gave up her throne, converted to Catholicism, and became Europe's most famous exile.",
+     "corrected": "Queen Christina gives up the Swedish crown at Uppsala, aged twenty-seven, then becomes a Catholic and settles in Rome."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Queen Abdicates",
+  "fit": "minor",
+  "notes": "Fits its era. 'Europe's most famous exile' is loose; she left by choice. The original does not separate the 1654 abdication from the secret reception in Brussels (December 1654) and the public conversion at Innsbruck (1655). Rewritten from a lady-in-waiting. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lady-in-waiting: the regalia removed piece by piece, the same-day crowning of Charles Gustav, the queen's men's riding clothes on the road south, and the later news of Brussels and Innsbruck; the reasons left open.",
+  "original_sha256": "241c52d6d234d01c4796840ab587d1af0a1592668491fc8a2c55e45843b7da76",
+  "reviewed": "2026-12-05"
+ },
+ "2602": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1655 CE",
+     "corrected": "1655 CE (Spanish resistance until 1660)"
+    },
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Jamaica (Spanish Santiago de la Vega, now Spanish Town)"
+    },
+    "description": {
+     "original": "England seized Jamaica from Spain, turning it into the sugar-and-slavery powerhouse of the British Caribbean.",
+     "corrected": "After failing at Santo Domingo, Cromwell's Western Design takes Jamaica from Spain; Spanish resistance and escaped Africans hold the hills till 1660."
+    }
+   },
+   "reason": "Date annotated: landing May 1655, Spanish resistance until 1660. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Jamaica Taken",
+  "fit": "minor",
+  "notes": "Fits its era, but presents the capture as quick: Spanish resistance lasted until 1660, and the sugar-and-slavery boom came decades later. The original calls the capture a seizure 'from Spain' without the failed attack on Hispaniola that led to it. Rewritten from a soldier. Date annotated (resistance until 1660); region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Barbados recruit: the failure at Santo Domingo, the landing at Jamaica, fever, hunger, the Spanish in the hills, the freed Africans who would become the Maroons, and the later sugar fortune as something not yet seen.",
+  "original_sha256": "d0984ae37b2079a844a125753bb2654a8f3f7cb4f65891249ebb1ed30743117e",
+  "reviewed": "2026-12-05"
+ },
+ "2603": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1656 CE",
+     "corrected": "1656 to 1657 CE"
+    },
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Dutch Republic (The Hague)"
+    },
+    "description": {
+     "original": "Christiaan Huygens patented the pendulum clock — the first timekeeper accurate enough for science and navigation.",
+     "corrected": "Christiaan Huygens designs the pendulum clock, built by Salomon Coster and patented in 1657, the first precise timekeeper, though useless at sea."
+    }
+   },
+   "reason": "Date widened to 1656 to 1657 CE (invention December 1656, patent June 1657). Region narrowed; short description corrected (not accurate enough for navigation).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Clock That Keeps Time",
+  "fit": "minor",
+  "notes": "Fits its era, but the original says the pendulum clock was accurate enough for navigation: Huygens's marine pendulum clocks failed at sea, and longitude waited for Harrison's chronometers in the eighteenth century. The invention (December 1656) and patent (June 1657) are distinct dates; Galileo's earlier design is a priority question. Rewritten from Coster's apprentice. Date widened to 1656 to 1657 CE; region narrowed; short description corrected.",
+  "check": [
+   "Accuracy improvement is given only as 'many minutes a day to well under a minute' (common estimate); exact figures vary by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Coster's apprentice: the young scholar's drawings, the pendulum hung from a silk thread, the patent from the States General, the competing claim for Galileo, and an honest note that the clock fails at sea.",
+  "original_sha256": "a9c394d77592cb0bd8cf08add608f3cceb60ce8141ff255818d27e2c2396de86",
+  "reviewed": "2026-12-05"
+ },
+ "2604": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1656 CE",
+     "corrected": "1656 to 1657 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris; Port-Royal)"
+    },
+    "description": {
+     "original": "Blaise Pascal's witty Provincial Letters mocked Jesuit casuistry and made theology the talk of Paris.",
+     "corrected": "Pascal's anonymous Provincial Letters defend Arnauld and mock Jesuit casuistry, a masterpiece of French prose placed on the Index."
+    }
+   },
+   "reason": "Date widened to 1656 to 1657 CE (eighteen letters, January 1656 to spring 1657). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Provincial Letters",
+  "fit": "minor",
+  "notes": "Fits its era. The original simplifies the cause (defence of Arnauld and the Jansenist view of grace) and treats the mockery as fair game; whether Pascal quoted the Jesuits fairly is still debated. Rewritten from a printer's journeyman with the clandestine printing. Date widened to 1656 to 1657 CE; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a printer's journeyman: setting type at night, the police searches, the pen name Montalte, the Jesuit casuists quoted from their own books, Arnauld's condemnation, and the printer's own unease at laughing at confessors.",
+  "original_sha256": "c0d07d7415d7d349c76ffb04eac4f619565fbd006cea7cb1cc42e03e0a040bad",
+  "reviewed": "2026-12-05"
+ },
+ "2605": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Edo, now Tokyo)"
+    },
+    "description": {
+     "original": "Fire destroyed most of Edo (Tokyo), killing tens of thousands; the shogunate rebuilt it grander and better planned.",
+     "corrected": "Fire driven by winter winds destroys most of Edo and the castle keep; the death toll is disputed, and the city is replanned with firebreaks."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Great Fire of Meireki",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'most of Edo' and 'tens of thousands' are reasonable but the death toll is disputed (later sources give about 107,000; some historians think fewer). 'Grander' simplifies; the castle keep was never rebuilt. Rewritten from a fan-seller's daughter. Region narrowed; short description corrected.",
+  "check": [
+   "Death toll: later accounts give about 107,000; modern estimates vary, some lower. Given as a range in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fan-seller's daughter: the dry winter wind, the flames coming from Hongō, the crowd trapped at the river, the castle keep burning, the gruel kitchens, the mass grave across the river and the furisode legend told as a rumour.",
+  "original_sha256": "216e434cac5b2ae5e9373f956506073a2d8dbce85444ab33ac9e1df424bdada0",
+  "reviewed": "2026-12-05"
+ },
+ "2606": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1658 CE",
+     "corrected": "1658 to 1659 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Whitehall Palace, London)"
+    },
+    "description": {
+     "original": "Cromwell's death and his son Richard's collapse ended England's republican experiment within months.",
+     "corrected": "Cromwell dies on the anniversary of Dunbar and Worcester; his son Richard cannot hold the army, and the Protectorate falls within months."
+    }
+   },
+   "reason": "Date widened to 1658 to 1659 CE (Cromwell's death September 1658, Richard's fall May 1659). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Protector Dies",
+  "fit": "fits",
+  "notes": "Fits its era and its facts in outline. The original's 'within months' is right (about eight months). Rewritten from a groom of the chamber, adding the great storm, the deathbed nomination, the army's pressure and the later exhumation. Date widened to 1658 to 1659 CE; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a groom of the chamber at Whitehall: the storm, the fever, the chaplains' prayers, the nomination of Richard, the costly funeral, the officers at Wallingford House, and Richard's quiet exit.",
+  "original_sha256": "981615baff8e24d01fe63019a29c6098748114b5c66d5cf6d8ce9558b82f76aa",
+  "reviewed": "2026-12-05"
+ },
+ "2607": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1658 CE",
+     "corrected": "1657 to 1659 CE"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Mughal Empire (Samugarh and Agra Fort)"
+    },
+    "description": {
+     "original": "Aurangzeb imprisoned Shah Jahan and seized the Mughal throne in a fratricidal war of succession.",
+     "corrected": "Aurangzeb defeats his brothers, imprisons his father Shah Jahan in Agra Fort and takes the Mughal throne in a war of succession."
+    }
+   },
+   "reason": "Date widened to 1657 to 1659 CE (Shah Jahan's illness 1657 to Aurangzeb's formal coronation 1659). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Throne of Blood",
+  "fit": "minor",
+  "notes": "Fits its era. The original title and verdict compress a war that ran from 1657 to 1659, and the fall of Dara (executed 1659) and Murad (1661) came later. Whether the war was a contest of religion or ambition is debated. Rewritten from a water-carrier. Date widened to 1657 to 1659 CE; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a water-carrier at Agra Fort: the emperor's illness, the battle at Samugarh heard of from fleeing horsemen, the river gate seized and the wells going bitter, the surrender, Jahanara at her father's side, and the question of faith or ambition left open.",
+  "original_sha256": "25f095c4712b807afdbea9fea16c2883cb3a9cb54ed69592f13a4a66641ae3fc",
+  "reviewed": "2026-12-05"
+ },
+ "2608": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Europe",
+     "corrected": "Pheasant Island in the Bidassoa (French-Spanish border)"
+    },
+    "description": {
+     "original": "The Treaty of the Pyrenees ended the Franco-Spanish War and made France Europe's dominant power.",
+     "corrected": "Mazarin and Luis de Haro sign the Treaty of the Pyrenees on Pheasant Island, giving France Roussillon and Artois and arranging Louis XIV's marriage."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Pyrenees Peace",
+  "fit": "minor",
+  "notes": "Fits its era. 'Made France Europe's dominant power' is a common judgment but debated, since Spain kept a vast empire. The original omits the dowry clause behind later French claims and the division of Catalan lands. Rewritten from a Bidassoa boatman. Region narrowed; short description corrected.",
+  "check": [
+   "Size of the dowry (often given as 500,000 gold écus) is not stated in text; only that it was large and unpaid."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Basque boatman on the Bidassoa: the pavilion built half on each bank's side, the cardinal and Don Luis rowed out, the river line, the princess's marriage and the unpaid dowry, and Roussillon passing to France.",
+  "original_sha256": "30af567bc717df4eb0bbed6284b2cbd4e6d42988589015528f2a6e21807ae7c4",
+  "reviewed": "2026-12-05"
+ },
+ "2609": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Dover and London)"
+    },
+    "description": {
+     "original": "Charles II's return ended the republic — theatres reopened, Christmas returned, and the monarchy was restored.",
+     "corrected": "Charles II lands at Dover and enters London on his thirtieth birthday; monarchy, church and theatres return, and the regicides are tried."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The King Comes Home",
+  "fit": "minor",
+  "notes": "Fits its era. Christmas had been banned by Parliament in 1647, but the ban was widely ignored; theatres reopened in 1660 but the first actresses appeared only in December 1660. The original glosses over the regicides' executions and the restored church's penal laws. Rewritten from an apprentice. Region narrowed; short description corrected.",
+  "check": [
+   "Evelyn's description of the entry (tapestry, fountains of wine) is from his diary entry of 29 May 1660; wording paraphrased, not quoted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London apprentice: the crowds on the Strand, wine in the conduits, the Declaration of Breda, the maypoles, the regicides' trials to come, and his master, an old Parliament man, keeping indoors.",
+  "original_sha256": "204a4650b696b3330d8f212dd85a475ca5e380c3933521c85fa29652ed4f7b7d",
+  "reviewed": "2026-12-05"
+ },
+ "2610": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Madrid; the Alcázar)"
+    },
+    "description": {
+     "original": "Diego Velázquez died in Madrid, leaving Las Meninas — a painting that still puzzles and delights every viewer.",
+     "corrected": "Velázquez dies in Madrid after decorating the Pheasant Island pavilion, leaving Las Meninas and a court career crowned by the cross of Santiago."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Painter of the Court Dies",
+  "fit": "fits",
+  "notes": "Fits its era and facts. Added the link to the Pheasant Island ceremony, the knighthood of Santiago and his court office. Rewritten from del Mazo, his son-in-law. Region narrowed; short description corrected.",
+  "check": [
+   "That the Santiago cross in Las Meninas was painted at the king's order is tradition (Palomino) and is uncertain; hedged in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from del Mazo in the studio after the funeral: the unfinished canvas, the loose brushstrokes that resolve from across the room, the journey to the border, the Santiago cross, and the king's grief.",
+  "original_sha256": "4ba2f0ef08985e7b241b167598678f3e19512d113e1dbf5fc26a3a96df9e6629",
+  "reviewed": "2026-12-05"
+ },
+ "2611": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (the Louvre, Paris; Vaux-le-Vicomte)"
+    },
+    "description": {
+     "original": "Louis XIV seized personal rule after Mazarin's death, beginning the long reign of the Sun King.",
+     "corrected": "On Mazarin's death Louis XIV, aged twenty-two, announces he will rule without a first minister, and Fouquet's arrest soon shows he means it."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Sun Takes the Reins",
+  "fit": "minor",
+  "notes": "Fits its era. Calling him the Sun King in 1661 is slightly early; the sun emblem was adopted from about 1662, after the 1653 ballet image. The original omits the Fouquet affair that showed the change. 'L'État, c'est moi' is apocryphal and is not used. Rewritten from a council secretary. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a secretary of the council: the cardinal's death at Vincennes, the king's words the next morning, Fouquet's fête and arrest, the rise of Colbert, and the sun emblem as something still to come.",
+  "original_sha256": "c11570e4e917c08c47a6fb254fb3bce556631ab9e42609d3ec2fb8e0d20757fd",
+  "reviewed": "2026-12-05"
+ },
+ "2612": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Sweden",
+     "corrected": "Sweden (Stockholm)"
+    },
+    "description": {
+     "original": "Stockholm's bank issued Europe's first banknotes — money became a printed promise rather than metal.",
+     "corrected": "Stockholms Banco issues Europe's first true banknotes to replace heavy copper plates, then over-issues and collapses, leading to the Riksbank."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Paper Money",
+  "fit": "minor",
+  "notes": "Fits its era. 'Europe's first banknotes' is the usual claim but depends on definition (goldsmith notes, Italian and Dutch bank receipts); China had paper money centuries earlier. The original omits the bank's collapse in 1664. Rewritten from a clerk. Region narrowed; short description corrected.",
+  "check": [
+   "The weight of the largest Swedish copper plate coins (up to nearly 20 kilograms for the ten-daler plate) is from standard numismatic sources; checked as approximate."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a merchant's clerk: the copper plates carried on a cart, the printed note with its signatures, trust as the only metal in it, and a hint of the overissue to come.",
+  "original_sha256": "a2754855b7f198efd0dd5b1c4e093e3cfb0636bfb85b381c7a687dd9a6739e5a",
+  "reviewed": "2026-12-05"
+ },
+ "2613": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1662 CE",
+     "corrected": "1662 CE (first meeting 1660; second charter 1663)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Gresham College, London)"
+    },
+    "description": {
+     "original": "Charles II chartered the Royal Society, and experimental science became a public, shared enterprise.",
+     "corrected": "Charles II charters the society that first met at Gresham College in 1660; the Royal Society makes witnessed experiment its standard."
+    }
+   },
+   "reason": "Date annotated: first meeting November 1660, first charter July 1662, second charter 1663. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Royal Society",
+  "fit": "minor",
+  "notes": "Fits its era. The original dates the founding to 1662; the Society first met in November 1660, received its first charter in July 1662 and its name in the second charter of 1663. 'A public enterprise' overstates; it was a club of gentlemen witnesses. Rewritten from a Gresham College servant. Date annotated; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant at Gresham College: the Wednesday meetings, the air-pump and the dying candle, the gentlemen as witnesses signing the minutes, the king's charter without money, and the motto.",
+  "original_sha256": "e3739d5dbf4a2e5411977f4638a299da158f97f33be869e5be744d46d5e0832e",
+  "reviewed": "2026-12-05"
+ },
+ "2614": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris)"
+    },
+    "description": {
+     "original": "Blaise Pascal died at thirty-nine, leaving the Pensées — fragments where reason argues for faith.",
+     "corrected": "Pascal dies at thirty-nine, leaving bundles of notes for a defence of Christianity, published in 1670 as the Pensées, wager and all."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Pascal's Last Wager",
+  "fit": "minor",
+  "notes": "Fits its era. The original title suggests the wager was his deathbed thought; it is one fragment among hundreds, written years earlier, and its place in the planned book is debated. Rewritten from his sister Gilberte, with the Memorial and the bundles of notes. Region narrowed; short description corrected.",
+  "check": [
+   "Cause of Pascal's death is unknown; modern suggestions are hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Gilberte Périer: his last illness in her house, the bundles of paper tied with thread, the Memorial sewn in his coat, the wager found among the notes, and the coaches at five sous.",
+  "original_sha256": "4f3936d28c453b1d032318fc301096b8107db5fe14d776aa0e261da887aaaf4e",
+  "reviewed": "2026-12-05"
+ },
+ "2615": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Sugar Code",
+     "corrected": "The Barbados Slave Code"
+    },
+    "date": {
+     "original": "1663 CE",
+     "corrected": "1661 CE"
+    },
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Barbados (English Caribbean)"
+    },
+    "description": {
+     "original": "Barbados's slave code declared enslaved Africans property for life — the legal blueprint for plantation slavery across the Americas.",
+     "corrected": "The 1661 Barbados act for governing enslaved Africans creates a brutal separate law that becomes the model for slave codes across English America."
+    }
+   },
+   "reason": "Date misfit corrected to 1661 CE (act passed 27 September 1661, not 1663; the entry now sits out of date order between 1662 and 1664). Retitled (was 'The Sugar Code'). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Barbados Slave Code",
+  "fit": "misfit",
+  "notes": "Date misfit: the code was passed on 27 September 1661, not in 1663; the entry now sits out of date order between 1662 and 1664. 'Property for life' summarises the effect; the 1661 act called Africans 'heathenish, brutish' and the 1668 act made them real estate. Rewritten from an enslaved woman. Date corrected to 1661 CE; retitled The Barbados Slave Code (was 'The Sugar Code'); region narrowed; short description corrected.",
+  "check": [
+   "Quoted phrase 'an heathenish, brutish and an uncertaine, dangerous kinde of people' is from the 1661 act's preamble as printed; spelling varies between editions."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved woman on a sugar estate: the overseer reading the act from the steps, passes, patrols, the whip, the planters' fear, her own name unrecorded, and memory of Africa; the year corrected to 1661.",
+  "original_sha256": "485e716eb45a5857f8b5ecbdd44147ca105f86963e5ec9a2124ae8c2037d7ea8",
+  "reviewed": "2026-12-05"
+ },
+ "2616": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "North America",
+     "corrected": "New Netherland (New Amsterdam, Manhattan; Lenape land)"
+    },
+    "description": {
+     "original": "England seized New Amsterdam bloodlessly and renamed it New York — a small port with an enormous future.",
+     "corrected": "Four English frigates take New Amsterdam without a shot; Stuyvesant yields to the townsmen's petition and the town becomes New York."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "New Amsterdam Falls",
+  "fit": "minor",
+  "notes": "Fits its era. 'Seized ... and renamed it New York' compresses the timing; the English had no declaration of war, and the Dutch retook the town in 1673 before returning it in 1674. The original omits the Lenape. Rewritten from a burgher who signed the petition. Region narrowed; short description corrected.",
+  "check": [
+   "Population of New Amsterdam about 1,500 is an estimate; hedged in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a burgher: the four frigates, Stuyvesant's wooden leg and his anger, the petition of the townsmen, the generous terms, the Lenape mentioned, and the new name.",
+  "original_sha256": "bd905c52b0a397b3fe50b25e050a565d08eee84acbca22a94e444e34e93a5850",
+  "reviewed": "2026-12-05"
+ },
+ "2617": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1665 CE",
+     "corrected": "1665 to 1666 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (London)"
+    },
+    "description": {
+     "original": "Bubonic plague ravaged London in 1665, emptying the city and killing tens of thousands.",
+     "corrected": "Bubonic plague kills perhaps 100,000 Londoners; the bills of mortality record about 68,000, and houses are shut up with red crosses."
+    }
+   },
+   "reason": "Date widened to 1665 to 1666 CE (cases continued into 1666). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Plague Year",
+  "fit": "minor",
+  "notes": "Fits its era. 'Tens of thousands' is right; recorded plague deaths were about 68,000 and the true toll probably near 100,000, hedged. Rewritten from a parish searcher with the bills of mortality, shut-up houses and the killing of dogs and cats. Date widened to 1665 to 1666 CE; region narrowed; short description corrected.",
+  "check": [
+   "Death toll: bills of mortality about 68,600 plague deaths in 1665; true toll estimated near 100,000. London population estimates vary."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a parish searcher: viewing the dead, reporting to the parish clerk for the weekly bill, red crosses and watchmen, the killing of dogs and cats, the rich gone, and the undercounting of the poor.",
+  "original_sha256": "5badd627822542dc01cd80946b5b30c80a8d674c99c12754ea9a2986e7dcb17e",
+  "reviewed": "2026-12-05"
+ },
+ "2618": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Oxford, then London)"
+    },
+    "description": {
+     "original": "The London Gazette's first issue began England's oldest continuously printed newspaper.",
+     "corrected": "The Oxford Gazette appears while the court flees the plague, becoming the London Gazette in 1666, the oldest surviving English newspaper."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "News in Print",
+  "fit": "minor",
+  "notes": "Fits its era. The paper began as the Oxford Gazette on 7 November 1665, while the court sheltered from the plague, and took the name London Gazette only in February 1666. It was a government paper under licensing, not a free press. Rewritten from an Oxford printer's apprentice. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Oxford printer's apprentice: the court in Oxford because of the plague, the single sheet in two columns, official news only, the licence, and the readers wanting more than they were given.",
+  "original_sha256": "daf32ab27dc53da1cdb61d23ac03e18739224f7a29222c635c650083f9380ad4",
+  "reviewed": "2026-12-05"
+ },
+ "2619": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London; the Royal Society)"
+    },
+    "description": {
+     "original": "Robert Hooke's Micrographia revealed the microscopic world in stunning detail — the microscope's first bestseller.",
+     "corrected": "Robert Hooke's Micrographia shows a flea, a louse and cork cells under the microscope; Pepys sits up till two in the morning reading it."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The World Under Glass",
+  "fit": "minor",
+  "notes": "Fits its era. 'The microscope's first bestseller' is fair but loose; earlier small microscopy works existed (such as Henry Power's Experimental Philosophy, 1664). The cork 'cells' were empty plant walls, not living cells in the modern sense. Rewritten from Pepys's clerk. Region narrowed; short description corrected.",
+  "check": [
+   "Pepys's words are quoted from his diary entry for 21 January 1665 as usually printed."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Pepys's clerk: the new book bought at the bookseller's, the fold-out flea, the louse on a hair, the cork with its cells, the candle burned to two in the morning, and the clerk's own sense of a world hidden in plain sight.",
+  "original_sha256": "4c643aec8e732c8603055c92b10814989b26fb6e2dc839a1dec451aefea07498",
+  "reviewed": "2026-12-05"
+ },
+ "2620": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (City of London)"
+    },
+    "description": {
+     "original": "The Great Fire of London destroyed most of the medieval city in four days; it was rebuilt in brick and stone.",
+     "corrected": "Fire from a Pudding Lane bakery burns four-fifths of the walled City of London in four days; the city is rebuilt in brick and stone."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Great Fire",
+  "fit": "minor",
+  "notes": "Fits its era. 'Most of the medieval city' is right for the area within the walls (about four-fifths). The recorded death toll was very low and is debated. The original omits the scapegoating of foreigners and Catholics and the false confession of Robert Hubert. Rewritten from a Thames waterman. Region narrowed; short description corrected.",
+  "check": [
+   "Death toll: about six deaths recorded; true number debated (Hanson argues higher)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Thames waterman: the east wind, the riverside warehouses of pitch and oil, families and their goods in boats, pigeons with burnt wings (from Pepys), the king passing buckets, the mob turning on foreigners, and the hanged watchmaker.",
+  "original_sha256": "6edba7c69129b9698fb209e9f90f69635e84182a1d6bf7e7d865811940fdc051",
+  "reviewed": "2026-12-05"
+ },
+ "2621": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris; the King's Library, rue Vivienne)"
+    },
+    "description": {
+     "original": "Colbert founded the Paris Academy of Sciences, giving French scholars royal salaries and laboratories.",
+     "corrected": "Colbert gathers salaried scholars, led by Huygens, in the king's library: the first meeting of the Paris Academy of Sciences."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Academy of Sciences",
+  "fit": "fits",
+  "notes": "Fits its era and facts. Added the first meeting date, the absence of a formal charter until 1699, Huygens's leading role and the Wednesday and Saturday meetings. 'Laboratories' is broadly right (a chemistry laboratory was set up in the library). Rewritten from a library servant. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a library servant: the first meeting among the king's books, the Dutchman Huygens lodged upstairs, the pensions, the chemists' furnace, the dissection of animals, and the king's purpose.",
+  "original_sha256": "69709f333fc2596deb9a4f7636a5faaa13762f2248931e1f85f226cbcbbea6a5",
+  "reviewed": "2026-12-05"
+ },
+ "2622": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "Mughal Empire (Agra Fort)"
+    },
+    "description": {
+     "original": "Shah Jahan died imprisoned in Agra Fort, gazing across the river at the Taj Mahal he could never visit.",
+     "corrected": "Shah Jahan dies a prisoner in Agra Fort, nursed by Jahanara, and is buried beside Mumtaz Mahal in the Taj, the one break in its symmetry."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Builder in His Tower",
+  "fit": "minor",
+  "notes": "Fits its era. That Shah Jahan gazed at the Taj from the Musamman Burj is tradition; 'could never visit' is true of his captivity. Added Jahanara's role, his burial in the Taj and the Black Taj legend as legend. Rewritten from Jahanara. Region narrowed; short description corrected.",
+  "check": [
+   "The detail that Shah Jahan died looking at the Taj is later tradition; hedged in text and poem."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Jahanara Begum: eight years in the marble rooms, the letters from Delhi, the view down the river, her prayers and poetry, his death, and burial beside her mother in the tomb he built.",
+  "original_sha256": "e847e476e8a252315543deeec5045440984d9e707aa21830f07b3f33cda63822",
+  "reviewed": "2026-12-05"
+ },
+ "2623": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London)"
+    },
+    "description": {
+     "original": "Blind John Milton published Paradise Lost — his epic of Satan, Adam, and the Fall, dictated from memory.",
+     "corrected": "Blind John Milton publishes Paradise Lost in ten books, composed at night and dictated by day, for five pounds down."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Paradise Lost",
+  "fit": "minor",
+  "notes": "Fits its era. 'Dictated from memory' is right in spirit: Milton composed at night and dictated to helpers; the story that his daughters were his scribes is uncertain. The original omits the ten-book first edition, the contract and Milton's narrow escape at the Restoration. Rewritten from an amanuensis. Region narrowed; short description corrected.",
+  "check": [
+   "The licenser's hesitation over the eclipse simile (Book 1) is reported by John Toland (1698); hedged as 'reportedly'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a hired amanuensis: the blind poet waiting in his chair 'to be milked' (Richardson's anecdote, hedged), lines composed at night, the long rolling verse without rhyme, the fallen angels, the republic's defeat, and the five pounds.",
+  "original_sha256": "035b533585c790f1dc93bf209d7c8516e001fee8d38b2027fde5f8bb17c3ac76",
+  "reviewed": "2026-12-05"
+ },
+ "2624": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "England (River Medway and Chatham, Kent)"
+    },
+    "description": {
+     "original": "Dutch warships sailed up the Thames, burned English ships, and towed away the flagship — the republic's boldest naval triumph.",
+     "corrected": "De Ruyter's fleet breaks the Medway chain, burns English warships at Chatham and tows away the flagship Royal Charles."
+    }
+   },
+   "reason": "Region corrected from 'Netherlands' to England (River Medway and Chatham, Kent): the raid took place in Kent. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Raid on the Medway",
+  "fit": "minor",
+  "notes": "Region misplaced: the raid was in England (Sheerness, the Medway and Chatham, Kent), not the Netherlands. 'Up the Thames' is loose; the fleet entered the Thames estuary but the main attack was up the Medway. Rewritten from a Dutch sailor. Region corrected; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Dutch sailor: the fort at Sheerness, the chain at Gillingham, the burning of the great ships at Chatham, the towing of the Royal Charles, English deserters among the Dutch crews, and the lion carved on the stern.",
+  "original_sha256": "8cfbc20086a8c827c7210043e4a539ef3419935733ae92e5cb4423a856a820f1",
+  "reviewed": "2026-12-05"
+ },
+ "2625": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "Bombay islands (now Mumbai), western India"
+    },
+    "description": {
+     "original": "The East India Company took Bombay — a swampy Portuguese dowry port destined to become a megacity.",
+     "corrected": "Charles II leases Bombay, his Portuguese dowry, to the East India Company for ten pounds a year; the seven islands become its western base."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Bombay Changes Hands",
+  "fit": "minor",
+  "notes": "Fits its era. 'A swampy Portuguese dowry port' simplifies: the islands came with the 1661 marriage treaty, were handed over only in 1665 and leased to the Company in 1668 for ten pounds a year. The original omits the Koli and other local communities. Rewritten from a Koli fisherwoman. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Koli fisherwoman: the seven islands at low tide, the Portuguese priests, the first English soldiers in 1665, the Company men in 1668, the rent of ten pounds, the goddess Mumba Devi, and the sea that stays the same.",
+  "original_sha256": "cf3b6cafa27464a8690ff24c6b9785a376d4f87c5de4a1c7d157b1aac58eb809",
+  "reviewed": "2026-12-05"
+ },
+ "2626": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London)"
+    },
+    "description": {
+     "original": "John Dryden became Poet Laureate, bringing his sharp satirical tongue to the Restoration stage.",
+     "corrected": "John Dryden is named Poet Laureate in 1668 and becomes the first to hold the office by patent; his great satires come later."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Laureate",
+  "fit": "minor",
+  "notes": "Fits its era, but the original credits Dryden with a 'sharp satirical tongue' at his appointment; his great satires (Mac Flecknoe about 1676, Absalom and Achitophel 1681) came later. He was formally made laureate by patent in 1670, the first to hold the post as an office. Rewritten from an actress of the King's Company. Region narrowed; short description corrected.",
+  "check": [
+   "The butt of wine as part of the laureate's pay is traditional; hedged in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an actress of the King's Company: rehearsing his rhymed heroic speeches, the new laureateship, Annus Mirabilis on the fire, the essay on drama, his satires still to come, and her place as one of the first women on the English stage.",
+  "original_sha256": "af21a92e0596be41a5cae3663108ff6372eea6dc6fa813c93f7c32257de5cf3d",
+  "reviewed": "2026-12-05"
+ },
+ "2627": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Dutch Republic (Amsterdam)"
+    },
+    "description": {
+     "original": "Rembrandt died poor in Amsterdam, painting self-portraits to the very end — darker, truer, and freer than ever.",
+     "corrected": "Rembrandt dies in Amsterdam after losing his fortune and his son Titus, leaving searching late self-portraits and an unfinished Simeon."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Rembrandt's Last Light",
+  "fit": "minor",
+  "notes": "Fits its era. 'Died poor' is broadly right after the 1656 insolvency, but the legend of the forgotten genius is overdrawn; he kept working and selling. Self-portraits were also market works, not only confessions. Rewritten from his daughter Cornelia. Region narrowed; short description corrected.",
+  "check": [
+   "Number of self-portraits (about eighty across media) is a commonly cited estimate; attributions vary."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from his daughter Cornelia: the rented house, the last self-portrait on the easel, Titus's death, Hendrickje remembered, the unfinished Simeon, the burial in a rented grave, and the paint thick as clay.",
+  "original_sha256": "663956338433dc3f6559195dca2a0b022c00d0e75a6c76099dc2fc35c24bb3a2",
+  "reviewed": "2026-12-05"
+ },
+ "2628": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1669 CE",
+     "corrected": "1669 CE (siege 1648 to 1669)"
+    },
+    "region": {
+     "original": "Mediterranean",
+     "corrected": "Crete (Candia, now Heraklion)"
+    },
+    "description": {
+     "original": "After a twenty-one-year siege, Candia fell to the Ottomans and Venice's eastern empire ended.",
+     "corrected": "After a siege of over twenty years Morosini surrenders Candia and Crete to the Ottomans, though Venice keeps other islands in the east."
+    }
+   },
+   "reason": "Date annotated: siege 1648 to 1669. Region narrowed; short description corrected (Venice's eastern empire did not end).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Crete Falls",
+  "fit": "minor",
+  "notes": "Fits its era, but the original says Venice's eastern empire ended in 1669; Venice kept Souda, Gramvousa and Spinalonga, the Ionian Islands and Tinos, and took the Peloponnese in the 1680s. The siege length is counted as twenty-one or twenty-two years. Rewritten from a Cretan mason. Date annotated (siege 1648 to 1669); region narrowed; short description corrected.",
+  "check": [
+   "Casualty figures for the siege vary widely in sources; none given in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cretan Greek mason: mending the walls through twenty years of mines and bombardment, the French nobles who came and died, the Venetian surrender with honours, the choice to stay or leave, and the Orthodox mason's mixed feelings about both masters.",
+  "original_sha256": "6777442e870845aadfa5b1d8e7c039fd42cb03724a426c27dab72f1ac244efe0",
+  "reviewed": "2026-12-05"
+ },
+ "2629": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "North America",
+     "corrected": "Hudson Bay and London (Rupert's Land; Cree lands of James Bay)"
+    },
+    "description": {
+     "original": "The Hudson's Bay Company was chartered, and beaver pelts began flowing from frozen forests to London hats.",
+     "corrected": "Charles II charters the Hudson's Bay Company, granting it Rupert's Land after the Nonsuch's voyage traded beaver furs with the Cree."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Bay Company",
+  "fit": "minor",
+  "notes": "Fits its era. The original ignores the Cree and other nations, who were the trappers and traders, and the Crown's grant of land it did not hold. Rewritten from a Cree hunter. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cree hunter at Charles Fort: the small ship frozen in, the strangers' kettles and knives, beaver as winter coats worn smooth, trade as gift and alliance, and the far king's paper unknown to the people.",
+  "original_sha256": "a8b7af21d56fa25f422fa63156474d731706f4b626a761c292fad6310519880c",
+  "reviewed": "2026-12-05"
+ },
+ "2630": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Dover Castle)"
+    },
+    "description": {
+     "original": "Charles II secretly promised Louis XIV he would convert to Catholicism — in exchange for French gold.",
+     "corrected": "At Dover Charles II secretly promises Louis XIV to declare himself a Catholic when the time is right, in return for French money."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Secret Treaty",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'the crown itself was sacrificed' overstates: Charles never declared his conversion while king, and historians disagree whether he meant to. The original omits Henrietta Anne's role, the decoy treaty and the war with the Dutch that followed. Rewritten from a lady of Henrietta Anne's household. Region narrowed; short description corrected.",
+  "check": [
+   "The secret treaty's text became public only in the nineteenth century (from the Clifford papers); exact publication date not given in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lady in Henrietta Anne's household: the crossing to Dover, the brother and sister together, the closed room, the gold and the promise, the duchess's sudden death weeks later, and the conversion left in doubt.",
+  "original_sha256": "987661fa8a8c9c2462c027ea4afc82fe14be245d9975e65fc89704e6c975c979",
+  "reviewed": "2026-12-05"
+ },
+ "2631": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Panama",
+     "corrected": "Panama (Panamá Viejo; Chagres River)"
+    },
+    "description": {
+     "original": "The buccaneer Henry Morgan sacked and burned Panama City, hauling away its silver — piracy at its grandest and cruelest.",
+     "corrected": "Henry Morgan crosses the isthmus, defeats Panama's defenders and the city burns; the booty disappoints, and he is later knighted."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Morgan's Sack of Panama",
+  "fit": "minor",
+  "notes": "Fits its era, but the original says Morgan 'took the mine' (there was no mine) and that silver flowed in mule trains; the booty was disappointing and much wealth had been shipped away. Who set the fire is disputed. The original's last couplet was unclear. Rewritten from a young buccaneer. Region narrowed; short description corrected.",
+  "check": [
+   "Size of Morgan's force (about 1,400) and of the booty vary between sources; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young buccaneer: the river and the jungle march, hunger and boiled leather, the cattle stampede, the fire, the treasure ship that escaped, torture of prisoners, the poor share, and Morgan's knighthood.",
+  "original_sha256": "a262be97993175b70046824f78bcaf13acf051f25abb11c99ada2caac3042f65",
+  "reviewed": "2026-12-05"
+ },
+ "2632": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Dutch Republic (Holland; The Hague; Holland Water Line)"
+    },
+    "description": {
+     "original": "Invaded on all sides, the Dutch flooded their own land to survive — while a Hague mob murdered the de Witt brothers.",
+     "corrected": "In the disaster year France, England, Münster and Cologne attack; the Dutch flood their land, and a mob kills the de Witt brothers."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "The Disaster Year",
+  "fit": "minor",
+  "notes": "Fits its era, but the original has all invasions 'in the year's first months'; England declared war in March and the land invasion came in May and June. The de Witts were killed near the Gevangenpoort prison in The Hague, not in a 'market town'. Rewritten from a farmer's wife. Region narrowed; short description corrected.",
+  "check": [
+   "William III's role in the lynching of the de Witts is debated; hedged in text."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Holland farmer's wife: the French over the Rhine, the dykes cut and sluices opened, the cows driven to the town, the shallow water the French could not cross, the saying redeloos, radeloos, reddeloos, and the lynching in The Hague.",
+  "original_sha256": "46a62952185f2fba6c39ef3b1c572c5bd2a04c429ba95d1a274f75bd231ab413",
+  "reviewed": "2026-12-05"
+ },
+ "2633": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1672 CE",
+     "corrected": "c. 1672 CE (traditional)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris; Saint-Germain fair)"
+    },
+    "description": {
+     "original": "Paris got its first coffeehouse, and soon the whole city was arguing philosophy over tiny cups.",
+     "corrected": "An Armenian called Pascal sells coffee at the Saint-Germain fair and a Paris shop that fails; café culture takes off only with the Procope."
+    }
+   },
+   "reason": "Date marked traditional (rests mainly on Galland's 1699 account). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2594-2633 (delegated run)"
+  },
+  "title": "Coffee Comes to Paris",
+  "fit": "minor",
+  "notes": "Fits its era, but overstates the speed: Pascal's shop failed, and Parisian café culture took off only with the Procope (about 1686) and grew in the eighteenth century. The Ottoman envoy of 1669 made coffee fashionable at court first. Rewritten from a street boy. Date annotated; region narrowed; short description corrected.",
+  "check": [
+   "Pascal's shop date (1672) rests mainly on Galland's 1699 account; hedged."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a street boy: the fair at Saint-Germain, the Armenian in his long robe, the pot and lamp, the Turkish envoy remembered as a fashion, the cheap customers who prefer wine, and the shop's failure; the 'whole city' claim removed.",
+  "original_sha256": "6a790f218760e3f48489af2a7c82b1cc9af134d88175566f1f8baf183fe49b98",
+  "reviewed": "2026-12-05"
  }
 }
