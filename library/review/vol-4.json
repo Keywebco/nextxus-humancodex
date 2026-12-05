@@ -11977,5 +11977,1114 @@
   "poem_change": "Rewritten from a parish clerk: the great book chained to the lectern, the old Bishops' Bible put aside, the Geneva Bible at home, the 'he' and 'she' of Ruth, the cadence read aloud, and Tyndale's voice inside it; the single-buyer scene removed.",
   "original_sha256": "23aca9c8d2c677b96193226af8dffe8d95829c527cc11ecb5c1811aeafca5dd9",
   "reviewed": "2026-12-04"
+ },
+ "2514": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mughal India",
+     "corrected": "Mughal Empire (Agra and Lahore, northern India)"
+    },
+    "description": {
+     "original": "Jahangir marries Nur Jahan — the brilliant widow who will all but rule the Mughal Empire beside him, her name struck on the coinage.",
+     "corrected": "Jahangir marries the widow Mehr-un-Nissa at Nowruz in May 1611; as Nur Jahan she becomes the most powerful woman in the empire, with coins struck in her name from about 1617."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the coins in her name date from the later 1610s, not the marriage year.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Empress Rises",
+  "fit": "minor",
+  "notes": "The original fits its era but overstates and compresses: coins in her name came several years after the marriage, not 'within the year'; Sher Afgan was an officer of Persian Turkman origin rather than simply 'a Persian noble'; she ruled beside Jahangir for about sixteen years and is well documented, not 'almost forgot'. Rewritten from a woman of the household. Region narrowed; short description corrected.",
+  "check": [
+   "Earliest coin dates bearing Nur Jahan's name (most surveys say about 1617; some mints later).",
+   "Tiger hunt of 1617 as recorded in the Jahangirnama."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman of the imperial household: the Nowruz wedding, the new titles, the screen and the seal, the tiger hunt, the coins, the tomb for her father, and the fall after Jahangir's death; the 'forgotten by history' line removed.",
+  "original_sha256": "915f28f810f564c5830c836a6eb03756d6cd7d637c3e37339db675b0f466edd6",
+  "reviewed": "2026-12-05"
+ },
+ "2515": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Papal States (Rome)"
+    },
+    "description": {
+     "original": "Artemisia Gentileschi testifies against her attacker under thumbscrews in a Roman court — and goes on to paint heroines who fight back.",
+     "corrected": "In 1612 a Roman court tries the painter Agostino Tassi for raping eighteen-year-old Artemisia Gentileschi; her testimony is tested under finger cords, Tassi is convicted, and she goes on to a great career."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: Tassi was the defendant; she was tortured as a witness, and was eighteen when the trial began.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Artemisia Testifies",
+  "fit": "minor",
+  "notes": "The original said the court put Artemisia rather than her attacker on trial; Tassi was the defendant in a case brought by her father, though she was tortured as a witness to confirm her account, as was customary. She was eighteen when the trial began, not nineteen. Rewritten from the clerk who took down the testimony; the biographical reading of her paintings is hedged. Region narrowed; short description corrected.",
+  "check": [
+   "Exact wording and date of the 'e vero' passage in the transcript (14 May 1612).",
+   "Whether Tassi's exile was formally lifted or simply not enforced."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the clerk who recorded the trial: the questions, the cords on her fingers, the repeated words of the transcript, the verdict that was never served, and the later paintings, with a note that her art is more than the trial.",
+  "original_sha256": "2d8fff6047a738a5859aa5a989a0f24cfc9071583ff20fb71bb4ae753f48e1c9",
+  "reviewed": "2026-12-05"
+ },
+ "2516": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "England's First Indian Foothold",
+     "corrected": "The English Factory at Surat"
+    },
+    "date": {
+     "original": "1612 CE",
+     "corrected": "1612 to 1613 CE"
+    },
+    "region": {
+     "original": "Surat",
+     "corrected": "Mughal Empire (Surat and Swally Hole, Gujarat)"
+    },
+    "description": {
+     "original": "After English ships beat the Portuguese off Surat, the East India Company plants its first trading post on Indian soil — a shed that will grow an empire.",
+     "corrected": "Two East India Company ships beat a Portuguese squadron at Swally in November 1612; Mughal officials allow the English to trade, and in 1613 a lasting factory opens at Surat."
+    }
+   },
+   "reason": "Retitled (was 'England's First Indian Foothold'): the Masulipatnam factory of 1611 came first. Date widened (battle 1612, factory 1613); region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The English Factory at Surat",
+  "fit": "minor",
+  "notes": "Retitled (was 'England's First Indian Foothold'): the Company's factory at Masulipatnam dates from 1611, so Surat was the first lasting factory in Mughal western India, not the first in India. The factory was a rented house and warehouse rather than 'a shed', and the imperial order came early in 1613. Rewritten from a young factor; the empire hindsight is hedged. Date widened, region narrowed, short description corrected.",
+  "check": [
+   "Exact date and form of Jahangir's farman of early 1613 (some accounts treat it as a confirmation of the governor's terms)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young factor: the two-day fight at Swally, the governor's terms, the imperial order, the rented house of the factory, the cloth and indigo trade, and the factor's sense of being a guest, not a conqueror.",
+  "original_sha256": "7b6d5cbd13f71239f32c96f0cef8fd653a4028f312d3cefc6bde2cdebc278a96",
+  "reviewed": "2026-12-05"
+ },
+ "2517": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Moscow and the Ipatiev Monastery, Kostroma)"
+    },
+    "description": {
+     "original": "After the Time of Troubles, the assembly elects sixteen-year-old Michael Romanov tsar — founding a dynasty that will rule for three centuries.",
+     "corrected": "On 21 February 1613 (Russian calendar) an Assembly of the Land elects sixteen-year-old Michael Romanov tsar after the Time of Troubles; crowned in July, he founds a dynasty that rules until 1917."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (election date by the Julian calendar, coronation July 1613).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Romanovs Chosen",
+  "fit": "fits",
+  "notes": "The original fits: sixteen years old, at a monastery with his mother, related to the old dynasty by marriage, a dynasty of three centuries. 'Hiding' is softened, and the reasons for choosing him are hedged as debated. Rewritten from a Kostroma townsman in the embassy. Region narrowed; short description corrected.",
+  "check": [
+   "Cossack role in the final choice (reported in some later accounts; debated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a townsman in the embassy: the wreckage of the Troubles, the long road to Kostroma, the mother's refusal, the boy's consent, the coronation, and a closing glance at the Ipatiev name three centuries on.",
+  "original_sha256": "17b961ed828d65dbaa3b6bbd80112d4b89a77f54aea2d3a52084a28a668b36ec",
+  "reviewed": "2026-12-05"
+ },
+ "2518": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (the Globe, Bankside, Southwark, London)"
+    },
+    "description": {
+     "original": "A stage cannon sets the Globe Theatre's thatch alight — Shakespeare's playhouse burns to the ground in an hour, and is rebuilt within the year.",
+     "corrected": "On 29 June 1613 a stage cannon fired during Henry VIII sets the Globe's thatch alight; the playhouse burns in about an hour with no deaths reported, and is rebuilt with a tiled roof in 1614."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (date, play, rebuilding with a tiled roof).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Globe Burns",
+  "fit": "minor",
+  "notes": "The original's core facts match Wotton's letter. It overstates what is known: Lear's first recorded performance was at court, and whether the scripts were saved is unknown. Henry VIII was co-written with Fletcher. Rewritten from a Thames waterman. Region narrowed; short description corrected.",
+  "check": [
+   "Whether the King's Men's playbooks were rescued from the fire (no contemporary statement found)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Thames waterman: the crowds for the new play about King Henry, the cannon at the masque, the smoke in the thatch, the hour of burning, the man with the burning breeches, and the rebuilding with a tiled roof.",
+  "original_sha256": "7f1752fe12bad53d2c87714e8449a93f350f934533fd57b215f35e47bb192080",
+  "reviewed": "2026-12-05"
+ },
+ "2519": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Virginia",
+     "corrected": "Virginia (Jamestown, in Tsenacommacah)"
+    },
+    "description": {
+     "original": "Pocahontas marries John Rolfe at Jamestown — a political marriage sealing a fragile peace that will die with her at twenty-one.",
+     "corrected": "Pocahontas, captured in 1613 and baptised Rebecca, marries John Rolfe at Jamestown in April 1614; the marriage brings a truce that lasts until 1622. She dies at Gravesend in 1617, aged about twenty."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: she died at about twenty, three years before the peace broke; her captivity added.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Pocahontas Marries",
+  "fit": "minor",
+  "notes": "The original's outline fits, but she was about seventeen or eighteen, not nineteen; Powhatan himself did not come, though kin did; and she had been a hostage, which the original omits. She died at about twenty. Rewritten from a Powhatan woman at the wedding. Region narrowed; short description corrected.",
+  "check": [
+   "Wedding date of 5 April 1614 (later tradition).",
+   "Cause of death at Gravesend (unknown; pneumonia, tuberculosis, dysentery and poisoning have all been proposed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Powhatan woman at the wedding: the captivity, the new name, the uncle standing in for the father, the English church, the truce and the tobacco fields, the voyage and the death at Gravesend.",
+  "original_sha256": "7496556e6c5c78aa444bde19a9a7d91f5fb886ca9776ff8672e09d29e802e578",
+  "reviewed": "2026-12-05"
+ },
+ "2520": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland (Merchiston, Edinburgh)"
+    },
+    "description": {
+     "original": "John Napier publishes his tables of logarithms — a shortcut through heavy arithmetic that astronomers and sailors will use for centuries.",
+     "corrected": "John Napier of Merchiston publishes his tables of logarithms at Edinburgh in 1614, turning heavy multiplication into addition; Henry Briggs soon recasts them in base ten for astronomers and sailors."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (place and Briggs's base-ten tables).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Logarithms",
+  "fit": "minor",
+  "notes": "The original calls logarithms 'the arithmetic of exponents', which is anachronistic: Napier defined them by moving points, and the exponent link came later. The alchemy is only a local reputation. The slide rule came from Gunter and Oughtred, building on logarithms. Rewritten from a London teacher of calculation. Region narrowed; short description kept in substance.",
+  "check": [
+   "Whether Bürgi's tables were computed before Napier's (dates of about 1600 to 1610 are proposed)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London teacher of reckoning: the long nights of multiplying, the arrival of Napier's tables, the trick of adding for multiplying, Briggs's journey north, and the rods called Napier's bones; the exponent wording removed.",
+  "original_sha256": "4b7b20533eaf8014d6976a41d273c36f019bc1dce21986ea45f220e3fb59d813",
+  "reviewed": "2026-12-05"
+ },
+ "2521": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Osaka Castle, Settsu Province)"
+    },
+    "description": {
+     "original": "Tokugawa troops storm Osaka Castle and wipe out the Toyotomi — ending the last challenge to Tokugawa rule in fire and smoke.",
+     "corrected": "Tokugawa armies take Osaka Castle in the Summer Campaign of 1615; Toyotomi Hideyori, aged twenty-two, and his mother Yodo-dono die by their own hands, ending the last challenge to Tokugawa rule."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (Hideyori was a grown man, not a child).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Osaka Falls",
+  "fit": "minor",
+  "notes": "The original calls Hideyori 'the child'; he was twenty-two. The army size of two hundred thousand is at the top of disputed estimates. Otherwise the outline fits. Rewritten from a fleeing townswoman, drawing on the scenes of the Summer Campaign screen. Region narrowed; short description corrected.",
+  "check": [
+   "Army sizes for the Summer Campaign (sources range widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fleeing townswoman: the filled moats, the ronin in the streets, the last battle at Tennoji, the burning keep, the deaths of Hideyori and his mother in the storehouse, the looting soldiers, and the new peace.",
+  "original_sha256": "bb9ba3c6bd0d265acdd2a9bf60391f7f68a512c4cbbac6cfb4f0f86472867815",
+  "reviewed": "2026-12-05"
+ },
+ "2522": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Chocolate Comes to Paris",
+     "corrected": "A Spanish Bride for Louis XIII"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (Bordeaux; the Bidasoa frontier)"
+    },
+    "description": {
+     "original": "Anne of Austria marries Louis XIII, bringing her Spanish taste for drinking chocolate to the French court — and Paris never drinks the same again.",
+     "corrected": "Anne of Austria, aged fourteen, marries Louis XIII at Bordeaux in November 1615 to seal peace with Spain. The story that she brought drinking chocolate to France is a popular tradition without firm proof."
+    }
+   },
+   "reason": "Retitled (was 'Chocolate Comes to Paris'): Anne's introduction of chocolate to France is an unproven tradition. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "A Spanish Bride for Louis XIII",
+  "fit": "minor",
+  "notes": "Retitled (was 'Chocolate Comes to Paris'): that Anne brought chocolate to France is a popular tradition without firm contemporary evidence; clearer evidence starts in the 1630s to 1660s. The original's porcelain cups, 'papist drink' scorn at a Catholic court, and chocolatiers 'within a generation' are not supported. Rewritten from a Spanish lady-in-waiting, keeping chocolate as her private habit and the wider story as legend. Region narrowed; short description corrected.",
+  "check": [
+   "Any contemporary record of chocolate in Anne's household in 1615 to 1618 (none found).",
+   "Bayonne chocolate makers' early dates (tradition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Spanish lady-in-waiting: the exchange of brides on the river, the cold welcome, the fourteen-year-old king, the jar of cacao from Madrid in her chest, and the Spanish household sent home; the claim that she changed what France drinks is dropped.",
+  "original_sha256": "1c3384365999d8bd178d2ed735acdaf72805f2b89551e35c384bf4eed8862162",
+  "reviewed": "2026-12-05"
+ },
+ "2523": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England, Spain, China",
+     "corrected": "England (Stratford-upon-Avon), Spain (Madrid) and Ming China (Linchuan, Jiangxi)"
+    },
+    "description": {
+     "original": "Shakespeare, Cervantes, and China's Tang Xianzu all die within months of each other — three masters, three worlds, one turning year.",
+     "corrected": "Cervantes dies in Madrid on 22 April 1616 and Shakespeare at Stratford on 23 April by the English calendar, about ten days later; Ming China's great dramatist Tang Xianzu dies the same year."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the two April dates fall in different calendars, about ten days apart.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Three Playwrights Die",
+  "fit": "minor",
+  "notes": "The original implies a single shared moment; the English and Spanish calendars differ by ten days, so Shakespeare died about ten days after Cervantes. Cervantes was chiefly a novelist, though he wrote plays. Shakespeare's 'fever' rests on a later hearsay note; Don Quixote is set in La Mancha, not on the road to Toledo. Rewritten openly from a modern reader, since no one in sixteen sixteen could know all three. Region narrowed; short description corrected.",
+  "check": [
+   "Exact day of Tang Xianzu's death (sources vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a modern reader's desk: the two calendars, Cervantes's last preface, Shakespeare's will, Tang's resignation and his ghost lovers, and the honesty that only hindsight joins them.",
+  "original_sha256": "eafaa98a36f87a54820fab3b8742cad7398df2a73ab0166ea90555ad6674b3b8",
+  "reviewed": "2026-12-05"
+ },
+ "2524": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Madrid",
+     "corrected": "Spain (Madrid)"
+    },
+    "description": {
+     "original": "Work begins on Madrid's great Plaza Mayor — the grand square where the city will gather, celebrate, and judge for centuries.",
+     "corrected": "Work begins in 1617 on Juan Gómez de Mora's Plaza Mayor in Madrid, finished by about 1619: the enclosed square that hosts festivals, bullfights, executions and autos de fe, rebuilt after fires in 1631, 1672 and 1790."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (architect, completion, fires; today's square is largely Villanueva's rebuilding).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Plaza Mayor Rises",
+  "fit": "minor",
+  "notes": "The original describes the square as it looks after Villanueva's rebuilding of the 1790s (three storeys, closed corners); Gómez de Mora's square was taller and open at the corners. Its balcony count of one hundred and fourteen does not match any figure found; the usual modern count is about two hundred and thirty-seven. The mason's 'centuries on in my mind' device is dropped. Rewritten from a mason on the arcades. Region narrowed; short description corrected.",
+  "check": [
+   "Number of storeys and balconies in Gómez de Mora's original square."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a mason: the old market cleared, the architect's straight lines, the arcades and balconies, the first festivals for Saint Isidore, the execution of Rodrigo Calderón, and the first fire.",
+  "original_sha256": "99bafa47332e6c119c6a187b81261322eeb1e371faa8a1cc52b861a645dc228a",
+  "reviewed": "2026-12-05"
+ },
+ "2525": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Prague",
+     "corrected": "Bohemia (Prague Castle)"
+    },
+    "description": {
+     "original": "Protestant nobles hurl two Catholic officials from a Prague Castle window — they survive the fall, and the Thirty Years' War begins.",
+     "corrected": "On 23 May 1618 Protestant nobles throw two imperial governors and their secretary from a window of Prague Castle; all three survive the fall, and the Bohemian Revolt opens the Thirty Years' War."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (date; the secretary also thrown).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Out the Window",
+  "fit": "minor",
+  "notes": "The original's outline fits. The dung heap is a later Protestant jibe, not an established fact; the fall was about sixteen metres, somewhat less than seventy feet. 'Most terrible war' is hedged with the debated mortality estimates. Rewritten from a castle servant. Region narrowed; short description corrected.",
+  "check": [
+   "Height of the fall (figures of about 16 to 21 metres are given)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a castle servant below the chancellery: the shouting upstairs, the three bodies falling, the landing on the slope of the moat, the escape, and the two stories told afterwards about angels and dung.",
+  "original_sha256": "2282ac62ae2b857498594b87f9a9bcb42ad44d55c0835a47f40c8467e3622c35",
+  "reviewed": "2026-12-05"
+ },
+ "2526": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (Old Palace Yard, Westminster)"
+    },
+    "description": {
+     "original": "Walter Raleigh is beheaded at Whitehall for his failed Guiana voyage — fifteen years after his first death sentence, a king's diplomacy kills him.",
+     "corrected": "Sir Walter Ralegh is beheaded in Old Palace Yard, Westminster, on 29 October 1618 under his treason sentence of 1603, revived after his failed Guiana voyage angered Spain."
+    }
+   },
+   "reason": "Region corrected: the execution was in Old Palace Yard, Westminster, not Whitehall. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Raleigh's Head Falls",
+  "fit": "minor",
+  "notes": "The original sets the execution at Whitehall; it was in Old Palace Yard, Westminster. His age of sixty-six is possible but uncertain. 'Pirate' is softened to privateer and sponsor of raids. The last words are hedged, as versions differ. Rewritten from a law student in the crowd. Region narrowed; short description corrected.",
+  "check": [
+   "Exact wording of Ralegh's scaffold sayings (versions differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a law student: the cold October morning, the old man's speech in his own defence, the axe felt with a thumb, the reported words to the headsman, and the crowd's shame; the place corrected to Old Palace Yard.",
+  "original_sha256": "cc5176c60d0f87ee9324b23a937acf7957bfa9151eec33153b4b9cb6594595d8",
+  "reviewed": "2026-12-05"
+ },
+ "2527": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Manchuria",
+     "corrected": "Ming Liaodong frontier (Sarhu, east of Fushun; now Liaoning, China)"
+    },
+    "description": {
+     "original": "The Manchu leader Nurhaci annihilates four Ming armies at Sarhu — and the Ming dynasty's doom begins in the Manchurian snow.",
+     "corrected": "In April 1619 the Jurchen leader Nurhaci destroys three of four Ming columns in turn at Sarhu and nearby, east of Fushun; the defeat opens Liaodong to the Later Jin, later called the Qing."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the victors were Jurchen of the Later Jin (the Manchu name came in 1635), and the fourth column escaped.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Sarhu",
+  "fit": "minor",
+  "notes": "The original calls the victors Manchus, a name adopted only in 1635; they were Jurchen of the Later Jin. Three Ming columns were destroyed, but the fourth was recalled and escaped. Numbers (a hundred thousand Ming, forty thousand dead) are hedged as disputed. Rewritten from a survivor of Du Song's column. Region narrowed; short description corrected.",
+  "check": [
+   "Weather during the campaign (snow and fog are mentioned in some accounts).",
+   "Ming casualty figures (about 45,000 is often cited)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a survivor of Du Song's column: the four columns, the river crossing, the split camp, the Jurchen charge at Sarhu, the flight through the hills, and the news of the other columns; Manchu replaced by Jurchen.",
+  "original_sha256": "b8c33f08b0c1c73e8293dfcf83a5a092ea919c75c94ef9e4fda18bd70fde050d",
+  "reviewed": "2026-12-05"
+ },
+ "2528": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Java",
+     "corrected": "Java (Jayakarta, renamed Batavia; now Jakarta, Indonesia)"
+    },
+    "description": {
+     "original": "Jan Pieterszoon Coen seizes Jayakarta and founds Batavia — the Dutch East India Company's Asian capital, raised on a burned town's ashes.",
+     "corrected": "Jan Pieterszoon Coen storms and burns Jayakarta on 30 May 1619 and builds Batavia on its site, the Dutch East India Company's Asian headquarters, now Jakarta."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (date; the overstatement of rule over the archipelago dropped).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Batavia Founded",
+  "fit": "minor",
+  "notes": "The original's outline fits, but it overstates: Batavia did not 'rule the archipelago for two centuries', and its trade was pepper as much as cloves and nutmeg, which came through it from the Moluccas and Banda. The English siege and Banten's role are added. Rewritten from a Chinese carpenter. Region narrowed; short description corrected.",
+  "check": [
+   "First use of the name Batavia (March 1619 by the fort's defenders is reported in some accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chinese carpenter: the burned town, the new walls and canals, the Company's laws, the enslaved workers, the captain of the Chinese, and the Mataram siege; the claim of two centuries' rule over the islands removed.",
+  "original_sha256": "8aa2fbe3c61d37f3e1f1f52d0c4ea91730f3966d12fe6ceddf823ca2a9f98b1f",
+  "reviewed": "2026-12-05"
+ },
+ "2529": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Prague",
+     "corrected": "Holy Roman Empire (Linz, Upper Austria)"
+    },
+    "description": {
+     "original": "Kepler publishes his third law of planetary motion — the harmony of the spheres, the solar system singing in mathematics.",
+     "corrected": "At Linz in 1619 Kepler publishes Harmonices Mundi, announcing his third law of planetary motion, found in 1618, beside his theory of the planets' harmonies."
+    }
+   },
+   "reason": "Region corrected: Kepler lived and published at Linz from 1612, not Prague. Short description made precise.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Music of the Spheres",
+  "fit": "minor",
+  "notes": "The original sets the visit in Prague; Kepler lived and published in Linz from 1612. 'Proved' Pythagoras overstates: the third law is proven, the harmonies are his interpretation. Rewritten from an assistant at Linz, with his mother's trial and the Earth's mi-fa-mi. Region corrected; short description corrected.",
+  "check": [
+   "Name of Kepler's assistant at Linz is not given in the poem (an unnamed figure)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an assistant at Linz: the false start of March and the confirmation in May, the rule of squares and cubes, the planets' songs written in notes, the Earth's mi-fa-mi, and the master's mother on trial as a witch; the Prague setting removed.",
+  "original_sha256": "e409735a8c93c0f9d5825b3115575590683cb1cef2db9cf0b5de1d5ac42df83d",
+  "reviewed": "2026-12-05"
+ },
+ "2530": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Virginia",
+     "corrected": "Virginia (Point Comfort, now Hampton)"
+    },
+    "description": {
+     "original": "A Dutch ship lands the first enslaved Africans at Point Comfort — twenty souls traded for food, the quiet beginning of America's wound.",
+     "corrected": "In late August 1619 the English privateer White Lion, under a Dutch commission, lands about twenty Africans taken from a Portuguese slave ship at Point Comfort, Virginia; they are traded for food."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the White Lion was English with a Dutch letter of marque; 'first' is hedged, since Africans are reported in Virginia earlier.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The White Lion",
+  "fit": "minor",
+  "notes": "The original calls it a Dutch ship; it was English, sailing under a Dutch commission. 'First enslaved Africans' is hedged, since Africans are reported in Virginia earlier in 1619 and were in Spanish America long before. The legal status (slave or servant) is noted as debated. Rewritten from one of the captives. Region narrowed; short description corrected.",
+  "check": [
+   "Early 1619 muster reported to list 32 Africans in Virginia (source and reliability to confirm)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a captive woman of Ndongo: the war at home, baptism and the ship at Luanda, the sickness on the sea, the attack by two strange ships, Point Comfort, the sale for food, and her refusal to forget her own names.",
+  "original_sha256": "105bf0a73d660be4076a3ffa04bf0db57d8158e4d70a0929178426f145e9263f",
+  "reviewed": "2026-12-05"
+ },
+ "2531": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "The Atlantic",
+     "corrected": "Atlantic crossing (Plymouth, England, to Cape Cod)"
+    },
+    "description": {
+     "original": "A hundred Pilgrims cross the Atlantic in a leaky ship — half will die the first winter, but the Compact they sign will outlive them all.",
+     "corrected": "The Mayflower sails from Plymouth in September 1620 with 102 passengers, Leiden Separatists and others; before landing at Cape Cod forty-one men sign the Compact, and about half the passengers die the first winter."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (102 passengers, not all Separatists; forty-one signers).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Mayflower Sails",
+  "fit": "minor",
+  "notes": "The original fits in outline, but it treats all passengers as Separatists (fewer than half were from the Leiden church) and says 'blown to New England' where shoals turned them back and their motives are debated. 'Government by consent' is hedged. Rewritten from a hired servant. Region narrowed; short description corrected.",
+  "check": [
+   "Number of Leiden congregation members among the 102 passengers (counts differ by definition)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a hired servant: the leaking Speedwell, the crowded tween-deck, the storm and the cracked beam, the birth and the death at sea, the shoals off Cape Cod, the compact signed by the men, and the first winter's graves.",
+  "original_sha256": "2dcf5691eb2612299a05755ef50394977fdb4318d47e664e748e2244c287cfbe",
+  "reviewed": "2026-12-05"
+ },
+ "2532": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Prague",
+     "corrected": "Bohemia (White Mountain, west of Prague)"
+    },
+    "description": {
+     "original": "Catholic armies crush the Bohemian rebels at White Mountain in two hours — and Bohemia's Protestant hopes die for three centuries.",
+     "corrected": "On 8 November 1620 the Catholic League army under Tilly and the imperial army under Bucquoy rout the Bohemian estates at White Mountain near Prague in an hour or two; twenty-seven rebel leaders are executed in 1621."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (both Catholic armies, the executions of 1621).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The White Mountain",
+  "fit": "minor",
+  "notes": "The original names only Tilly; the imperial army under Bucquoy fought beside the League army. 'Czech language driven underground for centuries' is a nationalist simplification now debated. Rewritten from a Prague burgher. Region narrowed; short description corrected.",
+  "check": [
+   "Army sizes at White Mountain (estimates vary).",
+   "Role of Dominic of Jesus and Mary in the battle (later Catholic accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Prague burgher: the November morning, the short battle, the flight of the Winter King, the executions of June 1621 with twenty-seven men, the heads on the bridge tower, and the choice between conversion and exile.",
+  "original_sha256": "a29679703b1bd4f429d9269a7311e748cb6c43f86b80251bca9cb49410379002",
+  "reviewed": "2026-12-05"
+ },
+ "2533": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London)"
+    },
+    "description": {
+     "original": "Francis Bacon publishes his call for a new science built on experiment, not ancient authority — the workshop replaces the cathedral.",
+     "corrected": "Francis Bacon publishes the Novum Organum in 1620, calling for knowledge built on organised observation and experiment rather than ancient authority, and naming the Idols that mislead the mind."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise; the cathedral and workshop metaphor removed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The New Organon",
+  "fit": "minor",
+  "notes": "The original gives 'torture nature for her secrets' as Bacon's own phrase; it is a later paraphrase, and the debate over his imagery is noted. 'Every peer-reviewed paper descends from Bacon' is overstated. His fall came in 1621. Rewritten from a Cambridge scholar. Region narrowed; short description corrected.",
+  "check": [
+   "Harvey's reported remark on Bacon (from John Aubrey)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cambridge scholar: the title page with the ship beyond the pillars, the four Idols, the call for experiments, the Chancellor's fall the next spring, and the scholar's own first trials; the 'torture' phrase removed as misattributed.",
+  "original_sha256": "89ed9c74b375d973dfd974c26776d3a713ba141baf53f04a36055e74fe6cbd88",
+  "reviewed": "2026-12-05"
+ },
+ "2534": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Plymouth",
+     "corrected": "Plymouth Colony (Patuxet; now Plymouth, Massachusetts)"
+    },
+    "description": {
+     "original": "The surviving Pilgrims share a harvest feast with their Wampanoag neighbors — three days of food and laughter after a year of burials.",
+     "corrected": "In autumn 1621 about fifty-three surviving Plymouth colonists hold a harvest celebration; Massasoit and some ninety Wampanoag men join them for three days and bring five deer. The 'First Thanksgiving' name comes later."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: about fifty-three survivors; the Thanksgiving name is nineteenth-century; 'laughter' dropped as unsourced.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The First Thanksgiving",
+  "fit": "minor",
+  "notes": "The original says fifty-one survivors; the usual count is about fifty-three. Tisquantum's presence at the feast is likely but not stated by Winslow. 'Within a generation' is hedged; King Philip's War came about fifty years later. Rewritten from a Wampanoag man with Massasoit. Region narrowed; short description corrected.",
+  "check": [
+   "Whether the Wampanoag were invited or came after hearing the colonists' gunfire (Winslow's letter is silent)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Wampanoag man with Massasoit: the empty town of Patuxet, the alliance of the spring, the gunfire of the fowlers, the five deer, three days of eating and games, Tisquantum between the two peoples, and the long memory after.",
+  "original_sha256": "7c528175e2be1ed1ef1caacac86c8fa3b52ddbdb960c6c2f6687efa4429d6886",
+  "reviewed": "2026-12-05"
+ },
+ "2535": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Paris",
+     "corrected": "France (Paris, the Les Halles quarter)"
+    },
+    "description": {
+     "original": "Jean-Baptiste Poquelin is born in Paris — the boy who will become Molière and teach France to laugh at itself.",
+     "corrected": "Jean Poquelin, the future Molière, is baptised at Saint-Eustache in Paris on 15 January 1622, son of a prosperous upholsterer who later buys a royal office; in 1643 he chooses the stage instead."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: only the baptism date is recorded, and the royal office came in 1631.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Molière Is Born",
+  "fit": "minor",
+  "notes": "The original calls his father 'upholsterer to the king' at the boy's birth; Jean Poquelin bought that office in 1631. The birth date is unknown; only the baptism is recorded. Rewritten from a market-quarter neighbour. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Molière attended the Jesuit Collège de Clermont (tradition, likely but not documented)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a market-quarter neighbour: the January baptism at Saint-Eustache, the upholsterer's shop, the boy who mimicked customers, the office bought for him, his choice of the stage, and the night burial; the anachronistic royal title at birth removed.",
+  "original_sha256": "d6220f3bdbebf0b59432b84a1b31133481319d95f62150e0aa3fa990a70b62f0",
+  "reviewed": "2026-12-05"
+ },
+ "2536": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Jamestown Massacre",
+     "corrected": "The Powhatan Attack of 1622"
+    },
+    "region": {
+     "original": "Virginia",
+     "corrected": "Virginia (English settlements along the James River)"
+    },
+    "description": {
+     "original": "Opechancanough's warriors strike the scattered settlements at dawn — a third of the colony dead in a single morning, trust dead for a century.",
+     "corrected": "On 22 March 1622 (English calendar) Opechancanough's warriors strike English settlements along the James River, killing 347 colonists, perhaps a quarter to a third of the colony; Jamestown is warned in time."
+    }
+   },
+   "reason": "Retitled (was 'The Jamestown Massacre'): Jamestown itself was warned, and 'massacre' is the colonists' term, now debated. Region narrowed; short description corrected (proportion hedged).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Powhatan Attack of 1622",
+  "fit": "minor",
+  "notes": "Retitled (was 'The Jamestown Massacre'): Jamestown itself was warned and not attacked in force, and 'massacre' is the English term now debated. Deaths were about a quarter to a third of the colony; 'poisoned wells' should be the poisoned wine at the 1623 peace talks. The warning youth's name is uncertain. Rewritten from an English servant upriver. Region narrowed; short description corrected.",
+  "check": [
+   "Identity and name of the youth who warned Richard Pace (Chanco or another).",
+   "Number of Powhatan dead at the 1623 poisoning (English claims of about 200 may be inflated)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an English servant upriver: the tobacco spreading over Powhatan land, the killing of Nemattanew, the ordinary morning, the sudden attack, the warning at Pace's, the dead counted, and the poisoned wine of the next year; the title and the 'poisoned wells' corrected.",
+  "original_sha256": "65a2e6dea6e5c52580b4894b9bbe2f7242cbd1e919dd1981c32f0fa0c933f878",
+  "reviewed": "2026-12-05"
+ },
+ "2537": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Constantinople",
+     "corrected": "Ottoman Empire (Istanbul; Yedikule, the Seven Towers)"
+    },
+    "description": {
+     "original": "The Janissaries murder the young Sultan Osman II — the first Ottoman sultan killed by his own soldiers — for trying to reform them.",
+     "corrected": "In May 1622 Janissaries and cavalry mutiny, depose seventeen-year-old Sultan Osman II and strangle him in the Seven Towers; he is usually called the first Ottoman sultan killed by his own subjects."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected (age seventeen; 'for trying to reform them' hedged as the soldiers' fear of a new army).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Sultan Strangled",
+  "fit": "minor",
+  "notes": "The original gives his age as eighteen; he was seventeen. 'A century before anyone tried again' is too strong, since Murad IV and the Köprülüs reformed within decades. The kafes name is later. Rewritten from a palace gardener. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Osman planned to raise a new army in Anatolia (contemporaries believed it; historians weigh the evidence differently)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a palace gardener: the young sultan's anger after Khotyn, the planned pilgrimage, the mutiny, the boy in a cart in the streets, the Seven Towers, the uncle brought out from confinement, and the vizier's own fall a year later.",
+  "original_sha256": "ec64722f805d19573a5ea4343bbb9ce2aa13c7c950f097d5696a71d879fab3e2",
+  "reviewed": "2026-12-05"
+ },
+ "2538": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "London",
+     "corrected": "England (London)"
+    },
+    "description": {
+     "original": "Shakespeare's friends publish his collected plays in the First Folio — rescuing eighteen of them, half his work, from oblivion.",
+     "corrected": "In late 1623 Shakespeare's fellow actors John Heminges and Henry Condell publish the First Folio of thirty-six plays, printed by the Jaggards; eighteen of the plays appear in print for the first time."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (editors, printers, publication late 1623).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The First Folio",
+  "fit": "minor",
+  "notes": "The original says the narrator bought it at 'the Blackfriars gate'; it was sold through the publishers in the book trade around St Paul's. 'Rescued from oblivion' is hedged to 'very probably lost'. Rewritten from an apprentice compositor. Region narrowed; short description corrected.",
+  "check": [
+   "Number of surviving copies (about 235 is the usual recent count; new finds continue)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an apprentice compositor: the actors' bundles of papers, the long setting of type, the proofs corrected on the press, the late Troilus, the engraved face, the first copies sold, and the plays that would otherwise have been lost.",
+  "original_sha256": "63a1c253ec40a4a9c1f431a3c1f32eef3d1568544f9931e263cab3b9fd6c2df2",
+  "reviewed": "2026-12-05"
+ },
+ "2539": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Amboyna",
+     "corrected": "Moluccas (Fort Victoria, Ambon; now Maluku, Indonesia)"
+    },
+    "description": {
+     "original": "The Dutch torture and execute English merchants on Amboyna for a plot that never existed — poisoning Anglo-Dutch friendship for a generation.",
+     "corrected": "In February and March 1623 the Dutch governor of Ambon tortures and tries English merchants and Japanese soldiers for an alleged plot to seize Fort Victoria; about twenty are beheaded. Whether a plot existed is still debated."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the existence of a plot is debated; Japanese soldiers and a Portuguese were also executed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Amboyna Massacre",
+  "fit": "minor",
+  "notes": "The original treats the plot as certainly invented; historians still disagree, so this is hedged. Nine or ten Japanese soldiers died, not 'a few'. The executions were inside or near the fort, not clearly 'on the beach'. Rewritten from a pardoned English survivor. Region narrowed; short description corrected.",
+  "check": [
+   "Exact place of the executions on Ambon.",
+   "Whether nine or ten Japanese were executed (sources differ)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a pardoned survivor: the Japanese soldier's questions, the arrests, the water torture, the confessions, the pardon by lot, the beheadings, and the uncertainty he admits; the certainty of no plot softened to his own word.",
+  "original_sha256": "b1d33b1bb29114cc6e9abb6fbadea4b9d1f39a85c0d3aaac707887b617527b98",
+  "reviewed": "2026-12-05"
+ },
+ "2540": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "West Africa",
+     "corrected": "West Central Africa (Ndongo and Matamba; now Angola)"
+    },
+    "description": {
+     "original": "Nzinga takes the throne of Ndongo and begins her forty-year defiance of Portuguese slavers — sitting on her servant's back rather than sit lower than a governor.",
+     "corrected": "Njinga Mbande becomes ruler of Ndongo in about 1624, two years after her famous embassy to Luanda, where she reportedly sat on a servant's back rather than on the floor; she resists Portuguese conquest for almost forty years."
+    }
+   },
+   "reason": "Region corrected: Ndongo and Matamba are in West Central Africa (now Angola), not West Africa. Short description corrected: the chair scene was during the 1622 embassy, before her accession; 'defiance of slavers' hedged.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Queen Nzinga",
+  "fit": "minor",
+  "notes": "The region was given as West Africa; Ndongo and Matamba lie in West Central Africa, now Angola. The chair scene took place during her 1622 embassy, before she became queen. 'Defied the slavers' and 'kept her people free' are hedged: she resisted Portuguese conquest but also sold captives herself. 'Undefeated' is overstated; she was driven from Ndongo. Rewritten from her interpreter. Region corrected; short description corrected.",
+  "check": [
+   "How much the chair scene was embellished in later sources (Cavazzi's account is the best known)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from her interpreter: the embassy to Luanda and the servant's back, the baptism, her brother's death and her claim, flight to Matamba, the alliances with the Imbangala and the Dutch, the peace of 1656, and the hard truth that she too traded captives.",
+  "original_sha256": "13b8c3619b24f15f8b23ee31b200e08d8191e802d4eea66e8c9c81233df705a0",
+  "reviewed": "2026-12-05"
+ },
+ "2541": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Brazil",
+     "corrected": "Portuguese Brazil (Salvador da Bahia)"
+    },
+    "description": {
+     "original": "A Dutch fleet seizes Salvador, Brazil's capital — the shock proves no empire's possessions are safe, and Holland's Brazilian dream begins.",
+     "corrected": "In May 1624 a Dutch West India Company fleet takes Salvador da Bahia, capital of Portuguese Brazil; a Spanish and Portuguese armada retakes it in 1625, but the Dutch return to Pernambuco in 1630."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (recapture in 1625; later Dutch Brazil in Pernambuco).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Salvador Taken",
+  "fit": "minor",
+  "notes": "The original's outline fits: about twenty-six ships, retaken within a year. 'Seized in a morning' compresses a two-day attack, and Pernambuco, not Bahia alone, was the greatest sugar region. Rewritten from a mill owner's daughter. Region narrowed; short description corrected.",
+  "check": [
+   "Size of the 1625 relief armada (figures of about 52 ships and 12,000 men are usual)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a mill owner's daughter: the sails in the bay, the night flight from the city, the bishop's camp, the idle mills, enslaved people slipping away, the great armada of 1625, and the Dutch returning to Pernambuco five years later.",
+  "original_sha256": "151baa2c7b353a8b3e1f8a4c5aa183b9f7319373c86762f5d446bc78ee41a542",
+  "reviewed": "2026-12-05"
+ },
+ "2542": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London; Westminster)"
+    },
+    "description": {
+     "original": "Charles I becomes king of England — handsome, devout, and convinced kings rule by divine right; his quarrels with Parliament begin at once.",
+     "corrected": "Charles I becomes king on 27 March 1625, aged twenty-four; he marries the Catholic Henrietta Maria, clashes at once with Parliament over money and Buckingham, and is crowned on 2 February 1626."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the coronation was on 2 February 1626, not in 1625.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Charles Takes the Throne",
+  "fit": "minor",
+  "notes": "The original places the coronation 'that spring day' in 1625; Charles was crowned on 2 February 1626, nearly a year after his accession, without his Catholic queen. Rewritten from a Westminster chorister. Region narrowed; short description corrected.",
+  "check": [
+   "The tradition that Charles wore white at his coronation (later accounts)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Westminster chorister: the old king's death in March, the plague summer and the quarrelling Parliament, the Catholic bride, and the February coronation with an empty place for the queen; the coronation date corrected.",
+  "original_sha256": "437d2102da03d8c5d971b7f2bb0018841658a9ba2a963c00087b5be71fce7664",
+  "reviewed": "2026-12-05"
+ },
+ "2543": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Manhattan",
+     "corrected": "New Netherland (Manhattan; now New York)"
+    },
+    "description": {
+     "original": "Dutch traders buy Manhattan from the Lenape for goods worth sixty guilders — a misunderstanding wrapped in a trade, on an island no one could imagine.",
+     "corrected": "In 1626 Dutch West India Company officials, usually said to be led by Peter Minuit, acquire Manhattan from Lenape people for goods worth sixty guilders, as reported in Pieter Schaghen's letter; the two sides likely understood the deal differently."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the sixty guilders is the documented figure, the Minuit attribution hedged.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Island Bargain",
+  "fit": "minor",
+  "notes": "The original's hedges are good, but it calls sixty guilders 'the legend' when it is the documented figure, while the beads are the legend. Its New Amsterdam wall is from 1653, not 1626. Rewritten from a Lenape elder. Region narrowed; short description corrected.",
+  "check": [
+   "Which Lenape group made the agreement (the Canarsee tradition is later)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Lenape elder: the Dutch fort, the gifts of kettles, axes and cloth, the Lenape sense of sharing the island, the Dutch paper, the later walls and wars, and the descendants far away; the 1653 wall placed in time.",
+  "original_sha256": "b84bfa2d5e00e464198da2856b93a911dc6ca9d663a098178b177d1c6e590006",
+  "reviewed": "2026-12-05"
+ },
+ "2544": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Papal States (Rome; the Vatican)"
+    },
+    "description": {
+     "original": "After 120 years of building, the new St. Peter's Basilica is consecrated — the grandest church in Christendom, an ocean of marble and song.",
+     "corrected": "Pope Urban VIII consecrates the new St. Peter's Basilica on 18 November 1626, 120 years after its foundation stone, after the work of many architects from Bramante to Michelangelo and Maderno."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (date; many architects; 'ocean of marble and song' dropped).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "St. Peter's Consecrated",
+  "fit": "minor",
+  "notes": "The original names four architects; there were many more over 120 years. Bernini's baldacchino was only begun, not 'rising over the altar', and his piazza did not yet exist. 'A hundred thousand souls' is unsupported, and 'nineteen popes' is closer to twenty. Rewritten from an old mason. Region narrowed; short description corrected.",
+  "check": [
+   "Size of the crowd at the 1626 consecration (no reliable figure found)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an old mason of the Fabbrica: the old basilica coming down, the long line of architects, Michelangelo's dome closed in his own boyhood, the nave and facade, the November consecration with the bronze canopy still in scaffolding, and the cost.",
+  "original_sha256": "74c295a40dfce691d3726dc50b285d0a4644a66c27cb78385f6a518bd54268f0",
+  "reviewed": "2026-12-05"
+ },
+ "2545": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1627 CE",
+     "corrected": "1627 to 1628 CE"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "France (La Rochelle, Aunis)"
+    },
+    "description": {
+     "original": "Richelieu's armies ring the Protestant stronghold of La Rochelle and starve it for fourteen months — the Huguenots keep their faith but lose their walls.",
+     "corrected": "Richelieu's royal army besieges the Protestant stronghold of La Rochelle from 1627, sealing the harbour with a great dike; English relief fails, and the starving city surrenders in October 1628 after about fourteen months."
+    }
+   },
+   "reason": "Date widened (siege 1627 to 1628). Region narrowed; short description made precise.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "La Rochelle Besieged",
+  "fit": "minor",
+  "notes": "The original's population of fifteen thousand falling to five thousand understates the usual estimate of about twenty-seven thousand; the narrator's relief boat is dropped. 'One religion soon enough' is hedged; the revocation came in 1685. Rewritten from a Rochelaise. Date widened, region narrowed, short description corrected.",
+  "check": [
+   "Population of La Rochelle before and after the siege (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Rochelaise: the English failure on Ré, the royal lines and the dike rising across the harbour, the English sails that never came close, the hunger, the mayor's stubbornness, the surrender, and the walls pulled down.",
+  "original_sha256": "b13bfc58b0116421fb647a5f7753951f594bc9bea703163c42631b04990d9426",
+  "reviewed": "2026-12-05"
+ },
+ "2546": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Parliament forces Charles I to sign the Petition of Right — no taxes without consent, no arbitrary prison; paper that will outlast the king.",
+     "corrected": "Parliament presents the Petition of Right in 1628, declaring no taxes without Parliament's consent, no imprisonment without cause shown, no forced billeting and no martial law in peace; Charles I assents on 7 June."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (assent on 7 June; billeting and martial law added).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Petition of Right",
+  "fit": "minor",
+  "notes": "The original says Coke 'drafted it' alone; he proposed the petition form and led a committee effort. The king gave the formula of assent rather than a signature, after an evasive first answer. Otherwise it fits. Rewritten from a gentleman imprisoned for refusing the Forced Loan. Region narrowed; short description corrected.",
+  "check": [
+   "Coke's exact share in the drafting (committee work)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Forced Loan refuser: his imprisonment without cause shown, the soldiers billeted on his tenants, the Commons debates, the king's first evasive answer, the formula of assent and the bonfires, and the dissolution of 1629.",
+  "original_sha256": "33e992d1a03073a52c251d71d465d584f45da536e2e0ffc6d689ba21b7e1405f",
+  "reviewed": "2026-12-05"
+ },
+ "2547": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London; printed at Frankfurt)"
+    },
+    "description": {
+     "original": "William Harvey publishes his proof that the heart pumps blood around the body in an endless circuit — fourteen centuries of Galen overturned.",
+     "corrected": "William Harvey publishes De Motu Cordis at Frankfurt in 1628, showing by experiment and calculation that the heart pumps the same blood around the body in a circuit, against Galen's teaching."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (Frankfurt printing; 'fourteen centuries' and Galen's view stated accurately).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Blood Circulates",
+  "fit": "minor",
+  "notes": "The original calls Galen's view 'ebb and flow' and gives a 'hundred thousand times a day' figure; Galen's scheme was blood made and consumed, and the beat count is modern. Harvey was the king's physician, but the book was printed in Frankfurt. Rewritten from a young physician at a demonstration. Region narrowed; short description corrected.",
+  "check": [
+   "Whether Harvey's printed figure was per half hour (De Motu Cordis chapter 9 reckons by the half hour)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young physician: the ligature on a porter's arm, the swelling veins, the valves pressed with a finger, the arithmetic of the ounces, the doubters in the College, and the missing link of the capillaries; the modern beat count removed.",
+  "original_sha256": "b25339f7e23714fb89bd2c3cf4486cc4795756043e396c454d6dc196376de6f7",
+  "reviewed": "2026-12-05"
+ },
+ "2548": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Holy Roman Empire (issued at Vienna; enforced at Augsburg and elsewhere)"
+    },
+    "description": {
+     "original": "The Catholic emperor orders Protestants to return all seized church lands — a victor's overreach that guarantees ten more years of war.",
+     "corrected": "Emperor Ferdinand II issues the Edict of Restitution on 6 March 1629, ordering Protestants to return church lands taken since 1552; the overreach helps unite his enemies, and the war goes on until 1648."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the war lasted nineteen more years, not ten.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Edict of Restitution",
+  "fit": "minor",
+  "notes": "The original's 'ten more years' should be nineteen (the war ended in 1648), and 'a hundred monasteries' understates the hundreds of properties claimed. France's open entry came in 1635, though Richelieu subsidised Sweden from 1631. Rewritten from an Augsburg schoolmaster. Region narrowed; short description corrected.",
+  "check": [
+   "Number of properties actually restored under the Edict (estimates vary widely)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Augsburg schoolmaster: the edict read in the square, the Lutheran pastors dismissed, the school closed, the commissioners with soldiers behind them, the Swedish landing the next year, and the long war after.",
+  "original_sha256": "0f7e8b349ee08dd37bf46d0e35555551469e36d0099d1b96949b7b6e03f660f1",
+  "reviewed": "2026-12-05"
+ },
+ "2549": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Massachusetts",
+     "corrected": "Massachusetts Bay Colony (Salem, Charlestown and Boston)"
+    },
+    "description": {
+     "original": "John Winthrop's Puritan fleet lands in Massachusetts Bay — \"a city upon a hill,\" a godly commonwealth the whole world will watch and argue over.",
+     "corrected": "John Winthrop's fleet of eleven ships brings roughly 700 to 1,000 Puritans to Massachusetts Bay in 1630 and founds Boston; his sermon warns that they shall be 'as a city upon a hill', watched and judged."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (fleet size estimate; the sermon's meaning).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The City on a Hill",
+  "fit": "minor",
+  "notes": "The original fits in outline, but it states as fact that the sermon was preached aboard the Arbella, which is debated, and it runs Boston, church and college together in the first winter. Rewritten from a Suffolk weaver's wife. Region narrowed; short description corrected.",
+  "check": [
+   "Number of colonists in the 1630 fleet (estimates of about 700 to 1,000)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Suffolk weaver's wife: the governor's sermon of love and judgement, the voyage, Salem's hungry welcome, the move to Charlestown and then Boston, the deaths of the first winter, and the warning hidden in the city on a hill.",
+  "original_sha256": "d49ae3192c87e92d5dd44effd832fcb25c25ce4a5d6e639bf7d824b6f8049c8f",
+  "reviewed": "2026-12-05"
+ },
+ "2550": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Pomerania (Peenemünde, Usedom; now Germany)"
+    },
+    "description": {
+     "original": "Gustavus Adolphus of Sweden lands in Germany with his modern army — the Lion of the North comes ashore praying, and the Thirty Years' War turns.",
+     "corrected": "Gustavus Adolphus of Sweden lands at Peenemünde on Usedom on 6 July 1630 (26 June, Swedish calendar) with about 13,000 men, entering the Thirty Years' War; tradition says he knelt to pray on the shore."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (place, date in both calendars, army size; the prayer marked as tradition).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Lion Lands",
+  "fit": "minor",
+  "notes": "The original mocks the Swedes as coming 'to be buried in Germany, like Christian of Denmark', but Christian IV survived his defeat and made peace in 1629. The kneeling prayer is a tradition from early accounts, hedged. 'Most modern army in Europe' and 'twelve years of war' are softened. Rewritten from a Pomeranian fisherman. Region narrowed; short description corrected.",
+  "check": [
+   "Earliest source for the prayer on the beach at Peenemünde."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Pomeranian fisherman: the Swedish sails off Usedom, the king kneeling on the sand as the story spread, the orderly landing, the imperial jibe of the snow king, the fall of Stettin, and the fisherman's doubt about foreign saviours.",
+  "original_sha256": "6505903296141ad77c6f31ad9ed59e019057a285ea151e4f919b1f8e8720a382",
+  "reviewed": "2026-12-05"
+ },
+ "2551": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Archbishopric of Magdeburg (Magdeburg on the Elbe; now Saxony-Anhalt, Germany)"
+    },
+    "description": {
+     "original": "Catholic troops sack Magdeburg and massacre twenty thousand — the Thirty Years' War's most infamous atrocity, a city wedded to fire.",
+     "corrected": "Catholic League and imperial troops under Tilly and Pappenheim storm Magdeburg on 20 May 1631; fire destroys almost the whole city and perhaps 20,000 people die, the worst atrocity of the Thirty Years' War."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (date, commanders; the 'wedding' phrase removed as a grim soldiers' joke).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Magdeburg Burns",
+  "fit": "minor",
+  "notes": "The original's narrator arrives with a 'relief column', but none came; Gustavus did not reach the city. The 'Magdeburg wedding' was a grim joke on the maiden of the city arms rather than a Protestant name, and the fire's cause is disputed. Rewritten from a survivor in the cathedral. Region narrowed; short description corrected.",
+  "check": [
+   "Death toll (about 20,000 is usual; figures vary).",
+   "Number of people who sheltered in the cathedral (about a thousand is often given)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a survivor in the cathedral: the months of siege and the promised Swedes, the morning assault, the plundering soldiers, the fire, the night in the cathedral, the bodies in the Elbe, and the uncertainty over who lit the fire; the relief column removed.",
+  "original_sha256": "ab883c1e2bfd6fbd313c2242fe30aec0250c8f2ca28fb69f6c2c5cc8181aa68d",
+  "reviewed": "2026-12-05"
+ },
+ "2552": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Electorate of Saxony (Breitenfeld, near Leipzig)"
+    },
+    "description": {
+     "original": "Gustavus Adolphus smashes Tilly's undefeated Catholic army at Breitenfeld — volley fire and mobile guns prove the new way of war in an afternoon.",
+     "corrected": "Gustavus Adolphus and his Saxon allies meet Tilly at Breitenfeld near Leipzig on 17 September 1631; the Saxons flee, but the Swedes hold and rout the Catholic army, the first great Protestant victory of the war."
+    }
+   },
+   "reason": "Region narrowed. Short description made precise (Saxon allies and their flight; 'in an afternoon' softened).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "Breitenfeld",
+  "fit": "minor",
+  "notes": "The original says Tilly was undefeated for a decade (he was rarely beaten, not never), that the battle was won 'in a single afternoon' (it lasted from about midday to evening), and that the road to Munich lay open (Gustavus went west first and reached Munich in May 1632). The Saxon rout is added. Rewritten from a Swedish conscript musketeer. Region narrowed; short description corrected.",
+  "check": [
+   "Army sizes and losses (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Swedish conscript musketeer: the dust and heat, the Saxons fleeing, Pappenheim's charges against musketeers set among the horse, Horn wheeling the left, the captured guns turned round, and the march west instead of to Munich; the 'single afternoon' claim softened.",
+  "original_sha256": "2081b23d597c29db366ee9fe4b0ac5f9eabb1cfadd028239f4250e533ec3db0e",
+  "reviewed": "2026-12-05"
+ },
+ "2553": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Amsterdam",
+     "corrected": "Dutch Republic (Amsterdam)"
+    },
+    "description": {
+     "original": "Twenty-five-year-old Rembrandt paints Dr. Tulp's anatomy lesson — and Amsterdam learns his name overnight.",
+     "corrected": "Rembrandt, aged twenty-five or twenty-six and newly settled in Amsterdam, paints the surgeons' guild group portrait The Anatomy Lesson of Dr. Nicolaes Tulp in 1632; it helps establish him as the city's leading portraitist."
+    }
+   },
+   "reason": "Region narrowed. Short description corrected: the painting consolidated a growing reputation rather than making his name 'overnight'.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2514-2553 (delegated run)"
+  },
+  "title": "The Anatomy Lesson",
+  "fit": "minor",
+  "notes": "The original says the painting 'made his name overnight' and was 'unveiled'; it consolidated a reputation already growing and hung in the guild's rooms. 'One peering over his spectacles' is not in the painting, and 'the whole Enlightenment in embryo' is anachronistic. Rewritten from the guild's beadle. Region narrowed; short description corrected.",
+  "check": [
+   "Date of the public anatomy (31 January 1632 is usual; 16 January is also given)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the guild's beadle: the hanged robber brought in from the gallows, the paying crowd, Doctor Tulp lifting the tendons of the arm, the surgeons paying to be painted, the young painter from Leiden, and the finished picture in the guild room.",
+  "original_sha256": "08f5ef40dbbfe5a40ad92ef6dd05b6056b6799471705c2129df33d89905c36dc",
+  "reviewed": "2026-12-05"
  }
 }
