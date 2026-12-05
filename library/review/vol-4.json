@@ -10852,6 +10852,1116 @@
   "original_sha256": "961dc9a2ab54bf6565b433d8edeb548a2b7982d94bfdd22e6b23e5a9cfbcc795",
   "reviewed": "2026-12-04"
  },
+ "2434": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Flanders",
+     "corrected": "Duchy of Cleves (Duisburg, now Germany); Mercator was born in Flanders"
+    },
+    "description": {
+     "original": "Mercator publishes his world map with the projection that will guide sailors for centuries.",
+     "corrected": "In Duisburg, the Flemish mapmaker Gerard Mercator prints an eighteen-sheet world map whose projection turns a constant compass bearing into a straight line; seamen adopt it only slowly."
+    }
+   },
+   "reason": "Region corrected to the place of publication; short description hedged on adoption.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The World Remapped",
+  "fit": "minor",
+  "notes": "Original poem calls the fifteen sixty-nine wall map 'that first great atlas'; it is a wall map on eighteen sheets, and Mercator's Atlas appeared only in fifteen ninety-five, after his death. It also implies sailors used it at once; adoption took decades. Region 'Flanders' corrected: the map was made and printed in Duisburg, Duchy of Cleves; Mercator was Flemish-born. Rewritten from an old pilot's view.",
+  "check": [
+   "Exact list of surviving copies of the 1569 map (commonly given as three or four)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an old Flemish pilot who distrusts and then studies the new chart: the swelling north, the straight compass line, the doubt that a flat sheet can hold a round world, and the slow habit of trust.",
+  "original_sha256": "43656be204af92d9e93730c3fd44f985754848ee2ea2572d2f2516bd43cded00",
+  "reviewed": "2026-12-05"
+ },
+ "2435": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Cyprus",
+     "corrected": "Cyprus (Nicosia and Famagusta)"
+    },
+    "description": {
+     "original": "Ottoman troops take Nicosia; Venice's Cyprus begins to crumble in blood.",
+     "corrected": "An Ottoman army storms Venetian Nicosia on 9 September 1570 after a seven-week siege; Famagusta holds out until August 1571, and Venice gives up Cyprus in 1573."
+    }
+   },
+   "reason": "Short description gives the dates and the outcome. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Island Falls",
+  "fit": "minor",
+  "notes": "Original poem gives 'twenty thousand dead' as fact; this is a figure from Christian accounts and cannot be checked. It also folds Bragadin's death (August fifteen seventy-one) into the year of Nicosia without saying so. 'The sea's red shore' is weak. Rewritten from a Greek Orthodox villager, whose view of Venetian rule was mixed. Region narrowed.",
+  "check": [
+   "Death toll at Nicosia (contemporary figures about twenty thousand, unverified).",
+   "Exact date of Bragadin's execution (usually given as mid-August 1571)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Greek Orthodox farmer outside Nicosia: the new star-shaped walls, the Latin lords he did not love, the storming in September, the captives taken to the ships, and his uncertainty about what the new masters would mean for his church.",
+  "original_sha256": "7691e85cc45dc3996f1a4b0d63ad0c751f35be872f195e7f232bf6afe749b54d",
+  "reviewed": "2026-12-05"
+ },
+ "2436": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "India (Delhi, Mughal Empire)"
+    },
+    "description": {
+     "original": "Humayun's tomb rises in Delhi — the first great Mughal garden-tomb, model for the Taj.",
+     "corrected": "Humayun's tomb is completed in Delhi around 1570: the first Mughal garden-tomb on this scale, designed by Mirak Mirza Ghiyas, and a forerunner of the Taj Mahal. Who paid for it is debated."
+    }
+   },
+   "reason": "Short description hedges the patron and the construction dates. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Tomb of the Father",
+  "fit": "minor",
+  "notes": "Original poem says plainly 'his widow built it'; patronage is debated (Bega Begum is the traditional patron, some credit Akbar, and later writers confuse her with Hamida Banu Begum). 'Model for the Taj' kept as a hedged influence. Construction dates disputed; date left as 1570 CE as the usual completion. Rewritten from a craftsman's view. Region narrowed.",
+  "check": [
+   "Patron of the tomb (Bega Begum or Akbar) and the source behind each attribution.",
+   "Exact start year of construction (1562, 1565 or later)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a stonecutter from Herat working under Mirak Mirza Ghiyas: the red stone of India and white marble, the double dome, the four water channels of paradise, the widow who comes to watch, and the dead king's fall on the library stairs.",
+  "original_sha256": "62f35d78a4542dc3106b361ae566251c1d60a8d1e3a17481728ec5d135984174",
+  "reviewed": "2026-12-05"
+ },
+ "2437": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mediterranean",
+     "corrected": "Gulf of Patras, off western Greece (Ionian Sea)"
+    },
+    "description": {
+     "original": "At Lepanto the Holy League smashes the Ottoman fleet — the sea's greatest galley battle.",
+     "corrected": "On 7 October 1571 the Holy League's fleet under Don John of Austria destroys most of the Ottoman fleet off Lepanto, the largest galley battle of the age; the Ottomans rebuild within a year."
+    }
+   },
+   "reason": "Short description adds date, commander and the debated outcome. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Cross Against the Crescent",
+  "fit": "minor",
+  "notes": "Original poem puts Don John on the 'Christian left'; he commanded the centre (Barbarigo held the left, Doria the right). 'The Turks broke by noon' is wrong; the battle began around midday and lasted into the afternoon. 'Thirty thousand dead' is stated as fact. 'The Ottoman no more' is false; the fleet was rebuilt within a year. Rewritten from a captive oarsman on the Ottoman side.",
+  "check": [
+   "Casualty figures on both sides (estimates vary widely).",
+   "Number of Christian galley slaves freed (often about twelve thousand)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Christian captive rowing on an Ottoman galley: the morning prayers on both fleets, the floating fortresses of the galleasses, the boarding, the chains struck off, and the knowledge that the sultan will build again.",
+  "original_sha256": "9e8afd87ba9609667dd470e7d9612ef62e285d4b4e130731318cb89e1e78ad1d",
+  "reviewed": "2026-12-05"
+ },
+ "2438": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Pearl of the Orient",
+     "corrected": "The Far Anchor"
+    },
+    "region": {
+     "original": "Philippines",
+     "corrected": "Philippines (Manila, Luzon)"
+    },
+    "description": {
+     "original": "Legazpi founds Manila, the far anchor of Spain's Pacific empire.",
+     "corrected": "On 24 June 1571 Miguel López de Legazpi founds Spanish Manila on the site of Rajah Sulayman's trading town; it becomes the Asian end of the Manila galleon trade."
+    }
+   },
+   "reason": "Title 'Pearl of the Orient' is a much later nickname; replaced with a phrase from the short description. Region narrowed; short description adds the date and Rajah Sulayman.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Far Anchor",
+  "fit": "minor",
+  "notes": "Original title and poem use 'Pearl of the Orient', a much later nickname. 'Saw the walls rise high' is anachronistic: the stone walls of Intramuros date from the fifteen nineties. The galleon trade was only beginning. Title changed to The Far Anchor (from the short description). Region narrowed.",
+  "check": [
+   "Exact date of the first Manila galleon carrying Chinese goods to Acapulco (usually given as 1572 or 1573)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Tagalog boatman: the burned stockade of Rajah Sulayman, the Spaniards with their written law, the friars, the Chinese junks, and the first talk of a great ship to the east.",
+  "original_sha256": "5ef26869c8fe0c51ddcc707667c051fd74a9efd3ed60a9e4e8414666f2d24c9b",
+  "reviewed": "2026-12-05"
+ },
+ "2439": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris, then provincial cities)"
+    },
+    "description": {
+     "original": "On St. Bartholomew's Day, Catholics massacre thousands of Huguenots in Paris — the wedding of blood.",
+     "corrected": "Days after the Paris wedding of Margaret of Valois and Henry of Navarre, the killing of Coligny on 24 August 1572 sets off the massacre of Huguenots in Paris and other cities; who ordered it is still debated."
+    }
+   },
+   "reason": "Short description adds the date, the provinces and the dispute over responsibility. Region extended.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Wedding of Blood",
+  "fit": "minor",
+  "notes": "Original poem places the killing 'in Paris, on the hill' (no basis) and gives 'thousands' without range. It omits the provincial killings and the dispute over who ordered it. Rewritten from a Protestant artisan in Paris. Region extended to include the provinces.",
+  "check": [
+   "Death toll in Paris and in France (wide range in the literature)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Huguenot bookbinder: the wedding at the cathedral door, the admiral shot from a window, the tocsin at night, white crosses on Catholic sleeves, neighbours turned killers, and his escape by the river.",
+  "original_sha256": "71801fcc7ca39386e12db73ad5cba593d4b84194673d14bc0ebfecf1d090b9d7",
+  "reviewed": "2026-12-05"
+ },
+ "2440": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Russia",
+     "corrected": "Russia (Molodi, about sixty kilometres south of Moscow)"
+    },
+    "description": {
+     "original": "At Molodi, Russia crushes the Crimean Tatars' last great raid toward Moscow.",
+     "corrected": "Over several days in late July and early August 1572, a Russian army at Molodi, south of Moscow, turns back Khan Devlet Giray's great Crimean invasion; raids continue, but the Volga conquests are secured."
+    }
+   },
+   "reason": "Short description no longer calls it the last raid (Moscow was raided again in 1591). Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Horde Broken",
+  "fit": "minor",
+  "notes": "Original poem says 'the battle wasn't long'; it lasted several days. It calls this 'the last great raid toward Moscow'; there was another in fifteen ninety-one. 'Forty thousand' is one estimate among several. Rewritten from a musketeer inside the gulyay-gorod. Short description and region corrected.",
+  "check": [
+   "Size of the Crimean army (estimates vary from about forty thousand to over one hundred thousand).",
+   "Heinrich von Staden's claim to have been present."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Russian musketeer: the memory of Moscow burning the year before, the shield-walls on carts, days of charges, the hunger and thirst inside, the captured murza, and the khan's retreat.",
+  "original_sha256": "39ed8e7a55d95d978eee120dbeb6ae2c351d32faca9235d3a49bc8dad96df106",
+  "reviewed": "2026-12-05"
+ },
+ "2441": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Last Shogun Falls",
+     "corrected": "The Last Ashikaga Leaves Kyoto"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Kyoto and Makishima)"
+    },
+    "description": {
+     "original": "Oda Nobunaga drives out the Ashikaga shogun; Japan's warring age tilts toward union.",
+     "corrected": "Oda Nobunaga expels Ashikaga Yoshiaki, the fifteenth Ashikaga shogun, from Kyoto in 1573; the shogunate is usually dated as ending then, though Yoshiaki keeps the title until 1588."
+    }
+   },
+   "reason": "Title misled (not the last shogun of Japan); short description adds the debated end date. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Last Ashikaga Leaves Kyoto",
+  "fit": "minor",
+  "notes": "Original title 'The Last Shogun Falls' misleads (the Tokugawa shogunate followed from sixteen oh three) and the poem says Nobunaga 'would claim the Chrysanthemum throne', which he never sought. The end date of the shogunate is debated (fifteen seventy-three or fifteen eighty-eight). Title, short description and region corrected; poem rewritten.",
+  "check": [
+   "Exact day of Yoshiaki's surrender at Makishima (Genki 4, seventh month)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an old guard of the shogun's palace in Kyoto: the hollow office, Nobunaga's written rules, the failed call to Takeda Shingen, the surrender at Makishima, and the shogun leaving with his title but without his city.",
+  "original_sha256": "fc631f16141d10547946ffb4216833fd4333c9254d2022eaefcc618709acdb32",
+  "reviewed": "2026-12-05"
+ },
+ "2442": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1574 CE",
+     "corrected": "1573 CE"
+    },
+    "region": {
+     "original": "Bolivia",
+     "corrected": "Viceroyalty of Peru (Potosí, Charcas; now Bolivia)"
+    },
+    "description": {
+     "original": "Viceroy Toledo chains the Andes to Potosí with the mita labor draft; silver flows, villages empty.",
+     "corrected": "In 1572 to 1573 Viceroy Francisco de Toledo turns the Andean labour turn into the Potosí mita, a forced draft of about thirteen thousand men a year; silver output soars and highland villages empty."
+    }
+   },
+   "reason": "Date set to 1573 (the draft was organised 1572-1573; ordinances 1574). Region given its colonial name. Short description adds scale.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Draft of the Mines",
+  "fit": "minor",
+  "notes": "Original poem implies mercury poisoned the miners' breath in the mines; the worst mercury exposure was in the refining mills, while mine workers suffered accidents, cold and lung disease. 'While the empire slept' is vague. Date given as 1574; the draft was organised in 1572 to 1573 and its ordinances followed in 1574, so the YAML date is set to 1573 CE with the range explained. Region corrected to Potosí in the Viceroyalty of Peru.",
+  "check": [
+   "Annual number of mita workers (commonly about thirteen thousand five hundred; figures vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Quechua wife: the official reading the list, the long walk to the red mountain, the family's food carried with them, the mills where the mercury fumes rise, and the village emptying as people run away.",
+  "original_sha256": "01456827c71b3033faac15f770929ad794fc0dec8daad8bfab5145b168a794c2",
+  "reviewed": "2026-12-05"
+ },
+ "2443": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Shitaragahara, near Nagashino Castle, Mikawa)"
+    },
+    "description": {
+     "original": "At Nagashino, Nobunaga's musket lines shred the Takeda cavalry — the gun beats the sword.",
+     "corrected": "On 28 June 1575 at Nagashino, Oda Nobunaga and Tokugawa Ieyasu use fences and massed arquebuses to crush Takeda Katsuyori's attacks; the famous rotating volley fire is now disputed."
+    }
+   },
+   "reason": "Short description hedges the volley-fire story and adds date and allies. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Guns Win",
+  "fit": "minor",
+  "notes": "Original poem states 'three thousand guns in rotating ranks' as fact; the number (one thousand or three thousand) and the rotating volley are disputed. It also opposes 'the finest cavalry' to guns, but the Takeda also had guns and many fought on foot. 'Forevermore' overstates. Rewritten from a foot gunner. Region narrowed.",
+  "check": [
+   "Number of allied arquebuses (one thousand or three thousand) and the volley-fire question."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an ashigaru gunner: digging posts in the rain season, loading drill, the Takeda banners, the horsemen and foot soldiers coming at the fence, the smoke and noise, and the names of the dead generals called out afterwards.",
+  "original_sha256": "3f9d57243cbe6ca3005811509e8338b32980968c48de3d57020e90ea104931eb",
+  "reviewed": "2026-12-05"
+ },
+ "2444": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "India",
+     "corrected": "Mughal India (Fatehpur Sikri, near Agra)"
+    },
+    "description": {
+     "original": "At Fatehpur Sikri, Akbar opens the Ibadat Khana — a hall where every faith is invited to argue before the emperor himself.",
+     "corrected": "In 1575 Akbar builds the Ibadat Khana at Fatehpur Sikri for Thursday-night religious debates, at first among Muslim scholars only; their quarrels weaken the ulama's authority."
+    }
+   },
+   "reason": "Short description corrected: non-Muslims were admitted only from about 1578 (see 2445). Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The House of Worship",
+  "fit": "minor",
+  "notes": "Original poem puts a Brahmin, a Jesuit and a Jain monk at the opening in fifteen seventy-five; the first debates were among Muslims, non-Muslims came from about fifteen seventy-eight, and the Jesuits only in fifteen eighty. 'Marble floor' and 'every god on earth' are not supported; the building's site is unknown. Rewritten around the Muslim debates of fifteen seventy-five, leaving the multi-faith debates to entry 2445. Region narrowed.",
+  "check": [
+   "Location of the Ibadat Khana within Fatehpur Sikri (unidentified)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lamp-bearer at the first Thursday debates: the four sides of the hall for nobles, scholars, sayyids and Sufis, the scholars' quarrels over seats and law, and the emperor who listens and grows impatient.",
+  "original_sha256": "f682471e0e3f40bca7f5803ed6aae1aa142fa2884bfe993a928cb42aa2a750fc",
+  "reviewed": "2026-12-05"
+ },
+ "2445": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1575 CE",
+     "corrected": "c. 1578 to 1582 CE"
+    },
+    "region": {
+     "original": "Mughal India",
+     "corrected": "Mughal India (Fatehpur Sikri, near Agra)"
+    },
+    "description": {
+     "original": "Night after night at the Ibadat Khana, scholars of four faiths argue before Akbar — and the traveler listens to the world argue with itself.",
+     "corrected": "From about 1578 to 1582 Akbar opens the Ibadat Khana to Shia scholars, Hindus, Jains, Zoroastrians and, from 1580, Jesuits from Goa; the debates feed his policy of 'peace with all'."
+    }
+   },
+   "reason": "Date moved to the span of the multi-faith debates (non-Muslims came from about 1578; Jesuits 1580). Short description corrected. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The House of Debate",
+  "fit": "minor",
+  "notes": "Original poem is a reasonable picture but sets the multi-faith debate in fifteen seventy-five; non-Muslims came from about fifteen seventy-eight and the Jesuits in fifteen eighty. The short description's 'four faiths' undercounts, and the poem's 'he wanted one faith for all his people' states a debated reading of Akbar as fact. Date moved to the span of the debates; poem rewritten from an interpreter's view. Region kept.",
+  "check": [
+   "Year non-Muslims were first admitted to the Ibadat Khana (1578 or 1579).",
+   "Date of Hiravijaya Suri's arrival (1582 or 1583)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an interpreter turning Portuguese and Latin into Persian: the Jesuits with their gilded Bible, the Brahmin, the Jain monk with his cloth, the Zoroastrian fire, the scholars' anger, and the emperor who kisses the book and does not convert.",
+  "original_sha256": "72ccd0aa0ed3f2ef1b56992af9bede40b016ca247fc3e8a7b0881cf4dc8b24d2",
+  "reviewed": "2026-12-05"
+ },
+ "2446": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Antwerp",
+     "corrected": "Southern Netherlands (Antwerp, Brabant)"
+    },
+    "description": {
+     "original": "Unpaid Spanish troops sack Antwerp for three days, burning its city hall — and turning the whole Netherlands against Spain for good.",
+     "corrected": "On 4 November 1576 unpaid, mutinous Spanish troops sack Antwerp for about three days, killing thousands and burning its city hall; the provinces unite against Spain in the Pacification of Ghent days later."
+    }
+   },
+   "reason": "Short description adds the date and replaces 'for good' (the union soon broke). Region given its province.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Spanish Fury",
+  "fit": "minor",
+  "notes": "Original poem fits its event but puts the dead at 'a thousand', well below most estimates, and says the Dutch would 'remember the price forever' as if the break were final; unity in the Pacification of Ghent broke within a few years and the south was reconquered. Death toll varies by source. Rewritten from a merchant's clerk. Short description hedged; region narrowed.",
+  "check": [
+   "Death toll (estimates from about 2,500 to 8,000)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk in a merchant house: the mutineers pouring from the citadel, the burning city hall, the torture for hidden coin, the counting books burned, and the news of the Ghent agreement a few days later.",
+  "original_sha256": "a8273481a22f09b3ed65e96f2b4997816420da3ae7d4173508f045bd5afba9e4",
+  "reviewed": "2026-12-05"
+ },
+ "2447": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Denmark",
+     "corrected": "Denmark (island of Hven in the Øresund, now Ven, Sweden)"
+    },
+    "description": {
+     "original": "On a Danish island, Tycho Brahe raises Uraniborg — the grandest observatory of the age — and maps the heavens by naked eye alone.",
+     "corrected": "On 8 August 1576 Tycho Brahe lays the foundation of Uraniborg on the Danish island of Hven; there his team makes the most precise naked-eye observations before the telescope, later used by Kepler."
+    }
+   },
+   "reason": "Short description adds the date and Kepler. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Star Castle",
+  "fit": "minor",
+  "notes": "Original poem fits its event well. It places Tycho's tame moose 'drunk in the stairwell' at Uraniborg; the story, told by his biographer Gassendi, puts the moose's fatal beer and fall at Landskrona castle on the mainland. 'Maps the heavens by naked eye alone' is fair (no telescopes until 1608 to 1609). Rewritten from an assistant's view with the instruments and Sophie Brahe. Region narrowed: Hven was Danish then and is Swedish now.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student assistant: the island in the strait, the great brass quadrant on the wall, calling the time while another reads the scale, the lord's metal nose, the peasants' labour, and the patient numbers that later outlive the castle.",
+  "original_sha256": "7f3c167b605418b05b251af7ed290d4ccb853146b7d8ab9cc13b0529478e03d9",
+  "reviewed": "2026-12-05"
+ },
+ "2448": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Plymouth",
+     "corrected": "England (Plymouth, Devon)"
+    },
+    "description": {
+     "original": "Francis Drake slips out of Plymouth with five small ships, bound to circle the globe through seas Spain claims as its own.",
+     "corrected": "On 13 December 1577 Francis Drake sails from Plymouth with five small ships into seas Spain claims; he returns in 1580 as the first English captain to sail around the world, though that was probably not the original plan."
+    }
+   },
+   "reason": "Short description hedges the original plan and adds the date and outcome. Region given its country.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "Drake Sails Into the Unknown",
+  "fit": "minor",
+  "notes": "Original poem says Drake meant to go 'around the bottom of the world and up the far side'; whether the circumnavigation was planned from the start is doubtful. 'Sailed for the sheer joy of the taking' flattens his religious and commercial motives. Rewritten from a ship's boy who knows only the cover story. Region narrowed; short description hedged.",
+  "check": [
+   "Exact number of men who sailed (usually about 160 to 170).",
+   "Original purpose of the voyage."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a ship's boy: the false start in the November storm, the cover story of Alexandria, the gentlemen and the sailors, the cold sea in December, and the rumour of where they are really going.",
+  "original_sha256": "0930c5ca154bf26c6afaee7f10fe238641f689339a43ffda73f3bed93917fc37",
+  "reviewed": "2026-12-05"
+ },
+ "2449": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "The Skies",
+     "corrected": "Skies over Europe and beyond (observed from Hven, Tübingen, Istanbul and elsewhere)"
+    },
+    "description": {
+     "original": "A great comet blazes over Europe for months; Tycho Brahe's measurements prove it flies far beyond the moon — and the old heavens crack.",
+     "corrected": "The great comet of November 1577 to January 1578 shows no parallax in Tycho Brahe's careful measurements: it lies beyond the moon, against Aristotle's unchanging heavens and the solid planetary spheres."
+    }
+   },
+   "reason": "Short description adds the visibility dates and the spheres. Region made precise.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Great Comet",
+  "fit": "minor",
+  "notes": "Original poem fits its event, but the comet was visible for about two and a half months rather than 'months', and Tycho's 'hand shaking' is invented. Rewritten with two voices (a preacher and an astronomer) to show how prophecy and measurement met. Region 'The Skies' kept but made precise about where it was observed. Short description adjusted.",
+  "check": [
+   "Exact first and last dates of naked-eye visibility (about 1 or 2 November 1577 to late January 1578)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as two voices: a German preacher reading the comet as God's rod of warning, and an astronomer on a cold roof finding no parallax, so the comet must be beyond the moon, and the spheres must break.",
+  "original_sha256": "6f1af441640f7ac24ed615eaca5b47a82996d735f48f7e3c92315ab4e0330c94",
+  "reviewed": "2026-12-05"
+ },
+ "2450": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Morocco (Wadi al-Makhazin, near Ksar el-Kebir)"
+    },
+    "description": {
+     "original": "At Alcácer Quibir, Portugal's young king and two rival sultans all die in one battle — and Portugal's throne falls vacant.",
+     "corrected": "On 4 August 1578 at Alcácer Quibir, King Sebastian of Portugal is killed, his ally al-Mutawakkil drowns and Sultan Abd al-Malik dies of illness; Portugal's crown passes to an old cardinal, then to Spain."
+    }
+   },
+   "reason": "Short description sets out how each ruler died and what followed. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Battle of Three Kings",
+  "fit": "minor",
+  "notes": "Original poem swaps the deaths: it says Sebastian drowned and 'the rival sultan died of his sickness'. In fact al-Mutawakkil drowned, Abd al-Malik died of illness during the battle, and Sebastian was killed fighting. It calls Abd al-Malik 'the old sultan' (he was about thirty-seven) and Philip 'old' (he was fifty-one). 'Body never found' is disputed; a body was identified. 'Twenty thousand Portuguese dead or taken' counts the whole army, including foreign troops. Rewritten from a captive. Region narrowed.",
+  "check": [
+   "Size of Sebastian's army and the number killed and captured.",
+   "Cause of Abd al-Malik's death (illness or poison)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Portuguese foot soldier taken captive: the long march in the heat, the king in his bright armour, the square that broke, the river, the news that all three kings were dead, and the ransom lists that bound Portugal's nobles to Morocco.",
+  "original_sha256": "659adf827cce510df92e1fafc255e36b2e8d7d36d03ea5f5ea5c03de5848fe2b",
+  "reviewed": "2026-12-05"
+ },
+ "2451": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Northern Netherlands (Utrecht)"
+    },
+    "description": {
+     "original": "Seven northern provinces swear the Union of Utrecht against Spain — the first stone of the Dutch Republic, signed with a pen in winter.",
+     "corrected": "On 23 January 1579 Holland, Zeeland, Utrecht and other northern provinces and cities sign the Union of Utrecht, a defensive alliance against Spain that later serves as the Dutch Republic's constitution."
+    }
+   },
+   "reason": "'Seven provinces' corrected (membership changed for years); 'first stone of the Republic' hedged. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Union of Utrecht",
+  "fit": "minor",
+  "notes": "Original poem says 'seven provinces' signed; the first signers were Holland, Zeeland, Utrecht, the Groningen Ommelanden and Gelderland delegates, and the membership changed for years. It calls the Union the 'first stone of a republic', a view historians debate since the signers still acknowledged Philip. Rewritten from a clerk copying the articles. Short description corrected.",
+  "check": [
+   "Exact list of signers on 23 January 1579 (Gelderland's delegates and the Ommelanden)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk making fair copies of the treaty: the cold room, the delegates arguing over taxes and faith, the thirteenth article on conscience, the prince's absence, and the men who still call Philip their lord.",
+  "original_sha256": "3ed597fe0f8ceb81c8ca2ebce4cb7d723e9d52f33b7a1acc33b94e1d6fb01ea5",
+  "reviewed": "2026-12-05"
+ },
+ "2452": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Iberia",
+     "corrected": "Portugal (Alcântara and Lisbon; Cortes at Tomar)"
+    },
+    "description": {
+     "original": "Philip II marches into Portugal and takes its throne — the two greatest seafaring empires now wear a single crown.",
+     "corrected": "Philip II of Spain claims the Portuguese crown, defeats the rival claimant António at Alcântara in August 1580, and is acclaimed king at Tomar in 1581; Spain and Portugal share one king until 1640."
+    }
+   },
+   "reason": "Short description adds the battle, the rival claimant and the length of the union. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "One Crown for Two Kingdoms",
+  "fit": "minor",
+  "notes": "Original poem says Philip 'did not even have to fight for it'; there was a battle at Alcântara and resistance in the Azores until 1583. 'This was the high-water mark of Spain' is opinion stated as fact. Rewritten from a Lisbon shipwright who backed the Prior of Crato. Region narrowed.",
+  "check": [
+   "Number killed at Alcântara (accounts vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Lisbon shipwright: the people's king António crowned in the street, Alba's veterans at the Alcântara bridge, the nobles who had already been bought, the new king's promises, and the islands still holding out.",
+  "original_sha256": "3985aa3f1aa2d7392ecb2cfb4cbaf3ee01d10c8df7fbbb23cda8898620614c50",
+  "reviewed": "2026-12-05"
+ },
+ "2453": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Rebel Netherlands (The Hague, States General)"
+    },
+    "description": {
+     "original": "The Dutch formally depose Philip II — the first modern republic is declared, and a king is unmade by paperwork.",
+     "corrected": "On 26 July 1581 the States General at The Hague adopts the Act of Abjuration, declaring that Philip II has forfeited his rule as a tyrant; they choose the Duke of Anjou instead, and the Republic follows only in 1588."
+    }
+   },
+   "reason": "Short description corrected: no republic was declared in 1581. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Dutch Say No More",
+  "fit": "minor",
+  "notes": "Original poem calls it 'the first time in the modern age that a people had fired their king' and says 'no more king'; the States General abjured Philip but had already chosen a new prince, Anjou, and the Republic dates from 1588. The crowd scene in The Hague is invented. Rewritten from a magistrate taking the new oath. Short description and region corrected.",
+  "check": [
+   "Drafters of the Act (authorship uncertain)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a town magistrate: the printed placard, the old oath to Philip and the new one, the argument that a prince exists for his people, the French duke chosen instead, and the uneasy sense of having broken something old.",
+  "original_sha256": "45584793eb7163466f02eb96e169e3f0932e98bd003a7a5dfefec6851ee21ee8",
+  "reviewed": "2026-12-05"
+ },
+ "2454": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1581 CE",
+     "corrected": "c. 1581 to 1582 CE"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Western Siberia (across the Urals to Qashliq on the Irtysh)"
+    },
+    "description": {
+     "original": "The Cossack Yermak leads a few hundred men over the Urals into Siberia — and opens a continent-sized land for Russia.",
+     "corrected": "Around 1581 to 1582 the Cossack Yermak leads several hundred men over the Urals and takes Qashliq, capital of Khan Kuchum, in October 1582; Russia's slow conquest of Siberia begins."
+    }
+   },
+   "reason": "Start year disputed (1579, 1581 or 1582); date given as a span. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "Across the Stone Belt",
+  "fit": "minor",
+  "notes": "Original poem says Russia 'doubled, tripled' at once and 'the continent gave way'; the conquest took sixty years and Yermak died in 1585. The start year is disputed (1579, 1581 or 1582). 'Five hundred' is a round figure. Rewritten from an oarsman. Date changed to the usual span; region narrowed.",
+  "check": [
+   "Start year of the expedition.",
+   "Size of Yermak's force (540 or about 840)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cossack oarsman: dragging the boats over the portage, the forest rivers, the arrows from the banks, the battle at the cape on the Irtysh, the empty capital, and the furs sent to the tsar to buy forgiveness.",
+  "original_sha256": "96b996ee30dff0715d3047705b419a51286ec4f1865365e78ad18e0ff083ec94",
+  "reviewed": "2026-12-05"
+ },
+ "2455": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ming China",
+     "corrected": "Ming China (empire-wide, directed from Beijing)"
+    },
+    "description": {
+     "original": "Zhang Juzheng folds every Ming tax into a single silver payment — steadying China's economy for a generation on foreign silver.",
+     "corrected": "Around 1581 the grand secretary Zhang Juzheng extends the Single Whip reform across Ming China, folding land tax and labour service into payments largely in silver; it grew from local experiments and was applied unevenly."
+    }
+   },
+   "reason": "Short description corrected: not every tax, not one man's invention, and uneven in practice. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Single Whip",
+  "fit": "minor",
+  "notes": "Original poem says Zhang 'did it with a brushstroke' and folded 'every tax' into one, ending grain levies and labour service; the reform grew over decades, was uneven, and did not abolish all grain or service. 'Granaries filled ... for a generation' overstates, and Zhang died in 1582. 'An ocean the Ming barely knew existed' is wrong; Chinese merchants traded at Manila. Rewritten from a county clerk. Region narrowed.",
+  "check": [
+   "Year by which the method was applied in most provinces."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a county clerk in the south: the new land survey, the old registers full of ghosts, the many duties folded into silver, the farmer who must sell grain to pay, and the foreign coins arriving through the ports.",
+  "original_sha256": "8447c7f8fcf29272bd3a9b3074acd9937bbe990fc57d83f4fc16da9084b2254e",
+  "reviewed": "2026-12-05"
+ },
+ "2456": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Rome (Papal States); adopted at once in Catholic Europe"
+    },
+    "description": {
+     "original": "Pope Gregory XIII cuts ten days from the calendar to fix its drift — Catholic Europe goes to sleep on October 4 and wakes on October 15.",
+     "corrected": "Pope Gregory XIII's calendar reform drops ten days to restore the equinox to its place at the Council of Nicaea: in Catholic lands Thursday 4 October 1582 is followed by Friday 15 October; Protestant and Orthodox lands change much later."
+    }
+   },
+   "reason": "Short description adds what the ten days corrected and the slow adoption. Region extended.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "Ten Days Vanish",
+  "fit": "minor",
+  "notes": "Original poem says the calendar had drifted 'since Julius Caesar's time'; the ten-day correction restored it to the time of the Council of Nicaea (325). 'England kept the old calendar for 170 years out of sheer spite' overstates and ignores other Protestant and Orthodox lands. Thursday and Friday are correct. Rewritten from a Roman notary. Region extended.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Roman notary: the papal bull read out, contracts with dates that never happen, the equinox and Easter, the Protestant mockery, and a notary's care to write both dates.",
+  "original_sha256": "582cb0f402a7a5d413caddb89413c2b72c9d6c2c6a41c59721327edc61f125fc",
+  "reviewed": "2026-12-05"
+ },
+ "2457": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Honnō-ji temple, Kyoto)"
+    },
+    "description": {
+     "original": "Betrayed at Kyoto's Honnō-ji temple, Oda Nobunaga takes his own life as the flames close in — and Hideyoshi seizes his chance.",
+     "corrected": "On 21 June 1582 Akechi Mitsuhide turns on his lord Oda Nobunaga at Kyoto's Honnō-ji temple; Nobunaga dies in the burning buildings, and Hideyoshi defeats Mitsuhide at Yamazaki eleven days later. Mitsuhide's motive is still debated."
+    }
+   },
+   "reason": "Short description adds the date, Yamazaki and the debated motive. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "Fire at Honnō-ji",
+  "fit": "minor",
+  "notes": "Original poem gives Nobunaga 'the blade, the poem', but no death poem is recorded, and says Hideyoshi 'made peace in a day'; the negotiation with the Mōri took about two days. 'The demon king' is a nickname from Nobunaga's own letter style and fits. Rewritten from a temple servant. Region narrowed.",
+  "check": [
+   "Number of Nobunaga's attendants at Honnō-ji (sources say a few dozen to about a hundred and fifty)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant of the temple: the lord's tea gathering the evening before, the sound of horses before dawn, Akechi's crest on the banners, the brief fighting, the fire, and the missing body.",
+  "original_sha256": "64d1f72d88842efaee2adfa54b40a47c59904b5cdf04c4d326eaa0a4a6e1703a",
+  "reviewed": "2026-12-05"
+ },
+ "2458": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Alba de Tormes, near Salamanca)"
+    },
+    "description": {
+     "original": "Teresa of Ávila — reformer of her order, author of the soul's Interior Castle — dies at Alba de Tormes.",
+     "corrected": "Teresa of Ávila, founder of the Discalced Carmelites and author of The Interior Castle, dies at Alba de Tormes on the night of 4 October 1582, the night Spain moves to the Gregorian calendar."
+    }
+   },
+   "reason": "Short description adds the date and the calendar change. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Mystic Dies",
+  "fit": "fits",
+  "notes": "Original poem fits its event and era; 'last words about going home' is a loose rendering of reported words; 'God walks among the pots and pans' is from her Book of Foundations. Poem rewritten from a young nun at her deathbed with the calendar change. Region narrowed.",
+  "check": [
+   "Exact wording of Teresa's last words (reported by witnesses at the canonisation process)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young nun at Alba de Tormes: the tired old mother back from Burgos, her plain talk and humour, the castle of the soul, the kitchen where God walks among the pots, and the night that was followed by a day ten days later.",
+  "original_sha256": "9d82d7b5c6751cae64d02613e7f1b5796b841e52bc7aeb4e44dc5518935eeb40",
+  "reviewed": "2026-12-05"
+ },
+ "2459": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Newfoundland",
+     "corrected": "Newfoundland (St. John's harbour)"
+    },
+    "description": {
+     "original": "Humphrey Gilbert plants the English flag at St. John's, claiming Newfoundland — England's first overseas territory — with turf and twig.",
+     "corrected": "On 5 August 1583 Sir Humphrey Gilbert claims St. John's harbour and Newfoundland for England with turf and rod, among fishing fleets of several nations; no colony follows, and Gilbert drowns on the way home."
+    }
+   },
+   "reason": "'England's first overseas territory' is debated; short description gives the date and outcome. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "England's First Claim",
+  "fit": "minor",
+  "notes": "Original poem fits its event, but 'thirty foreign fishermen' does not match the sources, which speak of many ships (about thirty-six) of several nations, English among them; and 'England's first overseas territory' is debated. Gilbert's last words are reported by Hayes and are kept with that attribution. Rewritten from a Portuguese fisherman. Region narrowed.",
+  "check": [
+   "Number of fishing ships in St. John's harbour (Hayes gives about thirty-six)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Portuguese fisherman: the English gentleman arriving among the fishing fleets, the turf and rod, the laws read in a language few understood, the cod drying on the flakes, and the news later of his ship lost.",
+  "original_sha256": "5cb24893b63ded4948f1bacd33ab79fd4ec8a5e0738d47504a96449e4c957f42",
+  "reviewed": "2026-12-05"
+ },
+ "2460": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Holland (Prinsenhof, Delft)"
+    },
+    "description": {
+     "original": "William of Orange, father of the Dutch revolt, is assassinated on his own staircase in Delft — but the cause survives him.",
+     "corrected": "On 10 July 1584 Balthasar Gérard, a Catholic answering Philip II's ban, shoots William of Orange in the Prinsenhof at Delft; the revolt continues under the States and William's son Maurice."
+    }
+   },
+   "reason": "Short description adds the date, the assassin and the ban. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Silent Falls",
+  "fit": "minor",
+  "notes": "Original poem says the pistol was 'bought with Spanish money'; the usual account is that Gérard bought it with money William's own household gave him (the Spanish reward was promised, and paid to his family afterwards). The wife 'screaming' is invented. Last words kept with a hedge. Rewritten from a servant on the stairs. Region narrowed.",
+  "check": [
+   "Number of bullets that struck William (accounts say two or three).",
+   "Wording of William's last words."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a household servant: the thin young man who said he was a French Protestant, the alms given him for shoes, the stairs after dinner, the shots, the prince's last words as reported, the chase to the rampart, and the household's grief.",
+  "original_sha256": "d12a80c2974c70750b9742cab8d5b9dad5a72d3588cd3f836d43c3997a8517ad",
+  "reviewed": "2026-12-05"
+ },
+ "2461": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (San Lorenzo de El Escorial, northwest of Madrid)"
+    },
+    "description": {
+     "original": "After twenty-one years of building, Philip II's vast Escorial — palace, monastery, and tomb of kings — is completed.",
+     "corrected": "On 13 September 1584 the last stone of Philip II's Escorial is laid, about twenty-one years after the first: monastery, basilica, palace, library and royal burial place in one granite complex, with decoration continuing for years."
+    }
+   },
+   "reason": "Short description adds the dates and notes that decoration continued. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Stone Palace Finished",
+  "fit": "minor",
+  "notes": "Original poem places the speaker 'in the Pantheon of Kings, under the dome' in 1584; the Pantheon was completed only in 1654. 'A hundred miles of passageways' is a much-exaggerated version of a traditional claim. Rewritten from a quarryman. Region narrowed.",
+  "check": [
+   "Total length of the Escorial's corridors (a figure of about sixteen kilometres is often repeated without a clear source)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a quarryman of the Guadarrama: twenty-one years of cutting granite, the king watching from a rock seat on the hill, the friars singing while the walls rose, the plain stone, and the last stone set in September.",
+  "original_sha256": "cde4816b30f1ba0b9485ef00a7060afcfcf26ef1b1b53ce8db9a620a89e91bab",
+  "reviewed": "2026-12-05"
+ },
+ "2462": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Roanoke",
+     "corrected": "Roanoke Island (now North Carolina)"
+    },
+    "description": {
+     "original": "English settlers wade ashore on Roanoke Island — England's first colony in the Americas takes root in hope and bad planning.",
+     "corrected": "In August 1585 about 108 men under Ralph Lane settle on Roanoke Island for Walter Raleigh, England's first attempt at an American colony; short of food and at war with their hosts, they leave with Drake in June 1586."
+    }
+   },
+   "reason": "Short description adds numbers, leaders and outcome. Region given its modern state.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Colony Lands",
+  "fit": "minor",
+  "notes": "Original poem fits broadly but says 'we planted the crops'; Lane's men mostly depended on Native food. The number (about 108) fits. Rewritten from a soldier in Lane's garrison with Harriot and the sickness in Native villages. Region narrowed.",
+  "check": [
+   "Exact number of colonists left with Lane (usually given as 107 or 108)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young soldier: the grounded flagship and spoiled stores, the fort of earth and timber, Harriot with his notebook, White with his paints, the corn they bought rather than grew, and the sickness that followed them through the villages.",
+  "original_sha256": "bdb9976cbe59fcd5ee95592fd6a7190ab09c4ca9dce2271a242c6246d14825f5",
+  "reviewed": "2026-12-05"
+ },
+ "2463": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Antwerp",
+     "corrected": "Southern Netherlands (Antwerp and the Scheldt)"
+    },
+    "description": {
+     "original": "Parma retakes Antwerp after a brutal siege — and its merchants flee north, carrying their wealth and craft to Amsterdam.",
+     "corrected": "On 17 August 1585 Antwerp surrenders to the Duke of Parma after a siege of about a year; Protestants are given four years to leave, many go north, and the Dutch blockade of the Scheldt cripples Antwerp's trade."
+    }
+   },
+   "reason": "Short description adds the date, the terms and the blockade. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Scheldt Closed",
+  "fit": "minor",
+  "notes": "Original poem fits its event. 'Fourteen months' is slightly long (eleven to thirteen, depending on start); 'Spain won the city and lost the economy' oversimplifies a debated question. Rewritten from a silk weaver choosing exile. Region narrowed.",
+  "check": [
+   "Antwerp's population before and after the siege (estimates vary)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a silk weaver: the bridge across the river, the night the fire ships blew, the hunger, the terms giving Protestants years to leave, packing looms and patterns, and the barge north to Middelburg and Amsterdam.",
+  "original_sha256": "1c34e3eb6a7d510f34f22badae4c22df85cc4a8feb8813318c50ba7627cc0949",
+  "reviewed": "2026-12-05"
+ },
+ "2464": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Chartley, Staffordshire, and London)"
+    },
+    "description": {
+     "original": "Mary Queen of Scots is caught backing the Babington plot to kill Elizabeth — her ciphered letters, all read by Walsingham, seal her fate.",
+     "corrected": "In July 1586 the captive Mary, Queen of Scots approves Anthony Babington's plot to free her and kill Elizabeth; her ciphered letters, smuggled in beer barrels, are read by Walsingham's decipherer, and she is tried for her life."
+    }
+   },
+   "reason": "Short description adds the date and the beer barrel route. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Babington Plot",
+  "fit": "minor",
+  "notes": "Original poem fits its event but says Mary signed her death 'in invisible ink'; the letters were in cipher, not invisible ink (the line is metaphor). 'Nineteen years a prisoner' is slightly long for 1586 (about eighteen). Rewritten from the decipherer's desk. Region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the decipherer's point of view: the beer barrel letters, the symbol alphabet worked out by frequency, the queen's reply, the small gallows he drew on the copy for his master, and the forged postscript, with the plain question of who is the hunter.",
+  "original_sha256": "1a23c10fd8cfb2889c5e73dff7f03307378a3c48af8379590788393dc1db2b34",
+  "reviewed": "2026-12-05"
+ },
+ "2465": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Fotheringhay Castle, Northamptonshire)"
+    },
+    "description": {
+     "original": "After nineteen years a prisoner, Mary Queen of Scots is beheaded at Fotheringhay — in crimson, the color of martyrdom.",
+     "corrected": "After nearly nineteen years as a prisoner, Mary, Queen of Scots is beheaded at Fotheringhay on 8 February 1587 (Old Style), dressed beneath her black gown in dark red, the colour of martyrdom."
+    }
+   },
+   "reason": "'Nineteen years' adjusted to nearly nineteen; date with Old Style note added. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "A Queen Loses Her Head",
+  "fit": "minor",
+  "notes": "Original poem fits closely. 'The first blow missed its mark' simplifies (the first blow struck the back of her head); 'a prisoner half her life' is about eighteen of forty-four years. 'Crimson' kept as dark red, the colour of martyrdom. Rewritten from a member of Mary's household. Region narrowed; short description adjusted to 'nearly nineteen years'.",
+  "check": [
+   "Number of witnesses in the hall (about three hundred is the usual figure)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of Mary's waiting women: dressing her at dawn, the black gown and the dark red beneath, the Latin prayers against the dean's English, the blows, the wig, the dog, and the household sent away.",
+  "original_sha256": "40273078064a4991d927e96232e890ed76f8aeb50172349ceb4596dde5140af6",
+  "reviewed": "2026-12-05"
+ },
+ "2466": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Cádiz",
+     "corrected": "Spain (Cádiz harbour, Andalusia, and Cape Saint Vincent)"
+    },
+    "description": {
+     "original": "Drake storms into Cádiz harbor in daylight and burns the ships Spain was gathering for invasion — singeing the king's beard.",
+     "corrected": "In April 1587 Drake raids Cádiz harbour for about a day and a half, destroying many ships gathered for the Armada, then burns barrel staves at Cape Saint Vincent; the 'singeing of the King of Spain's beard' helps delay the invasion."
+    }
+   },
+   "reason": "Short description adds the length of the raid and the barrel staves; 'helps delay' replaces sole credit. Region extended.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "Singeing the King's Beard",
+  "fit": "minor",
+  "notes": "Original poem says 'one afternoon' and 'twenty-four Spanish ships, ten thousand tons'; the raid lasted about a day and a half and the number of ships destroyed is disputed (Drake claimed thirty-seven, Spanish sources fewer). It treats the phrase as Drake's own words and the year's delay as fact; both are hedged. Rewritten from a Cádiz boatman. Region narrowed.",
+  "check": [
+   "Number and tonnage of ships destroyed at Cádiz.",
+   "Earliest source for 'singeing the King of Spain's beard'."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cádiz boatman: the strange sails taken for friends, the galleys rowing out and turning back, the burning hulks on the tide, the night lit by fire, the English leaving with the cargo, and the barrel makers' loss.",
+  "original_sha256": "fabb87388d6b49c0ec087ef527ac39f0f88486c804a538fb508cb64cb2c14172",
+  "reviewed": "2026-12-05"
+ },
+ "2467": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "The Pacific",
+     "corrected": "Pacific coast off Cabo San Lucas, Baja California"
+    },
+    "description": {
+     "original": "Thomas Cavendish captures the Spanish treasure galleon Santa Ana off California — the richest prize of the age.",
+     "corrected": "On 14 November 1587 Thomas Cavendish captures the Manila galleon Santa Ana off Cabo San Lucas, Baja California, after a fight of several hours, seizing gold, silk and pearls on his voyage around the world."
+    }
+   },
+   "reason": "'Off California' made precise (Baja California); 'richest prize of the age' is debated. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Galleon Taken",
+  "fit": "minor",
+  "notes": "Original poem says the Spanish captain struck his colours 'without a fight he couldn't win', implying no resistance; the Santa Ana fought for several hours. 'California coast, in November fog' should be Baja California, and 'the richest prize any Englishman had ever taken' is debated. Rewritten from a sailor on the galleon. Region narrowed.",
+  "check": [
+   "Value of the Santa Ana's cargo (figures vary).",
+   "Exact tonnage of the Santa Ana."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a galleon sailor: the six months of the crossing, scurvy, the sight of land and then of strange sails, few guns, the long fight, the surrender, the silk carried off, and the burned hull left on the beach.",
+  "original_sha256": "924ad295555113c63397b0baac070cea2e879df0f27b9eb220b5bd46178cc272",
+  "reviewed": "2026-12-05"
+ },
+ "2468": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "English Channel",
+     "corrected": "English Channel, then the coasts of Scotland and Ireland"
+    },
+    "description": {
+     "original": "Storms and English fireships scatter Philip II's great Armada — Spain's dream of invading England drowns in the Channel.",
+     "corrected": "In July and August 1588 the English fleet harries Philip II's Armada up the Channel, scatters it with fireships off Calais and damages it at Gravelines; most of its losses come later in wrecks off Scotland and Ireland."
+    }
+   },
+   "reason": "Short description: most losses were off Scotland and Ireland, not in the Channel. Region extended.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Armada Broken",
+  "fit": "minor",
+  "notes": "Original poem states that English guns fired 'four shots to Spain's one' and that 'half the fleet never came home' as fact; both are estimates, the second within a debated range. It gives Philip's line about winds without saying it is traditional. Its view is English; rewritten from a Spanish soldier aboard, ending on the Irish coast. Region extended.",
+  "check": [
+   "Number of Armada ships lost and men dead (estimates vary).",
+   "Wording of the Tilbury speech."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Spanish soldier: the blessing in Lisbon, the crescent formation, the English ships that would not close, the fireships off Calais, the fight at Gravelines, the north wind, the voyage round Scotland, and shipwreck on the Irish coast.",
+  "original_sha256": "ff57c97fa5d8b31291166af2b74671bfecb185d5dac524793ca88eed3f882197",
+  "reviewed": "2026-12-05"
+ },
+ "2469": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1589 CE",
+     "corrected": "1588 CE"
+    },
+    "region": {
+     "original": "Persia",
+     "corrected": "Safavid Iran (Qazvin)"
+    },
+    "description": {
+     "original": "Sixteen-year-old Abbas takes Persia's throne amid enemies on every side — and begins the long climb to greatness.",
+     "corrected": "In 1588 (some sources say 1587) the young Abbas, aged about seventeen, takes the Safavid throne at Qazvin with Qizilbash backing, facing Ottoman and Uzbek invasions; he becomes Shah Abbas the Great."
+    }
+   },
+   "reason": "Date corrected from 1589 to 1588, with the 1587 view noted; age adjusted. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Young Shah",
+  "fit": "minor",
+  "notes": "Original poem puts the accession in winter and the YAML date in 1589; Abbas took the throne in the autumn of 1588 (some say 1587). He was about seventeen in October 1588, sixteen if 1587. Otherwise fits. Date corrected to 1588 CE with the dispute explained; rewritten from a scribe. Region narrowed.",
+  "check": [
+   "Year of Abbas's accession (1587 or 1588)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a palace scribe in Qazvin: the young prince brought in by his Qizilbash guardian, the half-blind father stepping aside, the chiefs who think they own him, and the cold watchfulness of the new shah.",
+  "original_sha256": "816ee571d3c1c5c31f469d2c3e037daf8bb5a8b6baf2055429686ffc8ce3a39a",
+  "reviewed": "2026-12-05"
+ },
+ "2470": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Lisbon",
+     "corrected": "Iberian coast (A Coruña, Peniche and Lisbon)"
+    },
+    "description": {
+     "original": "Drake and Norris sail to strike back at Spain off Lisbon — but disease and bad luck break their fleet, and England's revenge fails.",
+     "corrected": "In 1589 Drake and Norris lead a large English expedition against Spain; it sacks part of A Coruña, marches on Lisbon without the hoped-for Portuguese rising, and returns with heavy losses, mostly from disease."
+    }
+   },
+   "reason": "Short description adds A Coruña and the failed rising. Region extended.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Counter-Armada Fails",
+  "fit": "minor",
+  "notes": "Original poem fits broadly but says the fleet was 'as big as the Armada's' and that 'half their men' died, stated as fact; size and losses are estimates (several thousand to more than ten thousand dead). 'The queen never forgave him' overstates; Drake was given command again in 1595. Rewritten from a pressed soldier. Region extended.",
+  "check": [
+   "Size of the expedition and the number of dead."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a pressed English soldier: the crowded ships, the sack of A Coruña's lower town and its wine cellars, the woman on the walls, the landing at Peniche, the hot march with no guns, the shut doors of Lisbon, and the sick on the way home.",
+  "original_sha256": "1ce94e4904d32bf8f42e95d14d6d5387ba1ab7fee20abd92bba92173c40d9b69",
+  "reviewed": "2026-12-05"
+ },
+ "2471": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Paris",
+     "corrected": "France (Paris)"
+    },
+    "description": {
+     "original": "Henry IV's siege starves Paris into submission — thirty thousand dead of hunger before politics opens the gates.",
+     "corrected": "From May to August 1590 Henry IV blockades League-held Paris; tens of thousands die of famine, but the Duke of Parma relieves the city, and Henry enters only in 1594 after becoming Catholic."
+    }
+   },
+   "reason": "Short description corrected: the siege failed; Paris was relieved and opened only in 1594. Death toll hedged.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "Hunger Behind the Walls",
+  "fit": "minor",
+  "notes": "Original short description says the siege 'starves Paris into submission'; it did not: Parma relieved the city and Henry entered only in 1594 after converting. The poem's 'the Spanish held the walls' overstates the small foreign garrison; 'thirty thousand died' is hedged in the poem ('they said'). Rewritten from a washerwoman. Region narrowed.",
+  "check": [
+   "Death toll of the 1590 siege (estimates from about 30,000 to 45,000)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris washerwoman: the processions of armed monks, the price of bread, the dogs and cats gone, the bone bread, the king letting some women out, her own refusal to leave, and the relief at the end of August.",
+  "original_sha256": "3a53ece8cc77887f69814ce3462e335c061c5473620b99c17425b03132fb7511",
+  "reviewed": "2026-12-05"
+ },
+ "2472": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Rome",
+     "corrected": "Rome (St. Peter's Basilica, Vatican)"
+    },
+    "description": {
+     "original": "Giacomo della Porta crowns St. Peter's with its great dome, completing Michelangelo's design — the mother of all domes since.",
+     "corrected": "Between 1588 and 1590 Giacomo della Porta and Domenico Fontana raise the dome of St. Peter's on Michelangelo's drum, steeper than his design; it becomes the tallest dome in the world and a model for many later domes."
+    }
+   },
+   "reason": "Short description adds dates and builders; 'mother of all domes' replaced with a hedged influence. Region narrowed.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "The Dome Is Raised",
+  "fit": "minor",
+  "notes": "Original poem calls it 'the biggest dome in Christendom'; it is the tallest but slightly narrower than the Pantheon and Florence Cathedral domes. It has the speaker in 'the lantern at the top' before the lantern was built (1590 to 1593), and claims 'every dome built since' is its child. Rewritten from a night-shift mason. Region narrowed.",
+  "check": [
+   "Number of workmen employed by Sixtus V on the dome (sources say several hundred)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a mason on the night shift: torches on the scaffold, the pope's impatience, bricks laid in rings that rise steeper than the old wooden model, the iron chains, the closing of the vault in May, and the drawings of a dead master.",
+  "original_sha256": "84b7bea9ae421ffb616dd3a82ac525c0f4580eccffdb7b1ee6ab6f1e18b06cd2",
+  "reviewed": "2026-12-05"
+ },
+ "2473": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Roanoke",
+     "corrected": "Roanoke Island (now North Carolina)"
+    },
+    "description": {
+     "original": "John White returns to Roanoke to find every settler vanished — one word carved on a post: CROATOAN. America's first mystery.",
+     "corrected": "On 18 August 1590 John White returns to Roanoke to find the colony of about 115 people gone, with CROATOAN carved on a post and no distress cross; their fate remains unknown, and several theories are debated."
+    }
+   },
+   "reason": "Short description adds the date, the missing cross and the open question; 'America's first mystery' softened. Region given its modern state.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2434-2473 (delegated run)"
+  },
+  "title": "CROATOAN",
+  "fit": "minor",
+  "notes": "Original poem fits closely. 'A hundred and sixteen people' is one count among several (about 115 to 118); 'nobody has ever solved it' is fair. It says the fort was 'dismantled'; White found the houses taken down but a palisade standing. Rewritten in White's own voice. Region given its modern state.",
+  "check": [
+   "Exact number of the 1587 colonists."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as John White: landing on his granddaughter's birthday, the trumpet and English songs in the dark, the bare palisade, CROATOAN without a cross, his buried chests dug up and spoiled, and the storm that took the anchors.",
+  "original_sha256": "dc0aa46eef31fc565a352945e6b6e235dddfef0cac5c93afa84663dc71b06033",
+  "reviewed": "2026-12-05"
+ },
  "2474": {
   "yaml_pass": {
    "changes": {
