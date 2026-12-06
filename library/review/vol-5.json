@@ -2826,5 +2826,1248 @@
   "poem_change": "Rewritten in Wheatley's own voice, in rhymed couplets echoing the Pope style she wrote in: the London summer, the countess's patronage, the eighteen gentlemen's signatures, the doubt behind them, and a quiet claim to equal souls and freedom; 'killed the lie' and 'shamed her masters' corrected.",
   "original_sha256": "6e846b9576e89a45675f959296a38836730379b1a93ccc4315d726a5d606d635",
   "reviewed": "2026-12-06"
+ },
+ "2834": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1773 CE",
+     "corrected": "1773 CE (office opened; book search ordered 1772; first set finished c. 1782)"
+    },
+    "region": {
+     "original": "Beijing, China",
+     "corrected": "Beijing, Qing China (copying halls of the Siku Quanshu office; Wenyuan Ge, Forbidden City)"
+    },
+    "description": {
+     "original": "Qianlong commands the Siku Quanshu, gathering all Chinese learning into one vast library.",
+     "corrected": "Qianlong's scholars compile the Siku Quanshu, the largest manuscript library in Chinese history, while a literary inquisition bans thousands of books."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Library of Ten Thousand Books",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the book search was ordered in 1772 and the office opened in 1773; the finished library held about 3,500 titles (the catalogue about 10,000), not 'ten thousand books' in the library itself, so the title is read as the Chinese idiom for 'countless'; 'gone forever' softened, since many banned books survived; the censorship's drivers are debated (Goodrich against Guy). Date annotated; region narrowed.",
+  "check": [
+   "Exact number of copyists (about 3,800 is the usual figure)",
+   "Number of titles banned and destroyed (figures from about 2,400 to over 3,000 are given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a copyist who is paid in the promise of an official post: the brush, the four treasuries, Ji Yun's red corrections, the cart of condemned books going the other way, and the doubt about what counts as dangerous; 'gone forever' softened.",
+  "original_sha256": "95b155f0e46bf9f89480f7001a99a49a252a52230f7916addf9dd6dbb5af02e6",
+  "reviewed": "2026-12-06"
+ },
+ "2835": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1774 CE",
+     "corrected": "1774 CE (5 September to 26 October)"
+    },
+    "region": {
+     "original": "Philadelphia, Pennsylvania",
+     "corrected": "Carpenters' Hall, Philadelphia, Province of Pennsylvania"
+    },
+    "description": {
+     "original": "Delegates from twelve colonies gather in Philadelphia to answer Britain with a single voice.",
+     "corrected": "Delegates from twelve colonies meet in secret at Carpenters' Hall, agree a boycott of British goods, and petition the king."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Congress That Dared to Meet",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the sessions were secret, so no one 'sat in the gallery'; delegates still professed loyalty to the king and did not set out to found a nation; Galloway's plan was set aside by one vote and then struck from the minutes. Region narrowed to Carpenters' Hall; date annotated.",
+  "check": [
+   "Exact vote on Galloway's plan (six colonies to five is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a member of the Carpenters' Company outside the closed sessions: the secrecy, the delegates' accents, Galloway's plan set aside, the boycott, and the petition to the king; the invented gallery and 'became a nation' corrected.",
+  "original_sha256": "36fa23fd3d39be8737d85438f76709c247d947ea3dbdb5a93e2d3daa97fbf2d4",
+  "reviewed": "2026-12-06"
+ },
+ "2836": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1774 CE",
+     "corrected": "1774 CE (published at the Leipzig Michaelmas fair, autumn)"
+    },
+    "region": {
+     "original": "Weimar, Germany",
+     "corrected": "Frankfurt am Main (written) and Leipzig (published), Holy Roman Empire"
+    },
+    "description": {
+     "original": "Goethe's Werther makes heartbreak fashionable, and young men weep across Europe.",
+     "corrected": "Goethe's Sorrows of Young Werther, published in Leipzig, makes a Storm and Stress novel of heartbreak a sensation across Europe."
+    }
+   },
+   "reason": "Region corrected from 'Weimar, Germany' to Frankfurt (written) and Leipzig (published); Goethe moved to Weimar only in November 1775; date annotated; short description corrected (Storm and Stress, copycat deaths hedged).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Sorrows of the Young Romantic",
+  "fit": "minor",
+  "notes": "Region corrected: Goethe wrote the book in Frankfurt and it was published in Leipzig; he moved to Weimar only in November 1775. 'Some died like Werther' hedged: copycat suicides were reported but the evidence is thin and debated. Storm and Stress, not yet Romanticism proper. Date annotated.",
+  "check": [
+   "Exact date of the Leipzig fair issue (late September 1774)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Frankfurt clerk caught by the Werther fashion: the blue coat and yellow waistcoat, weeping over the letters, the preachers' warnings, the reported deaths hedged as rumour, and the clerk choosing to live; the Weimar setting corrected.",
+  "original_sha256": "fe09609e9af0c43402aeb0b412a5a0bbcef8a6f691243d76cb508757850b3a1f",
+  "reviewed": "2026-12-06"
+ },
+ "2837": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1775 CE",
+     "corrected": "1775 CE (19 April)"
+    },
+    "region": {
+     "original": "Massachusetts, British America",
+     "corrected": "Lexington and Concord, Province of Massachusetts Bay"
+    },
+    "description": {
+     "original": "At Lexington and Concord, farmers fire on redcoats, and the war for independence begins.",
+     "corrected": "Militia meet British regulars at Lexington and Concord's North Bridge, and the American Revolutionary War begins."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Shot Heard Round the World",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Emerson's 'shot heard round the world' (1837) refers to Concord's North Bridge, not Lexington Green; the Americans were organised militia and minute companies, not only farmers; at Concord the militia fired after being fired on. Region narrowed; date annotated.",
+  "check": [
+   "Exact number of Parker's company on the Green (figures from about 60 to 77)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Concord woman: the night alarm, the stores hidden in the fields, news of eight dead at Lexington, the volley at the North Bridge, the long fight along the road, and Emerson's later line placed at the bridge; the misplacement of the 'shot' corrected.",
+  "original_sha256": "48763b1e7db231201e9c1295e6d00a0f1b7deaf356f73884c5891ef1583c011e",
+  "reviewed": "2026-12-06"
+ },
+ "2838": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Cossack Who Crowned Himself",
+     "corrected": "The Cossack Who Called Himself Tsar"
+    },
+    "date": {
+     "original": "1775 CE",
+     "corrected": "1773 to 1775 CE (rising from September 1773; executed 10 January 1775 Old Style)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Yaik (Ural) River, Orenburg, the Urals and the Volga, Russian Empire (executed in Moscow)"
+    },
+    "description": {
+     "original": "Pugachev's great peasant rebellion is crushed, and Catherine's age of mercy comes to an end.",
+     "corrected": "Pugachev, a Cossack claiming to be Peter III, leads a vast rising in the Urals and Volga until he is betrayed and executed."
+    }
+   },
+   "reason": "Retitled from 'The Cossack Who Crowned Himself' (Pugachev proclaimed himself Peter III but was never crowned); date widened to 1773 to 1775; region corrected from 'Russia' to the Yaik, Urals and Volga; short description corrected (Catherine's reforms continued).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Cossack Who Called Himself Tsar",
+  "fit": "minor",
+  "notes": "Retitled from 'The Cossack Who Crowned Himself': Pugachev proclaimed himself Peter III but was never crowned. Date widened to 1773 to 1775 (the rising began in 1773; the 1775 date is his execution). 'Catherine's age of mercy ends' corrected: reforms continued in a new direction (1775 provincial statute, 1785 charter). 'Half of Russia rose' narrowed to the Urals and Volga.",
+  "check": [
+   "Size of Pugachev's forces at their peak (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bashkir follower: the proclamation on the Yaik, the manifestos read in Tatar, Orenburg's long siege, Kazan burning, the betrayal and the iron cage, and the empress renaming the river; 'crowned himself' and 'no more reforms' corrected.",
+  "original_sha256": "624538eab5e2aad4493a7ae9ee5a409e0f22c7cbfb6088bfdcf1735397bd6e3b",
+  "reviewed": "2026-12-06"
+ },
+ "2839": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1776 CE",
+     "corrected": "1776 CE (independence voted 2 July; text approved 4 July; parchment signed from 2 August)"
+    },
+    "region": {
+     "original": "Philadelphia, Pennsylvania",
+     "corrected": "Pennsylvania State House (Independence Hall), Philadelphia"
+    },
+    "description": {
+     "original": "In a sweltering hall, fifty-six men sign a declaration that all men are created equal.",
+     "corrected": "Congress votes for independence on 2 July and approves Jefferson's declaration on 4 July; most delegates sign the parchment in August."
+    }
+   },
+   "reason": "Date annotated (vote 2 July, approval 4 July, parchment signed from 2 August); region narrowed to the State House; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "Fifty-Six Names on Parchment",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: independence was voted on 2 July, the text approved on 4 July, and most delegates signed the parchment on 2 August, with some later, so the poem no longer shows them all signing at once; 'hottest summer of the century' removed (Jefferson's own weather notes do not support it); the contradiction with slavery added. Date annotated; region narrowed to the State House.",
+  "check": [
+   "Which signers added their names after 2 August (Thomas McKean's date is uncertain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk to Congress: the vote of 2 July, the edits Jefferson disliked, the deleted slave-trade passage, the broadsides printed overnight, the parchment signed in August, and the slaves waiting outside; the single sweltering signing day and 'hottest summer' corrected.",
+  "original_sha256": "38091fa7d67ac8b9ed86434e5ed6659cfaace079f4bf30ccb57c33c120b1fc28",
+  "reviewed": "2026-12-06"
+ },
+ "2840": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1776 CE",
+     "corrected": "1776 CE (published 9 March)"
+    },
+    "region": {
+     "original": "London, England",
+     "corrected": "London (published), written largely in Kirkcaldy, Fife, Scotland"
+    },
+    "description": {
+     "original": "Adam Smith's Wealth of Nations argues that free hands bake more bread than commanded ones.",
+     "corrected": "Adam Smith's Wealth of Nations argues that wealth grows from labour, the division of work and freer trade, and attacks monopolies."
+    }
+   },
+   "reason": "Region annotated (written largely in Kirkcaldy, Fife; published in London); date annotated; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Book That Set the Market Free",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: 'invisible hand' appears once and is not the book's thesis; Smith distrusted merchants' monopolies, so 'merchants nod along' is made ironic; 'the market's bible' softened as a later reputation. Region annotated: written largely in Kirkcaldy, published in London; date annotated.",
+  "check": [
+   "How quickly the first edition sold out (Strahan's letters suggest about six months)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London baker: the butcher, brewer and baker sentence, the pin factory, Smith's warning against tradesmen's conspiracies, the monopoly companies, and the long argument since; 'invisible hand will do the rest' and 'merchants nodding along' corrected.",
+  "original_sha256": "c7d438aacd11ac2568cdf6c35334bc29be705658c3b555bcd0eba8776f8152c7",
+  "reviewed": "2026-12-06"
+ },
+ "2841": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1776 CE",
+     "corrected": "1776 CE (sailed 12 July; voyage 1776 to 1780)"
+    },
+    "region": {
+     "original": "Plymouth, England",
+     "corrected": "Plymouth, England, bound for the Pacific"
+    },
+    "description": {
+     "original": "Cook sails on his third voyage, seeking the Northwest Passage, never to return.",
+     "corrected": "Cook sails from Plymouth on his third voyage, to take Mai home and seek a Northwest Passage from the Pacific; he will not return."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Captain's Last Voyage",
+  "fit": "minor",
+  "notes": "Fits its era, with additions: the voyage also had to return Mai to the Society Islands; the Resolution was poorly refitted and leaked; the passage was sought from the Pacific side. 'The sea keeps its greatest sailors' corrected, since Cook was killed on land in Hawaii. Region annotated; date annotated.",
+  "check": [
+   "Whether the 1775 reward act applied to naval officers exactly as described"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Deptford caulker: the rushed refit and rotten seams, Mai going home with his gifts, the orders to seek the passage from the west, the American war, and Cook's death on a Hawaiian shore rather than at sea; the sea-fate ending corrected.",
+  "original_sha256": "aeec6ba4a46db5625292374be52e0b9eb85ee974d4a44567bf00030e859a4364",
+  "reviewed": "2026-12-06"
+ },
+ "2842": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1777 CE",
+     "corrected": "1777 CE (17 October; battles 19 September and 7 October)"
+    },
+    "region": {
+     "original": "New York, British America",
+     "corrected": "Saratoga (today Schuylerville), New York"
+    },
+    "description": {
+     "original": "Burgoyne surrenders at Saratoga, and France decides America might win after all.",
+     "corrected": "Burgoyne's army surrenders at Saratoga, and France moves toward an open alliance with the United States."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Turning of the Tide",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the surrender was a 'convention' and Congress later refused to honour it; by most accounts Gates kept his troops from mocking the British as they grounded arms; the French alliance followed in February 1778, but France had already been sending secret aid, so the cause is debated. Region narrowed; date annotated.",
+  "check": [
+   "Exact number of troops surrendered (about 5,800 to 5,900 is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a German drummer of the Brunswick troops: the march from Canada, Bennington, the two battles, the Riedesel family in the cellar, grounding arms by the river, and the long captivity; the American grinning crowd softened.",
+  "original_sha256": "bdd7f58b6f846b8519764e9124a36262658acd5ea937c3e6661aafcccf27a77d",
+  "reviewed": "2026-12-06"
+ },
+ "2843": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1777 CE",
+     "corrected": "1777 to 1778 CE (19 December 1777 to 19 June 1778)"
+    },
+    "region": {
+     "original": "Pennsylvania, USA",
+     "corrected": "Valley Forge, Pennsylvania"
+    },
+    "description": {
+     "original": "At Valley Forge the Continental Army starves, freezes, and learns to be soldiers.",
+     "corrected": "At Valley Forge the Continental Army suffers hunger and disease through the winter, and Steuben drills it into a better-trained force."
+    }
+   },
+   "reason": "Date widened to 1777 to 1778 (December 1777 to June 1778); region narrowed; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Winter That Forged an Army",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the encampment ran from December 1777 to June 1778, so the date is widened; the hardship came mainly from failed supply and disease rather than an unusually cold winter; Steuben's drill began in late February and March; 'by will alone' softened. Region narrowed.",
+  "check": [
+   "Death toll at Valley Forge (estimates about 1,700 to 2,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a private's point of view: building the huts, firecake and empty commissary wagons, the sickness more than the cold, Steuben swearing in three languages, and marching out to Monmouth; 'by will alone' and the snow-bound drill corrected.",
+  "original_sha256": "d0f0db721832df845031eaa24602eebdf6e6fd88ea1105135a07f5f900eb791f",
+  "reviewed": "2026-12-06"
+ },
+ "2844": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1778 CE",
+     "corrected": "1778 CE (Voltaire 30 May; Rousseau 2 July)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Paris and Ermenonville, Kingdom of France"
+    },
+    "description": {
+     "original": "Voltaire and Rousseau die within weeks of each other; the Enlightenment buries its prophets.",
+     "corrected": "Voltaire and Rousseau die five weeks apart; Voltaire is refused church burial in Paris and Rousseau is buried at Ermenonville."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Two Old Lions Fall",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Voltaire had no public funeral (he was refused church burial and taken secretly to Scellières), and Rousseau was buried privately at Ermenonville, so 'I attended both funerals' is replaced; the link from their teaching to the guillotine is debated and softened. Region widened to Paris and Ermenonville; date annotated.",
+  "check": [
+   "Accounts of Voltaire's last days and his refusal of the last rites (sources conflict)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris bookseller: Voltaire's triumphal return and crowned bust, his body carried out by night in a carriage, Rousseau buried on an island among poplars, the two men's quarrel, and the later Panthéon, with the Revolution link softened; the invented double funeral corrected.",
+  "original_sha256": "78b81199a858dd2127d80b6d547ca70f8ce875263d2192d9ce1ed3f08764087a",
+  "reviewed": "2026-12-06"
+ },
+ "2845": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1778 CE",
+     "corrected": "1778 CE (sighted 18 January; landed 20 January)"
+    },
+    "region": {
+     "original": "Hawaii, Pacific",
+     "corrected": "Waimea, Kauai, Hawaiian Islands"
+    },
+    "description": {
+     "original": "Cook names them the Sandwich Islands — paradise found at the very heart of the ocean.",
+     "corrected": "Cook's ships reach Kauai, and the long-settled Hawaiian Islands enter into contact with Europe."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Islands in the Middle of the Sea",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the islands were settled by Polynesians centuries earlier, so 'paradise no European had seen' is reframed from the Hawaiian side; the 'Eden' image is kept as European illusion only; 'surfers' removed from the first landing (surfing was described in 1779 at Kealakekua). Region narrowed to Waimea, Kauai; date annotated.",
+  "check": [
+   "Names of the ruling chiefs of Kauai in January 1778 (from later tradition)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Waimea fisherman: the floating islands at the reef, the people lying face down, iron traded for pigs and water, the strangers' language like Tahitian, the sickness they left, and the islands' long history before them; 'paradise found' and 'no European had ever seen' reframed.",
+  "original_sha256": "66795d81c110dd59e472313e1df3dd583e9a8a126eb5177e8edb039bbdbe3f7e",
+  "reviewed": "2026-12-06"
+ },
+ "2846": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1779 CE",
+     "corrected": "1779 CE (14 February)"
+    },
+    "region": {
+     "original": "Hawaii, Pacific",
+     "corrected": "Kealakekua Bay (Kaawaloa), Hawaii Island"
+    },
+    "description": {
+     "original": "In a quarrel over a stolen boat, Hawaiians kill Cook on the beach at Kealakekua.",
+     "corrected": "Cook is killed at Kealakekua Bay after trying to take the chief Kalani'ōpu'u hostage over a stolen boat."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Captain Who Did Not Come Home",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Cook did not name Kealakekua Bay ('the bay he'd named' removed); the stolen boat was Discovery's cutter, and the clash followed his attempt to take Kalani'ōpu'u hostage; the Lono question is presented as a scholarly debate. Region narrowed; date annotated.",
+  "check": [
+   "Number of Hawaiians killed on 14 February (figures vary in British accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Hawaiian woman at Kaawaloa: the welcome in the season of Lono, the strangers' unexpected return, the stolen boat, the attempt to take the old chief, the struggle at the water and the bones returned; 'killed by the people of his paradise' and the naming of the bay corrected.",
+  "original_sha256": "64404013604285a1236b84249a5379906b34430e4a7f692b1192f027e9ac8d3b",
+  "reviewed": "2026-12-06"
+ },
+ "2847": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1779 CE",
+     "corrected": "1779 CE (ironwork raised; opened 1 January 1781)"
+    },
+    "region": {
+     "original": "Shropshire, England",
+     "corrected": "Coalbrookdale and Broseley, Severn Gorge, Shropshire, England"
+    },
+    "description": {
+     "original": "The world's first iron bridge rises over the Severn — an arch of fire-forged metal.",
+     "corrected": "The first major cast-iron bridge is raised over the Severn at Coalbrookdale; it opens to traffic in 1781."
+    }
+   },
+   "reason": "Date annotated (raised 1779; opened 1 January 1781); region narrowed to Coalbrookdale and Broseley; short description corrected ('world's first iron bridge' narrowed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Bridge Made of Iron",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the ironwork was raised in 1779 but the bridge opened only on 1 January 1781, so no one 'walked across it the week it opened' in 1779; 'world's first iron bridge' narrowed to the first major cast-iron bridge; 'no bolts, just fit' hedged to carpentry joints with wedges; 'Meccano' removed as an anachronism. Region narrowed; date annotated.",
+  "check": [
+   "Exact weight of iron (figures about 378 to 384 tons are given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a moulder at Coalbrookdale: casting the ribs in sand, raising them across the Severn in a summer, the carpenter's joints in iron, the long wait for the road, and crossing on New Year's Day 1781; the opening-week scene and 'Meccano' corrected.",
+  "original_sha256": "0cb9bd897ddd534017f387969e70d29c3dbc6c2f66be2947f95c7980642e3104",
+  "reviewed": "2026-12-06"
+ },
+ "2848": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1780 CE",
+     "corrected": "1780 CE (André captured 23 September; hanged 2 October)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "West Point, Tarrytown and Tappan, New York"
+    },
+    "description": {
+     "original": "Benedict Arnold's treason is unmasked, and his name becomes the word for traitor.",
+     "corrected": "Benedict Arnold's plot to surrender West Point is exposed when John André is captured; Arnold escapes and André is hanged."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The General Who Sold His Name",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: 'his name became the word for traitor in every language' narrowed to American English usage; the British payment and commission are given with the debated sums; Arnold escaped to the Vulture and André was hanged. Region narrowed to West Point and Tappan, New York; date annotated.",
+  "check": [
+   "Exact sums Arnold asked for and received (about £20,000 asked, about £6,000 paid)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier who followed Arnold at Saratoga: his leg wound and grievances, the papers in André's boot, the flight to the Vulture, André's hanging, and the effigy in Philadelphia; 'in every language' corrected.",
+  "original_sha256": "47cef2a3551d8af6a4cc48017c2cf57d2cd366ebfe51af6434cc3531318fc7b2",
+  "reviewed": "2026-12-06"
+ },
+ "2849": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1781 CE",
+     "corrected": "1781 CE (siege 28 September to 19 October)"
+    },
+    "region": {
+     "original": "Virginia, USA",
+     "corrected": "Yorktown, Virginia"
+    },
+    "description": {
+     "original": "Washington and the French trap Cornwallis at Yorktown, and Britain's American war is lost.",
+     "corrected": "Washington, Rochambeau and the French fleet trap Cornwallis at Yorktown, ending major land fighting in America."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Siege That Ended the War",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the war did not end at Yorktown (fighting went on at sea and abroad until 1783), so 'six years of war ended' is softened; the French army and navy are given their full share; the 'World Turned Upside Down' story is presented as doubtful. Region narrowed; date annotated.",
+  "check": [
+   "Exact numbers surrendered and allied strength (figures vary between sources)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a French gunner: the long march south, de Grasse's sails off the Capes, digging the parallels, the night assault on the redoubts, O'Hara and the sword passed hand to hand, and the formerly enslaved people left behind; the ending of the whole war and the band tune hedged.",
+  "original_sha256": "b0d6d234e9398baaf2ff7b4f713276be6aeb741058d0b2f01f4edaa518cc2671",
+  "reviewed": "2026-12-06"
+ },
+ "2850": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1781 CE",
+     "corrected": "1781 CE (from 29 November; court cases 1783)"
+    },
+    "region": {
+     "original": "The Atlantic",
+     "corrected": "Caribbean Sea off Jamaica (Zong, a Liverpool slave ship)"
+    },
+    "description": {
+     "original": "The Zong's crew drowns 142 enslaved Africans for the insurance money, and England is sickened.",
+     "corrected": "The crew of the slave ship Zong throw about 130 enslaved Africans overboard to claim insurance; the case becomes an abolitionist cause."
+    }
+   },
+   "reason": "Region corrected from 'The Atlantic' to the Caribbean Sea off Jamaica; date annotated with the 1783 court cases; short description corrected (number killed uncertain, 'England sickened' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Ship That Threw Men Overboard",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the court case came in 1783 and drew little outrage at the time, so 'England was sickened' is softened; the numbers are uncertain (132 thrown, about 10 who jumped, 142 total by the mate's count); the ship had water when it reached Jamaica. Region narrowed to the Caribbean Sea off Jamaica; date annotated.",
+  "check": [
+   "Total number killed (132, 142 and 150 are all given in sources)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a captive woman who survived: the long passage, the island passed by mistake, the women and children taken from the cabin windows, the rain that filled the casks, those who chose to jump, and the London court that counted them as cargo; 'England was sickened' corrected.",
+  "original_sha256": "e5fb3cb58aade206bfa4940297c6cfb5b087624c7f7a843947eb088f9a2e5a25",
+  "reviewed": "2026-12-06"
+ },
+ "2851": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1781 CE",
+     "corrected": "1781 CE (13 March)"
+    },
+    "region": {
+     "original": "Bath, England",
+     "corrected": "19 New King Street, Bath, England"
+    },
+    "description": {
+     "original": "Organist William Herschel spots Uranus — the first new planet in recorded history.",
+     "corrected": "Musician William Herschel discovers Uranus from his garden in Bath, the first planet found with a telescope."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Musician Who Found a New World",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Herschel used his seven-foot reflector (the 'great telescope' came later); he first thought the object was a comet; it had been recorded as a star before, so 'first new planet' means the first recognised; the green colour is not something a 1781 observer could clearly see in that telescope. Region narrowed; date annotated.",
+  "check": [
+   "Whether Herschel was in the garden or at a window (accounts say the garden)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Caroline Herschel: the mirror grinding in the house, the organist's day of lessons, the stars in Gemini, the small disk taken for a comet, the astronomers who proved an orbit, and the king's star; 'great telescope' and 'pale green disk' corrected.",
+  "original_sha256": "890154385f65433f8e1a51c044cdb5e2d3e9d413a3d43323f4b9027b6888ece8",
+  "reviewed": "2026-12-06"
+ },
+ "2852": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1782 CE",
+     "corrected": "1781 to 1782 CE (rotary patent October 1781; double-acting patent March 1782)"
+    },
+    "region": {
+     "original": "Birmingham, England",
+     "corrected": "Soho Manufactory, Birmingham, England"
+    },
+    "description": {
+     "original": "Watt patents the rotary steam engine, giving factories a wheel that never tires.",
+     "corrected": "Watt patents rotary motion and the double-acting engine, letting steam drive mills and machines."
+    }
+   },
+   "reason": "Date widened to 1781 to 1782 (rotary patent October 1781); region narrowed to Soho, Birmingham; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Engine That Learned to Turn",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the rotary motion patent was October 1781 and the double-acting patent March 1782; Murdoch probably devised the sun-and-planet gear; locomotives and steamships came from high-pressure engines Watt opposed, so 'everything that turns' is softened. Region narrowed to Soho, Birmingham; date widened to 1781 to 1782.",
+  "check": [
+   "Which engine was the first rotative engine delivered and to whom (sources differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Soho fitter: Pickard's crank patent forcing the gear, Murdoch's sun and planet, the double-acting cylinder, the first mill turned in a dry summer, and Watt's fear of high pressure; 'a Scotsman taught steam to go in circles' and the line to locomotives corrected.",
+  "original_sha256": "c4aab4c985e3d15d813e803d8636927be090277c29707a51cab7911bc37fddb4",
+  "reviewed": "2026-12-06"
+ },
+ "2853": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1782 CE",
+     "corrected": "1782 CE (12 April)"
+    },
+    "region": {
+     "original": "The Caribbean",
+     "corrected": "Between Dominica and the Îles des Saintes (Guadeloupe), Caribbean"
+    },
+    "description": {
+     "original": "Rodney smashes the French fleet at the Saintes, and Britain keeps its sugar islands.",
+     "corrected": "Rodney defeats de Grasse at the Battle of the Saintes, ending the French and Spanish plan to invade Jamaica."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Battle That Saved Jamaica",
+  "fit": "minor",
+  "notes": "Fits its era, with additions: breaking the line came with a wind shift and credit is disputed between Rodney and Douglas; Hood criticised the failure to pursue; the planters' safety is set against the enslaved people's view. Region narrowed to the channel between Dominica and the Saintes; date annotated.",
+  "check": [
+   "Exact numbers of ships on each side (British 36, French 33 is the usual count)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved man in Jamaica: the rumours of French and Spanish invasion, the overseer's fear, the bonfires for Rodney, the captured French admiral, and the cane still to cut; the observer moved from a frigate deck to the island whose fate was at stake.",
+  "original_sha256": "7f7b5c618f75a858318cfaae6eeb71f33c0d8303ae6697cd0d852b9c0a3a5a66",
+  "reviewed": "2026-12-06"
+ },
+ "2854": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1782 CE",
+     "corrected": "1782 CE (signed 17 May; ratified at Pune 20 December 1782; exchanged 24 February 1783)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Salbai, near Gwalior, India"
+    },
+    "description": {
+     "original": "Mahadji Scindia forces the British to the peace table at Salbai, and Maratha power rises again.",
+     "corrected": "Mahadji Shinde mediates the Treaty of Salbai, ending the First Anglo-Maratha War with about twenty years of peace."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Marathas Rise Again",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Mahadji had been defeated by Company forces in 1780 to 1781 and made a separate peace before mediating, so 'forced the British to the peace table' is softened to a negotiated peace between two stretched powers; ratification took until December 1782 and exchange until February 1783. Region narrowed to Salbai near Gwalior; date annotated.",
+  "check": [
+   "Exact terms on territories returned (Salsette kept; Broach to Mahadji)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Maratha scribe: the defeats at Gwalior and Sipri, Mahadji's turn to mediation, the English envoy, Pune's long delay until Haidar Ali died, and the twenty-year pause; 'forced the British' and 'learned respect' corrected.",
+  "original_sha256": "78155061396a16e5ad2fe2dcb9957146ff2ad6a9107284aceacd7e55bde5041e",
+  "reviewed": "2026-12-06"
+ },
+ "2855": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1783 CE",
+     "corrected": "1783 CE (3 September; preliminaries 30 November 1782)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Hôtel d'York, rue Jacob, Paris, France"
+    },
+    "description": {
+     "original": "The Treaty of Paris recognizes American independence; a new nation steps onto the stage.",
+     "corrected": "The Treaty of Paris recognises American independence, naming all thirteen states, with a western border on the Mississippi."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Peace That Made a Nation",
+  "fit": "minor",
+  "notes": "Fits its era, with additions: the American commissioners negotiated separately from France; the treaty ignored Native nations whose land it ceded; loyalist and debt terms were not honoured, leading to later disputes. 'All thirteen colonies of it' kept: Article 1 names each state. Region narrowed to the Hôtel d'York; date annotated.",
+  "check": [
+   "Day the British ratification was exchanged (spring 1784)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from William Temple Franklin: the hotel room in the rue Jacob, his grandfather's gout, Adams's suspicion, the Englishman's seal, the thirteen names written out one by one, and the nations absent from the table; 'raw and hopeful' reworked.",
+  "original_sha256": "a47947b5484f07cee4a8167704994f1ff10888c831af899f8c6bba3951e3c588",
+  "reviewed": "2026-12-06"
+ },
+ "2856": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1783 CE",
+     "corrected": "1783 CE (23 December)"
+    },
+    "region": {
+     "original": "Annapolis, Maryland",
+     "corrected": "Maryland State House, Annapolis, Maryland"
+    },
+    "description": {
+     "original": "Washington resigns his commission — a victorious general surrendering power of his own will.",
+     "corrected": "Washington returns his commission to Congress at Annapolis, setting a lasting example of civilian rule over the military."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The General Who Laid Down His Sword",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Washington handed back his commission, not a sword (the title is kept as metaphor); 'kings in Europe were calling it the greatest act of the age' softened to the secondhand George III story; the Newburgh crisis added. Region narrowed to the Maryland State House; date annotated.",
+  "check": [
+   "Wording of Molly Ridout's letter (quoted only in summary here)",
+   "Whether Martha Washington was present in the gallery"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Molly Ridout in the gallery: the crowded chamber, Congress seated with hats on, the general standing, his shaking paper, the commission handed over, the tears, and the coach to Mount Vernon; 'laid down his sword' kept only as metaphor and 'kings calling it' corrected.",
+  "original_sha256": "8d8435361d2026453a66ac3ecbb2f5d5b888111fafff019f34966160ec38669a",
+  "reviewed": "2026-12-06"
+ },
+ "2857": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1783 CE",
+     "corrected": "1783 CE (Annonay 4 June; first human flight 21 November, Paris)"
+    },
+    "region": {
+     "original": "Annonay, France",
+     "corrected": "Annonay, Vivarais, Kingdom of France"
+    },
+    "description": {
+     "original": "The Montgolfiers' hot-air balloon rises over France, and mankind leaves the ground.",
+     "corrected": "The Montgolfier brothers launch an unmanned hot-air balloon at Annonay; people first fly in one over Paris that November."
+    }
+   },
+   "reason": "Short description corrected: the Annonay balloon was unmanned; humans first flew in November 1783 in Paris; date annotated; region narrowed.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Brothers Who Taught Fire to Fly",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the Annonay balloon of 4 June 1783 was unmanned and made of cloth lined with paper, not silk; humans first flew in November 1783 in Paris, so 'mankind left the ground' at Annonay is corrected in the poem and short description. Region annotated; date annotated.",
+  "check": [
+   "Height and distance of the Annonay flight (figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a paper-mill hand holding the ropes: the cloth and paper envelope buttoned together, the fire of straw and wool, the empty sky over the square, the brothers' smoky theory, and the men who flew later in Paris; the claim that mankind left the ground at Annonay corrected.",
+  "original_sha256": "cc42f6e36ff388a2307fbc334cbcc564b0fea14b3c78bba4ebe1b549629f9d79",
+  "reviewed": "2026-12-06"
+ },
+ "2858": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1784 CE",
+     "corrected": "1784 CE (premiere 27 April)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Comédie-Française, Paris, France"
+    },
+    "description": {
+     "original": "Beaumarchais' Marriage of Figaro laughs at aristocrats, and revolution laughs with it.",
+     "corrected": "Beaumarchais's Marriage of Figaro, long held back by the king, opens in Paris and mocks noble privilege."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Barber Who Mocked the Count",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Figaro is a valet in this play (the barber of the earlier play), kept in the title as his familiar name; the king's ban and opening-night crush are documented but 'laughed with the revolution in its throat' is softened, since nobles applauded too and the link to 1789 is debated; Napoleon's remark is reported. Region narrowed; date annotated.",
+  "check": [
+   "Reports of people crushed at the opening (contemporary accounts mention injuries)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a theatre doorkeeper: the years of royal refusal, duchesses queuing with the crowd, Figaro's monologue on birth and merit, nobles laughing loudest, and the author later in prison himself; 'this is how it starts' softened.",
+  "original_sha256": "fdbc85a6f6cef185143f28a30f1dd76db9117d26212049f56a3b31122055606d",
+  "reviewed": "2026-12-06"
+ },
+ "2859": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1784 CE",
+     "corrected": "1784 to 1785 CE (painted in Rome 1784; Salon of 1785)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Rome (painted) and the Louvre Salon, Paris (shown)"
+    },
+    "description": {
+     "original": "David paints three brothers swearing to die for Rome, and the coming revolution finds its favorite picture.",
+     "corrected": "David paints The Oath of the Horatii in Rome for the crown; shown at the 1785 Salon, it becomes the model of Neoclassical art."
+    }
+   },
+   "reason": "Date widened to 1784 to 1785 (painted in Rome, shown at the 1785 Salon); region corrected to Rome and Paris; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Oath Before the Battle",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: painted in Rome in 1784 and shown at the Salon of 1785, so the date is widened and the region names both; it was a royal commission, and its reading as the Revolution's favourite picture is later and debated; the oath itself is David's invention, not Livy's. Short description corrected.",
+  "check": [
+   "Exact Salon opening date in 1785 (the Salon traditionally opened on 25 August)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an art student at the 1785 Salon: the crowds and critics, the three raised arms and three swords, the weeping women at the side, the king's commission, and how the picture was read differently a few years later; 'the revolution found its favourite picture' set in hindsight.",
+  "original_sha256": "7c86cf6a551ceaf5150025f660801b9ed669de3bb58beb585b74a46bc17f3cb7",
+  "reviewed": "2026-12-06"
+ },
+ "2860": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1785 CE",
+     "corrected": "1785 CE (first patent April; Doncaster mill 1787)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Leicestershire and Doncaster, Yorkshire, England"
+    },
+    "description": {
+     "original": "Cartwright's power loom weaves by steam, and the handloom weavers' doom is sealed.",
+     "corrected": "Edmund Cartwright patents a power loom; it is crude at first, and power weaving spreads only decades later."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Loom That Wove Itself",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the 1785 loom was crude and not steam-driven; the Doncaster mill used animal power and later steam, and failed; handloom weavers prospered into the 1790s, and their decline came in the 1820s and 1830s, so 'doom sealed that year' is corrected. Region narrowed to Leicestershire and Doncaster; date annotated.",
+  "check": [
+   "Whether Grimshaw's mill was deliberately burned by weavers (it is often assumed but not proved)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a handloom weaver in the 1780s: good wages from the cheap new yarn, the rumour of a parson's loom, the Doncaster mill failing, the Manchester mill burned, and the slow decline that came a generation later; the steam-powered loom of 1785 and 'doom sealed that year' corrected.",
+  "original_sha256": "df8d8323a07a0e7c64090908e7125d61bfc0700caa5db4716c2e2ce5b9b02c26",
+  "reviewed": "2026-12-06"
+ },
+ "2861": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1785 CE",
+     "corrected": "1785 to 1786 CE (Rohan arrested 15 August 1785; verdict 31 May 1786)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Versailles and Paris, France"
+    },
+    "description": {
+     "original": "The diamond necklace scandal blackens Marie Antoinette's name beyond repair.",
+     "corrected": "The diamond necklace swindle and trial damage Marie Antoinette's reputation, though she had no part in the fraud."
+    }
+   },
+   "reason": "Date widened to 1785 to 1786 (arrest to verdict); region narrowed; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Necklace That Ruined a Queen",
+  "fit": "minor",
+  "notes": "Fits its era, with additions: the affair ran from 1784 to the verdict of May 1786; the necklace had first been offered to Louis XV's mistress and refused by the queen; the queen's innocence is generally accepted, as the poem says; her reputation is shown damaged through printed briefs and pamphlets. Region narrowed to Versailles and Paris; date widened.",
+  "check": [
+   "Value of the necklace in livres (about 1.6 million is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lawyer's clerk selling trial briefs: the cardinal arrested in his robes, the forged letters, the woman in the grove at night, the diamonds sold in London, the acquittal cheered, and the branding; the queen's innocence kept and the people's 'venom' shown as print and gossip.",
+  "original_sha256": "afa454957f54155b444582b86b8e4a34e95e48e5b6d05585271d83668b7f8bd6",
+  "reviewed": "2026-12-06"
+ },
+ "2862": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1786 CE",
+     "corrected": "1786 to 1787 CE (court closings from August 1786; Springfield 25 January 1787)"
+    },
+    "region": {
+     "original": "Massachusetts, USA",
+     "corrected": "Western and central Massachusetts (Springfield, Petersham, Northampton)"
+    },
+    "description": {
+     "original": "Debt-crushed farmers follow Daniel Shays against the courts, frightening the nation into a stronger union.",
+     "corrected": "Debt-burdened Massachusetts farmers close the courts; their attack on the Springfield arsenal fails, and the crisis alarms national leaders."
+    }
+   },
+   "reason": "Date widened to 1786 to 1787; region narrowed; short description corrected (the arsenal was not seized).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Farmers Who Shut the Courts",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the Regulators did not seize the arsenal; their attack on Springfield was beaten back by cannon fire on 25 January 1787; the rising ran from August 1786 to February 1787, so the date is widened; its role in creating the Constitution is debated, since the convention was already called. Region narrowed to western and central Massachusetts.",
+  "check": [
+   "Number of Regulators at Springfield (figures about 1,200 to 1,500)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Pelham veteran: paid in paper, taxed in silver, the cattle taken, the courthouse steps held with hickory clubs, the cannon at Springfield, the snow at Petersham, and Hancock's pardon; 'seized the arsenals' corrected and the link to the Constitution hedged.",
+  "original_sha256": "94284bfdfe7a3a002567a472d8c72c90812d346c29dd5c83eaa0c6978cdbb5be",
+  "reviewed": "2026-12-06"
+ },
+ "2863": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1787 CE",
+     "corrected": "1787 CE (25 May to 17 September)"
+    },
+    "region": {
+     "original": "Philadelphia, Pennsylvania",
+     "corrected": "Pennsylvania State House (Independence Hall), Philadelphia"
+    },
+    "description": {
+     "original": "Behind closed doors, the Constitutional Convention writes America's frame of government.",
+     "corrected": "In secret sessions in Philadelphia, the Constitutional Convention writes a new frame of government for the United States."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Summer That Wrote the Rules",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the convention was strictly secret, so 'slipped into the gallery' is replaced by a sentry outside; Franklin's dozing is legend, but his remark about the rising sun on the chair comes from Madison's notes; the slavery compromises added. Region narrowed to the Pennsylvania State House; date annotated.",
+  "check": [
+   "Whether gravel was spread on the street to deaden noise (a common story; sources uncertain)",
+   "Franklin's sedan chair carried by Walnut Street prisoners (often told; source to confirm)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sentry at the State House door: the shut windows in heat, the delegates' arrivals, the hush in the taverns, the counting of the enslaved, and Franklin's sun on Washington's chair as reported in Madison's notes; the impossible gallery visit corrected.",
+  "original_sha256": "245a868a954d0ac382eeacc8bcd400b6bb8f120a7b71cb9c666b24ee4ec44e8b",
+  "reviewed": "2026-12-06"
+ },
+ "2864": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1787 CE",
+     "corrected": "1787 CE (22 May)"
+    },
+    "region": {
+     "original": "London, England",
+     "corrected": "James Phillips's shop, George Yard, Lombard Street, London"
+    },
+    "description": {
+     "original": "Twelve men, Quakers and Anglicans together, found the society to abolish the slave trade.",
+     "corrected": "Twelve men, nine Quakers and three Anglicans, found the Society for Effecting the Abolition of the Slave Trade in London."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Committee That Said No More",
+  "fit": "fits",
+  "notes": "Fits its era. Details confirmed: twelve founders (nine Quakers, three Anglicans) at James Phillips's shop, George Yard, Lombard Street; the slave-ship diagram came in 1788; the British trade was abolished by law in 1807, twenty years later. Clarified that colonial slavery continued until the 1833 act. Region narrowed; date annotated.",
+  "check": [
+   "Names of all nine Quaker founders (as listed in Clarkson's history)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the printing-shop apprentice: the twelve men in the back room, the choice to attack the trade before slavery, Clarkson riding to Bristol, the diagram of the Brookes set in type, the Black writers already speaking, and the long wait to 1807; the narrator moved from a guest at meetings to the shop's own apprentice.",
+  "original_sha256": "3974d428ad6a11bf51a386d3a6cbd9bff325839f866aadb063f96352c564ad4f",
+  "reviewed": "2026-12-06"
+ },
+ "2865": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1788 CE",
+     "corrected": "1788 CE (26 January)"
+    },
+    "region": {
+     "original": "Sydney Cove, Australia",
+     "corrected": "Sydney Cove, Port Jackson, New South Wales (Eora Country)"
+    },
+    "description": {
+     "original": "The First Fleet lands its convicts at Botany Bay, and European Australia begins.",
+     "corrected": "The First Fleet founds a British penal colony at Sydney Cove on Eora land, after finding Botany Bay unsuitable."
+    }
+   },
+   "reason": "Short description corrected: the colony was founded at Sydney Cove, Port Jackson, not Botany Bay; region annotated with Eora Country; date annotated.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Prison Ships Land",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the colony was founded at Sydney Cove in Port Jackson on 26 January 1788, after the fleet found Botany Bay unsuitable, so the short description is corrected; 'Irish rebels' removed (the First Fleet held mostly English thieves; Irish political prisoners came after 1798); the voyage took about eight months. Region annotated; date annotated.",
+  "check": [
+   "Exact numbers of convicts and total people in the First Fleet (figures vary slightly between sources)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Gadigal woman: the ships at the harbour mouth, the felled trees and the flag, the chained men and the women landed later, the strangers' hunger, the sickness the next year, and the land's long memory; 'Irish rebels' corrected and the Aboriginal view put at the centre.",
+  "original_sha256": "2c94bde832693b037453c632f05170cc2314d38b841496b2f3374210697bec11",
+  "reviewed": "2026-12-06"
+ },
+ "2866": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1788 CE",
+     "corrected": "1788 CE (last seen leaving Botany Bay, 10 March)"
+    },
+    "region": {
+     "original": "The Pacific",
+     "corrected": "The Pacific (Botany Bay; wrecked at Vanikoro, Santa Cruz Islands)"
+    },
+    "description": {
+     "original": "La Pérouse's expedition vanishes in the Pacific, and France waits decades for word.",
+     "corrected": "La Pérouse's ships leave Botany Bay and vanish; decades later their wrecks are traced to Vanikoro."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Captain Who Never Came Home",
+  "fit": "minor",
+  "notes": "Fits its era, with additions: the expedition was last seen leaving Botany Bay on 10 March 1788, days after the First Fleet's arrival; the journals survived because they were sent home from Kamchatka and Botany Bay; the wrecks were found at Vanikoro from 1826. Louis XVI's last question is noted as legend. Region narrowed; date annotated.",
+  "check": [
+   "Which wreck site was confirmed as the Boussole in 2005 (French navy and Salomon Association report)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Barthélemy de Lesseps: leaving the ships at Kamchatka with the journals, the year-long sledge journey across Siberia, delivering the papers at Versailles, and the long silence until Vanikoro; 'no word, no wreckage' sharpened and the voice moved to a real survivor.",
+  "original_sha256": "64fa8276d096b14d2325fe0ab3771a18840ad6a265aed2f2f8dd7ffe4f05f875",
+  "reviewed": "2026-12-06"
+ },
+ "2867": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1789 CE",
+     "corrected": "1789 CE (14 July)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Bastille, Faubourg Saint-Antoine, Paris, France"
+    },
+    "description": {
+     "original": "The Bastille falls to the Paris mob on July 14th, and the old order trembles.",
+     "corrected": "Parisians seeking gunpowder storm the Bastille on 14 July; its fall becomes the great symbol of the Revolution."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Fortress That Fell in a Day",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the attackers wanted gunpowder and were mostly local artisans and mutinous soldiers rather than a 'mob'; the fortress was demolished in the following months, not 'torn down stone by stone' that day; the seven prisoners are identified; the king's 'revolution' exchange is reported later. Region narrowed; date annotated.",
+  "check": [
+   "Number of attackers killed (about 98 is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a cabinetmaker of the Faubourg Saint-Antoine: the search for powder after the Invalides, the drawbridge, the firing, the French Guards with cannon, the governor's death, the seven prisoners, and Palloy's stones sold as souvenirs; 'tore it down stone by stone' that day corrected.",
+  "original_sha256": "71cf9e818d7f06687b9f3a706b8e75b438075bd5e9f40c90dee3f66a06e6ef18",
+  "reviewed": "2026-12-06"
+ },
+ "2868": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1789 CE",
+     "corrected": "1789 CE (adopted 26 August)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Versailles (adopted) and Paris, France"
+    },
+    "description": {
+     "original": "The Declaration of the Rights of Man proclaims liberty, equality, and fraternity.",
+     "corrected": "The National Assembly adopts the Declaration of the Rights of Man and of the Citizen: men are born and remain free and equal in rights."
+    }
+   },
+   "reason": "Short description corrected: 'liberty, equality, fraternity' is not in the 1789 Declaration (the motto became official in 1848); region annotated (adopted at Versailles); date annotated.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Rights of Man, Written Down",
+  "fit": "misfit",
+  "notes": "Misfit in the original: the poem opened with 'Liberty. Equality. Fraternity.' as if it were in the Declaration, but that motto appears nowhere in the 1789 text and became official only in 1848; 'the most photocopied idea in history' was an anachronism. Poem rewritten around the real first article; short description corrected. The exclusion of women and the enslaved added. Region narrowed to Versailles (adopted) and Paris (printed); date annotated.",
+  "check": [
+   "Which printed version first reached Paris streets (late August 1789)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris printer's wife: setting the seventeen articles in type, the first article's real words, the reading aloud in the street, her question about women answered later by Olympe de Gouges, and the colonies; the motto 'Liberty, Equality, Fraternity' and 'most photocopied' removed.",
+  "original_sha256": "8418f11afeb62acc09c3045937a65ec72ad45f5c1e6087306318a5c224b3a3a7",
+  "reviewed": "2026-12-06"
+ },
+ "2869": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1789 CE",
+     "corrected": "1789 CE (30 April)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "Federal Hall, Wall Street, New York City"
+    },
+    "description": {
+     "original": "Washington is sworn in on a balcony, and the great republican experiment begins.",
+     "corrected": "Washington takes the oath as first President on the balcony of Federal Hall in New York."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The First President Takes the Oath",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the word 'president' was not new (Congress had long had a president), so the line is reworded to the new office; 'so help me God' is presented as a later report; the nervous delivery is attested by Maclay and Ames. Region narrowed to Federal Hall; date annotated.",
+  "check": [
+   "Whether 'so help me God' was added (first reported decades later)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a girl on a Wall Street rooftop: the barge across the harbour, the crowd on the roofs, the borrowed Bible, Livingston's shout, the shaking voice inside, and the debate about titles; 'a word the world would have to learn' and the bare 'It worked' rewritten.",
+  "original_sha256": "fd9761d103d07e76c8c56721ef2fe2dcfa8ec5f4bd619cc1a820a4ced261e53f",
+  "reviewed": "2026-12-06"
+ },
+ "2870": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1790 CE",
+     "corrected": "1790 to 1792 CE (credit report January 1790; bank 1791; mint 1792)"
+    },
+    "region": {
+     "original": "United States",
+     "corrected": "New York and Philadelphia, United States"
+    },
+    "description": {
+     "original": "Hamilton's financial plan founds the bank, the mint, and America's credit.",
+     "corrected": "Hamilton's programme funds the debt, assumes state debts, and creates the national bank and the mint."
+    }
+   },
+   "reason": "Date widened to 1790 to 1792 (credit, bank and mint); region narrowed; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Money That Built a Nation",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the plan unfolded from 1790 to 1792 (credit report 1790, bank 1791, mint 1792), so the date is widened; the bank was debated in Philadelphia in early 1791; the dinner bargain rests on Jefferson's later account; speculators gained at veterans' expense, as Madison argued. Region narrowed to New York and Philadelphia.",
+  "check": [
+   "Size of the federal and state debts in 1790 (figures vary by method)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a veteran who sold his certificate: paid in paper, selling it for a few shillings, the speculator's profit when Hamilton funded it at full value, Madison's argument for original holders, the bank and the new coins; 'its money gave it a future' made more complicated.",
+  "original_sha256": "8e058882c2fdf2b8bdc9d7ef56643ed227efb14b07d54afe05c8f53be9c5ea2e",
+  "reviewed": "2026-12-06"
+ },
+ "2871": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1790 CE",
+     "corrected": "1790 CE (published 1 November)"
+    },
+    "description": {
+     "original": "Edmund Burke's Reflections warns that revolution devours its children.",
+     "corrected": "Edmund Burke's Reflections on the Revolution in France defends inherited institutions and starts a great pamphlet war."
+    }
+   },
+   "reason": "Short description corrected: 'revolution devours its children' is not Burke's (usually attributed to Vergniaud, 1793); date annotated.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Book That Defended the Old Order",
+  "fit": "misfit",
+  "notes": "Misfit in the original: the short description and poem gave Burke the line 'this will devour its children', which is usually attributed to the Girondin Vergniaud in 1793; 'right about the Terror, wrong about everything else' was an editorial judgment. Poem rewritten around what Burke actually argued (inheritance, the queen at Versailles, the reply to Price); short description corrected. Region kept as London; date annotated.",
+  "check": [
+   "First-year sales of the Reflections (figures of about 17,000 to 30,000 are given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a dissenting clerk who admired Price: the sermon at the Old Jewry, Burke's answer as an old friend of liberty, the passage on the queen and the age of chivalry, the 'swinish multitude', the replies of Wollstonecraft and Paine, and the later Terror; the misattributed 'devour its children' and the blanket verdict removed.",
+  "original_sha256": "734363dbc3528335ba2576a1551b8b0f7be75939b424bd44b8cc3c569cbb2f13",
+  "reviewed": "2026-12-06"
+ },
+ "2872": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1791 CE",
+     "corrected": "1791 CE (ratified 15 December; proposed 25 September 1789)"
+    },
+    "region": {
+     "original": "United States",
+     "corrected": "United States (Virginia's ratification completed it)"
+    },
+    "description": {
+     "original": "The Bill of Rights is ratified — ten amendments guarding the citizen from the state.",
+     "corrected": "Ten amendments, the Bill of Rights, are ratified, limiting the powers of the federal government."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Ten Promises",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: twelve amendments were sent to the states in 1789, ten were ratified by 15 December 1791; 'forever' and the idea that they protected everyone at once are softened, since they bound only the federal government until much later and excluded many people. Region narrowed; date annotated.",
+  "check": [
+   "Exact day each state ratified (some state records are incomplete)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a tavern keeper: the twelve sent out, the ten that passed, the farmers reading the rights to speech, worship, arms and jury, a Baptist preacher's question about Virginia's church, and the people not included; 'so no future Congress could forget' and 'forever' softened.",
+  "original_sha256": "15a783d13aad73e0273ac67ee03699e9676b3b9d28e3da1b449be0a0682f7dec",
+  "reviewed": "2026-12-06"
+ },
+ "2873": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1791 CE",
+     "corrected": "1791 CE (night of 22 to 23 August)"
+    },
+    "region": {
+     "original": "Saint-Domingue, Caribbean",
+     "corrected": "Northern Plain near Cap-Français, Saint-Domingue (Haiti)"
+    },
+    "description": {
+     "original": "Enslaved Africans rise in Haiti, and the greatest slave revolt in history begins.",
+     "corrected": "Enslaved people rise on the Northern Plain of Saint-Domingue, beginning the revolution that creates independent Haiti."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2834-2873 (delegated run)"
+  },
+  "title": "The Night the Cane Fields Burned",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: the first leaders were Boukman, Jean-François, Biassou and Jeannot; Toussaint joined somewhat later and Dessalines rose later still, so they are no longer named as leading the first night; Bois Caïman is presented as debated tradition; Haiti in 1804 was the first independent Black-led state in the Americas, declared as a state and soon an empire, so 'first free Black republic' is softened. Region narrowed; date annotated.",
+  "check": [
+   "Number of plantations burned in the first weeks (figures vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved woman carrying messages: the meetings, the rumour of the king's three free days, the night the plain caught fire, the drums, Boukman's death, the first leaders, and the long war to 1804; the early prominence of Toussaint and Dessalines and 'first free Black republic' corrected.",
+  "original_sha256": "420beb6ca1ddef12d8813882a691d7eefc0289de4e51c65bb5821188321184e2",
+  "reviewed": "2026-12-06"
  }
 }
