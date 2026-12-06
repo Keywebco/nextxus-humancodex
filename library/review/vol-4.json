@@ -18646,5 +18646,947 @@
   "poem_change": "Rewritten from a farmer's daughter: the armies spread across the fields, the feint and the hidden march behind the ridge, the cavalry, the duke unhorsed and his officer killed, the rout, the towns opening their gates, and the war that went on; the 'war would not be very long' error removed.",
   "original_sha256": "80fe51ff9bc1ead50f2e5449baedac47e86f3bfa15a38f6b05456eaf8a55566d",
   "reviewed": "2026-12-05"
+ },
+ "2714": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1707 CE",
+     "corrected": "1707 CE (ratified 16 January; Union from 1 May)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Scotland and England (Parliament House, Edinburgh, and Westminster)"
+    },
+    "description": {
+     "original": "England and Scotland united into Great Britain — one parliament, one flag, and endless argument.",
+     "corrected": "The Scottish Parliament ratifies the Treaty of Union in January 1707, and on 1 May England and Scotland become one Kingdom of Great Britain."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Union",
+  "fit": "minor",
+  "notes": "Fits its era. The original says one flag began with the Union; a Union flag for ships already existed from 1606 and was adopted as the national flag in 1707, so the claim is softened. The original's tone is kept but given a Scottish witness. Date annotated with ratification and effective dates; region narrowed to Edinburgh and Westminster.",
+  "check": [
+   "Exact final vote figure on the Act of Ratification, sixteenth of January 1707 (110 to 69 as commonly cited)",
+   "Seafield's 'end of an auld sang' remark is reported, not recorded at the time; left out of the text"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk at the table of the Scottish Parliament: the article-by-article debate, riots and petitions, the Darien losses, the Equivalent, the guarantees for law and kirk, and the vote; the 'one flag' claim and the forced end rhyme removed.",
+  "original_sha256": "3e1c1141e1faae635046234bb273ad6ad4b64a2a5052740d3040a8c78e8a58d3",
+  "reviewed": "2026-12-05"
+ },
+ "2715": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1707 CE",
+     "corrected": "1707 CE (3 March)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Deccan, Mughal India (camp near Ahmednagar; tomb at Khuldabad)"
+    },
+    "description": {
+     "original": "Aurangzeb died at eighty-eight in the Deccan, his empire at its largest — and already cracking apart.",
+     "corrected": "Aurangzeb dies near Ahmednagar aged about eighty-eight, his empire at its widest, and is buried in a plain open grave at Khuldabad."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Aurangzeb's Long Twilight",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'so brave in war, so harsh in peace's art' simplifies a debated reputation and 'the empire broke with his heart' overstates a gradual change; both softened. Region narrowed to the Deccan camp and Khuldabad; date annotated with the day.",
+  "check": [
+   "Population of the empire around 1700 (estimates vary widely)",
+   "The cap-sewing story is tradition"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a water-carrier in the camp: the long Deccan war, the Maratha raids, the austere old emperor, the open grave at Khuldabad, and the sons already marching; the judgement of his character left to the reader.",
+  "original_sha256": "78127ddc8409fa0d81f1ed78f90b9564aef67f9c0692761f17cb106d6a9afe8d",
+  "reviewed": "2026-12-05"
+ },
+ "2716": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1708 CE",
+     "corrected": "1708 CE (8 June)"
+    },
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Off Barú island, near Cartagena de Indias, New Granada (Caribbean coast of today's Colombia)"
+    },
+    "description": {
+     "original": "The San José exploded off Cartagena, carrying a king's ransom in silver down to the seabed.",
+     "corrected": "The Spanish galleon San José explodes in battle with a British squadron off Barú near Cartagena, taking about six hundred people and a great treasure down."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Galleon That Sank",
+  "fit": "minor",
+  "notes": "Fits its era. The original places the silver 'in the Gulf Stream'; the wreck lies off Barú near Cartagena in the Caribbean, not in the Gulf Stream, so corrected. 'None to blame but war' kept as a theme. Region narrowed to Barú and Cartagena; date annotated with the day.",
+  "check": [
+   "Number of survivors (often given as eleven, sometimes more)",
+   "Number of guns on San José (62 to 64)",
+   "Current status of the arbitration and ownership claims"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a British gunner's mate: the chase at dusk, the explosion, the few survivors pulled from the water, the treasure lost to both sides, and the long afterlife of the wreck; the Gulf Stream error removed.",
+  "original_sha256": "37db74fcc0d0abe6b7b04502cafce2c45b84f7b8f02e949aa2989b71afb83925",
+  "reviewed": "2026-12-05"
+ },
+ "2717": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1709 CE",
+     "corrected": "1709 CE (27 June Julian; 8 July Gregorian)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Poltava, Cossack Hetmanate (in today's Ukraine)"
+    },
+    "description": {
+     "original": "Peter crushed Charles XII at Poltava; Sweden's empire ended, and Russia's began.",
+     "corrected": "Peter the First's army destroys Charles the Twelfth's Swedish army at Poltava in Ukraine, the turning point of the Great Northern War."
+    }
+   },
+   "reason": "Region corrected from Russia to the Cossack Hetmanate (today's Ukraine); date annotated with both calendars; short description corrected (Sweden's empire ended in 1721).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Poltava",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: Poltava is in Ukraine, then the Cossack Hetmanate under the tsar, not Russia proper, so the region is changed; Charles was twenty-seven, not a 'boy-king'; Sweden's empire did not end on that day but at Nystad in 1721, so softened. Date annotated with Julian and Gregorian forms.",
+  "check": [
+   "Army sizes at Poltava (estimates vary: Swedes about 16,000 to 19,000 engaged; Russians about 40,000 or more)",
+   "Number surrendered at Perevolochna (about 12,000 to 16,000 including non-combatants)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Swedish foot soldier: the march through the frozen winter, the wounded king on his litter, the charge on the redoubts, the rout, the surrender at the river; the 'boy-king' label and the instant end of empire removed.",
+  "original_sha256": "280a8d1ec1f361f2efd0ff2db0087f8e942fa6f57da2cfeb1a3b27e61fc58fdd",
+  "reviewed": "2026-12-05"
+ },
+ "2718": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1709 CE",
+     "corrected": "1709 CE (winter of 1708 to 1709; worst cold January to March)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Western and northern Europe (France, England, the Low Countries, northern Italy, the Baltic)"
+    },
+    "description": {
+     "original": "The coldest winter in living memory froze rivers, split trees, and starved a continent.",
+     "corrected": "Europe's coldest winter in about five hundred years freezes rivers and kills crops, and famine follows in 1709 and 1710."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Great Frost",
+  "fit": "minor",
+  "notes": "Fits its era. 'The coldest winter ever known' is softened to the coldest in about five hundred years, as reconstructions suggest; the famine is placed in 1709 to 1710 rather than in the winter itself. Date widened to the winter of 1708 to 1709; region narrowed to western and northern Europe.",
+  "check": [
+   "French excess-death estimate for 1709 to 1710 (Lachiver about 600,000; others differ)",
+   "Extent of the Thames freezing in 1709"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Burgundian schoolmaster's diary: the night the cold came, the frozen wine and split walnut trees, the dead seed, the processions, the hunger of spring and summer; the generalities replaced with concrete period detail.",
+  "original_sha256": "2e2992408f959f03d20e6c588ea8f347cd39e0a26bad8d487bea80f47657e830",
+  "reviewed": "2026-12-05"
+ },
+ "2719": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1709 CE",
+     "corrected": "1709 CE (11 September)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Malplaquet, on the frontier of France and the Spanish Netherlands (now northern France, near Mons)"
+    },
+    "description": {
+     "original": "The bloodiest battle of the age: the Allies won the field at Malplaquet and lost their stomach for the war.",
+     "corrected": "Marlborough and Eugene win the field at Malplaquet at a terrible cost, and war-weariness grows in Britain and the Dutch Republic."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Malplaquet",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'lost their stomach for the war' is fair for public opinion but the fighting continued; the image of a victory 'nailed upon its cross' removed. Region changed from France to the frontier of France and the Spanish Netherlands near Mons (the site is now in France); date annotated with the day.",
+  "check": [
+   "Allied and French casualty figures (sources vary widely)",
+   "Whether James Francis Edward Stuart fought in the French ranks at Malplaquet (commonly reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Dutch drummer boy: the woods and earthworks, the slaughter of the Dutch left, the French retreat in good order, the morning after among the wounded, and the news of victory; the abstract rhymes replaced with concrete detail.",
+  "original_sha256": "44d64a7b7572cc8f256012ab36b2acfc0be9b82fb2a1e9a925f98eb928a3b046",
+  "reviewed": "2026-12-05"
+ },
+ "2720": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1710 CE",
+     "corrected": "c. 1708 to 1710 CE (first white porcelain about 1708 to 1709; factory founded 1710)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Dresden and Meissen, Electorate of Saxony (Holy Roman Empire)"
+    },
+    "description": {
+     "original": "Meissen cracked the secret of hard porcelain — Europe could finally make its own china.",
+     "corrected": "Böttger and Tschirnhaus make Europe's first true hard-paste porcelain in Saxony, and the Meissen factory opens in 1710."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "White Gold",
+  "fit": "minor",
+  "notes": "Fits its era. The original says Europe was free of the Eastern trade; Asian imports continued for decades, so softened. The 'chemist' label is balanced with the alchemy of the time. Date widened to the discovery and founding years; region narrowed to Dresden and Meissen in the Electorate of Saxony.",
+  "check": [
+   "Exact day of the January 1710 announcement and the June 1710 start of work at Meissen",
+   "Date of first successful white porcelain firing (notes of January 1708 often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier guarding the alchemist: the prisoner who promised gold, the kilns and burning mirrors, the white shard, the castle factory and its oaths; the claim that Europe ended the Eastern trade removed.",
+  "original_sha256": "a2d38fe564999a6cfbcf87998ed80b97d6ed666e05628fa934bde6da36a9b736",
+  "reviewed": "2026-12-05"
+ },
+ "2721": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1710 CE",
+     "corrected": "1708 to 1711 CE (lantern topped out 1708; declared complete 1711)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "City of London, England"
+    },
+    "description": {
+     "original": "Wren's St Paul's Cathedral was finished, its dome rising where the Great Fire's ashes fell.",
+     "corrected": "The lantern is set on Wren's dome in 1708, and Parliament declares St Paul's Cathedral complete in 1711."
+    }
+   },
+   "reason": "Date widened: 1710 is one of several completion dates (1708 topping out, 1711 declared complete); region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "St. Paul's Crowned",
+  "fit": "minor",
+  "notes": "Fits its era. The YAML date of 1710 is one of several possible completion dates (1708 topping out, 1711 declared complete), so the date is widened and explained. The dome's 'rising where the Great Fire's ashes fell' is fair. Region narrowed to the City of London.",
+  "check": [
+   "Whether Wren's son or Edward Strong laid the final lantern stone, and the exact day in 1708 (tradition varies)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a labourer on the scaffolds: the old ruin, the coal tax, the hidden brick cone, the topping out in 1708 with the old architect below, and London's skyline changed; the end rhymes loosened.",
+  "original_sha256": "77a07b1878e9a0ade2a8f5a81ba74e92916ac7152681dc391decf4b445c3fef2",
+  "reviewed": "2026-12-05"
+ },
+ "2722": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1710 CE",
+     "corrected": "1710 CE (arrived late 1710; Rinaldo staged February 1711)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, England (Queen's Theatre, Haymarket)"
+    },
+    "description": {
+     "original": "George Frideric Handel arrived in London, and would give England its anthems, oratorios, and water music.",
+     "corrected": "Handel arrives in London late in 1710, and his opera Rinaldo becomes a sensation in February 1711."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Handel Lands",
+  "fit": "minor",
+  "notes": "Fits its era, but the timeline needed care: Handel arrived late in 1710 and Rinaldo opened in February 1711; the anthems, Water Music and oratorios came later, so the summary is softened to what was future. A muddled line about Thames music removed. Date annotated; region narrowed to the Haymarket theatre.",
+  "check": [
+   "Exact date of Handel's arrival in London in 1710"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a theatre carpenter: the young German's arrival, the machines, fireworks and live sparrows in Rinaldo, Nicolini's singing, Addison's mockery, and the later career foreseen only as a guess; the rhymed summary of a whole life removed.",
+  "original_sha256": "433295fe6b0f14f338752e7f1715764a7166137a82e657b847d5151560eeaf58",
+  "reviewed": "2026-12-05"
+ },
+ "2723": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1711 CE",
+     "corrected": "1711 CE (charter September 1711)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, Great Britain (Parliament and the City)"
+    },
+    "description": {
+     "original": "The South Sea Company was chartered to trade with Spanish America — and mostly to gamble on it.",
+     "corrected": "The South Sea Company is chartered in 1711 to swap government debt for shares and a monopoly of trade with Spanish America."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The South Sea Company",
+  "fit": "minor",
+  "notes": "Fits its era. The original says the company was 'mostly to gamble'; that describes the bubble of 1720, not its founding as a debt-for-shares scheme, so softened. The Asiento's slave-trading role, missing from the original, is named. Date annotated with the charter; region narrowed to the City of London and Westminster.",
+  "check": [
+   "Exact amount of debt converted (about nine to ten million pounds)",
+   "Number of enslaved Africans carried under the Asiento (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London widow converting navy debt into shares: the government paper, Harley's scheme, the promise of silver, and the slave contract learned of later; the 'gamble' framing replaced by the founding scheme.",
+  "original_sha256": "376f88acef0d2ad251ed4a7e7b2ffea11756eead18d2610cc998112ccbe9f374",
+  "reviewed": "2026-12-05"
+ },
+ "2724": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1711 CE",
+     "corrected": "1711 to 1712 CE (1 March 1711 to 6 December 1712)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, Great Britain (coffee houses and tea-tables)"
+    },
+    "description": {
+     "original": "Addison and Steele launched The Spectator, teaching London how to be witty and polite over coffee.",
+     "corrected": "Addison and Steele launch The Spectator, a daily essay paper teaching London politeness, taste and good humour."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Spectator",
+  "fit": "fits",
+  "notes": "Fits its era; the original's 'teaching London how to be witty and polite over coffee' is accurate. Rewritten for depth with a woman reader, whom the paper addressed. Date widened to the full run; region narrowed to London's coffee houses and tea-tables.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a draper's wife at the tea-table: the penny sheet, Sir Roger and Sir Andrew, the paper's lessons on fans and patches and party rage, its claim to bring philosophy to tea-tables, and her own judgement of it; end rhymes replaced with natural speech.",
+  "original_sha256": "feda22c6e2c8647c186393fbb890c1fdad894ffa1120fd974a1935b6cd3aae0e",
+  "reviewed": "2026-12-05"
+ },
+ "2725": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "Coneygree coal works, near Dudley Castle, Staffordshire, England (the Black Country)"
+    },
+    "description": {
+     "original": "Thomas Newcomen's steam engine started pumping at a Staffordshire mine — the Industrial Revolution's first breath.",
+     "corrected": "Thomas Newcomen's atmospheric engine starts pumping water from a coal mine near Dudley Castle."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Atmospheric Engine",
+  "fit": "minor",
+  "notes": "Fits its era. 'The Industrial Revolution's first breath' is a popular claim the description hedges; the original's 'started pumping at a Staffordshire mine' is right. Region narrowed to the Coneygree coal works near Dudley Castle.",
+  "check": [
+   "Whether any Newcomen engine worked before 1712 (claims of earlier Cornish trials)",
+   "Number of Newcomen engines built in the eighteenth century (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a collier's boy: the flooded pit, the horse gin, the Devon man and his engine house, the hiss, the condensing jet and the nodding beam, and the deeper seams it opened; the slogan ending removed.",
+  "original_sha256": "93d2c4c56b97e04c3c2b743d6f55cc3136bd57084c299923665e3df755c43f06",
+  "reviewed": "2026-12-05"
+ },
+ "2726": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1713 CE",
+     "corrected": "1713 CE (main treaties 11 April and 13 July; Rastatt and Baden 1714)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Utrecht, Dutch Republic (with Rastatt and Baden, 1714)"
+    },
+    "description": {
+     "original": "The Treaty of Utrecht ended the great war; Britain took Gibraltar, Nova Scotia, and the slave-trade contract.",
+     "corrected": "The treaties of Utrecht end most of the War of the Spanish Succession; Britain gains Gibraltar, Minorca, Nova Scotia and the Asiento."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Utrecht",
+  "fit": "minor",
+  "notes": "Fits its era. The original says the treaty ended 'the great war'; the Emperor fought on until Rastatt in 1714 and the Catalans until September 1714, so the claim is narrowed. Region narrowed to Utrecht with Rastatt and Baden; date annotated with the main treaty dates.",
+  "check": [
+   "Exact signature dates of each bilateral treaty in the Utrecht series"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Catalan merchant at Utrecht: the bells, the bargaining over provinces like cattle, the British gains, the slave contract, and Barcelona left to fight alone; the original's list form replaced with a witness on the losing side.",
+  "original_sha256": "66d91e0411a5d588fe241686a5d6d1229844c57c4bb6a32264faf2d443cf4386",
+  "reviewed": "2026-12-05"
+ },
+ "2727": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1713 CE",
+     "corrected": "1713 CE (8 January)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Rome, Papal States"
+    },
+    "description": {
+     "original": "Arcangelo Corelli died in Rome — the violinist whose concertos taught Europe how strings should sing.",
+     "corrected": "Arcangelo Corelli dies in Rome and is buried in the Pantheon; his Concerti Grossi are published the next year."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Corelli's Silence",
+  "fit": "fits",
+  "notes": "Fits its era; 'whose concertos taught Europe how strings should sing' is fair, though the concertos were published after his death. Rewritten for depth from an orchestra player. Date annotated with the day; region narrowed to Rome in the Papal States.",
+  "check": [
+   "Whether Geminiani and Locatelli studied formally with Corelli (sources differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a second violinist: rehearsals in the Cardinal's palace, the master's bowing, his habits and paintings, his death in January, burial in the Pantheon, and the posthumous concertos; the generic rhymes replaced with orchestral detail.",
+  "original_sha256": "519c84836a061ab899e1ded6fd8274a219fad4a0a2c79eae3913604f33ec8833",
+  "reviewed": "2026-12-05"
+ },
+ "2728": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "London, Great Britain (Parliament at Westminster)"
+    },
+    "description": {
+     "original": "Parliament offered £20,000 to whoever could find longitude at sea — the richest puzzle in navigation.",
+     "corrected": "Parliament offers up to twenty thousand pounds for a practical way to find longitude at sea."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Longitude Prize",
+  "fit": "minor",
+  "notes": "Fits its era. The original calls it simply the £20,000 prize; the Act set three levels of reward, now explained. Region narrowed to Parliament at Westminster; the YAML date is kept.",
+  "check": [
+   "Day of royal assent to the Longitude Act in July 1714",
+   "Death toll of the 1707 Scilly disaster (often 1,400 to 2,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a ship's master who survived the Scilly wreck: the guessing by log line and dead reckoning, the night on the rocks, the prize printed in the newspaper, and the scholars' squabble; the original's riddle tone kept.",
+  "original_sha256": "155f667fd9baca8e811bfdff33b39c53ebb985f1a20df43f316fc7a14ca1acb0",
+  "reviewed": "2026-12-05"
+ },
+ "2729": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1714 CE",
+     "corrected": "1714 CE (accession 1 August; crowned 20 October)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London and Hanover (Great Britain and the Electorate of Brunswick-Lüneburg)"
+    },
+    "description": {
+     "original": "George I of Hanover took the throne, speaking little English and trusting his ministers — Parliament's quiet gain.",
+     "corrected": "George of Hanover becomes King George the First under the Act of Settlement, and the Whigs take power."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The First German King",
+  "fit": "minor",
+  "notes": "Fits its era. The original repeats the 'little English' legend; Hatton and others argue it is exaggerated, so the poem keeps it as rumour. Date annotated with accession, landing and coronation; region narrowed to London and Hanover.",
+  "check": [
+   "Exact number of Catholic claimants passed over (commonly 'more than fifty')"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Greenwich waterman: the foggy landing, the German speech, the cheering and the Jacobite grumbling, and the waterman's practical view; the language legend presented as hearsay.",
+  "original_sha256": "cc15afad46b7a0ca0d6b94c112a320c242d542dc215a574cf1576013959319fa",
+  "reviewed": "2026-12-05"
+ },
+ "2730": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1715 CE",
+     "corrected": "1715 CE (1 September)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Versailles, Kingdom of France"
+    },
+    "description": {
+     "original": "Louis XIV died after seventy-two years on the throne; France was glorious, exhausted, and bankrupt.",
+     "corrected": "Louis the Fourteenth dies at Versailles after a reign of seventy-two years, leaving a five-year-old heir and enormous debts."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Sun Sets",
+  "fit": "minor",
+  "notes": "Fits its era; 'glorious, exhausted, and bankrupt' is fair, though bankrupt is strong (the crown was deeply indebted rather than formally bankrupt), so softened. Rewritten from a valet. Date annotated with the day; region narrowed to Versailles.",
+  "check": [
+   "Size of royal debt in 1715 (estimates vary, about two billion livres often cited)",
+   "Extent of crowds jeering the funeral procession"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a valet of the bedchamber: the black leg, the doctors, the last rites, the child brought to the bed, the reported advice about war and building, and the court rushing to the regent; the closing moral softened.",
+  "original_sha256": "9c233b43df8d43f510ab02acb363b638e9dabd7bc2e71bd9c636245c0af0fdde",
+  "reviewed": "2026-12-05"
+ },
+ "2731": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1715 CE",
+     "corrected": "1715 CE (night of 30 to 31 July)"
+    },
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Atlantic coast of Spanish Florida (today's Treasure Coast, between Sebastian Inlet and Fort Pierce)"
+    },
+    "description": {
+     "original": "A hurricane scattered Spain's treasure fleet off Florida; divers and pirates raced each other for the silver.",
+     "corrected": "A hurricane wrecks eleven ships of Spain's treasure fleet on the Florida coast, and salvors and privateers race for the silver."
+    }
+   },
+   "reason": "Region corrected from the Caribbean to the Atlantic coast of Florida; date annotated; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Treasure Fleet Wreck",
+  "fit": "minor",
+  "notes": "Fits its era. The YAML region 'Caribbean' is wrong; the fleet sank on the Atlantic coast of Florida, now corrected. 'Divers and pirates raced each other for the silver' is fair. Date annotated with the night of the storm.",
+  "check": [
+   "Death toll (estimates from about 700 to over 1,000)",
+   "Amount Jennings seized (figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved diver at the salvage camp: the storm, the camp of survivors, diving on the wrecks with a stone and a basket, the English privateers' raid; the treasure-hunter's romance replaced with the diver's labour.",
+  "original_sha256": "83a320c9b055e47d7e1c2509cdf60d7c4e9bc92717ff95c83ad54696134020ff",
+  "reviewed": "2026-12-05"
+ },
+ "2732": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1715 CE",
+     "corrected": "1715 to 1716 CE (Old Style)"
+    },
+    "region": {
+     "original": "Scotland",
+     "corrected": "Scotland and northern England (Braemar, Perth, Sheriffmuir, Preston)"
+    },
+    "description": {
+     "original": "Jacobites rose for the exiled Stuarts; the rebellion fizzled, but the songs last forever.",
+     "corrected": "The Earl of Mar raises the Jacobite standard; after Sheriffmuir and Preston the rising fails, and James sails back to France."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Fifteen",
+  "fit": "minor",
+  "notes": "Fits its era. 'The songs last forever' is softened, since many Jacobite songs were composed or reworked decades later; 'fizzled' is unfair to a large, dangerous rising and is softened. Date widened to 1715 to 1716; region narrowed to the Scottish and northern English battle sites.",
+  "check": [
+   "Size of Mar's army at its peak (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a piper's wife following the army: the standard at Braemar, the months at Perth, Sheriffmuir where both sides claimed the day, the late arrival of the king and his departure; the songs presented as later memory.",
+  "original_sha256": "7e2ced6a030fc16d37f0a022f75ac630930acc0ef258048c452acea19340ad73",
+  "reviewed": "2026-12-05"
+ },
+ "2733": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1716 CE",
+     "corrected": "1716 CE (letters patent 2 May)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, Kingdom of France (the Regency)"
+    },
+    "description": {
+     "original": "John Law founded his bank in Paris, and paper money's grandest experiment began.",
+     "corrected": "John Law opens the Banque Générale in Paris, the start of his System of paper money and shares."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Law's Bank",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'paper money's grandest experiment began' is fair if the founding is seen as the start of a later scheme; the description makes clear the bank began modestly and the System grew from 1717 to 1720. Region narrowed to Regency Paris; date annotated with the letters patent.",
+  "check": [
+   "Exact share of royal revenue taken by interest payments in 1715"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris shopkeeper: the first banknote in 1716, its promise in coin, the Scotsman's reputation, the later frenzy on the Rue Quincampoix, and the shopkeeper's caution; the hindsight framing kept to a closing doubt.",
+  "original_sha256": "d9b11aeb5b14ddf4496bafcb0da517cd177eb1fbc9244c222c8f9cfe60d4a7a6",
+  "reviewed": "2026-12-05"
+ },
+ "2734": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1717 CE",
+     "corrected": "1717 CE (17 July)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "River Thames, London (Whitehall to Chelsea)"
+    },
+    "description": {
+     "original": "Handel's Water Music drifted down the Thames behind the king's barge — the river became a concert hall.",
+     "corrected": "Handel's Water Music is played on a barge beside George the First's on the Thames, three times by the king's request."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Water Music",
+  "fit": "minor",
+  "notes": "Fits its era; the original's image of the river as a concert hall is apt. The reconciliation story implied in some tellings is marked as legend. Date annotated with the day; region narrowed to the Thames from Whitehall to Chelsea.",
+  "check": [
+   "Exact number of musicians (about fifty is reported)",
+   "Which movements were played on 17 July 1717"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a waterman's daughter: the crowded river, the king's barge, the music barge with horns, the three performances, the supper at Chelsea and the dawn return; the end rhyme replaced with the river's own sounds.",
+  "original_sha256": "28d5147d9efed38ca0d195f6824b5fa598c2e2c13635860a8adb0794b96eef83",
+  "reviewed": "2026-12-05"
+ },
+ "2735": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1717 CE",
+     "corrected": "1717 CE (24 June, by Anderson's 1738 account; disputed)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, Great Britain (Goose and Gridiron, St Paul's Churchyard)"
+    },
+    "description": {
+     "original": "Four London lodges united as the first Grand Lodge — Freemasonry stepped into the open.",
+     "corrected": "By Anderson's later account, four London lodges form a Grand Lodge of Freemasons in 1717; the date is now disputed."
+    }
+   },
+   "reason": "Date annotated as Anderson's 1738 account and disputed (Prescott and Sommers); region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Grand Lodge",
+  "fit": "minor",
+  "notes": "Fits its era. The original says Freemasonry 'stepped into the open'; secrecy remained, and the founding date itself is disputed, now stated. Date annotated as Anderson's 1738 account; region narrowed to St Paul's Churchyard.",
+  "check": [
+   "Whether a Grand Lodge was formed in 1717 or about 1721 (Prescott and Sommers against the traditional date)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the alehouse potboy: four lodges arriving on Midsummer Day, aprons and talk of the Great Architect, the election of Mr Sayer, and the uncertainty of what was really decided; 'stepped into the open' replaced by the closed door.",
+  "original_sha256": "22571c013171ffcd466d8cc240d290cd6116db5660e84131d0012295b63edb8f",
+  "reviewed": "2026-12-05"
+ },
+ "2736": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1718 CE",
+     "corrected": "1718 CE (22 November Old Style)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Ocracoke Inlet, colony of North Carolina"
+    },
+    "description": {
+     "original": "Lieutenant Maynard cornered Blackbeard at Ocracoke; the pirate died with five shots and twenty sword-cuts in him.",
+     "corrected": "Lieutenant Maynard's sailors kill Blackbeard in a close fight at Ocracoke Inlet, North Carolina."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Blackbeard Falls",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'five shots and twenty sword-cuts' comes from the General History of 1724, not a medical record, and is now attributed. Region narrowed from North America to Ocracoke Inlet in colonial North Carolina; date annotated as Old Style.",
+  "check": [
+   "Number of men under Maynard (about sixty commonly given)",
+   "Blackbeard's origins and real surname"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Navy sailor: the hired sloops, the run aground in the shoals, the broadside, the hiding below, the boarding and the fight on deck, and the head on the bowsprit; the wound count attributed to the later book.",
+  "original_sha256": "b5e5268988cd020098d84a748709b304b122d55266b4f5e41d811cbb871a7a25",
+  "reviewed": "2026-12-05"
+ },
+ "2737": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1718 CE",
+     "corrected": "1718 CE (spring; exact day not recorded)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "New Orleans, French Louisiana"
+    },
+    "description": {
+     "original": "Bienville founded New Orleans on a Mississippi crescent — a French port in a swamp of mosquitoes.",
+     "corrected": "Bienville founds New Orleans on a bend of the Mississippi, named for the regent of France."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "New Orleans Founded",
+  "fit": "minor",
+  "notes": "Fits its era; 'a French port in a swamp of mosquitoes' is fair. The founding day is not recorded and tradition varies, now stated, and the Indigenous use of the portage is added. Date annotated; region narrowed to French Louisiana.",
+  "check": [
+   "Exact day of founding (not recorded; tradition sometimes gives early May 1718)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Canadian woodsman in the work party: the cane brakes and the portage, the Native guides, the huts, the floods and mosquitoes, and the grid drawn later on paper; the name's origin and the swamp kept.",
+  "original_sha256": "dcbdfbf511bdf50aec8f60dc6e7006606277893f90821ea4efcc043c4c3f4cdf",
+  "reviewed": "2026-12-05"
+ },
+ "2738": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1719 CE",
+     "corrected": "1719 CE (25 April)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, Great Britain"
+    },
+    "description": {
+     "original": "Daniel Defoe published the castaway's tale — the novel England will never stop reading.",
+     "corrected": "Daniel Defoe publishes Robinson Crusoe, presented as the true story of a castaway written by himself."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Robinson Crusoe",
+  "fit": "minor",
+  "notes": "Fits its era. 'The novel England will never stop reading' is fair praise, but the book's claim to be the first English novel is debated, and Crusoe's slave-trading voyage and treatment of Friday are now noted. Date annotated with the day; region narrowed to London.",
+  "check": [
+   "Number of editions in 1719 (four by August is commonly given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London apprentice reader: the title page claiming Crusoe wrote it himself, the shipwreck, the footprint, the counting and building, and the reader's later unease about the slave voyage and Friday; the praise of the book kept.",
+  "original_sha256": "0d706668f5c17eb1f67c2f20f2a2ab2b966d0e261d3e4564d4465113373d7877",
+  "reviewed": "2026-12-05"
+ },
+ "2739": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1720 CE",
+     "corrected": "1720 CE (peak June to July; collapse August to December)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, Great Britain (Exchange Alley, City of London)"
+    },
+    "description": {
+     "original": "The South Sea Bubble popped; fortunes vanished in a week, and the whole mad game was outlawed.",
+     "corrected": "South Sea shares soar to about a thousand pounds and collapse over the autumn, exposing fraud and bribery."
+    }
+   },
+   "reason": "Date annotated (collapse took weeks, not a week); region narrowed; short description corrected (the Bubble Act did not outlaw 'the whole game').",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Bubble Bursts",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: the fall took weeks, not a week; the Bubble Act banned unchartered companies, not 'the whole mad game', and was backed by the South Sea Company itself. Newton's famous remark is late hearsay. Date annotated with peak and collapse; region narrowed to Exchange Alley in the City of London.",
+  "check": [
+   "Peak price (about 1,000 to 1,050 pounds, late June 1720)",
+   "Newton's losses (often given as about 20,000 pounds, source late)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a coffee-house waiter in Exchange Alley: the spring rise, the projects of every kind, the duchesses and footmen buying, the Bubble Act, the slow autumn fall, and the inquiry; 'in a week' and 'outlawed' corrected.",
+  "original_sha256": "70059bba049f73ba8b4b566af2e8619a2b3fb84453fa29b4d40ec59c377e4f22",
+  "reviewed": "2026-12-05"
+ },
+ "2740": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1720 CE",
+     "corrected": "1720 CE (trial 28 November)"
+    },
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Spanish Town (St Jago de la Vega), Jamaica"
+    },
+    "description": {
+     "original": "Anne Bonny and Mary Read stood trial in Jamaica — pirates who fought as fiercely as any man, and said so in court.",
+     "corrected": "Anne Bonny and Mary Read are tried for piracy in Jamaica, sentenced to death, and spared because they are pregnant."
+    }
+   },
+   "reason": "Region narrowed from the Caribbean to Spanish Town, Jamaica; date annotated; short description corrected (they did not argue boldly in court).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Women Pirates",
+  "fit": "minor",
+  "notes": "Fits its era. The original says the women 'said so in court'; the trial record shows they offered no defence and then pleaded pregnancy; their boldest words come from the later General History, now attributed. Region changed from the Caribbean generally to Spanish Town, Jamaica; date annotated with the trial day.",
+  "check": [
+   "Mary Read's burial date (April 1721 in the St Catherine parish register as commonly cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the witness Dorothy Thomas: the robbery at sea, the two women in men's jackets with cutlasses, the courtroom, their silence and the plea of pregnancy; the later legend kept apart from what the court heard.",
+  "original_sha256": "808106279ee078a343d4aede1034fe7dcf239d8788d592356a8d94445cea6256",
+  "reviewed": "2026-12-05"
+ },
+ "2741": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1721 CE",
+     "corrected": "1721 CE (30 August Julian; 10 September Gregorian)"
+    },
+    "region": {
+     "original": "Baltic",
+     "corrected": "Nystad (Uusikaupunki), Swedish Finland"
+    },
+    "description": {
+     "original": "The Treaty of Nystad ended the Great Northern War; Russia was an empire now, and Sweden a memory of one.",
+     "corrected": "The Treaty of Nystad ends the war between Russia and Sweden; Russia gains the eastern Baltic and Peter is proclaimed emperor."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Nystad",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'Russia an empire, proud and free' is now tied to the October proclamation, and the Finnish suffering in the occupation is added. Region narrowed from 'Baltic' to Nystad in Swedish Finland; date annotated with both calendars.",
+  "check": [
+   "Size of the Russian payment (two million riksdaler or roubles, accounts differ in the unit)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Finnish fisherman's widow in Nystad: the years of occupation, the envoys in the little town, the bells for the peace, Finland given back while Livonia and Estonia were lost; the rhymed generalities replaced with local detail.",
+  "original_sha256": "f00ddf307d9fdaea32b5f8f8b0ddcd7fc2448271f4ac0bd7caa85ba7f67516c0",
+  "reviewed": "2026-12-05"
+ },
+ "2742": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Last Pirate King",
+     "corrected": "Roberts Falls off Cape Lopez"
+    },
+    "date": {
+     "original": "1722 CE",
+     "corrected": "1722 CE (10 February)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Off Cape Lopez, Gulf of Guinea (in today's Gabon)"
+    },
+    "description": {
+     "original": "Bartholomew Roberts, the most successful pirate of the age, died in battle off Africa — the golden age of piracy died with him.",
+     "corrected": "Bartholomew Roberts, one of the most successful pirates of the age, is killed in battle with HMS Swallow off Cape Lopez."
+    }
+   },
+   "reason": "Retitled from 'The Last Pirate King' (piracy continued for years after 1722); region narrowed from West Africa to Cape Lopez; date annotated; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Roberts Falls off Cape Lopez",
+  "fit": "minor",
+  "notes": "Fits its era. The original title 'The Last Pirate King' and the claim that the golden age died with him are overstated, as piracy continued for several years; retitled and softened. Region narrowed from 'West Africa' to Cape Lopez in today's Gabon; date annotated with the day.",
+  "check": [
+   "Number of ships Roberts took (over 400 is a traditional figure)",
+   "Number captured, tried and hanged at Cape Coast (about 52 hanged commonly cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an African boatman pressed onto Roberts's ship: the captain's finery, the Sunday quiet, the Swallow's approach, the grapeshot, the body over the side, and the boatman's uncertain fate after capture; the 'last pirate king' claim removed.",
+  "original_sha256": "17774cdf7da9704a063b7e5ec42a317fa81a779bd584dd4fd3138c82223872b2",
+  "reviewed": "2026-12-05"
+ },
+ "2743": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1725 CE",
+     "corrected": "1725 CE (28 January Julian; 8 February Gregorian)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "St Petersburg, Russian Empire"
+    },
+    "description": {
+     "original": "Peter the Great died at fifty-two, leaving Russia an empire, a navy, and a city raised from a swamp.",
+     "corrected": "Peter the Great dies in St Petersburg at fifty-two without naming an heir, and the guards make his widow empress."
+    }
+   },
+   "reason": "Date annotated with both calendars; region narrowed; short description corrected (the city was built by forced labour).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Giant Dies",
+  "fit": "minor",
+  "notes": "Fits its era. The original says the city was raised 'by his own hand'; it was raised by tens of thousands of forced labourers, many of whom died, now said. Region narrowed to Saint Petersburg; date annotated with both calendars.",
+  "check": [
+   "Death toll among the builders of Saint Petersburg (estimates vary widely)",
+   "Whether the Lakhta rescue in November 1724 happened and affected his health"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Admiralty shipyard carpenter: the tsar with an axe in his hand, the cost of the city in lives, the illness, the night of his death, the empress chosen by the guards, and the sermon; the 'by his own hand' claim corrected.",
+  "original_sha256": "269911c587c7a404759d887c3d704396a1af2d64d0e94d7514a9c80b5da1411c",
+  "reviewed": "2026-12-05"
  }
 }

@@ -1,0 +1,307 @@
+{
+ "2744": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Leipzig, Germany",
+     "corrected": "Leipzig, Electorate of Saxony (St Thomas and St Nicholas churches)"
+    },
+    "description": {
+     "original": "Bach in Leipzig, writing a new cantata nearly every week — music his own congregation barely noticed, though the traveler did.",
+     "corrected": "Bach in Leipzig, composing and performing a new cantata nearly every week in his second year as Thomaskantor."
+    }
+   },
+   "reason": "Region narrowed; short description corrected ('barely noticed' softened).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Cantor's Thousand Songs",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: 'failing eyes' belongs to Bach's last years (eye operations in 1750), not 1725; 'a thousand songs' is poetic, as about two hundred sacred cantatas survive out of about five cycles; 'barely noticed' is softened, since the council and congregation did respond, sometimes critically. This entry also had an older non-thesis overlay in revised-5.json, kept in step by the build. Region narrowed to Leipzig in the Electorate of Saxony.",
+  "check": [
+   "Exact contents of the 1725 Easter Oratorio performance (first version, later revised)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student copyist: copying parts by candlelight, the chorale cycle, the boys and the town pipers, Jesu juva and Soli Deo Gloria, the council's complaints, and the music heard by some; 'failing eyes' removed and the thousand songs kept as a figure of speech.",
+  "original_sha256": "10db9c1befc66d70c26ba25ce4bfcba3a4c05573dfba99dd02a7019ed9e25179",
+  "reviewed": "2026-12-05"
+ },
+ "2745": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1725 CE",
+     "corrected": "1724 to 1725 CE (decree January 1724; first sessions late 1725)"
+    },
+    "region": {
+     "original": "St. Petersburg, Russia",
+     "corrected": "St Petersburg, Russian Empire (Vasilyevsky Island)"
+    },
+    "description": {
+     "original": "Peter the Great's Academy of Sciences opens in St. Petersburg, and Russia starts studying the world in earnest.",
+     "corrected": "Peter the Great's Academy of Sciences, founded by decree in 1724, opens in St Petersburg with scholars from abroad."
+    }
+   },
+   "reason": "Date widened to the 1724 decree and the 1725 opening; region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Academy of the North",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: the Academy did not raise new stone walls in 1725, but used an existing mansion and later the Kunstkamera; it was founded by decree in 1724 and opened in 1725, so the date is widened; 'priest and czar' simplified Peter's own role as founder. Region narrowed to Vasilyevsky Island.",
+  "check": [
+   "Exact dates of the first academicians' meeting and of the public assembly in 1725"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Russian seminarian student: Peter dead before the opening, the foreign professors with their instruments, Latin lessons, the Neva freezing, the observatory, and the Russian student's own ambition; the 'stone walls' image corrected.",
+  "original_sha256": "66772adcb96ef0c68823135a06df7f860a4cbcc84300b9c04fa28a05047295ea",
+  "reviewed": "2026-12-05"
+ },
+ "2746": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1726 CE",
+     "corrected": "1726 CE (28 October)"
+    },
+    "region": {
+     "original": "London, England",
+     "corrected": "London, Great Britain (Swift lived in Dublin)"
+    },
+    "description": {
+     "original": "Jonathan Swift publishes Gulliver's Travels, and London laughs at tiny emperors and giant fools without seeing itself in the mirror.",
+     "corrected": "Jonathan Swift publishes Gulliver's Travels, and London laughs at tiny emperors and giant kings while recognising its own politics."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Gulliver's Wild Voyage",
+  "fit": "minor",
+  "notes": "Fits its era. The original says London laughed 'without seeing itself'; contemporary readers, including Gay and court circles, saw its politics clearly, and some were offended, so softened. A broken line about the egg replaced. Region narrowed to London with Swift's Dublin; date annotated with the day.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London coffee-house reader: the book's anonymous arrival, the egg war, the rope-dancing ministers, the giants' king's verdict on Europe, the horses, and the readers who saw themselves; the 'never guessed' claim corrected.",
+  "original_sha256": "782f5a35fbc128567faafada9e11ee8414209325a1e038df78ea34988b0e9a8a",
+  "reviewed": "2026-12-05"
+ },
+ "2747": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1726 CE",
+     "corrected": "1726 CE (11 October)"
+    },
+    "region": {
+     "original": "Philadelphia, Pennsylvania",
+     "corrected": "Philadelphia, Province of Pennsylvania"
+    },
+    "description": {
+     "original": "Twenty-year-old Benjamin Franklin returns from London to Philadelphia, broke but burning to make his mark.",
+     "corrected": "Twenty-year-old Benjamin Franklin returns from London to Philadelphia as a merchant's clerk, with a plan for his life."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Young Printer Comes Home",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: Franklin came home as a merchant's clerk, not penniless and adrift; 'printer's devil' meant an apprentice, while Franklin was a trained journeyman; the 'thunderstorm inside' is kept as foreshadowing. Region narrowed to Philadelphia in the Province of Pennsylvania; date annotated with the arrival day.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fellow passenger: the long crossing, Franklin's journal and swimming, his plan of life, Mr Denham's offer, and the landing at Philadelphia; the penniless and printer's-devil claims corrected, the storm foreshadowing kept lightly.",
+  "original_sha256": "380bf384417a9ca5601ed890ef4bc413596cb810fb2a34f1da16574a068c3eae",
+  "reviewed": "2026-12-05"
+ },
+ "2748": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1727 CE",
+     "corrected": "1727 CE (died 20 March, buried 28 March, Old Style)"
+    },
+    "region": {
+     "original": "London, England",
+     "corrected": "London, Great Britain (Kensington and Westminster Abbey)"
+    },
+    "description": {
+     "original": "Isaac Newton is buried in Westminster Abbey like a king, and the age of reason mourns the man who gave it its laws.",
+     "corrected": "Isaac Newton dies and is buried in Westminster Abbey with honours fit for a nobleman."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Man Who Weighed the Stars, Laid to Rest",
+  "fit": "minor",
+  "notes": "Fits its era. 'Buried like a king' echoes Voltaire's later account. The original's 'the man who gave it its laws' and 'there would not be another' are mourners' feelings and are kept as such; Newton's hidden theology and alchemy are added. Region narrowed to Kensington and Westminster Abbey; date annotated with death and burial in Old Style.",
+  "check": [
+   "Whether Newton refused the last sacrament (reported by some early sources)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Royal Society Fellow in the procession: the lying in state, the lords at the pall, the Frenchman watching, Newton's achievements, and the mourner's awareness of the private, unorthodox old man; the closing line kept as feeling rather than claim.",
+  "original_sha256": "f939ad8079aa604d3f9ff75c62a2af22f0040eb8422198f43f96288cb994bea5",
+  "reviewed": "2026-12-05"
+ },
+ "2749": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1728 CE",
+     "corrected": "1727 CE (first edition)"
+    },
+    "region": {
+     "original": "London, England",
+     "corrected": "London, Great Britain (later Williamsburg, Virginia, 1742)"
+    },
+    "description": {
+     "original": "Eliza Smith publishes The Compleat Housewife, a book of recipes and remedies for every working kitchen in England.",
+     "corrected": "Eliza Smith publishes The Compleat Housewife, a book of cookery receipts and household remedies for gentry households."
+    }
+   },
+   "reason": "Date corrected from 1728 to 1727 (first edition); region narrowed; short description corrected (written for gentry households).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Housewife's Book",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: the first edition is dated 1727, not 1728, so the date is changed; the book was written for gentry households and their housekeepers rather than 'every working kitchen'. The original's point that women's knowledge sustained households is kept. Region narrowed to London, with the later Williamsburg edition noted.",
+  "check": [
+   "Whether any copy of the first edition carries a 1728 date (most catalogues give 1727)",
+   "Publisher of the first edition (J. Pemberton, Fleet Street, as commonly catalogued)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a manor housekeeper: buying the book, its receipts for pickles, cordials and plague water, the margins filled with her own corrections, and the household medicine she practised; the 'empires rise' line softened into her own judgement.",
+  "original_sha256": "83463cc4bdaa154a96ec92c3a9720243433a713f2b433eb998523224f7b3c8bc",
+  "reviewed": "2026-12-05"
+ },
+ "2750": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Sailor Who Found the Strait",
+     "corrected": "Bering in the Strait"
+    },
+    "date": {
+     "original": "1728 CE",
+     "corrected": "1728 CE (strait passed in August)"
+    },
+    "region": {
+     "original": "Kamchatka, Russia",
+     "corrected": "Bering Strait, sailing from Nizhnekamchatsk, Kamchatka, Russian Empire"
+    },
+    "description": {
+     "original": "Vitus Bering sails the icy strait between Asia and America and puts it on the map.",
+     "corrected": "Vitus Bering sails north through the strait between Asia and America in fog, but turns back without sighting America."
+    }
+   },
+   "reason": "Retitled from 'The Sailor Who Found the Strait' (Dezhnev passed it in 1648; Bering did not sight America); date annotated; region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "Bering in the Strait",
+  "fit": "minor",
+  "notes": "Fits its era, with corrections: Bering did not see America in 1728, so he could not 'put America there' on the map, and Dezhnev had passed the strait in 1648, so 'found' is softened and the title changed from 'The Sailor Who Found the Strait'; 'endless Arctic light' adjusted, as August nights were short but real. Region narrowed to the Bering Strait from Kamchatka; date annotated.",
+  "check": [
+   "Exact northernmost latitude reached (about 67 degrees 18 minutes is often cited)",
+   "Exact day of turning back (16 August Julian commonly cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cossack sailor: the three years crossing Siberia, the ship built on the Kamchatka River, the Chukchi in skin boats, the fog, the coast turning west, and the decision to turn back without seeing America; the false claim that they mapped America removed.",
+  "original_sha256": "2f05dccce67ea7e7dcce3f43cdc29bc8e1803146d989c1ed70f642785527e043",
+  "reviewed": "2026-12-05"
+ },
+ "2751": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1729 CE",
+     "corrected": "1729 CE (first Franklin issue 2 October)"
+    },
+    "region": {
+     "original": "Philadelphia, Pennsylvania",
+     "corrected": "Philadelphia, Province of Pennsylvania"
+    },
+    "description": {
+     "original": "Franklin buys a struggling Philadelphia newspaper and turns it into the colonies' sharpest voice.",
+     "corrected": "Franklin and Hugh Meredith buy Keimer's failing paper and relaunch it as The Pennsylvania Gazette."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Printer's Gazette",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: the paper was cautious rather than cutting at governors and mocking the pious, and other colonial papers, such as James Franklin's in Boston, had been bolder; 'boldest printer alive' softened. Slave advertisements in the Gazette are noted. Region narrowed to Philadelphia in the Province of Pennsylvania; date annotated with the first issue.",
+  "check": [
+   "Price Franklin paid Keimer for the Gazette (Franklin says only 'a trifle')"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an apprentice in the shop: buying Keimer's failing paper, cutting the encyclopedia, setting the first issue, the careful editor, the advertisements including a runaway notice, and the town reading; the 'butcher's knife' image corrected.",
+  "original_sha256": "63801180bc8442415612a243c4ae6e46d94e8762ddde642a744b0c7fbdd92145",
+  "reviewed": "2026-12-05"
+ },
+ "2752": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Dublin, Ireland",
+     "corrected": "Dublin, Kingdom of Ireland"
+    },
+    "description": {
+     "original": "Swift's Modest Proposal suggests starving Irish families sell their children as food — a savage joke that shames England's real cruelty.",
+     "corrected": "Swift's A Modest Proposal suggests the poor of Ireland sell their children as food, a savage satire on landlords, policy and indifference."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Terrible Joke That Told the Truth",
+  "fit": "minor",
+  "notes": "Fits its era. Corrections: Swift's target was not only England but also the Anglo-Irish landlords and the Irish failure to act, so the poem's 'England devouring them' is widened; 'Dublin read it and go pale' is an invented reaction, now a witness's guess. 'The cruelest sentence ever written' removed. Region narrowed to Dublin in the Kingdom of Ireland.",
+  "check": [
+   "Month of first publication in 1729"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Dublin bookseller's boy: the beggars in the streets, the pamphlet's calm voice and sums, readers who took it straight and readers who did not, the landlords devouring the parents, and the remedies the projector refuses; the target widened to the landlords and the readers themselves.",
+  "original_sha256": "6cac2e3469dd14f946d99304f2a54953a515b509ba1d730e23beae87f565f70a",
+  "reviewed": "2026-12-05"
+ },
+ "2753": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1730 CE",
+     "corrected": "1730 CE (baptised 12 July)"
+    },
+    "region": {
+     "original": "Staffordshire, England",
+     "corrected": "Burslem, Staffordshire, England (the Potteries)"
+    },
+    "description": {
+     "original": "Josiah Wedgwood is born in Staffordshire, the boy who will turn common clay into art and build a fortune on it.",
+     "corrected": "Josiah Wedgwood is baptised in Burslem, Staffordshire, the potter's son who will turn the Potteries into a modern industry."
+    }
+   },
+   "reason": "Date annotated with the recorded baptism; region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2714-2753 (delegated run)"
+  },
+  "title": "The Potter Who Made the World Beautiful",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'blue-and-white' suggests Chinese-style porcelain; Wedgwood's famous blue and white is jasperware with white reliefs, now made clear. The birth date is recorded only as a baptism, now stated. 'Common folk would eat off beauty too' is fair for his cheaper creamware. Region narrowed to Burslem in the Potteries; date annotated with the baptism.",
+  "check": [
+   "Number of Thomas Wedgwood's children (twelve or thirteen in different sources)",
+   "Whether the witness role of godmother is plausible (poetic)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Burslem neighbour at the font: the smoky town of bottle ovens, the baby, the boy at the wheel with his bad knee, the later works, Queen's Ware, the blue jasper and the slave medallion; the summary moral replaced with her memory.",
+  "original_sha256": "d6bf4a255717738e1219ed3d4e5e6f289b3d8a411245833ced739d048db20bb4",
+  "reviewed": "2026-12-05"
+ }
+}
