@@ -17516,5 +17516,1135 @@
   "poem_change": "Rewritten from a play-regiment soldier: the midnight warning, the barefoot flight to the Trinity monastery, the boyars and regiments arriving, the foreign general riding in, Sophia sent to the convent, and a tsar who still preferred boats to governing.",
   "original_sha256": "1bc662d88e28c5f600af57dd140eec647c629b990f52beda59e6139b3fa1420b",
   "reviewed": "2026-12-05"
+ },
+ "2674": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Edo to Ōgaki, through the Tōhoku and Hokuriku regions)"
+    },
+    "description": {
+     "original": "Bashō set out on his long walk to Japan's deep north; the travel diary became Japan's most beloved journey.",
+     "corrected": "Bashō sets out on foot from Edo in spring 1689 with his disciple Sora on a five-month walk north, later shaped into The Narrow Road to the Deep North."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Narrow Road",
+  "fit": "minor",
+  "notes": "Fits its era. The original placed the walk in 'cold' and 'mountain passes where snows wept'; the journey ran from late spring to early autumn, through summer heat and rain. 'Japan's most beloved travel diary' is fair. Rewritten from an imagined innkeeper's daughter in the north. Region narrowed; short description corrected.",
+  "check": [
+   "Exact total distance is given in sources as about 2,400 km (about 600 ri); varies by route counted."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an innkeeper's daughter: the two travellers in black robes, the summer rain, Sora writing the accounts, Bashō asking about the old battlefield, and the visitors leaving with a verse; the snow and cold removed.",
+  "original_sha256": "c60c9890450dafff11af4a9ef9d3c2f391b70d1cc0ff954e87c76436d4663d88",
+  "reviewed": "2026-12-05"
+ },
+ "2675": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1690 CE",
+     "corrected": "1690 CE (on sale December 1689)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (London; written partly in Dutch exile)"
+    },
+    "description": {
+     "original": "Locke's Essay argued the mind is a blank slate — experience writes everything on it.",
+     "corrected": "Locke's Essay Concerning Human Understanding argues there are no innate ideas and that all knowledge comes from experience, the mind starting as white paper."
+    }
+   },
+   "reason": "Date annotated: on sale December 1689 with 1690 on the title page. Region narrowed; short description corrected ('blank slate' is the later label; the Essay says white paper).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Locke's Essay",
+  "fit": "minor",
+  "notes": "Fits its era. 'Blank slate' is the later label; the Essay says 'white paper', and Locke denied innate ideas, not innate abilities. 'No royal mind' and 'all may rise' read later egalitarian conclusions into the book; scholars debate how far Locke drew them, and his involvement in slavery complicates them. Rewritten from a London clerk. Date annotated (on sale December 1689); region narrowed; short description corrected.",
+  "check": [
+   "Exact December 1689 day of first sale is not recorded in sources I could check; the title page says 1690."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London clerk reading the Essay: the white paper image, the denial of innate ideas, the clerk testing it against his catechism and his child, and an honest unease about what follows; the 'blank slate' phrase and the easy equality claim corrected.",
+  "original_sha256": "f807432492069b951f1c1a23aaace78ccfeb7659364f9d90f6f6a8415b9f734b",
+  "reviewed": "2026-12-05"
+ },
+ "2676": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1690 CE",
+     "corrected": "1690 CE (1 July Old Style; 11 July New Style)"
+    },
+    "region": {
+     "original": "Ireland",
+     "corrected": "Ireland (River Boyne at Oldbridge, near Drogheda)"
+    },
+    "description": {
+     "original": "William III smashed James II at the Boyne — a battle Irish Protestants would commemorate for three centuries.",
+     "corrected": "William III's army forces the Boyne crossing against James II in July 1690, a turning point of the Williamite war remembered on the Twelfth."
+    }
+   },
+   "reason": "Date annotated with Old Style and New Style days (anniversary kept on 12 July). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Boyne",
+  "fit": "minor",
+  "notes": "Fits its era. 'Three centuries of marching' is close but the Orange parades date from the 1790s; the closing line 'one battle neither side'd repeat' had no clear meaning. The Boyne was a turning point, not the end of the war. Rewritten from a miller's wife at the ford. Date annotated (Old Style and New Style); region narrowed; short description corrected.",
+  "check": [
+   "Army sizes and casualty figures vary by source (William about 36,000, James about 23,500 to 25,000; total dead about 2,000)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a miller's wife at Oldbridge: the armies of many languages, the old general killed in the water, King James leaving, the kept anniversary moved by the calendar, and her own fear for her house; the vague closing lines removed.",
+  "original_sha256": "9828e6ebfedd09f5571b5c038195a27a24e54da759968a995c89d995449eae0b",
+  "reviewed": "2026-12-05"
+ },
+ "2677": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Calcutta Founded",
+     "corrected": "Charnock Lands on the Hooghly"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Bengal, Mughal Empire (Sutanuti on the Hooghly River; now Kolkata)"
+    },
+    "description": {
+     "original": "Job Charnock planted the East India Company's flag on the Hooghly mudflats — a trading post that became an empire's capital.",
+     "corrected": "Job Charnock sets up an East India Company trading post at Sutanuti on the Hooghly in 1690; whether this founded Calcutta is disputed."
+    }
+   },
+   "reason": "Retitled Charnock Lands on the Hooghly (was 'Calcutta Founded'; the founding date and founder are disputed, Calcutta High Court 2003). Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Charnock Lands on the Hooghly",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'flag that'd rule with iron and blood' and a city rising 'from the slime' made the 1690 post sound like a planned empire; it was a weak company's trading post on land with existing villages and markets. The founding date and founder are disputed (Calcutta High Court, 2003). Rewritten from a Bengali boatman. Retitled from 'Calcutta Founded'; region narrowed; short description corrected.",
+  "check": [
+   "Exact size of Charnock's landing party is not given consistently in sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bengali boatman: the rainy-season landing, the sick and ragged Englishmen, the villages and market already there, the weavers' cloth they came for, and the boatman's doubt that they would last; the 'iron and blood' empire framing removed.",
+  "original_sha256": "54582a0a246f631c00fd22b1326d897186429b1fae05816f1369a217d3543327",
+  "reviewed": "2026-12-05"
+ },
+ "2678": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1692 CE",
+     "corrected": "1692 to 1693 CE"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Massachusetts Bay (Salem Village, now Danvers, and Salem Town)"
+    },
+    "description": {
+     "original": "Hysteria gripped Salem Village; twenty were executed for witchcraft before the colony came to its senses.",
+     "corrected": "Accusations of witchcraft in Salem Village lead to nineteen hangings, one pressing to death and deaths in jail before the trials are stopped."
+    }
+   },
+   "reason": "Date widened to 1692 to 1693 CE (last cases cleared May 1693). Region narrowed; short description corrected (nineteen hanged, one pressed to death).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Salem's Trials",
+  "fit": "minor",
+  "notes": "Fits its era. 'Twenty met their end on Gallows Hill': nineteen were hanged, probably at Proctor's Ledge below the hill, and Giles Corey was pressed to death; at least five more died in jail. 'Judges burned' is figurative but no one was burned. Rewritten from a silent village woman. Date widened (1692 to 1693); region narrowed; short description corrected.",
+  "check": [
+   "Number who died in jail varies by count (at least five; some counts include an infant)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a village woman who kept silent: the girls' fits in the meeting-house, Rebecca Nurse's acquittal overturned, spectral evidence, confession as the way to live, the hangings at the ledge, Giles Corey, and her own guilt at saying nothing; 'Gallows Hill' and the burning image corrected.",
+  "original_sha256": "02453ae522dc0975119e47ccbaf7495c40878eb34dc8a45d58de81fe91ca28b9",
+  "reviewed": "2026-12-05"
+ },
+ "2679": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Jamaica (Port Royal, Kingston Harbour)"
+    },
+    "description": {
+     "original": "An earthquake dropped Jamaica's pirate haven of Port Royal into the sea — half the city drowned in minutes.",
+     "corrected": "An earthquake in June 1692 sinks about two thirds of Port Royal, Jamaica's busy merchant and slave-trading port, into the harbour."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Port Royal Sinks",
+  "fit": "minor",
+  "notes": "Fits its era. The original called it a 'pirate haven'; by 1692 buccaneering was suppressed and it was a merchant and slave-trading port. 'Half the city drowned' is too high (about two thousand of six to seven thousand died that day, though two thirds of the town sank). 'Wickedest town' is a later label. Rewritten from an enslaved porter. Region narrowed; short description corrected.",
+  "check": [
+   "The pocket watch said to have stopped near the time of the quake (found in 1959) is reported in popular accounts; its stopping time is not proof of the quake time."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved dock porter: the noon heat, the sand turning to water, the warehouses going under, the wave, the dead in the harbour, the preachers' judgement, and the porter's own view of whose sins were punished; the pirate-haven framing corrected.",
+  "original_sha256": "f6cbc1d8128debbfa16e023aded8700f72ec76d8dce42566628641fa956e0c39",
+  "reviewed": "2026-12-05"
+ },
+ "2680": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "North America",
+     "corrected": "Virginia (Middle Plantation, later Williamsburg)"
+    },
+    "description": {
+     "original": "A royal charter founded the College of William and Mary in Virginia — the South's first seat of learning.",
+     "corrected": "William and Mary grant a charter for a college in Virginia in 1693, won by James Blair; it becomes the second-oldest college in the colonies."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "William and Mary",
+  "fit": "minor",
+  "notes": "Fits its era. 'The South's first seat' is fair for the English colonies, but 'built by a king's own hand' overstates royal involvement; the college was Blair's project with royal funds and a tobacco tax. It came to own enslaved people. Rewritten from a planter's son. Region narrowed; short description corrected.",
+  "check": [
+   "Exact date and place of the first public reading of the charter in Virginia is not recorded in sources I checked; the poem keeps it general."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a planter's younger son: the commissary returned from London, the tobacco penny, the plan for ministers and Indian scholars, the enslaved men who would build the walls, and the son's mixed hopes; 'built by a king's own hand' removed.",
+  "original_sha256": "996c718d6b1419b402989d0dea8bb25fc3eadcadae8b9d191be0a1e3785d7d78",
+  "reviewed": "2026-12-05"
+ },
+ "2681": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Mercers' Hall, City of London)"
+    },
+    "description": {
+     "original": "The Bank of England was founded to fund a war with France — and it has never stopped funding things since.",
+     "corrected": "The Bank of England is chartered in 1694 to lend the government money for the war with France, the start of England's financial revolution."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Bank",
+  "fit": "minor",
+  "notes": "Fits its era. 'Gold flow in and out' is loose; the bank dealt in coin, notes and a loan to the government. 'Funded right and wrong' is vague. It was not the first public or central bank (Sweden 1668). Rewritten from a widow subscriber. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a widow subscriber: the queue at Mercers' Hall, the eight per cent, the king's name heading the list, the war in Flanders the money pays for, the doubters, and paper as a promise; the vague closing lines removed.",
+  "original_sha256": "c45d150e02a09b9bdac6d3224c4137c46068288e1173c9b40fdaa11e798e3826",
+  "reviewed": "2026-12-05"
+ },
+ "2682": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris; baptised at Saint-André-des-Arts)"
+    },
+    "description": {
+     "original": "François-Marie Arouet was born in Paris — Voltaire, the sharpest pen the Enlightenment would ever hold.",
+     "corrected": "François-Marie Arouet, later Voltaire, is born in Paris in November 1694, a frail notary's son; he later disputed his own birth date."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Voltaire Is Born",
+  "fit": "minor",
+  "notes": "Fits its era. 'Sword and shield', 'tyrants learned to yield' and 'the dark would fear the light' are hindsight fanfare; he was a frail baby not expected to live, and his birth date itself is disputed. Rewritten from the midwife. Region narrowed; short description corrected.",
+  "check": [
+   "The famine of 1693 to 1694 had largely eased by November 1694; the poem keeps it as the year's memory."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the midwife: the famine year, the frail baby, the hurried baptism at Saint-André-des-Arts, the godfather abbé with his jokes, and the midwife's doubt that he would live; the triumphal hindsight removed.",
+  "original_sha256": "54534ea78c60eb24e88977988d2b3d782f6490d7763955cc6076ddd40ef55d20",
+  "reviewed": "2026-12-05"
+ },
+ "2683": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Osaka; buried at Gichū-ji, Ōtsu)"
+    },
+    "description": {
+     "original": "Matsuo Bashō died on the road in Osaka, leaving haiku that fit the whole world into seventeen syllables.",
+     "corrected": "Matsuo Bashō dies in Osaka in late 1694, leaving his verse about dreams wandering over withered fields."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Bashō's Last Verse",
+  "fit": "fits",
+  "notes": "Fits its era. The original's facts are right (death in Osaka in autumn, the 'sick on a journey' verse). 'Seventeen syllables' is the usual English gloss (Japanese counts sound units), and haiku was then called hokku. Rewritten for depth from the host's servant. Region narrowed; short description refined.",
+  "check": [
+   "Exact cause of death is uncertain (stomach illness, perhaps dysentery)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the florist's servant girl: the disciples arriving, the illness, the dictated verse about withered fields, the master's apology for the trouble, the boat up the river, and the grave beside a warrior; the closing stanza that restated the opening removed.",
+  "original_sha256": "f4f63c878255d9662f868d1ff293770f135c00d0c8761c428236db81aeaa78a1",
+  "reviewed": "2026-12-05"
+ },
+ "2684": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster Abbey, London)"
+    },
+    "description": {
+     "original": "Henry Purcell died at thirty-six; England buried its greatest composer in Westminster Abbey.",
+     "corrected": "Henry Purcell dies at about thirty-six in November 1695 and is buried in Westminster Abbey near the organ he played."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Purcell's Farewell",
+  "fit": "minor",
+  "notes": "Fits its era. 'England's greatest ever made' is a judgement many share but is put as fact; 'his bright candle simply dropped' hides that the cause of death is unknown. The original is otherwise accurate. Rewritten from a chorister who sang at the funeral. Region narrowed; short description refined.",
+  "check": [
+   "Whether the March 1695 funeral music was sung at Purcell's own funeral is reported widely but not documented in detail."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chapel Royal chorister: the music written that spring for the queen, sung again in November for its maker, the eve of Saint Cecilia, the widow, the teacher Blow, and the organ silent beside the grave; the bare superlatives removed.",
+  "original_sha256": "b89361ee535aab66a85e2bc6cadaf69ab26e9b4a150feb294ebed178998971ac",
+  "reviewed": "2026-12-05"
+ },
+ "2685": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Mexico",
+     "corrected": "New Spain (Convent of San Jerónimo, Mexico City)"
+    },
+    "description": {
+     "original": "Sor Juana Inés de la Cruz, the nun-scholar of New Spain, died — her library sold off, her voice stilled by the church.",
+     "corrected": "Sor Juana Inés de la Cruz dies in an epidemic in 1695 after giving up her library; whether her silence was forced is still debated."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Sor Juana's Silence",
+  "fit": "minor",
+  "notes": "Fits its era. 'The church demanded her library sold' presents one side of a live dispute as settled; scholars disagree whether the renunciation was forced or freely chosen, and some evidence suggests she kept some books. Rewritten from a convent servant who does not know the whole truth. Region narrowed; short description corrected.",
+  "check": [
+   "Recent claims that she kept books and possessions at her death rest on documents whose reading is debated."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a convent servant: the emptied shelves and sold instruments, the vow signed in blood, the epidemic, Sor Juana nursing the sick, and the servant's uncertainty about whether the silence was chosen; the one-sided 'voice stilled by the church' framing hedged.",
+  "original_sha256": "6d11bc18cfee432d105f8087c67be99e6f3d9c9211f0a39ccc498c07da315414",
+  "reviewed": "2026-12-05"
+ },
+ "2686": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Italy",
+     "corrected": "Republic of Venice (Castello district, Venice)"
+    },
+    "description": {
+     "original": "Giovanni Battista Tiepolo was born in Venice — the last great painter of ceilings full of sky.",
+     "corrected": "Giovanni Battista Tiepolo is born in Venice, the captain's son who became the most sought-after ceiling painter of his age."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Tiepolo Is Born",
+  "fit": "minor",
+  "notes": "Fits its era. 'The last great painter of the sky' is a common but debated judgement; 'whole cathedrals full of air' overstates (his great ceilings are in palaces, villas and churches, not cathedrals mainly). Rewritten from a Castello neighbour. Region narrowed; short description refined.",
+  "check": [
+   "Exact baptism date (16 April 1696) as recorded in some sources; confirm against parish record."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Castello neighbour: the captain father dead within a year, the widow raising six children by the Arsenal, the boy drawing clouds and saints on walls, the apprenticeship, and the neighbour's sense of the city's sky; the 'ceiling's king' fanfare removed.",
+  "original_sha256": "c572be7ea73e39a0f2c5a4d2f752b38f2e07010f6e5012d701a189872ed1bfcd",
+  "reviewed": "2026-12-05"
+ },
+ "2687": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1696 CE",
+     "corrected": "1697 CE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Republic of Venice (parish of San Lio, Venice)"
+    },
+    "description": {
+     "original": "Canaletto was born in Venice; his crisp canal scenes would hang in every English country house.",
+     "corrected": "Canaletto is born in Venice in October 1697, the scene-painter's son whose city views were bought by British Grand Tourists."
+    }
+   },
+   "reason": "Date corrected from 1696 to 1697 CE: Canaletto was born in October 1697. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Canaletto Is Born",
+  "fit": "minor",
+  "notes": "YAML date is wrong by a year: Canaletto was born in October 1697, not 1696 (the day is given as 17, 18 or 28 October). 'Every English country house' overstates. The poem fits its era otherwise. Rewritten from a scene-painter in his father's workshop. Date corrected to 1697 CE; region narrowed; short description corrected.",
+  "check": [
+   "Exact day of birth (17, 18 or 28 October 1697) differs between sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a scene-painter in the father's workshop: the theatre flats and false perspectives, the boy carrying his sketchbook out to the canals, the English buyers, and the honest note that his exact views are arranged; 'every English hall' toned down.",
+  "original_sha256": "444cfd2b72075e64cd1c244d8721392b4bec99a9f81e4b9c9256ffdbdb29728e",
+  "reviewed": "2026-12-05"
+ },
+ "2688": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1696 CE",
+     "corrected": "1697 CE"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (Bartholomew Close, Smithfield, London)"
+    },
+    "description": {
+     "original": "William Hogarth was born in London — the engraver who would roast the city's gin, greed, and rakes.",
+     "corrected": "William Hogarth is born in London in November 1697, the schoolmaster's son who became England's great painter and engraver of moral satire."
+    }
+   },
+   "reason": "Date corrected from 1696 to 1697 CE: Hogarth was born on 10 November 1697. Region narrowed; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Hogarth Is Born",
+  "fit": "minor",
+  "notes": "YAML date is wrong by a year: Hogarth was born on 10 November 1697, not 1696. The poem's 'gin, greed and rakes' looks ahead to his later works, which is fair as foresight. Rewritten from a Smithfield neighbour. Date corrected to 1697 CE; region narrowed; short description corrected.",
+  "check": [
+   "Dates of the father's confinement in the Fleet rules (about 1708 to 1712) vary slightly by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Smithfield neighbour: the Latin schoolmaster father, the failed Latin-speaking coffeehouse, the debtors' prison, the boy sketching faces at the fair and the market, and the neighbour's sense that he was taking notes; the hindsight about gin and rakes kept as foresight only.",
+  "original_sha256": "251097ad6547ac777600107dab8969b90c55b0e96fb7dd89f4c6f737b0ed81ff",
+  "reviewed": "2026-12-05"
+ },
+ "2689": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "France",
+     "corrected": "France (Paris)"
+    },
+    "description": {
+     "original": "Charles Perrault published his fairy tales — Cinderella, Sleeping Beauty, Puss in Boots — and childhood got its classics.",
+     "corrected": "Charles Perrault's Tales of Times Past, with Mother Goose on the frontispiece, gives Cinderella, Sleeping Beauty and Puss in Boots their classic form."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Tales of Mother Goose",
+  "fit": "minor",
+  "notes": "Fits its era. The original says the tales were 'told for her' and that childhood 'got its classics'; Perrault wrote with ironic wit for adult salon readers as well as children, and the authorship (father or son) is debated. Rewritten from a nursemaid whose stories he retold. Region narrowed; short description corrected.",
+  "check": [
+   "The 1695 illustrated manuscript of five tales is reported to be in the Morgan Library, New York; confirm the holding before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a nursemaid: the stories she learned from her own grandmother, hearing them read in a salon with neat rhymed morals, the wolf's moral for young ladies, the son's name on the dedication, and her sense of her stories gone upstairs; the sweet nursery framing deepened.",
+  "original_sha256": "3fd810ae2699f123686f54465507e48f5158f07df2c462ea7ab66323e9c0a0ca",
+  "reviewed": "2026-12-05"
+ },
+ "2690": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1697 CE",
+     "corrected": "1697 to 1698 CE"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Dutch Republic and England (Zaandam, Amsterdam and Deptford)"
+    },
+    "description": {
+     "original": "Peter the Great toured Europe in disguise, working as a ship's carpenter to learn how navies are built.",
+     "corrected": "Peter the Great travels west with his Grand Embassy as 'Pyotr Mikhailov', working in Dutch and English shipyards in 1697 and 1698."
+    }
+   },
+   "reason": "Date widened to 1697 to 1698 CE. Region corrected from Russia to the Dutch Republic and England, where the shipyard work took place. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Grand Embassy",
+  "fit": "minor",
+  "notes": "Fits its era. 'In disguise' was an open secret; he worked about a week at Zaandam and four months in Amsterdam, then studied at Deptford. 'The tsar who'd make his country good' hides the brutality of his return (the streltsy executions). Rewritten from an Amsterdam shipwright. Date widened (1697 to 1698); region corrected from Russia to the Dutch Republic and England, where the work took place; short description corrected.",
+  "check": [
+   "Size of the embassy (about 250) varies slightly by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Amsterdam carpenter: the very tall volunteer everyone knew was the tsar, his blistered hands and questions, the frigate they built, his drinking and temper, his leaving in a hurry, and the carpenter's sense that he took more than skill home; the gentle 'make his country good' ending balanced.",
+  "original_sha256": "7c56e99446bca65a05fa38de7ca03ad491fcee4253540f150f01b0309e7fe671",
+  "reviewed": "2026-12-05"
+ },
+ "2691": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Europe",
+     "corrected": "Dutch Republic (Huis ter Nieuwburg, Rijswijk, near The Hague)"
+    },
+    "description": {
+     "original": "The Treaty of Ryswick ended nine years of war; Louis XIV kept Strasbourg and swallowed the slight.",
+     "corrected": "The Treaty of Ryswick ends the Nine Years' War; Louis XIV keeps Strasbourg but must recognise William III as king."
+    }
+   },
+   "reason": "Region narrowed from 'Europe' to the Dutch Republic (Rijswijk). Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Ryswick",
+  "fit": "minor",
+  "notes": "Fits its era. 'Swallowed the slight' is apt (Louis had to recognise William), but the original said Louis 'swallowed all the lesser hours', which has no clear meaning. 'A continent with a lighter heart' is hindsight; the Spanish question was open. Rewritten from a palace footman. Region narrowed from 'Europe' to the Dutch Republic (Rijswijk); short description corrected.",
+  "check": [
+   "Names of the individual French plenipotentiaries should be checked against the treaty text before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a palace footman: the separate doors for rival envoys, months of precedence quarrels, the Swedish mediator, the signing at midnight, the recognition of King William, and the guests already talking of Spain; the vague middle lines removed.",
+  "original_sha256": "a45325d8c500bf2e4bbc6f77943f6d4bf35d17feab4ba35e384a914185d3f8e7",
+  "reviewed": "2026-12-05"
+ },
+ "2692": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London and Hampton Court)"
+    },
+    "description": {
+     "original": "Thomas Savery patented a steam pump to drain mines — the first engine sold to do work with fire and water.",
+     "corrected": "Thomas Savery patents a pistonless steam pump in 1698, advertised as The Miner's Friend; its patent later covered Newcomen's engine."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Miner's Friend",
+  "fit": "minor",
+  "notes": "Fits its era. The original described a 'piston' rising and falling; Savery's engine had no piston (it worked by condensing steam in a vessel and by steam pressure). 'The first engine sold to work the deep' is doubtful; it was little used in deep mines. Rewritten from a Cornish miner. Region narrowed; short description corrected.",
+  "check": [
+   "The Hampton Court demonstration date (1698) is reported in secondary sources; confirm.",
+   "How many Savery engines were actually sold and where is uncertain."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cornish tin miner: the flooded workings, the trip to see the engine, the vessels hissing and sucking with no piston, the limits of its lift, the danger of the boiler, and the miner's guarded hope; the false piston removed.",
+  "original_sha256": "6892f2e73c4dad0b3d3e18f0eac3c2c62a403e6ea0d68808991696a700ae949f",
+  "reviewed": "2026-12-05"
+ },
+ "2693": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1699 CE",
+     "corrected": "1699 CE (Vaisakhi; traditionally 30 March, now kept 13 or 14 April)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Punjab hills (Anandpur, on the Sutlej)"
+    },
+    "description": {
+     "original": "Guru Gobind Singh founded the Khalsa at Anandpur — baptized Sikhs in steel bracelets and uncut hair, sworn to justice.",
+     "corrected": "Guru Gobind Singh founds the Khalsa at Anandpur at Vaisakhi 1699, initiating the Five Beloved Ones with amrit."
+    }
+   },
+   "reason": "Date annotated (Vaisakhi; traditional day 30 March, now kept 13 or 14 April). Region narrowed from 'India'; short description corrected ('baptized' replaced).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Khalsa",
+  "fit": "minor",
+  "notes": "Fits its era. The original's 'bracelets bright and hair uncut' is right in spirit, but the full codified five Ks are debated as a 1699 event. 'Baptized' is a Christian term; Sikhs speak of amrit initiation. Rewritten from a woman in the crowd. Date annotated (Vaisakhi; traditional day 30 March, kept 13 or 14 April); region narrowed; short description corrected.",
+  "check": [
+   "No eyewitness account survives; the five volunteers' story rests on later tradition and early eighteenth-century sources."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman in the crowd at Anandpur: the Guru's demand for a head, the five men of different castes, the sword in the iron bowl and the sweets, all drinking from one bowl, the Guru asking to be initiated, and the new names; 'baptized' replaced with amrit.",
+  "original_sha256": "5ca21c8a041d2e5dbbc16ae42c5acb02f83cddc19c2dc40ed384aeb0cc58a7a3",
+  "reviewed": "2026-12-05"
+ },
+ "2694": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Balkans",
+     "corrected": "Habsburg-Ottoman frontier (Karlowitz, Syrmia; now Sremski Karlovci, Serbia)"
+    },
+    "description": {
+     "original": "The Treaty of Karlowitz rolled back the Ottomans; Hungary returned to Christendom after a century and a half.",
+     "corrected": "The Treaty of Karlowitz gives most of Ottoman Hungary and Transylvania to the Habsburgs, the first great Ottoman loss of land in Europe."
+    }
+   },
+   "reason": "Region narrowed from 'Balkans' to the Habsburg-Ottoman frontier at Karlowitz. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Karlowitz",
+  "fit": "minor",
+  "notes": "Fits its era. 'Hungary returned to Christian hands' simplifies: Ottoman Hungary held many Christians, many Hungarian Protestants and nobles distrusted Habsburg rule, and the Banat stayed Ottoman. 'An empire's fortunes start to sink' presents the decline thesis, now debated, as settled. Rewritten from a Serbian carpenter who built the peace hut. Region narrowed from 'Balkans'; short description corrected.",
+  "check": [
+   "The peace building is said to have had several doors so delegations entered as equals; the exact form (round or with four doors) varies in accounts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Serbian carpenter: the hut with doors for each delegation, the Ottoman envoys and the Greek dragoman, the English and Dutch go-betweens, the frontier drawn on a map and staked in the snow, and the carpenter's question of whose land it is; the crusade framing and settled decline removed.",
+  "original_sha256": "98b072c2e2671f91dee7e9753074d34a3141bed867e35d2adf17a88478f9252f",
+  "reviewed": "2026-12-05"
+ },
+ "2695": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Spain",
+     "corrected": "Spain (Royal Alcázar, Madrid)"
+    },
+    "description": {
+     "original": "Charles II of Spain died heirless, and every crown in Europe reached for his empire.",
+     "corrected": "Charles II of Spain dies childless in 1700, leaving his whole empire by will to Louis XIV's grandson Philip."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Childless King Dies",
+  "fit": "minor",
+  "notes": "Fits its era. 'Vultures circled' is fair to the partition plans, but the original omits that Charles chose an heir by will, so 'kingless empire' misleads. Rewritten from a chamber servant. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a chamber servant: the king's long illness and patience, the relics and exorcists, the councillors pressing for the will, the signature that gave everything to a French boy, and the courtiers rushing to Versailles; the 'kingless empire' corrected.",
+  "original_sha256": "61a6b9ad308a3e4708b7737572c5cbdce4e5a734e93b2d37b3d98fd11b83e90a",
+  "reviewed": "2026-12-05"
+ },
+ "2696": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1700 CE",
+     "corrected": "1700 CE (30 November Gregorian; 19 November Julian; 20 November Swedish)"
+    },
+    "region": {
+     "original": "Baltic",
+     "corrected": "Swedish Estonia and Ingria (Narva, now Estonia)"
+    },
+    "description": {
+     "original": "Charles XII of Sweden routed Peter's army at Narva in a blizzard — the boy-king's most dazzling victory.",
+     "corrected": "Charles XII's small Swedish army breaks Peter's besieging Russian army at Narva in a snowstorm in November 1700."
+    }
+   },
+   "reason": "Date annotated with Gregorian, Julian and Swedish calendar days. Region narrowed from 'Baltic'; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Narva",
+  "fit": "minor",
+  "notes": "Fits its era. 'Snow turned red' and 'the gore' are generic; the original omits the turning-point irony (Narva retaken 1704, Poltava 1709). Calendars differ (Gregorian 30 November, Julian 19, Swedish 20). Rewritten from a Finnish soldier. Region narrowed from 'Baltic'; short description corrected.",
+  "check": [
+   "Army sizes vary widely by source (Swedes about 10,000 to 11,000; Russians about 30,000 to 40,000)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Finnish soldier: the forced march, the prayers, the storm at the army's back, the break-in, the bridge collapse, the officers surrendering, and the soldier's foreboding that the tsar would learn; the generic gore and 'glory widely spread' removed.",
+  "original_sha256": "497ba014aa248b59daf7ce560136938261c0ffdeb0736106c968d9ef8e09918c",
+  "reviewed": "2026-12-05"
+ },
+ "2697": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Duchy of Prussia (Königsberg, now Kaliningrad, Russia; outside the Holy Roman Empire)"
+    },
+    "description": {
+     "original": "The Elector of Brandenburg crowned himself King in Prussia — a small title with enormous ambitions.",
+     "corrected": "Elector Frederick III crowns himself Frederick I, King in Prussia, at Königsberg in January 1701."
+    }
+   },
+   "reason": "Region corrected from 'Germany' to the Duchy of Prussia (Königsberg), outside the Holy Roman Empire. Short description refined.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "A Kingdom in Prussia",
+  "fit": "minor",
+  "notes": "Fits its era. The poem is broadly right; 'by the book' misses that he crowned himself and then had himself anointed, and 'till Europe learned what Prussians know' is hindsight. Rewritten from a goldsmith's journeyman. Region narrowed from 'Germany' to the Duchy of Prussia, which lay outside the Holy Roman Empire; short description refined.",
+  "check": [
+   "Cost figures for the coronation vary widely in sources and are left out."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a goldsmith's journeyman: making the crown, the winter journey to Königsberg, the elector crowning himself and his queen, the anointing after, the careful word 'in', the borrowed splendour and the soldiers that paid for it; the hindsight closing removed.",
+  "original_sha256": "59717fc0599ef056b1a43b1d214fe1c6fb9e4da118df0c8e0fa9c39f9e30fa02",
+  "reviewed": "2026-12-05"
+ },
+ "2698": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1701 CE",
+     "corrected": "c. 1701 CE (traditions vary, about the 1680s to 1701)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Asante (Kumasi, forest zone of present-day Ghana)"
+    },
+    "description": {
+     "original": "Osei Tutu united the Asante beneath the Golden Stool, and a gold-rich kingdom rose in the forest.",
+     "corrected": "Osei Tutu unites the Asante under the Golden Stool, said in tradition to have been called down by the priest Okomfo Anokye."
+    }
+   },
+   "reason": "Date annotated as approximate (traditions vary, about the 1680s to 1701). Region narrowed from 'West Africa'; short description refined.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Golden Stool",
+  "fit": "minor",
+  "notes": "Fits its era. The original's '(in legend's telling, none know why)' and 'or so they dream' are dismissive of a living sacred tradition; the stool's meaning is well documented in Asante thought. The date is uncertain. Rewritten from a court drummer who keeps the tradition. Date annotated (traditions vary, about the 1680s to 1701); region narrowed from 'West Africa'; short description refined.",
+  "check": [
+   "The date of the Golden Stool's appearance is known only from oral tradition; 1701 is the usual date for Feyiase."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a court drummer and keeper of history: the drummed story of the stool falling from the sky, the soul of the nation, no one sitting on it, the oath of the chiefs, the war on Denkyira, and the gold and captives of the coast trade; the dismissive asides removed.",
+  "original_sha256": "de2e6d309889c645badf875da513ec2f21ea686295ab4d9f23a561f7175e4f45",
+  "reviewed": "2026-12-05"
+ },
+ "2699": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Execution Dock, Wapping, on the Thames)"
+    },
+    "description": {
+     "original": "Captain Kidd was hanged at Wapping for piracy — the treasure-hunter turned into a cautionary tale.",
+     "corrected": "Captain Kidd, a privateer accused of turning pirate, is hanged at Execution Dock in 1701; whether he was guilty or a scapegoat is debated."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Pirate Hanged",
+  "fit": "minor",
+  "notes": "Fits its era. 'Treasure-hunter' misdescribes him (he was a privateer who turned to piracy, or was made a scapegoat; scholars disagree). 'The sea gives gold, but takes all hope' is generic. Rewritten from a waterman's wife. Region narrowed; short description corrected.",
+  "check": [
+   "Exact archive and year of the rediscovery of the French passes are given differently in popular accounts."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Wapping waterman's wife: the cart from Newgate, the drunk captain, his last speech blaming the lords, the rope breaking and the second hanging, the tide over the body, the tarred gibbet at Tilbury, and her doubt about who was guilty; the 'treasure-hunter' framing corrected.",
+  "original_sha256": "f8f7fab74f0674541cc2e4196fd6008cf0b8e806c610de3788c568418d6c59bf",
+  "reviewed": "2026-12-05"
+ },
+ "2700": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "North America",
+     "corrected": "Connecticut Colony (Saybrook and Killingworth; moved to New Haven 1716)"
+    },
+    "description": {
+     "original": "Connecticut ministers founded a college at New Haven to keep the ministry orthodox — it became Yale.",
+     "corrected": "Connecticut's Assembly allows ten ministers to found a collegiate school in 1701; it begins at Saybrook and Killingworth and later becomes Yale."
+    }
+   },
+   "reason": "Region corrected: the school began at Saybrook and Killingworth and moved to New Haven only in 1716. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Yale Founded",
+  "fit": "minor",
+  "notes": "Fits its era. The original placed the founding at New Haven; the school began at Saybrook and Killingworth and moved to New Haven only in 1716, and was named Yale in 1718. 'Pious fear' is a fair simplification of the orthodoxy motive, which is debated. Rewritten from a minister's wife. Region corrected and narrowed (Saybrook and Killingworth, Connecticut); short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a minister's wife: the trustees' meeting, the worry about Harvard, the modest name, the rector's parsonage as classroom, a handful of boys, and her prediction that the school would wander; the New Haven start and 'ivy'd tower' corrected.",
+  "original_sha256": "a90a7454f77100eaa3e2e10d23932a4730325182958f00b321625cdaa40bbf53",
+  "reviewed": "2026-12-05"
+ },
+ "2701": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Westminster)"
+    },
+    "description": {
+     "original": "Parliament settled the crown on Protestant heirs — the law that still chooses Britain's monarchs.",
+     "corrected": "The Act of Settlement gives the crown to Sophia of Hanover and her Protestant heirs, barring Catholics and limiting royal power."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Act of Settlement",
+  "fit": "minor",
+  "notes": "Fits its era. 'Not by sword or birth alone' is fair. 'The law that still chooses Britain's monarchs' is right but needs the 2013 amendment; in 1701 the act was English and did not bind Scotland. Rewritten from a Commons clerk. Region narrowed; short description corrected.",
+  "check": [
+   "The count of Catholic relatives passed over (usually given as more than fifty) depends on how the list is drawn."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Commons clerk: the dead boy duke, the old electress in Hanover, the Catholic cousins passed over, the clauses on judges and foreigners, and the clerk's thought about a crown granted by statute; the vague 'royalties' rhyme removed.",
+  "original_sha256": "8b9ab8c7584fe57f22475d4bdc223bf24e388a3fd792c818ae6d076df0334fee",
+  "reviewed": "2026-12-05"
+ },
+ "2702": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1701 CE",
+     "corrected": "c. 1701 CE (Tull's own later account)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England (near Wallingford, Berkshire; now Oxfordshire)"
+    },
+    "description": {
+     "original": "Jethro Tull invented the seed drill, sowing in neat rows instead of scattering — farming's quiet revolution.",
+     "corrected": "Jethro Tull builds a horse-drawn seed drill that sows in rows, by his own account about 1701; earlier drills existed elsewhere."
+    }
+   },
+   "reason": "Date annotated as approximate (c. 1701, Tull's own account written about thirty years later). Region narrowed; short description corrected ('invented the seed drill' overstated).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Sowing in Straight Lines",
+  "fit": "minor",
+  "notes": "Fits its era. 'Invented the seed drill' overstates (earlier drills existed in Mesopotamia, China, Italy and England); the date rests on Tull's own memory thirty years later. 'Farming's quiet revolution' reflects an older view now debated. Rewritten from a labourer. Date annotated (c. 1701, his own later account); region narrowed; short description corrected.",
+  "check": [
+   "Which of Tull's farms first saw the drill (Howbery near Wallingford or Prosperous near Hungerford) varies by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farm labourer who resisted the master's instructions: broadcasting seed by hand, the master's anger, the wooden drill with its grooved barrel, the straight rows, the horse hoe, and the labourer's mixed pride and fear of being replaced; the 'revolution' fanfare toned down.",
+  "original_sha256": "6e1c0870fbce0c8c8ba0cdca4a058f6954b2e2cb2a430d061992db607964bba5",
+  "reviewed": "2026-12-05"
+ },
+ "2703": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Kensington Palace and Westminster Abbey)"
+    },
+    "description": {
+     "original": "Anne took the throne — the last Stuart, gouty, grieving seventeen lost children, and stubborn as an oak.",
+     "corrected": "Anne, last of the Stuarts, becomes queen in 1702, crowned in a chair, after at least seventeen pregnancies left her without a surviving child."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Queen Anne",
+  "fit": "fits",
+  "notes": "Fits its era. The original is broadly accurate (last Stuart, gout, seventeen pregnancies lost or ended in child deaths, stubbornness). 'Seventeen lost children' should be 'at least seventeen pregnancies', most miscarriages or stillbirths. Rewritten for depth from a bedchamber woman. Region narrowed; short description refined.",
+  "check": [
+   "Exact number of pregnancies (17 or 18) varies by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bedchamber woman: William's death, the gouty queen carried to her crowning, the children's graves, the duke who lived to eleven, Sarah's power, the royal touch, and the queen's quiet stubbornness; the forced 'by design' rhyme removed.",
+  "original_sha256": "20136a572dcabf0e56fb1e170a41f68d2ebbec2fb090d6a284f77c9817f597e4",
+  "reviewed": "2026-12-05"
+ },
+ "2704": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Fleet Bridge, London)"
+    },
+    "description": {
+     "original": "The Daily Courant became England's first daily newspaper — news every morning, forever after.",
+     "corrected": "The Daily Courant, printed by Elizabeth Mallet at Fleet Bridge in March 1702, becomes England's first daily newspaper."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "News Every Morning",
+  "fit": "minor",
+  "notes": "Fits its era. 'Forever after' and 'the daily paper sealed our fate' are hindsight; it was England's first successful daily, not the world's (Leipzig 1650). The original omits its woman printer, Elizabeth Mallet. Rewritten from a coffeehouse keeper. Region narrowed; short description refined.",
+  "check": [
+   "Exact wording of Mallet's notice should be quoted only from a facsimile of the first issue; the text paraphrases it."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a coffeehouse keeper: the boy with the damp sheet, the printer a woman, the foreign news with its sources named, the promise of fact without comment, the customers who wanted comment, and the keeper's sense that the day had a new clock; the 'sealed our fate' hindsight removed.",
+  "original_sha256": "2f11b62bf03c540b6d6836ca1706423bcb87bc412e9b14eaddc6ab1603d53453",
+  "reviewed": "2026-12-05"
+ },
+ "2705": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1702 CE",
+     "corrected": "1701 to 1714 CE (war declared May 1702)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Western Europe and beyond (declared at London, The Hague and Vienna)"
+    },
+    "description": {
+     "original": "France and the Grand Alliance went to war over Spain's empty throne — a world war before the world knew the phrase.",
+     "corrected": "England, the Dutch and the Emperor declare war on France and Spain in May 1702 over the Spanish throne, a war fought on many continents."
+    }
+   },
+   "reason": "Date widened to 1701 to 1714 CE (war declared May 1702; start date debated). Region narrowed from 'Europe'; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Spanish Succession War",
+  "fit": "minor",
+  "notes": "Fits its era. 'A world war before the phrase' is a judgement some historians make and others reject as anachronistic. 'First true global brawl' ignores earlier global wars (e.g. the Dutch-Portuguese war). The start date is debated (1701 or 1702). Rewritten from a Dutch drummer boy. Date widened (1701 to 1714, war declared May 1702); region narrowed from 'Europe'; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Dutch drummer boy: the declaration read from the town hall, the dead King William, the empty chair of Spain, the war reaching across the sea, the costs to ordinary people, and the drummer's own growing up through twelve years of war; the 'first global brawl' claim hedged.",
+  "original_sha256": "46851cf1bc6499e9f11487dbc772f43294de1f646c8b3e55dbf349f2f7721109",
+  "reviewed": "2026-12-05"
+ },
+ "2706": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1703 CE",
+     "corrected": "1703 CE (16 May Julian; capital from about 1712)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Ingria (Neva delta, captured from Sweden; now Russia)"
+    },
+    "description": {
+     "original": "Peter founded his new capital on a Baltic swamp — a window to the West built on bones.",
+     "corrected": "Peter the Great founds a fortress on Hare Island in the Neva delta in May 1703, the start of Saint Petersburg, built by forced labour."
+    }
+   },
+   "reason": "Date annotated (16 May Julian; capital from about 1712). Region narrowed from 'Russia' to Ingria; short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "St. Petersburg",
+  "fit": "minor",
+  "notes": "Fits its era. 'Built on bones' reflects a real tradition, but the death toll is disputed and older figures are probably exaggerated. 'A window West' is Algarotti's later phrase, made famous by Pushkin. The city was not a capital in 1703. Rewritten from a conscripted digger. Date annotated (16 May Julian; capital from about 1712); region narrowed from 'Russia' to Ingria (captured from Sweden); short description corrected.",
+  "check": [
+   "Numbers of labourers and deaths in the first years vary widely by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a conscripted peasant digger: the march from his village, digging with hands and shirts, the marsh and fever, the Swedes across the water, the tsar working beside them, and the dead; the 'window' phrase and 'bones paved the way' kept as tradition, not figure.",
+  "original_sha256": "204232f109cbe4ec65155deb40983a982f07950cb316e9fb2a9203292a39a2a3",
+  "reviewed": "2026-12-05"
+ },
+ "2707": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1703 CE",
+     "corrected": "1703 CE (26 to 27 November Old Style; 7 to 8 December New Style)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "England and Wales (southern England, the Channel and the Goodwin Sands)"
+    },
+    "description": {
+     "original": "The worst storm in British history sank fleets and flattened towns; Daniel Defoe rode out to interview the survivors.",
+     "corrected": "The Great Storm of November 1703 wrecks fleets, towns and the Eddystone Lighthouse; Defoe collects survivors' written accounts."
+    }
+   },
+   "reason": "Date annotated with Old Style and New Style days. Region narrowed; short description corrected (Defoe collected written accounts; he did not ride out).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Great Storm",
+  "fit": "minor",
+  "notes": "Fits its era. The original said Defoe 'rode out from town to town to interview the ones who lived'; he collected written accounts through newspaper advertisements, though he saw damage in London himself. 'Worst storm in the island's lore' is the usual claim but cannot be measured. Rewritten from a Deal widow who wrote an account. Date annotated (Old Style and New Style); region narrowed; short description corrected.",
+  "check": [
+   "Death toll estimates range widely (about 8,000 to 15,000)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Deal widow: the roaring night, the chimney falling, the fleet in the Downs, the men on the Goodwin Sands at dawn and the boatmen of Deal who looted instead of rescuing (a charge Defoe printed), the fast day, and her letter for Mr Defoe's book; the 'rode out' error removed.",
+  "original_sha256": "a495647a32ff74febdf61fc9bc8c0df95a4aac6ef755f1dd9882080448faf8fb",
+  "reviewed": "2026-12-05"
+ },
+ "2708": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1703 CE",
+     "corrected": "1703 CE (Genroku 15, 12th month; 30 to 31 January 1703)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Edo: Honjo and Sengaku-ji)"
+    },
+    "description": {
+     "original": "Forty-seven rōnin avenged their murdered lord, then accepted death — loyalty's most famous arithmetic.",
+     "corrected": "Forty-seven rōnin of Akō kill Kira Yoshinaka to avenge their lord, and forty-six are then ordered to commit seppuku."
+    }
+   },
+   "reason": "Date annotated: Genroku 15, 12th month, which is 30 to 31 January 1703 in the Western calendar. Region narrowed; short description corrected (forty-six ordered to die).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Forty-Seven",
+  "fit": "minor",
+  "notes": "Fits its era. 'Forty-seven accepted death' is not exact: forty-six were ordered to commit seppuku; Terasaka Kichiemon left before or after the attack and lived. The date is given as 1702 (Japanese calendar) or 1703 (Western). 'Through winter's snow' follows tradition. Rewritten from a Honjo night watchman. Date annotated (Genroku 15, 12th month; 30 to 31 January 1703); region narrowed; short description corrected.",
+  "check": [
+   "Snow on the night of the attack is part of the tradition and of some accounts; check against contemporary records."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Honjo watchman: the snow before dawn, the men in matching coats, the drums and ladders, the neighbours told not to fear, the head carried through the city to Sengaku-ji, the scholars' argument, and the forty-sixth death; the exact forty-seven deaths corrected.",
+  "original_sha256": "83cd9cf167599117456ec822e9c2b13d362679c65217df76f6ba97d562f78b4f",
+  "reviewed": "2026-12-05"
+ },
+ "2709": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Germany",
+     "corrected": "Electorate of Bavaria (Blindheim on the Danube, Holy Roman Empire)"
+    },
+    "description": {
+     "original": "Marlborough and Eugène smashed the French at Blenheim, saving Vienna and shattering Louis XIV's aura of invincibility.",
+     "corrected": "Marlborough and Prince Eugene destroy the Franco-Bavarian army at Blenheim in August 1704, saving Vienna."
+    }
+   },
+   "reason": "Region narrowed from 'Germany' to the Electorate of Bavaria. Short description refined.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Blenheim",
+  "fit": "minor",
+  "notes": "Fits its era. 'The tide had turned by England's hand' erases a multinational army (British, Danish, Dutch-paid, Hanoverian, Hessian, Prussian and Imperial troops), and Eugene's share. Rewritten from a Danish soldier. Region narrowed from 'Germany' to the Electorate of Bavaria (Holy Roman Empire); short description refined.",
+  "check": [
+   "Army sizes and casualty figures vary by source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Danish soldier: the long march, the many languages, the marsh stream, the village packed with French, the cavalry charge at evening, the surrender of thousands and the captured marshal, and the soldier's note that the English will call it theirs; 'England's hand' corrected.",
+  "original_sha256": "9c761fd0b2e09f4d6fb5c7aa8846981318f82d86e7addede0f838890818c6855",
+  "reviewed": "2026-12-05"
+ },
+ "2710": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (London; written partly at Moor Park, Surrey)"
+    },
+    "description": {
+     "original": "Jonathan Swift's savage satire on religious excess appeared — anonymous, brilliant, and never forgiven.",
+     "corrected": "Jonathan Swift's anonymous Tale of a Tub mocks corruption in religion and learning; its irreverence is said to have hurt his career."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "A Tale of a Tub",
+  "fit": "minor",
+  "notes": "Fits its era. 'The dean would wield his bitter art' is anachronistic for 1704 (Swift became Dean of St Patrick's in 1713). 'Never forgiven' follows a tradition that it cost him a bishopric, which historians partly accept. Rewritten from a bookseller's apprentice. Region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bookseller's apprentice: the anonymous manuscript, the three brothers and their coats, the mad digressions, the guessing about the author, the bishops' displeasure, and the apprentice laughing and uneasy; the anachronistic 'dean' removed.",
+  "original_sha256": "3323610c9d2639b59b8b61116e24783eccc718ba8f7e2d7e5e3989e7cfaa6e3d",
+  "reviewed": "2026-12-05"
+ },
+ "2711": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Suriname",
+     "corrected": "Suriname (Dutch colony) and Amsterdam (published)"
+    },
+    "description": {
+     "original": "Maria Sibylla Merian published her great book on Suriname's insects — a woman artist-scientist alone in the tropics.",
+     "corrected": "Maria Sibylla Merian, who worked in Suriname with her daughter, publishes her great book on the life cycles of its insects."
+    }
+   },
+   "reason": "Region narrowed; short description corrected (she worked with her daughter, not alone).",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Insect Painter",
+  "fit": "minor",
+  "notes": "Fits its era. 'Sailed alone' and 'alone in the tropics' are wrong: she travelled with her daughter Dorothea and relied on enslaved and Indigenous helpers. The original's spirit (a woman artist-scientist) is right. Rewritten from an Indigenous woman who helped her. Region narrowed (Suriname; published in Amsterdam); short description corrected.",
+  "check": [
+   "The helper in the poem is imagined; Merian's text credits information from enslaved Africans and Indigenous people without naming them."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Indigenous helper: the painter and her daughter, bringing caterpillars on the right leaves, the jars and waiting, the painter recording what she was told, the peacock flower and the women who used it, and the helper's observation that her own name will not be in the book; 'alone' removed.",
+  "original_sha256": "cc8ee8cef3055e7508a882cfda82ff97b3caed4ab5dfdf801f164282b41706c2",
+  "reviewed": "2026-12-05"
+ },
+ "2712": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "England",
+     "corrected": "England (Oxford and the Royal Society, London)"
+    },
+    "description": {
+     "original": "Edmond Halley predicted the great comet of 1682 would return in 1758 — staking his name on the sky's schedule.",
+     "corrected": "Edmond Halley argues that the comets of 1531, 1607 and 1682 were one comet and predicts its return about 1758."
+    }
+   },
+   "reason": "Region narrowed; short description corrected to match the revised entry.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "The Comet's Return",
+  "fit": "minor",
+  "notes": "Fits its era. The original says 'in 1758, on schedule's grace'; Halley predicted the return about 1758 with caution, and the comet was first seen on Christmas night 1758 and reached perihelion in March 1759. 'Staking his name' is fair. Rewritten from a student who lived to see the return. Region narrowed; short description refined.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Oxford student: copying the tables, the three comets with one path, Halley's caution about the planets, the comet as omen against timetable, his death before the return, and the student old in seventeen fifty-eight hearing of the Christmas sighting; the exact 'on schedule' claim softened.",
+  "original_sha256": "03981fb7f04669cce7aa8c84fb4b5fc5befd5fa2a307350a3f504aa0ac56ec51",
+  "reviewed": "2026-12-05"
+ },
+ "2713": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Belgium",
+     "corrected": "Spanish Netherlands (Ramillies, Brabant; now Belgium)"
+    },
+    "description": {
+     "original": "Marlborough routed the French at Ramillies, and the Spanish Netherlands fell like dominoes.",
+     "corrected": "Marlborough routs Villeroi at Ramillies in May 1706, and most of the Spanish Netherlands falls to the allies within months."
+    }
+   },
+   "reason": "Region narrowed from 'Belgium' to the Spanish Netherlands. Short description corrected.",
+   "corrected": "2026-12-05",
+   "pass": "Batch 2674-2713 (delegated run)"
+  },
+  "title": "Ramillies",
+  "fit": "minor",
+  "notes": "Fits its era. 'The war would not be very long' is wrong: it lasted seven more years. 'Fell like dominoes' is apt for the summer of 1706 but anachronistic as an image; the poem keeps the fact, not the image. The Dutch share is often underplayed. Rewritten from a Ramillies farmer's daughter. Region narrowed from 'Belgium' to the Spanish Netherlands (Brabant); short description corrected.",
+  "check": [
+   "Army sizes and losses vary by source.",
+   "Louis XIV's remark to Villeroi comes from later memoirs (Saint-Simon and others) and may be polished."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farmer's daughter: the armies spread across the fields, the feint and the hidden march behind the ridge, the cavalry, the duke unhorsed and his officer killed, the rout, the towns opening their gates, and the war that went on; the 'war would not be very long' error removed.",
+  "original_sha256": "80fe51ff9bc1ead50f2e5449baedac47e86f3bfa15a38f6b05456eaf8a55566d",
+  "reviewed": "2026-12-05"
  }
 }
