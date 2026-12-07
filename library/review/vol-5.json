@@ -9105,5 +9105,1299 @@
   "poem_change": "Rewritten from a Tanka boatwoman: her family's boat in the harbour, the villages and quarries on the hillside, the sailors raising the flag and firing a salute, the land sales and new streets, the gentleman in London who called the island barren; 'nothing there' corrected.",
   "original_sha256": "abf804248bce660d4b9794b2fd5202914471915d23a76797ffd940029e1851db",
   "reviewed": "2026-12-07"
+ },
+ "3034": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1841 CE",
+     "corrected": "1841 CE (Ross Sea entered 9 January; farthest south 23 February 1842)"
+    },
+    "region": {
+     "original": "Antarctica",
+     "corrected": "Ross Sea and Victoria Land, Antarctica"
+    },
+    "description": {
+     "original": "In 1841 James Clark Ross sails into the great Antarctic sea that bears his name, reaching nearer the south magnetic pole than anyone before.",
+     "corrected": "In January 1841 James Clark Ross takes Erebus and Terror through the pack ice into the sea later named for him, claims Victoria Land and sights Mount Erebus and the great ice Barrier."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Antarctica' to the Ross Sea and Victoria Land; short description corrected ('nearer the south magnetic pole than anyone' removed; the Ross Sea named later).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Frozen Sea Named Ross",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Ross did not name the sea for himself (he named Victoria Land, the Admiralty Range, Erebus and Terror, and called the ice shelf 'the Barrier'; the Ross names came later); he did not find the magnetic pole's 'place' but could not approach it overland; the farthest south was in the second season, 23 February 1842. Date annotated; region narrowed.",
+  "check": [
+   "Ross's computed position of the south magnetic pole and how close the ships came to it",
+   "Whether Ross was nearer the south magnetic pole than d'Urville's or Wilkes's ships"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a seaman on Terror: the pack ice, Victoria Land claimed for the queen, the smoking volcano named for the ship, and the Barrier that stopped them; 'named it for himself' and 'found the magnetic pole's near place' corrected.",
+  "original_sha256": "f7161db841e0c965224f957dc5ac9c4d0e5fce58f04b15857abe9657d5e9aab5",
+  "reviewed": "2026-12-07"
+ },
+ "3035": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1841 CE",
+     "corrected": "1841 CE (Graham's Magazine, April issue)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Philadelphia, Pennsylvania, USA"
+    },
+    "description": {
+     "original": "Edgar Allan Poe publishes \"The Murders in the Rue Morgue\" in 1841 — the first detective story ever written.",
+     "corrected": "Edgar Allan Poe's 'The Murders in the Rue Morgue' appears in Graham's Magazine in April 1841; Dupin's locked-room case is usually called the first modern detective story."
+    }
+   },
+   "reason": "Date annotated (April issue); region corrected from 'America' to Philadelphia; short description corrected ('the first detective story ever written' made 'usually called the first modern detective story').",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Poe Invents the Detective",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the first detective ever put to page' softened (usually called the first modern detective story; Voltaire, Hoffmann and the Vidocq memoirs came earlier); the word 'detective' was not yet in common use in 1841. Date annotated (April issue); region narrowed to Philadelphia.",
+  "check": [
+   "Poe's exact editorial role at Graham's in early 1841",
+   "Earliest English uses of the word 'detective'"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a reader in Philadelphia: the sealed room, the voices in no language, the slow police and Dupin's reasoning, the orangutan, and a hedged claim that this was the start of a kind of story; 'first detective ever' corrected.",
+  "original_sha256": "47377b36734103f09dc3a7c4edcfa5c9d72d567f8fbed90c8d7dc1b8d640bb98",
+  "reviewed": "2026-12-07"
+ },
+ "3036": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1841 CE",
+     "corrected": "1841 CE (landed 16 March; reached Kuruman 31 July)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Simon's Bay, Cape Colony, to Kuruman (today South Africa)"
+    },
+    "description": {
+     "original": "In 1841 young missionary David Livingstone lands in Africa, beginning thirty years of exploration across the continent.",
+     "corrected": "In March 1841 the young Scottish doctor and missionary David Livingstone lands at the Cape and by July reaches Kuruman, beginning three decades of travel that relied on African guides and hosts."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'Africa' to Simon's Bay and Kuruman; short description corrected (dates added; African guides and hosts credited).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Livingstone Enters Africa",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: he landed at Simon's Bay in March 1841 and reached Kuruman on 31 July; his Nile search came only in 1866 to 1873, and his travels relied on African guides and hosts; 'Africa gained its strangest friend' replaced. Date annotated; region narrowed from 'Africa' to the Cape Colony and Kuruman.",
+  "check": [
+   "Names of the Bethelsdorp wagon drivers (not known to this writer)",
+   "Length of his stay at Port Elizabeth"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bethelsdorp wagon driver: the young doctor who could not yet speak Setswana, the long road to Kuruman, the people already living there, and the long future hinted rather than claimed as his alone.",
+  "original_sha256": "e776ca986436483f5024e1c4469c7811cc5263f37a15db34b4e9ecac5c7cdd6c",
+  "reviewed": "2026-12-07"
+ },
+ "3037": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1842 CE",
+     "corrected": "1842 CE (6 to 13 January)"
+    },
+    "region": {
+     "original": "Afghanistan",
+     "corrected": "Kabul to Jalalabad (Khurd Kabul pass and Gandamak), Afghanistan"
+    },
+    "description": {
+     "original": "In January 1842 Britain's army retreats from Kabul through the Afghan snows; of sixteen thousand, one survivor rides into Jalalabad.",
+     "corrected": "In January 1842 the British garrison of Kabul, about 4,500 troops and 12,000 followers, is destroyed in the snowbound passes; Dr Brydon reaches Jalalabad, while hostages and some stragglers also survive."
+    }
+   },
+   "reason": "Date annotated; region narrowed to Kabul to Jalalabad; short description corrected ('of sixteen thousand, one survivor' replaced: hostages and stragglers also survived).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Retreat From Kabul",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Brydon was not 'the sole survivor' (over a hundred hostages were later freed, a few sepoys reached Jalalabad, and about two thousand people were recovered in Kabul); most of the dead were Indian sepoys and camp followers; the column was about 4,500 troops and 12,000 followers. Short description corrected. Date annotated; region narrowed to the Kabul to Jalalabad road.",
+  "check": [
+   "Total who left Kabul and total dead (estimates vary)",
+   "Exact number of hostages freed in September 1842"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sepoy's wife among the camp followers: the snow, the jezails in the pass, the hostages taken, the one rider at the gate, and the many who lived and died unrecorded; 'the sole survivor' corrected.",
+  "original_sha256": "6319ef8eb949e75b6d938b7852e9f5dbe4ec6e74182b1744bfc01f64c3e90c9d",
+  "reviewed": "2026-12-07"
+ },
+ "3038": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1842 CE",
+     "corrected": "1842 CE (royal assent 10 August)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Coalfields of Great Britain (Yorkshire, Lancashire, Scotland, Wales)"
+    },
+    "description": {
+     "original": "Britain's 1842 Mines Act bans women and young children from working underground in the coal mines.",
+     "corrected": "Britain's Mines Act of August 1842 bans all women and girls, and boys under ten, from underground work, after a shocking commission report on child labour in the pits."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Britain' to the coalfields of Great Britain; short description made precise (all women and girls, boys under ten).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Children Out of the Mines",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Act banned all women and girls and boys under ten (not 'young children' generally); enforcement was weak at first (one inspector, not allowed underground), and many women lost their only wage. Short description made precise. Date annotated; region narrowed from 'Britain' to the coalfields of Great Britain.",
+  "check": [
+   "Youngest ages recorded in the 1842 witness statements",
+   "How many women were displaced from underground work"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a girl hurrier in Yorkshire: the trapper children in the dark, the chain and belt, the commissioners writing down names, the Act, and the lost wage that came with it; 'came unbound' made less simple.",
+  "original_sha256": "b778c0bd7be94a837b359eacbd06f252090fda0e896b9a8f770065f36ddfddbc",
+  "reviewed": "2026-12-07"
+ },
+ "3039": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1842 CE",
+     "corrected": "1842 CE (signed 29 August; ratified June 1843)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Aboard HMS Cornwallis on the Yangtze off Nanjing, China"
+    },
+    "description": {
+     "original": "The 1842 Treaty of Nanking ends the Opium War, cedes Hong Kong, and forces China open — the first of the \"unequal treaties.\"",
+     "corrected": "The Treaty of Nanking, signed on 29 August 1842, ends the First Opium War, cedes Hong Kong and opens five ports; later Chinese called it the first of the 'unequal treaties'."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'China' to HMS Cornwallis off Nanjing; short description corrected ('unequal treaties' marked as a later name).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Unequal Treaty",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the five ports were opened, not 'sold'; extraterritoriality and most-favoured-nation status came in the 1843 Supplementary Treaty of the Bogue, not the Nanking treaty; 'unequal treaties' is a later name; 'lost before it started' softened (Qing forces fought hard, for example at Zhenjiang). Date annotated; region narrowed to the Yangtze off Nanjing.",
+  "check": [
+   "Exact British losses and Manchu deaths at Zhenjiang",
+   "Wording of the Hong Kong cession article in the Chinese text"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Qing clerk aboard the British ship: the warship by the walls, the ceding of an island, the five ports and the silver, opium left unmentioned, and the later name for such treaties; 'five ports sold' and 'extraterritorial' corrected.",
+  "original_sha256": "8c488cd497c0be6c862071471fb46b4ba03bbea6910ec885f24dd275613e56c4",
+  "reviewed": "2026-12-07"
+ },
+ "3040": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1843 CE",
+     "corrected": "1843 CE (Miani 17 February; Dubba 24 March; 'Peccavi' pun printed in Punch 18 May 1844)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Miani and Hyderabad on the lower Indus, Sindh (today Pakistan)"
+    },
+    "description": {
+     "original": "Charles Napier conquers Sindh in 1843 and sends home the famous one-word dispatch \"Peccavi\" — Latin for \"I have sinned\" (I have Sindh).",
+     "corrected": "Charles Napier conquers Sindh in 1843 at Miani and Dubba; the famous 'Peccavi' ('I have Sindh') dispatch was a Punch joke of 1844, not his message."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'India' to Miani and Hyderabad, Sindh (today Pakistan); short description corrected (Napier never sent 'Peccavi'; it was a Punch joke of 1844).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Britain Takes Sindh",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem and short description had Napier sending the one-word dispatch 'Peccavi'; he never did. The pun was printed in Punch on 18 May 1844 as a joke and is credited to Catherine Winkworth (Oxford Dictionary of Quotations). Poem rewritten without the false dispatch; short description corrected. Other corrections: two battles (Miani, Dubba); the conquest exceeded orders and was criticised by Outram. Date annotated; region narrowed to Miani and Hyderabad on the lower Indus.",
+  "check": [
+   "Troop numbers at Miani on each side (Talpur figures especially uncertain)",
+   "Napier's prize-money share",
+   "Exact wording of Napier's 'rascality' remark and its date"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bombay sepoy at Miani: the dry riverbed, the Baloch swordsmen, Hoshu Sheedi's stand, the Mirs' treasuries, and a joke made in London a year later and wrongly put in the general's mouth; the false 'Peccavi' dispatch removed.",
+  "original_sha256": "7ce281cfd786b4b7782aa548715a718bdcc49923586b2b7e944da0efdf819cc7",
+  "reviewed": "2026-12-07"
+ },
+ "3041": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1843 CE",
+     "corrected": "1843 CE (left Elm Grove 22 May; reached the Willamette October to November)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Independence, Missouri, to the Willamette Valley, Oregon Country"
+    },
+    "description": {
+     "original": "In 1843 a thousand settlers roll out for Oregon in the largest wagon train yet — the Great Migration west.",
+     "corrected": "In May 1843 about a thousand settlers with some 120 wagons leave Missouri for Oregon in the first great wagon migration, reaching the Willamette Valley that autumn."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to Independence, Missouri, to the Willamette Valley; short description corrected (about 120 wagons; first great migration).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Great Migration West",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: about 875 to 1,000 people with about 120 wagons (not 'a hundred wagons'); the trail crossed Native homelands and the British Hudson's Bay posts; 'Oregon's green shore' replaced with the Willamette Valley reached in October and November. Date annotated; region narrowed from 'America' to Independence, Missouri, to the Willamette Valley.",
+  "check": [
+   "Exact count of people and wagons in 1843 (sources differ)",
+   "Number of deaths on the 1843 journey"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farm wife on the trail: the cow column, the river crossings, the Native traders who sold them salmon, the graves, the raft down the Columbia; 'watched America move' given a more honest frame.",
+  "original_sha256": "fda6bdc1b0ffa0cacbae4615dd4100eac39536a3cfdcc3589a53b40d21dd948a",
+  "reviewed": "2026-12-07"
+ },
+ "3042": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1843 CE",
+     "corrected": "1843 CE (19 December)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, England"
+    },
+    "description": {
+     "original": "Dickens publishes A Christmas Carol in 1843, and Scrooge's redemption warms a million hearths — inventing the modern Christmas spirit.",
+     "corrected": "Dickens publishes A Christmas Carol on 19 December 1843; Scrooge's redemption helps shape, though it did not invent, the modern Christmas spirit."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'England' to London; short description corrected ('inventing the modern Christmas spirit' made 'helps shape').",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "A Christmas Carol",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Dickens did not invent the modern Christmas (trees, cards and carols were already reviving; he gave it its best-known story); 'a million hearths' replaced. Short description softened. Date annotated; region narrowed to London.",
+  "check": [
+   "First-edition print run and sales figures (6,000 by Christmas Eve is the usual figure)",
+   "Dickens's profit from the first edition"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk like Bob Cratchit: the cold office, the five-shilling book, the ghosts, the surplus population answered, and a hedged claim about what the book changed; the rhyme 'relent' fixed and 'inventing Christmas' corrected.",
+  "original_sha256": "1773055e8340ea82bd0127365e13e078681fb289a81c4086de757ba3c1ec9348",
+  "reviewed": "2026-12-07"
+ },
+ "3043": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1844 CE",
+     "corrected": "1844 CE (24 May)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "United States Capitol, Washington, D.C., and Mount Clare depot, Baltimore, Maryland"
+    },
+    "description": {
+     "original": "On May 24, 1844, Morse taps \"What hath God wrought\" over the first American telegraph line, Washington to Baltimore.",
+     "corrected": "On 24 May 1844 Morse taps 'What hath God wrought' from the Capitol to Vail in Baltimore, the formal opening of America's first intercity telegraph line."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to the Capitol, Washington, and Baltimore; short description made precise (formal opening, not the line's first message).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "What Hath God Wrought",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: not the first message the wire carried (it carried news of the Whig nominations on 1 May 1844) nor the first telegraph (Cooke and Wheatstone in Britain from 1837 to 1839); the words were chosen by Annie Ellsworth; the speaker cannot stand at both ends of the wire. Date annotated; region narrowed to the Capitol, Washington, and Baltimore.",
+  "check": [
+   "Whether the tape reads with a question mark",
+   "Exact distance of the 1844 line"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a messenger boy in the Capitol: the clicking key, the young woman's chosen verse, Vail's reply from Baltimore, and a hedged sense of what was new; the impossible 'both ends of that wire' and 'first message ever' corrected.",
+  "original_sha256": "fe79a3c9ea7136b4120beab9d8f4566c00eda5fed34bd6b3598f0b728d779091",
+  "reviewed": "2026-12-07"
+ },
+ "3044": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1844 CE",
+     "corrected": "1844 CE (6 June)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "St Paul's Churchyard, City of London, England"
+    },
+    "description": {
+     "original": "In 1844 draper's clerk George Williams founds the YMCA in London for the city's lonely young working men.",
+     "corrected": "On 6 June 1844 draper's assistant George Williams and eleven friends found the YMCA in London for the city's young shop workers."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'England' to St Paul's Churchyard, London; short description corrected (draper's assistant, not clerk; eleven friends).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "A Club for Young Workers",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Williams was a draper's assistant, not a clerk; the association began as prayer and Bible meetings among shop staff, not a general club; the poem's 'drowning in gin' made less sweeping. Date annotated (6 June); region narrowed to St Paul's Churchyard, London.",
+  "check": [
+   "Names of all twelve founders",
+   "Working hours at Hitchcock's in 1844"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fellow shop assistant: the long hours behind the counter, the dormitory, the city's temptations, the prayer meeting that became an association, and how far it would spread; tone kept true to evangelical aims.",
+  "original_sha256": "088ee7e1bd4959383f00b2f0b3c259a83f9cb9f5098743ecb69efdc515d77373",
+  "reviewed": "2026-12-07"
+ },
+ "3045": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Across the Burning Outback",
+     "corrected": "Leichhardt's Long Walk to Port Essington"
+    },
+    "date": {
+     "original": "1844 CE",
+     "corrected": "1844 to 1845 CE (left Jimbour 1 October 1844; reached Port Essington 17 December 1845)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Darling Downs (Queensland) round the Gulf of Carpentaria to Port Essington (Northern Territory), Australia"
+    },
+    "description": {
+     "original": "In 1844 Ludwig Leichhardt leads an expedition across Australia's harsh interior to the northern sea, crossing the continent's burning heart.",
+     "corrected": "Between October 1844 and December 1845 Ludwig Leichhardt's party, guided by Aboriginal men Charley Fisher and Harry Brown, travels from the Darling Downs round the Gulf of Carpentaria to Port Essington."
+    }
+   },
+   "reason": "Retitled (was 'Across the Burning Outback'); date widened to 1844 to 1845; region corrected from 'Australia' to the Darling Downs, the Gulf and Port Essington; short description corrected (the route did not cross the arid centre; Aboriginal guides named).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Leichhardt's Long Walk to Port Essington",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the title, short description and poem said the party crossed 'the burning heart' of Australia; the route ran from the Darling Downs north-west through Queensland, round the Gulf of Carpentaria and across Arnhem Land, not the arid centre. Retitled. Also corrected: 'no white man had survived before' (no earlier party had tried this route) and 'they ate their horses' (they ate bullocks and bush food; horses were lost); the Aboriginal guides Charley Fisher and Harry Brown and Gilbert's death are added. Date widened to 1844 to 1845; region corrected.",
+  "check": [
+   "John Murphy's age (usually given as sixteen)",
+   "Exact distance travelled (about 4,800 km is the usual figure)",
+   "Circumstances of the attack that killed Gilbert from the Aboriginal side",
+   "Whether horse meat was eaten at any point"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from John Murphy, the youngest member: the slow start, the guides' hunting, the night attack and Gilbert's death, and the arrival at the little fort; 'burning heart of Australia' and 'they ate their horses' corrected.",
+  "original_sha256": "2fc638e5eb7bd38662e8e03495879770c323ff166f5fda5bb22b63048363cd05",
+  "reviewed": "2026-12-07"
+ },
+ "3046": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Rules of Baseball",
+     "corrected": "The Knickerbocker Rules"
+    },
+    "date": {
+     "original": "1845 CE",
+     "corrected": "1845 CE (rules adopted 23 September)"
+    },
+    "region": {
+     "original": "New York",
+     "corrected": "New York City and the Elysian Fields, Hoboken, New Jersey, USA"
+    },
+    "description": {
+     "original": "In 1845 Alexander Cartwright writes down the first rules of baseball for his Knickerbocker club — ninety feet, nine men, three strikes.",
+     "corrected": "In September 1845 the Knickerbocker club of New York writes down its rules for baseball, an important early step, though not the first rules, and with nine men and ninety feet still to come."
+    }
+   },
+   "reason": "Retitled (was 'The Rules of Baseball'); date annotated; region corrected from 'New York' to New York City and Hoboken; short description corrected (not the first rules; nine men and ninety feet came about 1857).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Knickerbocker Rules",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the title, short description and poem said Cartwright wrote 'the first rules of baseball' with 'ninety feet, nine men'; the 1845 rules were a committee's (Wheaton and Tucker are named), earlier clubs and written references existed, the distance was set in paces, and nine players and ninety feet came about 1857. Retitled. Date annotated (23 September); region narrowed to New York City and Hoboken, New Jersey.",
+  "check": [
+   "Cartwright's exact role in drafting the 1845 rules",
+   "Meaning of the 42 paces in the 1845 distances",
+   "Date and score of the first recorded Knickerbocker match against another club (often given as 19 June 1846)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Knickerbocker member: the ferry to Hoboken, the written rules, the end of 'soaking' runners with the ball, fines for swearing, and the arguments still to come; the false 'ninety feet, nine men' and 'first rules' removed.",
+  "original_sha256": "9ac2f72cde1dd899954b6cc39eac266e2ec1326055448ec1e7557a559ca93a03",
+  "reviewed": "2026-12-07"
+ },
+ "3047": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1845 CE",
+     "corrected": "1845 to 1852 CE (blight first seen late summer 1845; end date debated)"
+    },
+    "description": {
+     "original": "Potato blight blackens Ireland's fields in 1845, beginning the Great Famine — a million dead, a million fled.",
+     "corrected": "Potato blight blackens Ireland's fields in 1845, beginning the Great Famine; about a million die and over a million emigrate by the early 1850s."
+    }
+   },
+   "reason": "Date widened to 1845 to 1852 (end date debated); region kept; short description hedged (estimates over the early 1850s).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Blight Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first year's loss was partial (about a third to a half); the worst years were 1846 and 1847; 'a million dead, a million fled' kept but hedged as estimates over 1845 to 1852; food exports continued. Date widened to 1845 to 1852 with the end date debated; region kept as Ireland.",
+  "check": [
+   "Share of the 1845 potato crop lost",
+   "Total famine deaths (estimates vary)",
+   "Date the blight was first seen in Ireland"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a cottier's daughter: the smell of the rotting fields, the partial loss that seemed survivable, the grain carts still going to the port, and the worse years to come; the speaker no longer 'watched a nation drown in one fall'.",
+  "original_sha256": "3fb124a441d43d27d70ad4c4179e9e3ae11c772fe9b7bb0e709c01de4dc679f8",
+  "reviewed": "2026-12-07"
+ },
+ "3048": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1845 CE",
+     "corrected": "1845 to 1846 CE (Mudki 18 December 1845; Sobraon 10 February 1846; Treaty of Lahore 9 March 1846)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Sutlej frontier between Ferozepur and Lahore, Punjab"
+    },
+    "description": {
+     "original": "In 1845 the British clash with the Sikh Khalsa along the Sutlej River in the First Anglo-Sikh War — four hard-fought winter battles.",
+     "corrected": "In 1845 and 1846 the Company's army fights the Sikh Khalsa in four hard battles along the Sutlej River, ending with Sobraon and the Treaty of Lahore."
+    }
+   },
+   "reason": "Date widened to 1845 to 1846; region narrowed from 'India' to the Sutlej frontier, Punjab; short description made precise.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "War on the Sutlej",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the finest native army Asia had ever put in the field' softened to how British officers judged it; the war ran into February 1846 and the treaty in March 1846; Sikh commanders were accused of treachery (debated); the poem's broken last line fixed. Date widened to 1845 to 1846; region narrowed to the Sutlej frontier between Ferozepur and Lahore.",
+  "check": [
+   "Casualty figures at Ferozeshah and Sobraon",
+   "Evidence for Lal Singh's and Tej Singh's treachery",
+   "Hardinge's papers story at Ferozeshah"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Khalsa gunner: the crossing, the night at Ferozeshah when the British nearly broke, the commanders who rode away, Sobraon's bridge of boats, and the treaty; the ungrammatical 'two empires' fates ran' and the boast of 'finest army' replaced.",
+  "original_sha256": "148b2105776581d20c68fe2ed1918de4494ae1c0e2c1b502a786adc84bb6ffec",
+  "reviewed": "2026-12-07"
+ },
+ "3049": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1845 CE",
+     "corrected": "1845 to 1846 CE (joint resolution 1 March 1845; admitted 29 December 1845; transfer at Austin 19 February 1846)"
+    },
+    "region": {
+     "original": "Texas",
+     "corrected": "Austin, Texas, and Washington, D.C."
+    },
+    "description": {
+     "original": "The United States annexes the Republic of Texas in 1845, and Mexico reaches for its guns.",
+     "corrected": "The United States annexes the Republic of Texas between March 1845 and February 1846; Mexico breaks off relations, and war follows in 1846."
+    }
+   },
+   "reason": "Date widened to 1845 to 1846; region corrected from 'Texas' to Austin and Washington; short description corrected ('Mexico reaches for its guns' replaced: relations broken, war in 1846).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Texas Joins the Union",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: annexation was a process from the joint resolution of 1 March 1845 to the transfer at Austin on 19 February 1846; Texas voters approved, but Congress acted first; Mexico broke relations but did not 'reach for its guns' until 1846. Short description softened. Date widened to 1845 to 1846; region narrowed to Austin and Washington.",
+  "check": [
+   "Vote counts in the Texas convention and the October 1845 referendum"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Austin printer: the joint resolution, the convention's vote, the debt, slavery written into the new constitution, and Jones's farewell as the flag came down; 'Texas voted to join' put in order and 'Mexico reached for its guns' corrected.",
+  "original_sha256": "cf02769a220c723286711cbbff82b4a8fe66fafa17e8add1588fab5300f2cc49",
+  "reviewed": "2026-12-07"
+ },
+ "3050": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1846 CE",
+     "corrected": "1846 CE (Thornton affair 25 April; war declared 13 May)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Nueces Strip and the lower Rio Grande (today southern Texas), opposite Matamoros, Mexico"
+    },
+    "description": {
+     "original": "American and Mexican troops clash on the Rio Grande in 1846, beginning the Mexican-American War.",
+     "corrected": "American and Mexican troops clash in the land both claim north of the Rio Grande in April 1846, beginning the Mexican-American War."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'Mexico' to the Nueces Strip and lower Rio Grande; short description corrected (land both nations claimed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "War Between Neighbors",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the poem marched 'Taylor's men' to the Halls of Montezuma, but Mexico City was taken by Winfield Scott's separate army in September 1847; the clash was in land both nations claimed, which Lincoln and others disputed; Polk's words were 'shed American blood upon the American soil'. Date annotated; region narrowed to the Nueces Strip and the lower Rio Grande.",
+  "check": [
+   "Exact American and Mexican casualties in the Thornton affair",
+   "Total war deaths on each side (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a private in Taylor's army: the camp facing Matamoros, the ambushed patrol, the artillery at Palo Alto, Polk's words and the doubt they raised; the false march of Taylor's men to Mexico City removed.",
+  "original_sha256": "ca204ba9e626611f5b1305bbf8e0d08b1606f21684ce007f5ce32e00992ecc3b",
+  "reviewed": "2026-12-07"
+ },
+ "3051": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1846 CE",
+     "corrected": "1846 CE (act signed 10 August; cornerstone 1 May 1847)"
+    },
+    "region": {
+     "original": "Washington",
+     "corrected": "Washington, D.C., USA"
+    },
+    "description": {
+     "original": "James Smithson's bequest founds the Smithsonian Institution in 1846 — \"the increase and diffusion of knowledge,\" the nation's attic.",
+     "corrected": "James Smithson's bequest founds the Smithsonian Institution in 1846 'for the increase and diffusion of knowledge among men'."
+    }
+   },
+   "reason": "Date annotated; region expanded from 'Washington' to Washington, D.C.; short description corrected ('the nation's attic' removed as a later nickname; full wording of the will).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Smithsonian Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the nation's attic' is a twentieth-century nickname; the bequest came because the nephew died without heirs; the original poem's rhyme 'the range' removed; the cornerstone was laid on 1 May 1847, after the 1846 act. Date annotated; region narrowed to Washington, D.C.",
+  "check": [
+   "Exact dollar amount of the recoined bequest (often given as about $508,318)",
+   "Date Joseph Henry was elected Secretary"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a stonemason on the Castle: the gold that crossed the sea, Congress's long argument, Joseph Henry's wish for research, and the red stone building; 'the nation's attic' attributed correctly to later times.",
+  "original_sha256": "28a6c99bb064a83d991a79164c6bd2443d7126795c018bf92e6ec6139416736f",
+  "reviewed": "2026-12-07"
+ },
+ "3052": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1846 CE",
+     "corrected": "1846 CE (patent granted 10 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Cambridge and Boston, Massachusetts, USA"
+    },
+    "description": {
+     "original": "Elias Howe patents the sewing machine in 1846, making ready-made clothes possible and stitching the modern garment world.",
+     "corrected": "Elias Howe patents a lockstitch sewing machine in 1846; it sold poorly at first, but his patent became the key to the industry that later made ready-made clothes common."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to Cambridge and Boston; short description corrected (ready-made clothes came later).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Stitch That Sewed the World",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the dream of cannibals' spears is a later legend, now hedged; Howe's machine did not bring ready-made clothes at once (he sold none; the industry grew in the 1850s through Singer and others under patent pooling); Hunt and Thimonnier came earlier. Short description softened. Date annotated; region narrowed to Massachusetts (Cambridge and Boston).",
+  "check": [
+   "Whether the Boston race against seamstresses happened as later told, and its date",
+   "Where Howe built the first model (often given as Cambridge, Massachusetts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Boston seamstress: the race against the machine, the two threads locking, the tailors who would not buy, the dream story left as a story; 'ready-made clothes wave tailor's prices goodbye' corrected.",
+  "original_sha256": "0d370feb95435c8d25d03fc92f8b0811138e920ce94ae947768d1d5719b5cc54",
+  "reviewed": "2026-12-07"
+ },
+ "3053": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1846 CE",
+     "corrected": "1846 CE (16 October)"
+    },
+    "region": {
+     "original": "Boston",
+     "corrected": "Massachusetts General Hospital, Boston, USA"
+    },
+    "description": {
+     "original": "In October 1846 a Boston dentist demonstrates ether anesthesia in surgery — and the agony of the operating table begins to end.",
+     "corrected": "On 16 October 1846 Boston dentist William Morton demonstrates ether anaesthesia in surgery at Massachusetts General Hospital, and the agony of the operating table begins to end."
+    }
+   },
+   "reason": "Date annotated; region narrowed to Massachusetts General Hospital; short description made precise (Morton named).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Pain Killer",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'no scream when the surgeon's knife went neither' rewritten; Warren's 'no humbug' line is from later reports and hedged; Morton was not the first to use ether in surgery (Crawford Long, 1842, unpublished until 1849). Date annotated; region narrowed to Massachusetts General Hospital, Boston.",
+  "check": [
+   "Exact words attributed to Warren and the earliest source for them",
+   "Abbott's own account of what he felt"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a medical student in the gallery: the crowded theatre, Morton arriving late with his inhaler, the quiet patient, Warren's reported words, and the quarrel over credit that followed; the broken rhymes ('went neither', 'agony's will') replaced.",
+  "original_sha256": "ebdc68b0773ff60938ad6ad9cadf518bd9a7efe0fa8e4bf9c4f37f1c130298d8",
+  "reviewed": "2026-12-07"
+ },
+ "3054": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1847 CE",
+     "corrected": "1847 CE (Brigham Young entered the valley 24 July)"
+    },
+    "region": {
+     "original": "Utah",
+     "corrected": "Salt Lake Valley (then Mexican territory), today Utah"
+    },
+    "description": {
+     "original": "In July 1847 Brigham Young's Mormon pioneers reach the Salt Lake valley — \"This is the place\" — and build Zion in the desert.",
+     "corrected": "In July 1847 Brigham Young's Latter-day Saint pioneers reach the Salt Lake Valley, then Mexican territory and Native land, and begin building their Zion."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'Utah' to the Salt Lake Valley (then Mexican territory); short description corrected ('This is the place' quotation removed; Native land noted).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Zion in the Desert",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'This is the place' is from Wilford Woodruff's 1880 recollection ('This is the right place'); Young was ill and riding in a carriage; the valley was Mexican territory and Native land, not an empty wasteland; the original's 'This'll do' and the repeated rhyme on 'will' replaced. Date annotated; region narrowed to the Salt Lake Valley.",
+  "check": [
+   "Exact count of the 1847 vanguard (143 men, 3 women, 2 children is the usual figure)",
+   "Woodruff's exact wording and when he first recorded it"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman of the vanguard: Winter Quarters, the long road, the sick leader in the carriage, the ploughs breaking on hard ground, the Native people already there; the speaker no longer stands 'beside him' as he speaks.",
+  "original_sha256": "6ac64e581f1f226c0b511f5294fc591b745506d78c4816fd662ae6a569a1b19f",
+  "reviewed": "2026-12-07"
+ },
+ "3055": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1847 CE",
+     "corrected": "1847 CE (independence declared 26 July; Roberts inaugurated January 1848)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Monrovia, Liberia"
+    },
+    "description": {
+     "original": "Liberia declares itself an independent republic in 1847 — Africa's first, founded by freed American slaves.",
+     "corrected": "Liberia, founded as a colony of African American settlers, declares itself an independent republic on 26 July 1847, usually called Africa's first."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'West Africa' to Monrovia; short description corrected ('founded by freed American slaves' made precise; 'first' hedged).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Liberia Raises Its Flag",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Roberts was born free in Norfolk, Virginia, and was elected in October 1847 and inaugurated in January 1848 (he did not raise the flag 'that day'); settlers included freeborn and formerly enslaved African Americans and recaptive Africans; Indigenous peoples were excluded from citizenship; 'Africa's first' kept but hedged. Date annotated; region narrowed from 'West Africa' to Monrovia, Liberia.",
+  "check": [
+   "Date the flag was formally adopted in 1847",
+   "Settler population in 1847 (estimates vary)",
+   "Hilary Teague's authorship of the Declaration"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a settler woman born in slavery: the long sea passage, the Declaration read in Monrovia, the flag sewn by women, and the Indigenous neighbours who were not counted as citizens; 'opening the gate' and 'a freedman's son' corrected.",
+  "original_sha256": "ba237f087054a5085ef2c2f8068a5db86733939c2366f3ab61ceee36d9a037ba",
+  "reviewed": "2026-12-07"
+ },
+ "3056": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1847 CE",
+     "corrected": "1847 CE (first trial 4 November; reported 10 November)"
+    },
+    "region": {
+     "original": "Scotland",
+     "corrected": "52 Queen Street, Edinburgh, Scotland"
+    },
+    "description": {
+     "original": "In 1847 James Simpson discovers chloroform anesthesia, and childbirth loses its terror.",
+     "corrected": "In November 1847 James Simpson and his assistants discover chloroform's power as an anaesthetic in Edinburgh, and he soon uses it to ease childbirth."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Scotland' to Queen Street, Edinburgh; short description corrected (Simpson discovered its anaesthetic use, not chloroform; 'childbirth loses its terror' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Sleep Without Pain",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Simpson did not discover chloroform (first made in 1831) but its anaesthetic use; he tested it with Keith and Duncan, not alone; religious opposition is real but probably exaggerated in legend; 'childbirth loses its terror' corrected (bleeding and infection remained the great killers). Short description corrected. Date annotated; region narrowed to Edinburgh.",
+  "check": [
+   "Exact date of the first childbirth under chloroform",
+   "Size and nature of clerical opposition in Scotland"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a maid in Simpson's house: the after-dinner tumblers, the three doctors under the table, the first mother, the pulpit argument and Simpson's reply about Adam's sleep, and the dangers ahead; 'painless sleep spread far and wide' tempered.",
+  "original_sha256": "b73dcac5433095b67d9d50c13f5297bfe6bbf0600bb8c0d711a801b4289fb173",
+  "reviewed": "2026-12-07"
+ },
+ "3057": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1848 CE",
+     "corrected": "1848 CE (about 24 January; exact day debated)"
+    },
+    "region": {
+     "original": "California",
+     "corrected": "Sutter's Mill, Coloma, South Fork of the American River, California"
+    },
+    "description": {
+     "original": "In January 1848 James Marshall spots gold flakes in Sutter's millrace in California — and the Gold Rush begins.",
+     "corrected": "In January 1848 James Marshall spots gold flakes in the tailrace of Sutter's sawmill at Coloma, California, and the Gold Rush slowly begins."
+    }
+   },
+   "reason": "Date annotated (day debated); region narrowed from 'California' to Sutter's Mill, Coloma; short description corrected ('millrace' to tailrace; the rush began slowly).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Gold at Sutter's Mill",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Marshall tested the flakes by hammering, and Jennie Wimmer boiled one in lye (not 'bit it'); the news spread slowly at first, not 'faster than any horse'; California was still legally Mexican for nine more days. Date annotated (exact day debated); region narrowed to Coloma on the South Fork of the American River.",
+  "check": [
+   "Exact day of the find (24 January from Bigler; Marshall gave other dates)",
+   "Native workers' role at the mill"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Henry Bigler's fellow worker at the mill: the tailrace, the hammer and the lye, the diary line, Sutter's secret, the slow spread of the news and the Nisenan people's land; 'he bit it' and 'the word ran faster than any horse' corrected.",
+  "original_sha256": "edeb7831ee2808dfc13bfe3102805236319fc94a8f1d7c1f69bb5246742a2edc",
+  "reviewed": "2026-12-07"
+ },
+ "3058": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1848 CE",
+     "corrected": "1848 CE (signed 2 February; ratifications exchanged 30 May; proclaimed 4 July)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Guadalupe Hidalgo, near Mexico City"
+    },
+    "description": {
+     "original": "The 1848 Treaty of Guadalupe Hidalgo ends the Mexican-American War; Mexico cedes half its land to the United States.",
+     "corrected": "The Treaty of Guadalupe Hidalgo of 2 February 1848 ends the Mexican-American War; Mexico cedes about half its territory to the United States."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Mexico' to Guadalupe Hidalgo; short description kept with 'about half'.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "A Continent Redrawn",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Texas was already annexed (the treaty fixed its Rio Grande border); fifteen million dollars plus about $3.25 million in claims; the Senate struck Article X; 'the whole southwestern query' and 'a continent wake to a new dawn' replaced. Date annotated; region narrowed to Guadalupe Hidalgo near Mexico City.",
+  "check": [
+   "Number of Mexicans living in the ceded lands in 1848 (estimates vary widely)",
+   "Area ceded excluding and including Texas"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Mexican clerk: the occupied capital, the shrine town where the treaty was signed, the envoy who ignored his recall, the price paid, and the people left on the far side of the new line; the American triumphal frame replaced.",
+  "original_sha256": "3a078663ccf0e09189dfd674fe0559481628ebe42ca9fe029fa7828b0380d80b",
+  "reviewed": "2026-12-07"
+ },
+ "3059": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1848 CE",
+     "corrected": "1848 CE (late February; exact day uncertain)"
+    },
+    "region": {
+     "original": "London",
+     "corrected": "46 Liverpool Street, Bishopsgate, London (written mostly in Brussels)"
+    },
+    "description": {
+     "original": "Marx and Engels publish The Communist Manifesto in London in 1848 — \"Workers of the world, unite!\"",
+     "corrected": "Marx and Engels publish The Communist Manifesto in London in February 1848, ending 'Proletarians of all countries, unite!'"
+    }
+   },
+   "reason": "Date annotated (day uncertain); region narrowed to Bishopsgate, London (written mostly in Brussels); short description corrected (original slogan 'Proletarians of all countries, unite!').",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "A Manifesto for the Workers",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Marx was 29, not 30; it was written mostly in Brussels and printed, not written, in London; the original slogan is 'Proletarians of all countries, unite!' ('Workers of the world, unite!' is a later English rendering); the authors were unnamed in the first edition and the pamphlet had little impact in 1848. Date annotated (day uncertain); region narrowed to Bishopsgate, London.",
+  "check": [
+   "Exact publication day in February 1848",
+   "Size of the first print run"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a German tailor in the League: the émigré club, the little press in Liverpool Street, the unsigned pamphlet, the news from Paris the same week, and its slow fame; 'Workers of the world, unite!', the age of Marx and the 'London print shop' authorship corrected.",
+  "original_sha256": "d0ed4f10b2fc9de6b48d34203b3ced3444dc5a9df196c20e1550d11da9bfe9a2",
+  "reviewed": "2026-12-07"
+ },
+ "3060": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1848 CE",
+     "corrected": "1848 CE (22 to 24 February)"
+    },
+    "region": {
+     "original": "Paris",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "Barricades rise in Paris in February 1848, King Louis-Philippe flees, and the Second Republic is born.",
+     "corrected": "Barricades rise in Paris in February 1848, King Louis-Philippe abdicates and flees, and the Second Republic is proclaimed."
+    }
+   },
+   "reason": "Date annotated; region kept; short description corrected (abdication added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "February Days in Paris",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Louis-Philippe abdicated on 24 February and reached England only on 3 March, travelling incognito as 'Mr Smith'; the republic was proclaimed at the Hôtel de Ville on 24 and 25 February, and Lamartine's famous speech was for the tricolour against the red flag; the 'cab' detail is from later accounts and dropped. Date annotated; region kept as Paris.",
+  "check": [
+   "Death toll of the Capucines shooting",
+   "The vehicle in which the king left the Tuileries"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris locksmith: the banned banquet, the National Guard turning, the shots on the Capucines and the cart of corpses, the king's flight, Lamartine's flag speech and the hopes of the spring; the rhyme 'in a haze' and the 'cab' replaced.",
+  "original_sha256": "d68f6e63973a37622c5e3e0a0c012eebaecdd8b4fb52312f6c9b345bf75b9df4",
+  "reviewed": "2026-12-07"
+ },
+ "3061": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1848 CE",
+     "corrected": "1848 CE (rising 13 March; Metternich left 14 to 15 March)"
+    },
+    "region": {
+     "original": "Vienna",
+     "corrected": "Vienna, Austrian Empire"
+    },
+    "description": {
+     "original": "Revolution drives Prince Metternich from Vienna in March 1848, and the old conservative order of Europe trembles.",
+     "corrected": "Revolution in Vienna forces Prince Metternich to resign on 13 March 1848; he leaves the city under assumed names, and the old order of Europe trembles."
+    }
+   },
+   "reason": "Date annotated; region narrowed to Vienna, Austrian Empire; short description corrected (resigned on 13 March; 'in disguise' hedged as assumed names).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Metternich Flees in Disguise",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Metternich resigned on the evening of 13 March and left the city a day or so later, travelling partly under assumed names (the 'disguise' is hedged); he had been foreign minister since 1809 and chancellor since 1821, and dominant since 1815; the poem's broken last line fixed. Date annotated; region narrowed to Vienna.",
+  "check": [
+   "Number killed on 13 March in Vienna",
+   "Whether Metternich wore any disguise when leaving"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student of the Academic Legion: the Landhaus courtyard, Kossuth's words read aloud, the soldiers' volley, the old chancellor's resignation and quiet departure, and the reaction of the autumn; the incomplete closing line replaced.",
+  "original_sha256": "968b4001e839c4320b47973d5c7edca5a77c29fdd39cc1a6d97a785837245153",
+  "reviewed": "2026-12-07"
+ },
+ "3062": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1848 CE",
+     "corrected": "1848 CE (19 to 20 July)"
+    },
+    "region": {
+     "original": "New York",
+     "corrected": "Wesleyan Chapel, Seneca Falls, New York, USA"
+    },
+    "description": {
+     "original": "Three hundred gather at Seneca Falls in July 1848 and demand the vote for women — the birth of the organized women's rights movement.",
+     "corrected": "About three hundred people gather at Seneca Falls in July 1848 and, narrowly, demand the vote for women, a landmark of the women's rights movement."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'New York' to the Wesleyan Chapel, Seneca Falls; short description corrected ('the birth of the organized women's rights movement' made 'a landmark'; vote passed narrowly).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Rights of Women",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'birth of the organized women's rights movement' hedged (Tetrault and others note earlier activism and the later making of the origin story); 'the men laughed' replaced with the press ridicule and the narrow vote on suffrage; one hundred signed, 68 women and 32 men. Short description softened. Date annotated; region narrowed to Seneca Falls, New York.",
+  "check": [
+   "Total attendance (about 300 is the usual figure)",
+   "Whether Mott's 'ridiculous' remark is contemporary or later recollection"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young glove maker, after Charlotte Woodward: the farm wagon, the locked chapel and the child climbing through a window, the Declaration read, the ninth resolution saved by Douglass, the signatures and the mockery; the 'complete' and 'true' rhymes replaced.",
+  "original_sha256": "f1d7e06ddacfe7652b5a3d87a4d55406bfb390c65a5071cd070b2da5fe2c21a0",
+  "reviewed": "2026-12-07"
+ },
+ "3063": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1849 CE",
+     "corrected": "1849 CE (graduated 23 January)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Geneva Medical College, Geneva, New York, USA"
+    },
+    "description": {
+     "original": "Elizabeth Blackwell graduates first in her class in 1849 — America's first woman medical doctor.",
+     "corrected": "Elizabeth Blackwell graduates first in her class in January 1849, the first woman to earn a medical degree in the United States."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to Geneva Medical College, New York; short description made precise ('first woman to earn a medical degree in the United States').",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The First Woman Doctor",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'America's first woman M.D.' made precise (first woman to earn a medical degree in the United States; women healers and irregular doctors existed earlier, and James Barry graduated in Edinburgh in 1812 living as a man); the student vote is from her own account. Date annotated; region narrowed from 'America' to Geneva, New York.",
+  "check": [
+   "Whether the student vote happened exactly as Blackwell later described it",
+   "Her class rank as recorded by the college"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fellow student at Geneva: the vote taken as a joke, the quiet woman in the front row, the anatomy lesson, the dean's bow at the ceremony, and her later fight; the 'degree to spare' and 'hard and long' rhymes replaced.",
+  "original_sha256": "3ae72e3f6f067bd855771795ba82c5b84b7bc2ed54a3ea8e07ff02214669d57e",
+  "reviewed": "2026-12-07"
+ },
+ "3064": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1849 CE",
+     "corrected": "1849 CE (Chillianwala 13 January; Gujrat 21 February; annexation 29 March)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "The Punjab (Chillianwala, Gujrat and Lahore)"
+    },
+    "description": {
+     "original": "Britain crushes the Sikhs in 1849 and annexes the Punjab — the last free kingdom of India is gone, and the Koh-i-Noor goes to London.",
+     "corrected": "Britain defeats the Sikhs in 1849 and annexes the Punjab, the last great independent kingdom of the subcontinent, and the Koh-i-Noor goes to London."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'India' to the Punjab; short description corrected ('the last free kingdom of India' hedged).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Punjab Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the last free kingdom of India' hedged (Nepal stayed independent and princely states kept their rulers under British control); Chillianwala was one of the costliest battles for the British in India, but 'the bloodiest day' is hedged; the Koh-i-Noor reached Queen Victoria in 1850; the broken stanza break 'the Sikh star / went out' fixed. Date annotated; region narrowed to the Punjab (Chillianwala, Gujrat and Lahore).",
+  "check": [
+   "Casualties at Chillianwala and Gujrat",
+   "Exact date and place of the Sikh surrender in March 1849"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Sikh trooper: the jungle at Chillianwala, the rain of guns at Gujrat, the surrender of weapons at Rawalpindi, the boy king and the diamond; the run-on and the 'final dawn' ending replaced.",
+  "original_sha256": "abe5d5429382cbec09a5969b634be9f039da8827c81b83637e65e254c2e55eb6",
+  "reviewed": "2026-12-07"
+ },
+ "3065": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1849 CE",
+     "corrected": "1849 CE (Világos 13 August; Arad executions 6 October)"
+    },
+    "region": {
+     "original": "Hungary",
+     "corrected": "Világos and Arad (today Șiria and Arad, Romania) and Pest, Kingdom of Hungary"
+    },
+    "description": {
+     "original": "Russian troops help Austria crush Hungary's 1848–49 revolution; its leaders die on the gallows at Arad.",
+     "corrected": "Russian troops help Austria crush Hungary's 1848 to 1849 revolution; thirteen of its officers are executed at Arad on 6 October 1849."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'Hungary' to Világos and Arad (today Romania) and Pest; short description corrected (thirteen officers executed: nine hanged, four shot).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Revolution Is Crushed",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: not 'thirteen generals hanged' (nine were hanged and four shot, and one, Vilmos Lázár, was a colonel); Világos and Arad are in today's Romania, not Budapest; the Russian force is an estimate. Date annotated; region narrowed from 'Hungary' to Világos and Arad (today Romania) and Pest.",
+  "check": [
+   "Size of the Russian intervention force",
+   "Size of Görgei's army at Világos"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a honvéd soldier: the April independence, the Russian columns, the stacked muskets at Világos, the morning at Arad with four shot and nine hanged, and Batthyány in Pest; the miscount and the 'Budapest' location corrected.",
+  "original_sha256": "317b36ce32c84da51913493e0c804eb72f9eea9364eb62ffdaaf65cb4fedb4d4",
+  "reviewed": "2026-12-07"
+ },
+ "3066": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1849 CE",
+     "corrected": "1849 CE (rush continued into the mid-1850s)"
+    },
+    "region": {
+     "original": "California",
+     "corrected": "San Francisco and the Sierra Nevada foothills, California"
+    },
+    "description": {
+     "original": "Eighty thousand gold-hungry argonauts flood California in 1849 — the greatest gold rush the world had ever seen.",
+     "corrected": "Some eighty to ninety thousand gold-seekers flood California in 1849, the first great year of the Gold Rush, at terrible cost to Native Californians."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'California' to San Francisco and the Sierra foothills; short description corrected (numbers an estimate; 'greatest gold rush the world had ever seen' removed; Native Californians added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Forty-Niners",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'eighty thousand' hedged as an estimate (about 80,000 to 90,000 newcomers in 1849); 'the greatest rush the world would hold' softened; the Native Californian catastrophe, the foreign miners and the rush's mostly poor returns added; the line 'pick and pan and soot' replaced. Date annotated; region narrowed to San Francisco and the Sierra Nevada foothills.",
+  "check": [
+   "Number of newcomers in 1849",
+   "Native Californian population in 1848 (estimates vary)",
+   "San Francisco's population at the end of 1849"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a New England miner: the Panama crossing, the harbour of abandoned ships, the prices, the Chileans and the Indians on the Yuba, the small takings and the letter home; boasting rhymes replaced.",
+  "original_sha256": "62e8c57b982fffdea6689fdc059337dd01c973bd50730f2250dc6eea5ca4960b",
+  "reviewed": "2026-12-07"
+ },
+ "3067": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1850 CE",
+     "corrected": "1850 CE (five laws signed 9 to 20 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "United States Capitol, Washington, D.C."
+    },
+    "description": {
+     "original": "The Compromise of 1850 admits California as a free state but tightens the hunt for runaway slaves — delaying the Civil War by a decade.",
+     "corrected": "The Compromise of 1850 admits California as a free state but tightens the hunt for people escaping slavery; historians still debate whether it delayed the Civil War."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to the Capitol, Washington; short description corrected ('delaying the Civil War by a decade' marked as debated).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Bargain That Delayed War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: not one vote but five separate laws in September 1850, passed by Douglas after Clay's omnibus failed on 31 July; 'held the Union together for ten years' hedged as one of several views; Taylor's death opened the way. Date annotated; region narrowed from 'America' to the Capitol, Washington.",
+  "check": [
+   "Exact signing dates of each of the five laws"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Senate page: Clay's plea, Calhoun's speech read for him, Webster's March speech, the pistol drawn, the omnibus collapse in July, the President's death and the five separate bills; 'I watched the Senate vote it through' corrected.",
+  "original_sha256": "647f4ae1e13d44f40431d94417891fd7500fc30c1fa758c9b2b224786aa3aa6b",
+  "reviewed": "2026-12-07"
+ },
+ "3068": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1850 CE",
+     "corrected": "1850 to 1851 CE (gathering at Jintian autumn 1850; rising proclaimed 11 January 1851; start date debated)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Jintian, Guiping county, Guangxi, China"
+    },
+    "description": {
+     "original": "In 1850 Hong Xiuquan proclaims his Heavenly Kingdom, lighting the fuse of the Taiping Rebellion — the bloodiest civil war in human history.",
+     "corrected": "In 1850 and early 1851 Hong Xiuquan's God Worshippers rise at Jintian in Guangxi, beginning the Taiping Rebellion, the deadliest war of the nineteenth century."
+    }
+   },
+   "reason": "Date widened to 1850 to 1851 (start date debated); region narrowed from 'China' to Jintian, Guangxi; short description corrected ('the bloodiest civil war in human history' made 'the deadliest war of the nineteenth century').",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Heavenly King Rises",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the formal proclamation is usually dated 11 January 1851 and the gathering to autumn 1850 (both views given); 'the bloodiest civil war in human history' hedged to the largest of the nineteenth century, with uncertain death estimates; the garbled closing line 'lit its fills' replaced. Date widened to 1850 to 1851; region narrowed from 'China' to Jintian, Guiping county, Guangxi.",
+  "check": [
+   "Number gathered at Jintian (estimates of ten thousand to thirty thousand)",
+   "Number of times Hong failed the examinations (usually four)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Hakka charcoal burner: selling the land, the common treasury, the temples smashed, men and women in separate camps, the voices of God through Yang Xiuqing, and the first battles; the broken rhyme and the 'heard that proclamation' certainty replaced.",
+  "original_sha256": "4a2d91e71fa3b7a49a7eaf9618da50745097ed87b4dda41f7e3a0fd4cbba52d0",
+  "reviewed": "2026-12-07"
+ },
+ "3069": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1850 CE",
+     "corrected": "1850 CE (published 16 March)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Boston and Salem, Massachusetts, USA"
+    },
+    "description": {
+     "original": "I was in Boston when Hawthorne's novel of sin and shame became America's first great book.",
+     "corrected": "I was in Boston when Hawthorne's novel of sin and shame sold out in ten days and became one of America's first great novels."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to Boston and Salem; short description corrected ('America's first great book' made 'one of America's first great novels').",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Scarlet Letter",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'America's first great book' hedged (Cooper, Irving, Poe and others came earlier; it is often called one of the first great American novels); the letter is 'fine red cloth' with gold embroidery, not 'red on grey'; the first edition of 2,500 sold out in about ten days. Short description softened. Date annotated; region narrowed to Boston and Salem.",
+  "check": [
+   "Exact time for the first printing to sell out",
+   "Hostile reviews of 1850 and their exact wording"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bookseller's clerk: the sell-out first printing, the angry Salem gentlemen, the gold-embroidered letter, the hidden minister, and a hedged claim about the book's place; 'red on grey cloth' and 'the first great book' corrected.",
+  "original_sha256": "5ca6bab08300b291996403c64bf79ca5c17e5c57d84892488618ac3cb879219b",
+  "reviewed": "2026-12-07"
+ },
+ "3070": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1850 CE",
+     "corrected": "1850 CE (admitted 9 September; news reached San Francisco 18 October)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "San Francisco and Monterey, California, and Washington, D.C."
+    },
+    "description": {
+     "original": "I was in gold-rush San Francisco when California became the 31st state and tipped the nation's balance.",
+     "corrected": "I was in gold-rush San Francisco when the news came that California had become the 31st state and tipped the Senate's balance."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to San Francisco, Monterey and Washington; short description made precise (news arrived later; Senate balance).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "California Joins the Union",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the free-soil constitution was adopted unanimously at Monterey in 1849, so not 'free soil, by a hair'; the news came to San Francisco on 18 October 1850 by the steamer Oregon; the state's own laws soon bound Native people to labour. Date annotated; region narrowed to San Francisco, Monterey and Washington.",
+  "check": [
+   "Vote on the slavery clause at Monterey (reported unanimous)",
+   "Whether the Oregon fired its guns on entering the bay"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a San Francisco saloon keeper: the guns of the Oregon, the news six weeks late, the free constitution and who it really kept out, the Indian act and the Senate balance; 'free soil, by a hair' and 'sharpening its knives that same night' corrected.",
+  "original_sha256": "0e21f5cf41280266221f052714f957d7e49868316a25243bcb038d05c2fd8bf0",
+  "reviewed": "2026-12-07"
+ },
+ "3071": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1850 CE",
+     "corrected": "1850 to 1851 CE (act signed 18 September 1850; Sims returned April 1851)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Boston, Massachusetts, USA"
+    },
+    "description": {
+     "original": "I saw the Fugitive Slave Act read aloud in Boston, and watched the North turn cold against the South.",
+     "corrected": "I saw the Fugitive Slave Act come to Boston, and watched Thomas Sims marched to the ship, and the North turn against the law."
+    }
+   },
+   "reason": "Date widened to 1850 to 1851; region corrected from 'America' to Boston; short description corrected (the Thomas Sims case named; 'read aloud in Boston' generalised).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Fugitive Slave Act",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: no known case of 'a mother carried back to Georgia' from Boston; the case was Thomas Sims, a young man returned to Savannah in April 1851; the act did not make every Northern man a slave-catcher but let marshals summon bystanders and punished helpers; 'the road to war got shorter by ten years' replaced. Date widened to 1850 to 1851; region narrowed to Boston, Massachusetts.",
+  "check": [
+   "Total returned under the act before the war (estimates of about 300)",
+   "Number of guards who escorted Sims to the ship"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Black barber on Beacon Hill: the reading of the act, the rescue of Shadrach, the chained courthouse, Sims marched to the ship, and the white Bostonians who changed their minds; the invented mother returned to Georgia replaced with the real case of Thomas Sims.",
+  "original_sha256": "77140a7a5dd89dff32dfd4f92299abb559b5a017885cad60a7b1ea59e6db73e8",
+  "reviewed": "2026-12-07"
+ },
+ "3072": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Taiping Rise",
+     "corrected": "The Taiping Kingdom at Yongan"
+    },
+    "date": {
+     "original": "1851 CE",
+     "corrected": "1851 to 1852 CE (Yongan taken 25 September 1851; five kings named December 1851; breakout April 1852)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Yongan (today Mengshan), Guangxi, China"
+    },
+    "description": {
+     "original": "I heard Hong Xiuquan preach in southern China before his holy army rose and twenty million died.",
+     "corrected": "I was with the Taiping at Yongan in 1851 when Hong Xiuquan named his five kings, before his army marched north to Nanjing."
+    }
+   },
+   "reason": "Retitled (was 'The Taiping Rise', which duplicated 3068); date widened to 1851 to 1852; region corrected from 'China' to Yongan, Guangxi; short description corrected ('before his holy army rose and twenty million died' replaced).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "The Taiping Kingdom at Yongan",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the poem dated Hong's preaching 'before his holy army rose', but by 1851 the army had risen; the entry is reframed on the Yongan phase (September 1851 to April 1852) to avoid repeating 3068; 'twenty million' and 'more than any war the world had ever seen' hedged (estimates 20 to 30 million or more; the deadliest war of the nineteenth century, not of all time). Retitled to separate it from 3068. Date annotated; region narrowed to Yongan (today Mengshan), Guangxi.",
+  "check": [
+   "Whether Taiping women served in combat units at Yongan (women's camps are well attested)",
+   "Size of the Taiping force at Yongan"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Taiping woman soldier at Yongan: the siege, the naming of the five kings, the new calendar, the women's camp, the breakout north; the overlap with 3068 removed and the death toll hedged.",
+  "original_sha256": "f4f9f7a2e99436e81ad6c01469aad2c8111fab4c70d30f467e72113377e01d56",
+  "reviewed": "2026-12-07"
+ },
+ "3073": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1851 CE",
+     "corrected": "1851 CE (patent granted 12 August)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Boston and New York, USA"
+    },
+    "description": {
+     "original": "I watched Singer's machine sew a shirt in an hour and saw factory speed come into the home.",
+     "corrected": "I watched Singer's new machine stitch in a Boston tailor's shop in 1851, years before it came into the home."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to Boston and New York; short description corrected ('a shirt in an hour' and 'into the home' in 1851 removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3034-3073 (delegated run)"
+  },
+  "title": "Singer's Sewing Machine",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: in 1851 the machine went to tailors' workshops, not homes (family models and instalment buying came from about 1856 onward); 'a shirt in an hour' is advertising lore and hedged; the patent was granted in August 1851 after he built it in Boston in 1850. Short description corrected. Date annotated; region narrowed from 'America' to Boston and New York.",
+  "check": [
+   "Origin of the 'shirt in an hour' comparison",
+   "Price of Singer's first machines (often given as about $100)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a seamstress in a Boston tailor's shop: the straight needle and presser foot, the treadle, the owner's sums, the fear for wages, and the later move into homes; 'the factory had come home' corrected and the invented quotation removed.",
+  "original_sha256": "3b8bf373a9482f9d0e81fb2ca40f59b41212f9111a387e6c0616f5a2f62ab82b",
+  "reviewed": "2026-12-07"
  }
 }
