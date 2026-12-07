@@ -10399,5 +10399,1233 @@
   "poem_change": "Rewritten from a seamstress in a Boston tailor's shop: the straight needle and presser foot, the treadle, the owner's sums, the fear for wages, and the later move into homes; 'the factory had come home' corrected and the invented quotation removed.",
   "original_sha256": "3b8bf373a9482f9d0e81fb2ca40f59b41212f9111a387e6c0616f5a2f62ab82b",
   "reviewed": "2026-12-07"
+ },
+ "3074": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1851 CE",
+     "corrected": "1851 CE (London as The Whale, 18 October; New York, about 14 November)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Pittsfield, Massachusetts, New York and London"
+    },
+    "description": {
+     "original": "I bought a remaindered copy of Moby-Dick the year it flopped and read it on the ocean crossing home.",
+     "corrected": "Melville's Moby-Dick appears in London (as The Whale) and New York in late 1851; it sells poorly and is revived as a great American novel only in the 1920s."
+    }
+   },
+   "reason": "Date annotated with both editions; region corrected from 'America'; short description corrected (no remaindered London shilling copy in the first year).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Moby-Dick",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the book did not sit remaindered in a London shop for a shilling in its first year (the London edition was a three-volume set called The Whale, issued at a high price); the American first printing was a little under three thousand copies; the London edition lacked the Epilogue, which shaped the bad reviews. Poem rewritten from an American reader. Date annotated; region narrowed.",
+  "check": [
+   "Exact Harper first printing (usually given as about 2,915 copies)",
+   "London print run (usually given as 500)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a New Bedford chandler who knew whalemen: the Harper edition, Ishmael's opening, Ahab and the crew, the missing London Epilogue and the poor sales; the remaindered London shilling copy and the ocean crossing removed.",
+  "original_sha256": "604944a1dc85f391249a69d29423ce52de1e914b464c24d91c23929b9762a6b8",
+  "reviewed": "2026-12-07"
+ },
+ "3075": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1851 CE",
+     "corrected": "1851 CE (laid 25 September; opened to the public 13 November)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Strait of Dover, South Foreland (England) to Sangatte (France)"
+    },
+    "description": {
+     "original": "I watched the first Channel telegraph cable pay out from the deck and link London and Paris in minutes.",
+     "corrected": "The first lasting Channel telegraph cable is laid from South Foreland to Sangatte in September 1851 and opens in November, linking London and Paris within the hour."
+    }
+   },
+   "reason": "Date annotated; region narrowed to the actual landing points (Sangatte, not Calais); short description corrected (opened in November, weeks after laying).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Channel Cable",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the French end was Sangatte, west of Calais; the cable opened to the public on 13 November 1851, weeks after laying, so 'London spoke and Paris answered' is moved to the opening; the failed 1850 cable is added. Date annotated; region narrowed.",
+  "check": [
+   "Fisherman story of the 1850 cable (traditional)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a coastguard at South Foreland: the hulk Blazer, the iron-armoured core, the failed cable of 1850, Sangatte rather than Calais, and the November opening; 'Armies will follow' made a reflection on whose wire it is.",
+  "original_sha256": "a77fc92d4090489c277b7f0716892ca85fe19e7d7b75f17ea130b0a8ccb1aeb8",
+  "reviewed": "2026-12-07"
+ },
+ "3076": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1852 CE",
+     "corrected": "1852 CE (book published 20 March; serial from June 1851)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Boston and Washington, D.C., USA"
+    },
+    "description": {
+     "original": "I watched Stowe's novel sweep the nation, 300,000 copies in a year, and felt the country split open.",
+     "corrected": "Stowe's Uncle Tom's Cabin, published as a book in March 1852, sells about 300,000 copies in its first American year and hardens Northern feeling against slavery."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Uncle Tom's Cabin",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Lincoln greeting is not established (first recorded long after both had died, and doubted), so it is now framed as a later story; 'the North finally saw' softened; the serial is added. Date annotated; region narrowed.",
+  "check": [
+   "300,000 first-year US sales (standard figure from the publisher's claims)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a railway news agent: the serial, the Jewett crates, readers weeping and arguing, the Fugitive Slave Act, Southern replies and the doubtful Lincoln story told as a later tale; 'the North finally saw' replaced.",
+  "original_sha256": "264f6136199b21496cb75f782ecbd7ec0744cfb1d1d4b3a2d4ddc10ccb2e91c6",
+  "reviewed": "2026-12-07"
+ },
+ "3077": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1852 CE",
+     "corrected": "1852 CE (empire proclaimed 2 December; coup 2 December 1851)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "I watched Louis-Napoleon crown himself in Paris and remembered how his uncle's dream had ended.",
+     "corrected": "Louis-Napoleon, who seized power in December 1851, is proclaimed Emperor Napoleon III on 2 December 1852 after a plebiscite, without any coronation."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Napoleon III never crowned himself; empire proclaimed after a plebiscite).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Napoleon III Takes the Crown",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Napoleon III never crowned himself and held no coronation (empire proclaimed 2 December 1852 after a plebiscite); the boulevards came from 1853; Sedan is in France, not a German field. Short description corrected. Date annotated; region narrowed to Paris.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris printer: the coup of 1851, the plebiscite, the proclamation without a crown, censorship and exile, Haussmann still to come, and Sedan placed correctly in France; 'put the crown on his own head' and 'German field' corrected.",
+  "original_sha256": "304893320113bcdef9015fdb3fa9d728b0169e76645593abf6a2588b77208ae6",
+  "reviewed": "2026-12-07"
+ },
+ "3078": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1853 CE",
+     "corrected": "1853 CE (16 April)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Bori Bunder, Bombay, to Thane, India"
+    },
+    "description": {
+     "original": "I rode India's first train from Bombay to Thane with crowds who had never seen a locomotive.",
+     "corrected": "India's first passenger train runs 21 miles from Bori Bunder in Bombay to Thane on 16 April 1853, carrying about 400 guests past watching crowds."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "India's First Railway",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first train carried about 400 invited guests, while crowds watched from the route; the 'first railway' label depends on definitions (earlier Madras and Roorkee lines). Date annotated; region narrowed.",
+  "check": [
+   "Locomotive names Sultan, Sindh and Sahib (traditional)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bombay cotton clerk: invited guests in fourteen carriages, crowds on the route, the gun salute, the guarantee paid from Indian revenue and the line's double purpose; 'one day it will carry a nation' kept as a hope, not a claim.",
+  "original_sha256": "6e9245fa12003e1937fb37c93eeaea5e5e526c97efa90df54e4762e68ae5faa1",
+  "reviewed": "2026-12-07"
+ },
+ "3079": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1853 CE",
+     "corrected": "1853 CE (arrived 8 July; letter delivered 14 July)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Uraga and Kurihama, Edo Bay, Japan"
+    },
+    "description": {
+     "original": "I stood on the Tokyo Bay shore when Perry's black warships forced closed Japan to open.",
+     "corrected": "Commodore Perry's four black ships anchor off Uraga in July 1853 and deliver President Fillmore's letter demanding that Japan open its ports."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Black Ships",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 'two hundred years of closed doors' is softened (Dutch and Chinese trade continued at Nagasaki and the closed-country label is debated); two of the four ships were steamers; the letter came ashore at Kurihama. Date annotated; region narrowed to Uraga, Edo Bay.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the fisherman's son: two steamers and two sail, Uraga and Kurihama, Dutch trade at Nagasaki, Perry's refusal to go there, the letter and the promise to return; the invented whispered quote kept only as the father's words in a private scene.",
+  "original_sha256": "9bdc98d6c9c7ac7be4ef109cee56ba353c7e2a294ae9cfb0d0ec7478eb99e67c",
+  "reviewed": "2026-12-07"
+ },
+ "3080": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1853 CE",
+     "corrected": "1853 to 1854 CE (Ottoman declaration October 1853; Britain and France declared war 27 to 28 March 1854)"
+    },
+    "region": {
+     "original": "Crimea",
+     "corrected": "Black Sea, the Danubian Principalities and Varna (today Bulgaria)"
+    },
+    "description": {
+     "original": "I watched the allied fleets sail for the Crimea over a quarrel about church keys in Jerusalem.",
+     "corrected": "A holy-places quarrel and Russian ambitions start an Ottoman-Russian war in 1853; Britain and France join in March 1854, and cholera strikes their armies before any battle."
+    }
+   },
+   "reason": "Date widened to 1853 to 1854; region corrected from 'Crimea' (no Crimea landing until September 1854); short description corrected (fleets did not sail for the Crimea in 1853).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Crimean War Begins",
+  "fit": "misfit",
+  "notes": "Misfit, fixed by rewrite: the original poem placed the event at the wrong date or place; the fleets did not sail for the Crimea in 1853 (Ottoman-Russian war from October 1853; Britain and France declared war in March 1854; Crimea landing September 1854); the keys were to the Church of the Nativity in Bethlehem, within a wider holy-places dispute that also concerned Jerusalem. Short description corrected. Date annotated; region corrected.",
+  "check": [
+   "Total war deaths (estimates range widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a British soldier: the holy-places quarrel placed in Bethlehem and Jerusalem, Sinope and the newspapers, sailing in spring 1854, cholera at Varna before any battle; 'sailed to the Crimea' in 1853 corrected.",
+  "original_sha256": "701cbc21da83a9a6d7c36d6da56dcebef0351e4aa06b95bcc06eadacacd83057",
+  "reviewed": "2026-12-07"
+ },
+ "3081": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1854 CE",
+     "corrected": "1854 CE (signed 31 March)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Yokohama village, Kanagawa, Japan"
+    },
+    "description": {
+     "original": "I was at Kanagawa when Japan's seclusion ended with a treaty signed beneath American guns.",
+     "corrected": "The Convention of Kanagawa, signed at Yokohama on 31 March 1854, opens Shimoda and Hakodate to American ships for supplies, though not yet for trade."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (ports opened for supplies, not trade).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Treaty of Kanagawa",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the treaty opened Shimoda and Hakodate for supplies to American ships, not 'a harbor open to trade' (commercial trade came in 1858); signed at Yokohama village by Hayashi Akira for the shogunate. Date annotated; region narrowed.",
+  "check": [
+   "Number of ships in the second visit (accounts give seven to nine at different times)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the fisherman's son: the second, larger squadron, the treaty house at Yokohama, gifts of a toy railway and sumo, Shimoda and Hakodate for supplies only, and trade still to come; 'a harbor open to trade' corrected.",
+  "original_sha256": "bd376418645f1efe20d9987812030a7ef34073f1e93858a525dde01481279f05",
+  "reviewed": "2026-12-07"
+ },
+ "3082": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1854 CE",
+     "corrected": "1854 CE (outbreak from 31 August; handle removed 8 September)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Broad Street, Soho, London, England"
+    },
+    "description": {
+     "original": "I walked Soho's streets with John Snow as he mapped cholera deaths to a single pump handle.",
+     "corrected": "In September 1854 John Snow traces a Soho cholera outbreak to the Broad Street pump; the handle is removed as deaths are already falling."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (map drawn later; handle removed as deaths were already falling).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Killer Pump",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the handle came off on 8 September when the outbreak was already declining, so 'The dying stopped' overstates it; the dot map was drawn afterwards (published 1855); the parish body was the Board of Guardians; Whitehead's role added. Date annotated; region narrowed.",
+  "check": [
+   "Death toll (Snow counted 616 in the wider outbreak; often cited as over 500 in ten days)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Soho tailor: the deaths around the pump, Snow's house-to-house questions, the brewery workers and the Hampstead widow, the handle removed when the deaths were already falling, the map made later and Whitehead's doubts; 'The dying stopped' and the map-before-handle order corrected.",
+  "original_sha256": "3b968d05355e28795b8f1a7a81cf474650f99291f9667b5d1b1d764c153d958b",
+  "reviewed": "2026-12-07"
+ },
+ "3083": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1854 CE",
+     "corrected": "1854 CE (25 October)"
+    },
+    "region": {
+     "original": "Crimea",
+     "corrected": "North Valley, Balaclava, Crimea"
+    },
+    "description": {
+     "original": "I watched the Light Brigade ride into the wrong valley at Balaclava — magnificent and meaningless.",
+     "corrected": "At Balaclava on 25 October 1854 a misunderstood order sends about 670 men of the Light Brigade down the North Valley into Russian guns."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Charge of the Light Brigade",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: about 670 rode, not exactly six hundred; 'wrong valley' clarified (they rode the North Valley at the wrong guns); losses about 110 killed, figures vary; Tennyson's line came later. Date annotated; region narrowed.",
+  "check": [
+   "Exact numbers who charged and casualties (sources vary)",
+   "Bosquet remark (reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Highlander watching from the heights: the morning's thin red line and Heavy Brigade, the order, Nolan's death, the ride to the battery and back, losses and Tennyson's later line; numbers corrected.",
+  "original_sha256": "3a227020b3d1c5255dcaf1e89ae187f8babcea5ab6d18531118055e481c9966c",
+  "reviewed": "2026-12-07"
+ },
+ "3084": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1854 CE",
+     "corrected": "1854 CE (arrived 4 November)"
+    },
+    "region": {
+     "original": "Crimea",
+     "corrected": "Barrack Hospital, Scutari (Üsküdar), Constantinople (today Istanbul)"
+    },
+    "description": {
+     "original": "I was in the Scutari hospital when Nightingale arrived with her nurses and her lamp.",
+     "corrected": "Florence Nightingale reaches the Scutari Barrack Hospital with 38 nurses in November 1854 and reforms its care through the war's worst winter."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Nightingale at Scutari",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: she did not prove the disease toll 'with numbers' that winter; her statistics came afterwards (1858), and the death rate fell after the Sanitary Commission arrived in March 1855; the 'kissed her shadow' line is from a soldier's letter, now given as such. Date annotated; region narrowed to Scutari (Üsküdar).",
+  "check": [
+   "Wording and source of the 'kiss her shadow' soldier's letter"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier patient: the arrival of thirty-eight nurses, the barracks without beds or drains, her lists and laundry, the worst deaths in February, the sewer flushers in March and her numbers made later; 'proved it with numbers' that winter corrected.",
+  "original_sha256": "112e368226c6968413cc003a8b5b6fd326f9ccd8885f1bd4ff05b6d03ff38955",
+  "reviewed": "2026-12-07"
+ },
+ "3085": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1855 CE",
+     "corrected": "1855 CE (Malakhov stormed 8 September; siege from October 1854)"
+    },
+    "region": {
+     "original": "Crimea",
+     "corrected": "Sevastopol, Crimea"
+    },
+    "description": {
+     "original": "I watched the allies march into ruined Sevastopol after the eleven-month siege broke Russia's fortress.",
+     "corrected": "After the French storm the Malakhov on 8 September 1855, the Russians abandon the south side of Sevastopol, ending a siege of nearly eleven months."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Fall of Sevastopol",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Russians evacuated the south side by a floating bridge after the Malakhov fell, so the allies entered a burning, abandoned town rather than marching in against silent guns; the harbour had been blocked with scuttled ships since 1854. Date annotated; region narrowed.",
+  "check": [
+   "MacMahon's 'J'y suis, j'y reste' (traditional attribution)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a French infantryman: the Malakhov taken, the failed Redan, the Russian night crossing on the bridge of boats, explosions and burning ships, and the cost on both sides; the march past silent guns corrected.",
+  "original_sha256": "65559fc80eb0160207b4a177bd530d4ad10c9790ca311c6187116873a9d920ec",
+  "reviewed": "2026-12-07"
+ },
+ "3086": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1855 CE",
+     "corrected": "1855 CE (early July)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Brooklyn, New York, USA"
+    },
+    "description": {
+     "original": "I met Whitman in Brooklyn the summer he self-published the twelve poems that invented the American voice.",
+     "corrected": "Walt Whitman publishes the first Leaves of Grass in Brooklyn in July 1855: twelve untitled poems, no author's name, and a new American voice."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Leaves of Grass",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Whitman did not print the whole book himself (the Rome brothers printed about 795 copies; he may have set some type); the 1855 opening line lacked 'and sing myself', a later addition; Griswold's 'filth' review added. Date annotated; region narrowed to Brooklyn.",
+  "check": [
+   "How much type Whitman set himself (tradition: about ten pages)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Fulton Ferry deckhand: the anonymous green book from the Rome brothers' shop, the 1855 opening line, the ferry and crowd, Griswold's insult and Emerson's letter; 'sing myself' and 'printed it himself' corrected.",
+  "original_sha256": "10ac2109771cd18cedf019accdbf62bc744d9de82bb5e291ecb495b37ab7406d",
+  "reviewed": "2026-12-07"
+ },
+ "3087": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1855 CE",
+     "corrected": "1856 CE (Cheltenham paper 13 August; patents from 1855)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London and Cheltenham, England"
+    },
+    "description": {
+     "original": "I watched Bessemer's converter turn cheap iron to cheap steel with a blast of air — and thought of bridges and guns.",
+     "corrected": "Henry Bessemer announces his air-blown steel process at Cheltenham in August 1856; after early failures it makes cheap steel possible."
+    }
+   },
+   "reason": "Date corrected from 1855 to 1856 (Cheltenham paper); region corrected from Sheffield ('England') to London and Cheltenham; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Bessemer's Steel",
+  "fit": "misfit",
+  "notes": "Misfit, fixed by rewrite: the original poem placed the event at the wrong date or place; the demonstration and announcement came in 1856 in London and at Cheltenham, not in Sheffield, where Bessemer's own works opened in 1858; early licensees failed on phosphorus ores; Kelly's rival claim noted. Date annotated (1855 to 1856); region corrected to London and Cheltenham.",
+  "check": [
+   "Location of Bessemer's experimental works (Baxter House, St Pancras, in his autobiography)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a foundry hand at the London trial works: air blown through molten iron, flame and sparks, the Cheltenham paper, licensees' failure on phosphorus ore and the move to Sheffield in 1858; 'his Sheffield works' in 1855 corrected.",
+  "original_sha256": "cb994ab57c6dc8bb4885ff840b8568b9d121cf9df1325404b6da5d1598c9fa8b",
+  "reviewed": "2026-12-07"
+ },
+ "3088": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1856 CE",
+     "corrected": "1856 CE (signed 30 March)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "I watched the Russians leave the Paris peace talks, defeated — and turn inward toward freeing the serfs.",
+     "corrected": "The Treaty of Paris of 30 March 1856 ends the Crimean War and neutralises the Black Sea, and Russia's defeat speeds the freeing of its serfs."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Treaty of Paris",
+  "fit": "minor",
+  "notes": "Serves its era; the core is accurate; added the Bessarabia cession and the Declaration of Paris; 'twenty-three million' privately owned serfs is the standard figure and is kept with context. Date annotated; region narrowed to Paris.",
+  "check": [
+   "Exact wording of Alexander II's March 1856 remark (known from reports)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a junior Russian clerk: the congress hall, the Black Sea without fleets, Bessarabia lost, the walk out, and Alexander's words on serfdom from above; the freeing of the serfs given as what followed, not as the treaty's terms.",
+  "original_sha256": "0025aa07e585972650febdc3d518abf0ee5a20aed3ccf2fd37faf25d0d75c825",
+  "reviewed": "2026-12-07"
+ },
+ "3089": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1856 CE",
+     "corrected": "1856 CE (Arrow boarded 8 October; Canton bombarded from late October)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Canton (Guangzhou), China"
+    },
+    "description": {
+     "original": "I was in Canton when Britain and France attacked China again over a seized ship and forced more trade.",
+     "corrected": "Chinese officers board the Hong Kong-registered lorcha Arrow at Canton in October 1856, and Britain uses the incident to start the Second Opium War."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Arrow War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the French joined in 1857, not in the first bombardment; the flag-lowering claim was disputed and the ship's registration had expired; 'a smuggler's boat' replaced by the piracy charge. Date annotated; region narrowed to Canton (Guangzhou).",
+  "check": [
+   "Whether a British flag was flying when the Arrow was boarded (disputed at the time)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cantonese porter: the boarding, the expired registration, the disputed flag, the bombardment, the burned factories, Ye's refusal and the French arriving the next year; 'the French joined in' at the start corrected.",
+  "original_sha256": "7d13eb8b4328b60f39af180e5596caaaab8a6f6deaa6a1a1b670720a0512a38f",
+  "reviewed": "2026-12-07"
+ },
+ "3090": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1856 CE",
+     "corrected": "1856 to 1857 CE (serial October to December 1856; acquitted 7 February 1857)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "I read Madame Bovary in Paris the winter it scandalized France and remade the novel.",
+     "corrected": "Flaubert's Madame Bovary runs as a serial in late 1856; he is tried for offending public morals, acquitted in February 1857, and the book becomes a landmark."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Madame Bovary",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the novel first ran as a serial with cuts, the trial came in January 1857 and acquittal on 7 February, then the book in April 1857; the editor and printer were tried with Flaubert. Date annotated; region narrowed.",
+  "check": [
+   "How closely Emma follows the Delamare case (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris law clerk: the serial with cuts, the trial and the prosecutor reading passages aloud, acquittal and the book, and Flaubert's slow labour; order of events corrected.",
+  "original_sha256": "b2c68be22e7b2a76d6a6b6e09e94662c65049217ba953d4fecfd2fa468dc9354",
+  "reviewed": "2026-12-07"
+ },
+ "3091": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1857 CE",
+     "corrected": "1857 CE (6 March)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "United States Supreme Court, Washington, D.C."
+    },
+    "description": {
+     "original": "I was in Washington when the Supreme Court ruled Black people could not be citizens — and hardened the North for war.",
+     "corrected": "On 6 March 1857 the Supreme Court rules in Dred Scott that Black Americans cannot be citizens and that Congress cannot bar slavery from the territories."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Dred Scott",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Taney's 'no rights' phrase is presented as he framed it (the founders' view, used to deny rights), the 7 to 2 vote and Harriet Scott's suit are added; 'slavery could go anywhere' narrowed to the territories. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a free Black barber in Washington: the decision read in the Capitol basement, Taney's words and their framing, the territories, the dissents, Harriet Scott, and the anger and resolve that followed; 'could go anywhere' narrowed.",
+  "original_sha256": "b6c2a8921a2f6208b242aa3970d001e1cc0a502991f9a32ad3b8fab4adddfbc5",
+  "reviewed": "2026-12-07"
+ },
+ "3092": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1857 CE",
+     "corrected": "1857 CE (Meerut rising 10 May; Delhi 11 May)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Meerut and Delhi, northern India"
+    },
+    "description": {
+     "original": "I was in Meerut when the sepoys mutinied and all of northern India rose against British rule.",
+     "corrected": "Sepoys rise at Meerut on 10 May 1857 and ride to Delhi, beginning a great rebellion across much of northern and central India."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Sepoy Rebellion",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'all of northern India rose' overstates it (Bengal, Punjab and many princes stayed out or sided with the British); the court-martial parade on 9 May is added; the naming dispute is added. Date annotated; region narrowed to Meerut and Delhi.",
+  "check": [
+   "Number of Europeans killed at Meerut (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Meerut grain dealer: the shackling parade, the Sunday rising, killings by soldiers and crowd, the ride to Delhi and the Mughal emperor, and the uneven spread; 'all of northern India rose' and the slogan-like close corrected.",
+  "original_sha256": "fed76e6a3032c9c61ff3b7e1f66639a134e784c935ee203a8cc3e932eac9e9e4",
+  "reviewed": "2026-12-07"
+ },
+ "3093": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1857 CE",
+     "corrected": "1857 CE (siege from 30 June; evacuated 22 November)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "The Residency, Lucknow, Awadh (today Uttar Pradesh), India"
+    },
+    "description": {
+     "original": "I was inside Lucknow's Residency through five months of siege, waiting for a relief that barely came.",
+     "corrected": "British and loyal Indian defenders hold the Lucknow Residency from June to November 1857 until a second relief force brings them out."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (loyal Indian defenders; second relief in November).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Siege of Lucknow",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'We ate the horses' removed (not established); the first relief of 25 September was itself trapped and the evacuation followed Campbell's November relief; Indian sepoys who defended the Residency are now in the poem. Date annotated; region narrowed.",
+  "check": [
+   "Numbers of defenders and of Indian sepoys inside (sources vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a loyal sepoy inside: Chinhat, Lawrence's death, mines and sniping, the September relief trapped with them, the November evacuation and divided loyalties; 'We ate the horses' and the British-only view removed.",
+  "original_sha256": "3b61208a3b10151237589b3e9cc9419ecd657a330206e916d7e7b4de47675b19",
+  "reviewed": "2026-12-07"
+ },
+ "3094": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1857 CE",
+     "corrected": "1857 CE (assault 14 September; emperor surrendered 20 September)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Delhi, India"
+    },
+    "description": {
+     "original": "I followed the British columns into Delhi and watched the great rebellion of 1857 die in blood and vengeance.",
+     "corrected": "British and Indian troops storm Delhi in September 1857; the last Mughal emperor surrenders and the city suffers savage reprisals."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description made precise (British and Indian troops; reprisals).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Delhi Retaken",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the princes were shot by Hodson on 22 September near the Delhi Gate after their surrender, not in front of the emperor, who had surrendered separately on the 20th; many of the attackers were Indian troops; 'ninety years by fear' softened to a debated point. Date annotated; region narrowed.",
+  "check": [
+   "Numbers killed during and after the capture (not known precisely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Punjabi soldier in the assault: the blown Kashmir Gate, six days of street fighting, the emperor's surrender at Humayun's Tomb, the princes shot later at the gate, the vengeance and the emptied city; 'sons shot dead in front of him' corrected.",
+  "original_sha256": "fb178fcf912aebcc743f126cf0557304b3df09eb09c2fea4c9ad57dd7ec410c4",
+  "reviewed": "2026-12-07"
+ },
+ "3095": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1858 CE",
+     "corrected": "1858 CE (spliced 29 July; Queen's message 16 August)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "North Atlantic, Valentia Island (Ireland) to Trinity Bay (Newfoundland)"
+    },
+    "description": {
+     "original": "I was aboard when the first Atlantic cable was spliced and Victoria's greeting crawled across the ocean.",
+     "corrected": "The first transatlantic telegraph cable is completed in August 1858 and carries Queen Victoria's greeting to President Buchanan before failing within weeks."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Atlantic Cable",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the splice was made in mid-ocean on 29 July and the ships steamed apart, so the poem's 'spliced the ends' moment is now that splice; the Queen's message took about sixteen hours; the cable failed in early September (within weeks). Date annotated; region narrowed.",
+  "check": [
+   "Length of cable laid (accounts give about 2,000 to 2,500 miles)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a seaman on the Agamemnon: the mid-ocean splice, the long paying-out, landfall at Valentia, the Queen's message taking about sixteen hours, the celebrations and the silence by September; message timing and the splice scene corrected.",
+  "original_sha256": "40f5a6de421f47d9a3403c2579dd2ff648a4cdc53bbf73698797a0e0c4ab5ac0",
+  "reviewed": "2026-12-07"
+ },
+ "3096": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1858 CE",
+     "corrected": "1858 CE (21 August to 15 October)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Ottawa to Alton, Illinois, USA"
+    },
+    "description": {
+     "original": "I followed Lincoln and Douglas across Illinois and watched a lanky lawyer become a national name.",
+     "corrected": "Lincoln and Douglas hold seven debates across Illinois in 1858; Douglas keeps his Senate seat, but Lincoln wins national attention."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Lincoln–Douglas Debates",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Douglas won his seat through the legislature in January 1859; the Freeport question was more precise than 'vote slavery out'; both men's racial views added for honesty. Date annotated; region narrowed.",
+  "check": [
+   "Crowd sizes (contemporary estimates varied by party paper)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Illinois farmer: the seven towns, the three-hour format, the Freeport question exact, the reporters, the racial limits of both men, and the legislature's vote; the question rephrased accurately.",
+  "original_sha256": "479f7dd60142f58136843b572f48fb6b59e4388ddb3f2a5d2cee7b6829070a53",
+  "reviewed": "2026-12-07"
+ },
+ "3097": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1858 CE",
+     "corrected": "1858 CE (act 2 August; proclamation 1 November)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Allahabad and Calcutta, India"
+    },
+    "description": {
+     "original": "I was in Calcutta when Victoria's proclamation dissolved the Company and the Raj began.",
+     "corrected": "The Government of India Act of 1858 transfers the East India Company's rule to the Crown, and Queen Victoria's proclamation is read across India on 1 November."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Crown Takes India",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the main reading was by Canning at Allahabad, with simultaneous readings including Calcutta; the Company lost its governing powers in 1858 but was formally dissolved only in 1874; the equal-service promise added. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bengali clerk in Calcutta: the proclamation read across India the same day as Canning's Allahabad durbar, its promises including equal service, the Company's end as a ruler and later Indian appeals to those promises; 'dissolved by Parliament' corrected.",
+  "original_sha256": "88166c63aa24c054ad1398d9fac425a2afb4e7ad90c6ed6ccb690ffdc33f590c",
+  "reviewed": "2026-12-07"
+ },
+ "3098": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1859 CE",
+     "corrected": "1859 CE (24 June)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Solferino and Castiglione delle Stiviere, Lombardy, Italy"
+    },
+    "description": {
+     "original": "I was at Solferino the day after the battle and watched Dunant's horror become the Red Cross.",
+     "corrected": "After the battle of Solferino on 24 June 1859 Henri Dunant helps the wounded at Castiglione, an experience that leads to the Red Cross."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Dunant helped wounded at Castiglione; casualty figure removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Solferino",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: about 40,000 total casualties on both sides (killed, wounded, missing), not 40,000 wounded lying in the fields; the wounded Dunant helped were mainly in Castiglione; the Red Cross came from a committee in 1863 and the Geneva Convention in 1864. Date annotated; region narrowed.",
+  "check": [
+   "Total casualties (sources vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman of Castiglione: the carts of wounded, the church floor, Dunant in his white suit organising helpers and buying supplies, 'tutti fratelli', and the book and committee that followed; casualty figure and place corrected.",
+  "original_sha256": "3176c64ddcb657c4fbe433690a865ebcbac382f612895f37f16b71dca3a984c4",
+  "reviewed": "2026-12-07"
+ },
+ "3099": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1859 CE",
+     "corrected": "1859 CE (27 to 28 August)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Oil Creek, Titusville, Pennsylvania, USA"
+    },
+    "description": {
+     "original": "I reached Titusville within weeks of Drake's strike and watched the petroleum age begin in mud and speculation.",
+     "corrected": "Drake's well on Oil Creek near Titusville strikes oil at about 69 feet in August 1859, launching the Pennsylvania oil boom."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (drilled deliberately for oil).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Oil at Titusville",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the well was drilled deliberately for oil, using salt-well methods, not 'for salt water'; the driller Uncle Billy Smith found the oil; the 'first oil well' claim is disputed (Baku, Poland, Ontario). Date annotated; region narrowed.",
+  "check": [
+   "Daily yield of the Drake well (reports vary from about ten to twenty-five barrels)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lumberman: Uncle Billy finding oil in the hole, Drake's pipe and the laughter before it, the lease frenzy, lamp oil first, and what it would become; 'drilling for salt water' corrected.",
+  "original_sha256": "b11a3bb7b13dc3b0828a335c960430a00a9e5ff74d6d86b290c8bd582ca475fe",
+  "reviewed": "2026-12-07"
+ },
+ "3100": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1859 CE",
+     "corrected": "1859 CE (raid 16 to 18 October; hanged 2 December)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Harpers Ferry and Charles Town, Virginia (today West Virginia), USA"
+    },
+    "description": {
+     "original": "I was at Harpers Ferry when Brown's raid failed — and watched a hanged man become the war's marching song.",
+     "corrected": "John Brown's raid on the Harpers Ferry arsenal in October 1859 fails, but his trial and hanging deepen the crisis before the Civil War."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "John Brown's Raid",
+  "fit": "minor",
+  "notes": "Serves its era; the core is accurate (twenty-one men besides Brown; Lee commanding, Marines under Greene); added the first death, Heyward Shepherd, the five Black raiders, the Virginia trial and Brown's last note. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a free Black porter in Harpers Ferry: the night seizure, Heyward Shepherd's death, the engine house, Lee and the Marines, Brown's trial and his last note; the hymn line kept as the song that followed.",
+  "original_sha256": "8d9d1381966aab62530a9b3b0a1fe87e1cc301524051e269cf2a6a55fd718b3e",
+  "reviewed": "2026-12-07"
+ },
+ "3101": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1859 CE",
+     "corrected": "1859 CE (published 24 November)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, England"
+    },
+    "description": {
+     "original": "I was in London the week Darwin's Origin sold out on day one and the world started arguing.",
+     "corrected": "Darwin's On the Origin of Species is published on 24 November 1859, its first printing sold out to booksellers before publication day."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (sold out at the trade sale before publication).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "On the Origin of Species",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 1,250 copies sold out at the trade sale to booksellers on 22 November, before publication on the 24th; the dinner-party lady story is untraceable and removed; finches removed (the Origin hardly mentions them); 'we are all kin' softened (Darwin avoided human origins). Date annotated; region narrowed.",
+  "check": [
+   "Exact number taken up at the trade sale (about 1,500 ordered, figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bookseller's assistant: the trade sale oversubscribed before publication, barnacles and pigeons, the quiet argument, Wallace's letter, the debate that followed and Darwin's line about man; the untraceable dinner-party quote and the finches removed.",
+  "original_sha256": "ae258b8bebd2865747f7da609f2a3369042026dba7b7ce8a7e6d83aac8504794",
+  "reviewed": "2026-12-07"
+ },
+ "3102": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1860 CE",
+     "corrected": "1860 to 1861 CE (first riders 3 April 1860; ended late October 1861)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "St. Joseph, Missouri, to Sacramento, California, USA"
+    },
+    "description": {
+     "original": "I watched Pony Express riders tear out of Missouri on the 1,900-mile gallop to California.",
+     "corrected": "The Pony Express carries mail about 1,900 miles between St. Joseph and Sacramento in about ten days from April 1860 until the telegraph replaces it in October 1861."
+    }
+   },
+   "reason": "Date widened to 1860 to 1861; region narrowed; short description made precise.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Pony Express",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the famous 'orphans preferred' advertisement is doubtful (known from later sources), so 'that was the advertisement, and it was true' is removed; horses changed about every ten to fifteen miles; the Pyramid Lake War halted service. Date annotated; region narrowed.",
+  "check": [
+   "Identity of the first westbound rider (Johnny Fry or Billy Richardson)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Nevada station keeper: the two-minute horse change, the mochila, the rider's weight and youth, the Paiute war and burned stations, the price per half ounce and the telegraph's end; the doubtful advertisement removed.",
+  "original_sha256": "d788106458a893317ca0bdc8fbef1319be5d0add4075226912b958d648268dac",
+  "reviewed": "2026-12-07"
+ },
+ "3103": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1860 CE",
+     "corrected": "1860 CE (sailed 5 to 6 May; Naples 7 September)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Quarto (Genoa), Sicily and Naples, Italy"
+    },
+    "description": {
+     "original": "I sailed with Garibaldi's thousand red shirts to Sicily and marched behind them to Naples.",
+     "corrected": "Garibaldi's Thousand sail from Quarto in May 1860, land at Marsala and, joined by thousands more, take Sicily and Naples by September."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Garibaldi's Thousand",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Thousand did not conquer the kingdom alone (volunteers grew to tens of thousands and Piedmont's army came south); the Bronte repression and peasants' land hopes added; the two steamers were taken from the Rubattino company with consent. Date annotated; region narrowed.",
+  "check": [
+   "Words at Calatafimi, 'here we make Italy or die' (traditional attribution)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Genoese student in the Thousand: night departure from Quarto, the landing at Marsala, Calatafimi, Palermo, volunteers flooding in, Bronte, Naples and Teano; 'A thousand men conquered a kingdom' corrected.",
+  "original_sha256": "ba0d56c0071e3fe48b5465158d42c308dfeec9e04ad9719b876a05367f5c4263",
+  "reviewed": "2026-12-07"
+ },
+ "3104": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1860 CE",
+     "corrected": "1860 CE (looting from 6 October; burned 18 to 19 October)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Yuanmingyuan, outside Beijing, China"
+    },
+    "description": {
+     "original": "I watched the Summer Palace burn for three days outside Beijing — a humiliation China would never forget.",
+     "corrected": "British troops burn the Yuanmingyuan outside Beijing in October 1860 on Lord Elgin's orders, after French and British looting."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (British troops burned it; French refused to join the burning).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Summer Palace Burns",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: British troops did the burning; the French had led the looting but Baron Gros refused to join the burning; the gardens were about a century and a half old, not three centuries; the reprisal for the deaths of captives under truce added. Date annotated; region narrowed.",
+  "check": [
+   "Number of the truce party who died (usually given as about twenty)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a British soldier: the looting begun by the French and joined by the British, the dead envoys as the stated reason, the burning by British troops on Elgin's order, the French refusal, two days of smoke; 'three centuries' and 'the French joined in the burning' corrected.",
+  "original_sha256": "fa34b5fad6f6fca8ada7aaf70169266d2011d099d05d7785adf8ad870e287f51",
+  "reviewed": "2026-12-07"
+ },
+ "3105": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1860 CE",
+     "corrected": "1860 CE (6 November)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Springfield, Illinois, USA"
+    },
+    "description": {
+     "original": "I was in Springfield on election night when Lincoln won — and the South began to walk out.",
+     "corrected": "Lincoln wins the presidency on 6 November 1860 with about 40 percent of the vote and no Southern electoral votes; seven states secede by February."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Lincoln Elected",
+  "fit": "minor",
+  "notes": "Serves its era; the core is accurate; 'No Southern state voted for him' clarified (he won no Southern electoral votes and was not on the ballot in ten Southern states); seven states had seceded by February, before the inauguration. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Springfield telegraph boy: the returns ticking in, New York decides, forty percent in a four-way race, ten states with no Lincoln ballot, the night's celebrations and the secession winter that followed.",
+  "original_sha256": "716b4cef64ec03ab7c205d628eaf0b769af7cb83ced4d4b17e61b385d1a46f49",
+  "reviewed": "2026-12-07"
+ },
+ "3106": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1861 CE",
+     "corrected": "1861 CE (signed 19 February old style, 3 March new style; read in March)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Russian Empire (village churches across the empire)"
+    },
+    "description": {
+     "original": "I was in a Russian village when the Tsar's manifesto freed twenty-three million serfs.",
+     "corrected": "Tsar Alexander II's manifesto of 1861 frees about 23 million privately owned serfs, though land comes only through long redemption payments."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Serfs Go Free",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the manifesto was signed on 19 February (3 March new style) and read in March; freedom was personal at once but land came through redemption payments and temporary obligations; 'the knout was broken' replaced (landlord floggings ended, but the knout itself had been abolished in 1845). Date annotated; region narrowed.",
+  "check": [
+   "Average share of land lost to 'cut-offs' (varies by region)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a serf woman in Tula province: the priest reading the church-language manifesto twice, confusion and disbelief, two more years of obligations, land to be bought, rumours of a hidden freedom, and Bezdna; 'the knout was broken' and the vodka close replaced.",
+  "original_sha256": "9216f36c30bf30a296006fd9bd31c4370e94d8875d7cd03de9cd72081be0127c",
+  "reviewed": "2026-12-07"
+ },
+ "3107": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1861 CE",
+     "corrected": "1861 CE (17 March)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Turin, Kingdom of Italy"
+    },
+    "description": {
+     "original": "I stood in Turin when Victor Emmanuel was proclaimed king of a nearly united Italy.",
+     "corrected": "The Italian parliament in Turin proclaims Victor Emmanuel II King of Italy on 17 March 1861, with Venice and Rome still outside the kingdom."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "A Kingdom of Italy",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the kingdom was proclaimed by the parliament on 17 March 1861 (not a one-day square celebration alone); Mazzini rejected the monarchy, so 'it had all worked' is nuanced; the d'Azeglio saying is a later paraphrase. Date annotated; region narrowed.",
+  "check": [
+   "Share of Italians speaking standard Italian in 1861 (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a veteran of 1848: the law proclaimed in parliament, Venice and Rome missing, Cavour's sudden death, Mazzini's refusal, the South's revolt and d'Azeglio's saying; the uncritical close replaced.",
+  "original_sha256": "b25df1fe4096c4ab36d2b347dda956ae10d68e5d55f9d9191ebc5162e6539e01",
+  "reviewed": "2026-12-07"
+ },
+ "3108": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1861 CE",
+     "corrected": "1861 CE (12 to 13 April)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Charleston Harbor, South Carolina, USA"
+    },
+    "description": {
+     "original": "I was on a Charleston rooftop when the first shells fell on Fort Sumter and the Civil War began.",
+     "corrected": "Confederate batteries open fire on Fort Sumter on 12 April 1861; after 34 hours Major Anderson surrenders and the Civil War begins."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Fort Sumter",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: no one was killed by the bombardment, but two Union soldiers died from an accidental explosion during the surrender salute; the 'six hundred thousand dead' figure is now given with the debate (about 620,000 or about 750,000). Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Charleston seamstress: the signal shell before dawn, rooftop watchers, thirty-four hours, fire in the fort, no deaths in the shelling, the salute that killed Private Hough, and the uncounted dead to come; 'without a man killed' and the fixed death toll corrected.",
+  "original_sha256": "d568df98f5268eb1a78570fe9eef85e4a12c732c247c6cce4bb8fb8cc5711d32",
+  "reviewed": "2026-12-07"
+ },
+ "3109": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1861 CE",
+     "corrected": "1861 CE (21 July)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Manassas, Virginia, USA"
+    },
+    "description": {
+     "original": "I was on the hillside with the picnickers at Bull Run when the crowd learned the war would be long.",
+     "corrected": "At First Bull Run on 21 July 1861 a Confederate counterattack routs the Union army, and spectators from Washington are caught in the retreat."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "First Bull Run",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the picnic story is based on real spectators but often exaggerated; 'what the whole South already knew' replaced, since Southerners also expected a short war and many took the victory as proof of it; Congressman Ely's capture added. Date annotated; region narrowed.",
+  "check": [
+   "Number of civilian spectators (estimates are rough)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Washington hack driver: the congressman and his hamper, the distant battle, the afternoon turn, the rout and jammed bridge at Cub Run, a congressman captured, and both sides misreading the lesson; 'the whole South already knew' corrected.",
+  "original_sha256": "59f8f4595109cc0c7d8289b4970da44722c912b4b1b77e5e16d473fad9f5c8f7",
+  "reviewed": "2026-12-07"
+ },
+ "3110": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1862 CE",
+     "corrected": "1862 CE (6 to 7 April)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Pittsburg Landing and Shiloh Church, Tennessee, USA"
+    },
+    "description": {
+     "original": "I walked the Shiloh field after two days of slaughter and picked up a Bible nobody came back for.",
+     "corrected": "At Shiloh on 6 and 7 April 1862 a surprise Confederate attack is turned back by Grant and Buell, at a cost of about 23,700 casualties."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Shiloh",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Lincoln's 'I can't spare this man; he fights' is known only from McClure's account decades later and is doubted, so it is now framed as a later story; 'the rivers ran red' changed to the pond remembered as Bloody Pond. Date annotated; region narrowed.",
+  "check": [
+   "Lincoln's remark about Grant (McClure, 1892; doubtful)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Ohio private: the surprise at breakfast, the falling peach blossoms, the Hornet's Nest, the pond, Buell's boats, the second day, the casualty count and the Bible; Lincoln's remark kept only as a later story.",
+  "original_sha256": "7fd7a7ae84327e17a7a6972b8e960960f1db47b63083c83c054bf7265dbe0690",
+  "reviewed": "2026-12-07"
+ },
+ "3111": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1862 CE",
+     "corrected": "1862 CE (signed 20 May; claims from 1 January 1863)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington, D.C., and the Great Plains (Nebraska), USA"
+    },
+    "description": {
+     "original": "I rode west with homesteaders claiming their 160 free acres while the war raged behind them.",
+     "corrected": "The Homestead Act, signed in May 1862 and in force from January 1863, offers 160 acres of public land to settlers who farm it for five years."
+    }
+   },
+   "reason": "Date annotated (signed 1862, in force 1863); region narrowed; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Homestead Act",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the act was signed in May 1862 but claims could be filed only from 1 January 1863, so the wagon-train claimants of summer 1862 are moved to 1863; the Native dispossession and the Dakota War added. Date annotated (signed 1862, in force 1863); region narrowed.",
+  "check": [
+   "Total successful homesteads (often given as about 1.6 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Norwegian immigrant woman in 1863: filing at the land office, the fees of about eighteen dollars, five years to prove up, the sod house, the war behind them, and the land already someone else's; the 1862 wagon train moved to 1863.",
+  "original_sha256": "88c5b185b01dfc0b9994d1f4551b35c0ccaf3b97ec106c3324ae49ab3fac0e4c",
+  "reviewed": "2026-12-07"
+ },
+ "3112": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1862 CE",
+     "corrected": "1862 CE (17 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Sharpsburg, Maryland, USA"
+    },
+    "description": {
+     "original": "I was at Antietam on the bloodiest day in American history — the victory that made emancipation possible.",
+     "corrected": "Antietam, on 17 September 1862, is the bloodiest single day in American history and ends Lee's first invasion of the North."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "Antietam",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the cornfield changed hands many times, not exactly six (counts vary); casualties about 23,000; the battle is debated as victory or draw. Date annotated; region narrowed.",
+  "check": [
+   "Times the cornfield changed hands (accounts vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Sharpsburg farm boy: the cornfield cut down, the sunken lane, the bridge, A. P. Hill's late arrival, the dead counted, Gardner's photographs, and Lincoln's paper; the exact 'six times' replaced.",
+  "original_sha256": "4dcc4d40de8a30787f8e32e31b47cca68f226f8d74a770f486b85497d5bb66da",
+  "reviewed": "2026-12-07"
+ },
+ "3113": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1862 CE",
+     "corrected": "1862 CE (preliminary 22 September; final 1 January 1863)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington, D.C., USA"
+    },
+    "description": {
+     "original": "I was in Washington when Lincoln's proclamation turned the war into a war against slavery itself.",
+     "corrected": "Lincoln's preliminary Emancipation Proclamation of 22 September 1862 declares that slaves in rebel areas will be free on 1 January 1863."
+    }
+   },
+   "reason": "Date annotated (preliminary 1862, final 1863); region narrowed; short description made precise.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3074-3113 (delegated run)"
+  },
+  "title": "The Emancipation Proclamation",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'It didn't free a single slave' is false for Union-occupied rebel areas not exempted (for example the Sea Islands, by some estimates 20,000 to 50,000 freed at once), though it did not apply in the loyal border states; Black enlistment came with the final proclamation of 1 January 1863. Date annotated (preliminary 1862, final 1863); region narrowed.",
+  "check": [
+   "Number freed immediately on 1 January 1863 (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Black waiter in Washington: the preliminary proclamation after Antietam, the hundred days of waiting, its war-power limits and exemptions, people freed at once in the Sea Islands, enlistment from January, and freedom also taken by those who ran; 'didn't free a single slave' and 'every Black man became a soldier' corrected.",
+  "original_sha256": "79a2dde930882a3f1d41c5194eee51647218123e833d68cc82dd5665699ece22",
+  "reviewed": "2026-12-07"
  }
 }
