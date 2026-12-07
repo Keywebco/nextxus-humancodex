@@ -11627,5 +11627,1257 @@
   "poem_change": "Rewritten from a Black waiter in Washington: the preliminary proclamation after Antietam, the hundred days of waiting, its war-power limits and exemptions, people freed at once in the Sea Islands, enlistment from January, and freedom also taken by those who ran; 'didn't free a single slave' and 'every Black man became a soldier' corrected.",
   "original_sha256": "79a2dde930882a3f1d41c5194eee51647218123e833d68cc82dd5665699ece22",
   "reviewed": "2026-12-07"
+ },
+ "3114": {
+  "title": "Emancipation Takes Effect",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: New Year's Day eighteen sixty-three was a Thursday, so the 'property on Monday, men on Tuesday' line is removed; Lincoln signed the proclamation in the afternoon, so it did not 'become law at midnight'; the Fort Monroe counties were exempted from the proclamation, which the poem now acknowledges. Poem rewritten from a freedwoman at Hampton. Date annotated; region narrowed.",
+  "check": [
+   "Number of freedpeople at Fort Monroe and Hampton in January 1863 (estimates vary)",
+   "Descriptions of the Fort Monroe New Year celebration in AMA letters"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a freedwoman at the Hampton contraband camp: the watch night, the afternoon signing, news arriving later, the exemption of the Fort Monroe counties and the meaning of the day; the Monday and Tuesday line and the midnight law removed.",
+  "original_sha256": "0f276b799e983d1c59106112e61be54500200725487644f6fc1cce8c643b8c19",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1863 CE",
+     "corrected": "1863 CE (watch night 31 December 1862; proclamation signed 1 January 1863)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Hampton and Fort Monroe, Virginia, USA"
+    },
+    "description": {
+     "original": "I kept freedom's watch night in a Virginia contraband camp when emancipation became law at midnight.",
+     "corrected": "Freedpeople at Hampton and Fort Monroe keep watch night as the Emancipation Proclamation takes effect on 1 January 1863, though their own counties were exempted from it."
+    }
+   },
+   "reason": "Date annotated with the watch night and afternoon signing; region narrowed to Hampton and Fort Monroe; short description corrected (those counties were exempted).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3115": {
+  "title": "The First Underground",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the line was about three and three-quarter miles long, not six miles (about six kilometres); the leaking tunnels are not documented and are removed; the first-day passenger figure is given as approximate. Poem rewritten from a City clerk. Date annotated; region narrowed.",
+  "check": [
+   "First-day passenger figure (about 38,000 in contemporary reports)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a City clerk on the first public day: the cut and cover road, gas-lit carriages, smoke, the stations along the New Road and Pearson's hopes for workers; the six-mile length and leaking tunnels removed.",
+  "original_sha256": "899349134bce74b9acc2adcd4ced4cf003afd926e35168d0c62c3eb08fbf72d4",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1863 CE",
+     "corrected": "1863 CE (opened to the public 10 January)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Paddington to Farringdon Street, London, England"
+    },
+    "description": {
+     "original": "I rode London's first underground railway through smoke-filled tunnels and watched the subway age begin.",
+     "corrected": "The Metropolitan Railway, the world's first underground passenger line, opens on 10 January 1863, running about three and three-quarter miles from Paddington to Farringdon by steam."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (line about three and three-quarter miles, not six).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3116": {
+  "title": "Gettysburg",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the assault was about twelve to fifteen thousand men on a front of about a mile, not 'twelve thousand abreast'; 'broke the Confederacy's back' and 'last hope of winning' are framed as debated; the poem now credits Everett's long oration before Lincoln's short address. Poem rewritten from a Union gunner. Date annotated; region narrowed.",
+  "check": [
+   "Number of men in Pickett's Charge (estimates range from about 12,500 to 15,000)",
+   "Total casualty estimates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Union artilleryman: the bombardment, the advance across the open ground, the wounded, then the November dedication with Everett's two hours and Lincoln's two minutes; 'twelve thousand abreast' and the 'broke the back' claim removed.",
+  "original_sha256": "977db94f76661ac5b660a127a3962ff6aaa9675bf787278111d02e3852db575f",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1863 CE",
+     "corrected": "1863 CE (battle 1 to 3 July; address 19 November)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Gettysburg, Pennsylvania, USA"
+    },
+    "description": {
+     "original": "I was on Cemetery Ridge for Pickett's charge and at the dedication when Lincoln spoke for two minutes.",
+     "corrected": "Union forces turn back Lee at Gettysburg on 1 to 3 July 1863, including Pickett's Charge; on 19 November Lincoln gives his two-minute address at the new cemetery."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3117": {
+  "title": "Vicksburg Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the river was fully opened only when Port Hudson fell on the ninth of July; 'nobody noticed at first' is wrong, as news of both victories spread within days; rat-eating is attested only in scattered accounts and is softened to mule meat and hunger. Poem rewritten from a civilian in a cave. Date annotated; region narrowed.",
+  "check": [
+   "Accounts of rats eaten during the siege (scattered and partly anecdotal)",
+   "Number of civilian deaths in the siege"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a civilian woman in a hillside cave: the shelling, short rations and mule meat, the surrender on the Fourth, and Port Hudson five days later; 'nobody noticed' and 'top to bottom' on the Fourth removed.",
+  "original_sha256": "72c10cf8f17d8fe9752b3bfb77675495f7e01226256d0096d281ca251e49d488",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1863 CE",
+     "corrected": "1863 CE (siege from 18 May; surrender 4 July)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Vicksburg, Mississippi, USA"
+    },
+    "description": {
+     "original": "I was at Vicksburg when it surrendered on the Fourth of July — the Mississippi became Union water.",
+     "corrected": "Vicksburg surrenders to Grant on 4 July 1863 after a siege of about forty-seven days; with Port Hudson's fall on 9 July the Union controls the Mississippi."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (river fully opened only after Port Hudson on 9 July).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3118": {
+  "title": "Football Gets Rules",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the laws were argued over six meetings and adopted on the eighth of December, not in one night; Blackheath left over hacking as well as carrying; the FA laws were not the first written rules (Cambridge, Sheffield). The original's last lines leap to the World Cup; trimmed. Poem rewritten from Morley's point of view. Date annotated; region narrowed.",
+  "check": [
+   "Exact list of clubs at the 26 October 1863 meeting"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Ebenezer Morley, carrying the minutes home: the tavern meetings over six weeks, the hacking dispute, Blackheath's withdrawal and the December laws; the one-night founding and World Cup ending removed.",
+  "original_sha256": "b0e1491d5f1eefd42216f91d9b04d51cd7a64f799669f7e831bf8389834ca321",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1863 CE",
+     "corrected": "1863 CE (founded 26 October; laws adopted 8 December)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Freemasons' Tavern, Great Queen Street, London, England"
+    },
+    "description": {
+     "original": "I sat in a London tavern while eleven clubs argued out the first written laws of football.",
+     "corrected": "London clubs found the Football Association at the Freemasons' Tavern on 26 October 1863 and adopt its laws on 8 December, after Blackheath leaves over hacking."
+    }
+   },
+   "reason": "Date annotated with the December laws; region narrowed; short description corrected (laws adopted over several meetings).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3119": {
+  "title": "Nanjing Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Hong Xiuquan was already dead when the city fell; the war lasted about fourteen years from the uprising, but its death toll is uncertain and given as estimates; 'bloodiest civil war in all of history' is hedged. Poem rewritten from a Qing soldier. Date annotated; region narrowed.",
+  "check": [
+   "Death toll of the Taiping war (estimates range widely)",
+   "Number killed in Nanjing after its fall"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Xiang Army soldier: the tunnel and breach, the dead Heavenly King, the killing and burning, and his own unease; the 'twenty million' figure stated as uncertain and the eyewitness 'gutters ran red' removed.",
+  "original_sha256": "2f335a869bc5b00daa0b7665569d014f8795c355d10c8a26e4e0d497eeea1b08",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1864 CE",
+     "corrected": "1864 CE (city fell 19 July; Hong Xiuquan died 1 June)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Nanjing (Tianjing), Jiangsu, China"
+    },
+    "description": {
+     "original": "I entered Nanjing with the Qing troops and saw the end of history's bloodiest civil war.",
+     "corrected": "Qing forces storm the Taiping capital Nanjing on 19 July 1864, weeks after Hong Xiuquan's death, ending the Heavenly Kingdom in massacre and fire."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3120": {
+  "title": "The First Geneva Convention",
+  "fit": "minor",
+  "notes": "Serves its era; correction: Henry Dunant was not a delegate and did not sign; twelve states signed of the sixteen present; the emblem's Swiss-flag explanation is later. Poem rewritten from a conference clerk. Date annotated; region narrowed.",
+  "check": [
+   "Whether Dunant attended the signing in person (accounts differ on his role during the sessions)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a conference clerk: the delegates, the ten articles, the red cross sign, and Dunant outside the circle of signatories; 'Dunant among them' signing removed.",
+  "original_sha256": "2317fdb255f94de08a5c09a0cc7c189f1378e83cda7f3f93ee552fe53d26221a",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1864 CE",
+     "corrected": "1864 CE (conference 8 to 22 August; signed 22 August)"
+    },
+    "region": {
+     "original": "Switzerland",
+     "corrected": "Hôtel de Ville, Geneva, Switzerland"
+    },
+    "description": {
+     "original": "I watched twelve nations sign at Geneva and make mercy a law of war for the first time.",
+     "corrected": "Twelve states sign the first Geneva Convention on 22 August 1864, protecting wounded soldiers and medical staff under the red cross emblem; Dunant inspired it but did not sign."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Dunant did not sign).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3121": {
+  "title": "Sherman's March",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'Marching Through Georgia' was written by Henry Clay Work in eighteen sixty-five, after the march, so the soldiers could not have sung it on the way; Sherman's 'war is cruelty' line was written to Atlanta's mayor in September; the burning was not 'methodical' everywhere and its scale is debated. Ebenezer Creek added. Poem rewritten from a Union private. Date annotated; region narrowed.",
+  "check": [
+   "Value of property destroyed (Sherman's own estimate of 100 million dollars is often quoted)",
+   "Number of freedpeople who followed the columns"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Wisconsin private: the foraging orders, bummers, twisted rails, a plantation house, the freedpeople following, and Ebenezer Creek; the anachronistic singing of 'Marching Through Georgia' and the 'never be clean again' line removed.",
+  "original_sha256": "5441ce5d7cf8126fa6d19146d46f027964a277ba0a6a35ecc7bb32ef2db4a2b5",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1864 CE",
+     "corrected": "1864 CE (left Atlanta 15 to 16 November; Savannah 21 December)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Atlanta to Savannah, Georgia, USA"
+    },
+    "description": {
+     "original": "I rode behind Sherman's columns and watched them burn a sixty-mile path from Atlanta to the sea.",
+     "corrected": "Sherman's army marches from Atlanta to Savannah from mid-November to 21 December 1864, destroying railways and property; historians debate whether it was total war."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (scale of burning debated).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3122": {
+  "title": "Sand Creek",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the death toll is disputed, from about one hundred and fifty to about two hundred and thirty; Black Kettle survived; the display of body parts in Denver is reported in testimony and is hedged; Arapaho victims added. Poem rewritten from a soldier in Soule's company. Date annotated; region narrowed.",
+  "check": [
+   "Number killed (estimates range from about 150 to over 200)",
+   "Accounts of body parts displayed in Denver (based on later testimony)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier in Soule's company who refused to fire: the dawn attack, the flags, the dead, Soule's letters and the inquiry; the narrator now witnesses with Soule's men rather than 'arriving the day after', and the theatre display is hedged.",
+  "original_sha256": "f9d1c7536899147aa32be262f3004f0239280aad7f975e9277276006ab521117",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1864 CE",
+     "corrected": "1864 CE (29 November)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Big Sandy Creek, Colorado Territory (today Kiowa County, Colorado), USA"
+    },
+    "description": {
+     "original": "I walked the frozen creek bed the day after the militia massacred Black Kettle's peaceful village.",
+     "corrected": "Colorado volunteers under Chivington attack Black Kettle's Cheyenne and Arapaho camp at Sand Creek on 29 November 1864, killing about 150 to 230, mostly women, children and elders."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (death toll given as a range; Arapaho added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3123": {
+  "title": "Appomattox",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Grant's cigar is not recorded at the meeting and is removed; the terms did not promise 'no punishments' in general but paroled the men and protected them from federal prosecution while they kept their parole; Grant's 'countrymen again' words come from his Memoirs, written twenty years later; the war continued in other theatres. Poem rewritten from a cavalry orderly. Date annotated; region narrowed.",
+  "check": [
+   "Exact wording of Grant's order stopping the salutes (from his Memoirs)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Union cavalry orderly in the McLean yard: Lee's uniform, Grant's muddy coat, the terms on horses and rations, Parker's copying, the salutes stopped; the cigar, the 'no punishments' line and 'everyone wept' removed.",
+  "original_sha256": "4b9ea65ce9ec2b773b893674826c5757c97d1b6d5109b44341f4aa5b0bd39767",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1865 CE",
+     "corrected": "1865 CE (9 April)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "McLean House, Appomattox Court House, Virginia, USA"
+    },
+    "description": {
+     "original": "I was outside the farmhouse at Appomattox when Lee surrendered and Grant stopped the celebration guns.",
+     "corrected": "Lee surrenders the Army of Northern Virginia to Grant in the McLean house at Appomattox Court House on 9 April 1865, on generous parole terms."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3124": {
+  "title": "Lincoln Assassinated",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 'Damn the man' exchange is not attested and is removed; the president was shot in the back of the head, behind the left ear; Stanton's famous words are hedged ('ages' or 'angels'). Poem rewritten from a soldier in the street. Date annotated; region narrowed.",
+  "check": [
+   "Stanton's exact words at the deathbed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Union soldier waiting all night outside the Petersen House: the theatre crowd, the rain, the dawn announcement and the bells; the unattested 'Damn the man' line removed and Stanton's words hedged.",
+  "original_sha256": "164b2ea6c1cd670be6edbff60d1949eabf0ac553d9b3365681e01cb63110ad21",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1865 CE",
+     "corrected": "1865 CE (shot 14 April; died 15 April)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Ford's Theatre and the Petersen House, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "I was in Washington the night Booth shot Lincoln at Ford's Theatre, five days after the war ended.",
+     "corrected": "John Wilkes Booth shoots Lincoln at Ford's Theatre on 14 April 1865; the president dies the next morning in the Petersen House across the street."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3125": {
+  "title": "Mendel's Peas",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Mendel's experiment notebooks do not survive, so the 'held one of his notebooks' line is removed; the plant total is given as an estimate; the work was not quite ignored but little understood. Poem rewritten from a member of the Brünn audience. Date annotated; region narrowed.",
+  "check": [
+   "Total number of plants grown (often given as about 28,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a schoolmaster in the Brünn audience: the lecture, the ratios, the polite silence, and the later fate of Mendel's papers; the narrator no longer holds a notebook that does not survive.",
+  "original_sha256": "0189e1877215a7c964e3a7e0cca777801e546b3a1bd131a26a49c00f4ab15305",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1865 CE",
+     "corrected": "1865 CE (lectures 8 February and 8 March; printed 1866)"
+    },
+    "region": {
+     "original": "Austria",
+     "corrected": "Brünn, Moravia (today Brno, Czech Republic)"
+    },
+    "description": {
+     "original": "I visited Mendel in his monastery garden and held the pea notebooks the world would ignore for 35 years.",
+     "corrected": "Gregor Mendel presents his pea-breeding laws of inheritance to the Brünn Natural History Society in February and March 1865; they are little understood until 1900."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3126": {
+  "title": "Slavery Abolished",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: slavery in the American colonies dated back about two and a half centuries, and the 'two hundred and fifty years' figure is softened; Black spectators were in the galleries but had been admitted since eighteen sixty-four, not first that day; the punishment clause is added. Poem rewritten from a Washington barber in the gallery. Date annotated; region narrowed.",
+  "check": [
+   "Number still enslaved in Kentucky and Delaware in December 1865"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a free Black barber in the House gallery: the roll call, the two-thirds margin, the cheering, ratification in December, and his doubt about the punishment clause; the 'once barred' gallery line and the Virginia reading scene removed.",
+  "original_sha256": "e2e15e7ca0aa97534527d433470a27664bd26941c80e5aae4be1d42aada56346",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1865 CE",
+     "corrected": "1865 CE (House vote 31 January; ratified 6 December; proclaimed 18 December)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "U.S. Capitol, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "I was in the Capitol when the 13th Amendment passed and watched a freedman read it aloud in Virginia.",
+     "corrected": "The House passes the Thirteenth Amendment abolishing slavery on 31 January 1865; ratification is completed on 6 December 1865."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3127": {
+  "title": "Königgrätz",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Austrian army of about two hundred and forty thousand was beaten and lost about forty-four thousand men, but was not 'broken' entire; Bismarck's 'blood and iron' was said in eighteen sixty-two as 'iron and blood'; the telegraph's role in the battle is hedged, as Moltke's communications were often slow. Poem rewritten from a staff officer. Date annotated; region narrowed.",
+  "check": [
+   "Total numbers engaged and casualties (figures vary by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Prussian staff officer: the morning stalemate in the rain, the anxious wait for the Crown Prince, the needle guns, the afternoon breakthrough and Moltke's calm; 'two hundred thousand broken in a day' replaced with accurate losses.",
+  "original_sha256": "b0d7c1f2284bb1364cea3fe41be1a7913decd4e32d8663ac88353b9d6da80c30",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1866 CE",
+     "corrected": "1866 CE (3 July)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Königgrätz (Sadowa), Bohemia (today Hradec Králové, Czech Republic)"
+    },
+    "description": {
+     "original": "I was with the Prussian staff at Königgrätz when needle guns and railways broke Austria in a day.",
+     "corrected": "Prussia defeats Austria and Saxony at Königgrätz on 3 July 1866, deciding the Seven Weeks' War and Prussian leadership of Germany."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3128": {
+  "title": "The Cable Holds",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'two thousand miles' given as an approximate length; the eighteen fifty-eight cable failed within weeks, as the poem says; the eighteen sixty-five cable was recovered and completed as well. Poem rewritten from an electrician's assistant. Date annotated; region narrowed.",
+  "check": [
+   "Cable length laid in 1866 (figures vary)",
+   "Initial message tariff"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an electrician's assistant aboard the Great Eastern: the testing room, the spot of light on the galvanometer, landfall at Heart's Content, and the recovery of the 1865 cable; the general narration replaced with a specific shipboard view.",
+  "original_sha256": "b2031a899ab0ffb1d99c1bf1b7bcd9f1b9d7ad96c0af8fef68929c47bbf9f4c8",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1866 CE",
+     "corrected": "1866 CE (laying from 13 July; landed 27 July; 1865 cable completed 8 September)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "North Atlantic, Valentia Island (Ireland) to Heart's Content (Newfoundland)"
+    },
+    "description": {
+     "original": "I was aboard the Great Eastern when the permanent Atlantic cable was laid and the ocean shrank to a wire.",
+     "corrected": "The Great Eastern lands the first lasting Atlantic telegraph cable at Heart's Content on 27 July 1866 and then completes the lost 1865 cable."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3129": {
+  "title": "The Alaska Purchase",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Klondike is in Canada's Yukon, not Alaska; the mockery of 'Seward's Folly' was a minority view and is often exaggerated; 'greatest bargain in history' is a modern judgement. The poem now gives the Native view of a sale they were not party to. Poem rewritten from a Tlingit witness at Sitka. Date annotated; region narrowed.",
+  "check": [
+   "Tlingit accounts of the Sitka transfer ceremony"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Tlingit man watching the Sitka ceremony: the two flags, the Russian flag tangling on its pole, and the question of who owned the land; the Washington bar jokes and the Klondike gold in Alaska removed.",
+  "original_sha256": "4d413c402e4f695dbe7e7d46770a07a6a2fad4a79564373b6ceb92cb60f53cc6",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1867 CE",
+     "corrected": "1867 CE (treaty 30 March; transfer at Sitka 18 October)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington, D.C., and Sitka, Alaska"
+    },
+    "description": {
+     "original": "I was in Washington when Seward bought Alaska for two cents an acre and everyone laughed.",
+     "corrected": "The United States buys Alaska from Russia for 7.2 million dollars by a treaty of 30 March 1867; the flag changes at Sitka on 18 October without the Native peoples' consent."
+    }
+   },
+   "reason": "Date annotated with the treaty and transfer; region corrected from 'America'; short description corrected (no mockery claim; Native peoples added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3130": {
+  "title": "Maximilian Executed",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the black frock coat is not reliably recorded and is removed; the gold coins and last words are reported by witnesses but vary between accounts, so they are hedged; Miramón and Mejía added. Poem rewritten from a soldier of the squad. Date annotated; region narrowed.",
+  "check": [
+   "Maximilian's last words (versions differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a republican soldier in the firing squad: the three condemned men, the gold coin, the reported words and the soldier's thoughts on Juárez's republic; the frock coat and the narrator as distant witness replaced.",
+  "original_sha256": "268bb9a5fad80664facf8ed62c19129807cbb8e98c8c51a21d001643e055c07a",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1867 CE",
+     "corrected": "1867 CE (Querétaro fell 15 May; executed 19 June)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Cerro de las Campanas, Querétaro, Mexico"
+    },
+    "description": {
+     "original": "I was at Querétaro when Maximilian faced the firing squad and Mexico's republic returned.",
+     "corrected": "Emperor Maximilian is shot with Generals Miramón and Mejía on the Cerro de las Campanas at Querétaro on 19 June 1867, ending the French-backed empire in Mexico."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3131": {
+  "title": "The Dominion of Canada",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Canada was a self-governing dominion within the Empire, not a fully independent nation; there was no new flag in eighteen sixty-seven; 'over tea' and 'no war' framing balanced by the Fenian raids and Nova Scotia's opposition; the holiday name came later. Poem rewritten from a Nova Scotia anti-Confederate. Date annotated; region narrowed.",
+  "check": [
+   "Details of the Ottawa ceremonies on 1 July 1867"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Halifax shopkeeper opposed to Confederation: Ottawa's bells and fireworks heard by telegraph, black crepe in Halifax, Howe's campaign, and a grudging hope; the new flag and the 'over tea' framing removed.",
+  "original_sha256": "a93925efd24095fba20853df8bad052a58fcbbcd3d613941aa02ce17c8a4cd73",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1867 CE",
+     "corrected": "1867 CE (act assented 29 March; in force 1 July)"
+    },
+    "region": {
+     "original": "Canada",
+     "corrected": "Ottawa, Ontario, and the four founding provinces, Canada"
+    },
+    "description": {
+     "original": "I was in Ottawa on the first Dominion Day when Canada was born from a conference table, not a battlefield.",
+     "corrected": "The British North America Act creates the Dominion of Canada from four provinces on 1 July 1867, a self-governing colony within the Empire, amid celebration and Nova Scotian protest."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (self-governing colony, not an independent nation).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3132": {
+  "title": "Dynamite",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: dynamite was invented and first made at Krümmel near Hamburg, not in Sweden; the 'merchant of death' obituary story is unconfirmed and is hedged; the prize categories named exactly. Poem rewritten from a Swedish quarry foreman. Date annotated with the eighteen sixty-six invention; region corrected from 'Sweden'.",
+  "check": [
+   "The 1888 'merchant of death' obituary (no reliable copy identified)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Swedish quarry foreman: the danger of liquid nitroglycerin, the memory of the Heleneborg blast, the first safe sticks from Krümmel, and the future prizes; the narrator no longer visits a Swedish dynamite works.",
+  "original_sha256": "758d2a5b00d4d63d45affaff3253d72a55d9f1f39de003be3044936983456689",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1867 CE",
+     "corrected": "1866 to 1867 CE (invented 1866; patented May to September 1867)"
+    },
+    "region": {
+     "original": "Sweden",
+     "corrected": "Krümmel (Geesthacht) near Hamburg, Germany, and Sweden"
+    },
+    "description": {
+     "original": "I held a stick of Nobel's new dynamite — the powder that would fund the prizes for peace.",
+     "corrected": "Alfred Nobel invents dynamite at his Krümmel works near Hamburg in 1866 and patents it in 1867, making nitroglycerin safe enough for mines and tunnels."
+    }
+   },
+   "reason": "Date widened to 1866 to 1867; region corrected from 'Sweden' to Krümmel near Hamburg; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3133": {
+  "title": "The Meiji Restoration",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: topknot-cutting became common only after the haircut edict of eighteen seventy-one, so the scene is moved later in the poem; 'Japanese spirit, Western learning' is a later Meiji phrase; the emperor was a boy of fifteen and his role in decisions is debated. Poem rewritten from a samurai of a small domain. Date annotated; region narrowed.",
+  "check": [
+   "Attribution and dating of the slogan wakon yosai"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a samurai guarding a palace gate in January 1868: the coup at the gates, Toba-Fushimi, the Charter Oath, and his own topknot cut after the 1871 edict; the street topknot scene in 1868 moved to its later date.",
+  "original_sha256": "21ca89650c263c6ef4fc1028b262ff1b6759bc6abe9336208b7415a3d1e174ec",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1868 CE",
+     "corrected": "1868 CE (restoration decree 3 January; Charter Oath 6 April)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Kyoto, Japan"
+    },
+    "description": {
+     "original": "I was in Kyoto when the shogun fell and watched Japan decide to become modern all at once.",
+     "corrected": "A Satsuma and Chōshū coalition proclaims the restoration of imperial rule in Kyoto on 3 January 1868, ending the Tokugawa shogunate and opening the Meiji era."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (no sudden 'all at once' modernisation claim).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3134": {
+  "title": "Little Women",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 'million girls' and 'whole stock in a week' lines are unverifiable and removed; the first printing was about two thousand copies; Alcott wrote at Orchard House in Concord, not Boston. Poem rewritten from a Boston bookseller's clerk. Date annotated; region narrowed.",
+  "check": [
+   "Exact size of the first printing (often given as 2,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Boston bookseller's clerk: the first printing, mothers and daughters buying it, readers asking about Jo's marriage, and Alcott's own reluctance; the 'million girls' and invented sell-out week removed.",
+  "original_sha256": "348e499397fe1fed5a505292969e72dff01779dfc75e76f42fa7111f9713055c",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1868 CE",
+     "corrected": "1868 CE (part one published 30 September; part two April 1869)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Concord and Boston, Massachusetts, USA"
+    },
+    "description": {
+     "original": "I met Alcott in Boston the year she wrote Little Women in ten weeks and gave Jo March to a million girls.",
+     "corrected": "Louisa May Alcott's Little Women, written at Orchard House in Concord, is published in Boston on 30 September 1868 and soon sells out its first printing."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3135": {
+  "title": "The Periodic Table",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the detailed predictions, including eka-aluminium, came in eighteen seventy-one; Mendeleev ordered elements by atomic weight but sometimes overrode it by properties; the card-game image is a later anecdote and is hedged. Poem rewritten from a student. Date annotated in both calendars; region narrowed.",
+  "check": [
+   "Sources for the patience-cards and dream anecdotes"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a St Petersburg student copying the table: the families of elements, the corrected weights, the gaps and the later discovery of gallium; the narrator's private showing by Mendeleev and the cards image replaced.",
+  "original_sha256": "22b14cf078aa0084068d1bac9b7d642986dfc344c30530a9899265d0628bd57c",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1869 CE",
+     "corrected": "1869 CE (table drafted 17 February old style, 1 March new style)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "St Petersburg, Russia"
+    },
+    "description": {
+     "original": "I saw Mendeleev's table in St. Petersburg — with empty spaces predicting elements not yet found.",
+     "corrected": "Dmitri Mendeleev draws up his periodic table of the elements in St Petersburg in early 1869, leaving gaps for elements later found, such as gallium."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3136": {
+  "title": "The Golden Spike",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Union Pacific was built west from Omaha on the Missouri River, not from an ocean; the gold spike was set in a pre-drilled tie and later removed, and the telegraph signal came from an iron spike; the travel-time claim is softened. Poem rewritten from a Chinese worker. Date annotated; region narrowed.",
+  "check": [
+   "Number of Chinese workers on the Central Pacific (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chinese worker of the Central Pacific: the Sierra tunnels and snow, laying ten miles in a day, the ceremony seen from the edge, and the photograph without them; the 'opposite oceans' line corrected.",
+  "original_sha256": "e6297537d882b3fdf8281896625344dd7571deb16cd2650cb558c4daa7d42ef7",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1869 CE",
+     "corrected": "1869 CE (10 May)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Promontory Summit, Utah Territory, USA"
+    },
+    "description": {
+     "original": "I was at Promontory when the golden spike joined the rails and the telegraph flashed DONE.",
+     "corrected": "The Central Pacific and Union Pacific railroads are joined at Promontory Summit, Utah Territory, on 10 May 1869, and the telegraph sends the word 'done'."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description made precise.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3137": {
+  "title": "The Suez Canal Opens",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Egypt did not lose the canal to 'British shareholders'; it sold its shares to the British government in eighteen seventy-five, while the company stayed mostly French; the death toll is disputed and given as a range; forced labour ended in eighteen sixty-four, before completion. Poem rewritten from a former corvée labourer. Date annotated; region narrowed.",
+  "check": [
+   "Deaths among canal workers (estimates range widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fellah who had dug under the corvée: the baskets and the heat, the end of forced labour, the ships passing Ismailia, and the debts to come; 'lost to British shareholders' corrected.",
+  "original_sha256": "e91bf367cdf1c277ccc23312959193c1350c0c0ec0a11747043edbec71912ac6",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1869 CE",
+     "corrected": "1869 CE (17 November)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Port Said, Ismailia and Suez, Egypt"
+    },
+    "description": {
+     "original": "I sailed the Suez Canal in the opening procession — a triumph dug with forced labor that Egypt would lose.",
+     "corrected": "The Suez Canal opens on 17 November 1869 with a fleet led by Empress Eugénie, after years of digging that began with Egyptian forced labour."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3138": {
+  "title": "Wyoming Votes for Women",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the legislature met in Cheyenne, not South Pass City (Bright and Morris came from there); Wyoming was not the first place on earth where women voted (New Jersey, Pitcairn), and Utah women cast ballots first in February eighteen seventy; the Morris tea-party story is doubtful. Poem rewritten from a Laramie voter. Date annotated; region corrected from 'America' to Cheyenne and Laramie.",
+  "check": [
+   "Ratio of men to women in Wyoming Territory in 1869 (figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Laramie laundress voting in September 1870: the law passed in Cheyenne, Mrs. Swain's early vote, jury service, and the mixed motives; the South Pass City setting of the legislature and the 'first government on earth' claim corrected.",
+  "original_sha256": "4780f67db494481e669bcf0bfd308f0b227fefeab6c5d164332b8b3819070bd2",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1869 CE",
+     "corrected": "1869 CE (signed 10 December; first votes 6 September 1870)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Cheyenne and Laramie, Wyoming Territory, USA"
+    },
+    "description": {
+     "original": "I was in Wyoming when the territory gave women the vote — fifty years before the nation caught up.",
+     "corrected": "Wyoming Territory grants women the vote and the right to hold office on 10 December 1869; women first vote there in September 1870."
+    }
+   },
+   "reason": "Date annotated; region corrected to Cheyenne and Laramie (the legislature did not sit at South Pass City); short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3139": {
+  "title": "The 15th Amendment",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem had Black men across the South voting for the first time in eighteen seventy, but they had voted since eighteen sixty-seven under the Reconstruction Acts; the amendment mainly enfranchised Black men in Northern and border states and fixed the right in the Constitution. Also corrected: poll taxes and literacy tests came mostly from eighteen ninety, not 'within a decade'. Poem rewritten from a New Jersey veteran. Date annotated; region narrowed.",
+  "check": [
+   "Peterson's status as the first voter under the amendment (traditional claim)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Black Union veteran in Perth Amboy, New Jersey, where Black men had been barred from voting: the certification, the parade, the vote of 31 March 1870, and the later rollback; the South-wide 'voting for the first time' claim and the 'within a decade' timeline corrected.",
+  "original_sha256": "b2eb0bebcedda56d566a8f7964425afe515da6e0d8bce331197410c8672716b3",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1870 CE",
+     "corrected": "1870 CE (ratified 3 February; certified 30 March)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington, D.C., and Perth Amboy, New Jersey, USA"
+    },
+    "description": {
+     "original": "I watched Black men vote for the first time under the 15th Amendment — and saw the South begin to steal it back.",
+     "corrected": "The Fifteenth Amendment, ratified on 3 February 1870, bars racial discrimination in voting; Thomas Mundy Peterson votes under it in New Jersey on 31 March."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Black men in the South had voted since 1867; the misfit fixed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3140": {
+  "title": "The Franco-Prussian War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the French Chassepot rifle was better than the Prussian needle gun, and Prussia's advantage lay in artillery, railways and staff work; 'Bismarck's trap' is framed as a debated view; 'seeds of two world wars' is hedged. Poem rewritten from a Paris waiter. Date annotated; region narrowed.",
+  "check": [
+   "Wording and attribution of Le Bœuf's 'last gaiter button' remark"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris café waiter: the July crowds, the Marseillaise, the Ems telegram, the first defeats in August and the change on the boulevards; the needle-gun superiority line corrected and the 'trap' framed as debated.",
+  "original_sha256": "2fd60ac5fcaac38f00913e7b7157563e357b5559baf187585c2409de944b4b78",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1870 CE",
+     "corrected": "1870 CE (war declared 19 July; first defeats 4 to 6 August)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Paris and the Alsace-Lorraine frontier, France"
+    },
+    "description": {
+     "original": "I was in Paris when France declared war on Prussia and walked into catastrophe.",
+     "corrected": "France declares war on Prussia on 19 July 1870 after the Ems Dispatch, and German armies win the first battles in Alsace and Lorraine in early August."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3141": {
+  "title": "Sedan",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Napoleon III was never crowned, so the memory of 'the crown' in eighteen fifty-two is replaced by the proclamation; the empire did not fall 'before the news reached Paris', since the republic was proclaimed on the fourth after the news arrived on the third; MacMahon's wounding and the change of command added. Ducrot's chamber-pot remark is traditional and hedged. Poem rewritten from a French soldier. Date annotated; region narrowed.",
+  "check": [
+   "Ducrot's remark (traditional, wording varies)",
+   "Number of prisoners (about 100,000 to 104,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a French infantryman in the pocket at Sedan: the guns on the heights, the wounded marshal, the white flag, the emperor's carriage and the camp of misery; the coronation memory and the empire falling before Paris knew removed.",
+  "original_sha256": "b6858783e55a506134d8fbf16031962061c3165e59219664a01489e523b69697",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1870 CE",
+     "corrected": "1870 CE (battle 1 September; surrender 2 September)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Sedan, Ardennes, France"
+    },
+    "description": {
+     "original": "I was near Sedan when Napoleon III surrendered his army and his eighteen-year empire fell in a day.",
+     "corrected": "Napoleon III and about 100,000 men surrender at Sedan on 2 September 1870, and the Second Empire falls two days later in Paris."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (empire fell in Paris on 4 September).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3142": {
+  "title": "Rome Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Pope ordered only token resistance, and the papal troops raised white flags; 'thousand-year dream' softened, since no united Italian state had existed before; the casualty figures given. Poem rewritten from a Roman washerwoman. Date annotated; region narrowed.",
+  "check": [
+   "Casualty figures at Porta Pia (commonly 49 Italian and 19 papal dead)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Roman washerwoman: the bombardment at dawn, the breach, the white flags, the Zouaves disarmed, the plebiscite and the Pope behind his walls; the 'thousand-year dream' line removed.",
+  "original_sha256": "49e0bc610be2f64985ba1e360c1733657dcba9414dc545e23fd05345c296c555",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1870 CE",
+     "corrected": "1870 CE (20 September; plebiscite 2 October)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Porta Pia, Rome, Italy"
+    },
+    "description": {
+     "original": "I watched Italian troops breach Rome's walls at Porta Pia and complete the thousand-year dream of unity.",
+     "corrected": "Italian troops breach the Aurelian Walls at Porta Pia on 20 September 1870 and take Rome, ending the Papal States; Pius IX withdraws into the Vatican."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3143": {
+  "title": "The German Empire",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: William was proclaimed, not crowned; the title dispute and his reluctance added; the empire was proclaimed during the siege of Paris, before the war ended. Poem rewritten from a south German officer. Date annotated; region narrowed.",
+  "check": [
+   "William's 'unhappiest day' remark (reported in letters, wording varies)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Württemberg officer at the back of the hall: the guns of the siege, the princes, the title quarrel, Baden's cheer and William's sulk; 'crowned' corrected to 'proclaimed'.",
+  "original_sha256": "318ca097cc53d5070e7107d5f76577707053629f4f84557a31d6ad97dc7a0b88",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1871 CE",
+     "corrected": "1871 CE (18 January)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Hall of Mirrors, Palace of Versailles, France"
+    },
+    "description": {
+     "original": "I stood in Versailles' Hall of Mirrors when Prussia's king was crowned Kaiser of a united Germany.",
+     "corrected": "King William I of Prussia is proclaimed German Emperor in the Hall of Mirrors at Versailles on 18 January 1871, during the siege of Paris."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (proclaimed, not crowned).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3144": {
+  "title": "The Paris Commune",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'twenty thousand shot' is one end of a disputed range, now given with the lower modern estimate; the Communards' own killings of hostages and the burnings added for balance. Poem rewritten from a Belleville seamstress. Date annotated; region narrowed.",
+  "check": [
+   "Number killed in the Bloody Week (estimates range from about 6,000 to 20,000 or more)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Belleville seamstress in the Women's Union: the cannon at Montmartre, the elections, the work and hopes of spring, the Bloody Week, the hostages and the wall at Père Lachaise; the single figure of twenty thousand replaced by a disputed range.",
+  "original_sha256": "1231a0647ffc077c15ce198f179a2ebb94868384b585b8495bd9638744f344c5",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1871 CE",
+     "corrected": "1871 CE (18 March to 28 May; Bloody Week 21 to 28 May)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "I was in Paris for the Commune's seventy-two days and walked Père Lachaise after the Bloody Week.",
+     "corrected": "The Paris Commune governs the city from 18 March to 28 May 1871 and is crushed in the Bloody Week, with deaths estimated from about 6,000 to 20,000 or more."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (death toll given as a disputed range).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3145": {
+  "title": "The Great Chicago Fire",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the death toll of about three hundred is an estimate; Chicago rebuilt mainly in brick and stone, while steel-frame building came in the eighteen eighties; the cow story is shown to be an admitted invention; Peshtigo added. Poem rewritten from an Irish teamster. Date annotated; region narrowed.",
+  "check": [
+   "Death toll (about 300 is an estimate)",
+   "Area and number of buildings destroyed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Irish teamster who knew the O'Learys: the wind, the river crossed, the flight to the lake shore, the blame on his neighbour, and the brick rebuilding; 'rebuilt in steel' corrected and the cow story given its true origin.",
+  "original_sha256": "c6202bdcf5e165bd1f7a6629467c19b33540a72b7fdf9fccc9e67283579d0fe4",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1871 CE",
+     "corrected": "1871 CE (8 to 10 October)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Chicago, Illinois, USA"
+    },
+    "description": {
+     "original": "I ran with the crowds through the Great Chicago Fire and watched the city start rebuilding in the ashes.",
+     "corrected": "The Great Chicago Fire of 8 to 10 October 1871 burns about three square miles, leaves about 100,000 homeless and kills an estimated 300 people."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3146": {
+  "title": "\"Dr. Livingstone, I Presume?\"",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the famous greeting is doubtful, as Stanley removed the relevant diary pages; Livingstone was not alone but with his African attendants; the date of the meeting is disputed; the 'tea' detail is removed. Poem rewritten from Abdullah Susi's point of view. Date annotated with the dispute; region narrowed.",
+  "check": [
+   "Exact date of the meeting",
+   "Wording of the greeting (attested only by Stanley's later accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Abdullah Susi: the American flag at the head of the caravan, the gunfire salute, the meeting in the crowd, the doubtful greeting, the Doctor's illness and his refusal to leave; the narrator as Stanley's companion and the 'alone' framing replaced.",
+  "original_sha256": "42a72e20beefb2d14508035cab864232d2b4ac42b2e32834b8372c5d6c96174b",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1871 CE",
+     "corrected": "1871 CE (Stanley's date 10 November; Livingstone's journal suggests late October or early November)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Ujiji, Lake Tanganyika (today Tanzania)"
+    },
+    "description": {
+     "original": "I was with Stanley's caravan when he found the lost Livingstone deep in Africa.",
+     "corrected": "Henry Morton Stanley finds David Livingstone at Ujiji on Lake Tanganyika in late 1871; the date and the famous greeting are both disputed."
+    }
+   },
+   "reason": "Date annotated with the dispute; region corrected from 'Africa'; short description corrected (date and greeting disputed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3147": {
+  "title": "Yellowstone",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Hayden's survey was in eighteen seventy-one and the park act in eighteen seventy-two; 'not for profit' balanced by the railway's interest; 'first national park' hedged; Native peoples who used the region added; Old Faithful was named by the eighteen seventy expedition. Poem rewritten from a Hayden survey packer. Date annotated; region narrowed.",
+  "check": [
+   "Role of Northern Pacific lobbying in the 1872 act"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a packer with the 1871 Hayden survey: Moran sketching, Jackson's camera and mules, the geysers and the canyon, the Shoshone camps, and news of the park act; 'not for profit' and 'belongs to no one' balanced by railway interest and Native presence.",
+  "original_sha256": "cb4eb6a785d9e48c7d420a6265fd13f02c050220ec6a8434f093434891e53265",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1872 CE",
+     "corrected": "1872 CE (act signed 1 March; Hayden survey 1871)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Yellowstone, Wyoming and Montana territories, USA"
+    },
+    "description": {
+     "original": "I rode with the Hayden expedition through the geyser basins before Yellowstone became the world's first national park.",
+     "corrected": "Congress makes Yellowstone a national park on 1 March 1872, after the 1871 Hayden survey with Jackson's photographs and Moran's paintings."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3148": {
+  "title": "The Secret Ballot",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the secret ballot came first in Australian colonies; 'workers' were mostly still voteless in counties; the polling compartment was a screened booth rather than a curtain; the Pontefract liquorice seal is traditional. Poem rewritten from a Pontefract voter. Date annotated; region narrowed.",
+  "check": [
+   "The liquorice seal on the Pontefract ballot box (local tradition)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Pontefract liquorice worker: the old hustings and the foreman's eye, the new compartment and pencil, the sealed box and Childers' return; the general narration and 'curtain' corrected to the screened compartment.",
+  "original_sha256": "14e8870fe5bd1bc9dcdec006e29c5717e23bb7be5a413138e74ccaac5d882fcf",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1872 CE",
+     "corrected": "1872 CE (act 18 July; first poll at Pontefract 15 August)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Pontefract, Yorkshire, England"
+    },
+    "description": {
+     "original": "I voted in Britain's first secret-ballot election — a curtain, a pencil, and a revolution.",
+     "corrected": "The Ballot Act of 1872 brings secret voting to Britain; the first election under it is the Pontefract by-election on 15 August 1872."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3149": {
+  "title": "The Challenger Sails",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the voyage lasted about three and a half years, not four; new species are usually counted at about four thousand seven hundred, not 'four thousand'; most but not all guns were removed; 'invent oceanography' hedged. Poem rewritten from a sailor at the dredge. Date widened to the full voyage; region corrected from 'Atlantic'.",
+  "check": [
+   "Count of new species (about 4,700)",
+   "Deepest sounding conversion"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sailor hauling the dredge: the endless rope, the mud and strange creatures, the deep sounding near the Marianas, the scientists' joy and the sailors' boredom; 'four thousand' species and 'four years' corrected.",
+  "original_sha256": "7162e764d56b3014fd3db2c0702aed9f04b2d1d7a79949dad9b3b7f71f4cf0fc",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1872 CE",
+     "corrected": "1872 to 1876 CE (sailed from Portsmouth 21 December 1872; returned 24 May 1876)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Portsmouth, England, and the world ocean"
+    },
+    "description": {
+     "original": "I watched HMS Challenger sail from Portsmouth to map the ocean floor and invent the science of the seas.",
+     "corrected": "HMS Challenger sails from Portsmouth on 21 December 1872 on a three-and-a-half-year voyage that founds modern deep-sea science."
+    }
+   },
+   "reason": "Date widened to the full voyage 1872 to 1876; region corrected from 'Atlantic'; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3150": {
+  "title": "The Panic of 1873",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'six years of depression' is given as the usual eighteen seventy-three to seventy-nine range, while 'Long Depression' is a debated label for a longer period; 'millions out of work' is hedged, as no national statistics exist; the Vienna crash added. Poem rewritten from a Pittsburgh ironworker. Date annotated; region narrowed.",
+  "check": [
+   "Unemployment estimates (no national statistics; estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Pittsburgh puddler: news of Cooke's failure, the banked furnaces, wage cuts, the soup lines and the strike to come; the narrator moved from Wall Street to the mill towns the original only visited.",
+  "original_sha256": "2cbe8b0ace067e6984fbb73f0607676115dcbb31b40879c9f2b6c66d53edd510",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1873 CE",
+     "corrected": "1873 CE (Jay Cooke and Company closed 18 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "New York and Philadelphia, USA"
+    },
+    "description": {
+     "original": "I was on Wall Street when Jay Cooke's bank failed and the panic began six years of depression.",
+     "corrected": "The failure of Jay Cooke and Company on 18 September 1873 sets off the Panic of 1873 and a depression lasting until about 1879."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3151": {
+  "title": "Maxwell's Equations",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem built its scene on 'four equations' in eighteen seventy-three, but Maxwell wrote his theory as twenty equations (eighteen sixty-five) and as a long treatise; the compact four-equation form was arranged by Heaviside and Hertz in the eighteen eighties. Poem rewritten from a Cambridge student at Maxwell's lectures. Date annotated; region narrowed.",
+  "check": [
+   "Einstein's remark about Maxwell (wording from his 1931 centenary essay)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cambridge student: Maxwell's lectures to small audiences, the thick Treatise, the speed of light falling out of electrical measurements, and the ether; the anachronistic 'four equations' premise replaced.",
+  "original_sha256": "b4e1d84077c791fdb6df987025df5e2716b9f82d97ab03a09af2306dbc3e8e7f",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1873 CE",
+     "corrected": "1873 CE (Treatise published; theory from 1861 to 1865)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Cambridge, England"
+    },
+    "description": {
+     "original": "I visited Maxwell at Cambridge and saw the four equations that united electricity, magnetism, and light.",
+     "corrected": "James Clerk Maxwell publishes his Treatise on Electricity and Magnetism in 1873, setting out the theory that light is an electromagnetic wave."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (no four-equation form in 1873; the misfit fixed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3152": {
+  "title": "War with the Asante",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Asante kingdom survived the war and was not annexed until nineteen-oh-one, so 'would not survive the meeting' is changed; the British column was mostly African carriers and troops; the war began with the Asante invasion of the coast in eighteen seventy-three. Poem rewritten from a Fante carrier. Date widened to eighteen seventy-three to seventy-four; region narrowed.",
+  "check": [
+   "Size of the Asante army in 1873 (estimates vary)",
+   "Number of carriers in Wolseley's column"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Fante carrier: the press-gang at Cape Coast, the forest road, the redcoats and kilted Highlanders, Amoaful, and his view of both sides; 'would not survive the meeting' replaced by the kingdom's survival.",
+  "original_sha256": "c6119f12067fe81e3cf36af3381a55299ec6b17f4e43384ba3c5ed71c16a9d71",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1873 CE",
+     "corrected": "1873 to 1874 CE (Asante invasion January 1873; Wolseley landed 2 October 1873; Amoaful 31 January 1874)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Gold Coast (Cape Coast) and the road to Kumasi, today Ghana"
+    },
+    "description": {
+     "original": "I was on the Gold Coast when Britain marched inland against the Asante Empire.",
+     "corrected": "After the Asante invade the coast in 1873, Wolseley leads a British and African column inland and wins at Amoaful on 31 January 1874."
+    }
+   },
+   "reason": "Date widened to 1873 to 1874; region narrowed; short description corrected (war began with the Asante invasion).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
+ },
+ "3153": {
+  "title": "Kumasi Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Asante empire was broken in power but not destroyed, and recovered until annexation in nineteen-oh-one; the Golden Stool was saved and was never taken in eighteen seventy-four; the treaty and indemnity named. The poem's closing moral is kept as the speaker's own judgement. Poem rewritten from an Asante official returning to Kumasi. Date annotated; region narrowed.",
+  "check": [
+   "Exact date of the final Treaty of Fomena (February terms, March treaty; sources differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Asante court official returning to the burned city: the abandoned capital, the blown-up stone palace, the looted regalia, the Golden Stool kept safe, and the kingdom's endurance; the narrator moved from Wolseley's column to the Asante side.",
+  "original_sha256": "e05ead024e706b393f6d9948766230f6f272e427e9b035ab860300ce623b04ac",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1874 CE",
+     "corrected": "1874 CE (entered 4 February; burned 6 February)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Kumasi, Asante (today Ghana)"
+    },
+    "description": {
+     "original": "I entered burning Kumasi behind Wolseley's troops and watched the Asante Empire of gold break.",
+     "corrected": "Wolseley's troops enter the abandoned Asante capital Kumasi on 4 February 1874 and burn it, but the Golden Stool is never taken."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (the Golden Stool was never taken; the kingdom survived).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3114-3153 (delegated run)"
+  }
  }
 }
