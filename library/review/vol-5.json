@@ -7837,5 +7837,1273 @@
   "poem_change": "Rewritten from a blind girl at the institution: the heavy raised-letter books, Barbier's long sound code, the young teacher's six dots under one finger, writing for the first time with slate and stylus, music, and the directors' resistance; 'fifteen' placed correctly and 'turned its dots upside down' corrected.",
   "original_sha256": "b4e5ea658a26cc29d757b11976fc0e1d0ff4d9d2ef9aa264921a7bc7d5fe2c36",
   "reviewed": "2026-12-06"
+ },
+ "2994": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1830 CE",
+     "corrected": "1830 CE (27 to 29 July; Charles X abdicated 2 August)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "Paris rises in the July Revolution of 1830 — three glorious days that topple Charles X and crown the \"citizen king\" Louis-Philippe.",
+     "corrected": "Paris rises against Charles X's ordinances in the three days of 27 to 29 July 1830; the Bourbon king abdicates, and Louis-Philippe swears an oath as King of the French."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'France' to Paris; short description corrected ('crown' replaced: Louis-Philippe swore an oath and was not crowned).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Three Glorious Days",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Louis-Philippe was not crowned (he swore an oath to the revised charter before the Chambers on 9 August 1830 as King of the French); the umbrella is the later caricature of the bourgeois king, not a coronation object; Charles abdicated on 2 August, after the three days. Date annotated; region narrowed to Paris.",
+  "check": [
+   "Death toll of the three days (estimates vary widely)",
+   "Size of the July Monarchy electorate (often given as about 166,000 rising to about 240,000 by 1848)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a print worker: the ordinances that closed the presses, the barricades, the tricolour, the fall of the Louvre, Charles's flight, and an oath instead of a crown; 'crowned' and the umbrella-for-crown claim corrected.",
+  "original_sha256": "4f7507f24b768cd50f8d83114899c4931dca6ec0d02c06c05da559eb66521398",
+  "reviewed": "2026-12-07"
+ },
+ "2995": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1830 CE",
+     "corrected": "1830 CE (15 September)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Liverpool, Parkside and Manchester, Lancashire, England"
+    },
+    "description": {
+     "original": "The Liverpool and Manchester Railway opens in 1830 — the world's first true intercity passenger railway.",
+     "corrected": "The Liverpool and Manchester Railway opens on 15 September 1830, the first intercity line worked entirely by steam on a timetable; William Huskisson is killed by the Rocket at Parkside."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'England' to Liverpool, Parkside and Manchester; short description corrected ('first true intercity' made precise; Huskisson added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Iron Road Between Cities",
+  "fit": "minor",
+  "notes": "Serves its era; correction: Huskisson is often called the first railway fatality, but earlier deaths on railways are recorded; his was the first widely reported passenger death. 'First true intercity railway' kept with the qualifier that it was the first worked entirely by steam on a timetable. Date annotated; region narrowed to Liverpool, Parkside and Manchester.",
+  "check": [
+   "Exact number of guest trains and passengers on opening day",
+   "Length of the line (usually given as about 31 miles)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an opening-day passenger: the trains out of Liverpool, Wellington, the stop at Parkside, Huskisson's death and Stephenson's dash to Eccles, the jeering crowds in Manchester; 'first railway casualty' corrected.",
+  "original_sha256": "43daeafcf9280f05aa625d8ef4885fccb1581358e7013af1b09ad4f8a63f7089",
+  "reviewed": "2026-12-07"
+ },
+ "2996": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1830 CE",
+     "corrected": "1830 CE (riot 25 August; independence declared 4 October; recognised by the Netherlands 1839)"
+    },
+    "region": {
+     "original": "Belgium",
+     "corrected": "Brussels (Théâtre de la Monnaie and Brussels Park), southern Netherlands, today Belgium"
+    },
+    "description": {
+     "original": "Brussels revolts against Dutch rule in 1830, and Belgium declares itself an independent kingdom.",
+     "corrected": "An opera at La Monnaie sparks a Brussels revolt in August 1830; Belgium declares independence in October, gains a king in 1831, and Dutch recognition only in 1839."
+    }
+   },
+   "reason": "Date annotated (Belgium's independence declared 1830, recognised 1831 and 1839); region narrowed from 'Belgium' to Brussels; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "A New Nation Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; correction: Belgium was not a kingdom by the end of 1830: independence was declared on 4 October 1830, the Congress chose monarchy in November, Leopold took his oath in July 1831, and the Netherlands recognised Belgium only in 1839. The opera as trigger is a real story but the causes ran deeper. Date annotated; region narrowed to Brussels.",
+  "check": [
+   "How many in the audience actually left to join the crowd",
+   "Casualties of the September Days in Brussels"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an apprentice in the gallery: the duet, the crowd in the square, the September fighting in the park, the declaration and the long wait for a king and for Dutch recognition; 'by year's end a kingdom' corrected.",
+  "original_sha256": "01c7d7a581d5bd0a1e272a466e64d5b1aea56194255d97605b6dffaf8af69306",
+  "reviewed": "2026-12-07"
+ },
+ "2997": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1831 CE",
+     "corrected": "1831 CE (16 March)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "Victor Hugo publishes Notre-Dame de Paris in 1831, and his hunchbacked bell-ringer saves both a novel and a cathedral.",
+     "corrected": "Victor Hugo publishes Notre-Dame de Paris in March 1831, and his novel stirs the public feeling that leads to the cathedral's restoration from 1844."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'France' to Paris; short description corrected ('saves a cathedral' softened to stirring support for restoration).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Hunchback of Paris",
+  "fit": "minor",
+  "notes": "Serves its era; correction: Notre-Dame was neglected and damaged, not 'slated for the wrecking crew'; the novel helped stir public support for restoration (begun 1844) but did not save the building single-handed. The English title The Hunchback of Notre-Dame dates from 1833. Date annotated; region narrowed to Paris.",
+  "check": [
+   "Length of Hugo's main writing period (often given as about four to six months)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a reader of 1831: the book bought on the quays, Quasimodo, Esmeralda and Frollo, Hugo's 'book in stone', the headless kings of the west front, and the later restoration; 'slated for the wrecking crew' corrected.",
+  "original_sha256": "a394a7f598a74990972a8a9ebf30f76f5f83fd950291dc89abd2b6f74420167f",
+  "reviewed": "2026-12-07"
+ },
+ "2998": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1831 CE",
+     "corrected": "1831 CE (began night of 21 to 22 August; Turner hanged 11 November)"
+    },
+    "region": {
+     "original": "Virginia",
+     "corrected": "Southampton County and Jerusalem (now Courtland), Virginia, USA"
+    },
+    "description": {
+     "original": "Nat Turner leads enslaved rebels through Southampton County, Virginia, in 1831; the revolt is crushed and the South's slave codes harden.",
+     "corrected": "Nat Turner leads an enslaved revolt through Southampton County, Virginia, in August 1831; about fifty-five to sixty-five whites are killed, reprisals kill many Black people, and Virginia hardens its slave laws."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Virginia' to Southampton County and Jerusalem; short description corrected (death toll hedged, reprisals added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Nat Turner's Rebellion",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the white death toll is usually given as about 55 to 65 (Gray's list gives 55), not a firm 57; Turner hid about ten weeks, not 'weeks'; the reprisals killed many Black people who had no part in the revolt, which the original omitted. Date annotated; region narrowed to Southampton County and Jerusalem (now Courtland), Virginia.",
+  "check": [
+   "Number of Black people killed in the reprisals",
+   "Number tried, hanged and transported after the revolt (counts differ)",
+   "Peak size of Turner's band"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved woman nearby: the signs in the sky, the night the men went out, the killing farm to farm, the reprisals on the innocent, Turner's hiding and hanging, and the new laws; the white death toll hedged.",
+  "original_sha256": "071c3c0463a95101f3746fe4f33fd46b31c26cdf549dd13c556055784a93215e",
+  "reviewed": "2026-12-07"
+ },
+ "2999": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1831 CE",
+     "corrected": "1831 CE (29 August, 17 and 28 October; read 24 November)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Royal Institution, Albemarle Street, London, England"
+    },
+    "description": {
+     "original": "In 1831 Michael Faraday discovers electromagnetic induction — the principle behind every generator and motor of the electric age.",
+     "corrected": "In 1831 Michael Faraday discovers electromagnetic induction at the Royal Institution, the principle behind generators and transformers; Joseph Henry finds it independently in America."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'England' to the Royal Institution, London; short description corrected (Joseph Henry added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Faraday's Spinning Miracle",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the galvanometer needle flicked briefly, it did not 'jump across the room'; the 'cage' image dropped; Joseph Henry observed induction independently at about the same time. Date annotated (29 August, 17 and 28 October, read 24 November 1831); region narrowed to the Royal Institution, London.",
+  "check": [
+   "Whether Henry's first induction observation preceded Faraday's (dated by some to 1830 or 1831)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the laboratory assistant: the iron ring and two coils, the needle's brief swing, the magnet in the coil in October, the spinning copper disc, and the lines of force; exaggerated needle and 'cage' replaced.",
+  "original_sha256": "6600202885989435253c5cd966dafdec36e48c96bc1b132c1ec814a8272c7132",
+  "reviewed": "2026-12-07"
+ },
+ "3000": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1831 CE",
+     "corrected": "1831 CE (sailed 27 December; returned 2 October 1836)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Plymouth Sound, Devon, England"
+    },
+    "description": {
+     "original": "On December 27, 1831, young Charles Darwin boards HMS Beagle for the five-year voyage that will seed On the Origin of Species.",
+     "corrected": "On 27 December 1831 HMS Beagle sails from Plymouth on a survey voyage, with twenty-two-year-old Charles Darwin aboard as the captain's gentleman companion and, in practice, its naturalist."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'England' to Plymouth Sound; short description corrected (Darwin was the captain's companion, not the appointed naturalist).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Beagle Sails",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Darwin sailed as the captain's gentleman companion, not the appointed ship's naturalist (surgeon McCormick held that role at first); the voyage had firm survey orders, not 'no certain plan'; the finches' importance came later. Date annotated; region narrowed to Plymouth Sound, Devon.",
+  "check": [
+   "Whether McCormick was formally appointed naturalist or only expected to collect"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a midshipman: the false starts, the seasick young gentleman at the captain's table, the survey orders and the chronometers, the Fuegians going home, and the book Darwin would write long after; 'ship's naturalist' and 'no certain plan' corrected.",
+  "original_sha256": "d2e76f11aeff7e478f350ca81da1d966e7d4c36eb40a034515b7d46688fc58ae",
+  "reviewed": "2026-12-07"
+ },
+ "3001": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1832 CE",
+     "corrected": "1832 CE (royal assent 7 June)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Westminster, with England and Wales (separate acts for Scotland and Ireland)"
+    },
+    "description": {
+     "original": "The Great Reform Act of 1832 sweeps away rotten boroughs and extends the vote to the middle class — the first great widening of British democracy.",
+     "corrected": "The Great Reform Act of 1832 abolishes rotten boroughs, gives seats to industrial towns and a vote to more men of property, while writing 'male person' into law."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Britain' to Westminster with England and Wales; short description corrected ('middle class' made 'men of property'; 'male person' added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Vote Gets Wider",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the vote widened for property-holding men only, not the 'middle class' as a whole, and the act used 'male person', explicitly excluding women; Old Sarum's handful of voters is traditional (often 'seven'); electorate figures vary. Date annotated; region narrowed to Westminster, with England and Wales.",
+  "check": [
+   "Electorate before and after (estimates vary)",
+   "Number of voters at Old Sarum"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a brass-founder of the Birmingham Political Union: the riots and the Days of May, the fall of Old Sarum, the ten-pound line that left him out, and the wording 'male person'; 'middle class got the franchise' made precise.",
+  "original_sha256": "18ca740381638ad0dd31f59c0a00ea7505d5b91ce577196c03d91774626c22ba",
+  "reviewed": "2026-12-07"
+ },
+ "3002": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1832 CE",
+     "corrected": "1832 CE (crossed 5 to 6 April; Bad Axe 1 to 2 August)"
+    },
+    "region": {
+     "original": "Illinois",
+     "corrected": "Northern Illinois and southern Wisconsin (Michigan Territory), USA"
+    },
+    "description": {
+     "original": "Sauk chief Black Hawk's doomed 1832 resistance ends in slaughter on the Mississippi, opening the prairie to white settlement.",
+     "corrected": "Black Hawk's British Band of Sauk, Meskwaki and Kickapoo crosses into Illinois in 1832 and is pursued and destroyed at Bad Axe; Black Hawk survives and is taken east as a prisoner."
+    }
+   },
+   "reason": "Date annotated; region widened from 'Illinois' to northern Illinois and southern Wisconsin (Bad Axe is in Wisconsin); short description corrected (Black Hawk survived).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Black Hawk's Last War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Black Hawk survived (he surrendered in August 1832 and died in 1838), so 'the Sauk's bravest dead' should not imply his death; the band included women and children and perhaps 500 warriors; 'the last resistance of the prairie' overstated; Bad Axe is in present Wisconsin. Date annotated; region widened to northern Illinois and southern Wisconsin (Michigan Territory).",
+  "check": [
+   "Size of the British Band and number who died (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Sauk woman: the crossing with seed corn, the hunger, the white flag at Stillman's Run, the flight north, and the river crossing at Bad Axe under the steamboat's gun; 'thousand hopeful souls' and implied death of Black Hawk corrected.",
+  "original_sha256": "16e2ff5baeeeedefa158a68c8c204a58c79ac1c1461742a351f05d076c8c3612",
+  "reviewed": "2026-12-07"
+ },
+ "3003": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1832 CE",
+     "corrected": "1832 CE (oath late November; surrendered December 1847)"
+    },
+    "region": {
+     "original": "Algeria",
+     "corrected": "Mascara and western Algeria (the Oran region)"
+    },
+    "description": {
+     "original": "In 1832 Abd al-Qadir begins his fifteen-year holy war against the French conquest of Algeria.",
+     "corrected": "In November 1832 tribes near Mascara swear allegiance to Abd al-Qadir, who builds a state and resists the French conquest of Algeria until his surrender in 1847."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Algeria' to Mascara and western Algeria; short description corrected (surrender in 1847 added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Lion of the Desert Rises",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Abd al-Qadir was not uncatchable and did not defeat France; he built a state, made treaties, lost his smala in 1843 and surrendered in December 1847; his base was the Tell of western Algeria and its high plains rather than the desert. Title kept, though 'Lion of the Desert' is better known as a name for Omar al-Mukhtar of Libya. Date annotated; region narrowed to Mascara and western Algeria (the Oran region).",
+  "check": [
+   "Exact day of the first bay'a (oath), given as 21, 22 or 27 November 1832 in different sources",
+   "French troop strength at its height (often given as about 100,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a tribal horseman: the oath under the tree near Mascara, the young scholar emir, the treaties, the burning war under Bugeaud, the lost smala and the surrender; 'desert ghost they couldn't catch' and 'met its match' corrected.",
+  "original_sha256": "ba2124c080d4dcb21c3a12de3ede29d83df2f28cce22d6e6847c7b3b490b27d3",
+  "reviewed": "2026-12-07"
+ },
+ "3004": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Chains Fall Across an Empire",
+     "corrected": "Abolition Passes Parliament"
+    },
+    "date": {
+     "original": "1833 CE",
+     "corrected": "1833 to 1838 CE (act 28 August 1833; in force 1 August 1834; apprenticeship ended 1 August 1838)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Westminster, with the British Caribbean, the Cape and Mauritius"
+    },
+    "description": {
+     "original": "In 1833 Parliament abolishes slavery throughout the British Empire — eight hundred thousand enslaved people walk free.",
+     "corrected": "Parliament abolishes slavery across most of the British Empire in 1833; from 1834 only young children are freed at once, and about 800,000 people gain full freedom only when apprenticeship ends in 1838."
+    }
+   },
+   "reason": "Title changed from 'The Chains Fall Across an Empire'; date widened to 1833 to 1838 (apprenticeship); region narrowed; short description corrected (800,000 did not 'walk free' in 1833).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Abolition Passes Parliament",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem said 'a nation set free in a day' and the short description said 800,000 people 'walk free' in 1833; in fact the act passed in 1833, came into force on 1 August 1834, freed only children under six at once, and bound everyone else as unpaid 'apprentices' until 1838 (except Antigua and Bermuda). India, Ceylon and Saint Helena were excluded. Title changed from 'The Chains Fall Across an Empire'; date widened to 1833 to 1838; region narrowed to Westminster and the British Caribbean, the Cape and Mauritius.",
+  "check": [
+   "Exact number of enslaved people covered (about 800,000 is the common figure)",
+   "Timing of the final repayment of the compensation loan (2015 per HM Treasury)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman on a Jamaican estate: the reading of the act in 1834, her small child freed and herself made an 'apprentice', the planters' compensation, the protests, and the true freedom of 1 August 1838; 'set free in a day' corrected.",
+  "original_sha256": "e73252c74bc74985516eb5f9b4137a9afc60e34ff4de1492a7521615733a3dc9",
+  "reviewed": "2026-12-07"
+ },
+ "3005": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1833 CE",
+     "corrected": "1833 CE (29 August)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Textile districts of the United Kingdom (Lancashire, Yorkshire, Scotland, Ulster)"
+    },
+    "description": {
+     "original": "Britain's 1833 Factory Act limits child labor in textile mills — the first crack in the dark satanic system.",
+     "corrected": "Britain's 1833 Factory Act bans most textile work for children under nine, limits hours for older children, and creates the first factory inspectors: four for the whole kingdom."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Britain' to the United Kingdom's textile districts; short description corrected (inspectors, ages; 'dark satanic' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Children Leave the Mills — A Little",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: night work was banned for all under eighteen and under-nines were banned from most textile mills (silk excepted); the limits were nine hours for ages nine to thirteen and twelve for thirteen to eighteen; four inspectors covered the whole United Kingdom, not 'all England'. Date annotated; region narrowed to the textile districts of the United Kingdom.",
+  "check": [
+   "Phasing of the age limits (the 9 to 13 limit came in by stages to 1836)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an eleven-year-old piecer: the long days, the age certificate checked by teeth, the youngest sent home, the hours cut, the school hour, and the one inspector for many mills; inspectors 'for all England' and night-shift wording corrected.",
+  "original_sha256": "aff4676a25c40499b3ed11d97a34c553c1d336039ad6db997c829fb8fc468d9c",
+  "reviewed": "2026-12-07"
+ },
+ "3006": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1833 CE",
+     "corrected": "1833 CE (3 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "New York City, USA"
+    },
+    "description": {
+     "original": "The New York Sun sells for a penny in 1833, and news becomes something ordinary working people can afford.",
+     "corrected": "Benjamin Day's New York Sun goes on sale for a penny in September 1833, the first penny paper to succeed, and news becomes something working people can afford."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'America' to New York City; short description corrected (first penny paper to succeed, not the first).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Penny Press Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: earlier penny papers had been tried and failed, so the Sun was the first to succeed rather than the first; 'news for the ordinary working man' kept, since its readers were largely artisans and labourers. Date annotated (3 September 1833); region narrowed from 'America' to New York City.",
+  "check": [
+   "Circulation figures for 1834 to 1835 (claims vary from about 15,000 to over 19,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a newsboy: buying a hundred copies at a discount, shouting the police court and the fires, the six-penny gentlemen's papers, and the moon men two years on; 'born' qualified.",
+  "original_sha256": "c0f384c8465ef2d8ee5e567a674ae3631e0e6d44e573fcf099b80b71fe7502d5",
+  "reviewed": "2026-12-07"
+ },
+ "3007": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1833 CE",
+     "corrected": "1833 CE (first complete edition; chapters 1825 to 1832)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Saint Petersburg, Russian Empire"
+    },
+    "description": {
+     "original": "Alexander Pushkin publishes Eugene Onegin in 1833, the novel in verse that made Russian literature.",
+     "corrected": "The first complete edition of Alexander Pushkin's Eugene Onegin appears in 1833, the novel in verse that became a founding work of modern Russian literature."
+    }
+   },
+   "reason": "Date annotated (first complete edition; serialised 1825-1832); region narrowed from 'Russia' to Saint Petersburg; short description corrected ('made Russian literature' softened).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Pushkin's Wasted Dandy",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 1833 is the first complete edition; the chapters had appeared from 1825 to 1832; 'father of it all' softened, since Karamzin, Krylov, Zhukovsky and others had shaped literary Russian. Date annotated; region narrowed to Saint Petersburg.",
+  "check": [
+   "Exact month of the 1833 complete edition (often given as March)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a provincial lady reader: chapters bought one by one, Tatiana's letter, the duel in the snow, the final refusal, and Pushkin's own death by duel four years later; 'gave Russia her own tongue' softened.",
+  "original_sha256": "e1e656c7e5d60ff1e63484fca9f81ab2c389fb367b45502d104d6a334f918376",
+  "reviewed": "2026-12-07"
+ },
+ "3008": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1834 CE",
+     "corrected": "1834 CE (1 January; treaties 1833)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Berlin and the member states, from Prussia to Bavaria and Württemberg"
+    },
+    "description": {
+     "original": "Prussia's Zollverein customs union of 1834 binds most German states into a single market — the economic foundation of a united Germany.",
+     "corrected": "Prussia's Zollverein customs union comes into force on 1 January 1834, joining eighteen German states in one market, with Austria left outside."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Germany' to Berlin and the member states; short description corrected (eighteen states, not 'most', and Austria outside).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "One Market, Many Princes",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: at the start the union had eighteen states, not 'most German states' of the thirty-nine (Hanover joined 1854, Hamburg and Bremen 1888); the external tariff stayed; Austria was excluded. 'Thirty-nine tariffs' kept as image for the Confederation's thirty-nine states. Date annotated (1 January 1834; treaties 1833); region narrowed to Berlin and the member states, Prussia to Bavaria.",
+  "check": [
+   "Exact count of founding member states (usually 18) and population (about 23 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Saxon carter: the customs sheds every few miles, New Year's midnight when the barriers lifted, the princes keeping their courts, Austria outside; 'most German states' corrected.",
+  "original_sha256": "ff32cfdeca523073209109a5c8b57a374a4187a1fcef176efd0267d40eec4aa8",
+  "reviewed": "2026-12-07"
+ },
+ "3009": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1834 CE",
+     "corrected": "1834 CE (14 August)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "England and Wales"
+    },
+    "description": {
+     "original": "Britain's 1834 Poor Law herds the destitute into workhouses — relief deliberately made harsher than the lowest wage.",
+     "corrected": "Britain's 1834 Poor Law Amendment Act groups parishes into unions and makes the workhouse, run on the principle of 'less eligibility', the main offer to the able-bodied poor."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Britain' to England and Wales; short description corrected ('herds' replaced with the act's mechanism).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Workhouse Age",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: St Pancras was governed by its own local act and not brought under the 1834 system at first, so the poem's setting is moved to a new rural union workhouse; outdoor relief continued for most paupers despite the act's aim. Date annotated (14 August 1834); region narrowed to England and Wales.",
+  "check": [
+   "Number of parishes before the act (often given as about 15,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a labourer's wife: the old parish dole ended, the walk to the new union house, separation at the door, the uniform, oakum and gruel, and seeing her husband only at chapel; St Pancras setting replaced.",
+  "original_sha256": "58ed9f31cc67ba70f41b3bbafbc605696f4356cf693583fea2a7cdba389799d4",
+  "reviewed": "2026-12-07"
+ },
+ "3010": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1834 CE",
+     "corrected": "1834 CE (16 October)"
+    },
+    "region": {
+     "original": "London",
+     "corrected": "Palace of Westminster, London, England"
+    },
+    "description": {
+     "original": "Fire guts the Houses of Parliament in October 1834, and London watches its medieval legislature burn — only Westminster Hall survives.",
+     "corrected": "Fire set by burning old tally sticks guts the Palace of Westminster on 16 October 1834; Westminster Hall survives, and Barry and Pugin build the new Houses of Parliament."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'London' to the Palace of Westminster; short description corrected (tally sticks; 'only Westminster Hall' softened).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Parliament Burns Down",
+  "fit": "minor",
+  "notes": "Serves its era; the poem's account is broadly right; weak rhyme ('furnace' with 'trance') replaced; Westminster Hall was not the only survivor (the Jewel Tower, cloisters and crypt of St Stephen's also survived). Date annotated (16 October 1834); region narrowed to the Palace of Westminster, London.",
+  "check": [
+   "Exact time the fire was first seen (about 6 pm is the usual account)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Lambeth waterman: the old tax sticks in the furnace, the glow at dusk, crowds on the bridges and boats, the cheering, Braidwood's men at the Hall, and the painter in a boat; survivors made accurate.",
+  "original_sha256": "8e760f61a367057863432552e78d8cfb95a070230c5d9290b4cce4ef4950d19e",
+  "reviewed": "2026-12-07"
+ },
+ "3011": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1835 CE",
+     "corrected": "c. 1835 to 1840s CE (first parties 1835; main parties 1836 to 1837; start and end debated)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Eastern Cape frontier, across the Orange River to the highveld and Natal"
+    },
+    "description": {
+     "original": "In 1835 Boer families begin the Great Trek north out of British-ruled Cape Colony, seeking their own promised land.",
+     "corrected": "From about 1835 Boer families leave the British-ruled Cape by ox wagon for the interior, the migration later called the Great Trek and the founding story of Afrikaner nationalism."
+    }
+   },
+   "reason": "Date widened to c. 1835 to 1840s (start and end debated); region narrowed from 'South Africa' to the eastern Cape frontier, highveld and Natal; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Great Trek Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the numbers cited ('ten thousand souls') are a rough estimate, often given as twelve to fifteen thousand by the mid 1840s, plus servants; wagons travelled in trains and formed laagers only to defend; the trek is dated variously from 1835 or 1836. Date widened to c. 1835 to 1840s; region narrowed to the eastern Cape frontier, across the Orange River to the highveld and Natal.",
+  "check": [
+   "Number of trekkers by 1840 and by 1845 (estimates vary)",
+   "Number of Khoikhoi and other servants who went with them"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a trekker's daughter: the frontier farm, her father's grievances over the slaves and the British, the wagons over the Orange, the laager at Vegkop, and the people whose land they entered; 'promised land' framed as the trekkers' belief.",
+  "original_sha256": "1b7d4e4dcca410b5ce9f0eaf53215bbc15b792b5678cf117f0e89c13b4025e09",
+  "reviewed": "2026-12-07"
+ },
+ "3012": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1835 CE",
+     "corrected": "1835 CE (January; second volume 1840; journey 1831 to 1832)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Paris (publication), with the United States of the journey"
+    },
+    "description": {
+     "original": "Alexis de Tocqueville publishes Democracy in America in 1835 — the Frenchman's clear-eyed portrait of the young republic.",
+     "corrected": "Alexis de Tocqueville publishes the first volume of Democracy in America in 1835, after a nine-month journey through the young republic with Gustave de Beaumont."
+    }
+   },
+   "reason": "Date annotated (journey 1831-1832; volume two 1840); region corrected from 'America' to Paris with the United States; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Tocqueville Reads a Nation",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the journey was 1831 to 1832 and the book's first volume appeared in 1835 (second volume 1840); 'cold' softened, since the book is admiring as well as critical. Date annotated (January 1835; journey 1831-1832); region corrected from 'America' to Paris (publication), with the United States of the journey.",
+  "check": [
+   "Exact day of publication in January 1835"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a steamboat passenger: the two young Frenchmen asking questions in the cabin, the Choctaw crossing at Memphis in the ice, the slave states on one shore and free on the other, and the book that came out three years later.",
+  "original_sha256": "977e81616519a5725206b188b119541d7f74dbc54656649165507faa27152529",
+  "reviewed": "2026-12-07"
+ },
+ "3013": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1835 CE",
+     "corrected": "1835 CE (2 October)"
+    },
+    "region": {
+     "original": "Texas",
+     "corrected": "Gonzales on the Guadalupe River, Mexican Texas (Coahuila y Tejas)"
+    },
+    "description": {
+     "original": "Texans refuse to surrender a cannon at Gonzales in October 1835, and the Texas Revolution begins.",
+     "corrected": "Settlers at Gonzales refuse to hand back a small cannon on 2 October 1835, fighting under a 'Come and Take It' flag, and open war in the Texas Revolution begins."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Texas' to Gonzales, Mexican Texas; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Come and Take It",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the colonists were themselves Mexican citizens and the force sent was Mexican cavalry under Castañeda, not 'the Mexicans' as a people; the skirmish killed one Mexican soldier by most accounts; whether it was 'the first shot' is debated (Anahuac, Velasco 1832). Date annotated (2 October 1835); region narrowed to Gonzales on the Guadalupe River, Mexican Texas.",
+  "check": [
+   "Number of Texian militia (estimates about 140 to 180)",
+   "Mexican casualties (one or two killed)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young settler: the little Comanche cannon, the dragoons on the far bank, the flag painted on a dress, the dawn crossing in fog, one man dead, and the march on Béxar; 'first shot' and casualties hedged.",
+  "original_sha256": "4f3de0c5977e9d7b26e51e8b1e49c907d5d2067a38b2019d0ec82f821941ef14",
+  "reviewed": "2026-12-07"
+ },
+ "3014": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1835 CE",
+     "corrected": "1835 CE (perihelion 16 November; Twain born 30 November)"
+    },
+    "region": {
+     "original": "The Sky",
+     "corrected": "Florida, Missouri, USA, with observatories in Rome and Königsberg"
+    },
+    "description": {
+     "original": "Halley's Comet blazes across the sky in 1835, and Mark Twain is born beneath it — he would die with its return in 1910.",
+     "corrected": "Halley's Comet returns on schedule in 1835, and Mark Twain is born in Florida, Missouri, that November; he dies in 1910, the day after its next return."
+    }
+   },
+   "reason": "Date annotated; region changed from 'The Sky' to Florida, Missouri, with the observatories; short description corrected (born after the comet's peak; died the day after its return).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Halley's Comet Returns",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the comet was brightest in September and October 1835 and probably not visible from Missouri on 30 November, when Twain was born; Twain died 74 years later (21 April 1910), one day after perihelion; his remark is reported by his biographer Paine and its wording varies. Date annotated; region changed from 'The Sky' to Florida, Missouri, with the observatories of Rome and Königsberg.",
+  "check": [
+   "Exact wording of Twain's remark as given by Paine",
+   "Whether the comet was visible over Missouri in late November 1835"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Missouri neighbour: the comet over the cornfields in October, the preacher calling it law not omen, the small baby born after it faded, and the old woman reading of his death the day after it returned in 1910; 'born beneath it' and the 'seventy-five years' claim corrected.",
+  "original_sha256": "4e929e69c78b9c72454ce6d2d3f29abf675b91ca3e537066c2bc5ea596eb18d8",
+  "reviewed": "2026-12-07"
+ },
+ "3015": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1836 CE",
+     "corrected": "1836 CE (siege 23 February to 6 March)"
+    },
+    "region": {
+     "original": "Texas",
+     "corrected": "The Alamo (Mission San Antonio de Valero), San Antonio de Béxar, Mexican Texas"
+    },
+    "description": {
+     "original": "Santa Anna's army storms the Alamo in March 1836; every defender dies, and Texas gains its immortal battle cry.",
+     "corrected": "Santa Anna's army storms the Alamo on 6 March 1836 after a thirteen-day siege; nearly all the defenders die, and 'Remember the Alamo' becomes a rallying cry."
+    }
+   },
+   "reason": "Date widened to the siege, 23 February to 6 March; region narrowed from 'Texas' to the Alamo mission, San Antonio de Béxar; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Remember the Alamo",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the assault force was about 1,800 of a larger army, not 'four thousand men' attacking; defender numbers range from about 180 to 250; Travis's line in the sand is a later and doubtful tradition; non-combatant women, children and Joe survived. Date widened to 23 February to 6 March 1836; region narrowed to the Alamo mission, San Antonio de Béxar, Mexican Texas.",
+  "check": [
+   "Number of defenders and of Mexican casualties (estimates vary widely)",
+   "Authenticity of the de la Peña memoir on Crockett's death"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of a woman sheltering in the chapel: the thirteen days, Travis's letters, the night bugle, the dawn assault, the silence after, and the spared survivors sent to Gonzales; 'four thousand', the line in the sand and 'every defender died' corrected.",
+  "original_sha256": "e441662f1eea399ba0e200e943e095a86c8f055a75921e7bfa4fd1f0a6bb8e21",
+  "reviewed": "2026-12-07"
+ },
+ "3016": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1836 CE",
+     "corrected": "1836 CE (21 April; Santa Anna captured 22 April)"
+    },
+    "region": {
+     "original": "Texas",
+     "corrected": "San Jacinto plain on Buffalo Bayou, near today's La Porte, Texas"
+    },
+    "description": {
+     "original": "Sam Houston routs Santa Anna at San Jacinto in April 1836 in eighteen minutes — and Texas is free.",
+     "corrected": "Sam Houston's army routs Santa Anna at San Jacinto on 21 April 1836 in a short fight followed by a slaughter; Santa Anna is captured next day, and Mexico refuses to recognise Texan independence."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Texas' to the San Jacinto plain; short description corrected ('eighteen minutes' and 'Texas is free' qualified).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "San Jacinto's Eighteen Minutes",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the shortest battle history knows' is false; the eighteen minutes is Houston's figure for the main fight, and the killing of fleeing men went on longer; Santa Anna was captured the next day, not 'napping' in the battle; Texas independence was not recognised by Mexico, and the Treaties of Velasco were never ratified there. Date annotated (21 April 1836); region narrowed to the San Jacinto plain on Buffalo Bayou, near today's La Porte, Texas.",
+  "check": [
+   "Exact strengths of both armies",
+   "Mexican losses as reported by Houston versus Mexican sources"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young volunteer: the retreat and the Runaway Scrape, the charge through the tall grass in the late afternoon, the cry for the Alamo, the slaughter at the marsh he cannot forget, and Santa Anna found next day in a private's jacket; 'shortest battle' and 'captured napping' corrected.",
+  "original_sha256": "4a7fd4b3220538609ae7b27ffac6f8e1f615ba8dc3d82e6a64f0a68e3fbffe0c",
+  "reviewed": "2026-12-07"
+ },
+ "3017": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1836 CE",
+     "corrected": "1836 to 1837 CE (monthly parts, 31 March 1836 to November 1837)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London (Chapman and Hall, Strand), England"
+    },
+    "description": {
+     "original": "Dickens publishes The Pickwick Papers in 1836, and all England laughs with Mr. Pickwick — a literary star is born.",
+     "corrected": "Charles Dickens's Pickwick Papers begins in monthly parts in 1836; slow at first, it becomes a sensation once Sam Weller appears, and a literary star is born."
+    }
+   },
+   "reason": "Date widened to 1836 to 1837 (monthly parts); region narrowed from 'England' to London; short description corrected (slow start until Sam Weller).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Pickwick Makes Them Laugh",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first numbers sold poorly and the success came only with Sam Weller in the fourth number (July 1836); the work ran in monthly parts from March 1836 to November 1837, not as a single 1836 publication; the illustrator Seymour's suicide is part of the story. Date widened to 1836 to 1837; region narrowed to London (Chapman and Hall, Strand).",
+  "check": [
+   "Print run of the first number (often given as about 1,000, with about 500 sold) and the final sales (about 40,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bookseller's boy: the green wrappers at a shilling, the slow first months and Seymour's death, the day Sam Weller arrived, queues on publication day, and the debtors' prison chapters; 'all England waited' placed after the slow start.",
+  "original_sha256": "5897d64f7442aa5357dcae5ae89cea09362016bd9f670576cea73acd6167a8be",
+  "reviewed": "2026-12-07"
+ },
+ "3018": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1837 CE",
+     "corrected": "1837 CE (20 June)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Kensington Palace, London, England"
+    },
+    "description": {
+     "original": "Eighteen-year-old Victoria takes the British throne in 1837, beginning the sixty-three-year Victorian age.",
+     "corrected": "Woken at six on 20 June 1837 with news of her uncle's death, eighteen-year-old Victoria becomes queen, beginning a reign of sixty-three years."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Britain' to Kensington Palace; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Girl Who Became Queen",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: she was woken at about six in the morning, not 'in the night'; 'the greatest crown in the world' softened; Hanover passed to her uncle Ernest Augustus. Date annotated (20 June 1837); region narrowed to Kensington Palace, London.",
+  "check": [
+   "Exact time of William IV's death (given as about 2:12 or 2:20 am)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Privy Council clerk: the carriage from Windsor, the girl in her dressing gown, the council at half past eleven, her calm reading of the declaration, and Hanover passing to her uncle; 'woken in the night' and 'greatest crown' corrected.",
+  "original_sha256": "db844f9b09d31b9cc5f83a40e16eecac3f5aa16442bc861b5db90d1b49fb201b",
+  "reviewed": "2026-12-07"
+ },
+ "3019": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1837 CE",
+     "corrected": "1837 CE (banks suspended 10 May; hard times to about 1843)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "New York City, with New Orleans and the wider United States"
+    },
+    "description": {
+     "original": "The Panic of 1837 collapses America's banks and brings breadlines — the young nation's first great depression.",
+     "corrected": "New York's banks suspend specie payments on 10 May 1837, and the Panic of 1837 opens years of hard times across the United States."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'America' to New York City and the wider United States; short description corrected ('breadlines' and 'first great depression' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Panic That Broke the Banks",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'breadlines' is a later word, replaced; the Panic of 1819 came earlier, so 'first great depression' is hedged; the hard times ran with a pause from 1837 to about 1843, longer than the poem's 'five years' suggests by some counts. Date annotated (suspension 10 May 1837); region narrowed from 'America' to New York City, with New Orleans and the nation.",
+  "check": [
+   "Number of New York business failures in spring 1837 (claims of hundreds)",
+   "Unemployment in New York in 1837 (contemporary estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a stonecutter: the Flour Riot, the run on the banks, the tenth of May, building work going quiet, wages paid in worthless notes, and the soup house; 'breadlines' replaced.",
+  "original_sha256": "ddf9265f08b460bc643807c101f2755e52eea3e9b1e5d319d95619966167d9ae",
+  "reviewed": "2026-12-07"
+ },
+ "3020": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1837 CE",
+     "corrected": "1837 CE (demonstration 2 September; Speedwell January 1838)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington Square, New York City, and Speedwell, Morristown, New Jersey"
+    },
+    "description": {
+     "original": "Samuel Morse builds a working electric telegraph in 1837 — messages racing along a wire in dots and dashes.",
+     "corrected": "Samuel Morse demonstrates his electric telegraph in New York in September 1837 and takes Alfred Vail as partner; the dot-and-dash alphabet follows about 1838."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to Washington Square, New York, and Speedwell, New Jersey; short description corrected (alphabetic code about 1838).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Dots and Dashes",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 1837 system used a pencil register and numbered code words, and the alphabetic dot-and-dash code came about 1838; Cooke and Wheatstone and others had working telegraphs at the same time; the link between his wife's death and the invention is a later story. Date annotated (2 September 1837); region narrowed from 'America' to Washington Square, New York City, and Speedwell, New Jersey.",
+  "check": [
+   "Length of wire in the September 1837 demonstration (often given as 1,700 feet)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student: the painter-professor's room full of wire and canvases, the pencil jerking on the tape, the young Vail who stayed behind, the grief behind Morse, and the later words from Scripture; the code's date and the inspiration story hedged.",
+  "original_sha256": "525834edffad16cc5ffb7efbbc8a9f1ceffb1d0a677e73c8c3ca769c36b43dd7",
+  "reviewed": "2026-12-07"
+ },
+ "3021": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1837 CE",
+     "corrected": "1837 to 1838 CE (Saint-Denis 23 November 1837; second rising November 1838)"
+    },
+    "region": {
+     "original": "Canada",
+     "corrected": "Richelieu valley and Deux-Montagnes, Lower Canada, and Toronto, Upper Canada"
+    },
+    "description": {
+     "original": "Patriots rise in Upper and Lower Canada in 1837 for responsible government; both rebellions are crushed, but reform follows.",
+     "corrected": "Patriotes in Lower Canada and radicals in Upper Canada rise in 1837 and 1838 for elected government; both risings are crushed, but union and responsible government follow."
+    }
+   },
+   "reason": "Date widened to 1837 to 1838; region narrowed from 'Canada' to the Richelieu valley, Deux-Montagnes and Toronto; short description corrected (aims were elected government).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Rebellion in the Snow",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Patriotes and Upper Canadian radicals wanted elected councils and in many cases a republic, more than 'responsible government', which was the moderate reformers' goal; the risings ran into 1838; Saint-Denis was a Patriote victory. 'Found a friend' in London softened: reform came through Durham and later colonial politics. Date widened to 1837 to 1838; region narrowed to the Richelieu valley and Deux-Montagnes, Lower Canada, and Toronto, Upper Canada.",
+  "check": [
+   "Total number hanged after 1837-1838 (often given as 12 in Lower Canada and about 20 in Upper Canada)",
+   "Number transported to Australia (about 58 from Lower Canada and about 90 from Upper Canada and the United States)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a habitant Patriote: the stone house at Saint-Denis, the victory in the November mud, defeat at Saint-Charles, the burned church at Saint-Eustache, the leaders gone south, the hangings and transports, and the reform that came later; aims and outcome made accurate.",
+  "original_sha256": "fccc412fca98ce0492b07cf500718589caad127cda3f7ba4aff4538ebc8a4c81",
+  "reviewed": "2026-12-07"
+ },
+ "3022": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1838 CE",
+     "corrected": "1838 CE (published May)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "London (London Working Men's Association), with Glasgow, Birmingham and the industrial North"
+    },
+    "description": {
+     "original": "Working men publish the People's Charter in 1838 demanding the vote — Chartism, the first mass workers' movement, is born.",
+     "corrected": "The London Working Men's Association publishes the six-point People's Charter in May 1838, and Chartism becomes a mass movement for working men's votes."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Britain' to London with Glasgow, Birmingham and the industrial North; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The People's Charter",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Charter had six points, of which the poem named three (it also asked for no property qualification, equal districts and annual parliaments); the 'million signatures' belong to the first petition of 1839; the March to Parliament describes the petitions, which were carried to the Commons. Date annotated (published May 1838); region narrowed to London (the LWMA), with Glasgow, Birmingham and the industrial North.",
+  "check": [
+   "Exact day of publication in May 1838",
+   "Attendance at Kersal Moor in September 1838 (claims vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a handloom weaver: the falling price of cloth, the six points read on Kersal Moor, the torchlight meetings, the petition signed by a family, and its rejection; all six points named.",
+  "original_sha256": "46aa7f8d3549fb6d1f75dd1be1bc2816c0533dd6679ce614058af3c8c10969a8",
+  "reviewed": "2026-12-07"
+ },
+ "3023": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1838 CE",
+     "corrected": "1838 CE (book November 1838; serial February 1837 to April 1839)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, England"
+    },
+    "description": {
+     "original": "Dickens publishes Oliver Twist in 1838, and little Oliver's \"Please, sir, I want some more\" shames a nation into seeing its poor.",
+     "corrected": "Dickens's Oliver Twist, serialised from 1837, appears as a book in 1838, and little Oliver's 'Please, sir, I want some more' becomes a famous protest against the workhouse."
+    }
+   },
+   "reason": "Date annotated (serial 1837-1839); region narrowed from 'England' to London; short description corrected ('shames a nation' softened).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Oliver Asks for More",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the novel ran as a monthly serial from February 1837 to April 1839, with the book in November 1838; 'shames a nation' overstated, since it did not change the Poor Law directly; Fagin's antisemitic portrayal is noted; 'parish beadles' made Mr Bumble the beadle. Date annotated (book November 1838; serial 1837-1839); region narrowed to London.",
+  "check": [
+   "Exact day of the three-volume edition in November 1838"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a workhouse schoolmaster: reading the numbers by candle, the gruel scene he knew from his own hall, the beadle, Fagin's den on Saffron Hill, Nancy's death, and his own silence before the board; Fagin's portrayal acknowledged.",
+  "original_sha256": "599df107dc9f090b68dca42f7ba3a519b0a0d0e18cbda0f0417b04c35c0f8f9a",
+  "reviewed": "2026-12-07"
+ },
+ "3024": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1838 CE",
+     "corrected": "1838 to 1839 CE (roundup from May 1838; arrivals to March 1839)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Cherokee Nation (Georgia, Tennessee, North Carolina, Alabama) to Indian Territory"
+    },
+    "description": {
+     "original": "In 1838 federal troops force the Cherokee west at bayonet point; thousands die on the Trail of Tears.",
+     "corrected": "In 1838 federal troops round up the Cherokee, and in 1838 and 1839 they are forced west to Indian Territory; thousands die on the Trail of Tears."
+    }
+   },
+   "reason": "Date widened to 1838 to 1839; region corrected from 'America' to the Cherokee Nation and Indian Territory; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Trail Where They Cried",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the destination was Indian Territory, not 'Oklahoma', which became a state in 1907; most of the journey was made in Cherokee-led detachments after the military roundup, not at bayonet point all the way; the death toll is debated (about 2,000 to 8,000; 4,000 often cited). Date widened to 1838 to 1839; region corrected from 'America' to the Cherokee Nation (Georgia, Tennessee, North Carolina, Alabama) to Indian Territory.",
+  "check": [
+   "Death toll (estimates vary from about 2,000 to 8,000)",
+   "Length of the main northern route (often given as about 800 to 1,200 miles)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cherokee mother: soldiers at the door at supper, the stockade, the petition and the treaty she never agreed to, the long winter road through Kentucky and Illinois, the dead buried along the way, and arrival in Indian Territory; 'Oklahoma' and 'bayonet point' corrected.",
+  "original_sha256": "1c33b3bfe2a04489a1db4e9b8fabd317b9ed1c037245e0f9c26007ed517bfae2",
+  "reviewed": "2026-12-07"
+ },
+ "3025": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1838 CE",
+     "corrected": "1838 CE (16 December)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Ncome (Blood) River, Natal, today KwaZulu-Natal, South Africa"
+    },
+    "description": {
+     "original": "Outnumbered Voortrekkers defeat the Zulu at Blood River in December 1838, and a nation-shaping Afrikaner myth is born.",
+     "corrected": "Pretorius's Voortrekker commando defeats a Zulu army at the Ncome River on 16 December 1838, after a vow that becomes central to Afrikaner nationalism."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'South Africa' to the Ncome River, Natal; short description corrected ('outnumbered' and 'myth' restated).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Blood River",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the commando numbered about 470, and the Zulu army's size and losses come only from Voortrekker estimates; the vow was made in the days before the battle, not on the day; 'river ran red with the land' kept as image. Date annotated (16 December 1838); region narrowed to the Ncome River, Natal (today KwaZulu-Natal).",
+  "check": [
+   "Size of the Zulu army and number of Zulu dead (Voortrekker estimates only)",
+   "Exact wording of the vow"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young trekker: the vow at evening prayers, the wagons lashed in the bend of the river, the fog at dawn, the charges, the riders going out, the red river, and the Zulu side seen only across the water; the myth framed as myth.",
+  "original_sha256": "67b98b47091587884916574972e8cb9baad526fd46a89dd4997c1bedf86f5144",
+  "reviewed": "2026-12-07"
+ },
+ "3026": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1839 CE",
+     "corrected": "1839 CE (announced 7 January; disclosed 19 August)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris (Institut de France), France"
+    },
+    "description": {
+     "original": "Daguerre announces the daguerreotype in 1839 — sharp, silvery photographs that anyone could sit for.",
+     "corrected": "François Arago announces Daguerre's process in January 1839 and discloses it in August; the daguerreotype spreads worldwide, and portraits follow within a year."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'France' to Paris (Institut de France); short description corrected (Arago announced; portraits came in 1840).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The World Learns to Pose",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Arago, not Daguerre, made the announcements to the Academy; exposures in 1839 took several minutes in bright light, too long for ordinary portraits, which came only in late 1839 and 1840 with improved lenses and chemistry; 'eight-hour rooftops' refers to Niépce's earlier image, whose exposure is estimated from hours to days. Date annotated (7 January and 19 August 1839); region narrowed to Paris (Institut de France).",
+  "check": [
+   "Exposure times in summer 1839 (estimates range from about three to fifteen minutes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an optician's assistant: the crowd outside the Institute, Arago reading the secret, the rush on cameras, streets that came out empty because moving people vanished, the bootblack's customer who stood still, and portraits a year later; 'thirty minutes' and the sitter in 1839 corrected.",
+  "original_sha256": "385fa548f4fd8b2212d1707104fbca4e19250f2b28473c9aca7ca9259deb6400",
+  "reviewed": "2026-12-07"
+ },
+ "3027": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Opium Goes Up in Smoke",
+     "corrected": "Lin Zexu Destroys the Opium"
+    },
+    "date": {
+     "original": "1839 CE",
+     "corrected": "1839 CE (destruction 3 to 25 June; war dated from 1839 or 1840)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Canton (Guangzhou) and Humen, Guangdong, Qing China"
+    },
+    "description": {
+     "original": "In 1839 Commissioner Lin Zexu seizes and destroys foreign opium at Canton, and Britain answers with warships — the Opium War begins.",
+     "corrected": "In 1839 Commissioner Lin Zexu forces foreign merchants at Canton to surrender their opium and destroys it at Humen; Britain answers with war."
+    }
+   },
+   "reason": "Title changed from 'The Opium Goes Up in Smoke' (the opium was dissolved and flushed to sea, not burned); date annotated; region narrowed; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Lin Zexu Destroys the Opium",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the opium was not burned; it was dissolved with salt and lime in trenches and flushed to sea, so the title 'The Opium Goes Up in Smoke' was changed; the opium belonged to British and other foreign merchants, surrendered through Elliot; the war's start is dated 1839 or 1840. Title changed to 'Lin Zexu Destroys the Opium'; date annotated (destruction 3 to 25 June 1839); region narrowed to Canton (Guangzhou) and Humen, Guangdong.",
+  "check": [
+   "Exact number of chests (about 20,283 is common) and total weight",
+   "Number of foreigners held in the factories (often about 350)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a trench labourer at Humen: the chests broken open, the opium cut into salt and lime, the sluice gates to the sea, the commissioner's prayer to the sea spirits, foreigners invited to watch, and the warships that came a year later; burning corrected to dissolving.",
+  "original_sha256": "03993b166d8d9310c8dba9fcaec0e9527f6bbe921de0b9362cba34e8b02e1ad3",
+  "reviewed": "2026-12-07"
+ },
+ "3028": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1839 CE",
+     "corrected": "1839 CE (3 November)"
+    },
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Gülhane, Topkapı Palace, Istanbul, Ottoman Empire"
+    },
+    "description": {
+     "original": "In 1839 the young Ottoman sultan proclaims the Tanzimat reforms, promising equality and modern law to all his subjects.",
+     "corrected": "On 3 November 1839 the Edict of Gülhane, read in the name of sixteen-year-old Sultan Abdülmecid, promises security and fair law to all Ottoman subjects and opens the Tanzimat reforms."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'Ottoman Empire' to Gülhane, Topkapı Palace, Istanbul; short description corrected ('equality and modern law' made precise).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Reform From the Throne",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the edict promised security of life, honour and property, fair taxation, regular conscription and public trials for all subjects, and framed itself as restoring sharia, not simply 'modern law'; full legal equality was declared only in 1856. Mustafa Reşid Pasha read it, not the sultan. Date annotated (3 November 1839); region narrowed to Gülhane, Topkapı Palace, Istanbul.",
+  "check": [
+   "Exact composition of the audience at the reading"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Armenian guild elder: the crowd in the Rose House garden, the boy sultan, Reşid Pasha reading the promises, the appeal to holy law, the ambassadors watching, and the long wait to see if words became practice; 'equality, modern law' made precise.",
+  "original_sha256": "9a78895d11fbe90f02846d0a7cc11bfaea53f7e655537ce7933ee4444beee321",
+  "reviewed": "2026-12-07"
+ },
+ "3029": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1840 CE",
+     "corrected": "1840 CE (6 February; signing continued to September)"
+    },
+    "region": {
+     "original": "New Zealand",
+     "corrected": "Waitangi, Bay of Islands, New Zealand"
+    },
+    "description": {
+     "original": "Maori chiefs and the British Crown sign the Treaty of Waitangi in February 1840, founding New Zealand — and arguing over its meaning ever since.",
+     "corrected": "Māori chiefs and the British Crown sign the Treaty of Waitangi on 6 February 1840; its English and Māori texts differ, and its meaning is argued to this day."
+    }
+   },
+   "reason": "Date annotated (signing continued to September); region narrowed from 'New Zealand' to Waitangi, Bay of Islands; short description corrected ('founding New Zealand' softened).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Treaty of Waitangi",
+  "fit": "fits",
+  "notes": "Fits its era; the poem rightly names the two languages and the long dispute. Minor additions in the text: about 40 to 45 chiefs signed on 6 February, more than 500 by September; Hobson's proclamation of 21 May preceded the end of signing. Date annotated (6 February 1840); region narrowed to Waitangi, Bay of Islands.",
+  "check": [
+   "Number of chiefs who signed on 6 February (counts of about 40 to 52 are given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Ngāpuhi man: the debate of the fifth, the speeches for and against, the paper in Māori with its words kāwanatanga and rangatiratanga, the handshake and 'we are one people', and the argument that lasted to his grandchildren; 'founding day begun' and 'nation born' kept as the meaning others gave it.",
+  "original_sha256": "59d70058092dfa708bb94d2ae938a5cbd6a47e2e1ed9910ababe2141a37ab902",
+  "reviewed": "2026-12-07"
+ },
+ "3030": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1840 CE",
+     "corrected": "1840 CE (on sale 1 May; valid 6 May)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "London, valid across the United Kingdom"
+    },
+    "description": {
+     "original": "The world's first adhesive postage stamp, the Penny Black, goes on sale in May 1840 — a penny to send a letter anywhere in Britain.",
+     "corrected": "The Penny Black, the first adhesive postage stamp for public use, goes on sale on 1 May 1840: a penny to send a letter anywhere in the United Kingdom."
+    }
+   },
+   "reason": "Date annotated (valid from 6 May); region narrowed from 'Britain' to London, valid across the United Kingdom; short description corrected ('first' qualified as for public use).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Penny Black",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the stamp was printed in black only (the red was the Maltese Cross cancellation, kept in the poem as such); it went on sale on 1 May and was valid from 6 May; the penny rate itself began on 10 January 1840. 'Rowland Hill's mad idea' kept as the view of his critics. Date annotated; region narrowed to London, valid across the United Kingdom.",
+  "check": [
+   "Letter volumes 1839 and 1840 (often given as about 76 million and 169 million)",
+   "Number of Penny Blacks printed (about 68 million is common)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk's widow: the old cost of a letter to Glasgow, the uniform penny in January, the black sheet of queens in May, cutting one out with scissors, the red cross of the cancel, and letters from her son every week; 'black and red' made accurate.",
+  "original_sha256": "4c6b896e614d7430469d6afdcbca75ec07b98d46af118dcc758a70ccc35b4e8c",
+  "reviewed": "2026-12-07"
+ },
+ "3031": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1840 CE",
+     "corrected": "1840 to 1841 CE (act 23 July 1840; in force 10 February 1841)"
+    },
+    "region": {
+     "original": "Canada",
+     "corrected": "Westminster (the act) and Kingston (the first united parliament), Province of Canada"
+    },
+    "description": {
+     "original": "Britain merges Upper and Lower Canada into a single province in 1840 after the rebellions — one parliament for two peoples.",
+     "corrected": "Britain's Act of Union of 1840 merges Upper and Lower Canada into one Province of Canada from 1841, meant to assimilate French Canadians; instead it leads to partnership."
+    }
+   },
+   "reason": "Date widened to 1840 to 1841 (act and its coming into force); region narrowed from 'Canada' to Westminster and Kingston; short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "Two Canadas, One Parliament",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the act passed in July 1840 but took effect in February 1841, and the first united parliament sat in June 1841; 'two solitudes' is a phrase from Hugh MacLennan's 1945 novel and is anachronistic, so it was replaced; 'the French fact tamped down' kept, since English was made the sole language of record. Date widened to 1840 to 1841; region narrowed to Westminster (the act) and Kingston (the first parliament).",
+  "check": [
+   "Populations of Canada East and Canada West in 1841 (estimates about 650,000 and 450,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a French-Canadian member: the act written in London after the rebellions, equal seats for unequal numbers, English as the only language of record, the hospital building at Kingston, LaFontaine elected by English voters, and the alliance that turned the plan around; 'two solitudes' anachronism replaced.",
+  "original_sha256": "95e7e51f58a92e65143a9fded06244a7aaa13423ce37866b53cd08ea535b87ff",
+  "reviewed": "2026-12-07"
+ },
+ "3032": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1840 CE",
+     "corrected": "1840 CE (reported 23 March; surviving plate 26 March)"
+    },
+    "region": {
+     "original": "New York",
+     "corrected": "University of the City of New York, Washington Square, New York City, USA"
+    },
+    "description": {
+     "original": "In 1840 John Draper takes the first photograph of the Moon — twenty minutes of exposure, and the heavens become capturable.",
+     "corrected": "In March 1840 John William Draper makes the first clear photograph of the Moon in New York, a twenty-minute daguerreotype that points toward astrophotography."
+    }
+   },
+   "reason": "Date annotated; region narrowed from 'New York' to the University of the City of New York, Washington Square; short description corrected ('first photograph of the Moon' made 'first clear').",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Moon, Photographed",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Draper made the first clear photograph of the Moon (Daguerre's 1839 attempt was blurred), not 'the first photograph of the night' in general; astronomy changed only gradually as the technique matured; he reported an image on 23 March 1840 and the surviving plate is dated 26 March. Date annotated (March 1840); region narrowed to the University of the City of New York, Washington Square, New York City.",
+  "check": [
+   "Type and size of the lens or telescope used for the 26 March plate"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student assistant: the cold roof on Washington Square, the plate fumed in iodine, turning the telescope by hand to follow the Moon, twenty minutes, the small grey disc in mercury vapour, and the long road to star photographs; 'first photograph of the night' corrected.",
+  "original_sha256": "c3b87cd314fb46c0f04dbdecd58424acf5a031985cca216593e85a8de6125699",
+  "reviewed": "2026-12-07"
+ },
+ "3033": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1841 CE",
+     "corrected": "1841 CE (occupied 26 January; ceded 29 August 1842)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Hong Kong Island, Xin'an county, Guangdong, Qing China"
+    },
+    "description": {
+     "original": "Britain seizes Hong Kong island in 1841 during the Opium War — a barren rock that will become one of the world's great harbors.",
+     "corrected": "Britain occupies Hong Kong Island in January 1841 during the Opium War, ceded in 1842; an inhabited island Palmerston dismissed as barren becomes one of the world's great ports."
+    }
+   },
+   "reason": "Date annotated (cession 1842); region narrowed from 'China' to Hong Kong Island, Guangdong; short description corrected ('barren rock' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 2994-3033 (delegated run)"
+  },
+  "title": "The Rock Becomes a Colony",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the island was not 'barren' with 'nothing there'; it had villages, quarries and boat-dwelling families, 7,450 people by the British count published on 15 May 1841; 'barren rock' was Palmerston's dismissive phrase; the occupation of January 1841 rested on an unratified convention, and the cession came in the Treaty of Nanjing of August 1842. Date annotated (occupied 26 January 1841; ceded 29 August 1842); region narrowed to Hong Kong Island, Xin'an county, Guangdong.",
+  "check": [
+   "Origin of the name Hong Kong (fragrant harbour)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Tanka boatwoman: her family's boat in the harbour, the villages and quarries on the hillside, the sailors raising the flag and firing a salute, the land sales and new streets, the gentleman in London who called the island barren; 'nothing there' corrected.",
+  "original_sha256": "abf804248bce660d4b9794b2fd5202914471915d23a76797ffd940029e1851db",
+  "reviewed": "2026-12-07"
  }
 }
