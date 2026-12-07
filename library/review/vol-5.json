@@ -6595,5 +6595,1247 @@
   "poem_change": "Rewritten from a soldier of Piar's army: the siege and the victory at San Félix, the river town taken, Bolívar's arrival, Piar's trial and execution, the printing press and the foreign legions, and the plan for the mountains; 'a river fortress none could cheat' and 'I sat with him' corrected.",
   "original_sha256": "d954bb43ec2b4d983999a8f0df636dfd2b8ae0d0796025b7f87679f6c28a54b4",
   "reviewed": "2026-12-06"
+ },
+ "2954": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1817 CE",
+     "corrected": "1817 to 1818 CE (Fowltown November 1817; Jackson in Florida March to May 1818)"
+    },
+    "region": {
+     "original": "Florida",
+     "corrected": "Spanish East and West Florida (Apalachicola to Suwannee, San Marcos de Apalache, Pensacola)"
+    },
+    "description": {
+     "original": "In 1817 Andrew Jackson invades Spanish Florida pursuing Seminoles, seizing forts and breaking Spain's hold on the peninsula.",
+     "corrected": "In March 1818 Andrew Jackson invades Spanish Florida against Seminole and Red Stick towns, takes San Marcos and Pensacola, and has two British traders executed, pushing Spain to cede Florida."
+    }
+   },
+   "reason": "Date widened to 1817 to 1818 (Jackson invaded in March 1818); region narrowed from 'Florida' to Spanish East and West Florida; short description corrected (1818, the two British traders).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The First Seminole War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Jackson invaded in March 1818, not 1817 (the war is usually dated from Fowltown, November 1817); of the two British traders Arbuthnot was hanged and Ambrister shot, and two Creek leaders were also hanged; 'watched an empire's claim burn down' kept as image but Spain kept title until the Adams-Onis Treaty (1819, in force 1821). Date widened to 1817 to 1818; region narrowed to Spanish East and West Florida (Apalachicola to Suwannee, San Marcos, Pensacola).",
+  "check": [
+   "Strength of Jackson's force (often given as about 3,000 to 4,000 including Creek allies)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Georgia volunteer: the march across the line in March 1818, burned towns, the Black refugees, San Marcos and the trial of Arbuthnot and Ambrister, Pensacola, and the treaty that followed; 'hanged the traders' corrected (one hanged, one shot).",
+  "original_sha256": "036a480c62c9b4c5aea55fb9d2210bfd0d45fd9934bd9f41057d9852efc51f93",
+  "reviewed": "2026-12-06"
+ },
+ "2955": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1818 CE",
+     "corrected": "1818 CE (published 1 January; begun June 1816)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London (publisher), with the Villa Diodati near Geneva, where it was begun"
+    },
+    "description": {
+     "original": "Mary Shelley's Frankenstein is published in 1818, giving the world the modern monster — and inventing science fiction.",
+     "corrected": "On 1 January 1818 Frankenstein appears anonymously in London; Mary Shelley began it at eighteen in 1816 and was twenty when it was published."
+    }
+   },
+   "reason": "Region narrowed from 'England' to London and Geneva; short description corrected (age eighteen when begun, twenty when published; 'inventing science fiction' removed as debated).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Frankenstein Walks",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Mary Shelley began the novel at eighteen (1816) but was twenty when it was published on 1 January 1818; 'inventing science fiction' is a claim made by Brian Aldiss and others, not a settled fact. Region narrowed to London (publisher) and Geneva (where it was begun).",
+  "check": [
+   "Edition size (usually given as about 500 copies)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London reader in 1818: the anonymous three volumes, guesses that Percy Shelley wrote it, the Arctic frame, the creature's eloquence, the Prometheus subtitle; 'eighteen-year-old girl' corrected to a girl who began it at eighteen.",
+  "original_sha256": "e0ff971db3704cc8a38dcb6c5350535be786d62da0c1ec1c634508f96dacd2b0",
+  "reviewed": "2026-12-06"
+ },
+ "2956": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1818 CE",
+     "corrected": "1818 CE (5 April)"
+    },
+    "region": {
+     "original": "Chile",
+     "corrected": "Plain of Maipú, just south of Santiago, Chile"
+    },
+    "description": {
+     "original": "José de San Martín's crushing victory at Maipú in April 1818 ends Spanish rule in Chile for good.",
+     "corrected": "San Martín's victory at Maipú on 5 April 1818 secures central Chile for the patriots, though royalists hold the south and Chiloé for years."
+    }
+   },
+   "reason": "Region narrowed from 'Chile' to the plain of Maipú; short description corrected ('for good' removed; royalists held the south and Chiloé).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Maipú Wins a Nation",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'six thousand royalists dead or captured' overstates (the royalist army was about 5,000; losses usually given as about 2,000 killed and 2,000 to 3,000 captured); Spanish rule did not end 'for good' that day (Valdivia 1820, Chiloé held to 1826). Region narrowed to the plain of Maipú south of Santiago; date annotated.",
+  "check": [
+   "Royalist and patriot strengths and losses (sources vary widely)",
+   "Whether the abrazo between O'Higgins and San Martín happened as told (traditional; based on later accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a formerly enslaved soldier of the Army of the Andes: the Andes crossing, the rout at Cancha Rayada, Maipú, the Espejo hacienda, the abrazo, and the royalists still holding the south; 'six thousand' and 'free forever from that day' corrected.",
+  "original_sha256": "54f2a5e0f53b5594d11a7f62bdd416430738c2c634085f040c1b5294429abdf2",
+  "reviewed": "2026-12-06"
+ },
+ "2957": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1818 CE",
+     "corrected": "c. 1818 CE (Gqokli about 1818 or 1819; disputed)"
+    },
+    "region": {
+     "original": "Southern Africa",
+     "corrected": "Gqokli Hill near the White Mfolozi River, Zululand (today KwaZulu-Natal, South Africa)"
+    },
+    "description": {
+     "original": "Shaka's disciplined regiments triumph at Gqokli Hill in 1818, and the Zulu kingdom rises over southern Africa.",
+     "corrected": "In about 1818 or 1819 Shaka's Zulu hold Gqokli Hill against Zwide's Ndwandwe, an early step in the rise of the Zulu kingdom; the details rest on later oral tradition."
+    }
+   },
+   "reason": "Date hedged (about 1818 or 1819); region narrowed from 'Southern Africa' to Gqokli Hill, Zululand; short description corrected (oral tradition; not yet over southern Africa).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Shaka Forges the Zulu",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the date of Gqokli is uncertain (about 1818 or 1819) and rests on oral tradition; Gqokli was not the decisive victory (Mhlatuze, about 1819 to 1820); claims that Shaka invented the stabbing spear and the buffalo horns, and that his army was 'disciplined as any in the world', come largely from later writers and are treated with caution. Region narrowed to Gqokli Hill near the White Mfolozi, KwaZulu-Natal; date hedged.",
+  "check": [
+   "Size of the Ndwandwe and Zulu forces at Gqokli (later traditions give numbers that cannot be checked)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young warrior of an early regiment: the hilltop, the Ndwandwe climbing, the sons of Zwide, the cattle taken, and the story told later; the 'invented' weapons and 'any in the world' removed, and the Ndwandwe's return acknowledged.",
+  "original_sha256": "95fd941bead4141dc20da6687752119e126a50a303fc164c416f212684fdd06f",
+  "reviewed": "2026-12-06"
+ },
+ "2958": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1818 CE",
+     "corrected": "1818 CE (admitted 3 December)"
+    },
+    "region": {
+     "original": "Illinois",
+     "corrected": "Kaskaskia and the settled south of Illinois, USA"
+    },
+    "description": {
+     "original": "Illinois becomes the twenty-first American state in 1818, and settlers pour onto the tall-grass prairie.",
+     "corrected": "Illinois becomes the twenty-first state on 3 December 1818 with a doubtful census and a northern border moved to include Chicago; settlers still keep to the wooded south."
+    }
+   },
+   "reason": "Region narrowed from 'Illinois' to Kaskaskia and the settled south; short description corrected (doubtful census, border moved; settlers in the wooded south).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Prairie State Joins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: in 1818 most settlers avoided the open prairie and lived in the wooded south; the 'breadbasket of the world' came later with the steel plough and railways; the 40,000 population requirement was probably met only on paper; the constitution allowed indentures and enslaved labour at the salt works. Grass 'taller than a man on horseback' kept as a traveller's image of big bluestem, which can grow very tall. Region narrowed to Kaskaskia and the settled south of Illinois; date annotated.",
+  "check": [
+   "Actual population of Illinois in 1818 (estimates below 40,000; the territorial census was inflated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Kentucky settler in the wooded south: the December statehood news at Kaskaskia, the prairie not yet ploughed, the padded census, the indentured and the salt works, the Native towns, and the plough that would come later; 'made the breadbasket of the world' moved to the future.",
+  "original_sha256": "61595f0aa9d8189f8c725fd66bf43c403418e496d3e391a4696bcb9d7db74e53",
+  "reviewed": "2026-12-06"
+ },
+ "2959": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1819 CE",
+     "corrected": "1819 CE (landed 29 January; treaty 6 February)"
+    },
+    "region": {
+     "original": "Singapore",
+     "corrected": "Mouth of the Singapore River, Singapore island, Johor-Riau"
+    },
+    "description": {
+     "original": "Stamford Raffles founds Singapore as a free-trade British port in 1819 — the seed of a future great city.",
+     "corrected": "In January and February 1819 Stamford Raffles makes treaties with the Temenggong and a new Sultan to open a British free port at the mouth of the Singapore River."
+    }
+   },
+   "reason": "Region narrowed from 'Singapore' to the mouth of the Singapore River; short description corrected (treaties with the Temenggong and Sultan).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Raffles Plants a Flag",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Singapore was not a worthless swamp nobody valued, it was inhabited and had been a fourteenth-century port; tigers became a serious danger later, in the gambier plantations of the 1830s to 1850s; the treaty was with both the Temenggong and Tengku Hussein, whom Raffles made Sultan; Farquhar's role is added. Region narrowed to the mouth of the Singapore River; date annotated.",
+  "check": [
+   "Population of the island in January 1819 (often given as about 1,000, estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Orang Laut fisherman: the ships at the river mouth, the Temenggong's village, the old hill of the kings, the treaty and the new Sultan, Farquhar building, and the traders who came; 'worthless piece of fate' and 'tigers in the jungle' corrected.",
+  "original_sha256": "fbe302e501041928f6c0d3e844e47699e8f689a46192e7733df9792643625bb0",
+  "reviewed": "2026-12-06"
+ },
+ "2960": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1819 CE",
+     "corrected": "1819 CE (16 August)"
+    },
+    "region": {
+     "original": "Manchester",
+     "corrected": "St Peter's Field, Manchester, Lancashire, England"
+    },
+    "description": {
+     "original": "In August 1819 cavalry charges a peaceful crowd demanding voting reform at St. Peter's Field, Manchester — eleven die in the Peterloo Massacre.",
+     "corrected": "On 16 August 1819 yeomanry and hussars charge a peaceful reform meeting at St Peter's Field, Manchester, killing fifteen to eighteen people in the Peterloo Massacre."
+    }
+   },
+   "reason": "Region narrowed from 'Manchester' to St Peter's Field; short description corrected (fifteen to eighteen dead, not eleven).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Peterloo's Bloody Field",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the death toll was not eleven (an early figure); research gives fifteen to eighteen deaths and some 600 to 700 wounded; 'the cavalry's fire' replaced by sabres and trampling (there was no gunfire volley); the crowd size is an estimate. Region narrowed to St Peter's Field, Manchester; date annotated.",
+  "check": [
+   "Exact number of dead (15 to 18 depending on which deaths are counted)",
+   "Crowd size (estimates from about 50,000 to over 100,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman marcher of the Middleton contingent: the disciplined march, the banners, Hunt on the hustings, the yeomanry stuck in the crowd and the sabres, the Hussars, and the name Peterloo; death toll corrected and 'fire' removed.",
+  "original_sha256": "8d2c659f882cac616f16c77f29209e28bf2e58b6f7a27632b8c9c0f327d7acdc",
+  "reviewed": "2026-12-06"
+ },
+ "2961": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1819 CE",
+     "corrected": "1819 CE (ʻai noa about November; battle of Kuamoʻo December)"
+    },
+    "region": {
+     "original": "Hawaii",
+     "corrected": "Kailua-Kona and Kuamoʻo, Hawaiʻi Island, Kingdom of Hawaiʻi"
+    },
+    "description": {
+     "original": "In 1819 young King Kamehameha II breaks the sacred kapu taboos, and Hawaii's ancient religion collapses within a season.",
+     "corrected": "In late 1819 Kamehameha II eats with women and ends the kapu system, and defenders of the old religion are defeated at the battle of Kuamoʻo."
+    }
+   },
+   "reason": "Region narrowed from 'Hawaii' to Kailua and Kuamoʻo; short description corrected (the battle of Kuamoʻo; not a collapse 'within a season' without resistance).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Old Gods Fall",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem said the old religion fell 'without a battle, without pain', but Kekuaokalani rose to defend the kapu and was killed with Manono at the battle of Kuamoʻo in December 1819, with many dead on both sides; the poem is rewritten. Also: the key push came from Kaʻahumanu and Keōpūolani, not the young king alone; worship of the old gods did not vanish 'within a season' everywhere. Region narrowed to Kailua and Kuamoʻo, Hawaiʻi Island; date annotated.",
+  "check": [
+   "Exact dates of the ʻai noa feast and the battle of Kuamoʻo (late 1819; sources differ by days)",
+   "Number killed at Kuamoʻo (not known precisely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman of Kaʻahumanu's household: the feast at Kailua, the king eating with the women, the silence of the gods, the burning of the images, and the battle of Kuamoʻo where Kekuaokalani and Manono died; 'without a battle, without pain' corrected.",
+  "original_sha256": "a3b41819ad89aeb8240fd3fe1e50ee25e8d33972e2eb7e91bbca71a7d0614879",
+  "reviewed": "2026-12-06"
+ },
+ "2962": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1820 CE",
+     "corrected": "1820 CE (27 and 30 January; Palmer November; first-sighting claims disputed)"
+    },
+    "region": {
+     "original": "Antarctica",
+     "corrected": "Antarctic Peninsula (Trinity Peninsula) and the ice coast off Queen Maud Land, Southern Ocean"
+    },
+    "description": {
+     "original": "In 1820 sealers and explorers glimpse Antarctica's icy coast — the last continent discovered by humanity.",
+     "corrected": "In 1820 Russian, British and American voyagers each sight Antarctica, the last continent seen by humans; who saw it first is still disputed."
+    }
+   },
+   "reason": "Date annotated with the three sighting claims; region narrowed from 'Antarctica' to the peninsula and Queen Maud Land coast; short description corrected (first sighting disputed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The White Continent Sighted",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: three claims to the first sighting (Bellingshausen 27 January 1820, Bransfield 30 January 1820, Palmer November 1820) are disputed, and it is uncertain whether Bellingshausen recognised land; 'screaming fifties' corrected to the furious fifties and screaming sixties; the sealers' slaughter of fur seals added. Region narrowed to the Antarctic Peninsula and the coast of Queen Maud Land; date annotated.",
+  "check": [
+   "Whether John Davis's boat landing at Hughes Bay on 7 February 1821 was the first landing (claimed, not certain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sealer's boy: the slaughter on the South Shetland beaches, the secrecy of the captains, the Navy brig charting the peninsula, and the rival claims; 'screaming fifties' corrected and the claim of a single first sighting softened.",
+  "original_sha256": "9ec397432fe5049b9497ea4d0b73e27afee9f15fc2786077dcf878c57903cb46",
+  "reviewed": "2026-12-06"
+ },
+ "2963": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1820 CE",
+     "corrected": "1820 CE (signed 6 March; second compromise 1821)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington, DC (Congress), with Missouri and Maine"
+    },
+    "description": {
+     "original": "The Missouri Compromise of 1820 draws a line across the West — slavery permitted below it, banned above — postponing America's reckoning.",
+     "corrected": "The Missouri Compromise of 1820 and 1821 admits Missouri with slavery and Maine as free, and bans slavery north of 36°30′ in the rest of the Louisiana Purchase."
+    }
+   },
+   "reason": "Region corrected from 'America' to Washington (Congress) with Missouri and Maine; short description corrected (slavery banned north of the line; not established south of it).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Missouri Bargain",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the line did not establish or require slavery below 36°30′; it banned slavery north of it in the Louisiana Purchase except Missouri and left the question open to the south; the bargain came in two parts (1820 and 1821). Region narrowed to Washington (Congress), with Missouri and Maine; date annotated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a House clerk: Tallmadge's amendment, the angry year, Maine paired with Missouri, the Thomas line, Jefferson's fire bell, and the second crisis of 1821; 'slavery below it' corrected (only banned above).",
+  "original_sha256": "2fa053f9553d57d313691b7826cf7cd0bec3f034d6ac6d6494ab20918f53de0a",
+  "reviewed": "2026-12-06"
+ },
+ "2964": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1820 CE",
+     "corrected": "1820 CE (found 8 April; in the Louvre 1821)"
+    },
+    "region": {
+     "original": "Greece",
+     "corrected": "Melos (Milos), Cyclades, Ottoman Empire (today Greece)"
+    },
+    "description": {
+     "original": "In 1820 a farmer on the Greek island of Melos digs up the armless marble Venus, now one of the Louvre's great treasures.",
+     "corrected": "In April 1820 a farmer on Melos finds the armless marble Aphrodite, which French diplomats buy for the Louvre."
+    }
+   },
+   "reason": "Region narrowed from 'Greece' to Melos under Ottoman rule; short description corrected (bought by French diplomats).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Venus of Milo Unearthed",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the statue is Hellenistic, about 150 to 100 BCE, so 'two thousand years old' is about right but not classical; the find was made with a French cadet present and bought by the French ambassador after a dispute; the arms were probably already missing (the beach-fight story is a legend); she reached the Louvre in 1821. Region narrowed to Melos (Milos), Cyclades, Ottoman Empire; date annotated.",
+  "check": [
+   "Whether the lost inscribed plinth belonged to the statue (debated)",
+   "Exact role and payment of Kentrotas (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Melos fisherman: the farmer's spade, the French cadet, the officer's letter, the quarrel over the sale, the arms missing, and the ship to Paris; 'two thousand years old' kept and the Louvre timing corrected.",
+  "original_sha256": "ea78263b1d259c8cae762968774531ab1d54a7633151e2fb9f15909860f33295",
+  "reviewed": "2026-12-06"
+ },
+ "2965": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1820 CE",
+     "corrected": "1820 CE (12 May)"
+    },
+    "region": {
+     "original": "Florence",
+     "corrected": "Villa Colombaia, Florence, Grand Duchy of Tuscany"
+    },
+    "description": {
+     "original": "Florence Nightingale is born in Florence in 1820 — the girl who will one day carry a lamp through the wards of war and found modern nursing.",
+     "corrected": "Florence Nightingale is born in Florence on 12 May 1820, the daughter of wealthy English parents on a European tour."
+    }
+   },
+   "reason": "Region narrowed from 'Florence' to the Villa Colombaia, Florence; short description corrected (birth only; later career kept out of the summary).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "A Nurse Is Born",
+  "fit": "fits",
+  "notes": "Fits its era; small additions: her calling is dated by her to 7 February 1837; the 'founder of modern nursing' title is common but shared with others in the scholarship. Region narrowed to Villa Colombaia, Florence, Grand Duchy of Tuscany; date annotated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the Italian nursemaid at the Villa Colombaia: the English family on tour, the sister named for Naples, the name of the city, and the long life to come in a few hopes; the lamp kept as foreknowledge rather than a claim.",
+  "original_sha256": "e92417c918bf2350855d7704e78cd8001253d1f784a38c4a0fe647e7e42cc445",
+  "reviewed": "2026-12-06"
+ },
+ "2966": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1821 CE",
+     "corrected": "1821 CE (risings from late February to March; 25 March traditional; Julian calendar)"
+    },
+    "region": {
+     "original": "Greece",
+     "corrected": "The Peloponnese (Kalamata, Kalavryta) and the Danubian Principalities"
+    },
+    "description": {
+     "original": "In 1821 the Greeks revolt against four centuries of Ottoman rule, beginning a war of independence that captures Europe's imagination.",
+     "corrected": "In 1821 Greek risings break out in the Danubian lands and the Peloponnese, beginning a war of independence remembered on 25 March."
+    }
+   },
+   "reason": "Region narrowed from 'Greece' to the Peloponnese and the Danubian Principalities; date annotated with the calendar; short description corrected ('four centuries' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Greeks Rise",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the rising began in several places, and the 25 March 'Agia Lavra' banner scene is partly legend; 'four hundred years' is approximate (Peloponnese about 360 years, with a Venetian interlude); the original's final line 'tear itself apart' is replaced by both sides' violence and the civil strife. Region narrowed to the Peloponnese (Kalamata, Kalavryta), with the Danubian Principalities; date annotated with calendar note.",
+  "check": [
+   "Exact days of the first risings in the Peloponnese (sources and calendars differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Maniot fighter: the secret oaths, the fall of Kalamata, the priests and banners and the later legend of Agia Lavra, the Patriarch hanged, Tripolitsa's massacre and Byron's later coming; 'to be Greeks again' kept as their belief and the violence shown on both sides.",
+  "original_sha256": "df267283f03984a14a84702fde0c66f9551b0d77dd051561411eb3d3659163bd",
+  "reviewed": "2026-12-06"
+ },
+ "2967": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Emperor Dies Alone",
+     "corrected": "The Emperor Dies in Exile"
+    },
+    "date": {
+     "original": "1821 CE",
+     "corrected": "1821 CE (5 May, about 5:49 pm)"
+    },
+    "region": {
+     "original": "St. Helena",
+     "corrected": "Longwood House, Saint Helena, South Atlantic"
+    },
+    "description": {
+     "original": "Napoleon dies on St. Helena in May 1821, alone on his Atlantic rock, dictating the legend of himself to the very end.",
+     "corrected": "Napoleon dies in exile at Longwood House on Saint Helena on 5 May 1821, with his small household around him."
+    }
+   },
+   "reason": "Title changed from 'The Emperor Dies Alone' (his household was with him); region narrowed to Longwood House; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Emperor Dies in Exile",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: he did not die alone (his household was with him), so the title is changed; 'tête d'armée' is one of several reported versions of his last words; he died at about 5:49 pm, not 'by the evening' after whispering; cause usually given as stomach cancer, the arsenic theory widely rejected. The original's last line did not rhyme and is replaced. Region narrowed to Longwood House, Saint Helena, South Atlantic; date annotated.",
+  "check": [
+   "Exact wording of his last words (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a British soldier on guard at Longwood: the damp house, the governor's quarrels, the dictated legend, the household at the bedside, the reported last words, and the funeral under the willows; 'alone' corrected and the title changed.",
+  "original_sha256": "a6084418ea0e2afb9801b716653a8303c1a84eccca8a927e748d5020886d6cbe",
+  "reviewed": "2026-12-06"
+ },
+ "2968": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1821 CE",
+     "corrected": "1821 CE (Córdoba 24 August; entry into Mexico City 27 September)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico City, with Iguala and Córdoba, New Spain"
+    },
+    "description": {
+     "original": "After eleven years of war, Mexico wins independence in 1821 and Iturbide enters Mexico City in triumph.",
+     "corrected": "After eleven years of war, Iturbide's Army of the Three Guarantees enters Mexico City on 27 September 1821, and Mexico declares independence."
+    }
+   },
+   "reason": "Region narrowed from 'Mexico' to Mexico City with Iguala and Córdoba; short description corrected (Army of the Three Guarantees).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Cry Becomes a Country",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the independence that came in 1821 was a conservative compromise led by a former royalist, Iturbide, with Guerrero, not simply the end of Hidalgo's cry; Spain did not recognise it until 1836; the new flag had the Three Guarantees' colours. Region narrowed to Mexico City, with Iguala and Córdoba; date annotated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an old insurgent of Guerrero's army: Hidalgo's bell and his death, the long years in the southern hills, the embrace with Iturbide and the Plan of Iguala, the entry into the city beside former enemies, and the questions left; 'my friend' line removed.",
+  "original_sha256": "af59aad5310c2a3d46556a7c5dc7eba34f2364a2593954c0672c88fddeadca59",
+  "reviewed": "2026-12-06"
+ },
+ "2969": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1822 CE",
+     "corrected": "1822 CE (landed 7 January; land obtained December 1821; mainland April 1822)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Providence Island (Dozoa) and Cape Mesurado (today Monrovia), Liberia"
+    },
+    "description": {
+     "original": "In 1822 freed American slaves land on the West African coast to found the colony that will become Liberia.",
+     "corrected": "On 7 January 1822 free Black American emigrants land on Providence Island, beginning the settlement that becomes Liberia."
+    }
+   },
+   "reason": "Region narrowed from 'West Africa' to Providence Island and Cape Mesurado; short description corrected (free Black emigrants, not 'freed slaves' only).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Liberia's First Shore",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: most of the first emigrants were freeborn or long-free Black Americans, not 'freed slaves'; the land was obtained under pressure (some accounts say at gunpoint) from Dei and Bassa rulers; Liberia was named in 1824 and independent in 1847; conflict with local peoples and settler dominance added. Region narrowed to Providence Island and Cape Mesurado (today Monrovia), Liberia; date annotated.",
+  "check": [
+   "Exact number of settlers in the January 1822 landing party (small; figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a free Black woman emigrant: the fever on Sherbro, the island in the river mouth, King Peter's sale under the naval officer's pistol, the move to the cape, the attack, and the people who were already there; 'came home to a land they'd never seen' kept as hope but questioned.",
+  "original_sha256": "d07b460d4d350bf32883a09114521e54c757b43b92a998c30ede315818041e98",
+  "reviewed": "2026-12-06"
+ },
+ "2970": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1822 CE",
+     "corrected": "1822 CE (betrayed May to June; Vesey hanged 2 July; plot's extent disputed)"
+    },
+    "region": {
+     "original": "Charleston",
+     "corrected": "Charleston, South Carolina, USA"
+    },
+    "description": {
+     "original": "Denmark Vesey's planned 1822 slave uprising in Charleston is betrayed; he is hanged, and the South tightens its slave codes in fear.",
+     "corrected": "In 1822 Charleston authorities hang Denmark Vesey and thirty-four others for an alleged slave uprising plot whose scale historians still dispute."
+    }
+   },
+   "reason": "Region narrowed from 'Charleston' to Charleston, South Carolina; short description corrected (alleged plot, disputed; thirty-five hanged).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Vesey's Secret Plot",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the existence and scale of the plot are disputed (Michael P. Johnson's 2001 argument against Egerton and Paquette); 35 were hanged in all, including Vesey; the trials were secret and testimony was coerced; 'a city turned to liberty' replaced. Region narrowed to Charleston, South Carolina; date annotated.",
+  "check": [
+   "Exact numbers tried, hanged and transported (the court's lists and later counts differ slightly)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an enslaved washerwoman: the lottery and the free carpenter, the church and the Bible readings, the informers, the secret court and coerced witnesses, the hangings, the new laws, and the open question whether there was a plot at all; 'turned to liberty' and 'hanged with thirty-four' adjusted.",
+  "original_sha256": "180b27dc2333ce5c50e59142fb9b321bc137a0863b9a3eb8fbe18a53a03af0cf",
+  "reviewed": "2026-12-06"
+ },
+ "2971": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1822 CE",
+     "corrected": "1822 CE (7 September; acclaimed emperor 12 October)"
+    },
+    "region": {
+     "original": "Brazil",
+     "corrected": "Ipiranga stream near São Paulo, Brazil"
+    },
+    "description": {
+     "original": "On September 7, 1822, Prince Dom Pedro shouts \"Independence or death!\" by the Ipiranga River, and Brazil breaks from Portugal.",
+     "corrected": "On 7 September 1822 Prince Pedro declares 'Independence or death!' by the Ipiranga, and Brazil fights a war to break from Portugal."
+    }
+   },
+   "reason": "Region narrowed from 'Brazil' to the Ipiranga near São Paulo; short description corrected (a war followed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Cry of Ipiranga",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem called independence 'a bloodless break' with 'no war', but Brazil fought a war of independence against Portuguese forces in Bahia, the north and Cisplatina from 1822 to 1824, with thousands killed; the poem is rewritten. Also: Leopoldina and José Bonifácio's roles added; the cry is known from later accounts and was romanticised in Pedro Américo's 1888 painting; Portugal recognised independence in 1825. Region narrowed to the Ipiranga stream near São Paulo; date annotated.",
+  "check": [
+   "Exact words of the cry (from later accounts of the escort)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier of the escort: the road from Santos, the prince unwell, the letters from Lisbon and from Leopoldina, the tearing of the Portuguese colours, the cry, and the war in Bahia after; 'bloodless break' and 'no war' corrected.",
+  "original_sha256": "ed376f2b1662a40e11be01a00e12b63e008743655ff3f7d1e9677e0313a4df59",
+  "reviewed": "2026-12-06"
+ },
+ "2972": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1822 CE",
+     "corrected": "1822 CE (Lettre à M. Dacier read 27 September)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Paris (Académie des Inscriptions et Belles-Lettres), France, with copies from Egypt"
+    },
+    "description": {
+     "original": "In 1822 Jean-François Champollion deciphers the Rosetta Stone's hieroglyphs, and ancient Egypt begins to speak again after fourteen silent centuries.",
+     "corrected": "In September 1822 Champollion shows that hieroglyphs record sounds, opening ancient Egyptian writing to modern readers."
+    }
+   },
+   "reason": "Region corrected from 'Egypt' to Paris (the Académie), with copies from Egypt; short description corrected (not from the Rosetta Stone alone).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Stone Speaks Again",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Champollion worked from copies, not the Rosetta Stone itself (in the British Museum since 1802); the key steps came from the Ptolemy cartouche, the Philae obelisk's Cleopatra and the Abu Simbel cartouches of Ramesses and Thutmose; Thomas Young's earlier work added; 'fourteen centuries' is about right (the last known hieroglyphic inscription is from 394 CE). Region narrowed to Paris (Académie des Inscriptions), with the copies from Egypt; date annotated.",
+  "check": [
+   "The fainting story and the 14 September date (from family tradition)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk of the Académie: the copies spread on a table, Ptolemy and Cleopatra, the Abu Simbel names that showed the system was Egyptian, Coptic as the key, Young in the audience of rumour, and the silence since 394; 'crack the Rosetta Stone' corrected.",
+  "original_sha256": "40449822342679213fc5536b226246e2c7b63885444785f425ff008f1cac4071",
+  "reviewed": "2026-12-06"
+ },
+ "2973": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1823 CE",
+     "corrected": "1823 CE (abdicated 19 March; crowned 21 July 1822)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Mexico City, with Veracruz and Casa Mata, Mexico"
+    },
+    "description": {
+     "original": "Agustín de Iturbide's short-lived Mexican empire collapses in 1823, and Mexico becomes a republic.",
+     "corrected": "Agustín de Iturbide's Mexican empire falls in March 1823, and Mexico becomes a federal republic in 1824."
+    }
+   },
+   "reason": "Region narrowed from 'Mexico' to Mexico City with Veracruz and Casa Mata; short description corrected (federal republic in 1824).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Emperor Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Iturbide did not crown himself (the president of Congress, Rafael Mangino, placed the crown); Congress did not flee at the end, it was dissolved by Iturbide in October 1822 and reinstated in March 1823, receiving his abdication; the republic took shape in 1823 to 1824. Region narrowed to Mexico City, with Veracruz and Casa Mata; date annotated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a deputy of Congress: the night of the sergeants' cries in May 1822, the coronation by Mangino with its warning, the dissolved Congress, Santa Anna and Casa Mata, the abdication before the restored Congress, and the execution at Padilla; 'crowned himself' and 'congress fled' corrected.",
+  "original_sha256": "dfd9498d1a2dd56161883edb3be51599e7aaedcf17ca5a55cb595eba308a5197",
+  "reviewed": "2026-12-06"
+ },
+ "2974": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1823 CE",
+     "corrected": "1823 CE (2 December)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington, DC (Congress), USA"
+    },
+    "description": {
+     "original": "In 1823 President Monroe warns Europe to stay out of the Americas — the Monroe Doctrine, backed by British sea power.",
+     "corrected": "On 2 December 1823 President Monroe's message to Congress warns Europe against new colonies in the Americas, a policy later called the Monroe Doctrine."
+    }
+   },
+   "reason": "Region corrected from 'America' to Washington, DC (Congress); short description corrected (a message to Congress; name given later).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Hands Off the Americas",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Monroe did not 'stand up' and speak; the annual message was sent in writing and read by clerks; the policy was drafted largely by John Quincy Adams; the US had a small navy, not 'no navy'; it was ignored at times (Falklands 1833, French Mexico 1860s) and only gained its name decades later, so 'held for a century' is softened. Region narrowed to Washington, DC (Congress); date annotated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a House clerk reading the message: the long written report, the few lines on colonisation buried in it, Adams' drafting, Canning's offer, and the British fleet behind it; 'stood up in December' and 'held for a century' corrected.",
+  "original_sha256": "5e3e301c95dfa384c620a2c1584d8f3e19992b77963eba5346b3e0cdb654cbca",
+  "reviewed": "2026-12-06"
+ },
+ "2975": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1824 CE",
+     "corrected": "1824 to 1826 CE (war declared 5 March 1824; Rangoon taken 11 May 1824; Yandabo 24 February 1826)"
+    },
+    "region": {
+     "original": "Burma",
+     "corrected": "Rangoon and the Irrawaddy valley, with Arakan and Assam, Kingdom of Ava (Burma)"
+    },
+    "description": {
+     "original": "In 1824 Britain invades Burma, beginning the long carving-up of Southeast Asia by colonial powers.",
+     "corrected": "In 1824 the East India Company goes to war with the Burmese kingdom of Ava, the first of three Anglo-Burmese wars."
+    }
+   },
+   "reason": "Date widened to 1824 to 1826; region narrowed from 'Burma' to Rangoon, the Irrawaddy, Arakan and Assam; short description corrected ('beginning the long carving-up' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Britain's First Burmese War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: this was not 'the first cut' of the colonial carving of Southeast Asia (Portuguese, Spanish and Dutch colonies were centuries older); disease killed most of the dead; Burma's own expansion into Arakan, Assam and Manipur caused the frontier clash; the treaty of Yandabo is added. Region narrowed to Rangoon and the Irrawaddy valley, with Arakan and Assam; date annotated.",
+  "check": [
+   "Total deaths in the British and Indian forces (about 15,000 often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Bengal sepoy: the sea crossing and caste fears, the empty town of Rangoon, the rains and fever, Bandula's attack and death, the river advance and the treaty; 'first cut of a long carving' corrected.",
+  "original_sha256": "d2c5986734296c89ff80566c396b5afb7f36707cae19d5914f6ba2b774905a02",
+  "reviewed": "2026-12-06"
+ },
+ "2976": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1824 CE",
+     "corrected": "1824 CE (7 May)"
+    },
+    "region": {
+     "original": "Vienna",
+     "corrected": "Kärntnertortheater, Vienna, Austrian Empire"
+    },
+    "description": {
+     "original": "Totally deaf, Beethoven conducts the 1824 premiere of his Ninth Symphony and its Ode to Joy — music's great hymn to brotherhood.",
+     "corrected": "On 7 May 1824 Beethoven, profoundly deaf, stands beside the conductor at the premiere of his Ninth Symphony and its choral Ode to Joy."
+    }
+   },
+   "reason": "Region narrowed from 'Vienna' to the Kärntnertortheater; short description corrected (stood beside the conductor; 'totally deaf' softened).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Ode to Joy",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Beethoven did not conduct alone; Michael Umlauf directed and the players followed him while Beethoven indicated tempos; the Unger story comes from later accounts that differ; 'stone deaf' softened to profoundly deaf. Region narrowed to the Kärntnertortheater, Vienna, Austrian Empire; date annotated.",
+  "check": [
+   "Exact moment when Caroline Unger turned Beethoven to the audience (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a violinist in the orchestra: the few rehearsals, Umlauf's instruction to follow him, Beethoven beating time beside him, Schiller's words, and the turn toward the applause; 'conducted his Ninth' corrected.",
+  "original_sha256": "4119fad231df17ff3dac4a2cab8a07bdef325d3a5c5cb0b7c99deeeb7da0a32a",
+  "reviewed": "2026-12-06"
+ },
+ "2977": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1824 CE",
+     "corrected": "1824 CE (9 December)"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Pampa de Quinua near Ayacucho, Peru"
+    },
+    "description": {
+     "original": "At Ayacucho in December 1824 Sucre destroys the last Spanish army in South America — three centuries of rule, finished.",
+     "corrected": "At Ayacucho on 9 December 1824 Sucre defeats and captures the viceroy of Peru, ending Spain's last large army in South America."
+    }
+   },
+   "reason": "Region narrowed from 'Peru' to the Pampa de Quinua near Ayacucho; short description corrected (last large army in South America; not the end of all Spanish rule).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Ayacucho Ends an Empire",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Spain's American empire did not end at Ayacucho (Cuba and Puerto Rico remained Spanish until 1898; Callao and Chiloé held out to January 1826); it was the last large royal army in South America, not in 'the Americas'; most soldiers on both sides were born in the Americas. Region narrowed to the Pampa de Quinua near Ayacucho, Peru; date annotated.",
+  "check": [
+   "Strengths of the two armies (about 5,800 patriots and 9,300 royalists by common counts; sources vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Peruvian soldier in Córdova's division: the cold plain, the royalists coming down the mountain, Córdova's charge, the viceroy wounded and captured, the capitulation, Callao and Cuba still in Spanish hands; 'Spain's American empire, gone' corrected.",
+  "original_sha256": "c503f5d70637647bd3fe39cb8826cfd3d383a61a286f9309102f9ebb67b35121",
+  "reviewed": "2026-12-06"
+ },
+ "2978": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1825 CE",
+     "corrected": "1825 to 1830 CE (began 20 July 1825; Diponegoro arrested 28 March 1830)"
+    },
+    "region": {
+     "original": "Java",
+     "corrected": "Yogyakarta (Tegalrejo, Selarong) and central Java, Dutch East Indies"
+    },
+    "description": {
+     "original": "In 1825 Prince Diponegoro launches the Java War against Dutch rule — five years of guerrilla warfare, the costliest colonial war of its age.",
+     "corrected": "In 1825 Prince Diponegoro begins the Java War against Dutch rule, a five-year war that costs perhaps two hundred thousand Javanese lives."
+    }
+   },
+   "reason": "Date widened to 1825 to 1830; region narrowed from 'Java' to Yogyakarta and central Java; short description corrected (death toll hedged).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Prince Who Defied an Empire",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the immediate trigger was the road staked across Tegalrejo and its graves; the revolt drew on Islam and the Ratu Adil prophecy; the ending by arrest during negotiations in 1830 added; 'costliest colonial war they'd known' kept for the Dutch in the East Indies to that date; deaths are estimates; 'jungle' replaced by the hills, caves and rice country of central Java. Region narrowed to Yogyakarta (Tegalrejo, Selarong) and central Java; date annotated.",
+  "check": [
+   "Javanese death toll (about 200,000 is a common estimate)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a santri in Diponegoro's following: the road through the graves, the burning of Tegalrejo, the cave at Selarong, the Just King, the forts closing in, the arrest at Magelang and the exile; 'a kris in every loyal hand' and 'jungle' adjusted.",
+  "original_sha256": "606a1df569f6d6379e34f63fcd953638dcbef0f49461d7d7e50f47a18be12400",
+  "reviewed": "2026-12-06"
+ },
+ "2979": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1825 CE",
+     "corrected": "1825 CE (independence 6 August; named 11 August)"
+    },
+    "region": {
+     "original": "Bolivia",
+     "corrected": "Chuquisaca (today Sucre), Upper Peru (today Bolivia)"
+    },
+    "description": {
+     "original": "In 1825 Upper Peru declares independence and names itself Bolivia after Simón Bolívar — a nation named for a living liberator.",
+     "corrected": "In August 1825 Upper Peru declares independence and names itself after Simón Bolívar."
+    }
+   },
+   "reason": "Region narrowed from 'Bolivia' to Chuquisaca (today Sucre), Upper Peru; short description corrected ('only country named for a living man' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "A Continent Names a Country",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the claim that Bolivia is 'the only' country named for a living man is false (the Philippines were named for Prince Philip in 1543, Mauritius for Maurice of Nassau); the declaration of 6 August and the naming of 11 August are separate; the 1809 juntas and the guerrilla war added. Region narrowed to Chuquisaca (today Sucre), Upper Peru; date annotated.",
+  "check": [
+   "Attribution of the 'Romulus, Rome' line to Manuel Martín Cruz (traditional)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chuquisaca law student: the assembly in the university chapel, the choice not to join Lima or Buenos Aires, the naming to win Bolívar's favour, the guerrilla dead and the Indigenous majority unheard; 'the only one on earth' corrected.",
+  "original_sha256": "7fdff88c0b06d2861fef8bddd458a7321e9791a399521637431c465b08c3cf57",
+  "reviewed": "2026-12-06"
+ },
+ "2980": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1825 CE",
+     "corrected": "1825 CE (27 September)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Shildon, Darlington and Stockton-on-Tees, County Durham, England"
+    },
+    "description": {
+     "original": "In September 1825 Stephenson's Locomotion No. 1 hauls the first public railway train on the Stockton and Darlington line — the railway age begins.",
+     "corrected": "On 27 September 1825 Locomotion No. 1 hauls the opening train of the Stockton and Darlington Railway, the first public railway to use steam locomotives."
+    }
+   },
+   "reason": "Region narrowed from 'England' to Shildon, Darlington and Stockton; short description corrected (first public railway to use steam locomotives).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Iron Horse Goes Public",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the line was the first public railway to use steam locomotives, not the first public railway; passenger numbers are estimates (about 450 to 600) and most rode on wagons; speed reached about 12 to 15 miles an hour on parts of the run; horses still pulled most passenger coaches for years. Region narrowed to Shildon, Darlington and Stockton-on-Tees, County Durham; date annotated.",
+  "check": [
+   "Number of people carried on the opening train (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a collier's son on the coal wagons: the ropes at Brusselton, the engine at Shildon, Stephenson at the controls, the horseman with a flag ahead, the crowds and cannon at Stockton, and the horses still pulling coaches; 'first public railway' and 'six hundred passengers' adjusted.",
+  "original_sha256": "30d69b5f5731b8f73eb71eb7017b016dd436b63cf517acafc9aeeeb87823a429",
+  "reviewed": "2026-12-06"
+ },
+ "2981": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1825 CE",
+     "corrected": "1825 CE (14 December Julian, 26 December Gregorian)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Senate Square, Saint Petersburg, Russian Empire"
+    },
+    "description": {
+     "original": "In December 1825 young Russian officers rise for a constitution in St. Petersburg; the Decembrist revolt is crushed and its leaders hanged or exiled.",
+     "corrected": "In December 1825 officers lead troops onto Senate Square in St Petersburg for a constitution; Nicholas I's guns end the Decembrist revolt."
+    }
+   },
+   "reason": "Region narrowed from 'Russia' to Senate Square, Saint Petersburg; date annotated with both calendars; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Decembrists' Doomed Dawn",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the revolt was not a 'dawn' event; troops stood from morning until the guns fired in the late afternoon; 'couldn't cope' replaced by the real problem of leaderless waiting (Trubetskoy never came); 'Russia's first revolution' softened; more than 100 were sentenced (about 120). Region narrowed to Senate Square, Saint Petersburg, with the Chernigov rising in Ukraine; date annotated with both calendars.",
+  "check": [
+   "Number killed on Senate Square (estimates range from under one hundred to over a thousand)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a guardsman on Senate Square: the officers' speeches, the oath refused, Constantine and Constitution, the missing leader, Miloradovich shot, the long cold wait, the canister at dusk, the ice of the Neva, the hangings and Siberia; 'couldn't cope' and 'dawn' corrected.",
+  "original_sha256": "a55c8c79d6a147555d3e7e4f615b52bd9093db6db10332bfbe2ceb358af65ac8",
+  "reviewed": "2026-12-06"
+ },
+ "2982": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1826 CE",
+     "corrected": "1826 CE (night of 10 April Julian, 22 April Gregorian)"
+    },
+    "region": {
+     "original": "Greece",
+     "corrected": "Missolonghi (Mesolongi) and its lagoon, western Greece"
+    },
+    "description": {
+     "original": "Starving Missolonghi falls to the Turks in 1826, and its doomed midnight breakout becomes Greece's sacred national legend.",
+     "corrected": "On the night of 10 April 1826 the starving people of Missolonghi try to break out through the Ottoman and Egyptian lines; most are killed or captured."
+    }
+   },
+   "reason": "Region narrowed from 'Greece' to Missolonghi and its lagoon; date annotated with both calendars; short description corrected (Ottoman and Egyptian lines).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Missolonghi's Last Stand",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the besiegers were Ottoman and Egyptian; the breakout was betrayed and the relief failed; survivors are estimated at about 1,000 to 1,500 or more of some 7,000; many women and children were enslaved; the powder-store explosions added. Region narrowed to Missolonghi (Mesolongi) and its lagoon, western Greece; date annotated with both calendars.",
+  "check": [
+   "Number who attempted the Exodus and number who survived (sources differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman survivor: the hunger, the grass and leather eaten, the three columns, the wooden bridges over the ditch, the cry to turn back, the ambush on the mountain, the explosions in the town, Byron's grave, and the women sold; 'out of powder' and 'most died before the sun' adjusted.",
+  "original_sha256": "cd19bea59fa97b9e1e5b4a120ee9c4fc4aadcd2d2992fc892f1965a8e1e0a88b",
+  "reviewed": "2026-12-06"
+ },
+ "2983": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1826 CE",
+     "corrected": "1826 CE (4 July)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Monticello, near Charlottesville, Virginia, and Peacefield, Quincy, Massachusetts, USA"
+    },
+    "description": {
+     "original": "On July 4, 1826 — fifty years to the day after independence — John Adams and Thomas Jefferson die within hours of each other.",
+     "corrected": "On 4 July 1826, fifty years after the Declaration of Independence, Thomas Jefferson and John Adams die within hours of each other."
+    }
+   },
+   "reason": "Region corrected from 'America' to Monticello and Peacefield; short description kept close to the original.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Two Founders Die on the Fourth",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: neither died 'at dawn'; Jefferson died about 12:50 pm and Adams about 6 pm; 'Thomas Jefferson survives' is reported by family accounts, with variants; Jefferson's reported question 'Is it the Fourth?' added; the Monticello sale of January 1827 added. Region narrowed to Monticello, Virginia, and Peacefield, Quincy, Massachusetts; date annotated.",
+  "check": [
+   "Exact wording of Adams's last words (accounts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a post rider: the Jubilee preparations, the news from Virginia meeting the news from Massachusetts, the reported last words, the sermons on Providence, and the sale at Monticello; 'at dawn' corrected.",
+  "original_sha256": "4af3f2b071be5b4d1ffcb51760780e0da45ea08f807625ce8f2fe5cdca16ccdb",
+  "reviewed": "2026-12-06"
+ },
+ "2984": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1826 CE",
+     "corrected": "c. 1826 to 1827 CE (usually given as 1826)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Le Gras, Saint-Loup-de-Varennes, near Chalon-sur-Saône, Burgundy, France"
+    },
+    "description": {
+     "original": "In 1826 Niépce fixes the first permanent photograph — a blurry rooftop view exposed for eight hours — and the age of captured light begins.",
+     "corrected": "In about 1826 Niépce fixes a view from his window at Le Gras on a bitumen-coated plate, the oldest surviving camera photograph."
+    }
+   },
+   "reason": "Date hedged (about 1826 to 1827); region narrowed from 'France' to Le Gras near Chalon-sur-Saône; short description corrected (exposure time removed as uncertain).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The First Photograph",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the date is given as 1826 or 1827; the exposure, traditionally eight hours, may have lasted days; the image was not 'developed' but revealed by washing away unhardened bitumen with solvent; the camera was set at an upstairs window of his house, not a workshop. Region narrowed to Le Gras, Saint-Loup-de-Varennes, near Chalon-sur-Saône, Burgundy; date hedged.",
+  "check": [
+   "Exposure time (eight hours traditionally; several days in modern reconstructions)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant at Le Gras: the box at the upstairs window, the asphalt on pewter, the waiting through days, the lavender oil wash, the faint roofs and pear tree, and the later fame; 'eight hours' hedged and 'develop out of the morning's rays' corrected.",
+  "original_sha256": "69abbb7c088faa9b8d19ae78cde8604ec84b7ae1e19cf13ddaeecfff8549fea4",
+  "reviewed": "2026-12-06"
+ },
+ "2985": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1827 CE",
+     "corrected": "1827 CE (experiments 1825 to 1826)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Cologne and Berlin, Kingdom of Prussia"
+    },
+    "description": {
+     "original": "In 1827 Georg Ohm publishes his law of electric current — V=IR — the quiet foundation of the entire electrical age.",
+     "corrected": "In 1827 Georg Ohm publishes his mathematical law relating current, voltage and resistance in a circuit."
+    }
+   },
+   "reason": "Region narrowed from 'Germany' to Cologne and Berlin, Prussia; short description corrected ('V=IR' is later notation).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Ohm's Quiet Law",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Ohm's decisive measurements used a thermocouple, not a galvanic cell, because batteries were unsteady; 'V=IR' is modern notation; he published in Berlin while on leave from Cologne; his reception was mixed and partly hostile before the Copley Medal of 1841. Region narrowed to Cologne and Berlin, Prussia; date annotated.",
+  "check": [
+   "How hostile the early German reception was (historians such as Caneva argue it is often exaggerated)",
+   "Who called the theory 'a web of naked fancies' (the phrase is often quoted; attribution uncertain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a pupil in Cologne: the borrowed hours after lessons, wires of different lengths, the needle on its thread, the change to a thermocouple of ice and boiling water, the Fourier analogy, the book in Berlin, the mixed reception and the lost post; 'galvanic cell' and 'V=IR' corrected.",
+  "original_sha256": "0ff9b54a88e47601c7013bf0ddd970bbd7f996226e31ee658a84f50819eab320",
+  "reviewed": "2026-12-06"
+ },
+ "2986": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1827 CE",
+     "corrected": "c. 1807 to late 1830s CE (Hongi Hika's main campaigns 1821 to 1823; wounded 1827)"
+    },
+    "region": {
+     "original": "New Zealand",
+     "corrected": "North Island of Aotearoa New Zealand (Bay of Islands, Tāmaki, Waikato, Rotorua)"
+    },
+    "description": {
+     "original": "In the 1820s Hongi Hika's musket-armed warriors sweep New Zealand's North Island in the bloodiest of the Musket Wars.",
+     "corrected": "In the 1820s Hongi Hika's musket-armed Ngāpuhi war parties raid far down New Zealand's North Island in the Musket Wars."
+    }
+   },
+   "reason": "Date widened to about 1807 to the late 1830s; region narrowed from 'New Zealand' to the North Island; short description corrected ('bloodiest' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Musket Wars Rage",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the wars ran from about 1807 or 1818 into the late 1830s, and Hongi Hika's main campaigns were 1821 to 1823 (in 1827 he was shot at Whangaroa); his muskets were bought in Sydney with gifts received in England; death tolls (about 20,000 often cited) are uncertain and debated; 'tribal wars' replaced by iwi and hapū. Region narrowed to the North Island of Aotearoa New Zealand (Bay of Islands, Tāmaki, Waikato, Rotorua); date widened.",
+  "check": [
+   "Number of muskets Hongi Hika brought home (often given as about 300; uncertain)",
+   "Overall death toll of the Musket Wars"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Ngāpuhi warrior: Hongi's return from England through Sydney, the old grievances, the canoes going south, Mauinaina and Matakitaki, the potatoes that fed the war parties, utu, captives, and Hongi's wound at Whangaroa; 'bloodiest tribal wars ever saw' replaced.",
+  "original_sha256": "5499e3338f3865a3fe647f429506fb3fe9ed0ca32c1bd772aeab5caf33183345",
+  "reviewed": "2026-12-06"
+ },
+ "2987": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1827 CE",
+     "corrected": "1827 CE (20 October)"
+    },
+    "region": {
+     "original": "Greece",
+     "corrected": "Navarino Bay (Pylos), south-west Peloponnese, Greece"
+    },
+    "description": {
+     "original": "In October 1827 the allied British, French, and Russian fleets annihilate the Ottoman navy at Navarino, sealing Greek independence.",
+     "corrected": "On 20 October 1827 British, French and Russian ships destroy the Ottoman-Egyptian fleet at Navarino, a turning point toward Greek independence."
+    }
+   },
+   "reason": "Region narrowed from 'Greece' to Navarino Bay (Pylos); short description corrected ('sealing Greek independence' softened).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Navarino's Guns Free Greece",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the allies entered to enforce an armistice, and how the battle began is disputed; 'sealing Greek independence' overstates (independence came through the London Protocol of 1830 after the Russo-Turkish War, with borders in 1832); ship counts and losses are estimates. Region narrowed to Navarino Bay (Pylos), south-west Peloponnese; date annotated.",
+  "check": [
+   "Number of Ottoman and Egyptian ships present and destroyed (sources give about 78 to 90 present and about 60 lost)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a powder boy on the Asia: entering the bay to enforce an armistice, the anchored horseshoe, the fireship and the shots at the boat, four hours broadside to broadside, the burning fleet, and the 'untoward event'; 'sealing' freedom softened.",
+  "original_sha256": "eba6ddce7257110fc1b5c2b9171e0464d8caf4626c84e6bf73a373aafb833cf3",
+  "reviewed": "2026-12-06"
+ },
+ "2988": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "America",
+     "corrected": "New Haven, Connecticut, and New York (publisher), USA"
+    },
+    "description": {
+     "original": "Noah Webster publishes his American Dictionary in 1828, giving American English its own spelling and swagger.",
+     "corrected": "Noah Webster publishes his American Dictionary of the English Language in 1828, with about seventy thousand entries and American spellings."
+    }
+   },
+   "reason": "Region corrected from 'America' to New Haven and New York; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Webster's American Words",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Webster's spellings such as color and center were introduced in his earlier works (1806 and before) and some were already English variants; the dictionary was published in New York and finished in Cambridge, England; many radical spellings failed; his etymologies are unreliable. Region narrowed to New Haven, Connecticut, and New York; date annotated.",
+  "check": [
+   "Where Webster proposed 'tung' (usually cited from the 1806 Compendious Dictionary; check the page before quoting)",
+   "Whether skunk, chowder and caucus are first-time dictionary entries in 1828 (commonly cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a printer's apprentice: the old man's long years at his round table, the trip to Europe, seventy thousand words, the American words and spellings, the Bible in the definitions, the poor sales and the later fame; 'twenty years at his desk' kept as approximate, 'a sovereign nation' line replaced.",
+  "original_sha256": "fe32751962e2da1148bf05c4dc4e419cbc9c9de756dc112b56013a53be960d60",
+  "reviewed": "2026-12-06"
+ },
+ "2989": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1828 CE",
+     "corrected": "1828 CE (about 22 to 24 September)"
+    },
+    "region": {
+     "original": "Southern Africa",
+     "corrected": "kwaDukuza (today KwaDukuza), Zulu kingdom (today KwaZulu-Natal, South Africa)"
+    },
+    "description": {
+     "original": "Shaka is murdered by his half-brothers in 1828, but the Zulu kingdom he built marches on.",
+     "corrected": "In September 1828 Shaka is killed at kwaDukuza by his half-brothers Dingane and Mhlangana, and the Zulu kingdom passes to Dingane."
+    }
+   },
+   "reason": "Region narrowed from 'Southern Africa' to kwaDukuza; date annotated; short description corrected (Mhlangana named, Dingane succeeds).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Lion Is Slain",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Shaka was killed in the late afternoon or evening, not 'in the night', by Dingane, Mhlangana and the attendant Mbopha; Zulu custom was burial, not funeral fires; the exact day (22 to 24 September) is uncertain; the army was away in the north. Region narrowed to kwaDukuza (today KwaDukuza), KwaZulu-Natal; date annotated.",
+  "check": [
+   "Exact day of the killing (22, 23 or 24 September 1828)",
+   "Details of the burial (tradition says in a grain pit at kwaDukuza)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a servant at kwaDukuza: the army away and hungry in the north, the mourning for Nandi remembered, the visitors in the evening, the brothers and Mbopha with their spears, the body left overnight, the burial, and the kingdom continuing under Dingane; 'funeral fires' and 'in the night' corrected.",
+  "original_sha256": "92bca776414ef055ab2b35dd09c44d464f9f0a5766bf14a7ed8961c3ef22cf2e",
+  "reviewed": "2026-12-06"
+ },
+ "2990": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1828 CE",
+     "corrected": "1828 CE (election October to December 1828; inauguration 4 March 1829)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington, DC (the White House), USA"
+    },
+    "description": {
+     "original": "Andrew Jackson wins the presidency in 1828, bringing the frontier and the common man to power in America.",
+     "corrected": "Andrew Jackson defeats John Quincy Adams in 1828, and his inauguration in March 1829 brings a crowd into the White House."
+    }
+   },
+   "reason": "Date annotated (election 1828, inauguration 1829); region corrected from 'America' to Washington, DC; short description corrected ('common man' claim removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Old Hickory Takes the White House",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Jackson was a wealthy planter and slaveholder, not simply a 'common man'; the election ran October to December 1828 and the inauguration was in March 1829; accounts of the White House being 'trashed' come partly from opponents and may be exaggerated; Rachel's death and Indian removal added. Region narrowed to Washington, DC (the White House), with the states' polls; date annotated.",
+  "check": [
+   "Extent of damage at the White House reception (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a free Black waiter at the reception: the election, Rachel's death and the black armband, the crowd at the Capitol, the crush in the East Room, the punch carried onto the lawn, the President's escape, and what 'the people' meant; 'the common folk came with the clan' replaced.",
+  "original_sha256": "306827ebf76fd975f3a767c5168486694495c5347ec00df23af8343d4c6c6dc6",
+  "reviewed": "2026-12-06"
+ },
+ "2991": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Catholics Get the Vote",
+     "corrected": "Catholics Win Seats in Parliament"
+    },
+    "date": {
+     "original": "1829 CE",
+     "corrected": "1829 CE (royal assent 13 April; Clare election July 1828)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Westminster, London, and County Clare, Ireland, United Kingdom"
+    },
+    "description": {
+     "original": "The Catholic Emancipation Act of 1829 lets Catholics sit in Parliament, ending three centuries of political exclusion in Britain.",
+     "corrected": "The Catholic Relief Act of 1829 lets Catholics sit in Parliament and hold most offices, while raising the Irish county franchise."
+    }
+   },
+   "reason": "Title changed from 'Catholics Get the Vote' (Irish Catholics had voted since 1793; the 1829 act let them sit in Parliament and raised the Irish franchise); region narrowed from 'Britain' to Westminster and County Clare; short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Catholics Win Seats in Parliament",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the title 'Catholics Get the Vote' is wrong; Irish Catholic freeholders had voted since 1793, and the 1829 measures actually took the vote from most small Catholic tenants by raising the Irish county franchise to £10; the Act let Catholics sit in Parliament and hold most offices. Title changed and poem rewritten. Also: 'three centuries of exclusion' depends on which laws are counted (from the 1550s or the Test Act of 1678). Region narrowed to Westminster, London, and County Clare, Ireland; date annotated.",
+  "check": [
+   "Size of the Irish county electorate before and after 1829 (about 216,000 and about 37,000 are often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Clare forty-shilling freeholder: the penny a month, the Clare election against the landlord's man, O'Connell's victory, the Duke's surrender in London, and the price, the poor man's vote taken away; title changed from 'Catholics Get the Vote'.",
+  "original_sha256": "9313020bcaef4d635b1fe69cc56a092c83edfb0312fafd8a7a201caef56fa402",
+  "reviewed": "2026-12-06"
+ },
+ "2992": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1829 CE",
+     "corrected": "1829 CE (6 to 14 October)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Rainhill, Lancashire (today Merseyside), on the Liverpool and Manchester Railway, England"
+    },
+    "description": {
+     "original": "Stephenson's Rocket wins the 1829 Rainhill Trials at thirty miles an hour — the locomotive has definitively arrived.",
+     "corrected": "Stephenson's Rocket is the only engine to complete the Rainhill Trials in October 1829, winning the choice of locomotives for the Liverpool and Manchester Railway."
+    }
+   },
+   "reason": "Region narrowed from 'England' to Rainhill on the Liverpool and Manchester line; short description corrected (about 12 mph average, 30 mph light).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "The Rocket Wins the Race",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: one of the five entrants was horse-powered; Rocket averaged about 12 mph on the trial with its load, reaching about 30 mph only when running light; Novelty was faster at first but broke down; the original's last line ('travel by and by') did not make sense and is replaced. Region narrowed to Rainhill, Lancashire (today Merseyside), on the Liverpool and Manchester line; date annotated.",
+  "check": [
+   "Rocket's top speed at the trials (reported between about 24 and 30 mph)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a weaver in the crowd: the grandstand and the bands, the five machines including a horse on a treadmill, Novelty's speed and breakdown, Rocket's steady runs, and the death of Huskisson a year later; 'thirty miles an hour, the ultimate test' and 'travel by and by' corrected.",
+  "original_sha256": "fd43c11d78e86aeec96ff6d9a0e20499c6acea5442c5851e97598f242e3f1634",
+  "reviewed": "2026-12-06"
+ },
+ "2993": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1829 CE",
+     "corrected": "1829 CE (system devised about 1824)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Royal Institution for Blind Youth, Paris, France"
+    },
+    "description": {
+     "original": "In 1829 blind fifteen-year-old Louis Braille publishes his raised-dot alphabet, opening books to blind readers forever.",
+     "corrected": "In 1829 Louis Braille, then twenty, publishes the six-dot reading and writing code he devised as a teenager."
+    }
+   },
+   "reason": "Date annotated (system about 1824); region narrowed from 'France' to the Royal Institution for Blind Youth, Paris; short description corrected (twenty when published, not fifteen).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2954-2993 (delegated run)"
+  },
+  "title": "Dots That Let the Blind Read",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Braille was fifteen when he developed the system (about 1824) but twenty when he published it in 1829; he did not 'turn Barbier's dots upside down' but reduced a twelve-dot sound code to a six-dot spelling code readable under one fingertip; the military origin of Barbier's code is poorly documented; official adoption came only in 1854. Region narrowed to the Royal Institution for Blind Youth, Paris; date annotated.",
+  "check": [
+   "The book-burning episode at the institution in the 1840s (reported by several biographers; details vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a blind girl at the institution: the heavy raised-letter books, Barbier's long sound code, the young teacher's six dots under one finger, writing for the first time with slate and stylus, music, and the directors' resistance; 'fifteen' placed correctly and 'turned its dots upside down' corrected.",
+  "original_sha256": "b4e5ea658a26cc29d757b11976fc0e1d0ff4d9d2ef9aa264921a7bc7d5fe2c36",
+  "reviewed": "2026-12-06"
  }
 }
