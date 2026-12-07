@@ -5329,5 +5329,1271 @@
   "poem_change": "Rewritten from a powder boy on the Victory's lower deck: the slow approach under fire, the signal read out by the officers, breaking the line astern of the French flagship, the Redoutable alongside, the admiral carried down past the guns, the cheer for each enemy ship that struck, and the storm that followed; 'split them like a wedge through pine' and 'ruled the waves from that day on' replaced.",
   "original_sha256": "74218ac4293f6f21494932ff8a732cf1af620b032ffb36f75ec63668b1384821",
   "reviewed": "2026-12-06"
+ },
+ "2914": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1805 CE",
+     "corrected": "1805 CE (2 December)"
+    },
+    "region": {
+     "original": "Moravia",
+     "corrected": "Austerlitz (Slavkov u Brna) and the Pratzen Heights, near Brno, Moravia, Austrian Empire"
+    },
+    "description": {
+     "original": "Napoleon crushes the Austrian and Russian armies at Austerlitz in December 1805 — his most tactically perfect victory, fought in a single winter day.",
+     "corrected": "On 2 December 1805 Napoleon defeats the Austrian and Russian armies at Austerlitz by giving up the Pratzen Heights and then retaking them out of the morning mist."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Sun of Austerlitz",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'exactly as he planned' overstates Napoleon's foresight (the sun breaking through the mist became a legend, and the outcome owed much to allied errors and Davout's defence); allied strength about 85,000 is a common estimate (some give 90,000). 'Most perfect battle' marked as a judgement. Region narrowed to Austerlitz (Slavkov u Brna) near Brno; date annotated.",
+  "check": [
+   "Exact allied strength (estimates about 85,000 to 90,000)",
+   "Number of allied soldiers drowned in the Satschan ponds (the legend of thousands is not supported; probably very few)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier in Soult's corps waiting in the mist below the Pratzen: the abandoned heights, the climb into the sun, the allied army split, the retreat across the ponds; 'exactly as he planned' and 'most perfect' softened.",
+  "original_sha256": "2672de1491bda250a7d6c0ce0818bcad83dbbb9650c976ccbe68c7fa8e7b400b",
+  "reviewed": "2026-12-06"
+ },
+ "2915": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1806 CE",
+     "corrected": "1806 CE (probably early 1806; expedition from the Gambia 1805)"
+    },
+    "region": {
+     "original": "West Africa",
+     "corrected": "Bussa rapids on the Niger River (today Nigeria), with the route from the Gambia and Sansanding"
+    },
+    "description": {
+     "original": "Explorer Mungo Park drowns in the Niger rapids in 1806 on his second expedition, and Africa's interior keeps its secrets a while longer.",
+     "corrected": "Mungo Park's second Niger expedition ends at the Bussa rapids, probably in early 1806, when his boat is attacked and grounded and he drowns."
+    }
+   },
+   "reason": "Region narrowed from 'West Africa' to the Bussa rapids on the Niger; date hedged (probably early 1806); short description corrected (boat attacked and grounded; 'Africa keeps its secrets' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Mungo Park's Last River",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Park did not simply fall to the rapids; by his guide's account the boat was attacked from the banks and grounded, and the men drowned trying to escape. 'Africa kept its secret' rewritten: the river's course was known to Africans, a riddle only to Europeans. Date hedged (early 1806 is usual); region narrowed to the Bussa rapids on the Niger.",
+  "check": [
+   "Exact date of Park's death (rests on Amadi Fatouma's later account)",
+   "Whether Park fired on canoes before Bussa (reported by Amadi Fatouma only)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a boatman of Bussa: the strange boat that paid no dues, the shots on the river, the rocks, the drowning; the European 'secret' replaced by the river's long-known course.",
+  "original_sha256": "d82afea0a662466a18b020e428ab62d4acc7a598eb6a19df8b5bf3ab76a52f0b",
+  "reviewed": "2026-12-06"
+ },
+ "2916": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1806 CE",
+     "corrected": "1806 CE (6 August; Confederation of the Rhine signed 12 July)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Vienna (Am Hof) and the German lands of the Holy Roman Empire"
+    },
+    "description": {
+     "original": "In 1806 Napoleon dissolves the thousand-year-old Holy Roman Empire, and Francis II becomes simply Emperor of Austria — Germany's map is redrawn forever.",
+     "corrected": "Under pressure from Napoleon, Francis II lays down the imperial crown on 6 August 1806 and declares the Holy Roman Empire dissolved, keeping the title Emperor of Austria."
+    }
+   },
+   "reason": "Region narrowed from 'Germany' to Vienna and the Empire's German lands; date annotated; short description corrected (Francis declared the dissolution; 'Germany's map redrawn forever' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "An Empire a Thousand Years Old Ends",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Napoleon forced it by ultimatum and the Confederation of the Rhine, but Francis himself declared the Empire dissolved; nothing went 'in flames'. 'Germany begin to be itself' corrected (unification came in 1871, without Austria). 'A thousand years' hedged (800 or 962). Region narrowed to Vienna and the Empire's German lands; date annotated.",
+  "check": [
+   "Whether the herald read the declaration from the Church of the Nine Choirs of Angels (Am Hof) on 6 August (widely reported; worth a primary check)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk of the imperial courts in Vienna: the ultimatum, the princes leaving, the herald's reading, the files of unfinished lawsuits; 'Napoleon's signature' and 'gone in flames' corrected, the age of the Empire hedged.",
+  "original_sha256": "1dbfa47e9ecfa6335ed48189c38b69794179600d9c94f7bd25d0beb5e13f87a2",
+  "reviewed": "2026-12-06"
+ },
+ "2917": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1806 CE",
+     "corrected": "1806 CE (14 October; French in Berlin 27 October)"
+    },
+    "region": {
+     "original": "Prussia",
+     "corrected": "Jena and Auerstedt, Thuringia (Saxe-Weimar), with Berlin, Prussia"
+    },
+    "description": {
+     "original": "At Jena-Auerstedt in 1806 Napoleon's army destroys the famed Prussian military machine in a single day, and French troops march into Berlin.",
+     "corrected": "On 14 October 1806 Napoleon wins at Jena while Davout's single corps beats the main Prussian army at Auerstedt, and French troops reach Berlin within two weeks."
+    }
+   },
+   "reason": "Region narrowed from 'Prussia' to Jena and Auerstedt, Thuringia, with Berlin; short description corrected (two battles; Davout at Auerstedt).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Jena Shatters an Army",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: there were two battles, and Davout's corps beat the main Prussian army at Auerstedt while Napoleon fought the smaller force at Jena; the war went on into 1807. 'Powdered wigs' softened (powdered hair and queues were still worn); 'eighteen-century' typo removed. Region narrowed to Jena and Auerstedt, Thuringia (Saxony-Weimar), with Berlin; date annotated.",
+  "check": [
+   "Prussian strength at Auerstedt (about 60,000 to 63,000 in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Prussian lieutenant at Auerstedt: the fog, Davout's squares, Brunswick's wound, the double defeat, the surrendering fortresses and the French in Berlin; 'one battle' corrected to two.",
+  "original_sha256": "17eb3c599bb0d5ec24161e5aba1ac1e35e8f334aeea92f8b0db020ab8f60d04c",
+  "reviewed": "2026-12-06"
+ },
+ "2918": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1807 CE",
+     "corrected": "1807 CE (Commons vote 23 February; royal assent 25 March; in force 1 May)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Westminster, London, Britain"
+    },
+    "description": {
+     "original": "After twenty years of William Wilberforce's campaigning, Parliament abolishes the slave trade across the British Empire in 1807.",
+     "corrected": "In 1807, after twenty years of campaigning by Wilberforce, Clarkson, Equiano and many others, Parliament abolishes the British slave trade, though slavery itself continues."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Trade in Humans Outlawed",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Commons vote (283 to 16) was on 23 February 1807, after the Lords passed the bill; 'a Parliament that laughed' softened; the Act ended the British trade, not slavery, and illegal trading continued. Abolitionists beyond Wilberforce and Black campaigners named. Region narrowed to Westminster, London; date annotated.",
+  "check": [
+   "Whether Wilberforce wept during the cheering (reported in contemporary and family accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Black Londoner in the Commons gallery: the years of defeated motions, the petitions, Equiano's book, the vote of 283 to 16, and the knowledge that the chains remain; 'the dark cracked light' kept in spirit.",
+  "original_sha256": "dc354700e75891ab777faf330465061b13af91d7b766c0f453dd8ea30069b1af",
+  "reviewed": "2026-12-06"
+ },
+ "2919": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1807 CE",
+     "corrected": "1807 CE (raft meeting 25 June; treaties 7 and 9 July)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Niemen River at Tilsit, East Prussia (today Sovetsk, Russia)"
+    },
+    "description": {
+     "original": "Napoleon and Tsar Alexander I meet on a raft at Tilsit in 1807 and divide Europe's future between them.",
+     "corrected": "Napoleon and Tsar Alexander I meet on a raft on the Niemen at Tilsit in June 1807, and the treaties that follow make Russia France's ally and halve Prussia."
+    }
+   },
+   "reason": "Region corrected from 'Russia' to the Niemen at Tilsit, East Prussia (today Sovetsk, Russia); short description corrected ('divide Europe's future' softened).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Two Emperors on a Raft",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'agreed to everything the Frenchman drew' overstated (Russia lost little and gained a free hand against Sweden and the Ottomans; historians debate who outplayed whom); the Prussian king waited on the bank and Prussia lost about half its lands. Region corrected from 'Russia' to the Niemen at Tilsit, East Prussia (today Sovetsk, Russia); date annotated.",
+  "check": [
+   "Length of the first raft meeting (about two hours in most accounts; some say less)",
+   "The rose story of Queen Louise and Napoleon (an often-told anecdote; treat as tradition)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Prussian ferryman on the Tilsit bank: the raft pavilion, the two emperors alone, the Prussian king waiting in the rain, the queen's plea and the halved kingdom; 'Alexander agreed to everything' softened.",
+  "original_sha256": "da95fbccf6232577e228390a31f1dc9022786b79366bf4a1aff8b25b00df22d1",
+  "reviewed": "2026-12-06"
+ },
+ "2920": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1807 CE",
+     "corrected": "1807 CE (left New York 17 August)"
+    },
+    "region": {
+     "original": "New York",
+     "corrected": "Hudson River from New York City to Albany, New York, USA"
+    },
+    "description": {
+     "original": "Robert Fulton's steamboat Clermont powers up the Hudson in 1807, proving steam can beat wind and current — the age of steam travel begins.",
+     "corrected": "In August 1807 Robert Fulton's North River Steam Boat, later called the Clermont, steams from New York to Albany and starts the first lasting commercial steamboat service."
+    }
+   },
+   "reason": "Short description corrected (not the first steamboat; the first lasting commercial service; official name North River Steam Boat).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Steamboat That Beat the River",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: it was not the first steamboat (Fitch, Symington and others came earlier) but the first commercially lasting service; 'Fulton's Folly' comes mostly from later accounts; 'sail and oar were done' corrected (sail remained dominant at sea for decades); the boat's official name was the North River Steam Boat. Region narrowed to the Hudson from New York City to Albany; date annotated.",
+  "check": [
+   "Exact running times (Fulton's letter gives about 32 hours up, 30 back; times at Clermont vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Hudson sloop captain becalmed under the Highlands: the smoking boat, the paddle wheels, the overnight stop at Clermont, the paying passengers; 'Fulton's Folly' hedged and 'sail was done' corrected.",
+  "original_sha256": "2b4db09430b34842f6d6868f83f425df7ea335cc4899dcc12e15ceb4e47a2747",
+  "reviewed": "2026-12-06"
+ },
+ "2921": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1807 CE",
+     "corrected": "1807 CE (potassium about 6 October; Bakerian Lecture 19 November)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Royal Institution, Albemarle Street, London, England"
+    },
+    "description": {
+     "original": "In 1807 Humphry Davy uses electric current to isolate potassium from potash, opening the age of electrochemistry and a flood of new elements.",
+     "corrected": "In 1807 Humphry Davy uses a large battery to isolate potassium and then sodium from moistened potash and soda, founding electrochemistry."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Davy's Electric Fire",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Davy used moistened (not dry) potash and a large voltaic battery in the Royal Institution laboratory; the elements came from potash and soda, not 'out of the air'; the day (about 6 October) rests on his notebook. Sodium and the 1808 metals added. Region narrowed to the Royal Institution, Albemarle Street, London; date annotated.",
+  "check": [
+   "Exact day of the potassium experiment (6 October 1807 from the notebook, as usually cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lecture-goer at the Royal Institution: the battery in the basement, the moistened potash, the silver beads that burn on water, the cousin's account of Davy dancing; 'out of the air' corrected.",
+  "original_sha256": "bdaf9cb3bd435168a58ebea8f535a927167c6f52d7e72243ae3b3fb49a915d32",
+  "reviewed": "2026-12-06"
+ },
+ "2922": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1808 CE",
+     "corrected": "1808 CE (Act signed 2 March 1807; in force 1 January 1808)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington (Congress) and the ports of the United States"
+    },
+    "description": {
+     "original": "The United States bans the importation of enslaved Africans in 1808 — but slavery itself continues and grows within the country.",
+     "corrected": "The United States bans the importation of enslaved Africans from 1 January 1808, but slavery and a vast domestic slave trade keep growing."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Slave Ships Stop — Legally",
+  "fit": "minor",
+  "notes": "Fits its era; details added: signed 2 March 1807, in force 1 January 1808; South Carolina's last import boom; the domestic trade; captured Africans could be handed to state authorities; weak enforcement. 'Called the ocean free' kept as irony. Region narrowed from 'America' to Washington (Congress) and the ports of the United States; date annotated. Title kept with the dash removed in the announcement.",
+  "check": [
+   "Number of Africans smuggled after 1808 (estimates vary widely; modern work suggests far fewer than older claims)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a free Black congregant at St Thomas's in Philadelphia on 1 January 1808: the thanksgiving sermon, South Carolina's last rush, the coffles on the roads south, the law's loopholes; the sense of the original kept.",
+  "original_sha256": "253493795ced61751d7f6d5dbd63fd7fb071229d6eeb34dc64b28916d7e79b60",
+  "reviewed": "2026-12-06"
+ },
+ "2923": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1808 CE",
+     "corrected": "1808 CE (26 January)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Government House, Sydney, New South Wales (Eora country)"
+    },
+    "description": {
+     "original": "In 1808 Sydney's military officers arrest Governor Bligh in Australia's only military coup — the Rum Rebellion, fought over the rum trade.",
+     "corrected": "On 26 January 1808 officers of the New South Wales Corps, urged by John Macarthur, depose and arrest Governor Bligh in Sydney, an uprising later named the Rum Rebellion."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Rum Rebellion",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the coup was not simply 'over rum' (spirits as currency were one issue among power, trade and Bligh's conduct; the name came later); 'marched him out at bayonet point' and the under-the-bed story hedged; 'colony built of stone' corrected (mostly timber and brick). Aboriginal land and Macquarie's arrival added. Region narrowed to Government House, Sydney; date annotated.",
+  "check": [
+   "Whether Bligh hid under a bed (claimed by his enemies; disputed)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an emancipist Hawkesbury farmer in Sydney on 26 January 1808: the anniversary night, the petition, the band playing, the search of Government House, the long rule of the officers; the 'built of stone' line corrected.",
+  "original_sha256": "1578812d1a053da950be6584e6afc554751fbbb17ea8abbb1fd241f3ef639b98",
+  "reviewed": "2026-12-06"
+ },
+ "2924": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1808 CE",
+     "corrected": "1808 CE (2 May; executions 2 to 3 May)"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Madrid, Spain (Royal Palace, Puerta del Sol, Monteleón, Príncipe Pío)"
+    },
+    "description": {
+     "original": "On May 2, 1808, the people of Madrid rise against French occupation with knives and stones, igniting the brutal Peninsular War.",
+     "corrected": "On 2 May 1808 the people of Madrid rise against French troops removing the last royal prince, and the executions that follow help ignite the war for Spain."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Madrid Rises With Knives",
+  "fit": "minor",
+  "notes": "Fits its era; details added: the trigger was the removal of the Infante Francisco de Paula; the Bayonne abdications; Daoíz and Velarde; the executions at Príncipe Pío; Goya painted the scenes in 1814. Dating of the start of the war (1807 or 1808) noted. Region narrowed to central Madrid (Royal Palace, Puerta del Sol, Monteleón); date annotated.",
+  "check": [
+   "Numbers killed on 2 and 3 May (Spanish deaths usually a few hundred; French figures vary)",
+   "Manuela Malasaña's story (details vary between accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Madrid tailor in the Puerta del Sol: the carriage at the palace, the cry about the prince, the Mamelukes, Monteleón, the night executions, Goya's later canvases; the original's spirit kept.",
+  "original_sha256": "0e5dfce3adde27dd949a521485142ff2049ca98412fae70d6bde06d3972320d0",
+  "reviewed": "2026-12-06"
+ },
+ "2925": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1808 CE",
+     "corrected": "1808 CE (22 December)"
+    },
+    "region": {
+     "original": "Vienna",
+     "corrected": "Theater an der Wien, Vienna, Austrian Empire"
+    },
+    "description": {
+     "original": "In December 1808 Beethoven premieres his Fifth and Sixth Symphonies in a single freezing four-hour concert in Vienna.",
+     "corrected": "On 22 December 1808 Beethoven premieres his Fifth and Sixth Symphonies, with much else, in a freezing four-hour concert at the Theater an der Wien."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Fate Knocks at the Door",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'fate knocking at the door' is Schindler's later and unreliable story, so it is hedged; the concert also premiered the Fourth Concerto in public and the Choral Fantasy, which broke down; the symphonies were numbered the other way round that night. Region narrowed to the Theater an der Wien, Vienna; date annotated.",
+  "check": [
+   "Whether the Fourth Piano Concerto's private premiere in 1807 should be mentioned alongside this first public performance"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a second violinist in the pit: the cold hall, the Pastoral first, the long program, the four-note motif, the Choral Fantasy breaking down and starting again; 'fate knocking' marked as a later story.",
+  "original_sha256": "d9ac3970203a23bb43f2423067a11831ecd9051894ecab45c4b63a134a289f4e",
+  "reviewed": "2026-12-06"
+ },
+ "2926": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1809 CE",
+     "corrected": "1809 CE (12 February)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Sinking Spring Farm near Hodgenville, Kentucky, USA, and The Mount, Shrewsbury, England"
+    },
+    "description": {
+     "original": "On February 12, 1809, Abraham Lincoln is born in a Kentucky log cabin and Charles Darwin in an English manor — two lives that would each change the world.",
+     "corrected": "On 12 February 1809 Abraham Lincoln is born in a Kentucky log cabin and Charles Darwin in a doctor's house in Shrewsbury."
+    }
+   },
+   "reason": "Region corrected from 'England' to near Hodgenville, Kentucky, and Shrewsbury, England (Lincoln was born in Kentucky).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Two Giants Born on One Day",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'would free the slaves' simplified (the Proclamation of 1863, the Thirteenth Amendment of 1865, and enslaved people's own actions); Darwin did not first propose that life changes (Erasmus Darwin, Lamarck and others did) but, with Wallace, explained it by natural selection; the cabin at the memorial is symbolic. Region corrected from 'England' to near Hodgenville, Kentucky, and Shrewsbury, England; date annotated.",
+  "check": [
+   "Whether the Lincoln birthplace cabin had a dirt floor (commonly said; a reasonable inference for such cabins)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in two voices, a Kentucky midwife and a Shrewsbury nursemaid, on 12 February 1809: the log cabin and the Sinking Spring, the doctor's house above the Severn; 'free the slaves' and 'free the mind' made accurate.",
+  "original_sha256": "335f0708df299d20711d24130cfa059fe3605fb2ead6cee67c7e9fce90a460fb",
+  "reviewed": "2026-12-06"
+ },
+ "2927": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1809 CE",
+     "corrected": "1809 CE (5 to 6 July)"
+    },
+    "region": {
+     "original": "Austria",
+     "corrected": "Marchfeld near Deutsch-Wagram, Lower Austria, northeast of Vienna"
+    },
+    "description": {
+     "original": "Napoleon defeats Austria at Wagram in 1809 in one of the bloodiest battles yet fought, then seals the peace by marrying into the Habsburg family.",
+     "corrected": "Napoleon defeats Archduke Charles at Wagram in July 1809 in one of the largest battles yet fought, and in 1810 marries the Habsburg archduchess Marie Louise."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Wagram's Bloody Field",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the battle was fought north of the Danube on the Marchfeld, so 'the Danube running red between them' is removed; 'one hundred fifty thousand a side' hedged (about 160,000 or more French against 130,000 to 140,000 Austrians); Archduke Charles withdrew in order; the marriage came in 1810 after the divorce. Region narrowed to the Marchfeld near Deutsch-Wagram, Lower Austria; date annotated.",
+  "check": [
+   "Total losses (estimates vary, roughly 70,000 to 80,000 killed, wounded and captured)",
+   "Size of the great battery (about 100 guns in most accounts; some say more)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a gunner of the great battery: the crossing from Lobau, the failed first evening, a hundred guns, Macdonald's column, the burning wheat, the archduke's orderly retreat, the marriage that followed; 'the Danube running red between them' removed.",
+  "original_sha256": "b81318908fcaae6d7f19c5c590d002b11b562c72c1e27bca6ef1fbd7088f75c5",
+  "reviewed": "2026-12-06"
+ },
+ "2928": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Theory of Evolution",
+     "corrected": "Lamarck's Theory of Changing Species"
+    },
+    "date": {
+     "original": "1809 CE",
+     "corrected": "1809 CE (Philosophie zoologique; first lecture on transformism May 1800)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Muséum national d'Histoire naturelle (Jardin des Plantes), Paris, France"
+    },
+    "description": {
+     "original": "In 1809 Jean-Baptiste Lamarck publishes the first theory of evolution — wrong in its mechanism, but daring in its central idea that life changes over generations.",
+     "corrected": "In 1809 Jean-Baptiste Lamarck publishes Philosophie zoologique, the fullest early theory that species change over time, with a mechanism later rejected."
+    }
+   },
+   "reason": "Title changed from 'The First Theory of Evolution' (earlier writers had proposed that species change); short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Lamarck's Theory of Changing Species",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem and title claimed Lamarck was 'the first man dare to say it', but Buffon, Maupertuis, Diderot, Erasmus Darwin and others had already speculated that species change; his was the first comprehensive theory, by a common view, so the title is changed and the poem rewritten. Also: the giraffe is a brief example; use-inheritance was a common belief; his system included spontaneous generation and a drive to complexity. Region narrowed to the Muséum national d'Histoire naturelle, Paris.",
+  "check": [
+   "Whether to call Lamarck's 'the first comprehensive theory of evolution' (common view; some historians prefer 'transformism')"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student at the Jardin des Plantes: the old professor among the shells and worms, the long ages, use and disuse, the giraffe as one brief example, Cuvier's opposition; 'the first man to dare to say it' and 'said it first' corrected.",
+  "original_sha256": "d254df233e34654a6a23fedc09645fffd57d772edb34b5e7c5ab32a642913e19",
+  "reviewed": "2026-12-06"
+ },
+ "2929": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1810 CE",
+     "corrected": "1810 CE (18 to 25 May; First Junta 25 May)"
+    },
+    "region": {
+     "original": "Argentina",
+     "corrected": "Plaza de la Victoria (today Plaza de Mayo) and the cabildo, Buenos Aires, Viceroyalty of the Río de la Plata"
+    },
+    "description": {
+     "original": "In May 1810 Buenos Aires throws off Spanish rule in the May Revolution, launching South America's wars of liberation.",
+     "corrected": "In May 1810 Buenos Aires replaces its Spanish viceroy with a junta ruling in Ferdinand VII's name, one of several juntas that began Spanish America's independence wars."
+    }
+   },
+   "reason": "Region narrowed from 'Argentina' to Buenos Aires, Viceroyalty of the Río de la Plata; short description corrected (junta in Ferdinand VII's name; one of several juntas, not the single start).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The May Revolution",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the junta governed in the name of Ferdinand VII and formal independence came in 1816; it did not 'launch South America's wars of liberation' alone (Chuquisaca, La Paz and Quito 1809, Caracas April 1810 were earlier); 'the people said, one and all' softened (the cabildo of leading residents voted, pressed by militia and crowd). Region narrowed to the Plaza de la Victoria (today Plaza de Mayo), Buenos Aires, Viceroyalty of the Río de la Plata; date annotated.",
+  "check": [
+   "Weather on 25 May 1810 (rain is traditional; worth a primary check)",
+   "Size of the crowd in the square"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Patricios militia sergeant in the square: the news from Seville, the open cabildo, the viceroy removed, the junta sworn in Ferdinand's name, the debate over the mask; 'South America's liberation had begun' corrected.",
+  "original_sha256": "6d8e065be2d637271ff0147489ae3722010eb92aa89c03102d64877df39d0a8c",
+  "reviewed": "2026-12-06"
+ },
+ "2930": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1810 CE",
+     "corrected": "1810 CE (elected 21 August; king 1818)"
+    },
+    "region": {
+     "original": "Sweden",
+     "corrected": "Örebro (Riksdag), Sweden"
+    },
+    "description": {
+     "original": "In 1810 Sweden elects Napoleon's marshal Bernadotte as crown prince; he founds the Bernadotte dynasty that still reigns in Sweden today.",
+     "corrected": "In August 1810 the Swedish Riksdag elects the French marshal Bernadotte as crown prince; as Charles XIV John he founds the dynasty that still reigns."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The French Marshal Who Became a King",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: he never learned to speak Swedish well (the poem said he learned it); 'ruled wisely' hedged (stable and peaceful but conservative); 'king by design' corrected (the idea began with Mörner acting alone, and luck played a large part). He became king only in 1818. Region narrowed to Örebro (Riksdag), Sweden; date annotated.",
+  "check": [
+   "How well Charles John spoke Swedish (by most accounts very little; a few phrases)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a member of the Riksdag at Örebro: the lost Finland, the dead Danish heir, the lieutenant's unauthorised errand, the French marshal elected and adopted, and the king who never learned the language; 'learned Swedish, ruled wisely' corrected.",
+  "original_sha256": "e410c733255da3cb4bd97df1421cccf0ba592e9c4b428c8878df37d7b5cf9657",
+  "reviewed": "2026-12-06"
+ },
+ "2931": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1810 CE",
+     "corrected": "1810 CE (16 September, early morning)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Dolores, Intendancy of Guanajuato, New Spain (today Dolores Hidalgo, Mexico)"
+    },
+    "description": {
+     "original": "On September 16, 1810, Father Miguel Hidalgo rings his church bell at Dolores and cries out for Mexican independence, igniting the war against Spain.",
+     "corrected": "Early on 16 September 1810 Father Miguel Hidalgo rings the church bell at Dolores and calls his parishioners to rise against the colonial government."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Cry of Dolores",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Hidalgo's exact words are not recorded, and the main versions also include 'long live Ferdinand VII' and 'death to the gachupines'; whether he called for independence or autonomy is debated; he had the bell rung (whether he climbed the tower himself is uncertain); the Guadalupe banner was taken later at Atotonilco. Region narrowed to Dolores, Intendancy of Guanajuato, New Spain; date annotated.",
+  "check": [
+   "Whether Hidalgo rang the bell himself or had it rung",
+   "The hour of the cry (before dawn in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman of Dolores: the bell before Mass, the warning from Querétaro, the priest's words as later reported, the Guadalupe banner at Atotonilco, the march toward Guanajuato; the exact quotation hedged.",
+  "original_sha256": "200046459cb5e3892b1ec7dd9312d948da2749acf62a84728c4b9ff0cbbcfec5",
+  "reviewed": "2026-12-06"
+ },
+ "2932": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1811 CE",
+     "corrected": "1811 to 1813 CE (first attacks 11 March 1811; later outbreaks to about 1817)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Nottinghamshire and the East Midlands, then West Yorkshire and Lancashire, England"
+    },
+    "description": {
+     "original": "In 1811 starving English weavers begin smashing the factory machines they blame for their misery, giving the world the word \"Luddite.\"",
+     "corrected": "From March 1811 Nottinghamshire framework knitters break the frames of employers who cut wages, signing their threats 'Ned Ludd', and the movement spreads north."
+    }
+   },
+   "reason": "Date widened to 1811 to 1813; region narrowed; short description corrected (framework knitters, not 'starving weavers'; they broke frames of wage-cutting employers).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Machine-Breakers",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first Luddites were Midlands framework knitters (stockingers), not weavers; they broke frames of employers who cut rates and made cut-ups, not all machines; 'starving' hedged (hunger and falling wages, not famine); the movement spread to Yorkshire croppers and Lancashire weavers in 1812. Region narrowed to Nottinghamshire and the East Midlands, later Yorkshire and Lancashire; date widened.",
+  "check": [
+   "Number of frames broken in Arnold on 11 March 1811 (about 60 in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Nottinghamshire stockinger: the cut-ups and the colts, the masked night work, letters signed by Ned Ludd, the troops and the capital law, Byron's speech, and the lasting question; 'weavers of the Midlands' corrected.",
+  "original_sha256": "008ce047f63164d448c0429a94565c6c565f7a64d2a4ff1e4be35fbd2257659a",
+  "reviewed": "2026-12-06"
+ },
+ "2933": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1811 CE",
+     "corrected": "1811 CE (14 to 15 May; republic declared October 1813)"
+    },
+    "region": {
+     "original": "Paraguay",
+     "corrected": "Asunción, Paraguay"
+    },
+    "description": {
+     "original": "In 1811 Paraguay quietly breaks from Spain and becomes South America's first lasting independent republic.",
+     "corrected": "On 14 to 15 May 1811 Paraguay's creole officers take power in Asunción without bloodshed, and a republic follows in 1813 under the future dictator Francia."
+    }
+   },
+   "reason": "Short description corrected ('quietly breaks' kept; republic in 1813; 'first lasting independent republic' removed as contested).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Quiet Republic",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: not 'no great battle' (Paraguay had just beaten Belgrano's army at Paraguarí and Tacuarí); the break was gradual (junta 1811, republic 1813, formal declaration 1842); 'republic of peace' and 'the calmest newborn' corrected (Francia's dictatorship, closed borders, prisons); 'first lasting republic' hedged. Region narrowed to Asunción, Paraguay; date annotated.",
+  "check": [
+   "Whether 'South America's first lasting independent republic' can be defended (depends on dating; hedged)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier of the Asunción barracks: the victories over Belgrano, the night of 14 May, the governor's yielding, Francia's rise, the closed river and the silence; 'republic of peace' corrected.",
+  "original_sha256": "167566ccfc528150cc6299bf1888fb0ed5fedb9df0aeca3e503ad8148523f7cc",
+  "reviewed": "2026-12-06"
+ },
+ "2934": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1811 CE",
+     "corrected": "1811 CE (7 November, before dawn)"
+    },
+    "region": {
+     "original": "Indiana",
+     "corrected": "Near Prophetstown, Indiana Territory (today Battle Ground, Indiana, USA)"
+    },
+    "description": {
+     "original": "William Henry Harrison's troops defeat Tecumseh's confederacy at Tippecanoe in 1811, breaking organized Native resistance in the Old Northwest.",
+     "corrected": "Before dawn on 7 November 1811 warriors from Prophetstown attack William Henry Harrison's camp at Tippecanoe while Tecumseh is away in the South."
+    }
+   },
+   "reason": "Short description corrected (Tecumseh absent; 'breaking organized Native resistance' removed, since the confederacy fought on to 1813).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Tippecanoe's Dawn Battle",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Tecumseh was absent in the South; the warriors attacked before dawn and withdrew; Prophetstown was found abandoned and burned the next day, not 'by the sunrise'; the battle did not break the confederacy (Tecumseh fought on with the British until 1813). Region narrowed to near Prophetstown, Indiana Territory (today Battle Ground, Indiana); date annotated.",
+  "check": [
+   "Number of Native fighters and their losses (estimates only)",
+   "Whether Tenskwatawa promised protection from bullets (reported in later accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Kickapoo warrior of Prophetstown: the soldiers on the Wabash, Tecumseh away in the South, the Prophet's promise, the fight in the dark, the burned town and the war that followed; 'it broke the confederacy' corrected.",
+  "original_sha256": "c97b7218b1cb9476633fe4d6f51e43fe0c8b450b19e74641419ea814b08b3c85",
+  "reviewed": "2026-12-06"
+ },
+ "2935": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1812 CE",
+     "corrected": "1812 CE (declared 18 June; war to early 1815)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Washington (Congress), the border with British North America, and the Atlantic and Gulf coasts"
+    },
+    "description": {
+     "original": "The United States declares war on Britain in 1812 over impressment and trade, beginning three years of fighting on land and sea.",
+     "corrected": "In June 1812 the United States declares war on Britain over impressment, trade and the frontier, beginning a war of about two and a half years."
+    }
+   },
+   "reason": "Region corrected from 'America' to Washington and the war's borders and coasts; short description corrected (about two and a half years).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Second War With Britain",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: about two and a half years of fighting, not three; 'a war nobody won' hedged (Native nations clearly lost; Americans and Canadians remember victory differently); Britain had suspended the Orders in Council five days after the declaration. 'Detroit's shame to New Orleans' pride' kept. Region narrowed from 'America' to Washington (Congress) and the borders and coasts of the United States and British North America; date annotated.",
+  "check": [
+   "Number of American sailors impressed (estimates range widely, roughly 6,000 to 10,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Baltimore sailor once pressed into the Royal Navy: the boarding party, the close vote, the suspended Orders crossing the ocean too late, Detroit, the Native allies, the treaty that settled nothing; 'everybody claimed' kept in spirit.",
+  "original_sha256": "2953da182aaa147a34fce2a691e0285937e255b7c1f0c957d6ca73d55544c116",
+  "reviewed": "2026-12-06"
+ },
+ "2936": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1812 CE",
+     "corrected": "1812 CE (crossing from 24 June)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Niemen River near Kovno (today Kaunas, Lithuania), then the Russian Empire, and the road east to Smolensk"
+    },
+    "description": {
+     "original": "In June 1812 Napoleon invades Russia with a Grand Army of six hundred thousand men — the greatest invasion Europe had ever seen.",
+     "corrected": "From 24 June 1812 Napoleon's multinational Grande Armée, roughly 600,000 strong in all, crosses the Niemen into the Russian Empire."
+    }
+   },
+   "reason": "Region corrected from 'Russia' to the Niemen near Kovno (today Lithuania) and the road east; short description corrected (numbers hedged; multinational).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Road to Moscow",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: about 450,000 crossed in the first wave and roughly 600,000 or more entered Russia in all (numbers disputed); fewer than half were French; 'certain the Tsar would sue for peace' softened (he expected a short campaign and a quick battle); disease and heat cost huge numbers before Borodino. Region corrected from 'Russia' to the Niemen near Kovno (today Kaunas, Lithuania), then the Russian Empire, and the road east to Smolensk and Borodino; date annotated.",
+  "check": [
+   "Total numbers that entered Russia (about 500,000 to 680,000 depending on reserves and flanks)",
+   "Losses before Borodino from disease and desertion"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Polish lancer in the first wave: the pontoon bridges at Kovno, the many nations, the hope of a free Poland, the empty roads, heat and dust, dead horses and fever before the first battle; 'invincible' and 'the largest array' hedged.",
+  "original_sha256": "58cd04a963a832fd574dd362ae3dbb759bdb9b289693c2f98d42fe54581d3a0b",
+  "reviewed": "2026-12-06"
+ },
+ "2937": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1812 CE",
+     "corrected": "1812 CE (Moscow entered 14 September; left 19 October; Berezina 26 to 29 November)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Moscow and the road west by Smolensk to the Berezina, Russian Empire"
+    },
+    "description": {
+     "original": "Napoleon captures a burning, empty Moscow in 1812, then retreats through the Russian winter that destroys his Grand Army.",
+     "corrected": "Napoleon finds Moscow empty and burning in September 1812, then retreats; hunger, disease, cold and the Russian army destroy the Grande Armée."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Moscow Burns, the Army Freezes",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the fires were probably started or encouraged on Rostopchin's orders (disputed); the retreat began on 19 October and the cold struck from early November; 'the general no army has ever beaten' corrected, since hunger, disease and the Russian army killed many before the frost; 'half a million' hedged. Region narrowed to Moscow and the road west by Smolensk to the Berezina; date annotated.",
+  "check": [
+   "Share of Moscow destroyed (estimates about two-thirds to three-quarters)",
+   "Who ordered the fires (Rostopchin's role debated)",
+   "Number who recrossed the Niemen in December"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a French drummer boy: the empty city, the fires and the missing pumps, the waiting for a letter that never came, the loot on the carts, the road of the dead, the Berezina bridges; the 'General Winter' myth corrected.",
+  "original_sha256": "4fffbf983e65466019d33004d29d7365c0acd97b7d8cc5101b2db66cc73667b2",
+  "reviewed": "2026-12-06"
+ },
+ "2938": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1812 CE",
+     "corrected": "1812 CE (first volume issued 20 December)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Kassel, Kingdom of Westphalia (published in Berlin)"
+    },
+    "description": {
+     "original": "In 1812 the Brothers Grimm publish their first collection of folk tales, preserving Cinderella, Snow White, and the world's great fairy tales.",
+     "corrected": "In December 1812 the Brothers Grimm publish the first volume of their Children's and Household Tales, gathered largely from young women of Kassel."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Fairy Tales for a Dark Time",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the main informants were mostly young educated women of Kassel families (the Wilds, the Hassenpflugs) and later Dorothea Viehmann, not 'old women by firelight'; many tales had earlier French or literary versions; Wilhelm reworked them across editions. The 1812 volume included Aschenputtel, Snow White and Hansel and Gretel. Region narrowed to Kassel, Kingdom of Westphalia (published in Berlin); date annotated.",
+  "check": [
+   "Which tales in the 1812 volume came from which informant (Rölleke's identifications; some debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Dortchen Wild of Kassel: the French king's capital, the brothers' notebooks, the tales told in the apothecary's garden and by the stove, the mothers who were villains in the first printing; 'old women by firelight' corrected.",
+  "original_sha256": "4c2210c3dd370b1973431a6526a43d4ca6939d9f1d2444b3fe6f37656e827be9",
+  "reviewed": "2026-12-06"
+ },
+ "2939": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1813 CE",
+     "corrected": "1813 CE (published 28 January)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Chawton, Hampshire, and London (publisher Thomas Egerton), England"
+    },
+    "description": {
+     "original": "Jane Austen publishes Pride and Prejudice in 1813, and Elizabeth Bennet becomes one of literature's most beloved heroines.",
+     "corrected": "Jane Austen's Pride and Prejudice is published in January 1813 'by the author of Sense and Sensibility', and Elizabeth Bennet wins her first readers."
+    }
+   },
+   "reason": "Region narrowed from 'England' to Chawton and London; short description corrected (title-page wording).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Mr. Darcy Walks In",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the title page did not say 'By a Lady' (that was Sense and Sensibility in 1811); Pride and Prejudice was 'by the author of Sense and Sensibility'; Austen did not 'never leave her village' (she lived in Bath and Southampton, visited London and Kent, and settled at Chawton in 1809). Region narrowed from 'England' to Chawton, Hampshire, and London (publisher Thomas Egerton); date annotated.",
+  "check": [
+   "Size of the first edition (about 1,500 copies is the usual estimate)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Hampshire reader in 1813: the anonymous author 'of Sense and Sensibility', the first ball, Darcy's slight, Elizabeth's wit, the entail, and the money and marriage under the comedy; 'By a Lady' and 'never left her village' corrected.",
+  "original_sha256": "21adebb1ae7117bcd39e16538bf1683fc94283c43a03b0b47e2c305c67db19f0",
+  "reviewed": "2026-12-06"
+ },
+ "2940": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1813 CE",
+     "corrected": "1813 CE (10 September)"
+    },
+    "region": {
+     "original": "Great Lakes",
+     "corrected": "Western Lake Erie near Put-in-Bay (South Bass Island), Ohio"
+    },
+    "description": {
+     "original": "Oliver Hazard Perry destroys the British fleet on Lake Erie in 1813, the first time a full British squadron ever surrendered to Americans.",
+     "corrected": "On 10 September 1813 Oliver Hazard Perry's squadron captures the whole British squadron on Lake Erie after he transfers from the shattered Lawrence to the Niagara."
+    }
+   },
+   "reason": "Region narrowed from 'Great Lakes' to western Lake Erie near Put-in-Bay; short description corrected ('first time ever' claim removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Perry's Flagship Victory",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the first time an entire British squadron ever struck' hedged (often claimed, hard to verify); Perry's message went to General Harrison; Black sailors were a significant part of the crews. Original 'Barclay's line' kept. Region narrowed from 'Great Lakes' to western Lake Erie near Put-in-Bay (South Bass Island), Ohio; date annotated.",
+  "check": [
+   "Whether Perry's boat crew included Black sailors (Black seamen served in his squadron; the boat crew's makeup should be checked)",
+   "Share of Black sailors in Perry's crews (estimates about 10 to 25 percent)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a seaman of the Lawrence who pulls an oar in Perry's boat: the banner, the shattered brig, the row through fire to the Niagara, the six British ships striking, the note to Harrison; the 'first ever' claim hedged.",
+  "original_sha256": "7e3a73a7a598156435a66799fbfa390f4a61fe6de87c8b4942b918c1a11ee8ca",
+  "reviewed": "2026-12-06"
+ },
+ "2941": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1813 CE",
+     "corrected": "1813 CE (16 to 19 October)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Leipzig, Kingdom of Saxony"
+    },
+    "description": {
+     "original": "At Leipzig in 1813 half a million men fight the Battle of the Nations, and Napoleon's empire in Germany collapses.",
+     "corrected": "At Leipzig in October 1813 the combined armies of Austria, Russia, Prussia and Sweden defeat Napoleon in the Battle of the Nations, ending his power in Germany."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Battle of the Nations",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'half a million' hedged (roughly 500,000 to 600,000 in total); the battle lasted four days with a pause on the 17th; the Saxon defection and the early demolition of the Elster bridge added; 'twenty years of conquest' kept loosely. Region narrowed to Leipzig, Kingdom of Saxony; date annotated.",
+  "check": [
+   "Total numbers and casualties (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Leipzig schoolteacher in a church tower: the ring of campfires, the first day's slaughter, the Saxons crossing over, the city full of wounded, the blown bridge and the drowned marshal; 'half a million' and 'then no more' made accurate.",
+  "original_sha256": "73b052888feb8d9e57f1b81f5ec008ede4980a6f7325722f8695bdfa3723ee91",
+  "reviewed": "2026-12-06"
+ },
+ "2942": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1814 CE",
+     "corrected": "1814 CE (abdications 4 and 6 April; farewell 20 April; sailed 28 April)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Fontainebleau, France, and the island of Elba"
+    },
+    "description": {
+     "original": "Defeated on all sides in 1814, Napoleon abdicates at Fontainebleau and sails into exile on the island of Elba.",
+     "corrected": "With Paris taken and his marshals refusing to fight, Napoleon abdicates at Fontainebleau in April 1814 and sails into exile on Elba."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Napoleon Gives Up the Throne",
+  "fit": "fits",
+  "notes": "Fits its era; details added: two abdications (4 and 6 April), the Treaty of 11 April, the failed poison attempt on the night of 12 to 13 April (from Caulaincourt), the farewell of 20 April, and the British frigate Undaunted. The poem's 'watched him try to take his own life' changed to what the Guard heard later. Region narrowed to Fontainebleau, France, with Elba; date annotated.",
+  "check": [
+   "Details of the poison attempt (Caulaincourt's account; some details debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a grenadier of the Old Guard in the White Horse Courtyard: Paris lost, the marshals refusing, the two signatures, the poison that failed, the farewell and the kissed eagle, the British frigate to Elba; the eyewitness suicide scene removed.",
+  "original_sha256": "bae3f0a90ae21cff6aa8d68d8110359105a42576811d3b12c03fea5c0a6bd88c",
+  "reviewed": "2026-12-06"
+ },
+ "2943": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1814 CE",
+     "corrected": "1814 CE (assembly 10 April to 20 May; constitution dated 17 May)"
+    },
+    "region": {
+     "original": "Norway",
+     "corrected": "Eidsvoll, north of Christiania (Oslo), Norway"
+    },
+    "description": {
+     "original": "Norway writes one of the world's freest constitutions at Eidsvoll in 1814, though the great powers then force it into union with Sweden.",
+     "corrected": "At Eidsvoll in 1814 Norwegians write a liberal constitution for a limited monarchy, which survives the forced union with Sweden later that year."
+    }
+   },
+   "reason": "Short description corrected ('one of the world's freest' softened to liberal; a limited monarchy; constitution survived the union).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "A Constitution in the Snow",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'no king to wear the crown' was wrong (the constitution created a limited monarchy and the assembly elected Christian Frederik king on 17 May); the union with Sweden came after a short war and the Storting's revision of November 1814; the limits of the 'freest' constitution added (vote for propertied men; Article 2 barred Jews and Jesuits). Region narrowed to Eidsvoll, north of Christiania (Oslo), Norway; date annotated.",
+  "check": [
+   "Share of adult men who could vote in 1814 (estimates around 40 percent or more)",
+   "Whether the 1814 constitution is the oldest in Europe still in force (often claimed; depends on definition)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farmer representative riding home from Eidsvoll: the manor, the hundred and twelve, the debates of the two parties, the vote for a Danish prince as king, the clause against Jews, the war with Sweden, and the law that survived the union; 'no king to wear the crown' corrected.",
+  "original_sha256": "5b29aba0671162d18fb4af319dd7724ff3e4e66707e3aa76a5fad9b88f02b34f",
+  "reviewed": "2026-12-06"
+ },
+ "2944": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1814 CE",
+     "corrected": "1814 CE (24 to 25 August)"
+    },
+    "region": {
+     "original": "Washington",
+     "corrected": "Bladensburg, Maryland, and Washington, District of Columbia, USA"
+    },
+    "description": {
+     "original": "In August 1814 British troops march into Washington and burn the White House and the Capitol — the only foreign capture of America's capital.",
+     "corrected": "In August 1814 British troops rout the Americans at Bladensburg and burn the Capitol and the President's House in Washington."
+    }
+   },
+   "reason": "Region narrowed from 'Washington' to Bladensburg and Washington; short description corrected ('only foreign capture of America's capital' removed; Philadelphia was occupied in 1777).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Capital in Flames",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the only foreign capture of America's capital' hedged (Washington's only occupation; Philadelphia was occupied in 1777); the portrait rescue credited by Paul Jennings to Sioussat and the gardener, not only Dolley Madison (name spelled Dolley); Barney's men made a stand while most militia fled; the broken rhyme 'drum/do' fixed. Region narrowed to Bladensburg, Maryland, and Washington, District of Columbia; date annotated.",
+  "check": [
+   "Exact words of Dolley Madison's letter to her sister (the surviving text appears to be a later copy she revised)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Paul Jennings: the table set for dinner, the cannon at Bladensburg, the portrait taken down by Sioussat and the gardener, the fire, the storm and the British withdrawal, and an enslaved man's view of liberty; the portrait story made accurate.",
+  "original_sha256": "3028ce118ab2018f22223420b65281109b692359e245ccecead0177c136baa29",
+  "reviewed": "2026-12-06"
+ },
+ "2945": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1814 CE",
+     "corrected": "1814 to 1815 CE (September 1814 to the Final Act of 9 June 1815)"
+    },
+    "region": {
+     "original": "Vienna",
+     "corrected": "Vienna (Hofburg and Ballhausplatz), Austrian Empire"
+    },
+    "description": {
+     "original": "Europe's rulers gather at the Congress of Vienna in 1814 to redraw the map after Napoleon, waltzing while they trade nations.",
+     "corrected": "From 1814 to 1815 Europe's great powers redraw the map at the Congress of Vienna, amid balls and receptions that were themselves part of the bargaining."
+    }
+   },
+   "reason": "Date widened to 1814 to 1815; short description corrected (the balls were part of the bargaining).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Dance of the Peacemakers",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the dancing was also part of politics (Vick), not only frivolity; 'the Congress dances' is traditionally the Prince de Ligne's remark, recorded later; the Congress never met in full session; 'peace held for decades' qualified (no general war until 1914, but several wars). Region narrowed to Vienna (Hofburg and the Ballhausplatz chancellery); date widened to 1814 to 1815.",
+  "check": [
+   "Prince de Ligne's remark (attested in later memoirs; exact wording varies)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a secretary at the Ballhausplatz: the drafts of Saxony and Poland, the statistical tables of souls, the balls as places of business, the Prince de Ligne's joke, Napoleon's return, the signing nine days before Waterloo; 'traded whole peoples like wine' kept in spirit.",
+  "original_sha256": "a32a705c970e8de0b338a3eeca3445e361fbb6f877125cde084e145261ac8106",
+  "reviewed": "2026-12-06"
+ },
+ "2946": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Battle After the Peace",
+     "corrected": "The Battle After the Treaty"
+    },
+    "date": {
+     "original": "1815 CE",
+     "corrected": "1815 CE (8 January; treaty signed 24 December 1814, ratified by the US 16 February 1815)"
+    },
+    "region": {
+     "original": "Louisiana",
+     "corrected": "Chalmette plantation, below New Orleans, Louisiana, USA"
+    },
+    "description": {
+     "original": "Two weeks after the War of 1812's peace treaty is signed, Andrew Jackson's riflemen crush the British at New Orleans — a battle fought after the war was over.",
+     "corrected": "On 8 January 1815 Andrew Jackson's mixed army defeats the British at New Orleans, after the peace was signed at Ghent but before the United States ratified it."
+    }
+   },
+   "reason": "Title changed from 'The Battle After the Peace' (the treaty was signed but not ratified, so the war was legally still on); short description corrected.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Battle After the Treaty",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the treaty was signed on 24 December 1814 but the war legally ended only with US ratification on 16 to 17 February 1815, so the title is changed from 'The Battle After the Peace'; 'riflemen cut them down' corrected (artillery did much of the killing; a mixed force including free Black battalions, Baratarians and Choctaw); 'two thousand to thirteen' hedged (about 2,000 British casualties; about 70 American, about a dozen killed on the main line). Region narrowed to Chalmette plantation, below New Orleans, Louisiana; date annotated.",
+  "check": [
+   "American losses on 8 January (13 killed is often cited for the east bank; about 70 total casualties on both banks)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier of Savary's free Black battalion at the Rodriguez Canal: the fog, the red columns, the guns, the dead general, the treaty already signed but not ratified, and the promises made to men of colour; 'after the peace' and 'riflemen' corrected.",
+  "original_sha256": "96d4af452c8158bfa665bdd22e2f1174e1732124c2d1a3154f40e187bf14787d",
+  "reviewed": "2026-12-06"
+ },
+ "2947": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1815 CE",
+     "corrected": "1815 CE (5 April; climax 10 to 11 April)"
+    },
+    "region": {
+     "original": "Indonesia",
+     "corrected": "Mount Tambora, Sumbawa, East Indies under British interim rule (today West Nusa Tenggara, Indonesia)"
+    },
+    "description": {
+     "original": "Mount Tambora erupts in April 1815 in the largest volcanic explosion in recorded history, and its ash will chill the entire planet.",
+     "corrected": "Mount Tambora erupts in April 1815, the largest eruption in recorded history, destroying kingdoms on Sumbawa and cooling the world the following year."
+    }
+   },
+   "reason": "Region annotated (East Indies under British interim rule); short description corrected ('largest volcanic explosion' to largest eruption; 'chill the entire planet' softened).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The Mountain That Darkened the World",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the loudest explosion in recorded history' hedged (Tambora was the largest eruption; Krakatau 1883 is usually called the loudest; Tambora was heard about 2,000 km away in Sumatra); 'three plumes' supported by the Raja of Sanggar's 'three columns of flame'; 'the sea boil' changed to tsunami and floating pumice; eruption began on 5 April, climax 10 to 11 April. Region narrowed to Sumbawa, East Indies under British interim rule (today West Nusa Tenggara, Indonesia); date annotated.",
+  "check": [
+   "Death toll (direct and famine; estimates vary from about 60,000 to over 90,000)",
+   "Distance at which the explosions were heard (about 2,000 to 2,600 km)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a survivor of Sanggar: the first booms like cannon, the three columns of fire joining, the whirlwind, the darkness, the wave, the pumice on the sea, the famine after, and a world that would feel it without knowing why; 'loudest' corrected.",
+  "original_sha256": "49a8527460d207e7175cfa289f788c3b38aaa9dbae40ac2979575b2eec4257b8",
+  "reviewed": "2026-12-06"
+ },
+ "2948": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1815 CE",
+     "corrected": "1815 CE (18 June)"
+    },
+    "region": {
+     "original": "Belgium",
+     "corrected": "Mont-Saint-Jean, south of Waterloo, United Kingdom of the Netherlands (today Belgium)"
+    },
+    "description": {
+     "original": "On June 18, 1815, Wellington and Blücher crush Napoleon at Waterloo, ending twenty years of Napoleonic war.",
+     "corrected": "On 18 June 1815 Wellington's multinational army and Blücher's Prussians defeat Napoleon at Waterloo, ending more than twenty years of war."
+    }
+   },
+   "reason": "Region narrowed; date annotated where useful; short description corrected to match the revised entry.",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Waterloo Ends It",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the emperor's carriage roll away' corrected (the carriage was captured by the Prussians at Genappe and Napoleon fled on horseback); 'the Old Guard broke, the Guard that never broke' refined (the Middle Guard's attack failed; Old Guard battalions retreated in square); 'twenty years of war' adjusted to about twenty-three; the multinational army and the Prussian role added. Region narrowed to Mont-Saint-Jean, south of Waterloo, United Kingdom of the Netherlands (today Belgium); date annotated.",
+  "check": [
+   "Exact strengths (about 72,000 French and 68,000 allied are common figures)",
+   "Total casualties (about 50,000, varying by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Nassau soldier at Papelotte: the rain and mud, the late start, the cavalry against the squares, La Haye Sainte, the Prussians on the left, the Guard's failed attack, the carriage taken at Genappe; 'the carriage roll away' and 'twenty years' corrected.",
+  "original_sha256": "6d37abb41e789392b4d097b6bd00878fe1d39b3664284044a7de437972e3095a",
+  "reviewed": "2026-12-06"
+ },
+ "2949": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1816 CE",
+     "corrected": "1816 CE (New England snow 6 to 8 June)"
+    },
+    "region": {
+     "original": "The World",
+     "corrected": "Northern Hemisphere (New England, western and central Europe, Yunnan)"
+    },
+    "description": {
+     "original": "Tambora's ash veils the sun in 1816, the Year Without a Summer — crops fail worldwide and famine stalks the globe.",
+     "corrected": "In 1816, the Year Without a Summer, Tambora's haze brings June snow to New England and failed harvests and hunger to much of Europe and to Yunnan."
+    }
+   },
+   "reason": "Region corrected from 'The World' to the Northern Hemisphere (New England, Europe, Yunnan); short description corrected ('famine stalks the globe' softened).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Eighteen Hundred and Froze to Death",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the New England snow came on 6 to 8 June, with frosts in July and August, not 'snow in July'; 'famine walking where the harvest yields' and 'the whole earth' hedged (worst in the Northern Hemisphere; famine in Switzerland, Ireland, Yunnan; hardship elsewhere); the cause was unknown at the time; other factors debated. The nickname is a later folk name. Region narrowed from 'The World' to the Northern Hemisphere (New England, western and central Europe, Yunnan); date kept.",
+  "check": [
+   "Origin of the nickname 'Eighteen Hundred and Froze to Death'",
+   "Whether Tambora's cooling helped spread cholera from Bengal in 1817 (Wood's argument, debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Vermont farm wife's diary: the June snow, the frozen corn, the frost in August, the sun that could be looked at, the preacher's warnings, the move west, and news of hunger in Europe; 'snow in July' corrected.",
+  "original_sha256": "0c98c4ecd8169ade0a5144ff65173fad99e910d913d3942190410e9b0e23c55e",
+  "reviewed": "2026-12-06"
+ },
+ "2950": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1816 CE",
+     "corrected": "1816 CE (mid-June; published 1 January 1818)"
+    },
+    "region": {
+     "original": "Switzerland",
+     "corrected": "Villa Diodati, Cologny, near Geneva, Switzerland"
+    },
+    "description": {
+     "original": "Trapped indoors by the cold summer of 1816, eighteen-year-old Mary Shelley dreams up Frankenstein during a ghost-story contest at Lake Geneva.",
+     "corrected": "Kept indoors by the storms of 1816 at the Villa Diodati, eighteen-year-old Mary Godwin conceives Frankenstein during a ghost-story contest proposed by Byron."
+    }
+   },
+   "reason": "Short description corrected (Mary Godwin, not yet Mary Shelley; Byron's proposal).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "A Monster Dreamed by a Lake",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: in June 1816 she was Mary Godwin (married Shelley in December 1816); Polidori and Claire Clairmont were also there; the dream came after several days of trying, not 'that night'; the novel does not say the creature was 'stitched from dead men's parts' (it mentions materials from the dissecting room and slaughterhouse); the exact dates rest on her 1831 account and are debated. Byron's words are from her 1831 introduction. Region narrowed to the Villa Diodati, Cologny, near Geneva; date annotated.",
+  "check": [
+   "Exact date of Byron's proposal and Mary's dream (mid-June 1816; debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Mary Godwin's voice: the storms over the lake, the book of German ghost stories, Byron's proposal as she recalled it, the days of failure, the talk of galvanism, the waking vision, and the first sentence; 'stitched from dead men's parts' and 'that night' corrected.",
+  "original_sha256": "8d19b3616a612be1066ce7398d35343e4fc32e8e3e3eee030b73a513d21d9134",
+  "reviewed": "2026-12-06"
+ },
+ "2951": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1816 CE",
+     "corrected": "1816 CE (9 July; addition 19 July)"
+    },
+    "region": {
+     "original": "Argentina",
+     "corrected": "San Miguel de Tucumán (Casa Histórica), United Provinces of the Río de la Plata"
+    },
+    "description": {
+     "original": "In July 1816 the congress at Tucumán declares the United Provinces of South America independent of Spain.",
+     "corrected": "On 9 July 1816 the congress at Tucumán declares the United Provinces in South America independent of Spain, and later of every foreign domination."
+    }
+   },
+   "reason": "Region narrowed from 'Argentina' to San Miguel de Tucumán; short description corrected (United Provinces in South America; 'and of every foreign domination').",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "The South Declares Itself Free",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the name is the United Provinces in South America (Provincias Unidas en Sud América); deputies voted by acclamation, then signed; the Artigas provinces stayed away and many deputies came from royalist-held Upper Peru; 'South America signed it too' corrected (it spoke for the represented provinces); the 19 July addition and translations added. Region narrowed to San Miguel de Tucumán (Casa Histórica), United Provinces of the Río de la Plata; date annotated.",
+  "check": [
+   "Number of signatories (usually given as 29 deputies)",
+   "Print runs of the Quechua and Aymara translations"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk from Upper Peru: the long road to Tucumán, the empty seats of the Artigas provinces, the acclamation, the added words against every foreign domination, the Inca king debate, and the copies in Quechua and Aymara; 'South America signed it too' corrected.",
+  "original_sha256": "ded266b1a39b2aa3d991125b13c1a90370a0234a47f6207c55ced312eb5c6e09",
+  "reviewed": "2026-12-06"
+ },
+ "2952": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1817 CE",
+     "corrected": "1817 CE (groundbreaking 4 July; opened 26 October 1825)"
+    },
+    "region": {
+     "original": "New York",
+     "corrected": "Rome, New York, on the route from Albany to Buffalo, USA"
+    },
+    "description": {
+     "original": "Ground breaks on the Erie Canal in 1817 — a 363-mile hand-dug waterway that will tie the American frontier to the sea.",
+     "corrected": "Ground breaks at Rome, New York, on 4 July 1817 for the 363-mile Erie Canal, which opens in 1825 and ties the Great Lakes to New York City."
+    }
+   },
+   "reason": "Region narrowed from 'New York' to Rome, New York, on the Albany to Buffalo route; short description corrected ('hand-dug' removed).",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Digging the Ditch to the West",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first workers on the middle section were largely local farmers and contractors, with Irish labour growing later (the 'Irish dug it' story is partly legend); oxen and horses, stump pullers and ploughs as well as hand tools; the canal opened in 1825, eight years after groundbreaking. Region narrowed to Rome, New York (groundbreaking), with the route from Albany to Buffalo; date annotated.",
+  "check": [
+   "Jefferson's 'little short of madness' remark (reported by Joshua Forman, not in Jefferson's own writing)",
+   "Share of Irish labourers on the canal (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Rome, New York, farmer who digs the first stretch: the Fourth of July start, the contracts, the stump pullers, the Irish crews, the cement, the eight years, and the opening; 'dug by hand by Irishmen and mules' corrected.",
+  "original_sha256": "92b0a1335dd408fcdf41e17c2e162fba816550b068b437c4e7509052dd75c201",
+  "reviewed": "2026-12-06"
+ },
+ "2953": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1817 CE",
+     "corrected": "1817 CE (royalists left Angostura in July; Congress of Angostura 1819)"
+    },
+    "region": {
+     "original": "South America",
+     "corrected": "Angostura (today Ciudad Bolívar) on the Orinoco, Guayana, Venezuela"
+    },
+    "description": {
+     "original": "In 1817 Simón Bolívar establishes Angostura on the Orinoco as his revolutionary capital and rallies the South American liberation.",
+     "corrected": "In July 1817 patriot forces take Angostura on the Orinoco, and Bolívar makes it the base from which he rebuilds the fight for independence."
+    }
+   },
+   "reason": "Region corrected from 'South America' to Angostura on the Orinoco, Venezuela; short description corrected (taken from the royalists; base, not 'rallies the South American liberation').",
+   "corrected": "2026-12-06",
+   "pass": "Batch 2914-2953 (delegated run)"
+  },
+  "title": "Bolívar's River Fortress",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Piar's campaign, including the victory at San Félix, did much to win Guayana before Bolívar took over, and his execution is added; Angostura was a river town and base rather than a 'fortress none could cheat'; the Andes march came in 1819. 'Lost Venezuela twice' (1812 and 1814) kept. Region narrowed from 'South America' to Angostura (today Ciudad Bolívar) on the Orinoco, province of Guayana, Venezuela; date annotated.",
+  "check": [
+   "Exact date of the royalist evacuation of Angostura (about 17 to 18 July 1817)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a soldier of Piar's army: the siege and the victory at San Félix, the river town taken, Bolívar's arrival, Piar's trial and execution, the printing press and the foreign legions, and the plan for the mountains; 'a river fortress none could cheat' and 'I sat with him' corrected.",
+  "original_sha256": "d954bb43ec2b4d983999a8f0df636dfd2b8ae0d0796025b7f87679f6c28a54b4",
+  "reviewed": "2026-12-06"
  }
 }
