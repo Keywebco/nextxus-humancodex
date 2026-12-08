@@ -14146,5 +14146,1267 @@
   "poem_change": "Rewritten from a German furniture worker: the eight-hour march on the first of May, the shootings at McCormick's, the wagon on Desplaines Street, the speakers and the rain, the mayor leaving, the police column, the bomb, the gunfire, the trial and the hangings; the 'blood washed away' ending replaced.",
   "original_sha256": "4e233a3cee8cada1f6bdbf048a4dfc7167b30ad67957626947bec08880049439",
   "reviewed": "2026-12-07"
+ },
+ "3194": {
+  "title": "Coca-Cola",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Candler was a druggist and businessman who gained control of the formula from eighteen eighty-eight to eighteen ninety-one, not simply the pharmacist who bought it; 'nine glasses a day' is a later average from company history and is hedged; the billion servings a day and 'most valuable five cents' claims removed; coca-leaf cocaine and the prohibition origin added. Poem rewritten from a clerk at the fountain. Date annotated; region narrowed.",
+  "check": [
+   "Exact first-sale date (company tradition says 8 May 1886)",
+   "First-year sales figures (about nine drinks a day is the usual company figure; first-year revenue and costs vary by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a clerk at the Jacobs' Pharmacy fountain: the nickel glass, the tonic advertised for headache and tired nerves, the dry-county origin, Robinson's name and script, the slow first year; the anachronistic billion-servings boast removed.",
+  "original_sha256": "cb5c79349915307e17d4d4bd347dee5984b7a3c5283a6962429dd9d6960beda0",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1886 CE",
+     "corrected": "1886 CE (first sale traditionally 8 May)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Jacobs' Pharmacy, Peachtree Street, Atlanta, Georgia, USA"
+    },
+    "description": {
+     "original": "I drank one of the first glasses of Coca-Cola at an Atlanta soda fountain — five cents, nine sales a day.",
+     "corrected": "Pharmacist John Pemberton's Coca-Cola goes on sale at Jacobs' Pharmacy in Atlanta in May 1886 at five cents a glass; Asa Candler later gains control of the formula and builds the company."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Candler gained control later; 'nine sales a day' removed as a later average).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3195": {
+  "title": "Geronimo Surrenders",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the band was small (about sixteen men plus women and children), and it was found and talked in by Gatewood with the scouts Martine and Kayitah, not simply worn down by the army; 'ending thirty years of Apache war' and 'the Indian Wars effectively ended that day' hedged, since small Apache groups stayed out and many date the end to Wounded Knee in eighteen ninety; the broken terms and the imprisonment of the scouts added. Poem rewritten from a heliograph signalman. Date annotated; region narrowed.",
+  "check": [
+   "Exact number of men, women and children in the band (sources give about 33 to 38 people in all)",
+   "What Miles actually promised at Skeleton Canyon (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an army heliograph signalman: the small band coming down, the scouts who found them, the terms spoken in the canyon and broken by the train east, the scouts imprisoned too; the claims that this one surrender ended all the Indian wars removed.",
+  "original_sha256": "32594329d2ee03224815e03e9aebd8e1b22e40b7d8f9e047b42382a525b56bb7",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1886 CE",
+     "corrected": "1886 CE (4 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Skeleton Canyon, Arizona Territory, USA"
+    },
+    "description": {
+     "original": "I was at Skeleton Canyon when Geronimo surrendered and the Indian Wars effectively ended.",
+     "corrected": "Geronimo and a small Chiricahua band, found by Lieutenant Gatewood and the scouts Martine and Kayitah, surrender to General Miles at Skeleton Canyon in September 1886 and are sent as prisoners to Florida."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (small band, scouts' role; 'Indian Wars effectively ended' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3196": {
+  "title": "The Statue of Liberty",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Emma Lazarus had already written The New Colossus in eighteen eighty-three, and its plaque came only in nineteen oh three, so 'as Emma Lazarus would write' is reframed; the statue was not built as a welcome to immigrants (Ellis Island opened in eighteen ninety-two); rain and fog, Pulitzer's fund and the suffragists' protest added; height given as about one hundred and fifty-one feet for the statue alone. Poem rewritten from a harbour deckhand. Date annotated; region narrowed.",
+  "check": [
+   "Number of crates and pieces shipped on the Isère (often given as 214 crates, about 350 pieces)",
+   "Size of the World's pedestal fund (often given as over $100,000 from about 120,000 donors)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a deckhand on a harbour steamer: the fog, the guns, the flag pulled early from her face, the women's boat, the tablet dated seventeen seventy-six and the immigrants who would later make her their own; the anachronistic Lazarus line reframed.",
+  "original_sha256": "ff7dd5ef0a945b843eadd2668efe5065be4e010cb69e5722073b0bb56a3c7f03",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1886 CE",
+     "corrected": "1886 CE (dedicated 28 October)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Bedloe's Island (now Liberty Island), New York Harbor, USA"
+    },
+    "description": {
+     "original": "I was in New York Harbor when the Statue of Liberty was unveiled before a fleet of ships.",
+     "corrected": "President Cleveland dedicates Bartholdi's Liberty Enlightening the World on Bedloe's Island in rain and fog on 28 October 1886, while suffragists protest from a boat."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3197": {
+  "title": "The Golden Jubilee",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'empress of a quarter of the earth' overstated for eighteen eighty-seven (the empire peaked after nineteen nineteen) and hedged; the queen wore a bonnet, not a crown; Hawaiian royalty, the Indian escort, Abdul Karim and Bloody Sunday added; 'the rot already underneath' softened into named tensions (Irish Home Rule, the Plan of Campaign) without hindsight. Poem rewritten from a souvenir seller. Date annotated; region narrowed.",
+  "check": [
+   "Size of the crowds and length of the procession (figures vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a souvenir seller on the Abbey route: the mugs and medals, the bonnet instead of a crown, the Indian cavalry and the princes, a Hawaiian queen, and a hawker's sense of Ireland and the November riot; the hindsight line about rot beneath the glitter replaced with real tensions of the day.",
+  "original_sha256": "7afdfba2627adc75ffd4079d94406a3c9e22520e7cc2dc4a611807b3d08be03e",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1887 CE",
+     "corrected": "1887 CE (20 to 21 June)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Buckingham Palace to Westminster Abbey, London, England"
+    },
+    "description": {
+     "original": "I was in London for Victoria's Golden Jubilee — the empire glittering at its peak, the rot already underneath.",
+     "corrected": "Queen Victoria rides in a bonnet, not a crown, to Westminster Abbey for her Golden Jubilee in June 1887, with princes and Indian cavalry around her and Irish discontent at home."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3198": {
+  "title": "The Michelson–Morley Experiment",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the result was a shift far smaller than predicted rather than literally nothing; Michelson and most physicists did not conclude that the ether did not exist, and 'the whole of physics has to be rebuilt' is hindsight; Einstein's debt to the experiment is debated (Holton); Lorentz and FitzGerald added. Poem rewritten from a student assistant. Date annotated; region narrowed.",
+  "check": [
+   "Exact fraction of the expected shift reported (often given as less than about one-fortieth to one-twentieth of the predicted value)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student assistant in the basement laboratory: the stone on mercury, the night readings to avoid traffic, the tiny shift, Michelson's continued faith in the ether; the hindsight that he knew he had freed the way for Einstein removed.",
+  "original_sha256": "7d4a06cf72c8848044aaa79b953cfa904105d3a3d2f7f82636d2ff4f6e93e289",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1887 CE",
+     "corrected": "1887 CE (main runs July; published November)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Western Reserve University and Case School, Cleveland, Ohio, USA"
+    },
+    "description": {
+     "original": "I was in Cleveland when Michelson and Morley found no ether — the beautiful failure that cleared the road to relativity.",
+     "corrected": "In Cleveland in 1887 Michelson and Morley find almost none of the expected motion of the earth through the ether, a puzzling result later linked, with debate, to relativity."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3199": {
+  "title": "France Takes Indochina",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Union was created by decree in Paris, not proclaimed with a flag-raising in Saigon; it combined Cochinchina, Annam, Tonkin and Cambodia (Laos joined later); rubber plantations came mostly after nineteen ten; 'resist for sixty years, against the French, then the Americans' hedged (French rule ended in nineteen fifty-four); the Cần Vương movement added. Poem rewritten from a Vietnamese copy clerk. Date annotated; region corrected.",
+  "check": [
+   "Date Laos formally joined the Union (1893 protectorate; often given as 1899 for full inclusion)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Vietnamese copy clerk in Saigon: the decree from Paris copied in two scripts, the four countries named as one, the emperor in the hills, the rice tax and a clerk's divided loyalty; the anachronistic rubber, flag-raising and sixty-year prophecy removed.",
+  "original_sha256": "1ef960989b6c3393c949537eeccdb3bb72500e6faee8bd76f2cee2297c5e72c6",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1887 CE",
+     "corrected": "1887 CE (decree of 17 October)"
+    },
+    "region": {
+     "original": "Vietnam",
+     "corrected": "Paris decree; Saigon and Hanoi, French Indochina (Vietnam and Cambodia)"
+    },
+    "description": {
+     "original": "I was in Saigon when France proclaimed Indochina — a flag planted in a hornet's nest called a garden.",
+     "corrected": "A French decree of 17 October 1887 joins Cochinchina, Annam, Tonkin and Cambodia into the Indochinese Union, while the Cần Vương movement resists French rule."
+    }
+   },
+   "reason": "Date annotated; region corrected (decree issued in Paris); short description corrected (union created by decree; resistance added).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3200": {
+  "title": "Sherlock Holmes",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: cocaine is only hinted at in A Study in Scarlet and named in The Sign of Four (eighteen ninety); the deerstalker came from Paget's illustrations from eighteen ninety-one; Holmes was inspired by Joseph Bell, a surgeon and lecturer rather than a professor in title; the copyright sale and modest first success added. Poem rewritten from a railway reader. Date annotated; region narrowed.",
+  "check": [
+   "Number of surviving copies of Beeton's Christmas Annual 1887 (often given as about eleven)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a railway passenger reading the annual: Baker Street, Watson's wound, the deductions tried on fellow travellers, the cocaine and deerstalker anachronisms removed; ends on the reader's shaken faith in reason.",
+  "original_sha256": "a9d8eeeae14f304ff87eb4ed581ac532a33480041520b20a6519b09b5198e6ef",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1887 CE",
+     "corrected": "1887 CE (November)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London (Ward, Lock); written in Southsea, Portsmouth, England"
+    },
+    "description": {
+     "original": "I bought Beeton's Christmas Annual the year it introduced Sherlock Holmes to the world.",
+     "corrected": "A Study in Scarlet appears in Beeton's Christmas Annual in November 1887, introducing Arthur Conan Doyle's Sherlock Holmes and Doctor Watson."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3201": {
+  "title": "Slavery Ends in Brazil",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem's freed man of seventy contradicts the Sexagenarian Law of eighteen eighty-five, which had already freed those over sixty, and its claim that 'the world is finally, completely, out of legal slaves' is wrong (slavery stayed legal in parts of Africa, Asia and the Middle East for decades); 'No war. No amendment. A signature' ignored mass flight, local abolition and the abolitionist movement. Poem rewritten from a freedwoman street seller. Date annotated; region narrowed.",
+  "check": [
+   "Number freed by the Lei Áurea (usually given as about 700,000 to 750,000)",
+   "Total enslaved Africans landed in Brazil (estimates around 4 to 5 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a freedwoman selling sweets in Rio: the long road of laws, the people who freed themselves by flight, the princess's signature, the celebrations, and what the law did not give, land or wages; the false claim that slavery had ended everywhere removed.",
+  "original_sha256": "91c6151f04447263a1df2575a49c39c692a000e3188e5bf682a34e92c620ec8b",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1888 CE",
+     "corrected": "1888 CE (13 May)"
+    },
+    "region": {
+     "original": "Brazil",
+     "corrected": "Imperial Palace (Paço Imperial), Rio de Janeiro, Brazil"
+    },
+    "description": {
+     "original": "I was in Rio when the Golden Law freed 700,000 — the last slaves in the Western world walked free.",
+     "corrected": "Princess Isabel signs the Golden Law on 13 May 1888, freeing about 700,000 enslaved people in Brazil, the last country in the Americas to abolish slavery, without land or compensation for the freed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected ('last slaves in the Western world' narrowed to the Americas; no land or compensation).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3202": {
+  "title": "Jack the Ripper",
+  "fit": "minor",
+  "notes": "Serves its era but centres the killer; corrections: the canonical five is a later police judgement (Macnaghten, eighteen ninety-four) and the number of victims is disputed; the fog is largely a later legend; 'a century and a half later' wrong for twenty twenty-six; the line that 'he won' removed; the victims named and their lives centred. Poem rewritten from a lodging-house woman. Date annotated; region narrowed.",
+  "check": [
+   "Whether all five canonical victims engaged in prostitution (Rubenhold and her critics differ)",
+   "Authorship of the Dear Boss letter (often attributed to journalist Thomas Bulling or Frederick Best)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman in a common lodging house: the four-penny bed, the women she knew by name, the police and the newsboys, the fear of walking out at night; the fog legend and the line praising the killer's fame removed.",
+  "original_sha256": "193cbf86162c09e6187a11d77ffbe8448b6df15d4b8391ae30aea56ac587e002",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1888 CE",
+     "corrected": "1888 CE (31 August to 9 November)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Whitechapel and Spitalfields, East End of London, England"
+    },
+    "description": {
+     "original": "I walked Whitechapel's gaslit streets during the Ripper's autumn of terror — and he was never caught.",
+     "corrected": "Five women, Mary Ann Nichols, Annie Chapman, Elizabeth Stride, Catherine Eddowes and Mary Jane Kelly, are murdered in Whitechapel in autumn 1888 by a killer never identified."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to name the victims rather than the killer's legend.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3203": {
+  "title": "The Kodak",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first Kodak used a paper-based stripping film, with celluloid from eighteen eighty-nine; it cost twenty-five dollars, a large sum, so 'photography for everyone' came mainly with the Brownie of nineteen hundred; 'memories in their pockets' softened (the box was hand-held, not pocket-sized); round pictures and the ten-dollar reload added. Poem rewritten from a Rochester schoolteacher. Date annotated; region narrowed.",
+  "check": [
+   "Month of first sale of the Kodak in 1888 (sources vary between June and later in the year)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a schoolteacher who saved for a Kodak: the price in weeks of wages, the round pictures, the camera mailed back to the factory, a crooked first picture of her pupils; the claim that everyone could now afford one hedged.",
+  "original_sha256": "c0a54ae14b8d5ccd6fb7e09098164d1817322c8426ca85321774e450aedc42f3",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1888 CE",
+     "corrected": "1888 CE (patent 4 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Rochester, New York, USA"
+    },
+    "description": {
+     "original": "I bought one of the first Kodaks in Rochester and took my first badly framed snapshot.",
+     "corrected": "George Eastman's Kodak of 1888, a 25-dollar box camera with a 100-exposure roll that is mailed back to Rochester for developing, begins snapshot photography."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3204": {
+  "title": "The Eiffel Tower",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the protesters did not simply fall silent, and the 'hateful column' line is a translation of 'odieuse colonne de tôle boulonnée'; the climb to the very top on opening week is doubtful, since the public opened in mid-May and the top was reached mainly by lift; height given as about three hundred metres (about a thousand feet); Koechlin, Nouguier and Sauvestre added. Poem rewritten from a riveter's apprentice. Date annotated; region narrowed.",
+  "check": [
+   "Date the lifts first carried the public to the top (late May or June 1889 in different sources)",
+   "Number of steps to the top in 1889 (often given as 1,710)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a riveter's apprentice climbing with his mother: the hot rivets, the protest of the famous men, the first platform and the city below; the claim that the protests died and the first-week climb to the top removed.",
+  "original_sha256": "8749e0dfd7fff148d38dc636af0653b271905f130ea497cc639adfdb49caa5f8",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1889 CE",
+     "corrected": "1889 CE (completed 31 March; fair opened 6 May)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Champ de Mars, Paris, France"
+    },
+    "description": {
+     "original": "I climbed the Eiffel Tower's 1,710 steps on opening week and saw Paris spread out like a map.",
+     "corrected": "Gustave Eiffel raises the flag atop his 300-metre tower on 31 March 1889, built for the Paris world's fair despite a famous protest by artists and writers."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (opening-week climb of 1,710 steps removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3205": {
+  "title": "The Oklahoma Land Run",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the land had been taken from the Creek and Seminole in eighteen sixty-six rather than simply 'promised to the Indians'; 'greatest land grab in American history' hedged (the eighteen ninety-three Cherokee Outlet run was larger); Guthrie's ten thousand on the first night is an estimate; Black settlers added. Poem rewritten from a farmer's wife in a wagon. Date annotated; region narrowed.",
+  "check": [
+   "Number of runners on 22 April 1889 (often given as about 50,000)",
+   "Population of Guthrie and Oklahoma Station on the first night (estimates around 10,000 each)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farmer's wife in the wagon: the noon signal, dust and broken axles, the Sooner already sitting on the best creek, the stake in the evening, and a Creek man watching from the edge; the slogan lines removed.",
+  "original_sha256": "498547e8249a11401c6da2239b1495c78d3b968d4c4013d38b66d3a1036fb342",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1889 CE",
+     "corrected": "1889 CE (22 April, noon)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Unassigned Lands, Indian Territory (now central Oklahoma), USA"
+    },
+    "description": {
+     "original": "I was on the starting line when 50,000 settlers raced into Oklahoma at noon and built cities by sunset.",
+     "corrected": "At noon on 22 April 1889 about 50,000 people race into the Unassigned Lands, taken from the Creek and Seminole in 1866, to claim homesteads in what became Oklahoma."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (taken from the Creek and Seminole; 'cities by sunset' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3206": {
+  "title": "The Johnstown Flood",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the wave's height (the poem's 'sixty feet') and speed are hedged as estimates; deaths given as the official two thousand two hundred and nine; the Stone Bridge fire, the ignored telegraph warnings, Clara Barton and the failed lawsuits added; 'negligence with money' kept as the club's documented neglect. Poem rewritten from a telegraph operator. Date annotated; region narrowed.",
+  "check": [
+   "Height and speed of the flood wave (estimates range widely)",
+   "Deaths in the Stone Bridge fire (often given as about 80)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a telegraph girl in the Johnstown office: the warnings ticking in from up the valley, the water already in the streets, the roar, the bridge burning at night; the slogan ending replaced by the courts that gave no damages.",
+  "original_sha256": "435fe423752307b785d15146de6636d687aadb18991bb83824a7b304bef13df8",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1889 CE",
+     "corrected": "1889 CE (31 May)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "South Fork Dam and Conemaugh valley, Johnstown, Pennsylvania, USA"
+    },
+    "description": {
+     "original": "I was in the valley when the South Fork Dam broke and twenty million tons of water took Johnstown.",
+     "corrected": "The neglected South Fork Dam above Johnstown, Pennsylvania, fails on 31 May 1889 and the flood kills about 2,209 people; the wealthy club that owned it pays no damages."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (official death toll; liability).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3207": {
+  "title": "The Moulin Rouge",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Toulouse-Lautrec's presence on opening night is not documented (he became a regular soon after, and his famous poster dates from eighteen ninety-one); the dance was the chahut or naturalist quadrille, sold to visitors as the cancan; the elephant in the garden and the dancers' working lives added. Poem rewritten from a laundress dancer. Date annotated; region narrowed.",
+  "check": [
+   "Whether Toulouse-Lautrec attended the opening night",
+   "Attribution of the windmill decoration to Willette (sources differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a laundress who danced in the quadrille: the wash tubs by day, the red sails and the elephant, La Goulue's kick, the men in the galleries and the painter with the cane, the small pay; the unrecorded opening-night Lautrec scene removed.",
+  "original_sha256": "46f0170fee9a59970b205b4f4b4628df623254ee181e4f8f9976b8586ba1fe08",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1889 CE",
+     "corrected": "1889 CE (opened 6 October)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Boulevard de Clichy, Montmartre, Paris, France"
+    },
+    "description": {
+     "original": "I was at the Moulin Rouge on opening night — the can-can, the champagne, Lautrec sketching in the corner.",
+     "corrected": "The Moulin Rouge opens in Montmartre on 6 October 1889, and dancers such as La Goulue make its quadrille, later sold as the cancan, famous through Toulouse-Lautrec's posters."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Lautrec on opening night undocumented).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3208": {
+  "title": "The Sherman Antitrust Act",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'twenty years and a Roosevelt' adjusted (Northern Securities came in nineteen oh four under Roosevelt, the Standard Oil breakup in nineteen eleven under Taft); 'bigness itself could be a crime' hedged, since the nineteen eleven rule of reason held size alone was not illegal; the near-unanimous votes, the Knight case and the act's use against unions added. Poem rewritten from a Senate page. Date annotated; region narrowed.",
+  "check": [
+   "Exact House vote total on final passage (reported as unanimous; figures differ by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Senate page: the near-unanimous vote, the vague words 'restraint of trade', senators friendly to business voting yes, the weak first years, the Knight case and the strikes, and the later teeth; the slogan ending replaced.",
+  "original_sha256": "f3abfae09bd3d20e4919c0c77ac10d5da6f60d6c84adafd218028e5763c4aa1e",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1890 CE",
+     "corrected": "1890 CE (signed 2 July)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "United States Capitol, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "I was in Washington when the Sherman Act outlawed monopolies — a paper tiger that would grow teeth.",
+     "corrected": "President Harrison signs the Sherman Antitrust Act on 2 July 1890, outlawing restraints of trade and monopolising; it is weakly enforced until the 1900s."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3209": {
+  "title": "Van Gogh Dies",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the one painting known to have sold in his lifetime, The Red Vineyard, was bought by Anna Boch, not by his brother; he was not wholly unknown (Aurier's article, the Indépendants and Les Vingt); the wheat field as the place of the shooting is tradition, and a disputed theory (Naifeh and Smith) holds he was shot by a youth; the funeral was attended by friends. Poem rewritten from the innkeeper's daughter. Date annotated; region narrowed.",
+  "check": [
+   "Number of paintings made at Auvers (often given as about 70 in about 70 days)",
+   "Whether he sold other works or drawings in his lifetime beyond The Red Vineyard"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Adeline Ravoux's point of view as the innkeeper's daughter: the painter at the table, the wounded man climbing the stairs, his brother's arrival, the funeral with yellow flowers and canvases; the false sale-to-his-brother line and 'nobody noticed' removed.",
+  "original_sha256": "9a8b8d7bcdfe7ab37f7cb48c05fe54581e06a9139dda4013cca78d3b963d9492",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1890 CE",
+     "corrected": "1890 CE (wounded 27 July; died 29 July)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Auberge Ravoux, Auvers-sur-Oise, France"
+    },
+    "description": {
+     "original": "I stood in the Auvers wheat field after Van Gogh died broke and unknown — genius recognized one funeral too late.",
+     "corrected": "Vincent van Gogh dies at Auvers-sur-Oise on 29 July 1890, two days after a gunshot wound, with his brother Theo beside him; his fame grows after his death."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected ('broke and unknown' removed; he was beginning to be praised).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3210": {
+  "title": "Wounded Knee",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the death toll is disputed (army figures near one hundred and fifty; others about three hundred), and the 'scuffle over a rifle' is one account of who fired first; 'Bury my heart, indeed' is an anachronism from Stephen Vincent Benét and Dee Brown's book of nineteen seventy, and 'The revenge was complete' treated the massacre as a settling of scores; the Ghost Dance, Sitting Bull's death and Charles Eastman added. Poem rewritten from a Lakota survivor. Date annotated; region narrowed.",
+  "check": [
+   "Number of Lakota killed (about 150 to 300 or more)",
+   "Number of soldiers killed by friendly fire"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Lakota girl who survived in the ravine: the white flag, the sick chief, the guns being taken, the shot, the big guns on the hill, the ravine, the snow, and the doctor of her own people searching the field; the Benét and Dee Brown anachronism and the revenge framing removed.",
+  "original_sha256": "83df70dd137db3c1945cc0da2cb3c1f55024d0aa667be7eedf8f0d26bac9f951",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1890 CE",
+     "corrected": "1890 CE (29 December)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Wounded Knee Creek, Pine Ridge Reservation, South Dakota, USA"
+    },
+    "description": {
+     "original": "I walked the frozen field at Wounded Knee the day after the massacre ended the Indian Wars.",
+     "corrected": "On 29 December 1890 the Seventh Cavalry kills some 250 to 300 Lakota of Spotted Elk's band, many of them women and children, at Wounded Knee Creek."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (death toll range; 'ended the Indian Wars' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3211": {
+  "title": "The Trans-Siberian",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Tsarevich laid a station stone and wheeled the first earth at Vladivostok on the thirty-first of May (nineteenth by the old calendar); 'thousands dying' hedged, since deaths are not well recorded; completion depends on what is counted (nineteen oh four, nineteen oh five, or nineteen sixteen for the Amur line), so 'twenty-five years' is reframed; Chinese and Korean workers and the Ōtsu attack added. Poem rewritten from a convict labourer. Date annotated; region narrowed.",
+  "check": [
+   "Number of deaths among the railway's builders (not reliably recorded)",
+   "Exact length of the main line (about 9,289 km Moscow to Vladivostok today)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a convict labourer: the prince with his barrow and bandaged head, the priests and the band, the swamp and the mosquitoes, Chinese and Korean workers beside the convicts, and the line pointing west into the forest; the 'thousands dying' claim hedged.",
+  "original_sha256": "e29b2331199751180a78f670f26a992333d473a9fa1505cd66ec44995737fa26",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1891 CE",
+     "corrected": "1891 CE (31 May; 19 May Old Style)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Vladivostok, Russian Far East"
+    },
+    "description": {
+     "original": "I was at Vladivostok when Russia began the 5,700-mile Trans-Siberian across the wilderness.",
+     "corrected": "Tsarevich Nicholas inaugurates the Trans-Siberian Railway at Vladivostok on 31 May 1891; the line, built by convicts, soldiers and hired workers, will link Moscow and the Pacific."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3212": {
+  "title": "Basketball",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the exact day of the first game is uncertain (twenty-first of December is the conventional date); the players were nine a side, trainee YMCA secretaries in everyday gym clothes rather than uniformed athletes; the baskets hung from the balcony rail; Gulick and Berenson added. Poem rewritten from one of the eighteen students. Date annotated; region narrowed.",
+  "check": [
+   "Exact day of the first game (Naismith's accounts vary)",
+   "Whether the first ball was a soccer ball in every early game"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a student in the class: the boredom of club-swinging, the rules pinned on the board, the peach baskets on the balcony, the first goal by Chase and the ladder; the 'world religion' hyperbole and prophecy removed.",
+  "original_sha256": "f3a4b8572ffab525f45d0069b035e73ce5fcb2dc4a5261a326f1343cfa9f1639",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1891 CE",
+     "corrected": "1891 CE (December; first game traditionally 21 December)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "International YMCA Training School, Springfield, Massachusetts, USA"
+    },
+    "description": {
+     "original": "I watched Naismith's first basketball game in Springfield — peach baskets, a soccer ball, thirteen rules.",
+     "corrected": "James Naismith invents basketball for his YMCA class at Springfield in December 1891, with peach baskets, a soccer ball and thirteen rules."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3213": {
+  "title": "Ellis Island Opens",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Annie Moore was about seventeen, though reported as fifteen; 'the great hall' belongs to the building opened in nineteen hundred (the first wooden station burned in eighteen ninety-seven); 'the names shortened at the desks' is a legend, since inspectors worked from ship manifests; the gold coin, the brothers and the steerage-only inspection added. Poem rewritten from a ship's steward. Date annotated; region narrowed.",
+  "check": [
+   "Number processed on the first day (often given as about 700)",
+   "Annie Moore's exact birth date (records suggest 1874)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a steward on the Nevada: New Year's Day, the Irish girl with her brothers, the ten-dollar gold piece, the wooden station, the doctors' chalk, and the manifests that kept the names as written; the name-changing myth and the later great hall removed.",
+  "original_sha256": "015bb4ac23e2607fee63827190d517d777b20b588befb83f2419c165f00bcd1b",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1892 CE",
+     "corrected": "1892 CE (1 January)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Ellis Island, New York Harbor, USA"
+    },
+    "description": {
+     "original": "I was at Ellis Island on opening day when fifteen-year-old Annie Moore became the first immigrant processed.",
+     "corrected": "Ellis Island opens on 1 January 1892, and Annie Moore of County Cork, about 17, is the first immigrant registered there."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Annie Moore about 17, not 15).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3214": {
+  "title": "The Homestead Strike",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'Twelve dead' replaced by the usual count of about seven workers and three Pinkertons (sources vary); 'Labor's bloodiest fight' corrected (other strikes cost more lives); the fence, Berkman's attack on Frick and Carnegie's absence in Scotland added; the library ending kept, since the Carnegie Library of Homestead did open in eighteen ninety-eight. Poem rewritten from a steelworker's wife. Date annotated; region narrowed.",
+  "check": [
+   "Exact number killed on 6 July 1892 (7 to 10 workers and 3 Pinkertons in different counts)",
+   "Number of guardsmen sent (about 8,000 to 8,500)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a steelworker's wife on the riverbank: the whistle at night, the barges, the shooting and the burning oil, the surrender and the gauntlet, the militia, and the library that came later; the inflated death toll and 'bloodiest fight' claim removed.",
+  "original_sha256": "337d433b101d8d3c1c4ede300205a4d22849124fff6308704f2cf93cfd9f8063",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1892 CE",
+     "corrected": "1892 CE (battle 6 July; militia 12 July)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Homestead, on the Monongahela River near Pittsburgh, Pennsylvania, USA"
+    },
+    "description": {
+     "original": "I was on the Monongahela when steelworkers battled Pinkertons at Homestead — labor's bloodiest fight.",
+     "corrected": "Locked-out Homestead steelworkers fight armed Pinkerton agents on the Monongahela on 6 July 1892; state militia then reopen the mill and break the union."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected ('labor's bloodiest fight' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3215": {
+  "title": "The Nutcracker",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the premiere had a mixed reception rather than a simple flop (the music, the suite and the snow scene were praised); Tchaikovsky knew his suite was loved; the first complete American production came in December nineteen forty-four, during the war, not after it, and London staged it in nineteen thirty-four; Ivanov and the celesta added. Poem rewritten from a child dancer. Date annotated; region narrowed.",
+  "check": [
+   "Name of the child who danced Clara (Klara) at the premiere (sources give Stanislava Belinskaya)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a child student in the party scene: the cold dressing room, the great tree, the composer in the wings, the silver bell sound of the celesta, the snow, and the grown-ups' shrugging newspapers; the 'flopped' and 'after the war' errors removed.",
+  "original_sha256": "a32ab8fd31d4136bb00945149ae64f65625ff8fc8df03658cd09ac18ec60adb3",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1892 CE",
+     "corrected": "1892 CE (18 December; 6 December Old Style)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Mariinsky Theatre, St Petersburg, Russia"
+    },
+    "description": {
+     "original": "I was at the Nutcracker's shrugging St. Petersburg premiere — the flop that became Christmas itself.",
+     "corrected": "Tchaikovsky's Nutcracker premieres at the Mariinsky Theatre on 18 December 1892 to a mixed reception, long before it becomes a Christmas tradition."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (mixed reception, not a flop).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3216": {
+  "title": "The Queen Is Overthrown",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem said Liliʻuokalani was forced to abdicate in eighteen ninety-three and that the Hawaiian flag came down over the palace; in eighteen ninety-three she yielded her authority under protest, and she abdicated only in January eighteen ninety-five under arrest, while the Hawaiian flag was lowered at annexation in August eighteen ninety-eight; the quotation is reframed to her actual wording of yielding to the superior force of the United States until it undid the action. Poem rewritten from a lady-in-waiting. Date annotated; region narrowed.",
+  "check": [
+   "Exact number of marines and sailors landed (about 160 to 162)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lady-in-waiting at the palace: the sailors marching past with guns, the committee's proclamation read at the government building, the queen writing her protest and trusting America to undo the wrong, the flag still flying; the abdication and flag-lowering placed correctly in later years.",
+  "original_sha256": "970c6c6ca056f638aef2bd2a82bd6f0009c29e556f0b23a790ad48ffb12f58bd",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1893 CE",
+     "corrected": "1893 CE (17 January; abdication 1895)"
+    },
+    "region": {
+     "original": "Hawaii",
+     "corrected": "ʻIolani Palace and Aliʻiōlani Hale, Honolulu, Hawaiian Kingdom"
+    },
+    "description": {
+     "original": "I was in Honolulu when American planters overthrew Queen Liliuokalani — a kingdom stolen for sugar.",
+     "corrected": "Backed by US marines, annexationists overthrow the Hawaiian monarchy on 17 January 1893; Queen Liliʻuokalani yields under protest and is forced to abdicate in 1895."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (the queen yielded under protest in 1893 and abdicated in 1895).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3217": {
+  "title": "The Chicago World's Fair",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Cracker Jack and the zipper are disputed fair inventions and removed; 'first Ferris wheel' kept as the first wheel of Ferris's design (earlier pleasure wheels existed); twenty-seven million is admissions, not visitors; the Adams line is a genuine paraphrase of The Education of Henry Adams; Douglass and Wells's protest and the Panic of eighteen ninety-three added. Poem rewritten from an Iowa farm girl. Date annotated; region narrowed.",
+  "check": [
+   "Total admissions (often given as about 27.5 million, including repeat visits and passes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Iowa farm girl: the white palaces, the electric lights at night, the Ferris wheel car, the villages on the Midway seen with an honest unease, the Black visitors' protest, the hard times back home; the disputed Cracker Jack and zipper claims removed.",
+  "original_sha256": "24746d7a2c026bbde82b242e1540e6bd6528ab1e175abf32114b3ca468e611e2",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1893 CE",
+     "corrected": "1893 CE (1 May to 30 October)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Jackson Park and the Midway Plaisance, Chicago, Illinois, USA"
+    },
+    "description": {
+     "original": "I rode the first Ferris wheel at Chicago's White City fair — 27 million visitors glimpsing the future lit up at night.",
+     "corrected": "The World's Columbian Exposition opens in Chicago in 1893 with its electrically lit White City and George Ferris's giant wheel, drawing about 27 million admissions."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (27 million admissions, not visitors).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3218": {
+  "title": "Women Win the Vote",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: New Zealand was a self-governing colony rather than an independent nation, so 'first nation on earth' is hedged as first self-governing country with national women's suffrage; nearly thirty-two thousand signatures across the petitions of eighteen ninety-three; women could not stand until nineteen nineteen; Māori women's votes, Seddon's failed manoeuvre and earlier examples (Wyoming, Pitcairn, Isle of Man) added. Poem rewritten from a schoolmistress voter. Date annotated; region narrowed.",
+  "check": [
+   "Exact signature count of the 1893 petitions (nearly 32,000 total; the largest single petition about 24,000)",
+   "Share of enrolled women who voted (often given as about 65 to 85 per cent of those enrolled, depending on base)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a schoolmistress in Christchurch: the petition sheets gathered door to door, the rush to enrol in ten weeks, the polling day, Māori women voting, and the men who said the sky would fall; the 'first nation' overstatement hedged.",
+  "original_sha256": "dfdbc1e94961c2b2813ebbda687d23f0e5c5ce2889293ec87560762ec921185e",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1893 CE",
+     "corrected": "1893 CE (act signed 19 September; election 28 November)"
+    },
+    "region": {
+     "original": "New Zealand",
+     "corrected": "Wellington and polling places across New Zealand"
+    },
+    "description": {
+     "original": "I watched women queue to vote in New Zealand — the first nation on earth where women voted nationally.",
+     "corrected": "New Zealand's Electoral Act of 19 September 1893 gives women, Māori and Pākehā, the vote, the first self-governing country to do so nationally."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (first self-governing country, not first nation).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3219": {
+  "title": "The Pullman Strike",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Debs read socialist works in jail but declared himself a socialist only by about eighteen ninety-seven, so 'come out a socialist' is softened; the Labor Day act was signed on the twenty-eighth of June, two days after the boycott began and before the troops came, and its link to the strike is debated; Kensington troops scene replaced; deaths about thirty, hedged. Poem rewritten from a Pullman seamstress. Date annotated; region narrowed.",
+  "check": [
+   "Total deaths in the strike and boycott (often given as about 30, some counts higher)",
+   "Size of the wage cut (about 25 to 28 per cent in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a seamstress in the Pullman shops: the pay cut and the rent that stayed, the brick town with no saloon and no say, the boycott, the soldiers, the burnt cars and Debs in jail; the claim that Labor Day was simply payment for the strike hedged.",
+  "original_sha256": "8750a40953f1692eaae0f10a04b76d70027e49ced1f8a37ffccf48cb46414722",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1894 CE",
+     "corrected": "1894 CE (strike from 11 May; boycott from 26 June)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Pullman, Chicago, Illinois, and railways across the USA"
+    },
+    "description": {
+     "original": "I was in Chicago when the Pullman Strike stopped the nation's railroads and gave America Labor Day.",
+     "corrected": "Pullman workers strike over wage cuts in 1894 and Eugene Debs's railway union boycotts Pullman cars nationwide until federal troops and an injunction crush it."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Labor Day link debated and removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3220": {
+  "title": "The Sino-Japanese War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: China had also modernised (the Self-Strengthening Movement, modern warships), so 'the empire that refused to modernize' is hedged; 'sick man of Asia' is a later phrase and removed; the war began in Korea during the Donghak rebellion, and the Port Arthur massacre and Ding Ruchang's suicide added; 'eight months' kept as roughly eight to nine. Poem rewritten from a woodblock print maker. Date annotated; region narrowed.",
+  "check": [
+   "Number of civilians killed at Port Arthur (estimates vary widely)",
+   "Extent of naval funds diverted to the Summer Palace (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Tokyo print maker: battle prints made from the newspapers, the cheering crowds, the bright colours and the truth he never saw, the reports of Port Arthur he was told not to draw; the triumphal 'student beat the master' framing questioned.",
+  "original_sha256": "130a6307f5062ee9b75d099114f7dedc2b8cacd7efd408957502e9160bf77093",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1894 CE",
+     "corrected": "1894 to 1895 CE (war declared 1 August 1894; Weihaiwei February 1895)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Korea, the Yellow Sea, Manchuria and Shandong"
+    },
+    "description": {
+     "original": "I followed the Sino-Japanese War and watched Meiji Japan dismantle Qing China in eight months.",
+     "corrected": "Japan defeats Qing China on land and sea in 1894 and 1895, in Korea, at the Yalu, Port Arthur and Weihaiwei, and emerges as East Asia's leading power."
+    }
+   },
+   "reason": "Date annotated; region corrected (Korea, Yellow Sea, Manchuria, Shandong); short description corrected ('eight months' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3221": {
+  "title": "The Dreyfus Affair",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the main evidence, the bordereau, was genuine but written by Esterhazy, while the forgery came later (Henry, eighteen ninety-six) along with a secret file kept from the defence; the degradation took place in January eighteen ninety-five, not at the conviction; the rain is not recorded and is removed; 'Everyone in power knew' hedged; the Rennes retrial and nineteen oh six rehabilitation added. Poem rewritten from a drummer of the guard. Date annotated; region narrowed.",
+  "check": [
+   "Exact words of the crowd and of Dreyfus at the degradation (reported differently by journalists)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young drummer at the degradation: the silent square of troops, the stripping of insignia, the broken sword, Dreyfus crying his innocence, the crowd beyond the railings; the anachronistic rain and the premature 'evidence was forged' line corrected.",
+  "original_sha256": "4040b94a0b1fd9c40a7f59e161b31c920f83fcaed8891e39d8e76c691da30cf6",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1894 CE",
+     "corrected": "1894 to 1906 CE (convicted 22 December 1894; degraded 5 January 1895; cleared 1906)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "École Militaire, Paris, France"
+    },
+    "description": {
+     "original": "I watched Dreyfus degraded in a Paris courtyard — the forged treason case that split France in two.",
+     "corrected": "Captain Alfred Dreyfus, a Jewish officer wrongly convicted of treason in 1894, is publicly degraded in Paris in January 1895; he is cleared only in 1906."
+    }
+   },
+   "reason": "Date widened to 1894 to 1906; region narrowed; short description corrected (degradation in January 1895; the main evidence was genuine but by Esterhazy).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3222": {
+  "title": "Shimonoseki",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Li was shot in the face below the eye, not merely grazed; the attack led Japan to grant an armistice, and the claim that it reduced the indemnity is debated; the Triple Intervention, the return of Liaodong and the Republic of Formosa added; 'modernize or be carved' softened. Poem rewritten from a maid at the inn. Date annotated; region narrowed.",
+  "check": [
+   "Whether Japan's initial indemnity demand (often given as 300 million taels) was reduced because of the attack"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a maid at the Shunpanrō: the old envoy and his son, the blowfish inn, the shot in the street and the bandaged face, the signing, and the news of the three powers that came after; the 'manners of empire' quip and prophecy removed.",
+  "original_sha256": "89ea10eb906ec03bc5810a481fa539eab69e5eaecd6cd2675c7db3f67d5162df",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1895 CE",
+     "corrected": "1895 CE (signed 17 April)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Shunpanrō, Shimonoseki, Japan"
+    },
+    "description": {
+     "original": "I was at Shimonoseki when China ceded Taiwan and Japan arrived as a great power.",
+     "corrected": "Li Hongzhang and Itō Hirobumi sign the Treaty of Shimonoseki on 17 April 1895; China cedes Taiwan and pays an indemnity, and three powers force Japan to return Liaodong."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3223": {
+  "title": "Wireless",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Marconi was twenty-one in eighteen ninety-five; the experiments were at Pontecchio near Bologna, with distances known mainly from his later accounts; the claim that he made the Atlantic cable obsolete is removed (cables carried most traffic for decades); radio priority claims of Lodge, Popov, Bose and Tesla added; the ether line kept in context. Poem rewritten from a farm worker on the estate. Date annotated; region narrowed.",
+  "check": [
+   "Exact dates and distances of the 1895 Pontecchio experiments (based on Marconi's later recollections)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farm worker on the estate: the young master's attic, the bell that rang across the room, the tall pole carried over the field, the hill and Alfonso's gunshot, and the young man leaving for England; the 'made the cable obsolete' claim removed.",
+  "original_sha256": "b05f0214c5efb3101b7f1b30f46f279e892999a3f206d67723a8b781fa503be1",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1895 CE",
+     "corrected": "1895 CE (summer experiments)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Villa Griffone, Pontecchio, near Bologna, Italy"
+    },
+    "description": {
+     "original": "I stood in Marconi's father's garden when his wireless signals clicked across it — and made the cable obsolete.",
+     "corrected": "Guglielmo Marconi, 21, sends wireless signals across his family's estate near Bologna in 1895 and takes his system to England in 1896."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected ('made the cable obsolete' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3224": {
+  "title": "X-Rays",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Anna Röntgen's 'I have seen my death' comes from later accounts and is hedged in the description and removed from the poem; the image of her hand was made on the twenty-second of December, after weeks of private work; refusal to patent, radiation injuries and the public alarm added. Poem rewritten from the laboratory servant. Date annotated; region narrowed.",
+  "check": [
+   "Source of Anna Bertha Röntgen's reported remark about seeing her death",
+   "Exact exposure time for the image of her hand (often given as about 15 minutes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the institute's laboratory servant: the professor eating and sleeping in the laboratory, the glowing screen, the long exposure of his wife's hand, the paper sent at Christmas and the newspaper frenzy; the unsourced quotation removed.",
+  "original_sha256": "689ef4db6d0867d0bc2981349dade8bd5b62a8283f35be822b83fab5b77385ad",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1895 CE",
+     "corrected": "1895 CE (discovered 8 November; paper 28 December)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Physical Institute, University of Würzburg, Bavaria, Germany"
+    },
+    "description": {
+     "original": "I held Röntgen's photographic plate of his wife's skeletal hand — the X-ray that made the invisible visible.",
+     "corrected": "Wilhelm Röntgen discovers X-rays at Würzburg on 8 November 1895 and images his wife's hand, transforming medicine within weeks."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3225": {
+  "title": "The Movies Are Born",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the train film was not on the first programme (added January eighteen ninety-six), and the audience panic is probably a legend; 'The cinema is an invention without a future' is attributed to Antoine Lumière without firm source and removed; the films were under a minute, and the Skladanowskys and Edison came first in some senses, so 'cinema was born that night' is hedged; thirty-three francs kept as about thirty-three paying spectators. Poem rewritten from a waiter. Date annotated; region narrowed.",
+  "check": [
+   "Exact number of paying spectators on 28 December 1895 (usually given as 33 or 35)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Grand Café waiter: the basement room, the sheet and the clatter of the machine, the workers leaving the factory, the baby's breakfast, the leaves moving behind the family; the train panic and the unsourced quotation removed.",
+  "original_sha256": "6c491e1230f20db8c42c3914ef49172b293e6f7024c7622858f2dec9607eb8e5",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1895 CE",
+     "corrected": "1895 CE (28 December)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Salon Indien, Grand Café, Boulevard des Capucines, Paris, France"
+    },
+    "description": {
+     "original": "I was in the Grand Café basement when the Lumières screened the first paying films — a train arriving, workers leaving.",
+     "corrected": "The Lumières hold their first paid Cinématographe screening at the Grand Café in Paris on 28 December 1895, showing ten films of under a minute each."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (the train film was not on the first programme).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3226": {
+  "title": "Adwa",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Ethiopian numbers (about seventy thousand to over one hundred thousand) and Italian dead (about five to seven thousand Italians, plus askari) given as ranges; 'never colonized' hedged with the Italian occupation of nineteen thirty-six to nineteen forty-one and with Liberia; Taytu, the Wuchale treaty dispute and the Eritrean askari added. Poem rewritten from a water carrier in Taytu's camp. Date annotated; region narrowed.",
+  "check": [
+   "Troop numbers on both sides (Italian about 14,500 to 17,700; Ethiopian about 70,000 to 120,000)",
+   "Ethiopian losses (estimates about 4,000 to 7,000 killed)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a woman carrying water in Taytu's camp: the Sunday morning of Saint George, the drums, the night march of the Italians lost in the hills, the women carrying water to the lines, the captured guns, and the askari dead too; the 'never colonized' slogan hedged.",
+  "original_sha256": "5149ee735d40b17bf977b3d035c275817fd90fe152f6c998af8c1c59a6d6823f",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1896 CE",
+     "corrected": "1896 CE (1 March)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Adwa, Tigray, Ethiopia"
+    },
+    "description": {
+     "original": "I was with Menelik's army at Adwa when Ethiopia destroyed the Italian invasion — Africa's greatest anti-colonial victory.",
+     "corrected": "Menelik II's Ethiopian army defeats the Italian invasion at Adwa on 1 March 1896, securing Ethiopia's independence."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected ('greatest anti-colonial victory' kept as a hedged claim in the text only).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3227": {
+  "title": "The Modern Olympics",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: athlete and nation counts (about two hundred and forty from about fourteen countries) hedged because records are incomplete; the Julian and Gregorian calendars both given; women's exclusion, Revithi, Averoff and earlier revivals (Zappas, Wenlock) added; 'peace through sport' kept as Coubertin's stated ideal. Poem rewritten from an orange seller. Date annotated; region narrowed.",
+  "check": [
+   "Exact number of athletes and countries (figures range from about 176 to 241 athletes and 12 to 14 countries)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a boy selling oranges in the stadium: the new marble, the King and princes, the foreigners in strange clothes, the long wait for the runners, Louis entering first and the princes running beside him; the vision of billions watching removed.",
+  "original_sha256": "f4a0c3a41ae51b5d6515bdb627a217d2ba355bcd85621e259f639f7b1a30876a",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1896 CE",
+     "corrected": "1896 CE (6 to 15 April; 25 March to 3 April Old Style)"
+    },
+    "region": {
+     "original": "Greece",
+     "corrected": "Panathenaic Stadium, Athens, Greece"
+    },
+    "description": {
+     "original": "I sat in Athens' marble stadium for the first modern Olympics — 241 athletes, fourteen nations.",
+     "corrected": "About 240 athletes from about 14 countries compete at the first modern Olympic Games in Athens in April 1896, where Spyridon Louis wins the marathon."
+    }
+   },
+   "reason": "Date annotated with both calendars; region narrowed; short description corrected (athlete and nation figures approximate).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3228": {
+  "title": "Plessy v. Ferguson",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Plessy was not in the courtroom in Washington and likely heard the result in New Orleans; the case turned on the Thirteenth and Fourteenth Amendments, not the Fifteenth; the arrest was a planned test case by the Comité des Citoyens with the railway's cooperation; 'separate but equal' as a phrase came later (the law said equal but separate); Harlan's remarks about the Chinese, Tourgée and the twenty twenty-two pardon added. Poem rewritten from a Citizens' Committee member. Date annotated; region narrowed.",
+  "check": [
+   "Whether Tourgée first used the colour-blind phrase in his brief (commonly credited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a member of the Comité des Citoyens in New Orleans: the planned arrest, the dues collected for four years, the long wait, the news by telegraph and in print, Harlan's lone dissent, and the committee's last statement; the courtroom scene and the Fifteenth Amendment error removed.",
+  "original_sha256": "ee22148cef7e0d97ac07f8ccd88b8da49b177255f694d266eb69f61b427ec614",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1896 CE",
+     "corrected": "1896 CE (decided 18 May; arrest 7 June 1892)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Supreme Court, Washington, D.C., and New Orleans, Louisiana, USA"
+    },
+    "description": {
+     "original": "I was in Washington when the Court blessed \"separate but equal\" — and Jim Crow got its law for sixty years.",
+     "corrected": "In Plessy v. Ferguson on 18 May 1896 the Supreme Court upholds Louisiana's segregated railway cars, with Justice Harlan alone dissenting."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3229": {
+  "title": "Klondike Gold",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the strike was made in August eighteen ninety-six by Carmack with Skookum Jim and Dawson Charlie, who are now credited; the stampede began in July eighteen ninety-seven; the Mounties' rule was about a year's supplies, roughly a ton, from late eighteen ninety-seven and eighteen ninety-eight; 'the last great gold rush on earth' hedged (Nome followed in eighteen ninety-nine); the Hän people and outcome figures added. Poem rewritten from a Seattle dock worker. Date annotated; region narrowed.",
+  "check": [
+   "Number who set out and number who reached Dawson (often given as about 100,000 and 30,000 to 40,000)",
+   "Exact date of the discovery (16 or 17 August 1896)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Seattle dock worker: the Portland coming in with ragged miners and heavy bags, the city emptying, the outfitters' piles of flour and bacon, the young men sailing north, and the Tagish men who found it first; the 'last frontier' prophecy hedged.",
+  "original_sha256": "0bc2a2747ba6974105f9ef91a936ffce0519f464b93fd98d0937c8438f2f3612",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1896 CE",
+     "corrected": "1896 to 1899 CE (strike August 1896; Portland at Seattle 17 July 1897)"
+    },
+    "region": {
+     "original": "Canada",
+     "corrected": "Bonanza Creek, Klondike, Yukon, Canada, and Seattle, Washington, USA"
+    },
+    "description": {
+     "original": "I watched the stampeders sail north for the Klondike — the last great gold rush on earth.",
+     "corrected": "Gold found on Bonanza Creek in August 1896 by George Carmack, Skookum Jim and Dawson Charlie sets off the Klondike stampede when news reaches Seattle in July 1897."
+    }
+   },
+   "reason": "Date widened to 1896 to 1899; region corrected to the Klondike and Seattle; short description corrected (discoverers named; 'last great gold rush' removed).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3230": {
+  "title": "The Birth of Jazz",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Storyville was created by an ordinance of eighteen ninety-seven and opened in eighteen ninety-eight, so the poem's Storyville dance hall in eighteen ninety-seven is moved to the Uptown halls and parks where Bolden played; the birth of jazz is undated and the date is symbolic; the word jazz came later; 'America's real classical music' removed as a later phrase; 'the first jazzman' hedged. Poem rewritten from a dancer at Johnson Park. Date annotated; region narrowed.",
+  "check": [
+   "Years Bolden's band was active (often given as about 1895 to 1906)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a laundress dancing at Johnson Park: Bolden calling the children home with his horn, the slow drag and the blues, the respectable folks frowning, the music with no name and no paper; the Storyville anachronism and later 'classical music' phrase removed.",
+  "original_sha256": "05af349cc7422133850e746ff29b3f1fb8455f31d751e346b21fd272f2c76987",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1897 CE",
+     "corrected": "c. 1895 to 1906 CE (symbolic date 1897; disputed)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Uptown dance halls and parks, New Orleans, Louisiana, USA"
+    },
+    "description": {
+     "original": "I was in a New Orleans dance hall when brass bands and ragtime fused into jazz.",
+     "corrected": "In 1890s New Orleans, Buddy Bolden's band mixes ragtime, blues, hymns and marches into an improvised dance music later called jazz; its birth has no single date."
+    }
+   },
+   "reason": "Date widened to c. 1895 to 1906 (symbolic 1897, disputed); region corrected (Storyville opened only in 1898); short description corrected.",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3231": {
+  "title": "Dracula",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the novel had good reviews and steady sales but became a legend chiefly after Stoker's death, through Nosferatu, the stage play and the nineteen thirty-one film, so 'It was a sensation' is hedged; the Vlad the Impaler link is weak in Stoker's notes; his research in Whitby's library and earlier vampire fiction added; Transylvania built from books kept as true. Poem rewritten from a Whitby fisherman's wife. Date annotated; region narrowed.",
+  "check": [
+   "Sales of the first edition and first years (figures uncertain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Whitby fisherman's wife: the novel set in her own town, the abbey steps, the wrecked ship and the dog that leaps ashore, the dead captain at the wheel, reading by lamplight with the sea outside; the 'more real than the real place' and locks-on-the-door lines reworked.",
+  "original_sha256": "5c580b0eb16f86034604067e657bcc7cad24c0eb146aec8e929251d11b3877df",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1897 CE",
+     "corrected": "1897 CE (published 26 May)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London (Archibald Constable); set in Transylvania, Whitby and London"
+    },
+    "description": {
+     "original": "I read Dracula at 2 a.m. the year it came out — and checked the locks on my doors.",
+     "corrected": "Bram Stoker's Dracula is published in London on 26 May 1897, telling its story through diaries and letters as the Count sails to Whitby."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3232": {
+  "title": "The Diamond Jubilee",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Kipling's Recessional was published on the seventeenth of July, after the Jubilee, so it was not part of the day itself; 'the largest empire in history' hedged (about a fifth of the land, a quarter of the people; greatest extent after nineteen nineteen); Gurkhas and other named units removed for want of a reliable list; the service on the cathedral steps, the colonial premiers, Spithead and the Dublin protests added. Poem rewritten from a schoolboy watching the procession. Date annotated; region narrowed.",
+  "check": [
+   "Composition of the colonial contingents in the procession (no complete list checked)",
+   "Length of the procession route (often given as about six miles)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a schoolboy on the route: the stands and the bunting, the colonial soldiers in their many uniforms, the old queen in her carriage, the service on the steps, the cinema camera, and the poem by Kipling he read weeks later; the claim that Recessional was written for the day corrected.",
+  "original_sha256": "f29f0c723ddef492869c4e5075d081a0623a8b203edefe8110585fce3c39ac03",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1897 CE",
+     "corrected": "1897 CE (22 June)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Buckingham Palace to St Paul's Cathedral, London, England"
+    },
+    "description": {
+     "original": "I watched the Diamond Jubilee procession — the largest empire in history saluting its queen, at the edge of decline.",
+     "corrected": "Queen Victoria's Diamond Jubilee on 22 June 1897 becomes a festival of empire, with colonial troops marching to a service on the steps of St Paul's."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Kipling's Recessional came weeks later).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
+ },
+ "3233": {
+  "title": "The Electron",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Thomson's eighteen ninety-seven measurements gave particles more than a thousand times lighter than hydrogen (the value near one eighteen-hundredth came later), and he called them corpuscles, not electrons; announcement given as the Royal Institution lecture of the thirtieth of April and the paper of October; Wiechert, Kaufmann and Stoney added so the discovery is not credited to one moment. Poem rewritten from a research student. Date annotated; region narrowed.",
+  "check": [
+   "Exact mass-to-charge values Thomson reported in 1897"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cavendish research student: the pumps worked by hand, the green glow, the beam bent by magnet and plate, Thomson's clumsy hands and quick mind, the word corpuscle, and the colleagues who thought it a joke; the 'two thousand times lighter' and 'electron' anachronisms corrected.",
+  "original_sha256": "9904f969fd4d2fb205d770d1df31703656f43a635e6a4b6a0c13eec6ae9e0fb8",
+  "reviewed": "2026-12-07",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1897 CE",
+     "corrected": "1897 CE (lecture 30 April; paper October)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Cavendish Laboratory, Cambridge, and Royal Institution, London, England"
+    },
+    "description": {
+     "original": "I was in Thomson's Cambridge lab when the electron proved the \"uncuttable\" atom had parts.",
+     "corrected": "J. J. Thomson announces in 1897 that cathode rays are particles more than a thousand times lighter than hydrogen, the first known subatomic particle, later named the electron."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Thomson called them corpuscles; 'electron' came from Stoney).",
+   "corrected": "2026-12-07",
+   "pass": "Batch 3194-3233 (delegated run)"
+  }
  }
 }
