@@ -16676,7 +16676,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Putilov worker's wife walking with her children behind the icons: the hymns, the petition folded in Gapon's coat, the bugle, the volleys at the Narva Gate, the Tsar away at Tsarskoye Selo, and the strikes and October promise that followed; the traveler's 'I walked among them', 'It failed' and the closing refrain removed.",
   "original_sha256": "69cc2f6fea3dd4b376a19bf0b104fd4809d461a3645f7bdef8b6801cc912189d",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1905 CE",
+     "corrected": "1905 CE (Sunday 9 January Old Style; 22 January New Style)"
+    },
+    "region": {
+     "original": "St. Petersburg, Russia",
+     "corrected": "Narva Gate, Neva bridges and Palace Square approaches, St. Petersburg, Russian Empire"
+    },
+    "description": {
+     "original": "Troops fire on peaceful workers marching to the Tsar on Bloody Sunday — the traveler walks among the singing crowd and watches the snow turn red.",
+     "corrected": "Troops fire on tens of thousands of St. Petersburg workers marching with icons and a petition to the Winter Palace on 9 (22) January 1905; the death toll is disputed, and Bloody Sunday sets off the revolution of 1905."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3275": {
   "title": "The Patent Clerk Rewrites Physics",
@@ -16688,7 +16707,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a fellow patent clerk: the stacks of applications for clocks and dynamos, the young man scribbling after hours, the trams and the clock tower of Bern, the papers mailed to Leipzig, and the slow years before anyone understood; the 'shortest poem ever written' line and the direct E=mc2 to Hiroshima claim removed in favour of a hedged closing.",
   "original_sha256": "ffae0f4f5ea0018e810958146cee1956f6be75bca8d36783d0b6874ac34d261e",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1905 CE",
+     "corrected": "1905 CE (papers received March to September; published June to November)"
+    },
+    "region": {
+     "original": "Bern, Switzerland",
+     "corrected": "Federal patent office and Kramgasse, Bern, Switzerland"
+    },
+    "description": {
+     "original": "Einstein's miracle year in Bern — relativity, photons, E=mc2 — and the traveler stands outside the patent office window knowing the atom will remember that equation.",
+     "corrected": "In 1905 Albert Einstein, a clerk at the Bern patent office, publishes papers on light quanta, Brownian motion, special relativity and the equivalence of mass and energy, written in his spare hours."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3276": {
   "title": "The Fleet That Vanished",
@@ -16700,7 +16738,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a stoker of the Oslyabya: coaling in African heat, the Dogger Bank panic, the news of Port Arthur, the first Japanese salvos, the ship rolling over and the Japanese boats picking men from the water; the traveler's watching from the mist and the closing moral about empires removed.",
   "original_sha256": "ea4b6041a0f9179884cde6afe06a9b7676be66f942b0a574f18c06421501e9af",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1905 CE",
+     "corrected": "1905 CE (27 to 28 May)"
+    },
+    "region": {
+     "original": "Korea Strait",
+     "corrected": "Tsushima Strait, eastern channel of the Korea Strait, between Korea and Japan"
+    },
+    "description": {
+     "original": "Japan annihilates the Russian Baltic Fleet at Tsushima after its 18,000-mile voyage — the traveler watches an empire's fleet sink in the mist.",
+     "corrected": "Admiral Togo's Japanese fleet destroys most of the Russian Second Pacific Squadron at Tsushima on 27 and 28 May 1905, after its voyage of about eighteen thousand nautical miles from the Baltic."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3277": {
   "title": "Peace in New Hampshire",
@@ -16712,7 +16769,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a telegraph clerk at Portsmouth: the coded cables, Witte shaking hands with the shipyard workers, the long days of deadlock over Sakhalin and money, the bells of the town ringing at the signing, and the Koreans with no seat; the traveler's presence and the 'nobody else could stop' line removed.",
   "original_sha256": "1de4810544d4d06ee7cf9d95563ff9c20b979105ca177821f7a77b6e3d280ed9",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1905 CE",
+     "corrected": "1905 CE (talks 9 August to 5 September; treaty signed 5 September)"
+    },
+    "region": {
+     "original": "New Hampshire, USA",
+     "corrected": "Portsmouth Naval Shipyard, Kittery, Maine, and Portsmouth and New Castle, New Hampshire, USA"
+    },
+    "description": {
+     "original": "Roosevelt brokers peace between Russia and Japan at Portsmouth, New Hampshire, winning the Nobel — the traveler calls peace unglamorous work: rooms, papers, patience.",
+     "corrected": "Russian and Japanese delegates meet at the Portsmouth Naval Shipyard at Theodore Roosevelt's invitation and sign the Treaty of Portsmouth on 5 September 1905; Roosevelt later wins the Nobel Peace Prize."
+    }
+   },
+   "reason": "Date annotated; region corrected (talks held at the Portsmouth Naval Shipyard on the Kittery, Maine side); short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3278": {
   "title": "Norway Goes Its Own Way",
@@ -16725,7 +16801,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a woman of Kristiania who could not vote: the men's ballots in August, her own name on the women's petition, the soldiers moved to the border, the Karlstad talks, and the Danish prince arriving by ship in November; the 'two kings parting' error and the closing wish for the century removed.",
   "original_sha256": "8f0778c1bcc292297f41d34dbd85c07d1f779247b06cfd325f9a41ed4daf22c6",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1905 CE",
+     "corrected": "1905 CE (Storting resolution 7 June; referendum 13 August; recognition 26 October; monarchy vote November)"
+    },
+    "region": {
+     "original": "Norway",
+     "corrected": "Kristiania (Oslo), Norway, and Karlstad, Sweden"
+    },
+    "description": {
+     "original": "Norway peacefully leaves its union with Sweden by referendum — the traveler calls it the rarest divorce in the history of nations and wishes the century would learn from it.",
+     "corrected": "Norway's parliament dissolves the union with Sweden on 7 June 1905, a referendum of men approves it almost unanimously, and after tense talks at Karlstad the two countries part without war."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3279": {
   "title": "Five Cents a Dream",
@@ -16739,7 +16834,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Slovak steelworker's daughter: the barker and the piano, the train robbers firing straight out of the screen, the smoke and the late shift outside, the films that needed no English; the 'hour of elsewhere' length error and the traveler's closing refrain removed.",
   "original_sha256": "769358e299a6e3d7d32e8e3ab192af791e5e24b27c28bdc77295266b61d6fa17",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1905 CE",
+     "corrected": "1905 CE (June; opening usually given as 19 June)"
+    },
+    "region": {
+     "original": "Pittsburgh, USA",
+     "corrected": "Smithfield Street, Pittsburgh, Pennsylvania, USA"
+    },
+    "description": {
+     "original": "The first nickelodeon opens in Pittsburgh — five cents buys a dark room and an hour of elsewhere, and the traveler calls it the cheapest escape ever sold.",
+     "corrected": "Harry Davis and John P. Harris open the Nickelodeon on Smithfield Street, Pittsburgh, in June 1905, a five-cent storefront film theatre that starts a nationwide boom, though earlier film theatres existed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3280": {
   "title": "A Town in the Desert",
@@ -16752,7 +16866,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Southern Paiute woman at the springs: the meadows her grandmother knew, the auctioneer under a canvas shade, the men from Los Angeles in town coats, the water piped for engines, and a town that did not know what it would become; the traveler's 'nothing to see' and the neon guessing game removed.",
   "original_sha256": "14af7741bc803b824d76aa60e2faa82401f1e447f7d77ab95e49164af22aea7c",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1905 CE",
+     "corrected": "1905 CE (lot auction 15 May)"
+    },
+    "region": {
+     "original": "Nevada, USA",
+     "corrected": "Las Vegas Valley, then Lincoln County, Nevada, USA"
+    },
+    "description": {
+     "original": "Las Vegas is founded as a railroad water stop in the Nevada desert — the traveler stands on the dusty lot and laughs at how beginnings never look like what they become.",
+     "corrected": "The railroad of Senator William A. Clark auctions town lots beside its new line in the Las Vegas Valley on 15 May 1905, in a valley long home to Southern Paiute people."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3281": {
   "title": "The Earth Moves at Dawn",
@@ -16765,7 +16898,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Chinatown laundryman: the shaking at dawn, the irons thrown from their stands, the fires and dynamite, the soldiers moving his people from camp to camp, the hall of records burning, and the merchants refusing to leave Chinatown; the 'whole city was equal' claim and the traveler's running through rolling streets removed.",
   "original_sha256": "a57a775e4de8ff107a9298ad73c9b483a6f6b3e869b218b68591ceb88fb11a17",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1906 CE",
+     "corrected": "1906 CE (18 April, about 5:12 a.m.; fires to 21 April)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "San Francisco and the northern San Andreas Fault, California, USA"
+    },
+    "description": {
+     "original": "The 1906 earthquake and three days of fire level San Francisco — the traveler runs through rolling streets and watches rich and poor sleep side by side in the parks.",
+     "corrected": "An earthquake on the San Andreas Fault at about 5:12 a.m. on 18 April 1906 and three days of fire destroy much of San Francisco; the death toll is disputed, and Chinese residents are segregated in relief camps."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3282": {
   "title": "The Jungle Exposed",
@@ -16777,7 +16929,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Lithuanian meat trimmer in Packingtown: the cold cellar, the knife, the rats and the sawdust, the inspectors coming to look at the meat and not at her hands, and the law that protected the stomach but not the worker; the traveler's walking the floors and the closing slogan removed.",
   "original_sha256": "01cc54a89ac70bf40644408a91438a8fb29e3cd7432a5b16aab82d34f2a6ddcf",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1906 CE",
+     "corrected": "1906 CE (book February; laws signed 30 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Packingtown and the Union Stock Yards, Chicago, Illinois, and Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Sinclair's novel about Chicago's meatpackers shocks America into food-safety law — the traveler honors the writer who looked where nobody wanted to look.",
+     "corrected": "Upton Sinclair's novel The Jungle, about immigrant workers in Chicago's meatpacking plants, appears in 1906 and helps bring the Meat Inspection Act and the Pure Food and Drug Act of 30 June 1906."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3283": {
   "title": "The Moroccan Crisis",
@@ -16789,7 +16960,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a scribe of the Moroccan delegation: crossing to Spain, the town hall with its long table, the European delegates talking of police and banks for his country in French, the German isolated but signing, and the sense that Morocco was being shared out; the 'Germany walked out' error and the 'map of Africa' card game removed.",
   "original_sha256": "2f4d6d840e4222757d216853d3fb7494f23570efd4b739837171c3d288c0616d",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1906 CE",
+     "corrected": "1906 CE (16 January to 7 April; crisis from 31 March 1905)"
+    },
+    "region": {
+     "original": "Morocco",
+     "corrected": "Algeciras, Spain (conference) and Tangier, Morocco"
+    },
+    "description": {
+     "original": "Europe's powers quarrel over Morocco and Germany walks out isolated — the traveler sits in the conference rooms and watches the empires learn they'd rather fight than back down.",
+     "corrected": "At the Algeciras Conference in Spain, January to April 1906, most powers back France over Morocco and Germany, supported only by Austria-Hungary, signs the Act isolated."
+    }
+   },
+   "reason": "Date annotated; region corrected (the conference met at Algeciras, Spain, not in Morocco); short description corrected (Germany signed the Act, it did not walk out).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3284": {
   "title": "Women Vote First",
@@ -16801,7 +16991,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a crofter's wife at the March 1907 polls: the strike of 1905, the reform from the Tsar, the walk through snow to the schoolhouse, the long ballot she had practised, and the names of the women elected; the 1906 voting-day error and the 'Tuesday' quip removed.",
   "original_sha256": "4268776f7d4745a83b6f616b00c4307506adeee46482ece4b1cfdcfa31565db5",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1906 CE",
+     "corrected": "1906 CE (Parliament Act confirmed 20 July 1906; first election 15 and 16 March 1907)"
+    },
+    "region": {
+     "original": "Finland",
+     "corrected": "Grand Duchy of Finland, Russian Empire (Helsinki)"
+    },
+    "description": {
+     "original": "Finland gives women the vote and the right to stand for office, first in Europe — the traveler watches them walk to the polls in the snow and calls it courage.",
+     "corrected": "Finland's Parliament Act of 1906 gives women equal rights to vote and stand for election; in March 1907 nineteen women are elected, the first women members of a national parliament."
+    }
+   },
+   "reason": "Date annotated (first election March 1907); region narrowed; short description corrected (women first voted in March 1907).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3285": {
   "title": "Music on the Air",
@@ -16813,7 +17022,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a ship's wireless operator in the Caribbean: the hiss of static and Morse, a voice and a violin that may have come through, the doubt of his shipmates, and the question of whether he dreamed it; the 'nobody had planned it' claim removed and the disputed status built into the poem.",
   "original_sha256": "af14ce1a6193374692bca5c7fb1d8e1a68a175a0c01b37bb3fd923c95dd55ead",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1906 CE",
+     "corrected": "1906 CE (claimed for 24 December; documented demonstration 21 December)"
+    },
+    "region": {
+     "original": "Massachusetts, USA",
+     "corrected": "Brant Rock, Marshfield, Massachusetts, USA, and ships at sea"
+    },
+    "description": {
+     "original": "Fessenden broadcasts voice and violin on Christmas Eve 1906, the first radio program — played for lonely ships' operators, the traveler says the airwaves began with a gift.",
+     "corrected": "Reginald Fessenden later said he broadcast speech and music from Brant Rock, Massachusetts, on Christmas Eve 1906; his documented voice demonstration came on 21 December, and the Christmas Eve claim is disputed."
+    }
+   },
+   "reason": "Date annotated (Christmas Eve claim disputed); region narrowed; short description corrected (claim disputed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3286": {
   "title": "Innocent at Last",
@@ -16823,7 +17051,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from an artillery sergeant who saw both ceremonies: the drums and the broken sword in January 1895, the crowd shouting death to the Jews, the slow years of the affair, and the same courtyard in July 1906 with the cross pinned on; the traveler's courtroom presence and the closing apostrophe on truth removed.",
   "original_sha256": "6397b53ed7e592adfee7c6b3e5e0e52b09a99384a72c638d4def80d5de8cfc16",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1906 CE",
+     "corrected": "1906 CE (verdict annulled 12 July; Legion of Honour 21 July)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Court of Cassation and École Militaire, Paris, France"
+    },
+    "description": {
+     "original": "Dreyfus is cleared and restored after twelve years — the traveler watched France tear itself in two over him and stood in the courtroom when the verdict came.",
+     "corrected": "France's highest court annuls Alfred Dreyfus's conviction on 12 July 1906; he is reinstated as a major and made a knight of the Legion of Honour on 21 July, about twelve years after his arrest."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3287": {
   "title": "Picasso Breaks the Face",
@@ -16835,7 +17082,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a laundress in the Bateau-Lavoir: the cold studio, the dog, the paint on the floor, the five women staring with masked faces, the visitors who laughed or went quiet, and the painting left against the wall; the claim that it began modern art and the closing 'the future unrolled it' removed.",
   "original_sha256": "e8da455cb50372af949a86ebf89e05741d0a3823e14c7ae645f862b4a8748d73",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1907 CE",
+     "corrected": "1907 CE (painted spring to summer; first shown publicly 1916)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Bateau-Lavoir studio, Montmartre, Paris, France"
+    },
+    "description": {
+     "original": "Picasso paints five fractured women and modern art begins — the traveler stands before the canvas and sees a painting about seeing itself.",
+     "corrected": "Pablo Picasso paints Les Demoiselles d'Avignon in his Montmartre studio in 1907; the painting, first shown in 1916, becomes a starting point of Cubism, and its debt to African art is debated."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3288": {
   "title": "The Fleet Sails White",
@@ -16847,7 +17113,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a coal-passer on the Connecticut: the white paint over black coal dust, the Strait of Magellan, the crowds in Sydney, the schoolchildren singing in Yokohama, Messina's ruins, and the grey paint waiting at home; the traveler's watching from shore and the closing lesson about 'reading the combination' removed.",
   "original_sha256": "2af714fdcdfb4848cbad4a1aeb151eb67f58c6aa006b53149aad3877348a41c0",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1907 CE",
+     "corrected": "1907 CE (sailed 16 December 1907; returned 22 February 1909)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Hampton Roads, Virginia, USA, and around the world"
+    },
+    "description": {
+     "original": "Roosevelt sends sixteen white battleships on a 43,000-mile world cruise — the traveler calls it a parade and a threat in the same hull.",
+     "corrected": "Sixteen white-painted American battleships, the Great White Fleet, sail from Hampton Roads on 16 December 1907 on a fourteen-month voyage of about forty-three thousand nautical miles round the world."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3289": {
   "title": "The First Plastic",
@@ -16860,7 +17145,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a lab assistant at Snug Rock: the smell of carbolic and formaldehyde, the iron Bakelizer, the amber lump that would not melt, Baekeland's notebooks, and a hedged look ahead to later plastics; the traveler's 'I did the imagining' and the claim that Bakelite ends in every ocean removed.",
   "original_sha256": "45c09aeadfb9f5f1146d432df25130fdc1c027d1f0d4361dbd7ad0de338360d2",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1907 CE",
+     "corrected": "1907 CE (heat-and-pressure patent filed July 1907; announced February 1909)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "Snug Rock laboratory, Yonkers, New York, USA"
+    },
+    "description": {
+     "original": "Bakelite, the first fully synthetic plastic, is invented — the traveler holds a glossy piece and already sees it ending in every ocean on Earth.",
+     "corrected": "Leo Baekeland develops Bakelite, the first fully synthetic plastic, from phenol and formaldehyde under heat and pressure in his Yonkers laboratory, filing his patent in 1907."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3290": {
   "title": "The Panic",
@@ -16872,7 +17176,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a trust-company messenger boy: the queues on Broadway in the rain, the clerks paying out slowly, the lit windows of the library at night, the old man's cigar, the trust presidents coming out at dawn, and the question that led to the Federal Reserve; the traveler in the marble library and the closing moral rewritten as the boy's question.",
   "original_sha256": "987e67f62eadd4ee19dfc824dab9b2834cd4fa6617ea452e8268a6f7001b5409",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1907 CE",
+     "corrected": "1907 CE (October to November; Morgan Library meeting night of 2 to 3 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Wall Street and the Morgan Library, New York City, USA"
+    },
+    "description": {
+     "original": "The 1907 bank panic nearly topples Wall Street until J.P. Morgan locks the bankers in his library — the traveler thinks a civilization needing one rich man to save it is already in trouble.",
+     "corrected": "The Panic of 1907 brings runs on New York trust companies; J. P. Morgan, with the Treasury and other bankers, organises rescue funds, and the crisis leads to the Federal Reserve."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3291": {
   "title": "The First Helicopter Hop",
@@ -16884,7 +17207,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a farm boy who held a rope at Coquainvilliers: the two great wheels of blades, the engine's racket and the belts slipping, the moment the wheels left the grass, the argument afterwards about whether it truly flew; the 'few feet up', the crowd and the confident 'birthday' close removed.",
   "original_sha256": "ccfc00f0454fdd3a2c190ddd293f2666020e7460f008b67bc1e170ed6fc88507",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1907 CE",
+     "corrected": "1907 CE (13 November; free flight disputed)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Coquainvilliers, near Lisieux, Normandy, France"
+    },
+    "description": {
+     "original": "Paul Cornu lifts a twin-rotor machine off the ground in France — a few shaky seconds, and the traveler calls it the helicopter's birthday.",
+     "corrected": "Paul Cornu reportedly lifts his twin-rotor machine about a foot off the ground for about twenty seconds near Lisieux on 13 November 1907; whether it was a true free flight is disputed."
+    }
+   },
+   "reason": "Date annotated (free flight disputed); region narrowed; short description corrected (about a foot, claim disputed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3292": {
   "title": "The Car for the Multitude",
@@ -16896,7 +17238,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a country doctor's wife: the grey-green car arriving by rail, cranking it in the cold, her husband reaching a birth in the snow before dawn, the neighbours' horses shying, and the roads that followed; the 'black and plain' error and the 'so they could buy one' claim removed.",
   "original_sha256": "7b1323ddde51a3f2b1a966354acbbecdd0c9a433d634b940ece365252aebbeb9",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1908 CE",
+     "corrected": "1908 CE (introduced 1 October)"
+    },
+    "region": {
+     "original": "Michigan, USA",
+     "corrected": "Piquette Avenue Plant, Detroit, Michigan, USA"
+    },
+    "description": {
+     "original": "The Model T rolls out and the automobile stops being a rich man's toy — the traveler rides one of the first down a dirt road and feels the century accelerate.",
+     "corrected": "Ford introduces the Model T on 1 October 1908, a durable car that becomes cheaper year by year; more than fifteen million are built by 1927."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3293": {
   "title": "Fire from the Sky",
@@ -16909,7 +17270,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from an Evenki herder: the morning light splitting, the heat on his face, the reindeer scattered, the trees lying combed away from the centre, the elders' fear and years of avoiding the place, and the Russian scientist who came twenty years later; the traveler's star-crossing and the 'sky keeps its counsel' moral removed.",
   "original_sha256": "33f0a94dba7ef610ccee7e9dcff4f8caabce0694d19a1ba0c99ed152ddedfce4",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1908 CE",
+     "corrected": "1908 CE (30 June, about 7:15 a.m. local time; 17 June Old Style)"
+    },
+    "region": {
+     "original": "Siberia, Russia",
+     "corrected": "Near the Podkamennaya Tunguska River, Yeniseysk Governorate, Siberia, Russian Empire"
+    },
+    "description": {
+     "original": "Something explodes over Tunguska, flattening 2,000 square kilometers of Siberian forest with no crater — the traveler walks the blasted taiga and admits some mysteries stay mysteries.",
+     "corrected": "An airburst over the Tunguska River in Siberia on 30 June 1908 flattens about two thousand square kilometres of forest without leaving a crater; most scientists attribute it to a small asteroid or comet fragment."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3294": {
   "title": "The Marathon's Famous Finish",
@@ -16921,7 +17301,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a London schoolgirl in the stands: the heat, the little man in red shorts and white vest turning the wrong way, falling and rising, the men in straw hats lifting him, the American coming in behind, the protest, and the Queen's cup next day; the traveler in the stands and the closing distance lesson removed.",
   "original_sha256": "2379274ce93e139c89ae1b47119dff18b1a936bc6fde700a3ce497b5b4ab27cb",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1908 CE",
+     "corrected": "1908 CE (24 July)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Windsor Castle to White City Stadium, Shepherd's Bush, London, England"
+    },
+    "description": {
+     "original": "Dorando Pietri collapses at the 1908 Olympic marathon finish and is disqualified — the traveler was in the stands, and the measured distance becomes the marathon forever.",
+     "corrected": "Dorando Pietri collapses near the finish of the 1908 London Olympic marathon, is helped across the line and disqualified; Johnny Hayes wins, and the race's distance later becomes the standard."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3295": {
   "title": "The Sultan Loses Power",
@@ -16933,7 +17332,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Jewish printer in Salonica: the officers going up into the hills, the telegrams, the posters with the four words, imams, priests and rabbis embracing in the square, the parliament in December, and an old man's warning; the traveler's Constantinople parade and the vague 'curdle' line replaced with the printer's own unease.",
   "original_sha256": "ed0a34caae64f3bf6dbe6671962b7019732affca684feab8a3a57292a10f4aea",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1908 CE",
+     "corrected": "1908 CE (rising from 3 July; constitution restored 23 to 24 July)"
+    },
+    "region": {
+     "original": "Ottoman Empire",
+     "corrected": "Ottoman Macedonia (Resen, Monastir, Salonica) and Constantinople"
+    },
+    "description": {
+     "original": "The Young Turks force the Sultan to restore the Ottoman constitution — the traveler parades with the hopeful crowds, knowing the dream will curdle but believing for an afternoon.",
+     "corrected": "Army officers of the Committee of Union and Progress in Ottoman Macedonia force Sultan Abdülhamid II to restore the constitution of 1876 on 23 and 24 July 1908, to great public rejoicing."
+    }
+   },
+   "reason": "Date annotated; region corrected (the rising began in Ottoman Macedonia); short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3296": {
   "title": "The Champion Who Broke the Line",
@@ -16946,7 +17364,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Black American merchant seaman in the crowd: the heat, the shouting crowd, Johnson's gold-toothed smile, the policeman climbing into the ring, the walk back to the ship through hostile streets, and what came after in Reno; the traveler's watching and the closing 'braver things' line removed.",
   "original_sha256": "bb32babaa5393ae7b359a46b10ab80b856a3d36e3e12c26ffbbf67f92cee75a4",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1908 CE",
+     "corrected": "1908 CE (26 December)"
+    },
+    "region": {
+     "original": "Sydney, Australia",
+     "corrected": "Sydney Stadium, Rushcutters Bay, Sydney, Australia"
+    },
+    "description": {
+     "original": "Jack Johnson beats Tommy Burns in Sydney to become the first Black heavyweight champion — the traveler watches him smile through fourteen rounds and calls it one of the bravest things he's seen.",
+     "corrected": "Jack Johnson defeats Tommy Burns in Sydney on 26 December 1908 when police stop the fight in the fourteenth round, becoming the first Black world heavyweight champion."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3297": {
   "title": "Thirty-Seven Minutes Over Water",
@@ -16958,7 +17395,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Dover customs officer: the knock at dawn, the man with a limp and a moustache beside a broken machine in the meadow, the Frenchman with the flag, the forms for an aircraft that had no forms, and what the newspapers said afterwards; the cheering crowd and the 'islands are a state of mind' close removed.",
   "original_sha256": "fff077b405ac62c3c7f9e60bd7b9b830ca012a7c87c7f192c9e454330286a745",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1909 CE",
+     "corrected": "1909 CE (25 July, about 4:41 a.m. take-off)"
+    },
+    "region": {
+     "original": "France to England",
+     "corrected": "Les Baraques near Calais, France, to Northfall Meadow, Dover, England"
+    },
+    "description": {
+     "original": "Blériot flies the English Channel in 37 minutes — the traveler watches from the Dover cliffs as the moat that stopped Napoleon is crossed by a Frenchman in a monoplane.",
+     "corrected": "Louis Blériot flies a monoplane from near Calais to Dover in about thirty-seven minutes on 25 July 1909, the first aeroplane crossing of the English Channel."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3298": {
   "title": "The Pole Is Claimed",
@@ -16970,7 +17426,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from the imagined memory of Ootah: the dogs and the pressure ridges, the white man's instruments, the camp where Peary said this is the place, the flag, the cold, and the arguments of men far away; the traveler's own knowledge of the Arctic removed and Henson and the Inuit made central.",
   "original_sha256": "c2a22e7d6cb28d6423185383e6219166134aad54d8b690cfa9b5c949c890983b",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1909 CE",
+     "corrected": "1909 CE (claimed for 6 April; announced September; disputed)"
+    },
+    "region": {
+     "original": "Arctic",
+     "corrected": "Arctic Ocean sea ice north of Cape Columbia, Ellesmere Island"
+    },
+    "description": {
+     "original": "Peary claims the North Pole in 1909, a claim disputed ever since — the traveler knows the Arctic's lying distances and honors the hunger to stand where nothing stands.",
+     "corrected": "Robert Peary claims to have reached the North Pole on 6 April 1909 with Matthew Henson and four Inuit men; his claim, like Frederick Cook's rival claim, is disputed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3299": {
   "title": "The Long Fight Organizes",
@@ -16982,7 +17457,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Black schoolteacher from Springfield: the riot in Lincoln's town, the train to New York, the hall with Black and white delegates, Du Bois's sharp voice, Ida B. Wells left off and then argued back on, and the slow, grinding work ahead; the 'boycotts' and the 'bent the arc' line removed.",
   "original_sha256": "b418e5ee68dadb9ffe80453d55000adf4a3f6e7b0b1f49ec85e1bc7c8a232ff4",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1909 CE",
+     "corrected": "1909 CE (call 12 February; conference 31 May to 1 June; name adopted May 1910)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "New York City, USA"
+    },
+    "description": {
+     "original": "Du Bois and allies found the NAACP in 1909 — the traveler sits in the early meetings and calls it an unromantic machine of minutes and dues that bent the arc of a nation.",
+     "corrected": "A call issued on 12 February 1909 leads to the National Negro Conference in New York and, in 1910, the National Association for the Advancement of Colored People, with W. E. B. Du Bois editing The Crisis."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3300": {
   "title": "Shopping Becomes Theater",
@@ -16994,7 +17488,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a shop assistant in opening week: the newspaper advertisements, the columns and windows, the rule that customers may look without buying, women alone taking tea, and the Frenchman's aeroplane shown among the goods that summer; the claim that Selfridge invented the department store and the 'consumerism's cathedral' close softened.",
   "original_sha256": "e32bb61dff11a04f253ef196f209c15ceb4693f7897bf18caf601f4a00cf0f7f",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1909 CE",
+     "corrected": "1909 CE (15 March)"
+    },
+    "region": {
+     "original": "London, England",
+     "corrected": "Oxford Street, London, England"
+    },
+    "description": {
+     "original": "Selfridge's opens on Oxford Street and invents the modern department store — the traveler walks the marble aisles and calls it consumerism's cathedral.",
+     "corrected": "Harry Gordon Selfridge opens his department store on Oxford Street on 15 March 1909, bringing American advertising, display and service to London."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3301": {
   "title": "The Comet Returns",
@@ -17006,7 +17519,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Kansas farm girl: the newspaper story of poison gas, the pills her uncle bought, the neighbours' party on the haystack, the comet's long smudge over the wheat, and the ordinary morning after; the traveler's countless returns removed.",
   "original_sha256": "3cd9d84e3e4261596fd963011f05b4e59d7c34ac8a4c2f4a05de8f04bc54a235",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1910 CE",
+     "corrected": "1910 CE (perihelion 20 April; Earth in the tail about 18 to 19 May)"
+    },
+    "region": {
+     "original": "Worldwide",
+     "corrected": "Seen worldwide"
+    },
+    "description": {
+     "original": "Halley's Comet returns in 1910 and crowds buy comet pills against its tail — the traveler watches from a field as Earth passes through harmlessly.",
+     "corrected": "Halley's Comet returns in 1910 and the Earth passes through its tail in May; reports that the tail held cyanogen gas cause alarm and sales of comet pills, but no harm."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3302": {
   "title": "Korea Is Swallowed",
@@ -17018,7 +17550,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Seoul schoolteacher: the proclamation on the school gate in Japanese and Chinese characters, the gendarmes with sabres, the boy who asked whether Korea still existed, the history lesson taught in secret, and a long patience; the traveler's walking the streets and the 'never digested' moral removed.",
   "original_sha256": "a1dadeb9ac9af4b605e48e16102cd002b7aa7281a45dafb9ad5b9be57017391c",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1910 CE",
+     "corrected": "1910 CE (signed 22 August; announced 29 August)"
+    },
+    "region": {
+     "original": "Korea",
+     "corrected": "Seoul (renamed Keijō), Korea"
+    },
+    "description": {
+     "original": "Japan formally annexes Korea in 1910 — the traveler walks the streets of Seoul and notes that swallowed nations are never digested; Korea remembered its name.",
+     "corrected": "Japan annexes Korea by a treaty signed on 22 August 1910 and announced on 29 August, after five years of protectorate; its legality is still disputed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3303": {
   "title": "Viva la Revolución",
@@ -17030,7 +17581,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Chihuahua vaquero: the Plan read aloud by a schoolteacher, the date and hour, old rifles and borrowed horses, the news of Serdán dead in Puebla, the first skirmish with the federales, and the long war he could not foresee; the 'I was there for the paperwork' close and the traveler removed.",
   "original_sha256": "6fd12bf36bee13365b15491b79ac8530019a00fd46553d687baa8f5c786735fd",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1910 CE",
+     "corrected": "1910 CE (Plan dated 5 October; rising called for 20 November)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "San Antonio, Texas (exile), Puebla and Chihuahua, Mexico"
+    },
+    "description": {
+     "original": "Madero calls for revolt against Diaz's 34-year rule — the traveler rides with the early rebels, knowing the revolution will eat its children for a decade.",
+     "corrected": "Francisco Madero's Plan of San Luis Potosí calls Mexicans to rise against President Porfirio Díaz on 20 November 1910, beginning the Mexican Revolution."
+    }
+   },
+   "reason": "Date annotated; region corrected (Plan issued from San Antonio, risings in Puebla and Chihuahua); short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3304": {
   "title": "The Union Is Born",
@@ -17042,7 +17612,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Black mission-school teacher who voted under the Cape franchise: the delegation sent to London, the newspaper notice of the Union, his vote kept in the Cape while no Black man could sit in parliament, his brother in the Transvaal with no vote at all, and talk of a congress of their own, which met in 1912; the 'as if the land were empty' and the direct 'birth of apartheid' claim softened.",
   "original_sha256": "eafd8d4e2225c5578bd59259102e7c092ee100a63f994bb4a288e3bfac61395b",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1910 CE",
+     "corrected": "1910 CE (31 May)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Pretoria, Cape Town and Bloemfontein, Union of South Africa"
+    },
+    "description": {
+     "original": "Four colonies unite as the Union of South Africa under white rule — the traveler watches the Black majority written out of the nation at its christening.",
+     "corrected": "Four British colonies unite as the Union of South Africa on 31 May 1910, with a parliament open only to white men; Black and Coloured men keep a limited vote only in the Cape."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3305": {
   "title": "The Lady with the Lamp",
@@ -17054,7 +17643,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from an imagined old veteran who as a young soldier lay at Scutari: the corridors of cots, the woman with a lamp who wrote letters home for the dying, the sewers flushed, and the small country churchyard in August 1910; the traveler's Crimean presence and the 'every nurse carries her lamp' close replaced with the sergeant's memory.",
   "original_sha256": "2651be5a32e0da5c156fddb00cde7b14089616579e1bf9962229340e4e54b82b",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1910 CE",
+     "corrected": "1910 CE (died 13 August; buried 20 August)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "South Street, Mayfair, London, and East Wellow, Hampshire, England"
+    },
+    "description": {
+     "original": "Florence Nightingale dies at 90 — the traveler remembers her lamp in the Crimea and says every nurse who ever walked a night ward carries it still.",
+     "corrected": "Florence Nightingale, founder of modern nursing and a pioneer of medical statistics, dies in London on 13 August 1910, aged ninety, and is buried at East Wellow in Hampshire."
+    }
+   },
+   "reason": "Date annotated; region corrected (London and East Wellow); short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3306": {
   "title": "The Qing Fall",
@@ -17066,7 +17674,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young clerk in Wuchang: the explosion in Hankou, the soldiers' white armbands, the barber's scissors in the street, the braid in his hand, the killing of Manchu neighbours he did not stop, and the new republic's uncertain start; the traveler's stepping over history removed.",
   "original_sha256": "129deb63b61ec60e705f9c34a24d29c1b2d6ea8ace17567fcba0a4098d43d837",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1911 CE",
+     "corrected": "1911 to 1912 CE (Wuchang 10 October 1911; republic 1 January 1912; abdication 12 February 1912)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Wuchang (Wuhan), Nanjing and Beijing, China"
+    },
+    "description": {
+     "original": "Revolution topples the Qing dynasty, ending 2,000 years of emperors — the traveler watches men shear off their queues in the streets and steps over history.",
+     "corrected": "The Wuchang Uprising of 10 October 1911 leads to the Republic of China on 1 January 1912 and the abdication of the last Qing emperor on 12 February 1912."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3307": {
   "title": "First to the Bottom of the World",
@@ -17078,7 +17705,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from the imagined memory of Olav Bjaaland: skiing beside the dogs, the Butcher's Shop camp where the dogs were killed, the sextant readings, the tent and the letters, and the news a year later that the English had died; the traveler's own knowledge of the cold removed and the dogs given their place.",
   "original_sha256": "48af5d6c1fc83cabc11aff1a650f970c6d5a3d5c0c102b075374bf96f5905ec9",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1911 CE",
+     "corrected": "1911 CE (Amundsen 14 December 1911; Scott 17 January 1912)"
+    },
+    "region": {
+     "original": "Antarctica",
+     "corrected": "Polar Plateau and Ross Ice Shelf, Antarctica"
+    },
+    "description": {
+     "original": "Amundsen reaches the South Pole by dogsled, beating Scott — the traveler honors both the Norwegian's planning and the Englishman's frozen dignity.",
+     "corrected": "Roald Amundsen's Norwegian party reaches the South Pole with dog teams on 14 December 1911, about five weeks before Robert Falcon Scott's British party, who die on the return."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3308": {
   "title": "The Fire That Changed Work",
@@ -17091,7 +17737,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from an Italian machine operator on the eighth floor: the bell at quitting time, the flame in the rag bin, the stairs, the girls upstairs at the locked door, the bodies on Greene Street, the owners acquitted, and the commission that followed; the traveler's watching from the street and the forty-hour-week claim removed.",
   "original_sha256": "2cf1f52d59b675bd774a091935d665169a86f40194bf637c572721411b9dd34c",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1911 CE",
+     "corrected": "1911 CE (Saturday 25 March, about 4:40 p.m.)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "Asch Building, Washington Place and Greene Street, Greenwich Village, New York City, USA"
+    },
+    "description": {
+     "original": "146 garment workers die in the Triangle Shirtwaist fire — locked doors, a collapsed fire escape — and the traveler says every workplace safety rule was written in that smoke.",
+     "corrected": "Fire at the Triangle Waist Company in New York on 25 March 1911 kills 146 garment workers, mostly young immigrant women, behind a locked door and a failed fire escape, and leads to new labour laws."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3309": {
   "title": "The Smile Disappears",
@@ -17103,7 +17768,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Louvre guard: the Monday closing, the painter asking where she was, the photographers' cupboard searched, the week of closure, the crowds staring at four iron hooks, the poet arrested, and her return in 1914; the 'handyman' error and the closing moral about losing a thing removed.",
   "original_sha256": "4b74b3d7d641e7a053bb4a6ee0df6e65566aafa77ffb6152bd463368bc3017a3",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1911 CE",
+     "corrected": "1911 CE (stolen 21 August; recovered December 1913)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Salon Carré, Louvre, Paris, France"
+    },
+    "description": {
+     "original": "The Mona Lisa is stolen from the Louvre and crowds gather to stare at the empty hooks — the traveler notes the theft made her the most recognized face on Earth.",
+     "corrected": "The Louvre glazier Vincenzo Peruggia steals the Mona Lisa on 21 August 1911; crowds come to see the empty wall, and the painting is recovered in Florence in December 1913."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3310": {
   "title": "Twice Crowned",
@@ -17115,7 +17799,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from the imagined memory of her sister Bronisława: the crowds and insults outside the house in Paris, the letter asking her not to come, Marie's reply, the cold train north, the ceremony and the lecture where she named Pierre, and the burned fingers; the traveler's watching in the shed and 'She knew' removed.",
   "original_sha256": "05b528a85c959a5b8b9924994447c16b90ef8c75ca56159b9a72aab80db98980",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1911 CE",
+     "corrected": "1911 CE (announced November; ceremony 10 December; lecture 11 December)"
+    },
+    "region": {
+     "original": "Sweden",
+     "corrected": "Stockholm, Sweden, and Paris, France"
+    },
+    "description": {
+     "original": "Marie Curie wins her second Nobel, the first person honored in two sciences — the traveler remembers her stirring pitchblende in a Paris shed, working toward the radiation that would kill her.",
+     "corrected": "Marie Curie wins the 1911 Nobel Prize in Chemistry amid a press scandal, becoming the first person to win two Nobel prizes and still the only one in two different sciences."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3311": {
   "title": "The Unsinkable Sinks",
@@ -17127,7 +17830,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a stewardess on the Carpathia: being woken in the night, blankets and coffee, the boats coming out of the dawn among the ice, the women in fur coats and the women in shawls, the counting of the lists, and the silence; the traveler's presence and the 'steerage alike' claim and the closing quip removed.",
   "original_sha256": "bdae338c34de951231a2a8b8b6ff60668ea747aa849be81dee4aed34e0bfb16b",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1912 CE",
+     "corrected": "1912 CE (14 to 15 April; struck about 11:40 p.m., sank about 2:20 a.m.)"
+    },
+    "region": {
+     "original": "North Atlantic",
+     "corrected": "North Atlantic, about 370 miles south-east of Newfoundland"
+    },
+    "description": {
+     "original": "The Titanic strikes an iceberg and sinks on her maiden voyage — the traveler stands on the Carpathia's deck at dawn and calls it the century's lesson in hubris.",
+     "corrected": "The Titanic strikes an iceberg on 14 April 1912 and sinks in two hours and forty minutes; about 1,500 people die, third-class passengers at far higher rates, and the Carpathia rescues about 705."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3312": {
   "title": "The Balkans Boil Over",
@@ -17139,7 +17861,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Macedonian village woman: the Turkish soldiers leaving, the first army arriving with church bells, the second army asking which language she spoke, the third war of former allies, the burned houses on all sides, and the borders drawn through her valley; the traveler's 'ancient hatreds' and the confident Sarajevo prophecy removed.",
   "original_sha256": "7aea34ed3886d0b9b54285aa024b3c8755872e9219f892ece10acc4d42680824",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1912 CE",
+     "corrected": "1912 to 1913 CE (First Balkan War from 8 October 1912; Second Balkan War June to August 1913)"
+    },
+    "region": {
+     "original": "Balkans",
+     "corrected": "Macedonia, Thrace, Albania and Epirus, Balkan Peninsula"
+    },
+    "description": {
+     "original": "The Balkan states drive the Ottomans out of Europe, then turn on each other — the traveler walks the mountain battlefields knowing Sarajevo is two years away.",
+     "corrected": "The Balkan League drives the Ottoman Empire out of most of its European lands in 1912 and 1913, and the victors then fight each other in the Second Balkan War."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  },
  "3313": {
   "title": "The Skull That Lied",
@@ -17151,6 +17892,25 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a gravel-digger at Barkham Manor: digging the brown gravel, Mr. Dawson's sharp eyes, the bits of brown bone, the London gentlemen and the meeting, the doubts of a few, and reading in old age that the jaw was an orangutan's and the stain was paint; the traveler in the museum removed and the 'chemistry, not wisdom' line rephrased.",
   "original_sha256": "5db56c393736dc47a1783ad415ecf55660cc6e4545e63a7ea52f314383209e2a",
-  "reviewed": "2026-12-08"
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1912 CE",
+     "corrected": "1912 CE (announced 18 December; exposed November 1953)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Barkham Manor, Piltdown, Sussex, and Burlington House, London, England"
+    },
+    "description": {
+     "original": "The Piltdown skull is unveiled as the missing link, fooling science for forty years — the traveler calls wanting to believe the oldest laboratory error.",
+     "corrected": "Charles Dawson and Arthur Smith Woodward announce the Piltdown skull in London on 18 December 1912 as an early human; in 1953 it is exposed as a forgery of a human skull and an orangutan jaw."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (announced at the Geological Society; human skull and orangutan jaw).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3274-3313 (delegated run)"
+  }
  }
 }
