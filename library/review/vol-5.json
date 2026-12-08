@@ -15408,5 +15408,1261 @@
    "corrected": "2026-12-07",
    "pass": "Batch 3194-3233 (delegated run)"
   }
+ },
+ "3234": {
+  "title": "The Maine Explodes",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the poem stated the coal bunker fire as the answer, while the cause is still disputed (mine courts 1898 and 1911, Rickover 1976 internal fire, National Geographic 1998 inconclusive), so the poem now leaves it open; 266 is the usual total including men who died later; Pulitzer added beside Hearst; the press's role hedged; Spanish rescuers added; 'a accusing finger' grammar fixed. Poem rewritten from a Cuban boatman. Date annotated; region narrowed.",
+  "check": [
+   "Exact count of deaths on the night against later deaths (260 and 266 both cited)",
+   "Range of reconcentración death estimates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Cuban boatman who rows out after the blast: the flash under the forward deck, Spanish sailors and Havana firemen pulling men from the water, the masts standing out of the mud, the newsboys in New York already knowing who to blame, and the cause left open as it still is; the stated coal-fire verdict, 'a accusing finger' and the closing moral removed.",
+  "original_sha256": "64bf9b60208da4f2d705e5d112b7510d2c4bca06134f63cac5840d2720d9563a",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1898 CE",
+     "corrected": "1898 CE (15 February, about 9:40 p.m.)"
+    },
+    "region": {
+     "original": "Cuba",
+     "corrected": "Havana harbour, Cuba"
+    },
+    "description": {
+     "original": "I was on the Havana waterfront when the Maine exploded — 266 dead, and war fever ignited by headlines.",
+     "corrected": "The battleship USS Maine explodes and sinks in Havana harbour on 15 February 1898, killing about 266 men; the cause, a mine or a coal-bunker fire, is still debated, and the disaster helps push the United States toward war with Spain."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (cause of the explosion disputed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3235": {
+  "title": "The Spanish-American War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the war lasted under four months from declaration to armistice, not ten weeks; the battle did not end before breakfast (Dewey paused for breakfast mid-battle); Cuba was relinquished, not transferred, and occupied until 1902; Philippine-American War dated 1899 to 1902 officially, with later fighting; the Gridley line is attributed by Dewey's own account. Poem rewritten from a Filipino clerk. Date annotated; region narrowed.",
+  "check": [
+   "Range of Filipino death estimates in the Philippine-American War"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Filipino clerk at Cavite: the grey ships in the morning, the pause for breakfast, the Spanish ships burning, Aguinaldo's flag in June, the Americans' promise and the treaty that sold the islands, and the war that followed; the 'ten weeks', 'before breakfast' and 'transferred' errors corrected.",
+  "original_sha256": "c16a13053ad0b428942876cf15f32e16969c6bab8e65238e36df0eac192b7908",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1898 CE",
+     "corrected": "1898 CE (war from 21 April; Manila Bay 1 May; armistice 12 August; treaty 10 December)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Manila Bay, Philippines; Santiago de Cuba; Puerto Rico; Washington and Paris"
+    },
+    "description": {
+     "original": "I was in Manila Bay when Dewey fired — ten weeks that turned the American republic into an empire.",
+     "corrected": "In the war of April to August 1898 the United States destroys Spanish fleets at Manila Bay and Santiago and takes Puerto Rico, Guam and the Philippines, where Filipino independence fighters soon turn against American rule."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'America' to the war's theatres; short description corrected (war lasted under four months, not ten weeks).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3236": {
+  "title": "Omdurman",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Mahdist dead usually given as about ten to twelve thousand (estimates), Anglo-Egyptian dead about forty-eight; 'the last great cavalry charge' hedged, since mounted charges continued in later wars; 'dervish' noted as a British label; killing of the wounded and the Mahdi's tomb added; Sudanese and Egyptian troops credited. Poem rewritten from the Mahdist side. Date annotated; region narrowed.",
+  "check": [
+   "Mahdist killed and wounded estimates",
+   "Strength of the Khalifa's army (often 50,000 to 52,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a wounded Ansar spearman: dawn prayers, the banners with verses, the zariba and the guns that spoke without stopping, the riders who charged into a hidden gully, the brothers who did not rise, and the Mahdi's dome broken afterwards; the British-eye 'dervish' framing and the 'last great cavalry charge' claim removed.",
+  "original_sha256": "b2921f1024a29feac13916239e147114c09b8c737ca87fc16c5d098e469f18e7",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1898 CE",
+     "corrected": "1898 CE (2 September)"
+    },
+    "region": {
+     "original": "Sudan",
+     "corrected": "Kerreri plain north of Omdurman, Sudan"
+    },
+    "description": {
+     "original": "I was at Omdurman when machine guns mowed down 10,000 dervishes in a morning — courage against the Maxim.",
+     "corrected": "Kitchener's Anglo-Egyptian army destroys the Mahdist army of the Khalifa Abdullahi at Omdurman on 2 September 1898 with rifles, Maxim guns and artillery; about ten to twelve thousand Mahdist fighters die against about forty-eight on Kitchener's side."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Mahdist dead about ten to twelve thousand, estimates).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3237": {
+  "title": "Radium",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: radium was announced on 26 December 1898 (with Bémont) but a glowing salt was isolated only in 1902, so the poem's 1898 'pinch of glowing salt' becomes the later years of work; 'millions of times' hedged to the measured comparison of the time; 'kill its discoverers' corrected, since Pierre died in a street accident in 1906 and Marie's death in 1934 is widely but not certainly linked to radiation; Pierre, not Marie, is the one known to have carried a sample in his pocket. Poem rewritten from a laboratory helper. Date annotated; region narrowed.",
+  "check": [
+   "Whether Marie as well as Pierre carried radium samples in pockets (Pierre documented)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a lab helper stirring the cauldrons: the leaking shed, the iron rod as tall as Madame, the brown residue from Bohemia, the years of crystallising, the faint glow on the shelves at night, the burns on Monsieur's fingers; the 1898 glowing-salt anachronism and the 'killed its discoverers' line corrected.",
+  "original_sha256": "4493bd05d0c5e1c550dfb80cfc630920fd3c0fcb489ee5fa75e9ba80e2581bce",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1898 CE",
+     "corrected": "1898 CE (radium announced 26 December; salt isolated 1902)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "School of Industrial Physics and Chemistry (ESPCI), Paris, France"
+    },
+    "description": {
+     "original": "I visited the Curies' shed laboratory and watched radium glow blue — the fire at the heart of matter.",
+     "corrected": "Marie and Pierre Curie, with Gustave Bémont, announce the new element radium in December 1898, months after polonium; years of labour in a Paris shed follow before a glowing radium salt is isolated in 1902."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (glowing salt isolated only in 1902).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3238": {
+  "title": "The Hague Conference",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the gas declaration banned projectiles whose sole purpose was spreading asphyxiating gas, not poison gas as such; the United States refused the gas declaration, and Britain and the United States voted against the expanding-bullet ban (Britain acceded in 1907); arms limitation failed; balloon ban was for five years; 'the next century would break every rule' softened, since some rules lasted. Poem rewritten from a Dutch interpreter. Date annotated; region narrowed.",
+  "check": [
+   "Britain's position on the 1899 gas declaration at the signing (acceded later)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Dutch interpreter at the Huis ten Bosch: the tsar's invitation, the generals bored by the lawyers, the Englishman defending his bullet, the American admiral refusing the gas ban, the old Russian jurist's clause about the conscience of peoples, and Baroness von Suttner in the gallery; the 'banned poison gas' simplification and the repeated moral corrected.",
+  "original_sha256": "249740e2c6f997e17130462e897944f9a869693c9916912763a74aeb5c30d241",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1899 CE",
+     "corrected": "1899 CE (18 May to 29 July)"
+    },
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Huis ten Bosch palace, The Hague, Netherlands"
+    },
+    "description": {
+     "original": "I was at The Hague when twenty-six nations held the first world peace conference and tried to leash war.",
+     "corrected": "Twenty-six states meet at The Hague in 1899 at the tsar's call; arms limits fail, but they agree conventions on the laws of war and arbitration, the Martens Clause and bans on balloon bombing, gas projectiles and expanding bullets."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (what the declarations banned; arms limits failed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3239": {
+  "title": "The Boer War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 'half a million men' figure given as about 450,000 imperial and colonial troops over the war; the commandos fought on for about two and a half years, from late 1899 to May 1902; Black Africans' role and the camps' Black victims added; causes hedged. Poem rewritten from a Boer burgher, rather than the British-sided traveller tied to the Majuba entry. Date annotated; region narrowed.",
+  "check": [
+   "Total British and imperial troops deployed (often 448,000 to 450,000)",
+   "Death toll in the camps for Black Africans (14,000 is a minimum recorded figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Transvaal burgher: the call-up on the farm, the Mauser and the Bible, the ride over the Drakensberg passes, the hill above Ladysmith, his father's memory of Majuba, and the farmworker who rode beside them carrying the ammunition; the 'half a million' figure and the British-sided 'empire came back' ending replaced.",
+  "original_sha256": "538c9edfc3a93399bb513927d3d14b4e35c51af610924c775c4909800c39f5bb",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1899 CE",
+     "corrected": "1899 CE (war from 11 October; Black Week December)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Natal, Cape Colony, Transvaal and Orange Free State, South Africa"
+    },
+    "description": {
+     "original": "I was in South Africa when the Boer War began — the empire's hardest fight, eighteen years after Majuba.",
+     "corrected": "The Transvaal and Orange Free State go to war with the British Empire in October 1899, besieging Ladysmith, Kimberley and Mafeking and winning early battles before Britain sends huge reinforcements."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3240": {
+  "title": "The Paris Olympics",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Charlotte Cooper was the first woman individual Olympic champion, but Hélène de Pourtalès won earlier, on 22 May, as part of a yacht crew; women's events also included sailing and equestrian; counts of events and athletes vary by source. Overlaps with entry 3248 (Women Take the Field); this entry now centres on the Games as a whole, 3248 on the women. Poem rewritten from a groundsman. Date annotated; region narrowed.",
+  "check": [
+   "Number of women competitors (22 is the IOC figure; sources vary)",
+   "Total athletes and events counted as Olympic"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a groundsman in the Bois de Boulogne: the uneven grass track, hurdles of telegraph poles, Americans refusing to run on Sunday, events no one could say were Olympic, pigeons shot for prizes, and Miss Cooper winning at tennis while few looked; the 'first female Olympic champion' claim narrowed to individual events.",
+  "original_sha256": "b828dcebe1508eeb79848d92d1803c1e4cd3652df7fe1d2035c480aa4370b15a",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (14 May to 28 October)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris and its region (Bois de Boulogne, the Seine, Meulan), France"
+    },
+    "description": {
+     "original": "I watched Charlotte Cooper win tennis in Paris — the first female Olympic champion in the Games' chaotic second act.",
+     "corrected": "The Paris Olympics of 1900 sprawl across five months of the World's Fair, with odd sports and confused records, and admit women for the first time; Charlotte Cooper becomes the first woman to win an individual event."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Cooper first woman individual champion; de Pourtalès won earlier in sailing).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3241": {
+  "title": "The Boxer Rebellion",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the poem named six of the eight allied nations (Italy and Austria-Hungary added); most of those killed by the Boxers were Chinese Christians, not foreigners; 'the Qing dynasty never recovered' hedged (it fell in 1911 to 1912, causes debated); looting and reprisals kept. Overlaps entry 3245 (The Boxers Rise), which now gives the legation siege from inside; this entry takes the countryside and the Beitang. Poem rewritten from a Chinese Catholic refugee. Date annotated; region narrowed.",
+  "check": [
+   "Estimates of Chinese Christians killed (about 30,000 Catholics and 2,000 Protestants often cited)",
+   "Number of refugees at the Beitang during the siege"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chinese Catholic farmer: the drought, the young men in red sashes chanting until the gods came down into them, the burned chapel, the flight to the North Cathedral, the hunger under siege, and the foreign soldiers who looted the city after they saved it; the six-nation list and the foreign-eyed framing corrected.",
+  "original_sha256": "bfd4ea2bc977a1e3230444943157dd7820b9e8bf802b268afa75209197d9e481",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (June to August; legations besieged 20 June to 14 August)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Zhili (Hebei) countryside, Tianjin and Beijing, China"
+    },
+    "description": {
+     "original": "I was in besieged Beijing during the Boxer Rebellion — fifty-five days that broke the Qing dynasty.",
+     "corrected": "The anti-foreign Boxer movement kills Chinese Christians and missionaries across north China in 1900, the Qing court declares war, and an eight-nation army takes Beijing and loots it."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Chinese Christians the main victims; Qing fall not directly caused).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3242": {
+  "title": "The Galveston Hurricane",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the death toll is a range (about six to twelve thousand; eight thousand most quoted); the poem's 'no warning system' softened, since the Weather Bureau existed and flags were raised, though warnings were inadequate and Cuban forecasts were dismissed; the 'stacked like cordwood' image kept as the bodies were in fact collected, burned and buried at sea. Overlaps entry 3247 (The Sea Takes Galveston), which now gives the burials and the orphanage; this entry gives the warning and the storm. Poem rewritten from a telegraph clerk. Date annotated; region narrowed.",
+  "check": [
+   "Range of death toll estimates (6,000 to 12,000)",
+   "Whether Isaac Cline personally warned residents on the beach"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a telegraph clerk: the morning swells and children playing in the surf, the storm flag, the wires from Washington saying the storm would turn, the lines going dead one by one, the water in the office, and the morning after; the 'no warning system' simplification and the moral about building on sand removed.",
+  "original_sha256": "43401932e99e2830091e77156f357a7637a1fc285f1e5d7149499a10f4ef3dbe",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (8 September)"
+    },
+    "region": {
+     "original": "America",
+     "corrected": "Galveston Island, Texas, USA"
+    },
+    "description": {
+     "original": "I was in Galveston when the hurricane drowned 8,000 — America's deadliest natural disaster.",
+     "corrected": "A great hurricane and storm surge sweep over Galveston, Texas, on 8 September 1900, killing an estimated six to twelve thousand people, the deadliest natural disaster in United States history."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (death toll a range of about six to twelve thousand).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3243": {
+  "title": "The Quantum",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Planck was forty-two, not an old physicist; he quantised the energy of imagined oscillators, and whether he meant it physically is disputed (Kuhn 1978 against others); 'he thought it was a mathematical trick' hedged accordingly; the 'act of desperation' phrase is from his 1931 letter; the measurers (Rubens and Kurlbaum) credited. Poem rewritten from an assistant at the Reichsanstalt. Date annotated; region narrowed.",
+  "check": [
+   "Exact date Rubens and Kurlbaum shared their long-wavelength data with Planck (October 1900)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a laboratory assistant at the Reichsanstalt: the cavity oven, readings in the long infrared, Rubens carrying the numbers to Planck's house on a Sunday, Planck's formula that fitted every point, the December lecture and the polite applause; the 'old physicist' error and the settled 'mathematical trick' claim corrected.",
+  "original_sha256": "edfb21b71e756782b1b2a00d1a514a42243b2be267171e088f3acea53535defb",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (formula 19 October; derivation 14 December)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "German Physical Society, Berlin, Germany"
+    },
+    "description": {
+     "original": "I was in Berlin when Planck proposed energy comes in packets — the reluctant heresy that began the quantum age.",
+     "corrected": "In Berlin in December 1900 Max Planck explains his black-body radiation law by counting energy in finite portions, a step later seen as the start of quantum theory, though how literally he meant it is debated."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Planck's intent debated).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3244": {
+  "title": "The Fair of the Century",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: fifty million is the count of entries, including repeat visits; 'talking films' narrowed to short films with synchronised phonograph sound at the Phono-Cinéma-Théâtre; the Eiffel Tower dates from the 1889 fair; the colonial human displays and the Du Bois exhibit added; the traveller's 'I had seen what came next' hindsight removed. Era label 'The Wars' on a 1900 fair noted for Roger, not changed. Poem rewritten from a visitor. Date annotated; region narrowed.",
+  "check": [
+   "Number of bulbs and exact attendance figure (about 50.8 million entries often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a typist from Lille on a week's holiday: the moving pavement and the ladies trying not to fall, the Palace of Electricity at night, Sarah Bernhardt fighting a duel on a screen with her voice from a horn, the villages of colonial peoples behind fences, and the long train home; the hindsight ending and the overstated 'talking films' corrected.",
+  "original_sha256": "0d37da0bb13283974ff852c92944f8479c7794e650b097976ee01a0fc93f7d04",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (15 April to 12 November)"
+    },
+    "region": {
+     "original": "Paris",
+     "corrected": "Champ de Mars, Esplanade des Invalides and Seine banks, Paris, France"
+    },
+    "description": {
+     "original": "Paris's 1900 exposition shows off the wonders of a new century — moving sidewalks, talking films, the Eiffel Tower — while the traveler already knows the dark years ahead.",
+     "corrected": "The Paris Universal Exposition of 1900 draws about fifty million entries to see moving walkways, electric palaces, films and new art, alongside colonial human displays that reveal the age's racism."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3245": {
+  "title": "The Boxers Rise",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the defenders included about three thousand Chinese Christians, whose story the poem left out; Qing troops as well as Boxers attacked; British Indian troops entered first through the water gate; looting by allied soldiers kept, with some diplomats and missionaries also taking part; the traveller's 'which of us had been the invaders' line replaced by a witness's view. Overlaps entry 3241, which now covers the countryside and the North Cathedral. Poem rewritten from a Chinese Christian schoolgirl. Date annotated; region narrowed.",
+  "check": [
+   "Numbers of defenders and of Chinese Christian refugees in the legation quarter",
+   "Defenders' killed and wounded"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chinese Christian schoolgirl in the legation quarter: sewing sandbags from silk curtains, the fire towers at night, the Japanese colonel at the Fu wall, rations smaller than the foreigners', the Sikh soldiers crawling through the water gate, and the looting that followed; the 'bullets did not believe in rituals' quip and the traveller's closing line replaced.",
+  "original_sha256": "bd50a77882eeee2b435958d481ffd1a5f1587b3f57e58017c4f7755833cea621",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (20 June to 14 August)"
+    },
+    "region": {
+     "original": "Beijing, China",
+     "corrected": "Legation quarter, Beijing, China"
+    },
+    "description": {
+     "original": "Anti-foreign rebels besiege Beijing's legation quarter until an eight-nation army breaks through, then loots the city — the traveler's loyalty is torn between both sides of the barricade.",
+     "corrected": "Foreign diplomats, soldiers and about three thousand Chinese Christians hold Beijing's legation quarter for fifty-five days in 1900 until an allied relief army breaks in and loots the city."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3246": {
+  "title": "Dreams Get a Map",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the book appeared in November 1899 with 1900 on the title page; it sold slowly; the traveller's 'I tell you he was right' endorsement replaced, since the theory's scientific standing is contested; 'Here be dragons' kept out as a phrase rarely found on real maps. Poem rewritten from a Viennese bookseller's assistant. Date annotated; region narrowed.",
+  "check": [
+   "Exact copies sold in the first years (351 in six years often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a bookseller's assistant: the stack that did not shrink, the doctor from the Berggasse who came in to ask about it, customers who laughed at the sexual chapters, a lady who bought one in secret, and the assistant's own dream read by its pages; the traveller's verdict that Freud 'was right' removed.",
+  "original_sha256": "a65aee72b88d8bb3861f14ea49f9000ed8509034c5a6636cf7aee9810f8ba654",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1899 CE (published November; title page dated 1900)"
+    },
+    "region": {
+     "original": "Vienna, Austria",
+     "corrected": "Vienna, Austria-Hungary"
+    },
+    "description": {
+     "original": "Freud publishes The Interpretation of Dreams in Vienna, mapping the unconscious mind — the traveler, who has lived a hundred lifetimes, agrees the hidden country is real.",
+     "corrected": "Sigmund Freud publishes The Interpretation of Dreams in Vienna in November 1899, dated 1900, arguing that dreams are disguised wishes; it sells slowly at first and its scientific standing is still debated."
+    }
+   },
+   "reason": "Date corrected to November 1899 with the 1900 title page; region set to Vienna, Austria-Hungary; short description corrected (traveller's endorsement removed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3247": {
+  "title": "The Sea Takes Galveston",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the storm reached its peak in the evening and night, not at noon; 'six to eight thousand' widened to the usual range of about six to twelve thousand; the burial at sea and the pyres kept; St. Mary's orphanage added; the traveller replaced by a dockworker. Overlaps entry 3242 (The Galveston Hurricane), which covers the warning and the storm itself. Poem rewritten from a burial crew worker. Date annotated; region narrowed.",
+  "check": [
+   "Number of bodies taken out on barges on 10 September",
+   "Sisters' rope tradition (from survivor accounts and congregation history)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a dockworker on the burial crew: the soldiers at the barges, the bodies sent out to sea and returned by the tide, the pyres that burned for weeks, the orphanage children found tied to the sisters, and the names no one could give; 'sky going black at noon' and the narrower death toll corrected.",
+  "original_sha256": "04d2de6d3fea603b4d8a09fba0bcd5110fe903cb831847460ff118001af0ea7b",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (8 September and the weeks after)"
+    },
+    "region": {
+     "original": "Texas, USA",
+     "corrected": "Galveston Island, Texas, USA"
+    },
+    "description": {
+     "original": "The 1900 Galveston hurricane drowns the richest port in Texas, killing thousands in America's deadliest storm — the traveler helps with the burial parties.",
+     "corrected": "After the Galveston hurricane of September 1900, bodies sent out to sea wash back and are burned in pyres for weeks; ten sisters and ninety children die at St. Mary's orphanage."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (death toll range; burials at sea and pyres).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3248": {
+  "title": "Women Take the Field",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: no women ran races in 1900 (the poem said 'women run the race'); the first woman winner was Hélène de Pourtalès in sailing on 22 May, before Charlotte Cooper's individual win; women were allowed by the exposition organisers, with Coubertin opposed; 'the men kept the marathons a while longer' clarified (women's Olympic marathon 1984). Overlaps entry 3240; this entry now centres on the women. Poem rewritten from a washerwoman at Meulan. Date annotated; region narrowed.",
+  "check": [
+   "Full list of women competitors and which events count (croquet, equestrian)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a washerwoman on the bank at Meulan: the yachts with names like ladies, the one with a lady aboard in a hat pinned against the wind, the men on the bank betting she would bring bad luck, the Swiss boat winning, and the washerwoman's own hands in the cold river; the 'women run the race' error and the traveller's ending replaced.",
+  "original_sha256": "6a705fe399f4d0cd81e0a6ad71f48c9705aeaf2be68f9b11eccaf12a9d5cf953",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (first women's win 22 May; tennis 11 July)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Meulan on the Seine and Paris, France"
+    },
+    "description": {
+     "original": "Women compete in the Olympics for the first time in Paris — tennis, golf, sailing — and the traveler sees a door open that will never close again.",
+     "corrected": "Women compete in the Olympics for the first time at Paris in 1900; Hélène de Pourtalès wins a sailing race on 22 May and Charlotte Cooper wins the tennis in July, though Coubertin opposes women's events."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (no women ran in 1900; sailing win first).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3249": {
+  "title": "The Airship Ascends",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: LZ 1 was the first Zeppelin rigid airship, not the first airship to fly (Giffard 1852, La France 1884, Schwarz 1897), so 'the sky grew a hull for the first time' corrected; the flight lasted about eighteen minutes and ended with a damaged landing on the lake; 'silver fish' softened, since the covering was fabric; the traveller's ending replaced. Poem rewritten from a lake fisherman. Date annotated; region narrowed.",
+  "check": [
+   "Size of the crowd watching on 2 July 1900"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Lake Constance fisherman: the floating shed at Manzell, the long pale hull towed out by a steamer, the old count in his white cap, the engines coughing, the ship rising and tilting, the eighteen minutes and the splash-down, and the laughter of the doubters; the 'first time' error and the traveller's closing lines replaced.",
+  "original_sha256": "0c6a4bf22a6c204dac6a986eaf5d375f182b07b23ad5c9268fa3fdab9c6285b7",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (2 July)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Manzell, near Friedrichshafen, Lake Constance, Germany"
+    },
+    "description": {
+     "original": "Zeppelin's rigid airship floats over Lake Constance in 1900 — the traveler watches the crowd watch the sky grow a hull.",
+     "corrected": "Count Zeppelin's first rigid airship, LZ 1, rises from its floating hangar on Lake Constance on 2 July 1900 and flies for about eighteen minutes before a damaged landing on the water."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (first Zeppelin, not first airship).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3250": {
+  "title": "Under the City of Light",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Paris was not the first city with an underground railway (London 1863, the first electric tube 1890, Budapest and Glasgow 1896, Boston 1897), so the closing line 'Paris was just the first to admit it' replaced; line 1 opened on 19 July 1900 during the Exposition; the Couronnes fire of 1903 added. Poem rewritten from a laundress. Date annotated; region narrowed.",
+  "check": [
+   "Exact length of the first line and number of stations open on 19 July 1900"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a laundress of the Faubourg Saint-Antoine: the green iron entrance like a plant from a dream, the white tiles, the electric glow, her mother warning about the catacombs, the train under the Rue de Rivoli and the surprise of coming up beside the Tuileries; the false 'first city' ending removed.",
+  "original_sha256": "7902a528fbd8af830d5da007bd677c72370dbdd6c995ee2d026db2fa44175816",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1900 CE (19 July)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Porte de Vincennes to Porte Maillot, Paris, France"
+    },
+    "description": {
+     "original": "Paris opens its underground railway in 1900, and the traveler rides the first trains through the city's new second self beneath the boulevards.",
+     "corrected": "The first line of the Paris Métro opens on 19 July 1900, an electric railway under the city with Guimard's Art Nouveau entrances, decades after London's first underground line."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (London's underground was first).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3251": {
+  "title": "The Victorian Age Ends",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Victoria died on 22 January 1901, so the YAML date of 1900 is corrected; the funeral was not a single family-portrait train (kings attended the London and Windsor ceremonies; Tsar Nicholas the Second did not attend); 'most of them would be gone within twenty years' replaced by the more accurate fall of the Russian and German monarchies in 1917 and 1918; the traveller's foreknowledge removed. Poem rewritten from a naval rating at Windsor. Date corrected; region narrowed.",
+  "check": [
+   "Full list of crowned heads at the funeral"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a naval rating at Windsor: the warships firing minute guns across the Solent, the white and gold pall, the horses that bolted in the cold, the sailors taking the ropes, the Kaiser riding behind the new king, and a country that had never known another sovereign; the date, the funeral-train error and the hindsight ending corrected.",
+  "original_sha256": "b92c82fcdaa4a34c26831eac1e281798b80063cb87002de0cddd3edc607adbe8",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1901 CE (died 22 January; funeral 2 February)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Osborne House, Isle of Wight; London and Windsor, England"
+    },
+    "description": {
+     "original": "Queen Victoria dies after a 63-year reign, and an empire mourns its grandmother — the traveler knows most of the royal mourners at her funeral will be gone within two decades.",
+     "corrected": "Queen Victoria dies at Osborne House on 22 January 1901 after a reign of sixty-three years; sailors pull her gun carriage at Windsor and kings and princes, among them the Kaiser, walk behind."
+    }
+   },
+   "reason": "Date corrected from 1900 to 1901; region narrowed; short description corrected (funeral details).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3252": {
+  "title": "The Prize Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first prizes were given on 10 December 1901, not 1900 (the Nobel Foundation was set up in June 1900); the Peace Prize was awarded in Kristiania by the Norwegian committee, not in Stockholm, and Passy shared it with Dunant; the 'atonement' story hedged, since the 'merchant of death' obituary is of uncertain source; the poet named. Poem rewritten from a music student at the ceremony. Date corrected; region widened to Stockholm and Kristiania.",
+  "check": [
+   "Source of the 'merchant of death' obituary story",
+   "Who attended in person on 10 December 1901 (Sully Prudhomme believed absent through illness; which royal presented)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a music student in the ensemble: the cold December night, the hall lit with electric lamps, the German professor who would not make a speech, the French poet in his frock coat, the empty chair for peace that was being given in Kristiania, and the dynamite money turned into envelopes; the Stockholm Peace Prize error and the stated 'atonement' motive corrected.",
+  "original_sha256": "4e0aa989b3b93ceb0cd1bb720ba4ec3d0c98c5e844f2ed00c20b008ded5d5103",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1900 CE",
+     "corrected": "1901 CE (first prizes 10 December; Nobel Foundation set up June 1900)"
+    },
+    "region": {
+     "original": "Stockholm, Sweden",
+     "corrected": "Stockholm, Sweden, and Kristiania (Oslo), Norway"
+    },
+    "description": {
+     "original": "The first Nobel Prizes honor Röntgen, Red Cross founder Dunant, and a poet — funded by dynamite money, the traveler calls it Nobel's strange atonement.",
+     "corrected": "The first Nobel Prizes are presented on 10 December 1901 in Stockholm to Röntgen, van 't Hoff, von Behring and Sully Prudhomme, and in Kristiania to Henry Dunant and Frédéric Passy for peace."
+    }
+   },
+   "reason": "Date corrected from 1900 to 1901 (Foundation 1900); region widened to Stockholm and Kristiania; short description corrected (Peace Prize in Kristiania, shared with Passy; 'atonement' story removed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3253": {
+  "title": "A Signal Crosses the Ocean",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the reception was reported by Marconi and Kemp alone, with no independent witness or record, and it is disputed whether they heard Poldhu or noise; the ionosphere explanation came later (1902 proposal, 1920s proof), so 'the sky itself bent it back down' is framed as later knowledge; the traveller replaced by a local kite boy. Poem rewritten. Date annotated; region narrowed.",
+  "check": [
+   "Exact times of the reported signals on 12 December 1901"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a St. John's boy hired to fly the kites: the gale off the Narrows, the balloon lost the day before, the kite pulling like a horse, the Italian with the earpiece listening in silence, his word that he heard it, and the boy's doubt and wonder; the claim stated as certain and the ionosphere anachronism softened.",
+  "original_sha256": "230edd123a9b4c0681c13e0d91bfd5ba0443b476a1cc202c0846a0a21dee697d",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1901 CE",
+     "corrected": "1901 CE (12 December)"
+    },
+    "region": {
+     "original": "Cornwall to Newfoundland",
+     "corrected": "Poldhu, Cornwall, to Signal Hill, St. John's, Newfoundland"
+    },
+    "description": {
+     "original": "Marconi receives three faint dots across the Atlantic — the first transatlantic wireless signal, and the traveler feels the horizon dissolve.",
+     "corrected": "Guglielmo Marconi reports hearing the Morse letter S sent from Poldhu in Cornwall at Signal Hill, Newfoundland, on 12 December 1901, a claim of the first transatlantic wireless signal that some still doubt."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (claim disputed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3254": {
+  "title": "Oil Erupts in Texas",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the gusher's height and flow are estimates (about 100,000 barrels a day is the usual upper figure); 'the petroleum century began in that gusher' hedged, since oil was already a major industry from Pennsylvania and Baku; 'the drillers wept' and 'men danced in the mud' replaced with documented details (the drill pipe blown out, nine days before capping); the traveller replaced by a roughneck's wife. Poem rewritten. Date annotated; region narrowed.",
+  "check": [
+   "Flow rate and height of the Lucas gusher (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a roughneck's wife in Beaumont: the hill everybody laughed at, the pipe flying up like straws, the black rain on her washing, nine days of the well running wild, the town filling with strangers and lawyers, and her husband's stained hands; the 'petroleum century began here' claim and the invented weeping removed.",
+  "original_sha256": "b5fa934dce8f6950687c90d254dbd4b508f25f6f5c1ca3f57864143f167f26fa",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1901 CE",
+     "corrected": "1901 CE (10 January)"
+    },
+    "region": {
+     "original": "Texas, USA",
+     "corrected": "Spindletop Hill, Beaumont, Texas, USA"
+    },
+    "description": {
+     "original": "The Spindletop gusher blows in Texas, launching the petroleum century — the traveler stands in the spray and smells the future burning.",
+     "corrected": "The Lucas gusher blows in at Spindletop near Beaumont, Texas, on 10 January 1901, flowing wild for nine days and launching the Texas oil boom and companies such as Gulf Oil and Texaco."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3255": {
+  "title": "A Nation of States",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the inauguration took place in Centennial Park, Sydney, not over the harbour; 'no war, no blood' and 'born talking' kept as a colonists' view but balanced by Aboriginal exclusion and the White Australia policy; the act was passed in London. Poem rewritten from a Sydney schoolteacher. Date annotated; region narrowed.",
+  "check": [
+   "Size of the crowd at Centennial Park (sources vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Sydney schoolteacher with her class: the heat of New Year's Day, the procession and the arches, the governor-general reading the queen's words, the children waving flags they did not understand, and the Aboriginal man at the edge of the crowd whom no speech mentioned; the 'flags over the harbour' error and the unqualified 'born talking' ending replaced.",
+  "original_sha256": "0a896e0b392e5cdca5c3259e75f045b6e6ad68d012c57fb20d357ab92b092fda",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1901 CE",
+     "corrected": "1901 CE (1 January)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Centennial Park, Sydney, Australia"
+    },
+    "description": {
+     "original": "Six Australian colonies unite peacefully as a Commonwealth on New Year's Day 1901 — the traveler notes most nations are born screaming; this one was born talking.",
+     "corrected": "Six British colonies unite as the Commonwealth of Australia at Centennial Park, Sydney, on 1 January 1901, by referendum and British act, while Aboriginal peoples are left out and White Australia begins."
+    }
+   },
+   "reason": "Date annotated; region corrected to Centennial Park, Sydney; short description corrected (Aboriginal exclusion; 'no war, no blood' framing removed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3256": {
+  "title": "Blue Becomes a Period",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Blue Period ran from later 1901 to about 1904, partly in Barcelona, and its start, end and cause are debated; Casagemas's suicide in February 1901 is the usual but not the only explanation; Picasso was nineteen and then twenty; 'Beggers' spelling fixed; the poem's sweeping 'Grief, he taught the century' ending replaced. Poem rewritten from a concierge. Date widened; region widened to Paris and Barcelona.",
+  "check": [
+   "Source and date of Picasso's remark linking the blue to Casagemas's death"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a concierge on the Boulevard de Clichy: the young Spaniard who came back after his friend's death, rent unpaid, the drawings burned in the stove, the blue on his sleeves and the stair rail, the beggar from the corner who sat for him, and the paintings no one bought; the 'Beggers' misspelling and the moralising last line removed.",
+  "original_sha256": "7c30e599fd3a3396933225be46e5dac384606076a92ea42f548fa9fda1053238",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1901 CE",
+     "corrected": "c. 1901 to 1904 CE (start and end debated)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Paris, France, and Barcelona, Spain"
+    },
+    "description": {
+     "original": "A grieving young Picasso paints the world in blue — beggars, blind men, mothers — and the traveler watches heartbreak become a whole period of art.",
+     "corrected": "After his friend Casagemas's suicide in 1901, the young Picasso paints the poor, the blind and the grieving in shades of blue in Paris and Barcelona, the Blue Period of about 1901 to 1904."
+    }
+   },
+   "reason": "Date widened to about 1901 to 1904 (debated); region widened to Paris and Barcelona; short description corrected.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3257": {
+  "title": "An Assassin in Buffalo",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Americans had known the word anarchist since at least Haymarket (1886), so 'a nation learn the word anarchist' is replaced; McKinley died after eight days of gangrene and infection; Roosevelt was in the Adirondacks, not simply 'the mountains', and was sworn in at the Wilcox house in Buffalo; 'by bullet, not by ballot' kept only as the 20th century's first such succession. Poem rewritten from an usher. Date annotated; region narrowed.",
+  "check": [
+   "Accounts of who seized Czolgosz first (James Parker's role varies by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an usher at the Temple of Music: the organ playing Bach, the line moving fast, the young man with a bandaged hand, the two flat cracks, the president telling them not to hurt the boy and to be careful how they told his wife, the waiter who threw himself on the gunman, and the eight days of hope; the 'learn the word anarchist' error corrected.",
+  "original_sha256": "7551cce7c6cb791e4df3b914b82d7cddecbd88f1ab7cc23b578d9c9cbf64201f",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1901 CE",
+     "corrected": "1901 CE (shot 6 September; died 14 September)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "Temple of Music, Pan-American Exposition, Buffalo, New York, USA"
+    },
+    "description": {
+     "original": "McKinley is assassinated in Buffalo and Theodore Roosevelt storms into the White House — the century's first changing of the guard by bullet, not ballot.",
+     "corrected": "The anarchist Leon Czolgosz shoots President McKinley at the Pan-American Exposition in Buffalo on 6 September 1901; McKinley dies eight days later and Theodore Roosevelt becomes president."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3258": {
+  "title": "The Mountain Explodes",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the entry was dated 1901 for an eruption of 8 May 1902, and its narrator watched from a ship in the harbour, where almost everyone died, so the poem did not belong to its date or its vantage point; also the toll is an estimate of about 26,000 to 30,000; the two famous survivors are named, but others also survived on ships and at the edges, so 'the whole city except two men' is softened; the election's role hedged; the poem is moved to a fisherman of Le Carbet. Poem rewritten. Date corrected; region narrowed.",
+  "check": [
+   "Death toll range",
+   "Number of survivors besides Cyparis and Compère-Léandre"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fisherman of Le Carbet: the weeks of ash on the boats, the Ascension bells, the black cloud that came down the slope faster than birds, the hot wind that reached his boat, the ships burning at anchor, and the silence when he rowed in; the 1901 date error, the impossible harbour-ship narrator and the 'except two men' simplification corrected.",
+  "original_sha256": "b48014cd262582cb91538d7d7c2c75bba46e0024911a80d467307cbd8264c630",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1901 CE",
+     "corrected": "1902 CE (8 May)"
+    },
+    "region": {
+     "original": "Martinique",
+     "corrected": "Saint-Pierre and Mount Pelée, Martinique"
+    },
+    "description": {
+     "original": "Mount Pelée buries Saint-Pierre in minutes in 1902, killing nearly everyone except a prisoner in a stone cell and a shoemaker — the traveler watches from a ship in the harbor.",
+     "corrected": "Mount Pelée's glowing avalanche destroys Saint-Pierre, Martinique, on 8 May 1902, killing about twenty-eight thousand people; a prisoner in a stone cell and a shoemaker are the best-known survivors."
+    }
+   },
+   "reason": "Date corrected from 1901 to 1902; region narrowed; short description corrected (death toll an estimate; other survivors).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3259": {
+  "title": "Peace in the Veld",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the treaty was negotiated at Vereeniging and signed at Melrose House, Pretoria; the Boer republics became British colonies with promised self-government; the clause on the Black franchise added; camp death figures given as ranges; the traveller replaced by a Black wagon driver. Poem rewritten. Date annotated; region narrowed.",
+  "check": [
+   "Death toll of Black Africans in the camps (14,000 is a recorded minimum)",
+   "Number of Black Africans armed by the British (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Tswana wagon driver: the oxen and the blockhouses, the burned farms, the camps of Boer children and the separate camps of his own people, the news of the peace read out by an officer, and the clause that left his vote for later; the traveller's voice and the generalised summary replaced with a witness's account.",
+  "original_sha256": "ab9d0e2cf704a0625c4627d3717c6bf498545305242a5c66ed6003839b10eb4f",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1902 CE",
+     "corrected": "1902 CE (signed 31 May)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Vereeniging and Melrose House, Pretoria, South Africa"
+    },
+    "description": {
+     "original": "The Boer War ends with Britain victorious — the traveler remembers the scorched farms, the camps where children died, and the Black Africans who fought and got nothing.",
+     "corrected": "The South African War ends on 31 May 1902 with the peace negotiated at Vereeniging; the Boer republics become British colonies, and the vote for Black Africans is put off indefinitely."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (franchise clause).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3260": {
+  "title": "Cool Air on Demand",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Carrier's 1902 system was for humidity control in a printing plant, not comfort cooling, and its effect was imperfect at first; 'invents modern air conditioning' hedged, since Gorrie, Wolff and others did related work and the term dates from 1906; 'half the modern world runs on his machine' replaced with the debated Sun Belt link. Poem rewritten from a pressman. Date annotated; region narrowed.",
+  "check": [
+   "How well the first Sackett-Wilhelms installation performed in 1902 to 1903"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Brooklyn pressman: colours sliding out of register in the wet heat, the boss shouting over spoiled sheets of a magazine cover, the quiet young engineer with a notebook of numbers, the coils and fans, and the first morning the paper lay still; the overclaimed 'half the modern world' line replaced.",
+  "original_sha256": "91f479e6d82ea7bd60446fed30d7302ea8185dee4db5f5b03bb47a4fcb2af92d",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1902 CE",
+     "corrected": "1902 CE (design usually dated July)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "Sackett-Wilhelms printing plant, Brooklyn, New York, USA"
+    },
+    "description": {
+     "original": "Willis Carrier invents modern air conditioning for a Brooklyn printing plant — the traveler shivers in the first cooled room, not knowing half the modern world will run on it.",
+     "corrected": "Willis Carrier designs a system to control humidity and temperature in a Brooklyn printing plant in 1902, a founding step of modern air conditioning, though others did related work."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (humidity control for printing; 'invents' hedged).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3261": {
+  "title": "The Bear Gets a Name",
+  "fit": "misfit",
+  "notes": "Misfit fixed: the poem's central claim, that Roosevelt spared a bear cub's life, is wrong: the tied bear was an old, wounded adult (the cub came with later cartoons), and Roosevelt refused to shoot it but had it killed to end its suffering; Holt Collier credited; the Michtom and Steiff claims both given, with the permission letter as family tradition; the traveller's 'empire of mercy' line replaced. Poem rewritten from a camp cook. Date annotated; region narrowed.",
+  "check": [
+   "Whether Berryman's title alluded to a racial-political issue or to the Mississippi-Louisiana boundary (interpretations vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a camp cook on the hunt: the canebrake mud, the president restless after days with no bear, Holt Collier and the dogs bringing an old bear to bay, the rope around the tree, the president's refusal and his order to end it, and the cartoon cub that the newspapers made later; the 'cub' error and the sentimental closing replaced.",
+  "original_sha256": "ac04ae9533fe2324136120351416b2b9fdaa288bfe2c4a2d512b35ab1428cbbc",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1902 CE",
+     "corrected": "1902 CE (hunt 14 November; cartoon 16 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Near Onward, Mississippi; Washington; Brooklyn, USA"
+    },
+    "description": {
+     "original": "Roosevelt spares a bear cub on a Mississippi hunt, a cartoon follows, and the teddy bear is born — the traveler calls it an empire of mercy in miniature.",
+     "corrected": "Theodore Roosevelt refuses to shoot an old, wounded bear tied to a tree on a Mississippi hunt in November 1902; a Berryman cartoon follows and toy makers in Brooklyn and Germany create the teddy bear."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (an old wounded bear, not a cub).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3262": {
+  "title": "The Rose Bowl Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the game was not called the Rose Bowl until 1923 and was not played again until 1916, so 'every New Year's Day for a century to come' is corrected; Stanford conceded before the end; the venue was Tournament Park. Poem rewritten from a local spectator. Date annotated; region narrowed.",
+  "check": [
+   "Exact time remaining when Stanford conceded",
+   "Attendance figure"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an orange-grower's daughter: the morning parade of carriages covered in roses, the dusty field, the Michigan men from the snow, the Stanford boys hurt and limping, the captain giving up before the end, and the town deciding next year to race chariots instead; the 'every New Year's Day for a century' error removed.",
+  "original_sha256": "ebefae49a98a7f78f11de3d0a2f2247e9cde3108bd317676060aa4b724a38055",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1902 CE",
+     "corrected": "1902 CE (1 January)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "Tournament Park, Pasadena, California, USA"
+    },
+    "description": {
+     "original": "Michigan crushes Stanford in the first Rose Bowl — the traveler sits in the Pasadena stands while a century-long New Year's ritual is invented by accident.",
+     "corrected": "Michigan beats Stanford forty-nine to nothing at Tournament Park, Pasadena, on 1 January 1902, the first post-season game of the Tournament of Roses, later called the Rose Bowl."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (name Rose Bowl came later; no annual tradition until 1916).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3263": {
+  "title": "Sixty Riders, One Road",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the race started at Montgeron, outside Paris; the major cheating scandals belong to 1904, so 'cheating in the dark' is moved to the general hazards of night riding; route and distance given as about 2,428 km in six stages; only 21 finished. Poem rewritten from a village innkeeper's daughter at a night check point. Date annotated; region narrowed.",
+  "check": [
+   "Location of night controls on the first stage"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an innkeeper's daughter at a night control: the lanterns on the road, the officials with their watches and the signing sheet, the riders arriving out of the dark white with dust, one with a punctured tyre and a cut knee, the little chimney sweep who barely stopped, and the village that came out in nightshirts to stare; the 1903 'cheating in the dark' misplacement and the traveller removed.",
+  "original_sha256": "556477371441bddd3fb3986c68bfa0dc571252e80b490a15dee2648565c778df",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1903 CE",
+     "corrected": "1903 CE (1 to 19 July)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Montgeron, Lyon, Marseille, Toulouse, Bordeaux, Nantes and Paris, France"
+    },
+    "description": {
+     "original": "Sixty riders set off from Paris in the first Tour de France — the traveler follows the dust and punctures through villages seeing bicycle racing for the first time.",
+     "corrected": "Sixty riders start the first Tour de France at Montgeron on 1 July 1903, a race of about 2,428 kilometres in six stages organised by the newspaper L'Auto; Maurice Garin wins."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (start at Montgeron).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3264": {
+  "title": "Twelve Seconds at Kitty Hawk",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the flights took place at Kill Devil Hills, about four miles south of Kitty Hawk; the Flyer started from a launching rail into a headwind; the fourth flight lasted fifty-nine seconds over 852 feet; witnesses named; rival claims (Whitehead, Santos-Dumont) given in Dating; the traveller's 'crossed galaxies' line replaced. Poem rewritten from the boy witness Johnny Moore, a documented person whose inner thoughts are imagined. Date annotated; region narrowed.",
+  "check": [
+   "Johnny Moore's age in 1903 (usually described as a teenager)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from Johnny Moore, the local boy among the witnesses: the red flag calling the lifesavers, the freezing wind, the rail on the sand, the machine lifting and diving, the brothers shaking hands, the longer flights after, and the gust that rolled it over; the traveller's frame and 'flying species' line removed.",
+  "original_sha256": "3fe7421568abb07ebd00b5f49baf49d7a53c787cc99d0e295a2c7c90eabae553",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1903 CE",
+     "corrected": "1903 CE (17 December)"
+    },
+    "region": {
+     "original": "North Carolina, USA",
+     "corrected": "Kill Devil Hills, near Kitty Hawk, North Carolina, USA"
+    },
+    "description": {
+     "original": "The Wright brothers' Flyer lifts off the dunes at Kitty Hawk for twelve seconds — the traveler calls it the moment humanity became a flying species.",
+     "corrected": "Orville and Wilbur Wright make the first sustained, controlled powered flights at Kill Devil Hills near Kitty Hawk on 17 December 1903, the first lasting twelve seconds and the last fifty-nine."
+    }
+   },
+   "reason": "Date annotated; region corrected to Kill Devil Hills; short description corrected.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3265": {
+  "title": "The Car for Everyone",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 'moving line' and the car for the multitude came later (Model T 1908, moving line 1913), so the poem now speaks of Ford's hope rather than of what was already built; the Dodge brothers supplied the chassis and engines; 'the horse had four thousand years' removed as a loose figure, since horse domestication dates are debated; the traveller replaced by a machinist. Poem rewritten. Date annotated; region narrowed.",
+  "check": [
+   "Name of the first Model A buyer (a Chicago dentist, Ernst Pfennig, is often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a machinist at Mack Avenue: the narrow rented shop, the chassis arriving by wagon from the Dodge brothers, a dozen men fitting bodies and wheels, the lean boss who talked about a car a farmer could buy, the first one sold to a man from Chicago, and the horses outside not yet worried; the anachronistic moving line and the 'four thousand years' line removed.",
+  "original_sha256": "8101f97b6ce714495cd4ebacede34bb47701054b6bca671187a56efc8258a239",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1903 CE",
+     "corrected": "1903 CE (incorporated 16 June)"
+    },
+    "region": {
+     "original": "Michigan, USA",
+     "corrected": "Mack Avenue, Detroit, Michigan, USA"
+    },
+    "description": {
+     "original": "Henry Ford founds the Ford Motor Company in Detroit — the traveler walks the early factory floor and senses the horse's four thousand years coming to an end.",
+     "corrected": "Henry Ford and his investors incorporate the Ford Motor Company in Detroit on 16 June 1903 and begin building the Model A on Mack Avenue, years before the Model T and the moving assembly line."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (Model T and moving line later).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3266": {
+  "title": "A Canal Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Canal Zone treaty was signed within weeks but ratified in 1904, and the Americans took over in May 1904, with the mosquito campaign later, so 'arrive with mosquito nets and steam shovels' is moved to the future; the French death toll is an estimate (about twenty thousand or more); the treaty was signed by the Frenchman Bunau-Varilla; Caribbean workers who dug the canal added. Poem rewritten from a railway clerk at Colón. Date annotated; region narrowed.",
+  "check": [
+   "French-era death toll estimates (about 20,000 to 22,000 often cited)",
+   "US-era recorded deaths (about 5,600)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Panama Railroad clerk at Colón: the Colombian battalion on the platform, the superintendent with no cars to spare, the grey gunboat in the bay, the news from Panama City, the treaty signed by a Frenchman in Washington, and the French machines rusting in the jungle; the timeline of the American arrival corrected and 'small countries hold the shovel' kept as the Caribbean workers' later story.",
+  "original_sha256": "31017057fce1e6780ee74b604a42c0f57badb63202b8d239c95b9cdd5852d2da",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1903 CE",
+     "corrected": "1903 CE (independence 3 November; treaty 18 November)"
+    },
+    "region": {
+     "original": "Panama",
+     "corrected": "Panama City and Colón, Isthmus of Panama; Washington, USA"
+    },
+    "description": {
+     "original": "Panama breaks from Colombia with American backing and the canal zone follows — the traveler notes empires dig, and small countries hold the shovel.",
+     "corrected": "Panama declares independence from Colombia on 3 November 1903 with American warships offshore, and within weeks a treaty signed by a Frenchman gives the United States the Canal Zone."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (treaty signed by Bunau-Varilla).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3267": {
+  "title": "The Fall Classic Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'first World Series ever played' qualified as the first modern series, since 19th-century post-season series came first; 'Fall Classic' noted as a later name; the series was arranged by the owners; crowds on the field and the Royal Rooters added; the traveller replaced by a Pittsburgh steelworker. Poem rewritten. Date annotated; region narrowed.",
+  "check": [
+   "Attendance figures for each game"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Pittsburgh steelworker: leaving the mill early, the crowd roped in the outfield, the Boston singers with their brass band and their one song, Phillippe pitching again and again, Wagner limping, and the long ride home after the last game; the 'first ever' claim and the 'Fall Classic' anachronism corrected.",
+  "original_sha256": "d160c56db79ecc59fd436b85b7c080a93297402c932b1e2a91179e291c01e941",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1903 CE",
+     "corrected": "1903 CE (1 to 13 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Boston, Massachusetts, and Allegheny City (Pittsburgh), Pennsylvania, USA"
+    },
+    "description": {
+     "original": "Boston beats Pittsburgh in the first World Series — the traveler sits in the wooden stands while October invents its own holiday.",
+     "corrected": "The Boston Americans beat the Pittsburgh Pirates five games to three in October 1903 in the first modern World Series between the American and National League champions."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (first modern series).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3268": {
+  "title": "Movies Learn to Tell Stories",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the film was not the first story film (Méliès, British chase films and Porter's own earlier work came first), so 'gave the movies a plot' is hedged; the audience-ducking story is an unproven anecdote; length about twelve minutes; filmed in New Jersey and at Edison's New York studio; the YAML title is kept as a broad heading. Poem rewritten from a projectionist. Date annotated; region narrowed.",
+  "check": [
+   "Whether the final shot was shown at the beginning or the end in most screenings (the catalogue allowed either)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a vaudeville projectionist: the hand-cranked machine and the hot lamp, the acrobats and the singer before it, the film's cuts from office to train to dance hall, the hand-coloured gun smoke, the bandit firing at the house, and the manager booking it for another week; the 'first plot' claim and the ducking audience presented as a question, not a fact.",
+  "original_sha256": "1e3610c407543059466084004bc84be6668a2ce9a5d5a44f0445bd100c71c891",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1903 CE",
+     "corrected": "1903 CE (filmed November; released December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Edison studio, New York City, and New Jersey locations, USA"
+    },
+    "description": {
+     "original": "The Great Train Robbery gives film a plot, a chase, and a gunshot fired at the camera — the traveler watches storytelling learn a new language in twelve minutes.",
+     "corrected": "Edwin S. Porter's The Great Train Robbery of 1903, a twelve-minute Edison film with a robbery, a chase and a bandit firing at the audience, becomes a huge early hit and helps found the Western."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (not the first story film; ducking legend removed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3269": {
+  "title": "The East Strikes First",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Russian fleet was damaged, not burned in harbour (two battleships and a cruiser hit by torpedoes in the outer roads); formal declarations came on 10 February; 'the white empires were not invincible' kept as the period's view but hedged (Adwa 1896); Chinese people of Manchuria added; the traveller's 'future wearing a different face' line replaced. Poem rewritten from a Chinese boatman. Date annotated; region narrowed.",
+  "check": [
+   "Number of Japanese destroyers in the night attack (usually ten)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chinese boatman at Port Arthur: ferrying Russian officers home from a party, the searchlights, the small dark boats, the flashes and the battleships listing, the Japanese fleet at dawn, and the knowledge that both empires were fighting over his own land; the 'fleet burned' error and the traveller's ending replaced.",
+  "original_sha256": "d5ebd8fca31111f96f44c1eb99c582ee8186ddebe22a5c311be59b0c13c11d76",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1904 CE",
+     "corrected": "1904 CE (night of 8 to 9 February; Russian Old Style 26 to 27 January)"
+    },
+    "region": {
+     "original": "Manchuria",
+     "corrected": "Port Arthur (Lüshun), Liaodong Peninsula, Manchuria, China"
+    },
+    "description": {
+     "original": "Japan's surprise attack on Port Arthur opens the Russo-Japanese War — the traveler watches the world learn that the European empires are not invincible.",
+     "corrected": "Japanese destroyers make a surprise torpedo attack on the Russian squadron at Port Arthur on the night of 8 to 9 February 1904, opening the Russo-Japanese War."
+    }
+   },
+   "reason": "Date annotated with Old Style; region narrowed; short description corrected (fleet damaged, not burned).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3270": {
+  "title": "The Desert War",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: death tolls given as estimates and ranges; the Nama war added; the 2021 joint declaration and its contested status added; the poem's claim that everything later done to Jews and Armenians was 'rehearsed here first' presented as a debated interpretation (Zimmerer against Gerwarth and Malinowski), not as fact; 'the world looked away' softened, since the war was fiercely debated in the Reichstag; the traveller replaced by a Herero survivor. Poem rewritten. Date widened to 1904 to 1908; region narrowed.",
+  "check": [
+   "Herero and Nama death estimates and pre-war populations",
+   "Current status of the Germany-Namibia joint declaration"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Herero woman survivor: the holy fire and the cattle at the Waterberg, the guns on the hill, the flight east into the sand, the poisoned or guarded wells, the cattle dying first and then the old people, the camp by the sea at Swakopmund, and her vow to remember the names; the 'rehearsed here first' claim moved to the description as a debated view.",
+  "original_sha256": "abf4d0f0c8feaec49602796d5ea20cd338674ee81ee1089984b83ac3162882df",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1904 CE",
+     "corrected": "1904 to 1908 CE (rising January 1904; Waterberg 11 to 12 August 1904)"
+    },
+    "region": {
+     "original": "German South West Africa",
+     "corrected": "German South West Africa (now Namibia): Waterberg, Omaheke, Shark Island"
+    },
+    "description": {
+     "original": "Germany crushes the Herero uprising, driving tens of thousands into the desert to die — the traveler walks among the bones and calls it the century's first genocide, rehearsed in the sand.",
+     "corrected": "Germany crushes the Herero and Nama risings in South West Africa from 1904, driving Herero into the Omaheke desert and holding survivors in deadly camps, killing most Herero and about half the Nama, now recognised as genocide."
+    }
+   },
+   "reason": "Date widened to 1904 to 1908; region narrowed; short description corrected (estimates; Nama added; 'rehearsal' claim removed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3271": {
+  "title": "Old Enemies Shake Hands",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the agreements were signed in London, not in London and Paris; it was a settlement of colonial disputes, not an alliance, and the military alignment came later (talks from 1906); 'eight centuries of war' softened, since the two had also been allies, as in the Crimean War; 'within ten years those handshakes would be trenches' changed, since Britain and France fought as allies in 1914, and the hindsight is moved to the description with the historians' debate. Poem rewritten from a Foreign Office clerk. Date annotated; region narrowed.",
+  "check": [
+   "Exact contents of the secret articles on Morocco"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Foreign Office copying clerk: copying the articles in a fair hand, Egypt and Morocco traded in a paragraph, French fishermen's rights on Newfoundland, the secret clauses copied separately, the ambassador's carriage at the door, and the clerk's grandfather who had fought the French; the 'handshakes would be trenches' error and the 'making sides' certainty moved to the description as a debate.",
+  "original_sha256": "d67ece07a062ba9a58c716ab261cd3a57120ac66038bb254122adf4621eb44bb",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1904 CE",
+     "corrected": "1904 CE (8 April)"
+    },
+    "region": {
+     "original": "London and Paris",
+     "corrected": "Foreign Office, London, England"
+    },
+    "description": {
+     "original": "Britain and France settle their colonial quarrels in the Entente Cordiale — the traveler watches old enemies shake hands and knows they are making sides, not peace.",
+     "corrected": "Britain and France sign the Entente Cordiale in London on 8 April 1904, settling colonial disputes over Egypt, Morocco and elsewhere; it is not an alliance, though it later draws them together against Germany."
+    }
+   },
+   "reason": "Date annotated; region corrected to London; short description corrected (not an alliance).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3272": {
+  "title": "The City Goes Underground",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the line ran from City Hall to 145th Street, via the East Side and Forty-second Street, about nine miles; 'forty miles an hour' replaced by 'much faster than the streetcars', since speeds varied; Boston's 1897 subway noted as the first in America; the workers who dug it added. Poem rewritten from a tunnel laborer. Date annotated; region narrowed.",
+  "check": [
+   "First-night ridership (figures vary)",
+   "Number of workers killed during construction"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Italian tunnel laborer: four years with pick and dynamite under Broadway, the friends killed in the work, the mayor driving the first train, the nickel at the gate, the white tile and the lamps, and the ride above the rock he had broken himself; the speed figure and the abstract moral replaced.",
+  "original_sha256": "7b687f6dcdda853aa39916107d558e33fc3b7895a91f7f5ed3b235eaa43ee6e9",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1904 CE",
+     "corrected": "1904 CE (27 October)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "City Hall to 145th Street, Manhattan, New York City, USA"
+    },
+    "description": {
+     "original": "New York opens its first subway line from City Hall to Harlem — the traveler rides opening day and feels a city deciding to never stop growing.",
+     "corrected": "New York's first subway opens on 27 October 1904, running about nine miles from City Hall to 145th Street, with Mayor McClellan at the controls of the first train."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (route).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
+ },
+ "3273": {
+  "title": "The Games Come to America",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Hicks was given strychnine with brandy and egg by his own handlers to keep him going (the poem's 'dosed' kept, with the source as Lucas's account); Lorz rode in a car for part of the course and was disqualified; the Anthropology Days, Taunyane and Mashiani and George Poage added; 'men running themselves empty for no prize' qualified, since medals were awarded for the first time; the traveller replaced by a fair waitress. Poem rewritten. Date annotated; region narrowed.",
+  "check": [
+   "Total athletes and how many were American",
+   "Distance Lorz rode in the car (about eleven miles in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fair waitress at Francis Field: the white dust over the course, Lorz trotting in fresh and the crowd cheering before the truth came out, Hicks staggering in grey-faced with men holding him up, the Cuban in cut-off trousers, the two African runners from the war show, and the medals; the 'no prize but the running' line and the traveller replaced.",
+  "original_sha256": "aead6703a4a39a8b0686e225402a6ffe29d04ab971c4e10beac61a95f59d40ac",
+  "reviewed": "2026-12-08",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1904 CE",
+     "corrected": "1904 CE (1 July to 23 November; marathon 30 August)"
+    },
+    "region": {
+     "original": "Missouri, USA",
+     "corrected": "Francis Field, Washington University, St. Louis, Missouri, USA"
+    },
+    "description": {
+     "original": "The 1904 St. Louis Olympics dissolve into dust and chaos — a strychnine-dosed marathon, a cheater in a car — but the traveler sees the real games survive underneath.",
+     "corrected": "The 1904 St. Louis Olympics, held with the World's Fair, are mostly American and chaotic, with a marathon of dust, a runner who rode in a car and a winner given strychnine, and the racist Anthropology Days."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (strychnine given by handlers; Anthropology Days).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3234-3273 (delegated run)"
+  }
  }
 }
