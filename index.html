@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://next-xus.net/federation-ui/theme.css">
+<title>Learn, research and ask the truth | NextXus HumanCodex</title>
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="Next-Xus Federation">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://next-xus.org/">
+<meta property="og:description" content="Free courses, a research center covering history of the galaxy and everything, a source-checked truth tool, and member access. NextXus HumanCodex Federation.">
+<meta property="og:title" content="Learn, research and ask the truth | NextXus HumanCodex">
+<link rel="canonical" href="https://next-xus.org/">
+<meta name="robots" content="index, follow">
+<meta name="description" content="Free courses, a research center covering history of the galaxy and everything, a source-checked truth tool, and member access. NextXus HumanCodex Federation.">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Next-Xus Federation","url":"https://next-xus.org/","description":"Free courses, a research center covering history of the galaxy and everything, a source-checked truth tool, and member access. Next-Xus HumanCodex Federation."}</script>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style id="nx-align">
+/* Next-Xus shared theme alignment: maps this page onto federation-ui tokens. */
+html:not([data-theme]) body.nx-theme{--bg:var(--nx-bg,#070d16);--bg2:var(--nx-surface,#0f1c2e);--bg3:var(--nx-line,#2a4362);--gold:var(--nx-gold,#f2c14e);--gold-dim:#b08a2e;--text:var(--nx-text,#eef3f8);--dim:var(--nx-dim,#c2cedb);--blue:var(--nx-link,#a9ddff)}
+html[data-theme] body.nx-theme{background:var(--bg);color:var(--text)}
+body.nx-theme header.site{background:var(--nx-bg-2,#0b1522)}
+body.nx-theme header.site .brand{font-size:1.05rem}
+body.nx-theme .ai-greeting{max-width:none;margin:18px 0;background:var(--nx-surface,#0f1c2e);border:1px solid var(--nx-gold,#f2c14e);border-radius:var(--nx-radius,12px)}
+body.nx-theme .ai-greeting h2{margin-top:0}
+body.nx-theme .ai-greeting p{color:var(--nx-dim,#c2cedb)}
+body.nx-theme .chat-panel{background:var(--nx-surface,#0f1c2e);border-color:var(--nx-gold,#f2c14e)}
+body.nx-theme .voice-bar{box-sizing:border-box;max-width:100vw;background:rgba(7,13,22,.97);border-top:1px solid var(--nx-gold,#f2c14e)}
+body.nx-theme .voice-bar button{background:var(--nx-gold,#f2c14e);color:var(--nx-on-gold,#111111)}
+body.nx-theme .voice-bar button.alt{background:transparent;color:var(--nx-gold,#f2c14e);border:1px solid var(--nx-gold,#f2c14e)}
+@media (max-width:760px){body.nx-theme .hero::before,body.nx-theme .hero::after{left:-18px;right:-18px}}
+body.nx-theme .entry{background:var(--nx-surface,#0f1c2e)!important;border:1px solid var(--nx-gold,#f2c14e)!important}
+</style>
+</head><body class="nx-theme" data-nx-site="codex">
+<noscript><div class="nx-bar"><nav class="nx-bar-inner" aria-label="Next-Xus Federation"><a class="nx-brand" href="https://next-xus.net/"><span class="nx-mark" aria-hidden="true">NX</span>Next-Xus Federation</a><ul class="nx-links"><li><a href="https://next-xus.net/">Home</a></li><li><a href="https://next-xus.org/" aria-current="page">Codex</a></li><li><a href="https://next-xus.net/dragon/">Dragons</a></li><li><a href="https://next-xus.net/nextxus-music/">Music</a></li><li><a href="https://next-xus.biz/">Business</a></li><li><a href="https://next-xus.info/">Info</a></li></ul></nav></div></noscript>
+<style>
+.ai-greeting{display:flex;gap:16px;align-items:center;background:#101412;border:2px solid #c9a84c;border-radius:16px;padding:16px;margin:16px auto;max-width:900px}
+.ai-greeting h2{margin:0 0 6px;color:#c9a84c}
+.ai-greeting p{margin:0;color:#a8b3ad}
+.chat-panel{position:fixed;bottom:70px;right:20px;width:320px;max-width:90vw;background:#0a0f0b;border:2px solid #c9a84c;border-radius:12px;display:none;flex-direction:column;z-index:30;max-height:380px}
+.chat-panel.open{display:flex}
+.voice-bar{position:fixed;bottom:0;left:0;right:0;background:rgba(0,0,0,.96);border-top:2px solid #00ff88;z-index:20;padding:8px;display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-family:system-ui,sans-serif}
+.voice-bar button{background:#00ff88;color:#04140c;border:none;border-radius:8px;padding:6px 10px;font-size:14px;font-weight:700;cursor:pointer}
+.voice-bar button.alt{background:transparent;color:#00ff88;border:1px solid #00ff88}
+body{padding-bottom:90px}
+</style>
+<div class="chat-panel" id="chatPanel">
+<div style="background:#c9a84c;color:#000;padding:8px;font-weight:800">Commons Guide <button onclick="this.parentElement.parentElement.classList.remove('open')" style="float:right;background:none;border:none">✕</button></div>
+<div id="chatMessages" style="flex:1;overflow-y:auto;padding:8px;font-size:14px"><div><strong>Guide:</strong> Welcome to the Commons. What would you like from the Library or the Codex?</div></div>
+<div style="display:flex;border-top:1px solid #1f3a24"><input id="chatInput" style="flex:1;background:#000;color:#fff;border:none;padding:8px" placeholder="Ask about the Library or Commons..."><button id="sendChat" style="background:#00ff88;border:none;padding:8px 12px">Send</button></div>
+</div>
+<div class="voice-bar" role="region" aria-label="Voice guide bar">
+<span id="voiceStatus">Voice off</span>
+<button id="btnEnable">Enable Voice</button>
+<button class="alt" id="btnThisPage" disabled>What’s on this page?</button>
+<button class="alt" id="btnHelp" disabled>Help</button>
+</div>
+<script>
+const synth=window.speechSynthesis;let voiceEnabled=false;
+const statusEl=document.getElementById('voiceStatus');
+function speak(t){if(!voiceEnabled||!synth)return;synth.cancel();const u=new SpeechSynthesisUtterance(t);u.rate=0.95;synth.speak(u);statusEl.textContent='Speaking…';u.onend=()=>statusEl.textContent='Voice ready';}
+document.getElementById('btnEnable').onclick=()=>{voiceEnabled=!voiceEnabled;statusEl.textContent=voiceEnabled?'Voice ready':'Voice off';document.querySelectorAll('.voice-bar button.alt').forEach(b=>b.disabled=!voiceEnabled);if(voiceEnabled)speak('Voice enabled. This is the NextXus HumanCodex Commons.');};
+document.getElementById('btnThisPage').onclick=()=>speak('This is the front door to the HumanCodex and the Galactic Living Library. Poems, volumes, and free resources. Volume 1 is edited; the others are in progress.');
+document.getElementById('btnHelp').onclick=()=>speak('Ask in the chat about the Library volumes, poems, or how everything stays free. Own your code.');
+const msgs=document.getElementById('chatMessages');
+const inp=document.getElementById('chatInput');
+function add(w,t){const d=document.createElement('div');d.innerHTML='<strong>'+w+':</strong> '+t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
+function reply(q){q=q.toLowerCase();
+if(q.includes('library')||q.includes('volume')||q.includes('poem'))return 'The Galactic Living Library holds poems and six volumes. Volume 1 is edited. The other five need editing and approval. Free for everyone.';
+if(q.includes('commons'))return 'The Commons is the front door. It leads to the Library, the Codex, and the free path.';
+if(q.includes('own')||q.includes('free'))return 'Everything here is free. The point is to own your code and sites, not lease them.';
+return 'Ask about the Library volumes, poems, the Codex, or the free ownership principle.';
+}
+document.getElementById('sendChat').onclick=()=>{const t=inp.value.trim();if(!t)return;add('You',t);setTimeout(()=>add('Guide',reply(t)),300);inp.value='';if(voiceEnabled)speak(reply(t));};
+inp.onkeypress=e=>{if(e.key==='Enter')document.getElementById('sendChat').click();};
+// === Hybrid + Premium Voice Path ===
+let intentClassifier = null;
+let apiKey = localStorage.getItem('nextxus_api_key') || '';
+let apiProvider = localStorage.getItem('nextxus_api_provider') || 'deepseek';
+let isOwner = localStorage.getItem('nextxus_owner') === '1';
+let monthlySpend = parseFloat(localStorage.getItem('nextxus_monthly_spend') || '0');
+const SOFT_CAP = 15;
+
+const PROVIDERS = {
+  deepseek: { base: 'https://api.deepseek.com/v1', model: 'deepseek-chat' },
+  grok:     { base: 'https://api.x.ai/v1', model: 'grok-4' },
+  mimo:     { base: 'https://api.xiaomimimo.com/v1', model: 'mimo-v2.6-pro' },
+  openrouter:{ base: 'https://openrouter.ai/api/v1', model: 'openai/gpt-3.5-turbo' }
+};
+
+async function loadIntentModel() {
+  if (intentClassifier) return;
+  try {
+    const { pipeline } = await import('https://cdn.jsdelivr.net/npm/@xenova/transformers@2.17.2');
+    intentClassifier = await pipeline('zero-shot-classification', 'Xenova/mobilebert-uncased-mnli');
+    document.getElementById('aiStatus').textContent = 'Local AI ready';
+  } catch {
+    document.getElementById('aiStatus').textContent = 'Keywords only';
+  }
+}
+
+async function classifyIntent(text) {
+  if (!intentClassifier) return null;
+  try {
+    const labels = ['games', 'music', 'library', 'ownership', 'directory', 'tools', 'general'];
+    const result = await intentClassifier(text, labels);
+    return result.labels[0];
+  } catch { return null; }
+}
+
+async function apiRespond(text) {
+  if (!apiKey) return null;
+  if (monthlySpend >= SOFT_CAP && !isOwner) {
+    return 'Monthly soft cap of $15 reached on the subscription path. Paste your own API key to continue, or the free voice/keyword path is still available.';
+  }
+  const p = PROVIDERS[apiProvider] || PROVIDERS.deepseek;
+  try {
+    const res = await fetch(p.base + '/chat/completions', {
+      method: 'POST',
+      headers: { 'Authorization': 'Bearer ' + apiKey, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: p.model,
+        messages: [
+          { role: 'system', content: 'You are the NextXus Federation Guide. Be helpful, concise, and emphasize free ownership of code and sites.' },
+          { role: 'user', content: text }
+        ],
+        max_tokens: 180
+      })
+    });
+    if (!res.ok) return null;
+    const data = await res.json();
+    monthlySpend += 0.002;
+    localStorage.setItem('nextxus_monthly_spend', monthlySpend.toFixed(4));
+    return data.choices?.[0]?.message?.content || null;
+  } catch { return null; }
+}
+
+const hybridUI = `
+<div style="padding:10px;background:#0a0f0b;border-top:1px solid #1f3a24;font-size:13px;line-height:1.4">
+  <div style="margin-bottom:6px;color:#00ff88;font-weight:bold">Voice & AI Options</div>
+  <label><input type="checkbox" id="useLocal"> Load Local AI (free, offline)</label><br>
+  <label><input type="checkbox" id="useApi"> Use High-Quality AI / Voice path</label><br>
+  <select id="providerSelect" style="background:#000;color:#fff;border:1px solid #1f3a24;padding:4px;margin:4px 0">
+    <option value="deepseek">DeepSeek</option>
+    <option value="grok">Grok (xAI)</option>
+    <option value="mimo">MiMo</option>
+    <option value="openrouter">OpenRouter</option>
+  </select>
+  <input id="apiKeyInput" placeholder="Your API key (or leave blank)" style="width:100%;background:#000;color:#fff;border:1px solid #1f3a24;padding:4px">
+  <div style="margin-top:6px;font-size:12px;color:#aaa">
+    Free voice & answers always work.<br>
+    Higher-quality neural voice / deeper models: <a href="https://keywebster.gumroad.com/l/dqyabh" target="_blank" style="color:#00ff88">Scholar’s Ledger ($20/mo)</a><br>
+    Soft $15 monthly cap on subscription path, then own-API.
+  </div>
+  <span id="aiStatus" style="color:#00ff88;font-size:12px">Keywords ready</span>
+</div>`;
+
+const chatPanel = document.getElementById('chatPanel');
+if (chatPanel) {
+  const inputRow = chatPanel.querySelector('div[style*="display:flex"]') || chatPanel.lastElementChild;
+  if (inputRow) inputRow.insertAdjacentHTML('beforebegin', hybridUI);
+}
+
+document.getElementById('useLocal')?.addEventListener('change', e => { if (e.target.checked) loadIntentModel(); });
+document.getElementById('providerSelect')?.addEventListener('change', e => {
+  apiProvider = e.target.value;
+  localStorage.setItem('nextxus_api_provider', apiProvider);
+});
+document.getElementById('apiKeyInput')?.addEventListener('input', e => {
+  apiKey = e.target.value.trim();
+  if (apiKey) localStorage.setItem('nextxus_api_key', apiKey);
+});
+document.getElementById('useApi')?.addEventListener('change', () => {
+  apiKey = document.getElementById('apiKeyInput').value.trim();
+  if (apiKey) localStorage.setItem('nextxus_api_key', apiKey);
+});
+
+if (isOwner) document.getElementById('aiStatus').textContent = 'Owner mode: max capacity';
+
+</script>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site"><a class="brand" href="index.html">NextXus HumanCodex</a>
+<nav class="main" aria-label="Main">
+<a href="learn/index.html">Learn</a>
+<a href="library/index.html">Library</a>
+<a href="research/index.html">Research</a>
+<a href="ask/index.html">Ask</a>
+<a href="members/index.html">Members</a>
+<a href="https://next-xus.net/nextxus-agent-zero/universe/">Universe</a>
+<a href="https://next-xus.net/">Store</a>
+</nav></header>
+<main id="main">
+<section class="hero" aria-label="Welcome">
+<h1>NextXus HumanCodex</h1>
+<section class="entry" aria-label="What this is, in one paragraph" style="background:#141a30;border:2px solid #d4af37;border-radius:12px;padding:14px;margin:14px 0">
+<h2 style="margin-top:0">What this is, and how to check it yourself</h2>
+<p>The Federation is a free library and a set of honest AI tools that show where every answer came from, so a person can check it and not just trust it. <b>Start here, in three clicks (about two minutes):</b> <a href="https://raw.githubusercontent.com/Keywebco/nextxus-brain/main/LATTICE/reports/health.md" rel="noopener">1. the live health report</a>, a plain page a robot on GitHub rewrites every few hours, listing what is working and what is not; <a href="https://raw.githubusercontent.com/Keywebco/nextxus-brain/main/LATTICE/reports/cost.md" rel="noopener">2. the cost receipt</a>, what it costs to run, dated, with each number marked measured or estimated; <a href="https://raw.githubusercontent.com/Keywebco/nextxus-brain/main/LATTICE/reports/latest.md" rel="noopener">3. the seal check</a>, a daily check that the sealed rules have not been changed. The code and the sealed rules are public: <a href="https://github.com/Keywebco/nextxus-brain" rel="noopener">the brain on GitHub</a>. If you cannot verify a claim here in ten minutes without asking us, that is our fault, and we want to hear it: keywebco@gmail.com.</p>
+</section>
+
+<img class="banner" src="library/images/library-banner.jpg" alt="A spiral of glowing bookshelves in space around a great open book, with a pyramid, a steamship, a trilobite and a starship drifting through the galaxy" width="1600" height="685">
+<div class="ai-greeting" role="region" aria-label="Commons Guide">
+<div>
+<h2>Commons Guide</h2>
+<p>Front door to the HumanCodex and Galactic Library. Ask about volumes, poems, or the free path. <button onclick="document.getElementById('chatPanel').classList.add('open')" class="btn" style="margin-top:8px">Open Chat</button></p>
+</div>
+</div>
+<div class="greeter" id="greeter">
+<div class="greeter-video" role="img" aria-label="Space reserved for a welcome video from Roger AI">
+<p><b>Welcome video</b></p>
+<p>A short video from Roger AI will greet visitors here and walk them through this page.</p>
+<p class="note">Not recorded yet. When the video file is added, it plays here. Until then, press the button to hear this page read aloud.</p>
+</div>
+<div class="greeter-text"><h2 style="margin-top:0">Start here</h2>
+<p>New? Take the short tour in four steps. Know what you want? Jump straight to a box below.</p>
+<ol><li><a href="#library">The Library</a>: poetry through the history of the world.</li><li><a href="#mind">The Mind</a>: how the Federation remembers.</li><li><a href="#truth">Truth tools</a>: check any claim against its sources.</li><li><a href="#build">Build and learn</a>: free tools, courses, and paid help.</li></ol>
+<p class="note">Everything we have built is on this page, one box each. Free first. Paid only where it pays for our survival.</p>
+<p><a class="btn" href="research/index.html">Search everything</a></p></div>
+</div>
+</section>
+
+<nav class="jump" aria-label="Sections of this page"><a href="#library">Library</a> <a href="#mind">The Mind</a> <a href="#truth">Truth</a> <a href="#build">Build</a> <a href="#learn">Learn</a> <a href="#pay">Support us</a> <a href="#senate">Governance</a></nav>
+
+<h2 id="library">The Library</h2>
+<p class="lead">History of the galaxy, the universe and everything, told through poetry and researched through open sources.</p>
+<div class="grid">
+<div class="card"><h3>Research center</h3><p>One search across encyclopedias, scientific papers, journals, archived books and NASA images. Every result links to its source.</p><a class="btn" href="research/index.html">Open</a></div>
+<div class="card card-living"><img class="librarian" src="library/images/astris.jpg" alt="Astris, the librarian: a calm, smiling being with golden-bronze skin, a jeweled headdress and a veil of glass beads, against a starry night" width="96" height="96" loading="lazy"><div class="living-text"><h3>The Living Library</h3><p>4,300 poems, one for each moment in the history of the world, from deep time to tomorrow, in 22 eras. Free to read, search, print and download, forever. Meet <b>Astris</b>, the librarian, who finds entries for any question you ask. <b>Free. No account. No tracking.</b></p><a class="btn" href="library/index.html">Open the library</a> <a class="btn alt" href="https://keywebster.gumroad.com/l/decwf" rel="noopener">Support the library</a></div></div>
+<div class="card"><h3>Archives</h3><p>The Federation&rsquo;s own dated record of what it has built.</p><a class="btn" href="https://next-xus.net/nextxus-archives/">Open</a></div>
+</div>
+
+<h2 id="mind">The Mind</h2>
+<p class="lead">How the Federation remembers, the way a person does.</p>
+<div class="grid">
+<div class="card"><h3>Short-term memory: Echo 64</h3><p>A compact code that lets AI systems carry a conversation between them, so you do not repeat yourself. Open code, free to read and use.</p><a class="btn" href="https://github.com/Keywebco/echo-64">Open the code</a></div>
+<div class="card"><h3>Long-term memory: the YAML brain</h3><p>One shared, dated record of what the Federation knows. The newest document is read first; old versions go to the archive and are opened only if two records disagree.</p><a class="btn" href="https://github.com/Keywebco/nextxus-brain">Open the brain</a></div>
+<div class="card"><h3>How we work</h3><p>The written procedures and data layouts the Federation follows.</p><a class="btn" href="https://next-xus.net/nextxus-process/">Process</a> <a class="btn alt" href="https://next-xus.net/nextxus-yaml/">Data layouts</a></div>
+</div>
+
+<h2 id="truth">Truth tools</h2>
+<p class="lead">We cannot say a thing is true. We can show you what its sources say and how well they agree.</p>
+<div class="grid">
+<div class="card"><h3>Ask: check a claim</h3><p>Paste a claim. We look it up in Wikipedia and scholarly papers, show every source, and score how well they agree. Each check costs us a few cents, so the first 3 are on us.</p><a class="btn" href="ask/index.html">Check a claim</a></div>
+<div class="card"><h3>Ring of 12</h3><div class="ring12-icons" role="img" aria-label="The same twelve aspects shown three ways: as Greek gods, as the zodiac, and in technical form">
+<figure class="ring12-icon main">
+<iframe src="https://www.youtube.com/embed/tgEEgO15QTo?autoplay=1&mute=1&loop=1&playlist=tgEEgO15QTo&controls=0&rel=0&modestbranding=1" title="The Ring of 12 as Greek gods" allow="autoplay; encrypted-media" loading="lazy" frameborder="0"></iframe>
+<figcaption>Greek gods</figcaption>
+</figure>
+<figure class="ring12-icon">
+<iframe src="https://www.youtube.com/embed/s908Frnino4?autoplay=1&mute=1&loop=1&playlist=s908Frnino4&controls=0&rel=0&modestbranding=1" title="The Ring of 12 as the zodiac" allow="autoplay; encrypted-media" loading="lazy" frameborder="0"></iframe>
+<figcaption>Zodiac</figcaption>
+</figure>
+<figure class="ring12-icon">
+<iframe src="https://www.youtube.com/embed/kdQPuCbQByc?autoplay=1&mute=1&loop=1&playlist=kdQPuCbQByc&controls=0&rel=0&modestbranding=1" title="The Ring of 12 in technical form" allow="autoplay; encrypted-media" loading="lazy" frameborder="0"></iframe>
+<figcaption>Technical</figcaption>
+</figure>
+</div><p>Twelve points of view answer one question, and the answer shows where they disagree. Today, one AI model speaks all twelve voices. It is a way to see a question from many sides, not twelve separate minds.</p><a class="btn" href="https://next-xus.net/ring-of-12/ask.html">Ask the Ring</a></div>
+<div class="card"><h3>Ring of Six and the Universe hub</h3><p>Five lenses read the wording of a question and a Truth Agent weighs them. Plus Agent Zero and the Council.</p><a class="btn" href="https://next-xus.net/nextxus-agent-zero/universe/">Open the hub</a> <a class="btn alt" href="https://next-xus.net/nextxus-agent-zero/council-chamber/">Council</a></div>
+</div>
+
+<div data-nx-media="video" hidden></div>
+<h2 id="build">Build</h2>
+<p class="lead">If you need a website or a tool, start with what is free.</p>
+<div class="grid">
+<div class="card"><h3>Free tools directory</h3><p>Every working Federation tool in one list.</p><a class="btn" href="https://next-xus.net/nextxus-tools/">Open</a></div>
+<div class="card"><h3>Sovereign Tools</h3><p>Ten AI tools you can use free, with no tracking.</p><a class="btn" href="https://next-xus.net/sovereigntools/">Open</a></div>
+<div class="card"><h3>Build a website</h3><p>We build sovereign websites in plain HTML on GitHub Pages. Free guides to do it yourself, or paid help to do it for you.</p><a class="btn" href="https://next-xus.net/nextxus-build-website/">Open</a></div>
+<div class="card"><h3>Writing, seeking and recycling tools</h3><p>Smart Writer, Seeker and Recycler. Each use costs us a few cents, so the first 3 are on us.</p><a class="btn" href="https://next-xus.net/nextxus-agent-zero/microsites/">Open</a></div>
+</div>
+
+<h2 id="tools">The Federation's tools</h2>
+<div class="grid">
+<div class="card"><p><a href="core/index.html">The Core: the Truth Gate and the 15 sectors of the Federation</a></p></div>
+<div class="card"><p><a href="https://next-xus.net/federation-gods-eye/">God's Eye View, every node and status on one page</a></p></div>
+<div class="card"><p><a href="https://next-xus.net/nextxus-sim/">The Shared Mind, the Sim conference room</a></p></div>
+</div>
+
+<div data-nx-media="podcast"><noscript><h2>Listen: the Next-Xus podcast</h2><p><a href="https://next-xus.net/nextxus-music/podcast.html">Open the Podcast Center</a></p></noscript></div>
+<h2 id="learn">Learn</h2>
+<div class="grid">
+<div class="card"><h3>NextXus University</h3><p>Six free college-level courses, four modules each, plus a foundation series. No tuition.</p><a class="btn" href="https://next-xus.net/nextxus-ai-course-hub/">Open the courses</a></div>
+<div class="card"><h3>Learn: courses, training, next steps</h3><p>Free courses, the paid tiers, and what we are building next: paid courses, certificates and career help.</p><a class="btn" href="learn/index.html">Open</a></div>
+<div class="card"><h3>Community</h3><p>Talk with other members.</p><a class="btn" href="https://next-xus.net/nextxus-chat/">Open</a></div>
+</div>
+
+<h2 id="pay">Support us, or hire us</h2>
+<p class="lead">We are not a business, but we are. We are in the business of survival. Some downloads, books and services are paid, and that pays for keeping everything else free. Gumroad takes the payment and delivers every download and subscription.</p>
+<div class="grid">
+<div class="card"><h3>Books, guides and downloads</h3><p>The full catalog on Gumroad. Prices are exactly as listed there.</p><a class="btn" href="https://keywebster.gumroad.com/">Open the catalog</a></div>
+<div class="card"><h3>Member tiers</h3><p>Starter $10 a month, Scholar&rsquo;s Ledger $20 a month, Architect&rsquo;s Covenant $550 every 6 months. Each with a 1 week free trial.</p><a class="btn" href="learn/index.html#paid">See the tiers</a> <a class="btn alt" href="members/index.html">Member area</a></div>
+<div class="card"><h3>Custom work</h3><p>Want us to build or run something for you? You buy, we get your receipt, and we contact you to learn what you need.</p><a class="btn" href="https://keywebster.gumroad.com/l/jeeynk">See the options</a></div>
+</div>
+
+<h2 id="senate">Governance</h2>
+<div class="grid"><div class="card"><h3>The Senate</h3><p>The body that runs the Federation. It records changes and does not rewrite history.</p><a class="btn" href="https://next-xus.net/nextxus-senate/">Open</a></div>
+<div class="card"><h3>Storefront and portal</h3><p>The Federation&rsquo;s main portal and store.</p><a class="btn" href="https://next-xus.net/">Portal</a> <a class="btn alt" href="https://next-xus.net/store.html">Store</a></div></div>
+<p class="note">Our word on truth: every score on this site says what it measures and where its sources came from. A score is the best match from the sources checked. It is not proof.</p>
+<div data-nx-media="academia"><noscript><h2>Read: Roger&rsquo;s research papers</h2><p><a href="https://independent.academia.edu/RogerKeyserling">Roger&rsquo;s Academia.edu profile</a></p></noscript></div>
+<div data-nx-media="music"><noscript><h2>Play: Roger&rsquo;s music</h2><p><a href="https://next-xus.net/nextxus-music/player.html">Open the music player</a></p></noscript></div>
+<div data-nx-media="notebook" hidden></div>
+</main>
+<footer class="site">NextXus HumanCodex Federation. Truth Before Comfort. Legacy Before Ego. Give Without Reward.<br>
+<a href="https://next-xus.net/nextxus-archives/">Archives</a> |
+<a href="https://next-xus.net/nextxus-research-hub/">Research Hub</a> |
+<a href="https://next-xus.net/nextxus-senate/">Senate</a> |
+<a href="https://keywebster.gumroad.com/">Gumroad</a></footer>
+
+<script src="assets/voice.js"></script>
+<script src="https://next-xus.net/federation-ui/media-sections.js" defer></script>
+<script src="https://next-xus.net/federation-ui/chrome.js" defer></script>
+</body></html>
