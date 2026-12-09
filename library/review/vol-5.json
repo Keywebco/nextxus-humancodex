@@ -22915,7 +22915,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Iowa delegate in the Chicago Stadium: the long wait for the plane, the hogs that would not sell, the band playing Happy Days Are Here Again, the man walking slowly to the lectern on his son's arm, his braces hidden under his trousers, and the closing pledge and its vagueness; the traveler and the words 'crippled' removed.",
   "original_sha256": "2102697103ac184d8bccc91805420c67e09696145d20e5f140c1bb3b50cd9074",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1932 CE",
+     "corrected": "1932 CE (nomination accepted 2 July; election 8 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Chicago Stadium, Chicago, and the United States"
+    },
+    "description": {
+     "original": "Roosevelt defeats Hoover in 1932 promising a New Deal — the traveler is at the convention and says the words were vague but the hope was specific.",
+     "corrected": "On 2 July 1932 Franklin D. Roosevelt flies to Chicago to accept the Democratic presidential nomination in person and pledges 'a new deal for the American people'; he wins the election on 8 November."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3475": {
   "title": "Alone Across the Atlantic",
@@ -22928,7 +22947,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from Danny McCallion, the farmhand in the pasture at Culmore: the red plane coming low over the hedge in the morning, the woman climbing out in flying clothes and asking where she was, his answer, the cows, the reporters arriving later, and his memory of the papers calling her a passenger four years before; the traveler removed.",
   "original_sha256": "f51f42a0fad2b966d5072621942297c2f5347538a1956e2c99be66de9f0f2e39",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1932 CE",
+     "corrected": "1932 CE (20 to 21 May)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Harbour Grace, Newfoundland, to Culmore, near Londonderry, Northern Ireland (North Atlantic)"
+    },
+    "description": {
+     "original": "Earhart flies the Atlantic solo in 1932 — the traveler tracks her Vega through ice and leaking fuel to an Irish pasture, and says the world finally stopped calling her a passenger.",
+     "corrected": "On 20 and 21 May 1932 Amelia Earhart flies solo across the Atlantic from Newfoundland to a pasture at Culmore, near Londonderry, the first woman and the second person after Lindbergh to do so."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3476": {
   "title": "The Crime of the Century",
@@ -22941,7 +22979,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young reporter outside the Hopewell house on 2 March 1932: the muddy lane full of cars, the ladder in the mud, the nursery window, the state troopers, the neighbours bringing coffee, and the thought of the hero who crossed the ocean and could not keep his own house safe; the traveler, the later trial and the closing line about fresh grief removed.",
   "original_sha256": "f1e256fe9ec4e49751aaed053f2f9958f5c4f443a1fe8fc96267235da8351764",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1932 CE",
+     "corrected": "1932 CE (kidnapped 1 March; body found 12 May)"
+    },
+    "region": {
+     "original": "New Jersey, USA",
+     "corrected": "Lindbergh home near Hopewell, New Jersey, USA"
+    },
+    "description": {
+     "original": "The Lindbergh baby is kidnapped in 1932 — the traveler stands outside the Hopewell house and says the hero learned what fame costs; the grief is still fresh.",
+     "corrected": "On 1 March 1932 the twenty-month-old son of Charles and Anne Lindbergh is kidnapped from the family home near Hopewell, New Jersey; his body is found on 12 May."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3477": {
   "title": "Games in the Depression",
@@ -22954,7 +23011,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Texan sprinter in the Olympic Village: the rows of little cottages, the flags, the post office and hospital, the long train ride west, the empty seats and the full ones, Babe Didrikson practising, and the feeling of a show put on in hard times; the traveler, 'half the nations stayed home' and the Hollywood slogan removed.",
   "original_sha256": "e3cedcff5e6ac31e90769d8698a0837c66777b3af469aed607deadce8ebb8e74",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1932 CE",
+     "corrected": "1932 CE (30 July to 14 August)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "Los Angeles Memorial Coliseum and Olympic Village, Baldwin Hills, California, USA"
+    },
+    "description": {
+     "original": "Los Angeles hosts the 1932 Olympics on a shoestring — the first Olympic Village, and the traveler says Hollywood hosted the Games and the Games learned Hollywood.",
+     "corrected": "Los Angeles hosts the 1932 Summer Olympics, with the first Olympic Village (for men) and a compact sixteen-day programme; Babe Didrikson wins two golds and a silver."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3478": {
   "title": "The Neutron Found",
@@ -22967,7 +23043,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young research student at the Cavendish: the dark basement laboratory, the amplifier and oscillograph counting kicks, Chadwick working alone for weeks after reading the Paris results, the sealing-wax smell, Rutherford's old prediction, and the letter to Nature; the traveler and the wrong 'three years later' fission line removed.",
   "original_sha256": "3d6ee92e56ec0ba8e73c4f973a7e2ffad328c25cf215e20971cfdc84f3120f82",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1932 CE",
+     "corrected": "1932 CE (Nature letter 27 February)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Cavendish Laboratory, Cambridge, England"
+    },
+    "description": {
+     "original": "Chadwick discovers the neutron in 1932 — the atom's hidden heart, and the traveler stands in the Cavendish Lab knowing the atomic age needed that missing piece.",
+     "corrected": "In February 1932 James Chadwick at the Cavendish Laboratory in Cambridge identifies the neutron, a neutral particle in the atomic nucleus, and reports it in Nature on 27 February."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3479": {
   "title": "Winter Comes to America",
@@ -22980,7 +23075,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a local young man who helped build the Mount Van Hoevenberg bobsleigh run: the blasting and ice-making, the fight over the Forest Preserve, the empty hotels of the Depression, Sonja Henie on the rink, the American bobsleigh's gold, and pride in a small town on the world's map; the traveler and the closing slogan removed.",
   "original_sha256": "b57218c6b0d3b03b6facb61d98364b8ed55fcdd9dbf0db23ba1ec43ca14db9ea",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1932 CE",
+     "corrected": "1932 CE (4 to 15 February)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "Lake Placid, New York, USA"
+    },
+    "description": {
+     "original": "Lake Placid hosts the 1932 Winter Games — the traveler stands by the bobsled run and says winter came to America and America learned to love it.",
+     "corrected": "Lake Placid, New York, hosts the 1932 Winter Olympics from 4 to 15 February, opened by Governor Franklin D. Roosevelt."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3480": {
   "title": "The Chancellor Carousel",
@@ -22992,7 +23106,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Social Democratic reporter in Berlin in autumn 1932: the list of chancellors on his desk, the Prussian coup in July, the July election and the November losses for the Nazis, the gentlemen in morning coats who think they can use Hitler, and the street fighting outside; the traveler and the 'most catastrophic miscalculation' verdict moved to context.",
   "original_sha256": "c37c0ad5f63e605ceb76fdf5bf21ee320641e8af902653cfa86d3a4d1c4c3b36",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1932 CE",
+     "corrected": "1932 CE (Brüning dismissed 30 May; Papen to 17 November; Schleicher from 3 December)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Berlin, Germany"
+    },
+    "description": {
+     "original": "Germany burns through chancellors in 1932 while Hitler waits — the traveler watches the backroom deals and calls Papen's bargain the most catastrophic miscalculation in modern history.",
+     "corrected": "In 1932 Germany has three chancellors, Brüning, Papen and Schleicher, as presidential rule by emergency decree weakens the Weimar Republic before Hitler takes power in January 1933."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3481": {
   "title": "Hitler Takes Power",
@@ -23004,7 +23137,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Jewish law student in Berlin on the evening of 30 January 1933: watching the torches from a doorway on Wilhelmstrasse, his professor's belief that the conservatives would tame Hitler, the legal form of the appointment, and his father's silence at home; the traveler and the later 'it can't happen here' phrase removed.",
   "original_sha256": "06a0e2a506aa7592f211c15cad94cda8e766c497498bd855427992add6001119",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1933 CE",
+     "corrected": "1933 CE (30 January)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Reich Chancellery, Berlin, Germany"
+    },
+    "description": {
+     "original": "Hitler becomes Chancellor on January 30, 1933 — the traveler watches the torchlight parade through the Brandenburg Gate and notes the twelve-year night began with a legal appointment.",
+     "corrected": "On 30 January 1933 President Hindenburg appoints Adolf Hitler Chancellor of Germany in a cabinet with only three Nazi members."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3482": {
   "title": "The Fire That Burned Democracy",
@@ -23017,7 +23169,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Berlin fireman at the Reichstag on 27 February 1933: the alarm, the dome blazing, the hoses freezing, the arrested Dutchman, the Nazi leaders arriving and shouting about Communists, and the next morning's decree that made arrests without trial; the traveler and the closing boast removed.",
   "original_sha256": "3550aad03a842e95652cb8ca2c1a8241d5d688a3187ed788e182713fd1dd0011",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1933 CE",
+     "corrected": "1933 CE (fire 27 February; decree 28 February)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Reichstag, Berlin, Germany"
+    },
+    "description": {
+     "original": "The Reichstag burns in February 1933 — the traveler stands in the Berlin night and says the fire burned the building but the decrees burned the republic.",
+     "corrected": "On 27 February 1933 the Reichstag building in Berlin burns; the next day the Reichstag Fire Decree suspends civil liberties and opens the way to dictatorship."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3483": {
   "title": "The Hundred Days",
@@ -23030,7 +23201,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a bank clerk in a small Ohio town: the locked doors of the bank holiday, the scrip and barter, the president's radio voice on Sunday night, the line of people bringing back hoarded money on reopening day, and the new letters CCC and TVA on the posters; the traveler and the closing slogan removed.",
   "original_sha256": "27f60fbed2a64715f02afb8f889e17534a9fd3ca8e53a6681761560c10f20ecd",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1933 CE",
+     "corrected": "1933 CE (9 March to 16 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Roosevelt's first hundred days flood America with new agencies in 1933 — the traveler walks Washington and calls it the presidency as rescue operation; it ended the despair, and that was the emergency.",
+     "corrected": "In his first hundred days, from 9 March to 16 June 1933, President Roosevelt and Congress pass fifteen major laws on banking, relief, farming and public works."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3484": {
   "title": "The Dry Years End",
@@ -23042,7 +23232,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a bartender in a former Milwaukee speakeasy on 5 December 1933: the peephole and password no longer needed, the April beer celebrations, the brewery trucks, the old dry customers, and the radio news from Utah; the traveler and the 'century proved it twice' line removed.",
   "original_sha256": "f9a605177f4052bb652300c17e9f048171b96daf489d40cba9d456805ff01d18",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1933 CE",
+     "corrected": "1933 CE (ratified 5 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (Utah the 36th state to ratify)"
+    },
+    "description": {
+     "original": "The 21st Amendment ends Prohibition in 1933 — the traveler is in a bar that December night and says the drinks were on the Constitution.",
+     "corrected": "On 5 December 1933 Utah becomes the 36th state to ratify the Twenty-first Amendment, repealing Prohibition."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3485": {
   "title": "The Books Burn",
@@ -23055,7 +23264,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young librarian in Berlin: the blacklists in the library office, the torchlight procession of students, the fire oaths, the rain and Goebbels at midnight, Heine's lines remembered from a university seminar, and the empty shelf she faces the next morning; the traveler and the kept page removed.",
   "original_sha256": "0c597d4799ad21a805666f9a53fb071d6be08c29f44c4ce11dc3491f90733821",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1933 CE",
+     "corrected": "1933 CE (10 May)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Opernplatz (now Bebelplatz), Berlin, and university towns, Germany"
+    },
+    "description": {
+     "original": "Students burn books in Berlin in May 1933 — the traveler stands in the Opernplatz and picks up a half-burned page he says he still has.",
+     "corrected": "On 10 May 1933 Nazi students burn books by Jewish, socialist, pacifist and liberal authors on the Opernplatz in Berlin, with similar burnings in about thirty university towns."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3486": {
   "title": "Movies Under the Stars",
@@ -23067,7 +23295,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young projectionist at the first drive-in: the ramps and rows of cars, the horns honking instead of applause, the sound drifting off on the wind, the families in pyjamas, and Hollingshead's pride in his patent; the traveler and the closing slogan removed.",
   "original_sha256": "999c143a0f47696b2b8c7ce2d4a59ee0096c9b8600db9dfed90e1d0a1998e9c6",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1933 CE",
+     "corrected": "1933 CE (opened 6 June)"
+    },
+    "region": {
+     "original": "New Jersey, USA",
+     "corrected": "Crescent Boulevard, Pennsauken Township, near Camden, New Jersey, USA"
+    },
+    "description": {
+     "original": "The first drive-in opens in Camden, New Jersey, in 1933 — the traveler parks on the gravel lot and says the movies went outside and never quite came back in.",
+     "corrected": "On 6 June 1933 Richard Hollingshead opens the first drive-in cinema, on Crescent Boulevard in Pennsauken Township near Camden, New Jersey."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3487": {
   "title": "Nessie Surfaces",
@@ -23080,7 +23327,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Highland ghillie on the north shore in summer 1933: the Mackays' story, the new road and the motor cars, the old tales of the water horse his grandmother told, the reporters with notebooks, a London photographer, and the loch's dark water unchanged; the traveler removed.",
   "original_sha256": "43fa128c7e1d335afeb15850bd2bbc854395867fece9d8400dae57df274a00aa",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1933 CE",
+     "corrected": "1933 CE (sighting 14 April; reported 2 May)"
+    },
+    "region": {
+     "original": "Scotland",
+     "corrected": "Loch Ness, near Abriachan, Scotland"
+    },
+    "description": {
+     "original": "A monster is sighted in Loch Ness in 1933 — the traveler stands on the misty shore and says the legend didn't need the truth; every loch needs its mystery.",
+     "corrected": "On 14 April 1933 Aldie Mackay reports seeing a large creature in Loch Ness; the Inverness Courier reports it on 2 May, starting the modern Loch Ness monster legend."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3488": {
   "title": "The Long March",
@@ -23093,7 +23359,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Red Army soldier's notebook on the march: leaving the soviet at night, the straw sandals, the rivers and snow mountains, the comrades lost, the meetings at Zunyi heard about second-hand, and doubt and hope; the traveler, the '6,000 miles' claim and the closing epigram removed.",
   "original_sha256": "0fbc8925f85cf7fe1b9b1423da6c4f84a0df66287c89a71c835b17ef48af5574",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1934 CE",
+     "corrected": "1934 to 1935 CE (October 1934 to October 1935)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Jiangxi to northern Shaanxi, China"
+    },
+    "description": {
+     "original": "The Red Army's Long March covers 6,000 miles in 1934 — the traveler walks parts of the route and calls it defeat transfigured into destiny, Mao's road to power.",
+     "corrected": "From October 1934 to October 1935 the Chinese Communist Red Army retreats from its Jiangxi base to northern Shaanxi on the Long March."
+    }
+   },
+   "reason": "Date widened to 1934 to 1935 (the Long March of the main force ran from October 1934 to October 1935); region narrowed; short description rewritten to match the corrected entry (the '6,000 miles' figure is disputed).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3489": {
   "title": "The Night of Long Knives",
@@ -23105,7 +23390,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from an army officer in Berlin: hearing of the arrests at Bad Wiessee, the relief among officers that the SA was broken, the names of Schleicher and Strasser, the law that made murder legal, and his private unease; the traveler and the closing epigram removed.",
   "original_sha256": "51bb0aa815e5e81fbf6541967c10861dd895cfe350adb5a589e7a5e1f1545e1f",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1934 CE",
+     "corrected": "1934 CE (30 June to 2 July)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Bad Wiessee, Munich and Berlin, Germany"
+    },
+    "description": {
+     "original": "Hitler murders his SA leaders in the Night of the Long Knives in 1934 — the traveler is in Berlin and says it taught Germany no one was safe, not even the loyal.",
+     "corrected": "From 30 June to 2 July 1934 Hitler's regime murders Ernst Röhm and other SA leaders, together with other opponents, in the Night of Long Knives."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3490": {
   "title": "The End of Bonnie and Clyde",
@@ -23118,7 +23422,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a farmer's wife near Gibsland: hearing the burst of gunfire at breakfast, the bullet-riddled Ford in the ditch, the crowds and souvenir hunters, the picture-show image of Bonnie, and her mixed feelings about the young outlaws; the traveler and the closing epigram removed.",
   "original_sha256": "18841ae7dddd07dd0b7e152dcaed3441ad49f7649fd2f3d675c791cc089e204b",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1934 CE",
+     "corrected": "1934 CE (23 May)"
+    },
+    "region": {
+     "original": "Louisiana, USA",
+     "corrected": "Road between Sailes and Gibsland, Bienville Parish, Louisiana, USA"
+    },
+    "description": {
+     "original": "Texas Rangers ambush Bonnie and Clyde in Louisiana in 1934 — the traveler drives the road later and says the Depression made them folk heroes and the posse made them dead.",
+     "corrected": "On 23 May 1934 a posse of six lawmen ambushes and kills the outlaws Bonnie Parker and Clyde Barrow on a road near Gibsland, Louisiana."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3491": {
   "title": "A Tradition Unlike Any Other",
@@ -23131,7 +23454,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Black caddie at Augusta National in March 1934: carrying Bobby Jones's bag, the old nursery grounds and flowers, the sand greens remembered from his own play, the club's rules for caddies, Horton Smith's win, and his hope to play himself; the traveler removed and the later slogan kept out of the poem.",
   "original_sha256": "6e2e101edf4f34dba2cf97898ec23ef5a7d42ab99b392e7dedbb0c7977853fa0",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1934 CE",
+     "corrected": "1934 CE (22 to 25 March)"
+    },
+    "region": {
+     "original": "Georgia, USA",
+     "corrected": "Augusta National Golf Club, Augusta, Georgia, USA"
+    },
+    "description": {
+     "original": "The first Masters is played at Augusta in 1934 — the traveler walks the azaleas and says it started with a retired champion's dream and a Georgia nursery full of flowers.",
+     "corrected": "From 22 to 25 March 1934 Augusta National holds its first invitational tournament, later the Masters; Horton Smith wins."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3492": {
   "title": "The Dust Comes",
@@ -23143,7 +23485,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a farm woman in Cimarron County, Oklahoma, in spring 1934: sealing the windows with wet sheets, the darkness at noon, dust in the food and the children's coughs, the buried fence posts, the memory of the grass before the plough, and the question of leaving; the traveler and the closing slogan removed.",
   "original_sha256": "7a9b669e5fefa4a97728d779298cd6ab34be93f6b5628f3d5d5acbc5ed5fdd0d",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1934 CE",
+     "corrected": "1934 CE (major storms, including May 1934; drought years about 1930 to 1940)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Southern Great Plains, USA"
+    },
+    "description": {
+     "original": "Black blizzards bury the Plains in the Dust Bowl — the traveler drives roads dark as night at noon and says the land died but the people didn't.",
+     "corrected": "Dust storms, the black blizzards, sweep the drought-stricken southern Great Plains in the 1930s, and a huge storm in May 1934 carries dust to the East Coast."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3493": {
   "title": "The Laws of Hate",
@@ -23155,7 +23516,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Jewish lawyer in Nuremberg dismissed from the civil service: reading the morning paper, the legal language of blood and honour, his father's Iron Cross from the war, the neighbours' silence, his daughter's questions, and the November decree defining who counted as a Jew; the traveler and the 'cold would get colder' ending removed.",
   "original_sha256": "ed2c694930209e69c3e66e14cd8c12a3069be5220f99f2b755166654e87f0610",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1935 CE",
+     "corrected": "1935 CE (15 September)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Nuremberg, Germany (Nazi Party rally)"
+    },
+    "description": {
+     "original": "The Nuremberg Laws strip Jews of citizenship in 1935 — the traveler reads the bureaucratic forms and calls it genocide's paperwork phase; the cold would get colder.",
+     "corrected": "On 15 September 1935 the Reichstag, meeting at the Nuremberg rally, passes the Nuremberg Laws, which strip German Jews of citizenship and ban marriages between Jews and non-Jewish Germans."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3494": {
   "title": "Ethiopia Stands Alone",
@@ -23168,7 +23548,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from an Ethiopian messenger in autumn 1935 carrying news from the northern front: the Italian aeroplanes and burned villages, the memory of Adwa, hope in the League's condemnation, news of sanctions that let oil through, and the emperor's promise to speak to the world; the Geneva speech of 1936 and the traveler removed.",
   "original_sha256": "35cd9c3c581f762c4cc8c9c7eb6f1b2557eb6cb5fbdf91949dc5995b49525b76",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1935 CE",
+     "corrected": "1935 CE (invasion 3 October; Haile Selassie's Geneva speech 30 June 1936)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Ethiopia (invasion from Eritrea and Italian Somaliland)"
+    },
+    "description": {
+     "original": "Mussolini invades Ethiopia in 1935 — the traveler hears Haile Selassie's plea in Geneva (\"it will be you tomorrow\") and watches the League do nothing.",
+     "corrected": "On 3 October 1935 Fascist Italy invades Ethiopia without a declaration of war; the League of Nations condemns Italy but imposes only limited sanctions."
+    }
+   },
+   "reason": "Date annotated with Haile Selassie's Geneva speech of 30 June 1936, which the original placed in 1935; region narrowed; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3495": {
   "title": "A Safety Net",
@@ -23180,7 +23579,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from an elderly widow in Vermont in August 1935: her late husband's savings lost in the bank, living with her daughter, hearing of Townsend's plan and the new law on the radio, the promise of a number and a small pension later, and her cautious hope; the traveler and the 'third rail' line removed.",
   "original_sha256": "645b3598aef4c6c0b8f4b7cc44fb2abe3c31de48e0cfe3f7c10617f1acfbf885",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1935 CE",
+     "corrected": "1935 CE (signed 14 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Roosevelt signs Social Security in 1935 — the traveler stands outside the White House and calls it the New Deal's most enduring promise: the government as guarantor.",
+     "corrected": "On 14 August 1935 President Roosevelt signs the Social Security Act, creating federal old-age insurance and unemployment insurance."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3496": {
   "title": "Beer in a Can",
@@ -23193,7 +23611,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Richmond grocer: the salesman's sample cans, customers suspicious of tin taste, the church-key opener, the weight compared with bottles, and the day's sales; the traveler and the 'civilization's containers' ending removed.",
   "original_sha256": "24e0afaadf70c20f0e6b7b2e5837dd867e22f2eefe469f76d76bb23c69ce2062",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1935 CE",
+     "corrected": "1935 CE (24 January)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Richmond, Virginia, USA (Krueger Brewing, Newark, New Jersey)"
+    },
+    "description": {
+     "original": "The first canned beer goes on sale in 1935 — the traveler buys one in Richmond and calls the can the package that conquered the world.",
+     "corrected": "On 24 January 1935 the Krueger Brewing Company puts canned beer on sale in Richmond, Virginia, as a test market."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3497": {
   "title": "The Game of Ruin",
@@ -23205,7 +23642,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Philadelphia father playing Monopoly with his children in 1935: the board with Atlantic City names, his son's delight in Boardwalk, his own lost job at the heating company, the memory of a Quaker friend who played a landlords' game about taxes, and the irony of the game; the traveler removed.",
   "original_sha256": "fd70a38a69edf5e4a89423c5d19a5b059f9df77b64f3935daa252fee43caa5eb",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1935 CE",
+     "corrected": "1935 CE (Parker Brothers launch)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (Parker Brothers, Salem, Massachusetts)"
+    },
+    "description": {
+     "original": "Monopoly hits stores in 1935 — the traveler plays it in parlors across America and notes the real inventor's warning against monopolies became the celebration of them.",
+     "corrected": "In 1935 Parker Brothers begins selling Monopoly, adapted from Elizabeth Magie's Landlord's Game of 1904 and promoted as the invention of Charles Darrow."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to credit Elizabeth Magie's earlier Landlord's Game.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3498": {
   "title": "One Drunk Helping Another",
@@ -23217,7 +23673,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from Henrietta Seiberling, who hosted the meeting in Akron: Bill's telephone call, fetching Dr Bob, the two men talking in the library for hours, their different backgrounds, the Oxford Group meetings, and Dr Bob's last drink in June; the traveler and the 'most successful therapy' claim removed.",
   "original_sha256": "bea32598069d74464ffc4d7624f00af4f44ed8ac6378df47a80023d78ac6925c",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1935 CE",
+     "corrected": "1935 CE (met 12 May; founding date 10 June)"
+    },
+    "region": {
+     "original": "Ohio, USA",
+     "corrected": "Akron, Ohio, USA"
+    },
+    "description": {
+     "original": "Two alcoholics meet in Akron in 1935 and Alcoholics Anonymous is born — the traveler sits in the first church-basement meetings and calls it the most successful therapy ever invented.",
+     "corrected": "On 12 May 1935 Bill Wilson and Dr Robert Smith meet in Akron, Ohio; Alcoholics Anonymous dates its founding to 10 June 1935, Dr Bob's last drink."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3499": {
   "title": "Spain Tears Itself Apart",
@@ -23229,7 +23704,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young anarchist print worker in Barcelona: the barricades on the Ramblas, the assault guards and workers storming the barracks, the burning churches and the seized trams painted with union initials, the news that the rising had won elsewhere, and hope mixed with fear; the traveler and the closing line removed.",
   "original_sha256": "c9c46ba44c13deace9599a5551c8228ca27d28204b0677813126381099e146d2",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1936 CE",
+     "corrected": "1936 CE (coup 17 to 18 July)"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Spanish Morocco and Spain (Barcelona, Madrid)"
+    },
+    "description": {
+     "original": "Franco's generals rise against the Spanish Republic in 1936 — the traveler is in Barcelona and calls the civil war the dress rehearsal for world war.",
+     "corrected": "On 17 and 18 July 1936 army officers rise against the Spanish Republic; the failed coup becomes a civil war lasting until 1939, and Franco becomes the rebel leader."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3500": {
   "title": "Owens Upends the Myth",
@@ -23242,7 +23736,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Black sportswriter for a Chicago newspaper in the Berlin press box: watching Owens win, Luz Long's sportsmanship, the Nazi banners, the myth of the snub corrected by what he saw, and his thoughts about segregation at home; the traveler and the closing line removed.",
   "original_sha256": "5bce9e4e3257ec45f05a68b5c7e05a55e78a5d2b9ea75cf795a45807047b9565",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1936 CE",
+     "corrected": "1936 CE (athletics 2 to 9 August)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Olympiastadion, Berlin, Germany"
+    },
+    "description": {
+     "original": "Jesse Owens wins four golds in Hitler's 1936 stadium — the traveler sits under the swastikas and says Owens beat the master-race myth but came home to segregation.",
+     "corrected": "In August 1936 Jesse Owens, an African American athlete, wins four gold medals at the Berlin Olympics, challenging Nazi claims of Aryan superiority."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3501": {
   "title": "The King Gives Up the Crown",
@@ -23254,7 +23767,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a London clerk listening to the abdication broadcast with his family: the hush in the parlour, the former king's voice saying 'the woman I love', his mother's disapproval, his sister's sympathy, and thoughts of duty and love; the traveler and the closing remark about the shaking voice removed.",
   "original_sha256": "273e8e7dda7053ea97fc3753554d6ad8cfcd0a981cdf50da96404900fa0ffa1a",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1936 CE",
+     "corrected": "1936 CE (signed 10 December; broadcast 11 December)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Fort Belvedere and Windsor Castle, England, United Kingdom"
+    },
+    "description": {
+     "original": "Edward VIII abdicates for Wallis Simpson in 1936 — the traveler hears the radio broadcast and says he got the woman and lost the world; the voice shaking was real.",
+     "corrected": "On 10 December 1936 King Edward VIII signs the Instrument of Abdication to marry Wallis Simpson, and broadcasts to the Empire the next evening."
+    }
+   },
+   "reason": "Date annotated; region corrected from England to the United Kingdom; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3502": {
   "title": "The Terror Begins",
@@ -23267,7 +23799,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Soviet court clerk in the October Hall in August 1936: the small crowded hall, the defendants' confessions, Vyshinsky's shouting, the foreign journalists, his memory of Zinoviev and Kamenev as heroes of the revolution in his schoolbooks, and his fear of saying what he thinks; the traveler and the 'revolution eats its children' line removed.",
   "original_sha256": "a9ffe65666a74237bbaaa99e6fb0e48783c71950227097df53d49989643477a9",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1936 CE",
+     "corrected": "1936 CE (trial 19 to 24 August)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "October Hall, House of the Unions, Moscow, Soviet Union"
+    },
+    "description": {
+     "original": "Stalin's show trials open the Great Purge in 1936 — the traveler sits in the Hall of Columns as Old Bolsheviks confess to scripted crimes; the revolution eats its children.",
+     "corrected": "From 19 to 24 August 1936 the first Moscow show trial, the Trial of the Sixteen, condemns Zinoviev, Kamenev and others, opening the way to the Great Terror."
+    }
+   },
+   "reason": "Date annotated; region corrected from Russia to the Soviet Union, and the hall corrected from the Hall of Columns to the October Hall of the House of the Unions; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3503": {
   "title": "The Dam That Tamed a River",
@@ -23279,7 +23830,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a high-scaler who swung on ropes on the canyon walls: the heat, the falls, the friends lost, the concrete cooling in blocks, the dedication by Roosevelt in 1935 and the handover in 1936, the Art Deco towers and the bronze figures, and pride mixed with grief; the traveler and the closing slogan removed.",
   "original_sha256": "43ea2c97cf16ee9bd2bc0119e3387dbf95044205a6f8b29276540442b048cca5",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1936 CE",
+     "corrected": "1936 CE (formally accepted 1 March; dedicated 30 September 1935)"
+    },
+    "region": {
+     "original": "Nevada and Arizona, USA",
+     "corrected": "Black Canyon, Colorado River, Nevada and Arizona, USA"
+    },
+    "description": {
+     "original": "Hoover Dam is completed in 1936 — the traveler stands on the curved wall and calls it the New Deal in concrete: a dam built like a cathedral, still holding.",
+     "corrected": "On 1 March 1936 the federal government formally accepts Hoover Dam from its contractors, months after President Roosevelt dedicated it on 30 September 1935."
+    }
+   },
+   "reason": "Date annotated (formal acceptance 1 March 1936; dedication 30 September 1935); short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3504": {
   "title": "The Kidnapping That United China",
@@ -23291,7 +23861,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young officer of the Northeast Army in Xi'an in December 1936: the night raid on Huaqing Pool, his lost homeland of Manchuria, the demands for a united front, the arrival of Zhou Enlai and Madame Chiang, and Zhang accompanying Chiang to Nanjing and being held; the traveler and the closing epigram removed.",
   "original_sha256": "f9e15eefea6b621b8a756cc42103cca58303590a424c8193b73f8450d626f6b1",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1936 CE",
+     "corrected": "1936 CE (12 to 25 December)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Huaqing Pool, near Xi'an (Sian), Shaanxi, China"
+    },
+    "description": {
+     "original": "Chiang Kai-shek is kidnapped at Xian in 1936 and forced into a united front with the Communists — the traveler calls it the kidnapping that changed history.",
+     "corrected": "From 12 to 25 December 1936 Zhang Xueliang and Yang Hucheng hold Chiang Kai-shek at Xi'an to press him to unite with the Communists against Japan."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3505": {
   "title": "Television, Regularly",
@@ -23304,7 +23893,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a BBC television engineer at Alexandra Palace: the two rival systems in adjoining studios, the heat of the lights, the singers, the flickering screens in the few homes that had sets, and his belief that the box would become part of every home; the traveler removed.",
   "original_sha256": "61a6878673fffbdaa2e78d307637a06b20a4a353829eb3bec35142627a277b25",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1936 CE",
+     "corrected": "1936 CE (2 November)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Alexandra Palace, London, England"
+    },
+    "description": {
+     "original": "The BBC begins regular television broadcasts from Alexandra Palace in 1936 — the traveler watches the flickering images and calls it the century's hearth being lit.",
+     "corrected": "On 2 November 1936 the BBC begins the world's first regular high-definition television service from Alexandra Palace in London."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3506": {
   "title": "Guernica",
@@ -23317,7 +23925,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Basque farmer's daughter at the Monday market: the afternoon bells and sirens, the waves of bombers, the burning town, the flight to the fields, the old oak, and later hearing of a painter in Paris making a picture of it; the traveler and the false 'first terror bombing' claim removed.",
   "original_sha256": "615e981942bdba2c56e7d0704702a43b84d24ae4fd16f8ad780fb586acdb51ca",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1937 CE",
+     "corrected": "1937 CE (26 April)"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Gernika (Guernica), Basque Country, Spain"
+    },
+    "description": {
+     "original": "German bombers flatten Guernica in 1937 — the traveler walks the Basque town after and says Picasso painted the scream from a town most couldn't find on a map.",
+     "corrected": "On 26 April 1937 German and Italian aircraft bomb the Basque town of Gernika (Guernica); Picasso's painting Guernica follows."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten without the original's 'first terror bombing of civilians' claim.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3507": {
   "title": "The Hindenburg Burns",
@@ -23330,7 +23957,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Navy ground crewman at Lakehurst: the delayed landing in rain, the lines dropped, the sudden flame at the tail, the ship falling in half a minute, helping survivors, and the radio man crying out; the traveler and the conflated 'thirty-six seconds' removed.",
   "original_sha256": "8ba5f55f57241a085a71b8594fc54e166c0c0b402f394520e1b2c70a5a75d269",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1937 CE",
+     "corrected": "1937 CE (6 May)"
+    },
+    "region": {
+     "original": "New Jersey, USA",
+     "corrected": "Lakehurst Naval Air Station, New Jersey, USA"
+    },
+    "description": {
+     "original": "The Hindenburg burns at Lakehurst in 1937 — the traveler stands in the field as 36 seconds of fire ends the airship age on the newsreels.",
+     "corrected": "On 6 May 1937 the German airship Hindenburg catches fire and burns at Lakehurst, New Jersey, killing 36 people."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3508": {
   "title": "The War in Asia Begins",
@@ -23342,7 +23988,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Chinese soldier of the 29th Army at Wanping: the Japanese night exercises, the missing soldier, the demand to search the town, the refusal, the first shots, the stone lions on the old bridge, and his sense that this night would not be forgotten; the traveler and the closing line removed.",
   "original_sha256": "8267e607309aa78e589c1c82f7cb1fcb7544151dc488d65a983aa7a4dcbfaeb1",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1937 CE",
+     "corrected": "1937 CE (night of 7 July)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Lugou (Marco Polo) Bridge, near Wanping, south-west of Beiping (Beijing), China"
+    },
+    "description": {
+     "original": "Shots at the Marco Polo Bridge ignite Japan's full invasion of China in 1937 — the traveler is in Beijing that July night; the West forgets, China doesn't.",
+     "corrected": "On the night of 7 July 1937 a clash between Japanese and Chinese troops at the Marco Polo Bridge near Beijing leads to full-scale war between Japan and China."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3509": {
   "title": "The Rape of Nanking",
@@ -23355,7 +24020,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Chinese clerk with the International Committee in the Safety Zone: the fall of the city, refugees crowding into Ginling and the camps, Rabe with his swastika armband protecting people, the lists of complaints written in careful characters, and grief held in restraint; the traveler and closing line removed.",
   "original_sha256": "69b4eb2abedb757258889464e0c903df3fc5375d0e7d056003c2088d2d7e7053",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1937 CE",
+     "corrected": "1937 CE (captured 13 December; atrocities to January 1938)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Nanjing, China"
+    },
+    "description": {
+     "original": "Japanese troops slaughter hundreds of thousands in Nanjing in 1937 — the traveler walks the streets in December, holds the dying, and records the names.",
+     "corrected": "After Japanese troops capture Nanjing on 13 December 1937, soldiers kill, rape and loot on a massive scale in the Nanjing Massacre."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3510": {
   "title": "Lost Over the Pacific",
@@ -23368,7 +24052,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Coast Guard radio operator on the Itasca: the night of waiting, the broken radio schedules, hearing her voice faintly, sending signals she apparently did not hear, the last message about running north and south, and the days of searching; the traveler and the closing line removed.",
   "original_sha256": "192d343592b8e879eb28d9edd456c435ce685629acae51974c78c5e3746d4287",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1937 CE",
+     "corrected": "1937 CE (2 July)"
+    },
+    "region": {
+     "original": "Pacific",
+     "corrected": "Central Pacific, between Lae, New Guinea, and Howland Island"
+    },
+    "description": {
+     "original": "Earhart vanishes over the Pacific in 1937 — the traveler tracks the search and the fading last radio calls; the Pacific keeps its secrets.",
+     "corrected": "On 2 July 1937 Amelia Earhart and her navigator Fred Noonan disappear over the Pacific on a flight from Lae, New Guinea, to Howland Island."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3511": {
   "title": "The Bridge in the Fog",
@@ -23380,7 +24083,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young ironworker who worked on the bridge: the fog and wind on the cables, the safety net and the February scaffold accident, the orange paint, the crowds on Pedestrian Day, and remembering the men who died; the traveler and the 'eighty years on' line removed.",
   "original_sha256": "89dcee349917bc054f97b7db129df84691fef1073a8db55ffe8f8d32617a934f",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1937 CE",
+     "corrected": "1937 CE (pedestrians 27 May; cars 28 May)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "Golden Gate, San Francisco, California, USA"
+    },
+    "description": {
+     "original": "The Golden Gate Bridge opens in 1937 — the traveler walks it on opening day and calls it the fog's favorite sculpture, a promise in orange vermilion.",
+     "corrected": "The Golden Gate Bridge in San Francisco opens to pedestrians on 27 May 1937 and to cars on 28 May, with the world's longest suspension span."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3512": {
   "title": "The First Feature Cartoon",
@@ -23392,7 +24114,26 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a young Disney animator at the premiere: years of drawing dwarfs, the bankers' doubts, the multiplane shots, the audience weeping at the bier and cheering at the end, and the pride of the crew; the traveler removed.",
   "original_sha256": "fc95bcc757c86a3eb6024753e25c5211083a142e1a4c9ef3d14d3ddffffd808f",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1937 CE",
+     "corrected": "1937 CE (premiere 21 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Carthay Circle Theatre, Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "Snow White premieres in 1937 — Disney's great gamble, and the traveler sits in the theater as the audience weeps at a cartoon; the bankers' \"folly\" becomes an empire.",
+     "corrected": "On 21 December 1937 Walt Disney's Snow White and the Seven Dwarfs premieres in Los Angeles, the first American full-length cel-animated feature."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to qualify the title's 'first' (Snow White was the first American full-length cel-animated feature; earlier animated features existed).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  },
  "3513": {
   "title": "Austria Is Swallowed",
@@ -23404,6 +24145,25 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten from a Jewish shopkeeper in Vienna: the columns on the Ringstrasse, the cheering crowds and flowers, the swastika flags hung overnight, the fear in his family, the scrubbing of slogans and later of streets, and the silence of the foreign powers; the traveler and the closing 'Again' removed.",
   "original_sha256": "64465f83b7f07ddaef5e86e03fdd8271c5fd5cbf4e327164f68579c7ae88158b",
-  "reviewed": "2026-12-09"
+  "reviewed": "2026-12-09",
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1938 CE",
+     "corrected": "1938 CE (troops entered 12 March)"
+    },
+    "region": {
+     "original": "Austria",
+     "corrected": "Vienna, Austria"
+    },
+    "description": {
+     "original": "German troops march into Austria in 1938 — the traveler stands on the Ringstrasse amid the cheering crowds and says the world protested and did nothing. Again.",
+     "corrected": "On 12 March 1938 German troops enter Austria, and Hitler annexes the country in the Anschluss."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3474-3513 (delegated run)"
+  }
  }
 }
