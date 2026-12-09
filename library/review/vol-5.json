@@ -24165,5 +24165,1276 @@
    "corrected": "2026-12-09",
    "pass": "Batch 3474-3513 (delegated run)"
   }
+ },
+ "3514": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1938 CE",
+     "corrected": "1938 CE (signed early 30 September; dated 29 September)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Munich, Germany; Heston Aerodrome and Downing Street, London; the Sudetenland, Czechoslovakia"
+    },
+    "description": {
+     "original": "Chamberlain returns from Munich in 1938 waving paper — the traveler is at Heston Aerodrome and says it bought a year and cost an ally; Hitler took the rest in March.",
+     "corrected": "In the early hours of 30 September 1938 Britain, France, Italy and Germany sign the Munich Agreement giving the Sudetenland to Germany without Czechoslovakia at the table; Chamberlain returns to London speaking of 'peace for our time', and Germany seizes the rest of Bohemia and Moravia in March 1939."
+    }
+   },
+   "reason": "Date annotated; region corrected; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Peace in Our Time",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the paper Chamberlain held at Heston was the Anglo-German declaration, not the Munich Agreement; the words 'peace for our time' were spoken that evening at Downing Street, not at Heston, and the title keeps the common misquotation 'peace in our time' (explained in the description); 'defeat with dishonor' paraphrase replaced by Churchill's actual 'total and unmitigated defeat' (5 October 1938); whether Munich bought useful time is debated. Poem rewritten from a Czech voice. Date annotated; region corrected (the original 'Germany' omitted London and Czechoslovakia).",
+  "check": [
+   "Hour of signing (after midnight, 30 September)",
+   "Hour of Heston landing (about 5:30 pm)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Czech schoolteacher in a Sudeten border town: the mobilisation, the fortifications in the hills, the radio news that four men decided without Prague, the paper at the London airfield, the order to withdraw, and the March occupation foreseen as fear rather than knowledge; the traveler and the 'worthless paper' verdict removed.",
+  "original_sha256": "afc950cf733f254527daf2455da97b7ca52eb4f5d9cf49d0c609a46628b7843f",
+  "reviewed": "2026-12-09"
+ },
+ "3515": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1938 CE",
+     "corrected": "1938 CE (night of 9 to 10 November)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Germany, annexed Austria and the Sudetenland"
+    },
+    "description": {
+     "original": "Synagogues burn across Germany on Kristallnacht in 1938 — the traveler walks the glass-strewn Berlin streets the next morning; the world was horrified and admitted almost no one.",
+     "corrected": "On the night of 9 to 10 November 1938 Nazi mobs burn synagogues and wreck Jewish shops and homes across Germany and Austria, and about 30,000 Jewish men are sent to concentration camps."
+    }
+   },
+   "reason": "Date annotated; region corrected; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Night of Broken Glass",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: deaths and synagogue figures vary by source and are hedged; 'the turn from persecution to destruction' is a debated interpretation (most historians see a turn toward forced emigration, not yet genocide); 'admitted almost no one' qualified (Britain's Kindertransport took about 10,000 children) while noting tight quotas elsewhere; region widened to include Austria and the Sudetenland. Poem rewritten from a Jewish girl in Berlin.",
+  "check": [
+   "Number of Jewish businesses damaged (about 7,500 often cited)",
+   "Synagogue totals by source"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Jewish shopkeeper's daughter in Berlin: the night noise, the father taken, the swept glass, the neighbours, the fine charged to the victims, and queues at consulates; the traveler and the closing epigram removed.",
+  "original_sha256": "b2299f6c20fc29bd7eba74de41b37145a0ffc4dede079190478c02f29d26bdbe",
+  "reviewed": "2026-12-09"
+ },
+ "3516": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1938 CE",
+     "corrected": "1938 CE (30 October, the eve of Halloween)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "CBS studio, New York, and Grover's Mill, New Jersey, USA"
+    },
+    "description": {
+     "original": "Welles's War of the Worlds broadcast panics America in 1938 — the traveler listens on Halloween night and says the airwaves proved they could move millions.",
+     "corrected": "On 30 October 1938 Orson Welles's Mercury Theatre broadcasts The War of the Worlds as fake news bulletins; some listeners are frightened, though historians now think newspapers greatly exaggerated the panic."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Panic on the Air",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the broadcast was on 30 October, the eve of Halloween; the scale of the panic is disputed and the original's 'people fled, prayed, called the police' is hedged in the description (Cantril's estimates versus later research showing much smaller panic and newspaper exaggeration); Howard Koch credited as main scriptwriter. Poem rewritten from a farm wife near Grover's Mill. Date annotated; region narrowed.",
+  "check": [
+   "Exact timing of the mid-programme disclaimer"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a farm wife near Grover's Mill who tunes in late: the dance band cut off, the reporter's voice, her husband going out with a lantern, the neighbours, the disclaimer she finally hears, and the newspapers next day making more of it than her lane had seen; the traveler removed.",
+  "original_sha256": "45c0eeed8c868e1cfabf0466cb322067b67482c74fa2351e73da2136df58edce",
+  "reviewed": "2026-12-09"
+ },
+ "3517": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1938 CE",
+     "corrected": "1938 CE (cover date June; on sale in spring, usually given as April)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cleveland, Ohio, and New York, USA"
+    },
+    "description": {
+     "original": "Superman debuts in Action Comics in 1938 — the traveler buys the first issue and calls him the Depression's power fantasy: America's folk hero in tights.",
+     "corrected": "In spring 1938 Action Comics #1 introduces Superman, created by Jerry Siegel and Joe Shuster of Cleveland, and launches the superhero genre."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Superhero Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'faster than a speeding bullet' and 'truth, justice and the American way' are later radio and television phrases, anachronistic in 1938 (the first issue says faster than an express train); on-sale date is debated; 'billion-dollar mythology' is later context. Poem rewritten from a Cleveland newsboy. Date annotated; region narrowed.",
+  "check": [
+   "Exact on-sale date of Action Comics #1",
+   "Exact print run (about 200,000 often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Depression newsboy in Cleveland: the cover with the green car lifted overhead, the dime spent, the hero who fights a wife-beater and a crooked lobbyist and saves an innocent man, and the local boys who drew him; the anachronistic slogans and the traveler removed.",
+  "original_sha256": "f4d7c2e905230d2429a6e7ae9de278a66ed9c447415c9c90f733158d6e812c25",
+  "reviewed": "2026-12-09"
+ },
+ "3518": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1938 CE",
+     "corrected": "1938 CE (experiments December; explained at Christmas; published January to February 1939)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Berlin-Dahlem, Germany, and Kungälv, Sweden"
+    },
+    "description": {
+     "original": "Hahn and Strassmann split uranium in 1938; exiled Meitner explains it — the traveler follows the letters and says the atom split and the century split with it.",
+     "corrected": "In December 1938 Otto Hahn and Fritz Strassmann find barium in bombarded uranium in Berlin, and the exiled Lise Meitner and Otto Frisch explain it as nuclear fission."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Atom Splits",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Meitner worked out the explanation with Otto Frisch, not alone; the traveler's 'I knew... the equation's future' omniscience removed; Hahn alone received the Nobel Prize; publication dates are January and February 1939. Poem rewritten in Meitner's voice, kept close to known facts (Hahn's letter, the walk with Frisch, the barium puzzle, the energy estimate). Date annotated; region corrected to Berlin and Kungälv.",
+  "check": [
+   "Whether Frisch was on skis and Meitner on foot (reported by Frisch)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Lise Meitner's voice: Otto Hahn's letter about barium, the walk in the Swedish snow with her nephew, the drop of liquid that stretches and splits, the arithmetic on a scrap of paper, and the unease of exile; the traveler's foreknowledge and the closing pun removed.",
+  "original_sha256": "5e0a624c30d3384608974311de678600d71981e547fe4c5f5d2f30bf2ea6790d",
+  "reviewed": "2026-12-09"
+ },
+ "3519": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1938 CE",
+     "corrected": "1938 CE (breach about 9 June)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Huayuankou, near Zhengzhou, Henan, and the plains of Henan, Anhui and Jiangsu, China"
+    },
+    "description": {
+     "original": "Chiang's armies breach the Yellow River dikes in 1938, drowning hundreds of thousands of Chinese to slow Japan — the traveler walks the flooded plain and calls it the cruelest arithmetic of war.",
+     "corrected": "In June 1938 Nationalist Chinese troops breach the Yellow River dikes at Huayuankou to slow the Japanese advance, flooding three provinces and killing hundreds of thousands, by disputed estimates."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Yellow River Floods",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the death toll is disputed (from a few hundred thousand to about 890,000 in the Nationalist postwar figure; many scholars about 400,000-500,000) and is hedged; 'killed by the hundred thousand' kept only with that hedge; the government initially blamed Japanese bombing ('the river took the blame' reworked). Poem rewritten from a Henan farmer. Date annotated; region narrowed to Huayuankou and the Henan, Anhui and Jiangsu plain.",
+  "check": [
+   "Exact day of the successful breach (9 June most often given)",
+   "Shang Zhen's exact role"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Henan farmer: the wheat nearly ripe, the rumour of soldiers at the dike, the roar at night, the family on the roof, the wandering refugees, and the officials who blamed the enemy's planes; the traveler and the epigram removed.",
+  "original_sha256": "a57de7b68d5965d107aad2c57441b5d868f8a3f30d7734c88cdee0fc6fd3a7e6",
+  "reviewed": "2026-12-09"
+ },
+ "3520": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (1 September to 6 October)"
+    },
+    "region": {
+     "original": "Poland",
+     "corrected": "Poland: Danzig, Westerplatte, Wieluń, Warsaw and the western and southern frontiers"
+    },
+    "description": {
+     "original": "Germany smashes into Poland in September 1939 — blitzkrieg, and the traveler is on the roads under the Stukas as the lightning strikes and Europe burns.",
+     "corrected": "On 1 September 1939 Germany invades Poland, beginning the Second World War in Europe; Warsaw surrenders on 28 September after heavy bombing."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Blitzkrieg",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: September 1939 in Poland was famously dry and sunny ('in the rain' removed); the cavalry-against-tanks story is a myth from Krojanty; 'blitzkrieg' as a fixed doctrine is disputed (Frieser); 'every army's textbook' removed. Poem rewritten from a Polish schoolgirl among the refugees. Date annotated; region corrected to include Danzig, Warsaw and the frontiers.",
+  "check": [
+   "Polish military death toll for the campaign (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Polish schoolgirl fleeing east: the golden September weather, the refugee columns strafed from the air, the cavalry story that was not quite true, the radio from Warsaw, and the city's surrender; the traveler, the rain and the textbook claim removed.",
+  "original_sha256": "eb3b1eb3c4a6b7d0766ab51016eb8d03e67d3a8e13a861cd4b04500ce187e93e",
+  "reviewed": "2026-12-09"
+ },
+ "3521": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (3 September; phoney war to spring 1940)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "London, Paris and the Western Front"
+    },
+    "description": {
+     "original": "Britain and France declare war on Germany in September 1939 — the traveler hears Chamberlain's broadcast in London, then the long strange quiet of the phoney war.",
+     "corrected": "On 3 September 1939 Chamberlain broadcasts that Britain is at war with Germany and France follows; months of little fighting on the Western Front, the phoney war, follow."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The War Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the phoney war was not 'nothing' everywhere (war at sea began at once, the Athenia sank on 3 September, and there was a brief French Saar advance); dating of the phoney war's end varies; quoted words of the broadcast checked. Poem rewritten from a London housewife. Date annotated; region narrowed to London, Paris and the Western Front.",
+  "check": [
+   "Exact time France's declaration took effect (5 pm)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a London housewife: the Sunday joint, the tired voice on the wireless, the sirens straight after, the gas masks and evacuated children, and the long quiet autumn; the traveler and the repeated closing line removed.",
+  "original_sha256": "1208ba4926bcf3ebcc23b52ebde07b511bfa5da16cd0538b0232024249803f60",
+  "reviewed": "2026-12-09"
+ },
+ "3522": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (17 September)"
+    },
+    "region": {
+     "original": "Poland",
+     "corrected": "Eastern Poland (now western Ukraine and Belarus)"
+    },
+    "description": {
+     "original": "The Red Army invades Poland from the east in 1939 — the traveler watches the Soviet columns and says two empires shook hands over Poland's corpse.",
+     "corrected": "On 17 September 1939 the Soviet Red Army invades eastern Poland under the secret protocol of the Nazi-Soviet pact, and Poland is divided between the two powers."
+    }
+   },
+   "reason": "Date annotated; region corrected; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Knife in the Back",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'Katyn's officers were already marked' is hindsight, since the shooting order came only in March 1940 (kept as foreboding, not fact); Poland's state continued in exile and underground; Soviet claims of liberation and some local welcome noted. Poem rewritten from a Polish reserve officer later taken prisoner. Date annotated; region corrected to eastern Poland (now western Ukraine and Belarus).",
+  "check": [
+   "Number of Polish prisoners taken by the Red Army (about 230,000 to 250,000 cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Polish reserve lieutenant in the east: the order not to fight, the Soviet tanks with red stars, the leaflets of liberation, the joint German-Soviet ceremony heard of, and the march east into captivity, ending in unknowing; the traveler and the hindsight about Katyn removed.",
+  "original_sha256": "cba86061f42b433452395c399a8cfff4ad2becced6da7a7de1a8fe84415b8e06",
+  "reviewed": "2026-12-09"
+ },
+ "3523": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 to 1940 CE (30 November 1939 to 13 March 1940)"
+    },
+    "region": {
+     "original": "Finland",
+     "corrected": "Karelian Isthmus and the eastern forests of Finland"
+    },
+    "description": {
+     "original": "The USSR invades Finland in 1939 — the traveler walks the frozen forests as ski troops humiliate the Red Army; Finland lost land but kept its soul.",
+     "corrected": "From 30 November 1939 to 13 March 1940 Finland resists a Soviet invasion in the Winter War, keeping its independence but ceding about a tenth of its territory."
+    }
+   },
+   "reason": "Date widened to 1939 to 1940 to cover the whole Winter War; region narrowed; short description rewritten.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Finland Fights the Giant",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the sniper's name is Simo Häyhä (original 'Simos'); the Molotov cocktail was named in mockery of Molotov's 'bread baskets' claim; Häyhä's tally and Soviet casualty numbers are disputed and hedged; 'kept its soul' rephrased. Poem rewritten from a Finnish ski trooper. Date annotated; region narrowed to the Karelian Isthmus and eastern Finland.",
+  "check": [
+   "Häyhä's confirmed kills (figures vary, around 500)",
+   "Soviet death toll"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Finnish ski trooper: the white smocks, the silent forest, the road-bound Soviet column, the cold that killed both sides, the bottles named for Molotov, and the peace in March that took Karelia; the traveler removed and the sniper's name corrected.",
+  "original_sha256": "95f72b25cd6f51344c82cdc333a275a5e51bbe056305eb83f6b9f6917dfe1415",
+  "reviewed": "2026-12-09"
+ },
+ "3524": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (letter dated 2 August; delivered 11 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Peconic, Long Island, New York, and the White House, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Einstein's 1939 letter warns Roosevelt the atom could become a bomb — the traveler watches Szilard carry it and calls the pacifist's signature history's great irony.",
+     "corrected": "In a letter dated 2 August 1939, drafted by Leó Szilárd and signed by Albert Einstein, Roosevelt is warned that uranium could make extremely powerful bombs; Alexander Sachs delivers it on 11 October."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Letter",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Alexander Sachs, not Szilárd, carried the letter to Roosevelt (11 October 1939); the Manhattan Project proper began in 1942, and the letter's direct effect is debated; Einstein's 'great mistake' remark is known from Linus Pauling's 1954 diary and is quoted with his stated justification. Poem rewritten in Szilárd's voice. Date annotated; region narrowed to Peconic, Long Island, and Washington.",
+  "check": [
+   "Whether Szilárd's first visit was 12 or 16 July 1939 (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Szilárd's voice: the drive to Peconic, Einstein in slippers, the German uranium embargo, the drafted words about bombs of a new type, the long wait for delivery, and the unease of having asked for it; the traveler and the irony epigram removed.",
+  "original_sha256": "667e629b9ab83b6e455872e25e041a0eb8e225b26f2175a1fb708c88a69a52fb",
+  "reviewed": "2026-12-09"
+ },
+ "3525": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (premiere 15 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Loew's Grand Theatre, Atlanta, Georgia, USA"
+    },
+    "description": {
+     "original": "Gone with the Wind premieres in 1939 — the traveler sits in Atlanta for the premiere and calls it magnificent craft wrapped around a lie about the Old South.",
+     "corrected": "On 15 December 1939 Gone with the Wind premieres in segregated Atlanta, a lavish epic that romanticises slavery and the Old South; its Black actors are barred from the premiere."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Epic of the South",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Lost Cause story was told by the defeated side's heirs, not 'the victors' grandchildren'; the Black cast was barred from the segregated premiere; 'most successful film ever' is an inflation-adjusted estimate and hedged; running time nearly four hours with intermission. Poem rewritten from a Black usher. Date annotated; region narrowed to Atlanta.",
+  "check": [
+   "Whether McDaniel's picture was removed from the Atlanta souvenir programme (widely reported)",
+   "Crowd size at the Atlanta parade (often given as 300,000)",
+   "Final production cost (about $3.85 to $4.25 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Black usher in Atlanta: the searchlights, the stars arriving, the cast members who could not come, the picture of slavery on the screen, the gorgeous craft, and his own grandmother's memories of bondage; the traveler and the 'victors' line corrected and removed.",
+  "original_sha256": "69382f331c020c7986734bb0d2eb69b42a6a7b5624ff98071ca33e798b4dd946",
+  "reviewed": "2026-12-09"
+ },
+ "3526": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (Hollywood premiere 15 August; general release 25 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Metro-Goldwyn-Mayer, Culver City, and theatres across the USA"
+    },
+    "description": {
+     "original": "The Wizard of Oz enchants America in 1939 — the traveler watches the theater gasp as the screen turns to Technicolor; television later makes it immortal.",
+     "corrected": "In August 1939 MGM releases The Wizard of Oz, with Judy Garland singing Over the Rainbow as the film bursts from sepia into Technicolor; annual television showings later make it a classic."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Over the Rainbow",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the film did not simply flop; it earned about $3 million on first release but only showed a profit after the 1949 reissue; first TV broadcast was 1956, annual from 1959; directed chiefly by Victor Fleming with others uncredited; the traveler's 'I still get chills' removed. Poem rewritten from a Kansas farm girl. Date annotated; region narrowed.",
+  "check": [
+   "Box office figure for the first release (about $3 million)",
+   "Date of the earliest regional opening (August 1939)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Kansas farm girl at the pictures: the dust and drought at home, the brown-and-white farm on screen, the door opening into colour, the song, and the ride home to her own grey farm, which she finds she loves; the traveler and the 'lullaby' line removed.",
+  "original_sha256": "588a8b3091136f3540c4959f6ef17226d62cc45c62c6cbed49ab8a0587cda20c",
+  "reviewed": "2026-12-09"
+ },
+ "3527": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (27 August)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Heinkel airfield, Rostock-Marienehe, Germany"
+    },
+    "description": {
+     "original": "The Heinkel He 178 makes the first jet flight in 1939 — the traveler stands on the airfield and notes technology doesn't check its sponsors.",
+     "corrected": "On 27 August 1939 the Heinkel He 178, powered by Hans von Ohain's engine, makes the first flight by a jet aircraft at Rostock-Marienehe, Germany."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Jet Age Dawns",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Whittle's independent work in Britain noted, so 'the jet age dawned in Nazi Germany, of all places' qualified; air ministry indifference was real at the autumn 1939 demonstration; a possible earlier short hop noted. Poem rewritten from a Heinkel mechanic. Date annotated; region narrowed to Rostock-Marienehe.",
+  "check": [
+   "Length of the first flight (about six minutes)",
+   "Whether a hop occurred on 24 August",
+   "Reported bird ingestion on the first flight"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Heinkel ground mechanic: the dawn on the Baltic, the plane with no propeller, the rising shriek, the pilot's laugh after landing, the bird strike story, the celebration, and the war beginning days later; the traveler and the sponsors epigram removed.",
+  "original_sha256": "c2b1deb3cde4ded34ac63a0adfd7fa9668b92605e35128b9b6ed4d6b24c6b5e6",
+  "reviewed": "2026-12-09"
+ },
+ "3528": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (tethered 14 September 1939; first free flight 13 May 1940)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Vought-Sikorsky plant, Stratford, Connecticut, USA"
+    },
+    "description": {
+     "original": "Sikorsky's VS-300 makes the first free helicopter flight in 1939 — the traveler watches in Connecticut as the oldest dream, straight up, finally works.",
+     "corrected": "On 14 September 1939 Igor Sikorsky makes the first tethered flight of his VS-300 helicopter at Stratford, Connecticut; its first free flight follows on 13 May 1940."
+    }
+   },
+   "reason": "Date annotated with the tethered (1939) and first free (1940) flights; region narrowed; short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Helicopter Flies Free",
+  "fit": "minor",
+  "notes": "Corrections: the September 1939 flight was tethered; the first free flight was 13 May 1940 (the original says first free flight 1939); it was not the first helicopter (Focke's Fw 61 flew in 1936); 'airliners for the Tsar' corrected to the large four-engined aircraft built in Russia; 'rescue millions' hedged. The title is kept and the poem moves from the tethered hop to the free flight. Date annotated with both flights; region narrowed to Stratford.",
+  "check": [
+   "Duration of the first tethered hop (about 10 seconds)",
+   "Length of the May 1941 endurance flight (about 1 hour 32 minutes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young engineer holding a tether rope: the frame of tubes, the old man in his hat, the shaking hops on cables, the rebuilding over winter, and the spring day the ropes came off; the traveler and the 'first free flight 1939' error removed.",
+  "original_sha256": "b1f0f95e555621197de3ca31ecd08ad15d90e61b64060ac1a45795703343d5ab",
+  "reviewed": "2026-12-09"
+ },
+ "3529": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (cover date May; on sale in spring)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York, USA"
+    },
+    "description": {
+     "original": "Batman debuts in Detective Comics in 1939 — the traveler buys the issue and says Superman was what we wished we were; Batman was what we feared we'd become.",
+     "corrected": "In spring 1939 Detective Comics #27 introduces the Bat-Man, credited to Bob Kane but shaped by the uncredited writer Bill Finger."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Dark Knight Debuts",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the title 'Dark Knight' and 'world's greatest detective' are later epithets; Bill Finger was uncredited at the time (credited from 2015); the first plot followed a Shadow story; Batman carried a gun in early tales. Poem rewritten in Finger's voice. Date annotated; region narrowed to New York.",
+  "check": [
+   "Exact on-sale date of Detective Comics #27"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Bill Finger's voice: Kane's first red sketch, the changes Finger suggested, the borrowing from the Shadow, the byline without his name, and the first reader he watches on the subway; the traveler and the Superman contrast couplet removed.",
+  "original_sha256": "0344297a099c57e930afb7de81f729f53298208dabe23dbbaac8d50e522e27b9",
+  "reviewed": "2026-12-09"
+ },
+ "3530": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1939 CE",
+     "corrected": "1939 CE (airmail 20 May; first passengers 28 June; northern route 8 July)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Port Washington, New York, to Southampton by way of Newfoundland and Ireland, and to Lisbon and Marseille (North Atlantic)"
+    },
+    "description": {
+     "original": "Pan Am's Yankee Clipper begins transatlantic passenger flights in 1939 — the traveler boards the flying boat and calls it the most romantic airliner ever built.",
+     "corrected": "In 1939 Pan American's Boeing 314 Clippers begin the first scheduled transatlantic air services: airmail from 20 May, the first paying passengers on 28 June and the northern route to Southampton on 8 July."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Clipper Crosses",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first transatlantic paying passengers flew on the Dixie Clipper (28 June 1939) by the southern route; the Yankee Clipper opened airmail (20 May) and northern passenger service (8 July); 'twenty-eight hours' replaced by a hedged day and a half with stops; 'most romantic airliner ever built' kept as opinion. Poem rewritten from a Pan Am steward. Date annotated; region narrowed.",
+  "check": [
+   "Total northern route journey time on 8 July 1939",
+   "Passenger count on the first northern flight"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Pan Am steward on the northern route: the take-off from the bay, the dining salon with linen and silver, the passengers in berths, the ice and fog off Newfoundland, landing at Foynes and Southampton, and the war soon closing the route; the traveler and the closing verdict removed.",
+  "original_sha256": "5055215b8e67a38203ca29ef087f0f6295240d4c228c6d6bdc40eb33d9a51811",
+  "reviewed": "2026-12-09"
+ },
+ "3531": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (26 May to 4 June)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Dunkirk and its beaches, France, and the English Channel to Dover"
+    },
+    "description": {
+     "original": "The Dunkirk evacuation saves 338,000 men in 1940 — the traveler stands on the beaches and calls the flotilla of little ships the people's navy.",
+     "corrected": "From 26 May to 4 June 1940 about 338,000 Allied soldiers are evacuated from Dunkirk, most from the harbour mole on large ships, with hundreds of little ships ferrying men from the beaches."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Miracle of Dunkirk",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: most men left from the mole on destroyers and large ships, with the little ships mainly ferrying from the beaches; vessel numbers vary (about 800 to over 900); the French rearguard and captured French troops noted. Poem rewritten from a Thames boatman. Date annotated; region narrowed to Dunkirk and the Channel.",
+  "check": [
+   "Number of vessels involved (sources differ)",
+   "Exact British and Allied split of the 338,226"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Thames boatman: the Admiralty call for small craft, the crossing, the black smoke of the oil tanks, the lines of men wading out, the ferrying to the destroyers, the dead in the water, and coming home to cheering he does not trust; the traveler and the 'people's navy' slogan removed.",
+  "original_sha256": "81420a92477c11bc144d3210717ba056e28da1be0a0d31a32af79823d4b1342a",
+  "reviewed": "2026-12-09"
+ },
+ "3532": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (Paris entered 14 June; armistice 22 June)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, Bordeaux and Compiègne, France; London (de Gaulle's broadcast)"
+    },
+    "description": {
+     "original": "France surrenders in June 1940 — the traveler is in Paris as the Germans march in, and hears de Gaulle in London say France lost a battle, not the war.",
+     "corrected": "German troops enter Paris on 14 June 1940; Pétain asks for an armistice, signed at Compiègne on 22 June, while de Gaulle in London calls on the French to fight on."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "France Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the phrase 'France has lost a battle, not the war' is from de Gaulle's London poster of summer 1940, not the 18 June broadcast itself; the armistice was signed 22 June at Compiègne; 'six weeks' is accurate as roughly five to six weeks. Poem rewritten from a Paris concierge. Date annotated; region narrowed to Paris, Bordeaux, Compiègne and London.",
+  "check": [
+   "Exact date the German flag was raised on the Arc de Triomphe and Eiffel Tower"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris concierge: the empty city after the exodus, the grey columns down the avenue, the flag on the arch, Pétain's voice on the radio asking for an end to the fighting, and a young man in the courtyard who heard London; the traveler and the slogan misattribution removed.",
+  "original_sha256": "a6ab09013369f504d3e9b42429932fd1a3e3184e2598d473f9a6386484f74254",
+  "reviewed": "2026-12-09"
+ },
+ "3533": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (10 July to 31 October, by the British dating)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Skies over southern England, especially Kent and the Channel coast"
+    },
+    "description": {
+     "original": "The RAF holds the skies in the Battle of Britain — the traveler stands on the Kentish hills watching the Few, and weeps for the ones who didn't come back.",
+     "corrected": "From July to October 1940 RAF Fighter Command, guided by radar, defeats the Luftwaffe's attempt to win the skies over Britain, and Hitler postpones his invasion."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Few",
+  "fit": "fits",
+  "notes": "Fits its era. Light checks: Churchill's line quoted correctly as spoken on 20 August 1940; the number of the Few (about 2,900) and of those killed (about 544) hedged; British and German start dates differ. Poem rewritten from a WAAF plotter, showing radar and control rather than a lone watcher. Date annotated; region narrowed to southern England.",
+  "check": [
+   "Exact count of airmen awarded the Battle of Britain clasp"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a WAAF plotter in a sector operations room: the table map, the long croupier's rake, raids marked forty-plus, squadrons scrambled, the board of lights, the pilots she knows by call-sign, and the blank where one stops answering; the traveler on the hills and his tears replaced by her own steadiness.",
+  "original_sha256": "06bb99f97edd0c69175093de9034d9a7c19c4d1516c32bcbb005624b7a3d23d0",
+  "reviewed": "2026-12-09"
+ },
+ "3534": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 to 1941 CE (7 September 1940 to 11 May 1941)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London and other British cities"
+    },
+    "description": {
+     "original": "The Blitz bombs London night after night in 1940 — the traveler walks the burning streets and says the bombing was meant to break London; it made London.",
+     "corrected": "From 7 September 1940 to May 1941 German bombers strike London and other British cities in the Blitz, killing over 40,000 civilians."
+    }
+   },
+   "reason": "Date widened to 1940 to 1941 to cover the whole Blitz; region widened to London and other British cities; short description rewritten.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Blitz",
+  "fit": "fits",
+  "notes": "Fits its era. Light checks: casualty and housing figures hedged; Underground shelter use was at first resisted by the government; 'the humour in the rubble' balanced with fear and class anger recorded by Mass-Observation. Poem rewritten from an East End warden. Date widened to 1940 to 1941 to cover the whole Blitz; region widened to London and other British cities.",
+  "check": [
+   "Peak Underground shelter count (about 177,000 in late September 1940)",
+   "Exact London death toll in the Blitz"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an East End air-raid warden: the docks burning on the first Saturday, the nightly sirens, digging in rubble, the Underground crowds, the jokes and the anger, and the morning milk round; the traveler and the closing epigram removed.",
+  "original_sha256": "016d2f8e979d42b48b2a5f25ba6f18a659d4f6d38995b2c4f75d912cbd374676",
+  "reviewed": "2026-12-09"
+ },
+ "3535": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (28 October; Greek counter-offensive November to December)"
+    },
+    "region": {
+     "original": "Greece",
+     "corrected": "Epirus and the Pindus mountains, Greece, and southern Albania"
+    },
+    "description": {
+     "original": "Mussolini invades Greece in 1940 and the Greeks throw him back — the traveler is in the Pindus mountains for the Axis's first defeat; some say the delay cost Germany Moscow.",
+     "corrected": "On 28 October 1940 Greece rejects Mussolini's ultimatum, remembered as 'Ochi' (No), and its army drives the invading Italians back into Albania."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Greece Says No",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Metaxas's reply was reportedly in French, 'Ochi' is the popular summary; 'the whole nation said it as one' kept as the national feeling but with Metaxas's dictatorship noted; 'first Axis defeat' hedged; the Barbarossa-delay claim is disputed and most historians judge its effect small. Poem rewritten from an Epirus village woman. Date annotated; region corrected to Epirus, the Pindus and southern Albania.",
+  "check": [
+   "Exact wording of Metaxas's reply",
+   "Greek battle deaths in Albania (about 13,000 to 14,000 cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a village woman of Epirus carrying ammunition: the bells and the news at dawn, the mules and the snow, the young soldiers, the songs on the radio mocking the Duce, and the Italian prisoners coming down; the traveler and the 'history said thank you' line removed.",
+  "original_sha256": "bfec559a407efdd8d5c4e6d940ea15f7c00eaff053f0e9986dd8f0403763f009",
+  "reviewed": "2026-12-09"
+ },
+ "3536": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (opened May; Speedee system 1948)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "San Bernardino, California, USA"
+    },
+    "title": {
+     "original": "The Golden Arches Begin",
+     "corrected": "Before the Golden Arches"
+    },
+    "description": {
+     "original": "The McDonald brothers open their first restaurant in San Bernardino in 1940 — the traveler eats there and calls the Speedee Service System fast food's big bang.",
+     "corrected": "In May 1940 Richard and Maurice McDonald open a carhop barbecue drive-in in San Bernardino, California; their fast-food Speedee system comes in 1948 and the golden arches in 1953."
+    }
+   },
+   "reason": "Retitled Before the Golden Arches (the 1940 drive-in predates the Speedee system of 1948 and the golden arches of 1953); date annotated; region narrowed; short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Before the Golden Arches",
+  "fit": "misfit",
+  "notes": "Misfit in the original, fixed by rewriting the poem: the 1940 restaurant was a conventional carhop barbecue drive-in, and the Speedee Service System, the core of the original poem, dates from December 1948; the golden arches date from 1953; 'fast food's big bang' overstates (White Castle from 1921). Retitled Before the Golden Arches (was The Golden Arches Begin). Dating disputes (1937, 1940, 1948, 1955) set out in context. Region narrowed to San Bernardino.",
+  "check": [
+   "Exact opening date (15 May 1940 traditional)",
+   "Number of items on the 1940 menu (about 25)",
+   "Shape and appearance of the 1940 stand"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a teenage carhop at the 1940 barbecue drive-in: the octagonal stand, the cars and the boys, the barbecue smoke, the brothers working the grill, the tips, and a hint of their restless wish to do it faster; the anachronistic Speedee system, golden arches and 'billions served' moved into the description, and the traveler removed.",
+  "original_sha256": "dac9ccded0c6075b0b2fecd5c6c18056835d439bec4a5af20c066611cfc24ec9",
+  "reviewed": "2026-12-09"
+ },
+ "3537": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (released 27 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Leon Schlesinger Productions, Hollywood, California, USA"
+    },
+    "description": {
+     "original": "Bugs Bunny debuts in 1940 — the traveler watches A Wild Hare and calls him the Depression's survivor as cartoon: cool when the world wasn't.",
+     "corrected": "On 27 July 1940 Tex Avery's cartoon A Wild Hare introduces the rabbit soon named Bugs Bunny, voiced by Mel Blanc, who greets Elmer Fudd with 'What's up, Doc?'"
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "What's Up, Doc?",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'eighty years on' is the traveler's later voice and removed; Bugs's debut is debated (1938 prototype versus A Wild Hare); the name Bugs Bunny came on screen in 1941; wartime racist shorts noted. Poem rewritten from an ink-and-paint artist. Date annotated; region narrowed to Hollywood.",
+  "check": [
+   "Whether A Wild Hare was released 27 July 1940 (standard date)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an ink-and-paint artist at the studio: tracing cels at the light table, the grey rabbit with the carrot, Tex Avery's laugh, the preview audience roaring at the first line, and the hard times outside; the traveler and 'eighty years on' removed.",
+  "original_sha256": "c2878bcd55116c91cb02efd2e40d2765e96199deefb1175311a07aec8667febd",
+  "reviewed": "2026-12-09"
+ },
+ "3538": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (attacked 20 August; died 21 August)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Coyoacán, Mexico City, Mexico"
+    },
+    "description": {
+     "original": "A Soviet agent murders Trotsky with an ice axe in Mexico City in 1940 — the traveler is in Coyoacán and says exile is no protection from history.",
+     "corrected": "On 20 August 1940 the Soviet agent Ramón Mercader strikes Leon Trotsky with an ice axe at his house in Coyoacán, Mexico City; Trotsky dies the next day."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Ice Axe",
+  "fit": "fits",
+  "notes": "Fits its era. Light checks: Trotsky died on 21 August, the day after the attack; the weapon was a cut-down ice axe (the original's 'alpenstock' left out); 'the revolution's co-leader' kept as 'leader with Lenin'. Poem rewritten from a young guard. Date annotated; region narrowed to Coyoacán.",
+  "check": [
+   "Hour of the attack (about 5:30 pm)",
+   "Mercader's sentence date (1943)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young American guard at the house: the raised walls and watchtowers after the May raid, the old man feeding his rabbits, the visitor with the raincoat on a hot day, the cry from the study, and the death next evening; the traveler and the closing moral removed.",
+  "original_sha256": "bcbc865e74db0d266e598a96f6517634f71c7a81017db9eadc4d1f3b87c78d7e",
+  "reviewed": "2026-12-09"
+ },
+ "3539": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1940 CE",
+     "corrected": "1940 CE (northern Indochina, September 1940; southern Indochina, July 1941)"
+    },
+    "region": {
+     "original": "Vietnam",
+     "corrected": "Tonkin and Haiphong (northern Vietnam), French Indochina; Saigon in 1941"
+    },
+    "description": {
+     "original": "Japan occupies French Indochina in 1940 — the traveler watches the troops land and says the road to Pearl Harbor ran through Saigon; the American oil embargo was the noose.",
+     "corrected": "In September 1940 Japanese troops move into northern French Indochina; their occupation of the south in July 1941 brings the American oil embargo that pushes Japan toward war."
+    }
+   },
+   "reason": "Date annotated; region corrected; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Japan Moves South",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 1940 move was into northern Indochina (Tonkin and Haiphong); Saigon and the south were occupied in July 1941, and the US oil embargo followed that second step, not the first; 'domino' is a 1950s term and removed; how far the embargo made war inevitable is debated. Poem rewritten from a Vietnamese railway clerk. Date annotated with both stages; region corrected from Vietnam to Tonkin and Haiphong, with Saigon in 1941.",
+  "check": [
+   "Size of the Japanese force allowed under the 22 September agreement (about 6,000 cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Vietnamese railway clerk at Haiphong: the trains to Kunming stopped, the French officers saluting the Japanese, the landing on the beach, the shared masters, and the news a year later of Saigon and the oil; the traveler and the domino and Saigon anachronisms removed.",
+  "original_sha256": "c2cda70b2ce486492210893cabc277c16fb66be806fba185b19cf4de8f75c1e0",
+  "reviewed": "2026-12-09"
+ },
+ "3540": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (from 22 June)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "The Soviet western frontier from the Baltic to the Black Sea (now Lithuania, Belarus, Ukraine and Russia)"
+    },
+    "description": {
+     "original": "Three million Germans invade Russia in June 1941 — the traveler stands on the frontier at dawn and calls Barbarossa the war's hinge and Germany's doom.",
+     "corrected": "On 22 June 1941 Germany and its allies invade the Soviet Union in Operation Barbarossa, the largest land invasion in history and the start of a war of annihilation."
+    }
+   },
+   "reason": "Date annotated; region corrected; short description rewritten to match the corrected entry.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Barbarossa",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: troop numbers hedged (about three million Germans plus allies); 'the road to Moscow open' simplified; the moment of Germany's 'doom' is disputed and set out with the main views; Stalin's reported collapse is debated; the original 'Russia' widened to the Soviet frontier. Poem rewritten from a Soviet border guard at Brest. Date annotated; region corrected.",
+  "check": [
+   "Front length (about 2,900 km often cited)",
+   "Number of Soviet aircraft destroyed on 22 June (estimates vary, often about 1,200)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Soviet border guard at Brest: the short summer night, the freight trains that kept crossing west with grain, the orders not to provoke, the guns at dawn, the fortress fighting on, and Molotov's voice at noon on the radio; the traveler and the hindsight verdict removed.",
+  "original_sha256": "c35838a75e6ac74e4b6212b922b900d949e0ac603e97804104427f69248a9263",
+  "reviewed": "2026-12-09"
+ },
+ "3541": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (7 December)"
+    },
+    "region": {
+     "original": "Hawaii, USA",
+     "corrected": "Pearl Harbor, Oahu, Territory of Hawaii, USA"
+    },
+    "description": {
+     "original": "Japan attacks Pearl Harbor on December 7, 1941 — the traveler is on Oahu that Sunday morning and hears Roosevelt's infamy speech the next day.",
+     "corrected": "On 7 December 1941 Japanese carrier aircraft attack the US Pacific Fleet at Pearl Harbor, killing about 2,400 Americans; Roosevelt calls it a date which will live in infamy."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "A Date Which Will Live in Infamy",
+  "fit": "fits",
+  "notes": "Fits its era. Light checks: death toll about 2,400 (2,403 often cited), Arizona 1,177; Hawaii was then a US territory; Malaya landing came shortly before Pearl Harbor; foreknowledge theories rejected by most historians. Poem rewritten from a sailor's wife on Oahu. Date annotated; region narrowed.",
+  "check": [
+   "Exact time the first bombs fell (about 7:55 am)",
+   "Number of US aircraft destroyed (about 188)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sailor's wife in a cottage above the harbour: the Sunday quiet, planes with red circles, the Arizona's explosion, the black smoke, waiting for her husband, and Roosevelt's voice on the radio the next day; the traveler and the slogan lines removed.",
+  "original_sha256": "bb48b8a07e83742668fe274162c3e702177ba9fb044c1642e205f6c71770e431",
+  "reviewed": "2026-12-09"
+ },
+ "3542": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 to 1944 CE (8 September 1941 to 27 January 1944)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Leningrad (now Saint Petersburg), Soviet Union"
+    },
+    "description": {
+     "original": "The siege of Leningrad begins in 1941 — 900 days of hunger, and the traveler walks the winter streets where a million died and the city refused to die.",
+     "corrected": "From 8 September 1941 to 27 January 1944 German and Finnish forces besiege Leningrad, and hundreds of thousands of its people die, most of them from starvation."
+    }
+   },
+   "reason": "Date widened to 1941 to 1944 to cover the whole siege; region narrowed; short description rewritten.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Siege Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the siege lasted 872 days (popularly 900); deaths disputed (about 632,000 Soviet figure; later estimates 800,000 to over a million); 'they ate each other' generalised the cannibalism cases (about 2,000 NKVD arrests) and is reworded; the Seventh Symphony was performed in the city in August 1942, after the Kuibyshev premiere. Poem rewritten from a schoolteacher's diary. Date widened to 1941 to 1944; region narrowed to Leningrad.",
+  "check": [
+   "Population trapped at the start (2.5 to 3 million estimates)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Leningrad schoolteacher's winter diary: the bread ration weighed on a scale, water carried from the Neva, the bodies on children's sledges, the metronome on the radio, the burning of books for heat, and the hope of the ice road; the symphony moved into the description and the traveler removed.",
+  "original_sha256": "94de8c076c219f17905b706863b323896be11cabdafc1e49a23fbddc2a705bc3",
+  "reviewed": "2026-12-09"
+ },
+ "3543": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1940 to 1941 CE (speech 29 December 1940; Lend-Lease Act 11 March 1941)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C.; Detroit and Willow Run, Michigan; American shipyards, USA"
+    },
+    "description": {
+     "original": "America becomes the arsenal of democracy in 1941 — the traveler tours Willow Run and says the war was won in the factories before it was won in the field.",
+     "corrected": "In December 1940 Roosevelt calls for America to be the arsenal of democracy, and the Lend-Lease Act of March 1941 sends arms to Britain and later the Soviet Union as factories convert to war production."
+    }
+   },
+   "reason": "Date widened to 1940 to 1941 (speech and Lend-Lease Act); region narrowed; short description rewritten.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Arsenal of Democracy",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Willow Run was under construction in 1941 (first bombers 1942, peak 1944), so a 1941 tour of it is anachronistic; women riveters mainly from 1942; Liberty ships outpaced U-boat sinkings only from about 1943; the decisiveness of production is debated. Poem rewritten from a Detroit autoworker at the tank arsenal. Date widened to 1940 to 1941; region narrowed to Washington, Detroit and Willow Run.",
+  "check": [
+   "Date of the first tank completed at the Detroit Tank Arsenal (April 1941)",
+   "Willow Run groundbreaking date (April 1941)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Detroit autoworker: Roosevelt's fireside voice at Christmas, the new tank arsenal in the cornfields, the first tank driven out in April, the farmland at Willow Run being cleared, the argument over war in the union hall, and the furnaces lit; the traveler and the anachronisms removed.",
+  "original_sha256": "17ec794f6045f8c64cb663b7ecdd3da5f0da20f935704adda86b741e7aa4b70d",
+  "reviewed": "2026-12-09"
+ },
+ "3544": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (29 to 30 September)"
+    },
+    "region": {
+     "original": "Ukraine",
+     "corrected": "Babyn Yar (Babi Yar) ravine, Kyiv, Ukraine (then under German occupation)"
+    },
+    "description": {
+     "original": "The Nazis murder 34,000 Jews at Babi Yar in two days in 1941 — the traveler stands at the ravine and says the earth remembers; he remembers.",
+     "corrected": "On 29 and 30 September 1941 German units shoot 33,771 Jews of Kyiv at the ravine of Babi Yar, one of the largest massacres of the Holocaust."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Ravine",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 33,771 is the figure from the Einsatzgruppe report for 29-30 September; total victims at the site through 1943 estimated about 70,000 to over 100,000; 'the single largest massacre of the war's first years' softened to one of the largest massacres of the Holocaust; 'the ravine is a park now' replaced by the memorial history. Poem rewritten from a Kyiv neighbour, not from the edge of the ravine. Date annotated; region narrowed to Babyn Yar, Kyiv.",
+  "check": [
+   "Total estimated victims at Babi Yar 1941-1943"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a non-Jewish neighbour in Kyiv: the posted order, the old couple downstairs packing warm clothes, the long procession toward the cemeteries, the rumours of a train, the sound of shooting from the ravine, and the silence of the empty flats; the traveler's presence at the ravine removed so the voice witnesses only what a neighbour could.",
+  "original_sha256": "725412354887e9f2d33cf93b2e04937461645751b0ae9aa54a38c92ed8ed5150",
+  "reviewed": "2026-12-09"
+ },
+ "3545": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (meeting 9 to 12 August; statement issued 14 August)"
+    },
+    "region": {
+     "original": "Atlantic",
+     "corrected": "Placentia Bay, off Argentia, Newfoundland"
+    },
+    "description": {
+     "original": "Roosevelt and Churchill sign the Atlantic Charter off Newfoundland in 1941 — the traveler is there for the hymns across the water; the colonized world heard it and remembered.",
+     "corrected": "In August 1941 Roosevelt and Churchill meet aboard warships in Placentia Bay, Newfoundland, and issue the Atlantic Charter, a joint statement of war aims that was never actually signed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Charter",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Charter was a joint press statement and was never signed (the original says 'signed'); the meeting was 9-12 August and the statement issued 14 August; Churchill's 9 September exclusion of the Empire noted; the Prince of Wales was sunk in December 1941. Poem rewritten from a Royal Navy sailor at the church service. Date annotated; region narrowed to Placentia Bay, Newfoundland.",
+  "check": [
+   "Full list of hymns at the 10 August service"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Royal Navy sailor on the Prince of Wales: the grey American cruiser across the water, the two leaders side by side, the mixed ranks of sailors sharing hymn sheets, the words about freedom read later in the papers, and the ship's fate foreshadowed only by the sea; the traveler and the 'signed at sea' error removed.",
+  "original_sha256": "35dd44048a235785bdd316c7f9a9086283e4c6b5ab7e2abe12cb9a10208ab4eb",
+  "reviewed": "2026-12-09"
+ },
+ "3546": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (squadron activated 22 March; first class began 19 July)"
+    },
+    "region": {
+     "original": "Alabama, USA",
+     "corrected": "Tuskegee Institute and Tuskegee Army Air Field, Alabama, USA"
+    },
+    "description": {
+     "original": "The Tuskegee Airmen begin training in 1941 — the traveler watches at Tuskegee and says they earned the Double V; America paid only one.",
+     "corrected": "In 1941 the Army activates the 99th Pursuit Squadron and the first Black aviation cadets begin training at Tuskegee, Alabama, the start of the Tuskegee Airmen."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Red Tails",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'never lost a bomber to enemy fighters' is a myth corrected by the 2006 Air Force study (losses fewer than average but not zero); the Double V campaign began in February 1942; the red tails date from 1944; 'own the skies over Europe' rephrased. Poem rewritten from a first-class cadet in 1941. Date annotated; region narrowed to Tuskegee.",
+  "check": [
+   "Number of pilots trained at Tuskegee (about 992 commonly cited)",
+   "Number of bombers lost while escorted (Haulman: 27 cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a cadet in the first class: the red Alabama clay, the biplane trainers, the instructors who expected failure, Chief Anderson and the First Lady's flight remembered, the washouts, the town's segregation outside the gate, and the wish to show them; the traveler and the 'never lost a bomber' claim removed.",
+  "original_sha256": "a1e1f5d8126cc6ed6322a82e8c1be27fbafc3f732cf4b677fbc70139e634727f",
+  "reviewed": "2026-12-09"
+ },
+ "3547": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (premiere 1 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Palace Theatre, New York, and RKO, Hollywood, USA"
+    },
+    "description": {
+     "original": "Citizen Kane premieres in 1941 — the traveler sits in the theater as the 25-year-old Welles reinvents cinema; Hearst tried to kill it, the critics worshipped it.",
+     "corrected": "On 1 May 1941 Orson Welles's Citizen Kane premieres in New York despite William Randolph Hearst's opposition; it loses money at first and later becomes a landmark of cinema."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Greatest Film",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Citizen Kane topped the Sight and Sound poll from 1962 to 2002 but not 'every poll, every decade' (Vertigo replaced it in 2012); screenplay authorship debated (Kael versus Carringer); Mayer's offer to buy the negative is reported, not certain; 'most famous MacGuffin' kept only as later critical language and removed from the poem. Poem rewritten from a small-town projectionist. Date annotated; region narrowed to New York and Hollywood.",
+  "check": [
+   "Size of Mayer's reported offer (about $805,000)",
+   "First-release loss figure (about $150,000 to $160,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a small-town projectionist: the film the chain was afraid to book, threading the reels, the newsreel opening, the deep shadows and ceilings, the half-empty house, a few people who stay seated after the end, and the burning sled; the traveler and the later 'greatest film' poll claims removed.",
+  "original_sha256": "05ed5b106badf22fbfc58d53813f2bccf147c43a871644cf777c3e1bf180ac30",
+  "reviewed": "2026-12-09"
+ },
+ "3548": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (12 February to 15 March)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Radcliffe Infirmary and Sir William Dunn School of Pathology, Oxford, England"
+    },
+    "description": {
+     "original": "Florey's team proves penicillin in a dying policeman in 1941 — the traveler stands in the Oxford ward; they ran out and he relapsed, but the proof carried to Normandy's beaches.",
+     "corrected": "From February 1941 Oxford doctors treat police constable Albert Alexander with penicillin; he improves but dies when the drug runs out, proving it works in humans."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Wonder Drug Proves Itself",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the policeman, Albert Alexander, was not saved (he improved, then died on 15 March 1941 when the drug ran out), so 'saved a dying policeman' is corrected; the rose-thorn origin of his infection is traditional and questioned; D-Day dose figures hedged. Poem rewritten from a ward nurse. Date annotated; region narrowed to Oxford.",
+  "check": [
+   "Number of D-Day doses (2.3 million often cited)",
+   "Cause of Alexander's original wound"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a ward nurse: the dying constable, the yellow drug in small bottles, his fever breaking, the bottles of urine carried by bicycle to the laboratory, the supply running out, the relapse and death, and the first child who lived; the traveler and the Normandy line moved into the description.",
+  "original_sha256": "0014d3161d0fb0b18f4e72c7ec5a5341ee353f6ab29b25485b0e22080a85ab6e",
+  "reviewed": "2026-12-09"
+ },
+ "3549": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1941 CE",
+     "corrected": "1941 CE (carving 4 October 1927 to 31 October 1941)"
+    },
+    "region": {
+     "original": "South Dakota, USA",
+     "corrected": "Mount Rushmore, Black Hills, near Keystone, South Dakota, USA"
+    },
+    "description": {
+     "original": "Mount Rushmore is finished in 1941 — the traveler stands in the Black Hills and says the faces are magnificent and the history is complicated; granite remembers what men forget.",
+     "corrected": "On 31 October 1941 work stops on Mount Rushmore after fourteen years, leaving four presidents' faces in granite on a mountain sacred to the Lakota in the Black Hills."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Faces in the Mountain",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: work ended on 31 October 1941 with the design unfinished (no figures to the waist, Hall of Records incomplete); Gutzon Borglum died in March 1941 and his son finished; 'the Lakota call it stolen land — and they're right' replaced by the 1980 Supreme Court ruling that the taking was unlawful; Borglum's Klan ties noted. Poem rewritten from a local driller who hears the Lakota name for the mountain from an old Lakota beadwork seller. Date annotated; region narrowed.",
+  "check": [
+   "Current size of the Black Hills award trust fund",
+   "Range of carvers' hourly wages"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a local driller in the final season: the bosun's chair and the jackhammer, the Depression ranch lost, an old Lakota man's name for the rock and the broken treaty, the four faces, the boss's death and the money running out; the traveler and the closing epigram removed.",
+  "original_sha256": "888260fb1ad36a91615c66fe055ce797e1bb64e4c26d4036ccd89c473153ac5f",
+  "reviewed": "2026-12-09"
+ },
+ "3550": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (20 January)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Villa at Am Grossen Wannsee 56-58, Berlin, Germany"
+    },
+    "description": {
+     "original": "Nazi officials plan the Final Solution over lunch at Wannsee in 1942 — the traveler sits outside the lakeside villa and learns evil wears a suit and takes notes.",
+     "corrected": "On 20 January 1942 Reinhard Heydrich chairs the Wannsee Conference in Berlin, where fifteen officials coordinate the deportation and murder of Europe's Jews."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Wannsee Conference",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the meeting coordinated a genocide already under way rather than deciding it, and the decision's timing is debated (Browning, Gerlach); 'over lunch' softened to a meeting followed by refreshments; the eleven million figure is the minutes' own list, including Jews of Britain and neutral countries; 'fifteen men' and 'ninety minutes' confirmed. Poem rewritten in the voice of the surviving copy of the minutes. Date annotated; region narrowed to the Wannsee villa, Berlin.",
+  "check": [
+   "Whether a meal was served or only refreshments afterwards"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of copy sixteen of the minutes: the euphemisms, the table of eleven million, the polite disagreements about jurisdiction and mixed marriages, the request to start in Poland, the stamp 'Secret Reich Matter', and the prosecutor who found it in 1947; the traveler outside the villa removed.",
+  "original_sha256": "0a6d4296345bb19685673050d4895a495c3f8b6002cd33c44ea908254322b5fd",
+  "reviewed": "2026-12-09"
+ },
+ "3551": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (18 April)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Tokyo, Yokohama, Nagoya, Kobe and Osaka, Japan; launched from USS Hornet; crews came down in eastern China and the Soviet Far East"
+    },
+    "description": {
+     "original": "Doolittle's bombers strike Tokyo in April 1942 — the traveler watches the impossible launch from the Hornet; the damage was small, the message was huge.",
+     "corrected": "On 18 April 1942 sixteen B-25 bombers led by James Doolittle fly from the carrier Hornet to bomb Tokyo and other Japanese cities; Japan's reprisals in China kill vast numbers of civilians."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "Thirty Seconds Over Tokyo",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the Pacific war turned' overstates; the turn came at Midway, which the raid helped provoke; the Japanese reprisal campaign in Zhejiang and Jiangxi killed perhaps a quarter of a million Chinese (estimate uncertain); one crew landed in the Soviet Union; launch about 650 nautical miles out. Poem rewritten from a Chinese villager who helps a downed airman and then suffers the reprisals. Date annotated; region widened to Japan, the western Pacific and eastern China.",
+  "check": [
+   "Japanese death toll from the raid (about 50 often cited)",
+   "Chinese reprisal death toll (about 250,000, Chinese estimate)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chinese farmer's wife in Zhejiang: the plane coming down in the night rain, the tall wet foreigner who points at a word card, the village hiding him, guerrillas leading him away, and the Japanese soldiers who come afterwards; the traveler and the 'Pacific war turned' claim removed.",
+  "original_sha256": "182c80641b200a55f3b342dce08faac88e87ad51c44bfff4f83a977972456ab2",
+  "reviewed": "2026-12-09"
+ },
+ "3552": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (4 to 8 May)"
+    },
+    "region": {
+     "original": "Pacific",
+     "corrected": "Coral Sea, between north-eastern Australia, New Guinea and the Solomon Islands"
+    },
+    "description": {
+     "original": "The Battle of the Coral Sea in 1942 — the first naval battle fought entirely by aircraft, and the traveler says the battleship era ended without a battleship firing.",
+     "corrected": "From 4 to 8 May 1942 the Battle of the Coral Sea, the first fought entirely by carrier aircraft, turns back the Japanese invasion of Port Moresby at the cost of the USS Lexington."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Carriers Duel",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the battleship era ended without a battleship firing' overstates, since Pearl Harbor and the sinking of the Prince of Wales had already shown carrier air power; victory is debated (tactical Japanese, strategic American); the Lexington was scuttled after internal explosions; Shōhō was a light carrier. Poem rewritten from a Lexington sailor. Date annotated; region narrowed to the Coral Sea.",
+  "check": [
+   "Number of Lexington crew killed (about 216)",
+   "Ice cream story during the abandon-ship (widely reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sailor on the Lexington: the enemy never seen, the radar blips, the torpedo planes low on the water, the hits, the repairs that seemed to work, the explosion below decks from gasoline vapour, the orderly abandon-ship, and the destroyer's torpedoes sending her down; the traveler and the 'battleship era' line removed.",
+  "original_sha256": "8c7dc4c9af56c11c3061edbf8f956d25f9acb61c756f71fabf02596909bf5fe4",
+  "reviewed": "2026-12-09"
+ },
+ "3553": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (4 to 7 June)"
+    },
+    "region": {
+     "original": "Pacific",
+     "corrected": "Central Pacific, north-west of Midway Atoll"
+    },
+    "description": {
+     "original": "American carriers sink four Japanese carriers at Midway in 1942 — the traveler is there for the dive-bombers; five minutes, the most decisive in naval history.",
+     "corrected": "On 4 June 1942 American dive-bombers sink three Japanese carriers within minutes at Midway and a fourth later that day, a battle many historians see as the turning point of the Pacific war."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3514-3553 (delegated run)"
+  },
+  "title": "The Turning Tide",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: three carriers were hit within about six minutes; the Hiryū was hit later that afternoon; the 'five minutes' from launching story is Fuchida's and has been disproved (Parshall and Tully); 'never turned back' and 'most decisive' hedged as debated (Midway versus Guadalcanal). Poem rewritten from a dive-bomber radioman-gunner. Date annotated; region narrowed to the sea north-west of Midway Atoll.",
+  "check": [
+   "Exact time of the first dive-bomber hits (about 10:22 to 10:26 am local)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a rear-seat radioman of an Enterprise dive-bomber: the long search on low fuel, the destroyer's wake that showed the way, the yellow decks with planes spotted, the dive seen backwards from the rear seat, the carriers burning, the empty seats on the flight deck, and the torpedo squadrons who died first; the traveler and the 'five minutes' myth removed.",
+  "original_sha256": "7bd25ad12e55774f7f58017c63c9667512be077555f43ef7a1daa18d4f1734f1",
+  "reviewed": "2026-12-09"
  }
 }
