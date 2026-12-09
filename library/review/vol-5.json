@@ -25436,5 +25436,1275 @@
   "poem_change": "Rewritten from a rear-seat radioman of an Enterprise dive-bomber: the long search on low fuel, the destroyer's wake that showed the way, the yellow decks with planes spotted, the dive seen backwards from the rear seat, the carriers burning, the empty seats on the flight deck, and the torpedo squadrons who died first; the traveler and the 'five minutes' myth removed.",
   "original_sha256": "7bd25ad12e55774f7f58017c63c9667512be077555f43ef7a1daa18d4f1734f1",
   "reviewed": "2026-12-09"
+ },
+ "3554": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (Executive Order 9066, 19 February; removals from March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "West Coast of the USA: assembly centers such as Santa Anita, and ten camps from California to Arkansas"
+    },
+    "description": {
+     "original": "120,000 Japanese Americans are interned in desert camps in 1942 — the traveler stands at the assembly centers; the 442nd fought for the country that caged their families.",
+     "corrected": "After Executive Order 9066 of February 1942, about 120,000 people of Japanese ancestry, about two-thirds of them American citizens, are removed from the West Coast to assembly centers and ten camps; the courts, the 442nd Regimental Combat Team and the 1988 apology frame the later story."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Camps",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: not all ten camps were in the desert (Rohwer and Jerome were in the Arkansas delta); 'most decorated unit in the war' narrowed to the usual claim, most decorated for its size and length of service; '120,000' kept as about 120,000 (figures range slightly with how transfers are counted); terminology debate noted. Poem rewritten from a Nisei voice; the traveler and the 1988 hindsight lines moved to the description. Date annotated; region narrowed to the West Coast and the camps.",
+  "check": [
+   "Exact share of US citizens among those removed (usually given as about two-thirds)",
+   "Count of 'assembly centers' (usually given as fifteen to seventeen)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Nisei girl: the notice on the telephone pole, the sale of the family's things, the number tag, the horse stall at Santa Anita, the dust and the guard towers at Manzanar, the pledge of allegiance said behind barbed wire, and the brother who volunteers; the traveler, the anachronistic 1988 apology and the summary verdict removed.",
+  "original_sha256": "01a9782431229ba4e8e332255f0343afcf7a58e02a7eb986a4e2a92db08f1ea2",
+  "reviewed": "2026-12-09"
+ },
+ "3555": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (from 23 August; some date the battle from 17 July)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Stalingrad (now Volgograd), on the Volga, Soviet Union"
+    },
+    "description": {
+     "original": "The Germans reach Stalingrad in 1942 — the deadliest battle in history begins, and the traveler walks the rubble where two million fell; the furnace where the Wehrmacht burned.",
+     "corrected": "From August 1942 the German Sixth Army fights its way into Stalingrad on the Volga, and Chuikov's 62nd Army holds the river bank in months of street fighting, one of the bloodiest battles in history."
+    }
+   },
+   "reason": "Date annotated; region corrected (the original was a country or ocean too broad or out of period); short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The City on the Volga",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'hug the enemy, die where you stand' conflated Chuikov's close-combat tactic with Stalin's Order No. 227; 'deadliest battle in history' hedged (one of the bloodiest; depends on counting); 'two million casualties' given as a range of about 1.5 to 2 million including wounded and captured; Stalin's name and 'the people's victory' kept as a period theme. Dating dispute (17 July or 23 August start) set out in context. Poem rewritten from a Soviet signaller; the traveler removed. Region corrected from 'Russia' to Stalingrad (now Volgograd), Soviet Union.",
+  "check": [
+   "Casualty estimates by side (Soviet losses often given as about 1.1 million including wounded)",
+   "Number of women serving in the city's anti-aircraft and signal units"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Soviet woman signaller: the burning oil tanks of 23 August, the night crossings, the cable spliced between floors, the closeness to the German lines, the order not to retreat, the factory names, and the voices on the line falling silent; the traveler, the 'two million' line and the slogan ending removed.",
+  "original_sha256": "b6e20969c6a3e9bb6263b13718a127fcf62d739439b749eb0b6621f2c7d93a42",
+  "reviewed": "2026-12-09"
+ },
+ "3556": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (23 October to 4 November)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "El Alamein, Western Desert, Egypt"
+    },
+    "description": {
+     "original": "Montgomery breaks Rommel at El Alamein in 1942 — the traveler is in the desert for the artillery barrage; Churchill's \"end of the beginning.\"",
+     "corrected": "Between 23 October and 4 November 1942 Montgomery's Eighth Army breaks Rommel's German-Italian army at El Alamein in Egypt; days later the Allies land in Morocco and Algeria, and Churchill speaks of 'the end of the beginning'."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Line Holds",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Torch landings came on 8 November, four days after the Axis retreat began, not 'within weeks'; Rommel was absent when the battle opened; 'the war's cleanest battlefield' reflects the postwar 'war without hate' myth and is qualified; 'end of the beginning' is from the Mansion House speech of 10 November, after Torch. The title fits the First Battle of El Alamein (July) better than the second; both are covered. Poem rewritten in two period voices; the traveler removed. Region narrowed to El Alamein, Western Desert, Egypt.",
+  "check": [
+   "Number of guns in the opening barrage (usually given as about 880 to 900)",
+   "Exact date the pursuit is counted to have ended"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as two voices across the minefield, a New Zealand infantryman and an Italian Folgore paratrooper: the barrage, the taped lanes through the mines, the flies and the thirst, the order to stand, the retreat and the surrender; the traveler and the 'methodical Monty' and 'cleanest battlefield' lines removed.",
+  "original_sha256": "8ae59b9139fa7ce2861ad7c66f8a0f35b9592a920a1c7659b7a2b19cb3bb51cb",
+  "reviewed": "2026-12-09"
+ },
+ "3557": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (naval key Shark unread February to December)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Bletchley Park, Buckinghamshire, England"
+    },
+    "description": {
+     "original": "Turing's bombes crack Enigma daily at Bletchley Park — the traveler walks the huts and calls them the silent victors; Turing's reward was persecution, history's shame.",
+     "corrected": "At Bletchley Park, building on Polish work, Turing's and Welchman's bombes break German Enigma keys, though the U-boat key Shark stays unread for most of 1942; the secret, called Ultra, is kept until 1974."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Codebreakers",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Enigma was not broken 'daily' across the board in 1942; the naval four-rotor key Shark was unreadable from February to December 1942; the Polish breakthrough of the 1930s is credited; 'shortened the war' given as Hinsley's estimate with its critics; 'thirty years' secrecy given as until 1974. Poem rewritten from a Wren operator; the traveler removed. Region narrowed to Bletchley Park, Buckinghamshire, England.",
+  "check": [
+   "Peak staff numbers at Bletchley and outstations (about 9,000 to 10,000)",
+   "Number of bombes by 1945 (about 200 to over 200)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Wren bombe operator: the drums and wire brushes, the eight-hour shifts, the 'job up' and the stop, the girls who cannot tell their mothers, the silent months of 1942 on the Atlantic, and the lieutenant who never smiles; the traveler, the 'silent victors' tagline and the Turing summary moved to the description.",
+  "original_sha256": "43a42cdcff78b4d6ca9cb2152fba1d88eba09525fc0581e83fd2ce21e34963fe",
+  "reviewed": "2026-12-09"
+ },
+ "3558": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (Manhattan Engineer District, August; Groves in command, 17 September)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "USA: Washington, Oak Ridge, Hanford and Los Alamos"
+    },
+    "description": {
+     "original": "The Manhattan Project begins in 1942 — the traveler tours Los Alamos and says the bomb was built for Hitler and used on Japan; the race was won and lost at the same time.",
+     "corrected": "In 1942 the United States turns atomic research into the Manhattan Project under General Groves, with sites at Oak Ridge, Hanford and, from 1943, Los Alamos under Oppenheimer, racing a German programme that had largely stalled."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Race for the Bomb",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Los Alamos was chosen in November 1942 and opened in spring 1943, so no one toured it in 1942; 'the Germans weren't racing' qualified (Germany had a programme but downgraded it in 1942); 'built for Hitler and used on Japan' kept as a debated theme, with target history hedged; cost and workforce given as estimates. Poem rewritten from an Oak Ridge calutron girl (a well-documented group); the traveler removed. Region narrowed to the main sites.",
+  "check": [
+   "Peak workforce (about 125,000 to 130,000)",
+   "Date Japan first discussed as a target (Military Policy Committee, May 1943, debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Oak Ridge calutron operator: the mud and the fence, the badge, the dial she keeps steady, the billboards about silence, the guessing in the cafeteria, and the news of August 1945 that tells her what she made; the traveler and the 'won and lost' paradox moved into the description.",
+  "original_sha256": "2ecce63a73fe057a6f989e7d64538b136f6fe9fa34c09ad9a46d90ade562d478",
+  "reviewed": "2026-12-09"
+ },
+ "3559": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (2 December)"
+    },
+    "region": {
+     "original": "Chicago, USA",
+     "corrected": "Stagg Field, University of Chicago, Illinois, USA"
+    },
+    "description": {
+     "original": "Fermi's reactor goes critical under a Chicago squash court in 1942 — the traveler stands on the balcony as the clicks rise; the coded message said the Italian navigator had landed in the New World.",
+     "corrected": "On 2 December 1942, under the stands of Chicago's Stagg Field, Fermi's team runs Chicago Pile-1, the first human-made self-sustaining nuclear chain reaction."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The First Reactor",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the room was a rackets (often called squash) court under the stands; power about half a watt for about four and a half minutes; the coded call given in its usual reported form; first human-made chain reaction (Oklo was natural); the 'scram' axe-man story is told without the doubtful backronym. Poem rewritten from a suicide-squad member; the traveler removed. Region narrowed to Stagg Field, University of Chicago.",
+  "check": [
+   "Exact amounts of graphite, uranium metal and oxide (usually about 380 tons, 6 tons and 40 to 50 tons)",
+   "Exact minute of criticality (3:25 or 3:36 pm)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a member of the cadmium 'suicide squad' on top of the pile: the graphite dust, the black bricks, the bucket and the axe below, Fermi's slide rule, the clicking counters speeding up, the silence, and the Chianti in paper cups; the traveler and the 'most important squash court' line removed.",
+  "original_sha256": "16cb020e84ad55512da083ace130ae3a71f7d76e7c9ea7b6382916fd2f3d3ea1",
+  "reviewed": "2026-12-09"
+ },
+ "3560": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 to 1943 CE (7 August 1942 to 9 February 1943)"
+    },
+    "region": {
+     "original": "Pacific",
+     "corrected": "Guadalcanal and Tulagi, Solomon Islands (then a British protectorate)"
+    },
+    "description": {
+     "original": "Marines land on Guadalcanal in 1942 — six months of jungle hell, and the traveler walks the mud and malaria of the Pacific war's school.",
+     "corrected": "From August 1942 to February 1943 American Marines and soldiers hold Guadalcanal and its airfield against Japanese counter-attacks by land, sea and air, a campaign that turns the war in the South Pacific."
+    }
+   },
+   "reason": "Date widened; region corrected (the original was a country or ocean too broad or out of period); short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Island of Death",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the Navy left' refers to the carriers and transports withdrawing after 8 to 9 August, but the Navy fought major battles there afterward; Army divisions relieved and fought beside the Marines; 'first American offensive' given as the first major Allied land offensive in the Pacific, alongside Milne Bay and Kokoda; casualty figures added as estimates. Poem rewritten from a Japanese soldier's side (the starvation island); the traveler removed. Region corrected from 'Pacific' to Guadalcanal, Solomon Islands.",
+  "check": [
+   "Japanese death toll (estimates about 19,000 to over 20,000 on land)",
+   "US dead across land, sea and air (about 7,100)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Japanese soldier landed by the Tokyo Express: the night landing, the jungle climb, the failed charge at the ridge, the rice running out, malaria and the name Starvation Island, and the evacuation of the few; the traveler and the 'school of the Pacific war' tagline removed.",
+  "original_sha256": "abca402f40ddea27e91156acd4529a641a8b636e04d55d4b5492dccf1fe9d8fa",
+  "reviewed": "2026-12-09"
+ },
+ "3561": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (diary begun 12 June; hiding from 6 July)"
+    },
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Prinsengracht 263, Amsterdam, Netherlands"
+    },
+    "description": {
+     "original": "The Frank family slips into the secret annex in 1942 — the traveler stands on the Prinsengracht; Anne is thirteen, and her diary becomes the most famous in history.",
+     "corrected": "Three weeks after receiving her diary on her thirteenth birthday, Anne Frank goes into hiding with her family in the Secret Annex on the Prinsengracht in Amsterdam on 6 July 1942."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Into Hiding",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Anne began the diary on 12 June 1942, three weeks before going into hiding, not on entering it; the bookcase was built in August 1942; Pfeffer arrived in November, so the annex held eight only from then; 'a hundred languages' given as more than seventy; the 'truly good at heart' line is from July 1944, so it is placed in the description, not in a 1942 voice. Poem rewritten in Anne's 1942 voice from facts in the diary; the traveler removed. Region narrowed to Prinsengracht 263, Amsterdam.",
+  "check": [
+   "Number of translations (figures range from about 70 to over 70)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in Anne's own voice in July and August 1942, using only facts from the diary: the call-up for Margot, the walk in the rain wearing layers of clothes, the Westertoren bells, the cat Moortje left behind, the rule of silence during work hours, and the diary as a friend; the traveler and the 1944 quotation moved into the description.",
+  "original_sha256": "8489fccfc4b007ceb3d18d53364993c64fc6ed4f7e85a77804353ff1ec2b7364",
+  "reviewed": "2026-12-09"
+ },
+ "3562": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1942 CE",
+     "corrected": "1942 CE (first successful A-4 flight, 3 October)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Peenemünde, Usedom, Germany"
+    },
+    "description": {
+     "original": "The V-2 flies at Peenemünde in 1942 — the first ballistic missile, built by slave labor, ancestor of spaceflight; the traveler calls it technology's original sin.",
+     "corrected": "On 3 October 1942 the A-4 rocket, later the V-2, makes its first successful flight at Peenemünde; it is later built by concentration camp prisoners and fired at London and Antwerp, and its designers go on to build Moon rockets."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Rocket Weapon",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the October 1942 flight reached about 84 km, below the usual edge-of-space line (crossed in a vertical test on 20 June 1944); slave-labour production began only in late 1943, after the Peenemünde raid, so the poem moves to the Mittelwerk; 'first ballistic missile' narrowed to first long-range guided ballistic missile; death tolls given as ranges; von Braun's knowledge of Dora given as debated. Poem rewritten from a prisoner; the traveler and the 'original sin' tagline removed. Region narrowed to Peenemünde, Usedom.",
+  "check": [
+   "Deaths caused by V-2 attacks (estimates about 5,000 to 9,000)",
+   "Prisoner deaths at Mittelbau-Dora (estimates about 10,000 to 20,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Polish prisoner in the Mittelwerk: the tunnel without daylight, the dust, the bunks in the galleries, the long white fish of the rockets on the line, the hangings on the crane, the small acts of sabotage that may or may not be real, and the knowledge of where the rockets fall; the Peenemünde launch is held in the description.",
+  "original_sha256": "420d21608f9eb1407bf5c93a7c0a496783a90051842447c37132ea1a1561d8f2",
+  "reviewed": "2026-12-09"
+ },
+ "3563": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (Paulus surrenders 31 January; last pocket 2 February)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Stalingrad (now Volgograd), Soviet Union"
+    },
+    "description": {
+     "original": "Paulus surrenders at Stalingrad in 1943 — the traveler walks the frozen city as 91,000 prisoners march out; the war's hinge, the Wehrmacht's back broken.",
+     "corrected": "Encircled since November, Paulus surrenders the German Sixth Army at Stalingrad on 31 January 1943, with the last pocket giving up on 2 February; about 91,000 are taken prisoner and only about 5,000 to 6,000 return."
+    }
+   },
+   "reason": "Date annotated; region corrected (the original was a country or ocean too broad or out of period); short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Surrender at Stalingrad",
+  "fit": "minor",
+  "notes": "Corrections: 'The Germans never advanced again in the East' is wrong (Kharkov March 1943, Kursk July 1943, Lake Balaton March 1945) and is removed; 'an entire army died in the snow' qualified (about 91,000 captured, of whom about 5,000 to 6,000 returned); the surrender dates of 31 January and 2 February set out; turning-point debate noted. Poem rewritten as a German soldier's last letter and march; the traveler removed. Region corrected from 'Russia' to Stalingrad (now Volgograd), Soviet Union.",
+  "check": [
+   "Number of Axis troops encircled (estimates about 250,000 to 330,000)",
+   "Number of prisoners who returned (about 5,000 to 6,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a German corporal's last letter home and his march into captivity: the cold, the horse meat, the airfield lost, the Führer's order, the field marshal's surrender, the long column across the snow; the traveler, the false 'never advanced again' line and the slogans removed.",
+  "original_sha256": "068bb450636db0401fa776b652a2ad27d719050219fb41569a4abe2198b3caac",
+  "reviewed": "2026-12-09"
+ },
+ "3564": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (19 April to 16 May)"
+    },
+    "region": {
+     "original": "Poland",
+     "corrected": "Warsaw Ghetto, German-occupied Poland"
+    },
+    "description": {
+     "original": "The Warsaw Ghetto rises against the Nazis in 1943 — starving fighters hold for 28 days, and the traveler says they chose how they would die; the world learned the word resistance.",
+     "corrected": "On 19 April 1943 Jewish fighters in the Warsaw Ghetto rise against the German deportation of its last inhabitants and hold out for about four weeks before the ghetto is burned and destroyed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Ghetto Fights Back",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'first urban uprising in occupied Europe' qualified (largest Jewish revolt and first large urban uprising; smaller ghetto revolts came earlier); both fighting organisations named; the January 1943 action added; Stroop's figures given as his claims. Poem rewritten from a ghetto courier; the traveler removed. Region narrowed to the Warsaw Ghetto, German-occupied Poland.",
+  "check": [
+   "Number of fighters (ŻOB about 500, ŻZW about 250, estimates vary)",
+   "Deportations of summer 1942 (estimates about 254,000 to over 260,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a ŻOB courier in a bunker: the Passover eve attack, the first German retreat, the fire set street by street, the smoke and the heat in the cellars, the sewers, the decision to fight with almost nothing; the traveler and 'the world learned the word resistance' moved into the description.",
+  "original_sha256": "bbe15242b4e60c38470fa38ba7fa05a257c0ee94eb7fe7344191200c12dd0d2b",
+  "reviewed": "2026-12-09"
+ },
+ "3565": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (night of 16 to 17 May)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Möhne and Eder dams, western Germany; RAF Scampton, England"
+    },
+    "description": {
+     "original": "Lancasters bounce bombs into the Ruhr dams in 1943 — the traveler watches 617 Squadron train; the war's most daring raid, and its terrible price.",
+     "corrected": "On the night of 16 to 17 May 1943 RAF 617 Squadron breaches the Möhne and Eder dams with Barnes Wallis's bouncing mines; eight of nineteen bombers are lost, and the floods kill about 1,600 people, most of them forced labourers."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Dambusters",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Eder is not in the Ruhr; 'eight of nineteen planes lost' kept and the 53 aircrew deaths added; the flood's victims, about 1,600 including about 1,000 forced labourers, added; the raid's industrial effect given as debated. Poem rewritten in two voices; the traveler removed. Region corrected from 'Germany' to the Möhne and Eder valleys, Germany, and RAF Scampton, England.",
+  "check": [
+   "Total flood deaths (estimates about 1,300 to over 1,600)",
+   "Number of workers diverted to repairs (figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in two voices: a Lancaster bomb aimer with the twin spotlights and the wooden sight, the run at sixty feet and the breach, and a forced labourer in the Neheim camp woken by the water; the traveler and the 'film made it legend' tagline moved into the description.",
+  "original_sha256": "e01a39632ad7956d5df8376a6b5f4cd3a62d8e384d80fa6c48ec59f88e9e4a57",
+  "reviewed": "2026-12-09"
+ },
+ "3566": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (24 July to 3 August; firestorm night of 27 to 28 July)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Hamburg, Germany"
+    },
+    "description": {
+     "original": "Hamburg burns in a firestorm in 1943 — 40,000 dead in a week, and the traveler walks the melted streets asking the question argued ever since: war or murder?",
+     "corrected": "In late July 1943 British and American raids on Hamburg create a firestorm that kills tens of thousands of people in a single night and raises lasting questions about area bombing."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Firestorm",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'forty thousand dead in one week' given as estimates of about 34,000 to over 40,000, most on one night; RAF by night and Americans by day kept, with the American raids noted as smaller; moral debate set out with named historians. Poem rewritten from a Hamburg mother; the traveler and the question-tagline moved into the description. Region narrowed to Hamburg's eastern districts.",
+  "check": [
+   "Death toll (estimates about 34,000 to over 40,000)",
+   "Number who fled (often given as about 900,000 to one million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a mother in Hammerbrook: the hot July night, the sirens, the cellar, the roar of the wind pulling toward the fire, wet blankets, the run through the burning street to the canal, and the silence of the morning; the traveler and the slogan lines removed.",
+  "original_sha256": "ae69ec3b718ac368800f80471201e6b2be94a10cdde92c8219b34b2d03699d31",
+  "reviewed": "2026-12-09"
+ },
+ "3567": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (Mussolini deposed 25 July; armistice signed 3 September, announced 8 September)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Rome, Cassibile (Sicily) and the Gran Sasso, Italy"
+    },
+    "description": {
+     "original": "Italy surrenders in 1943 — Mussolini falls and Germany occupies its former ally; the traveler is in Rome and says the soft underbelly turned out to be hard.",
+     "corrected": "Mussolini is deposed on 25 July 1943; Italy's armistice with the Allies, signed on 3 September and announced on 8 September, is followed by German occupation, the rescue of Mussolini and twenty months of war in Italy."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Italy Quits",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the armistice was signed 3 September and announced 8 September, after Mussolini's July fall; the king and Badoglio fled Rome; 'soft underbelly' given as Churchill's phrase and Clark's 'tough old gut' attributed as reported; Skorzeny's role noted as self-publicised. Poem rewritten from a Roman voice; the traveler removed. Region narrowed to Rome, Cassibile and the Gran Sasso.",
+  "check": [
+   "Number of Italian soldiers interned (estimates about 600,000 to 650,000)",
+   "Cephalonia death toll (estimates about 1,600 to over 5,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Roman tram conductor: the night of 25 July, the busts thrown from windows, the war that goes on anyway, the radio of 8 September, the empty barracks, the soldiers changing into civilian clothes, and the German patrols in the streets; the traveler and the 'soft underbelly' tagline moved to the description.",
+  "original_sha256": "8655f3db97eec6b783f64c521b2b7a7ede5e99b964d585cf90c8d3d93737a334",
+  "reviewed": "2026-12-09"
+ },
+ "3568": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (28 November to 1 December)"
+    },
+    "region": {
+     "original": "Iran",
+     "corrected": "Soviet embassy, Tehran, Iran (under British and Soviet occupation)"
+    },
+    "description": {
+     "original": "Roosevelt, Churchill, and Stalin meet at Tehran in 1943 — the traveler watches the alliance at its peak and most fragile; the second front is promised.",
+     "corrected": "At Tehran in November and December 1943 Roosevelt, Churchill and Stalin meet for the first time and fix the invasion of France for May 1944, while Iran lies under Allied occupation."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Big Three Meet",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'Overlord agreed: the invasion, the date, the place' qualified (May 1944 agreed at Tehran; Normandy chosen earlier at Quebec); 'within years they'd be enemies' kept as rivalry rather than war; the assassination-plot story given as disputed; Poland's westward shift added. Poem rewritten from an Iranian voice in an occupied country; the traveler removed. Region narrowed to the Soviet embassy, Tehran, Iran (then under British and Soviet occupation).",
+  "check": [
+   "Whether a German assassination plot (often called Operation Long Jump) existed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Iranian embassy waiter: the soldiers of two foreign armies in the streets, the three men at the round table, the sword presented on its cushion, the talk he cannot understand about other countries, and his own country invisible at its own table; the traveler and the 'high-water mark' tagline moved to the description.",
+  "original_sha256": "53ca1b34b39f3b2adc23f29b1bdf471340f6725a3a02374bd7316c8477a262f5",
+  "reviewed": "2026-12-09"
+ },
+ "3569": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (crisis from late 1942; deaths into 1944)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Bengal, British India (now Bangladesh and West Bengal, India), especially Calcutta"
+    },
+    "description": {
+     "original": "Famine grips Bengal in 1943 — millions starve while grain ships sail past, and the traveler walks the Calcutta streets; the war's forgotten famine, the empire's shame.",
+     "corrected": "In 1943 famine in Bengal kills an estimated two to three million people, as war, the loss of Burmese rice, crop failure, inflation and official decisions combine; its causes are still debated."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Hungry Province",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'three million dead' given as a disputed range (about 1.5 to 3 million); 'grain ships sailed past' replaced by the documented export, denial and import-refusal debates; causes given with the main schools (Sen, crop failure, war cabinet, local failures); the boat-denial policy and cyclone added. Poem rewritten from a Bengali widow; the traveler removed. Region narrowed to Bengal (now Bangladesh and West Bengal, India), especially Calcutta.",
+  "check": [
+   "Death toll (estimates about 1.5 million to about 3 million)",
+   "Volume of rice exported from India in 1943 (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fisherman's widow: the cyclone, the soldiers taking the boats, the price of rice each market day, the walk to the city with her son, the cry for phan (rice water) at the doors of the shops, and the city that eats; the traveler and the 'empire ate' line moved to the description.",
+  "original_sha256": "ecb8cabb633ad0df24650ae31881645b63b81dca91ce20818805cd836b1c2bbe",
+  "reviewed": "2026-12-09"
+ },
+ "3570": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (completed 15 January; begun 11 September 1941)"
+    },
+    "region": {
+     "original": "Virginia, USA",
+     "corrected": "Arlington, Virginia, USA"
+    },
+    "description": {
+     "original": "The Pentagon opens in 1943 — the traveler walks its rings and says it was supposed to be temporary; the building outlasted the war it was built for.",
+     "corrected": "Completed on 15 January 1943 after about sixteen months of building, the Pentagon in Arlington, Virginia, gathers the War Department under one roof and outlives the war it was built for."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Five-Sided Fortress",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'world's largest office building' hedged (among the largest; by floor area it was long called the largest); built in about sixteen months, completed 15 January 1943, partly occupied from 1942; 'supposed to be temporary' given as wartime talk of postwar conversion; the 'military-industrial' phrase is Eisenhower's of 1961 and is kept out of the period voice. Poem rewritten from a Black woman clerk (segregated Virginia); the traveler removed. Region narrowed to Arlington, Virginia.",
+  "check": [
+   "Peak construction workforce (often given as about 13,000 to 15,000)",
+   "How the segregated restroom signs were handled"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Black woman clerk-typist from North Carolina: the bus that changes rules at the river, the building raw with concrete dust, the ramps and the corridors, the double restrooms, the messengers on bicycles, and the sense of a war run on paper; the traveler and the anachronistic 'military-industrial sublime' removed.",
+  "original_sha256": "15dcb71b5766e9b1ddfcc0ccbb44d719f2d3578a804f1140c4855fe559669106",
+  "reviewed": "2026-12-09"
+ },
+ "3571": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1943 CE",
+     "corrected": "1943 CE (3 to about 8 June)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "Downtown and East Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "Sailors attack Mexican-American youths in the 1943 Zoot Suit Riots — the traveler walks the LA streets; America fought racism abroad and practiced it at home.",
+     "corrected": "In June 1943 sailors and soldiers attack young Mexican American, Black and Filipino men in zoot suits in Los Angeles while police arrest the victims."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Zoot Suit Riots",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: victims included Black and Filipino youths as well as Mexican Americans; civilians joined the servicemen; the city council 'ban' is given as debated; the Sleepy Lagoon background and the military's off-limits order added; dates widened slightly. Poem rewritten from a pachuca's voice; the traveler and the sardonic last line removed. Region narrowed to downtown and East Los Angeles, California.",
+  "check": [
+   "End date of the riots (8 June or about 13 June)",
+   "Whether the city council formally banned zoot suits"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a seventeen-year-old pachuca in Boyle Heights: her brother's drape suit and her own pompadour, the swing dance, the taxicabs full of sailors, the stripping in a downtown cinema, the police arresting her brother instead, and her pride; the traveler removed.",
+  "original_sha256": "4fc8ca65fe2d14794daf06c298549bca95f004a9b9765db6796bb2725f8abb4f",
+  "reviewed": "2026-12-09"
+ },
+ "3572": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (abbey bombed 15 February; taken 18 May)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Monte Cassino, Lazio, Italy"
+    },
+    "description": {
+     "original": "Allied bombs flatten Monte Cassino's abbey in 1944 — the traveler stands in the ruins; the monastery was rebuilt stone by stone, but the dead can't be.",
+     "corrected": "On 15 February 1944 Allied bombers destroy the abbey of Monte Cassino, which German troops had not occupied; Polish soldiers take the ruins on 18 May as the Gustav Line breaks."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Monastery Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the bombing was deliberate, not 'by mistake', though based on a false belief that German troops were inside; the Gustav Line broke chiefly through the French Expeditionary Corps in the Aurunci mountains, with the Poles taking the ruins; civilian refugees killed in the abbey added; 'pointless' given as a debated judgement. Poem rewritten in two soldiers' voices; the traveler removed. Region narrowed to Monte Cassino, Lazio, Italy.",
+  "check": [
+   "Number of civilians killed in the abbey (estimates about 100 to 230)",
+   "Bomb tonnage (often given as about 1,150 tons)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an Indian soldier who watches the bombers from the slopes and a Polish soldier who reaches the summit in May: the white building on the hill, the leaflets, the cheering and silence, the ruins becoming a fortress, the poppies and the dead; the traveler and the closing aphorism moved to the description.",
+  "original_sha256": "f66b6218e056808fdeb4b6b815dd39779db35650d95aad31d220b118c153fe74",
+  "reviewed": "2026-12-09"
+ },
+ "3573": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (6 June)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Normandy coast, France: Utah, Omaha, Gold, Juno and Sword beaches"
+    },
+    "description": {
+     "original": "150,000 men storm Normandy's beaches on D-Day 1944 — the traveler is on Omaha Beach; the largest amphibious invasion ever, and the beginning of the end.",
+     "corrected": "On 6 June 1944 about 156,000 Allied troops land by sea and air on the coast of Normandy, with heavy losses at Omaha Beach, opening the second front in Western Europe."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Longest Day",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: about 156,000 landed by sea and air (the original's 150,000 is close); 'cliffs' clarified (bluffs at Omaha, cliffs at Pointe du Hoc); Juno credited to the Canadians and French commandos added; 'beginning of the end' given with the Eastern Front debate; the title phrase attributed to Ryan's account of Rommel. Poem rewritten from a first-wave soldier; the traveler removed. Region narrowed to the Normandy coast.",
+  "check": [
+   "First-day Allied deaths (about 4,400 per later research)",
+   "Number of ships and craft (often given as about 6,900 to 7,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a first-wave American infantryman: the seasickness in the landing craft, the ramp going down, the water to his chest, the obstacles and the shingle, the bluff and the colonel who shouts them up, and the night on the high ground; the traveler and the 'remember every wave' ending removed.",
+  "original_sha256": "dad9ecc7e3e229f90c43e3f936631e0b45c2d038afe115faa5397abf94fcf9de",
+  "reviewed": "2026-12-09"
+ },
+ "3574": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (uprising 19 August; surrender 25 August; de Gaulle's march 26 August)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "Paris is liberated in August 1944 — the traveler is on the streets for de Gaulle's march down the Champs-Elysees; the City of Light, lit again.",
+     "corrected": "Paris rises on 19 August 1944; Leclerc's division enters on the 24th and 25th, the German commander surrenders, and de Gaulle walks down the Champs-Élysées on the 26th."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Paris Is Free",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: de Gaulle's march was on 26 August, the day after the German surrender; the first troops into the centre included Spanish Republicans of La Nueve; the US 4th Infantry Division also entered; 'Everyone wept' qualified by the purge and the shaved women; Choltitz's claim to have saved Paris given as debated; 'a week of celebration' replaced with the week of fighting. Poem rewritten from a young Parisian; the traveler removed. Region narrowed to Paris.",
+  "check": [
+   "French dead in the uprising (estimates about 1,000 to 1,500 or more)",
+   "Time La Nueve reached the Hôtel de Ville (about 9:20 pm, 24 August)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Paris telephone operator in the uprising: the strike, the barricades of paving stones and bed frames, carrying messages on a bicycle, the bells of Notre-Dame on the night of the 24th, the tanks with Spanish names, de Gaulle's walk, the shots at Notre-Dame, and the shaved woman in the square; the traveler removed.",
+  "original_sha256": "0ee9d3c1784a8ef0721bb3ea73b3f45d4a93e700d64531dbe33a6f1294fa3cde",
+  "reviewed": "2026-12-09"
+ },
+ "3575": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (1 August to 2 October)"
+    },
+    "region": {
+     "original": "Poland",
+     "corrected": "Warsaw, German-occupied Poland"
+    },
+    "description": {
+     "original": "Warsaw rises against the Nazis in 1944 — 63 days, and the Red Army watches from across the river; the traveler calls it the bravest, most betrayed uprising of the war.",
+     "corrected": "From 1 August to 2 October 1944 the Polish Home Army fights the Germans in Warsaw while the Red Army halts across the Vistula; after the surrender the city is systematically destroyed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The City Rises",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'Stalin halted, and it was deliberate' presented as one side of a live debate with the military explanation given too; the Wola massacre, Operation Tempest and Berling's crossing added; '200,000 dead' given as an estimate range. Poem rewritten from a young scout; the traveler removed. Region narrowed to Warsaw, German-occupied Poland.",
+  "check": [
+   "Number of Home Army fighters (estimates about 20,000 to 50,000)",
+   "Civilian deaths (estimates about 150,000 to 200,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sixteen-year-old scout of the Home Army field post: W-hour, the white-and-red armbands, the captured tank, the cellars, the 'cows' (rocket launchers) and the Tigers, the sewers, the Russians' guns heard but not coming, the surrender; the traveler and the 'Stalin waited' refrain moved into the debated description.",
+  "original_sha256": "cc76ed4710223de62459b73e5e719cae5061d878d3e4e5f026a95b9c4d963cbd",
+  "reviewed": "2026-12-09"
+ },
+ "3576": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (arrest 4 August)"
+    },
+    "region": {
+     "original": "Netherlands",
+     "corrected": "Prinsengracht 263, Amsterdam, Netherlands"
+    },
+    "title": {
+     "original": "The Annex Is Betrayed",
+     "corrected": "The Annex Is Discovered"
+    },
+    "description": {
+     "original": "The Gestapo raids the secret annex in August 1944 — the traveler stands on the Prinsengracht; Anne dies in Bergen-Belsen, but the diary outlives the Reich.",
+     "corrected": "On 4 August 1944 German and Dutch police arrest the eight people hiding in the Secret Annex; Miep Gies saves Anne's diary, and of the eight only Otto Frank survives the camps."
+    }
+   },
+   "reason": "Retitled The Annex Is Discovered (was The Annex Is Betrayed; whether the hiders were betrayed is unproven and debated); date annotated; region narrowed; short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Annex Is Discovered",
+  "fit": "minor",
+  "notes": "Serves its era; the original poem hedged the betrayal, but the title stated it as fact. Retitled The Annex Is Discovered (was 'The Annex Is Betrayed'): whether the hiders were betrayed is unproven (theories from van Maaren to the 2022 cold-case claim, and a 2016 suggestion that the raid concerned ration fraud). Corrections: the raid was led by the SD with Dutch police (not simply 'the Gestapo'); Anne died probably in February 1945, about two months before Bergen-Belsen's liberation; helpers Kleiman and Kugler were arrested too. Poem rewritten in Miep Gies's voice; the traveler removed. Region narrowed to Prinsengracht 263, Amsterdam.",
+  "check": [
+   "Anne's date of death (February or March 1945; Anne Frank House 2015 research favours February)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in the voice of Miep Gies on and after 4 August 1944: the men with pistols in the office, Kleiman and Kugler taken, the silence upstairs, the papers and the red-checked diary on the floor, the drawer she does not open, and the day she gives the papers to Otto; the traveler and the betrayal claim moved into the debated description.",
+  "original_sha256": "ff2c353318698236c8abcc8922ce68561e0089a6c0686b6526c504a2dc9e1295",
+  "reviewed": "2026-12-09"
+ },
+ "3577": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (1 to 22 July)"
+    },
+    "region": {
+     "original": "New Hampshire, USA",
+     "corrected": "Mount Washington Hotel, Bretton Woods, New Hampshire, USA"
+    },
+    "description": {
+     "original": "Bretton Woods creates the dollar-based money order in 1944 — the traveler sits in the New Hampshire hotel as Keynes and White design the peace's economy.",
+     "corrected": "In July 1944 delegates of 44 Allied nations at Bretton Woods create the IMF and the World Bank and a system of currencies fixed to a gold-backed dollar."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Money's New Order",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the dollar as gold' clarified (the dollar convertible into gold at $35 an ounce for foreign official holders; other currencies pegged to the dollar); 'thirty years' qualified (full European convertibility only from 1958; ended 1971 to 1973); the Keynes and White plans and the Soviet non-ratification added. Poem rewritten from a stenographer; the traveler removed. Region narrowed to the Mount Washington Hotel, Bretton Woods, New Hampshire.",
+  "check": [
+   "Number of delegates (730 is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a conference stenographer: the grand hotel in the White Mountains, the heat, the many languages, the tall Englishman with the bad heart, the clipped Treasury man, the bancor rejected, the night sessions, and the final banquet; the traveler and the 1971 hindsight moved to the description.",
+  "original_sha256": "f7cd59a9fe6d97799b2a74123bae6803766959bf19bba1d81a990844f9d8ec75",
+  "reviewed": "2026-12-09"
+ },
+ "3578": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (23 to 26 October)"
+    },
+    "region": {
+     "original": "Philippines",
+     "corrected": "Leyte Gulf and the surrounding seas, Philippines"
+    },
+    "description": {
+     "original": "The US Navy smashes Japan at Leyte Gulf in 1944 — history's largest naval battle, the kamikazes' debut, and the end of the Imperial Japanese Navy.",
+     "corrected": "From 23 to 26 October 1944 the US Navy defeats the Imperial Japanese Navy around Leyte in the Philippines, in what is often called the largest naval battle in history, as the first organised kamikaze attacks begin."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Last Great Sea Battle",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: MacArthur's 'I have returned' was on 20 October, before the battle; 'kamikazes' debut' given as the first organised kamikaze attacks of 25 October; 'the Japanese navy ceased to exist' qualified (it never again fought as a fleet; Yamato survived to April 1945); 'largest naval battle ever' hedged. Poem rewritten from a Taffy 3 sailor; the traveler removed. Region narrowed to Leyte Gulf and the surrounding seas, Philippines.",
+  "check": [
+   "Total ships engaged (often given as about 300 or more)",
+   "Japanese and US deaths (estimates about 10,000 to over 12,000 Japanese; about 3,000 US)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sailor on a Taffy 3 destroyer escort: the pagoda masts on the horizon at dawn, the order to attack battleships with tin cans, the smoke screen, the coloured splashes, the ship going down, the turn of the enemy fleet, and the first diving planes that did not pull out; the traveler and the 'last of its kind' tagline moved to the description.",
+  "original_sha256": "81238310585e08d55246676277dc3202519437258bebd4d06ffca84615e57a2b",
+  "reviewed": "2026-12-09"
+ },
+ "3579": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1944 CE",
+     "corrected": "1944 CE (signed 22 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., and the United States"
+    },
+    "description": {
+     "original": "The GI Bill promises veterans college and homes in 1944 — the traveler watches the campuses overflow; the American middle class, legislated into existence.",
+     "corrected": "Signed on 22 June 1944, the GI Bill gives millions of veterans college, training and home loans, while many Black veterans are kept from its benefits by local administration."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The GI Bill",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the American middle class was born' and 'legislated into existence' given as historians' interpretations; 'the most generous veterans' law ever' softened; usage figures and the discrimination evidence added with sources; Rankin's role and the local administration explained. Poem rewritten in two contrasting veterans' voices; the traveler removed. Region narrowed to Washington, D.C., and the United States.",
+  "check": [
+   "Mississippi 1947 loan figure (2 of 3,229, cited from Ebony via Katznelson)",
+   "Number of VA home loans by the mid-1950s (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as two voices: a white veteran studying engineering in a Quonset hut with his wife and baby, and a Black veteran refused a loan by a bank officer and steered away from the state college; the traveler and the 'serve and the country serves you' slogan moved to the description.",
+  "original_sha256": "a358d70cc5e3b1a88c16b2fb0d89986e52c9a147b66a9d5d61474aa2bbae97ca",
+  "reviewed": "2026-12-09"
+ },
+ "3580": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (27 January)"
+    },
+    "region": {
+     "original": "Poland",
+     "corrected": "Oświęcim (Auschwitz), German-annexed Poland"
+    },
+    "description": {
+     "original": "Soviet troops enter Auschwitz in January 1945 — the traveler walks through the gates; the world had known, now it saw: murder industrialized, done by people to people.",
+     "corrected": "On 27 January 1945 Soviet soldiers reach Auschwitz and find about 7,000 prisoners still alive; about 1.1 million people, about a million of them Jews, had been murdered there."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Gates Open",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the world had known; now it saw' qualified (Majdanek was liberated and reported in July 1944; Auschwitz drew little Western press at first; the Allies had condemned the killing in 1942); the destruction of the gas chambers by the SS before liberation, the death marches and the number of survivors added; the victim count given as Piper's estimate. Poem rewritten from a Soviet soldier; the traveler removed. Region narrowed to Oświęcim (Auschwitz), German-annexed Poland.",
+  "check": [
+   "Number of prisoners found alive (about 7,000; some count up to about 9,000 including subcamps)",
+   "Number of Soviet soldiers killed in the area (often given as 231 or about 300)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young Soviet infantryman: the snow and the wire, the silence, the prisoners who cannot believe them, the storehouses of shoes and hair, the blown-up crematoria, and his own village burned; the traveler's refusal to describe is kept as the soldier's restraint, and the final 'done by people to people' stays as his realisation.",
+  "original_sha256": "4cfcecdc714f01683472956afad1428ca3ea931f6f68df84b40b6326c287f7c7",
+  "reviewed": "2026-12-09"
+ },
+ "3581": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (4 to 11 February)"
+    },
+    "region": {
+     "original": "Crimea",
+     "corrected": "Livadia Palace, Yalta, Crimea (then Soviet Union)"
+    },
+    "description": {
+     "original": "The Big Three carve up postwar Europe at Yalta in 1945 — the traveler is in the Livadia Palace; the peace that became the Cold War's first draft.",
+     "corrected": "At Yalta in February 1945 Roosevelt, Churchill and Stalin settle the occupation of Germany, the founding of the United Nations, Poland's borders and Soviet entry into the war against Japan."
+    }
+   },
+   "reason": "Date annotated; region corrected (the original was a country or ocean too broad or out of period); short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Yalta",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'carved up postwar Europe' and 'divided the world' qualified (division followed armies; the 1944 percentages agreement came earlier in Moscow); Roosevelt was ill, but whether his health affected his judgement is debated; the Far East protocol, the French zone and the forced repatriations added; Crimea's current status stated neutrally. Poem rewritten from a palace maid; the traveler removed. Region narrowed to Livadia Palace, Yalta, Crimea.",
+  "check": [
+   "Distance of the Red Army from Berlin in early February (about 40 to 50 miles at the Oder)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Soviet maid in the Livadia Palace: the palace stripped by the Germans and refurnished in weeks, the bedbugs, the American president grey and tired, the Englishman with his cigars, the host who seldom smiles, the word Poland, and the guests going home; the traveler and the 'stayed divided' tagline moved into the description.",
+  "original_sha256": "efe7596a2d5254121dd877cbdf61431960613b2f9eb0eee0ccf2af8c0549fdd7",
+  "reviewed": "2026-12-09"
+ },
+ "3582": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (13 to 15 February)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Dresden, Saxony, Germany"
+    },
+    "description": {
+     "original": "Dresden burns in February 1945 — the traveler walks the ash and offers no verdict, only the questions that outlived the answers.",
+     "corrected": "British and American raids from 13 to 15 February 1945 destroy the centre of Dresden in a firestorm, killing up to about 25,000 people, and begin a lasting argument over the bombing."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Firestorm over Dresden",
+  "fit": "fits",
+  "notes": "Fits its era: the original poem already offered no verdict and listed the debated motives; details added: the death toll (up to 25,000, per the 2010 commission) against propaganda figures, the Soviet request at Yalta and its uncertain scope, Churchill's withdrawn memo, the Frauenkirche's collapse and rebuilding. Poem rewritten from a Dresden girl to give the period voice; the traveler removed. Region narrowed to Dresden, Saxony.",
+  "check": [
+   "Total bomb tonnage (often given as about 3,900 tons)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a sixteen-year-old helper at the main station: the refugee trains from Silesia, Shrove Tuesday carnival costumes, the green marker flares called Christmas trees, the cellar, the wind of fire, the walk through the Altstadt at dawn, and the Frauenkirche falling on the 15th; the traveler removed, the refusal of a verdict kept.",
+  "original_sha256": "f1d64997856b12e6b568eab4f2e4de1ad946c489b64f6a67cfc2c3af35989a2a",
+  "reviewed": "2026-12-09"
+ },
+ "3583": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (landing 19 February; flags raised 23 February; battle ended 26 March)"
+    },
+    "region": {
+     "original": "Pacific",
+     "corrected": "Iwo Jima (Iō-tō), Volcano Islands, Japan"
+    },
+    "description": {
+     "original": "Marines raise the flag on Mount Suribachi in 1945 — the traveler is on Iwo Jima's black sand; 7,000 dead for eight square miles, and the photo that almost justified it.",
+     "corrected": "On 23 February 1945, five days into the battle for Iwo Jima, Marines raise two flags on Mount Suribachi; the battle lasts another month and costs about 6,800 American and nearly all of about 21,000 Japanese defenders' lives."
+    }
+   },
+   "reason": "Date annotated; region corrected (the original was a country or ocean too broad or out of period); short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Flag on Suribachi",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: '7,000 Marines dead' given as about 6,800 Americans killed (Marines and Navy); the first and second flags explained, with the corrected identities of the flag-raisers; the B-29 emergency-landing justification given as debated. Poem rewritten from a Navajo code talker (the code talkers' role on Iwo Jima is well documented); the traveler removed. Region corrected from 'Pacific' to Iwo Jima (Iō-tō), Volcano Islands, Japan.",
+  "check": [
+   "Number of B-29 landings (about 2,200 to 2,400; how many were emergencies is debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Navajo code talker: the black sand like coffee grounds, the message sent in Navajo, the flag seen from the beach and the ships' whistles, the long weeks after in the caves, and his own people's long memory of flags; the traveler and the 'almost justified' verdict moved to the description.",
+  "original_sha256": "657b86efeca3321416af3f5875edc225836ebf0c2fc127e9a2406c58574e7c2a",
+  "reviewed": "2026-12-09"
+ },
+ "3584": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (1 April to 22 June; officially ended 2 July)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Okinawa, Ryukyu Islands, Japan"
+    },
+    "description": {
+     "original": "Okinawa falls after 82 days in 1945 — the bloodiest Pacific battle, and the traveler says it made Hiroshima thinkable; the preview was horror.",
+     "corrected": "From April to June 1945 American forces take Okinawa in the Pacific war's bloodiest battle, costing about 200,000 lives, many of them Okinawan civilians."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Typhoon of Steel",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: '200,000 dead' kept as the common total with its components given as ranges; '82 days' explained by the competing end dates; 'it convinced America; the bomb became the alternative' given as a debated link; the Okinawan civilians, the forced mass suicides and the student corps added. Poem rewritten from a Himeyuri student nurse (the 'typhoon of steel' is the Okinawan name); the traveler removed. Region narrowed to Okinawa, Ryukyu Islands, Japan.",
+  "check": [
+   "Okinawan civilian deaths (estimates about 40,000 to 150,000)",
+   "Japanese military deaths (estimates about 77,000 to 110,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a fifteen-year-old Himeyuri student nurse: the school called up in March, the cave hospital, the shelling outside called the typhoon of steel, carrying water under fire, the order to retreat south, the grenades handed out, and the decision to walk out to the sea; the traveler and the Hiroshima foreshadowing moved to the description.",
+  "original_sha256": "32fad843c6e168e69ff875b1aa92401a745c04ff83fef2798e03745803bc7340",
+  "reviewed": "2026-12-09"
+ },
+ "3585": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (12 April)"
+    },
+    "region": {
+     "original": "Georgia, USA",
+     "corrected": "Warm Springs, Georgia, and Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Roosevelt dies at Warm Springs in April 1945 — the traveler feels the nation's shock; Truman inherits the war, the bomb, and the atomic age.",
+     "corrected": "Franklin Roosevelt dies at Warm Springs, Georgia, on 12 April 1945, and Harry Truman becomes president, learning only then of the atomic bomb project."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The President Dies",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'He learned about the bomb that day' qualified (Stimson hinted at it that night; Truman was fully briefed on 25 April); 'the haberdasher' given in the context of his whole career; Roosevelt's concealed heart failure and the people present added. Poem rewritten from a funeral-train porter, a period witness; the traveler removed. Region narrowed to Warm Springs, Georgia, and Washington, D.C.",
+  "check": [
+   "Exact wording of Truman's 'moon, stars and planets' remark (reported 13 April 1945)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Black Pullman porter on the funeral train: the slow train through the Carolinas at night, the crowds at every crossing, farmers with hats off, a woman singing, Graham Jackson's accordion at the Warm Springs farewell, the new president he has never heard of, and the porter's own mixed hopes; the traveler removed.",
+  "original_sha256": "632c6fc9459fc9da36715c4b01e58f2bab6829c4cf8bdb42211341008055f634",
+  "reviewed": "2026-12-09"
+ },
+ "3586": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (30 April; Berlin surrenders 2 May)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Führerbunker and Reich Chancellery, Berlin, Germany"
+    },
+    "description": {
+     "original": "Hitler dies in his Berlin bunker in April 1945 — the traveler is above ground in the shelling; the thousand-year Reich lasted twelve, and he feels no triumph, only silence.",
+     "corrected": "With the Red Army fighting in central Berlin, Hitler kills himself in his bunker on 30 April 1945, the day after marrying Eva Braun; Berlin surrenders on 2 May."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Bunker",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the wedding, the cyanide, the gasoline' kept in order with Hitler's gunshot added; 'thousand-year Reich lasted twelve' kept (twelve years and three months); 'the rape' given as documented mass rape with hedged estimates; the survival myths and the skull dispute added. The bunker's events are known only from later testimony, so the poem now speaks from a cellar outside that knows only rumour. Poem rewritten; the traveler removed. Region narrowed to Berlin, the Reich Chancellery and its garden.",
+  "check": [
+   "Number of rapes in Berlin (estimates from tens of thousands to over 100,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Berlin woman in a cellar near the Chancellery: the shelling, the water pump in the street, the hanged deserter, the radio's 'heroic death at the head of his troops' (the official lie of 1 May), the Russians at the cellar door, the silence of 2 May; the traveler and his 'no triumph' line replaced by her own aftermath.",
+  "original_sha256": "266e57122ae8f9a71e86d0a3bc408a3b4874b7dd0bfbef0f3517163f24d026bf",
+  "reviewed": "2026-12-09"
+ },
+ "3587": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (8 May; 9 May in the Soviet Union)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Reims, Berlin-Karlshorst, London, Paris and Moscow"
+    },
+    "description": {
+     "original": "VE Day in May 1945 — the traveler celebrates in London, Paris, and Moscow; the joy was real, and so was the rubble.",
+     "corrected": "Germany surrenders at Reims on 7 May and again at Berlin-Karlshorst on 8 May 1945; the West celebrates Victory in Europe on 8 May and the Soviet Union on 9 May."
+    }
+   },
+   "reason": "Date annotated; region corrected (the original was a country or ocean too broad or out of period); short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Victory in Europe",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'six years of war ended in a day' qualified by the two surrender signings, the 8 or 9 May dating dispute, and continued fighting in Prague; the Sétif massacre in Algeria added as part of the same day; 'the continent was free' qualified for Eastern Europe. Poem rewritten in three period voices; the traveler (who was in three cities at once) removed. Region corrected from 'Europe' to Reims, Berlin-Karlshorst, London, Paris and Moscow.",
+  "check": [
+   "Death toll at Sétif and Guelma (estimates from about 1,000 to tens of thousands)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as three voices: a London Wren dancing in the Mall and seeing the princesses in the crowd, a Red Army nurse on 9 May in Berlin firing into the air, and an Algerian veteran of the Italian campaign at Sétif whose flag is shot down; the traveler and the slogan ending removed.",
+  "original_sha256": "92416c32a139ac06c172e75f1a22be0cfc98bce75210f681f7b9a72099c6be7b",
+  "reviewed": "2026-12-09"
+ },
+ "3588": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (25 April to 26 June; Charter signed 26 June)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "San Francisco, California, USA"
+    },
+    "description": {
+     "original": "Fifty nations sign the UN Charter in San Francisco in 1945 — the traveler is in the Herbst Theatre; it wouldn't stop wars, but the paper mattered.",
+     "corrected": "Delegates of fifty nations sign the Charter of the United Nations in San Francisco on 26 June 1945, creating a Security Council with a great-power veto."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The United Nations",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the signing was in the Veterans Building auditorium (now the Herbst Theatre) after plenaries in the Opera House; Poland signed later as the 51st original member; 'the League's grandchild, with teeth' rephrased (successor; teeth depend on the veto); the work of smaller states and women delegates added; agencies feeding and sheltering people dated (several came later). Poem rewritten from a Chinese interpreter; the traveler removed. Region narrowed to San Francisco, California.",
+  "check": [
+   "Number of delegates and staff (often given as about 850 delegates and thousands of staff)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Chinese interpreter at the conference: the fog and the bridge, the dark suits, Chinese characters next to English, the argument over the veto, the women who insist on equal rights, the signing in the theatre, and his own country still at war with Japan; the traveler removed and 'the paper mattered' turned into his own hope.",
+  "original_sha256": "8f99b6c2dd7b91f111e5c431c2e374eca38af0ae946d54b0be781bfb5d4709d0",
+  "reviewed": "2026-12-09"
+ },
+ "3589": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (16 July)"
+    },
+    "region": {
+     "original": "New Mexico, USA",
+     "corrected": "Jornada del Muerto, Alamogordo Bombing Range, New Mexico, USA"
+    },
+    "description": {
+     "original": "The Trinity test lights the New Mexico desert in July 1945 — the traveler stands at the observation point; the flash brighter than the sun, and the scientists' cheer going quiet.",
+     "corrected": "On 16 July 1945 the first nuclear weapon is exploded at the Trinity site in the New Mexico desert, opening the nuclear age."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The First Flash",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Oppenheimer's Gita line is his later recollection, so it is not placed in a period voice as spoken at the time; 'the scientists cheered, then went quiet' kept as reported; yield revised; the downwinders added. Poem rewritten in two voices (a Tularosa Basin girl and a base-camp physicist); the traveler removed. Region narrowed to the Jornada del Muerto, Alamogordo Bombing Range, New Mexico.",
+  "check": [
+   "Revised yield (about 24.8 kilotons, 2021 reanalysis)",
+   "Status of downwinder compensation (laws changed after 1990; check current)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in two voices: a ranch girl in Tularosa who sees the sky light up before dawn, hears the windows rattle, and later finds white ash on the cattle troughs; and a young physicist at base camp with welding glass and Fermi's paper strips; the traveler and the 'God forgive us' line moved into the physicist's restraint.",
+  "original_sha256": "22d8dd31d03c5feeb1b94bc4d0ac7ddf481318780501747bd5b71b089174dd9f",
+  "reviewed": "2026-12-09"
+ },
+ "3590": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (17 July to 2 August)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Cecilienhof Palace, Potsdam, Soviet zone of Germany"
+    },
+    "description": {
+     "original": "The victors meet at Potsdam in 1945 — the traveler is in the Cecilienhof Palace as the alliance cracks; the crack becomes the Iron Curtain.",
+     "corrected": "At Potsdam from 17 July to 2 August 1945, Truman, Stalin and Churchill, then Attlee, decide the occupation of Germany and the Polish border, and issue a final warning to Japan."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Potsdam",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the bomb was mentioned; Stalin already knew' kept and attributed to espionage (Fuchs and others); the Potsdam Declaration, the Oder-Neisse line and the expulsions added; 'the crack became the Iron Curtain' qualified (Churchill used the phrase in May 1945 and publicly in March 1946). Poem rewritten from an expelled Silesian woman; the traveler removed. Region narrowed to the Cecilienhof Palace, Potsdam, Soviet zone of Germany.",
+  "check": [
+   "Number of Germans expelled (estimates about 12 to 14 million) and deaths during the expulsions (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an expelled Silesian woman with a handcart on the road past Potsdam: the order to leave in hours, the walk west, the palace guarded by Soviet soldiers, the rumour that the great men are deciding where the border goes, and the lakes and the dust; the traveler and the summit slogans moved to the description.",
+  "original_sha256": "5e29cef4e61ca0d814c45cd63a4cba79c1d1e243cf8547b445d43586f7e6e742",
+  "reviewed": "2026-12-09"
+ },
+ "3591": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 CE (broadcast 15 August; signed 2 September; VJ Day dates differ)"
+    },
+    "region": {
+     "original": "Pacific",
+     "corrected": "Tokyo and Tokyo Bay, Japan"
+    },
+    "description": {
+     "original": "Japan surrenders in August 1945 — the traveler is in Tokyo Bay for the signing on the Missouri; 70 million dead, and the silence after was the loudest sound.",
+     "corrected": "After the atomic bombings and the Soviet declaration of war, Emperor Hirohito announces Japan's surrender by radio on 15 August 1945; the surrender is signed on the USS Missouri on 2 September."
+    }
+   },
+   "reason": "Date annotated; region corrected (the original was a country or ocean too broad or out of period); short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "Victory over Japan",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the surrender was announced on 15 August and signed on 2 September (the traveler could not be at both); 'six years' qualified (1931 or 1937 starts in Asia); '70 million dead' given as an estimated range; 'the first time his people heard his voice' qualified (most had never heard it); the VJ-date dispute and the causes debate added. Poem rewritten from a Japanese teacher and a Korean labourer; the traveler removed. Region corrected from 'Pacific' to Tokyo, Tokyo Bay and Japan, with Manchuria and Korea.",
+  "check": [
+   "Total war deaths (estimates about 70 to 85 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in two voices: a village schoolteacher who gathers everyone round the one radio, hears the high thin voice through the static, and understands only 'endure the unendurable', and a Korean forced labourer who understands at once what it means for him; the traveler, the Missouri scene and the slogans moved to the description.",
+  "original_sha256": "4cba0bffe61a969df3c1585bd1f781b2933bffd25a2fee0bd4aa371f0e9e5e2e",
+  "reviewed": "2026-12-09"
+ },
+ "3592": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 to 1946 CE (opened 20 November 1945; judgment 1 October 1946)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Palace of Justice, Nuremberg, Germany"
+    },
+    "description": {
+     "original": "The Nuremberg trials open in 1945 — the traveler sits in the courtroom as \"crimes against humanity\" is invented for the occasion; justice, imperfect, necessary.",
+     "corrected": "On 20 November 1945 the International Military Tribunal opens the trial of leading Nazis at Nuremberg; twelve are sentenced to death and ten are hanged in October 1946."
+    }
+   },
+   "reason": "Date widened; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Trial of the Century",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'twelve hanged' is wrong (twelve death sentences including Bormann in absentia; ten were hanged after Göring's suicide); 'crimes against humanity, the law invented for the occasion' qualified (the phrase was used in 1915; the London Charter first made it a prosecutable international crime); 'first international war-crimes trial' left out as debated; victors'-justice and Katyn criticisms added. Poem rewritten from a courtroom interpreter (simultaneous interpretation was pioneered there); the traveler removed. Region narrowed to the Palace of Justice, Nuremberg, US zone of Germany.",
+  "check": [
+   "Number of defendants present in court (21 of 24 indicted, plus Bormann in absentia)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a young interpreter in the glass booth: the headphones and the red and yellow lights, the ruined city outside, Jackson's words passed into German, the film of the camps and the defendants' faces, Göring's performance, and the strain of speaking the words of the dead; the traveler and 'meant it this time' moved into the description.",
+  "original_sha256": "a0b3cd3ee9d34171484b5fc08ffade27587c8a1a84ae933a12d5039403756390",
+  "reviewed": "2026-12-09"
+ },
+ "3593": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1945 CE",
+     "corrected": "1945 to 1946 CE (working late 1945; unveiled February 1946)"
+    },
+    "region": {
+     "original": "Pennsylvania, USA",
+     "corrected": "Moore School, University of Pennsylvania, Philadelphia, USA"
+    },
+    "description": {
+     "original": "ENIAC is switched on in 1945 — the first general-purpose electronic computer, and the traveler stands among its 18,000 vacuum tubes; the digital age hasn't slept since.",
+     "corrected": "Built at the University of Pennsylvania for the US Army, ENIAC, one of the first large electronic computers, runs its first problem in December 1945 and is unveiled in February 1946."
+    }
+   },
+   "reason": "Date widened; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3554-3593 (delegated run)"
+  },
+  "title": "The Electronic Brain",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: 'the first general-purpose electronic computer' qualified (Atanasoff-Berry, Colossus and Z3 claims; 1973 patent ruling); 'switched on in 1945' dated as completed late 1945, unveiled February 1946; 'it computed artillery tables, the war's last calculator' corrected (built for firing tables but finished after the war; its first big job was for Los Alamos); 'every computer since descends from that room' qualified (the stored-program idea came from the EDVAC report). Poem rewritten from one of the six women programmers; the traveler removed. Region narrowed to the Moore School, University of Pennsylvania, Philadelphia.",
+  "check": [
+   "Exact number of tubes (usually given as about 17,468)",
+   "Weight (about 27 metric tons, often rounded to 30 tons)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from one of the six ENIAC programmers: the wiring diagrams with no manual, the heat and the hum of the tubes, the cables plugged by hand, the trajectory that finishes faster than a shell can fly, the demonstration and the dinner they were not invited to; the traveler and the 'hasn't slept since' tagline moved into the description.",
+  "original_sha256": "dfe922cff71845d08ad9b11967ac149baa1c6ce06f2cfaf274427fc32c21bb50",
+  "reviewed": "2026-12-09"
  }
 }
