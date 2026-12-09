@@ -20406,5 +20406,1237 @@
   "poem_change": "Rewritten from an unnamed West Cork farmer's wife: the column arriving at night to sleep in the barn, the bread she baked for them, the lorries of Auxiliaries on the road, the neighbour's house burned in reprisal, the young man shot as a spy and the card on his chest, her son gone with the column, and her refusal to choose a side in the telling; the 'laneways, not battlefields' line kept as hers.",
   "original_sha256": "3260d8b378df540361858c575ab5164f2206def3d349046b421c7caa5f6ce4aa",
   "reviewed": "2026-12-08"
+ },
+ "3394": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1920 CE",
+     "corrected": "1920 to 1921 CE (US edition October 1920; British edition January 1921)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Torquay, Devon (where it was written), and London and New York (The Bodley Head)"
+    },
+    "description": {
+     "original": "Agatha Christie's first novel introduces Hercule Poirot — the traveler reads it fresh off the press, not knowing the quiet woman from Torquay becomes history's best-selling novelist.",
+     "corrected": "Agatha Christie's first novel, The Mysterious Affair at Styles, written in wartime Torquay and published in 1920 to 1921, introduces the Belgian detective Hercule Poirot."
+    }
+   },
+   "reason": "Date widened to 1920 to 1921 (US and British editions); region narrowed to Torquay and the publishers; short description rewritten (Marple and sales claims removed).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Queen of Crime Debuts",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: written about 1916 in wartime Torquay; published in the US in 1920 and in Britain in January 1921; Marple came later (1927 story, 1930 novel) so she is not named as part of the debut; 'two billion' hedged as an estimate; 'best-selling novelist in history' kept as the usual claim. Poem rewritten from a fellow dispenser. Date annotated; region narrowed.",
+  "check": [
+   "Exact year Christie wrote the novel (usually 1916)",
+   "Global sales estimate for Christie"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed fellow dispenser at the Torquay Red Cross hospital: the poison cupboard and the scales, the young Mrs Christie weighing grains and talking of plots, the Belgian refugees on the front, the rejection letters, and the narrator finding the book years later; the traveler and the closing verdict on 'comfort reading' recast.",
+  "original_sha256": "a07cf134211c152b940afa4771206b32919a0daabb35b35f83c5d3ba0433b1f0",
+  "reviewed": "2026-12-08"
+ },
+ "3395": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1920 CE",
+     "corrected": "1920 CE (national Prohibition in force from 17 January)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (rum-running across the Detroit River and on Rum Row off the Atlantic coast)"
+    },
+    "description": {
+     "original": "The Volstead Act takes hold and bootleggers become millionaires overnight — the traveler watches the rum-runners and says the law meant well; the law always means well.",
+     "corrected": "National Prohibition takes effect in January 1920 under the Volstead Act; smuggling, speakeasies and gangs flourish until repeal in December 1933."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Dry by Law",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Prohibition lasted nearly fourteen years (January 1920 to December 1933), not thirteen; the poisoning of industrial alcohol was a later and contested policy whose deaths are uncounted; 'golden age of organised crime' recast as a debated effect. Poem rewritten from a rum-runner's wife on the Detroit River. Date annotated; region narrowed.",
+  "check": [
+   "Estimates of the fall in alcohol consumption under Prohibition",
+   "Number of deaths from poisoned industrial alcohol"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed rum-runner's wife in Detroit: the lantern signal from Windsor, the boats on the black river and the cars on the winter ice, the money in the coffee tin, the preacher and the policeman who both drank, the neighbour boy blinded by bad liquor; the traveler and the 'law always means well' verdict removed.",
+  "original_sha256": "d97fc1bf4a3a7cbb58454347dbb430fb5ed7e5fb86de48da3438d0fc62681bcc",
+  "reviewed": "2026-12-08"
+ },
+ "3396": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1920 CE",
+     "corrected": "1920 CE (first Assembly 15 November to 18 December)"
+    },
+    "region": {
+     "original": "Geneva, Switzerland",
+     "corrected": "Salle de la Réformation, Geneva, Switzerland"
+    },
+    "description": {
+     "original": "The League of Nations holds its first assembly in Geneva — 41 nations, and the traveler calls it the first time humanity tried to govern its own violence.",
+     "corrected": "The League of Nations holds its first Assembly in Geneva in November 1920 with about forty-one member states, but without the United States."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The League Meets",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: forty-one or forty-two states; speeches were translated consecutively (simultaneous interpretation came later); the US absence and the dominance of the colonial powers noted; 'first time humanity tried to govern its violence' hedged (earlier Hague conferences and arbitration). Poem rewritten from an interpreter. Date annotated; region narrowed.",
+  "check": [
+   "Exact number of states represented on 15 November 1920"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed interpreter at the Salle de la Réformation: consecutive translation of each speech after it ended, notebooks of shorthand, delegates with empty sleeves, the empty place where America should have been, the snow on the lake; the traveler and the 'hope real, power not' verdict recast as the interpreter's own doubt.",
+  "original_sha256": "6e34f7baa31724c36f33256ec3cc61dfbdc3165ad002b5fe2c47db7d19695ed1",
+  "reviewed": "2026-12-08"
+ },
+ "3397": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1921 CE (experiments May to December; first patient January 1922)"
+    },
+    "region": {
+     "original": "Toronto, Canada",
+     "corrected": "Medical Building, University of Toronto, Ontario, Canada"
+    },
+    "description": {
+     "original": "Banting and Best isolate insulin in Toronto — the traveler visits the cramped lab and calls the rescue of dying diabetic children one of the few miracles he's seen.",
+     "corrected": "In 1921 Banting and Best, in Macleod's Toronto laboratory and later with Collip, produce a pancreatic extract that keeps diabetic dogs alive, leading to insulin."
+    }
+   },
+   "reason": "Date annotated (the first human patient came in January 1922, entry 3412); region narrowed; short description rewritten (Macleod and Collip named, no 'miracle' claim).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Sweet Blood, Bitter Search",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 1921 work produced extracts that kept dogs alive, while the first human patient came in January 1922 (entry 3412), so 'within a year the dying were living' recast; Macleod and Collip credited; priority dispute (Paulescu and others) given. Poem rewritten from the laboratory animal attendant. Date annotated; region narrowed.",
+  "check": [
+   "How long the dog Marjorie lived on extract (usually about ten weeks)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed animal attendant: the heat of the top-floor laboratory, the dogs in their cages, the two young men sleeping on benches, the dogs that died and the one that lived, the professor away in Scotland; the miracle language moved to the attendant's guarded hope, and the human rescue left to its own entry.",
+  "original_sha256": "ab15d052b2ca786d80a326e5c84643d861de3b6a1da58c08f8d0d502d97d873d",
+  "reviewed": "2026-12-08"
+ },
+ "3398": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1921 CE (31 May to 1 June)"
+    },
+    "region": {
+     "original": "Oklahoma, USA",
+     "corrected": "Greenwood District, Tulsa, Oklahoma, USA"
+    },
+    "description": {
+     "original": "A white mob destroys Tulsa's Greenwood district — Black Wall Street burned, hundreds dead, buried in silence for 70 years, and the traveler says the silence was the second crime.",
+     "corrected": "A white mob destroys the Greenwood district of Tulsa on 31 May to 1 June 1921, killing an estimated one hundred to three hundred Black residents."
+    }
+   },
+   "reason": "Date annotated; region narrowed to Greenwood; short description rewritten with the death toll as the commission's estimated range.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Black Wall Street Burns",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: death toll given as disputed (official 36, commission 100 to 300, possibly more); the aeroplanes are attested by survivors but their role is still debated; 'buried in silence for seventy years' recast, since Black Tulsans and the Black press kept the memory; the name Black Wall Street is a later nickname. Poem rewritten from a Greenwood shopkeeper. Date annotated; region narrowed.",
+  "check": [
+   "Death toll of the Tulsa massacre",
+   "Extent of the use of aeroplanes in the attack"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed beauty-shop owner on Greenwood Avenue: the shop and its chairs, the rumours on the evening of the thirty-first, the veterans going to the courthouse, the dawn whistle, the planes, the march to the internment at the Convention Hall, the green cards, rebuilding in tents, and the long silence that her own people did not keep; the traveler removed.",
+  "original_sha256": "ba2be0a05e9698edcb5fa17c99c0e8cc8bff1025a23e9274f0471feaa13cc1cf",
+  "reviewed": "2026-12-08"
+ },
+ "3399": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1921 to 1922 CE (signed 6 December 1921; approved by the Dáil 7 January 1922)"
+    },
+    "region": {
+     "original": "Ireland",
+     "corrected": "10 Downing Street, London, and Earlsfort Terrace, Dublin"
+    },
+    "description": {
+     "original": "The Anglo-Irish Treaty creates the Free State and partitions Ireland — the traveler is in Dublin for the anguished debates and says freedom came, but came divided.",
+     "corrected": "The Anglo-Irish Treaty of December 1921 creates the Irish Free State as a dominion; the Dáil approves it by 64 votes to 57, and civil war follows."
+    }
+   },
+   "reason": "Date widened to the signing and the Dáil vote; region corrected to London and Dublin (signed in London); short description rewritten (partition came from the 1920 Act).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Treaty",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: partition was created by the Government of Ireland Act 1920 and confirmed rather than created by the treaty; the oath was to fidelity to the King and allegiance to the Free State constitution; Collins's 'death warrant' line comes from a letter and is hedged. Poem rewritten from a woman in the gallery. Date widened to the signing and approval; region narrowed.",
+  "check": [
+   "Exact wording and recipient of Collins's 'death warrant' letter"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Dublin woman in the gallery: the hall at Earlsfort Terrace, the winter debates, her two brothers who had fought together now on opposite sides, the vote of sixty-four to fifty-seven, Christmas dinner in silence, and her fear of what came next; the traveler removed.",
+  "original_sha256": "3a23bca015f12319388d02c9a26dfd8c5990607e75c4cafd5ca1be9dd8da89b6",
+  "reviewed": "2026-12-08"
+ },
+ "3400": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1921 CE (congress opened 23 July; the party celebrates 1 July)"
+    },
+    "region": {
+     "original": "Shanghai, China",
+     "corrected": "106 Wangzhi Road, French Concession, Shanghai, and South Lake, Jiaxing, China"
+    },
+    "description": {
+     "original": "Thirteen men found the Chinese Communist Party in a Shanghai schoolhouse — the traveler walks past the modest brick house and says history's biggest parties start in the smallest rooms.",
+     "corrected": "A dozen or so delegates hold the First Congress of the Chinese Communist Party in Shanghai in July 1921, finishing on a boat at Jiaxing."
+    }
+   },
+   "reason": "Date annotated with the 1 July anniversary; region corrected to the house in the French Concession and Jiaxing; short description rewritten (twelve or thirteen delegates).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Thirteen Men in Shanghai",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the house was a family home, not a schoolhouse (delegates lodged at a nearby girls' school); the congress opened on 23 July, while 1 July was chosen later; twelve or thirteen delegates is disputed; Mao was a school head in 1921, his library job was in 1918 to 1919; 'a quarter of humanity' corrected to about one in six. Poem rewritten from the Jiaxing boat owner. Date annotated; region corrected to Shanghai and Jiaxing.",
+  "check": [
+   "Number of delegates (twelve or thirteen)",
+   "Exact date of the final session at Jiaxing"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed boatwoman on South Lake: the young men posing as holiday-makers with a mah-jong set, the woman who arranged the hire watching the shore, the rain, the low voices and foreign words, and the boatwoman's indifference to what she would later be told; the traveler and 'pay attention to nobodies' removed.",
+  "original_sha256": "4562a7a69842415c35b4e19f2110249f4766c8316a7948b8792940bc42e1dfed",
+  "reviewed": "2026-12-08"
+ },
+ "3401": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1922 CE (the 1921 prize, announced 9 November 1922)"
+    },
+    "region": {
+     "original": "Sweden",
+     "corrected": "Royal Swedish Academy of Sciences, Stockholm, Sweden"
+    },
+    "description": {
+     "original": "Einstein wins the Nobel for the photoelectric effect, not relativity — the traveler smiles at the committee's caution and notes he gave the money to his ex-wife as promised.",
+     "corrected": "Einstein receives the reserved 1921 Nobel Prize in Physics in November 1922 for the photoelectric effect, not relativity; the money goes to Mileva Marić."
+    }
+   },
+   "reason": "Date corrected to 1922 (the reserved 1921 prize was announced in November 1922); region corrected from Sweden to Stockholm; short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Prize Catches Up",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 1921 prize was reserved and awarded in November 1922; Einstein was at sea and absent; his lecture was on relativity; the money went to Mileva Marić under their 1919 divorce agreement (houses in Zurich); 'genius doesn't need permission' recast. Poem rewritten from an Academy clerk. Date annotated; region narrowed.",
+  "check": [
+   "How the prize money was finally used by Mileva Marić"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed clerk of the Swedish Academy: copying the careful citation, the committee's arguments over relativity overheard through the door, the empty chair at the ceremony, and the money sent on to Zurich; the traveler and the closing quip recast.",
+  "original_sha256": "fab39de29bd3f01af34ef51c0499812fc9dfc760122c1c8873813f0064c1dfd0",
+  "reviewed": "2026-12-08"
+ },
+ "3402": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1921 CE (World Series 5 to 13 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Polo Grounds, Manhattan, and station WJZ, Newark, New Jersey, USA"
+    },
+    "description": {
+     "original": "The World Series is broadcast on radio for the first time in 1921 — the traveler listens in a barbershop and says the imagination is the best screen.",
+     "corrected": "The 1921 World Series between the Giants and Yankees is the first carried on radio, relayed by WJZ in Newark from telephoned reports."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Baseball on the Air",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the 1921 broadcast was a studio relay of telephoned reports, not a live description from the ballpark; the 1922 live broadcast also has a claim to be first; the 'the pitch, the swing' quotation is not a recorded line and is removed; Ruth's injury noted. Poem rewritten from a Newark barber. Date annotated; region narrowed.",
+  "check": [
+   "Which stations relayed the 1921 World Series and who phoned the reports"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Newark barber: the crystal set and headphones on the shelf, the shop full of men, the barber calling plays secondhand from a man who was himself hearing them by telephone, the arguments, a customer half-shaved through an inning; the traveler and 'imagination is the best screen' recast in the barber's words.",
+  "original_sha256": "77d72b0ef73f12b63a456e5adeffb27b8029cf68e14dbe42ce9f293fd71743eb",
+  "reviewed": "2026-12-08"
+ },
+ "3403": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1921 to 1922 CE (conference opened 12 November 1921; treaties signed 6 February 1922)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Memorial Continental Hall, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "The great powers agree to limit battleships at Washington — the traveler watches admirals surrender dreadnoughts on paper and says the idea survived even when the treaties died.",
+     "corrected": "The Washington Naval Conference of 1921 to 1922 limits battleship fleets by a 5-5-3 ratio and declares a ten-year holiday on building them."
+    }
+   },
+   "reason": "Date widened to 1921 to 1922; region narrowed to Memorial Continental Hall; short description rewritten (treaties of 1922).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Battleship Holiday",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the ratio 5:5:3 applied to capital ships, with France and Italy at 1.75; treaties signed in February 1922; 'the cheaters cheated' recast as tonnage evasions and Japan's withdrawal in 1934 to 1936. Poem rewritten from a shipyard riveter. Date widened to 1921 to 1922; region narrowed.",
+  "check": [
+   "Completion state of USS Washington when work stopped (often given as about three quarters)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed riveter at a Camden yard: the great hull on the ways, the news of the Hughes speech, the work stopped, the layoffs, the half-finished ship towed out to be sunk by her own navy's guns, and the riveter's divided feeling, a lost job and a war not built; the traveler removed.",
+  "original_sha256": "bd50015fd13f3297af913ced0ed72af3b00253ca5ff5890c03418a1520c5d100",
+  "reviewed": "2026-12-08"
+ },
+ "3404": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1921 CE",
+     "corrected": "1921 CE (trial 31 May to 14 July; executed 23 August 1927)"
+    },
+    "region": {
+     "original": "Massachusetts, USA",
+     "corrected": "Norfolk County Courthouse, Dedham, Massachusetts, USA"
+    },
+    "description": {
+     "original": "Sacco and Vanzetti are convicted on shaky evidence in 1921 — the traveler sits in the Dedham courtroom and says justice is supposed to be blind; this time it just closed its eyes.",
+     "corrected": "Italian anarchists Sacco and Vanzetti are convicted of murder at Dedham in July 1921 after a widely criticised trial, and executed in 1927."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Trial of Sacco and Vanzetti",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: conviction 1921, execution 1927; guilt remains disputed (later ballistics, especially on Sacco), while the trial's unfairness is the broad consensus; 'the verdict was pre-written' recast as the defence and supporters' view. Poem rewritten from a fellow shoe worker. Date annotated; region narrowed.",
+  "check": [
+   "Ballistic evidence on Sacco's pistol (1961 and 1983 tests)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed fellow worker at the Stoughton shoe factory: Sacco at the edging bench, his garden and his son, the arrest, the courtroom heat and the interpreter's mistakes, the judge's face, the verdict, and the narrator's honest uncertainty alongside his certainty that the trial was not fair; the traveler removed.",
+  "original_sha256": "ccdd56c4f60388bfb2e58d61c2301d1f20eb9c06ed4f941376b9144a613ba858",
+  "reviewed": "2026-12-08"
+ },
+ "3405": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (step found 4 November; first look inside 26 November)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Valley of the Kings (tomb KV62), Luxor, Egypt"
+    },
+    "description": {
+     "original": "Carter peers into Tutankhamun's intact tomb — \"wonderful things\" — and the traveler stands in the 3,000-year-old air as the world goes mad for Egypt.",
+     "corrected": "Howard Carter finds the tomb of Tutankhamun in the Valley of the Kings in November 1922, the most complete royal burial ever found in Egypt."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Boy King's Tomb",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the tomb was robbed twice in antiquity and resealed, so 'intact' becomes 'the most complete royal burial'; Carter's 'wonderful things' is his later published wording (his notes give a slightly different phrase); the tomb is over three thousand two hundred years old; Egyptian workers and Egyptian control of the finds named. Poem rewritten from an Egyptian workman. Date annotated; region narrowed.",
+  "check": [
+   "Carter's exact words on 26 November 1922 (published account and notebooks differ)",
+   "Tutankhamun's reign dates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Egyptian workman: the dawn digging, the first step under the sand, the foreigners' excitement, the long wait for the lord from England, the candle at the hole, the gold, and the workman's feeling that his own country's dead king was being taken into foreign newspapers; the traveler removed.",
+  "original_sha256": "88b02f9e9d272607b19c4521c4034029fe14319eb255353110b5a2140d1f24b0",
+  "reviewed": "2026-12-08"
+ },
+ "3406": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (27 to 31 October; Mussolini appointed 30 October)"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Rome and its approaches (Santa Marinella, Monterotondo, Tivoli), Italy"
+    },
+    "description": {
+     "original": "Mussolini's Blackshirts march on Rome and the King hands him power — the traveler watches the theater and says power rarely needs as much force as it pretends.",
+     "corrected": "Mussolini's Blackshirts converge on Rome in October 1922; the king refuses martial law and appoints Mussolini prime minister."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Mussolini Takes Rome",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Mussolini was invited on 29 October and arrived by train on the 30th, the parade came on the 31st; numbers of marchers are uncertain (often put at twenty to thirty thousand); there was violence elsewhere, so 'without a shot fired' recast; the 'trains on time' line identified as propaganda. Poem rewritten from a Roman tram driver. Date annotated; region narrowed.",
+  "check": [
+   "Number of Blackshirts who reached the outskirts of Rome"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Roman tram driver: rain on the outskirts, ragged columns with hunting guns and clubs, the rumour of martial law and then the king's refusal, the man from Milan arriving by sleeping car, the parade, and the driver's realisation that nobody had stopped them; the traveler removed.",
+  "original_sha256": "8f0b7940ece69930927a9fd67aad03d49a1bf3f0d8dbbee7411b9b62849a8558",
+  "reviewed": "2026-12-08"
+ },
+ "3407": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (30 December)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Bolshoi Theatre, Moscow, Russian SFSR"
+    },
+    "description": {
+     "original": "The USSR is proclaimed in 1922 — the traveler is in Moscow for the red banners and calls it history's largest laboratory, results still being argued.",
+     "corrected": "Four Soviet republics unite as the Union of Soviet Socialist Republics on 30 December 1922, while Lenin lies ill."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten (four founding republics, not fifteen).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Soviet Union Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: four founding republics, not fifteen; Soviet Russia had existed since 1917, so not 'the world's first communist state' at that moment; Lenin absent through illness; 'lift millions from poverty, kill millions' recast as a debated record. Poem rewritten from a Bolshoi cloakroom attendant. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed cloakroom attendant: delegates' coats of every kind, sheepskins from Ukraine and felt from the Caucasus, the empty place where Lenin should have been, the hunger outside, the attendant's own family losses in the famine, and the coats collected again at night; the traveler removed.",
+  "original_sha256": "033c16bc7d18c5a32e34a396fc878fd0cdd98e9de6bae92b15d3918016f620b6",
+  "reviewed": "2026-12-08"
+ },
+ "3408": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (daily service from 14 November)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Marconi House, Strand, London (station 2LO), United Kingdom"
+    },
+    "description": {
+     "original": "The BBC starts broadcasting from London in 1922 — the traveler listens to the first crackling programs and says every empire of the air starts as a hobby.",
+     "corrected": "The British Broadcasting Company begins daily broadcasting from 2LO in London on 14 November 1922, with John Reith as manager from December."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The BBC Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the chimes of Big Ben were first broadcast at the end of 1923 and dinner jackets for announcers came later, so both are removed from 1922; the Writtle station and Chelmsford broadcasts came earlier; the company became a corporation in 1927; 'world's most trusted' hedged. Poem rewritten from a London clerk with a crystal set. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed London clerk: buying the ten-shilling licence, winding the coil, the voice reading the news twice, fast and slow, his wife writing it down, the music after, and the sense of a voice in the parlour that belonged to no one; the traveler and the 'empires of the air start as a hobby' line recast.",
+  "original_sha256": "120d220353934ab8b9088be3cf4bcd2432b4579cf5c16fde9ddf22b704205702",
+  "reviewed": "2026-12-08"
+ },
+ "3409": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (published 2 February)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Shakespeare and Company, rue de l'Odéon, Paris (printed in Dijon), France"
+    },
+    "description": {
+     "original": "Joyce's Ulysses is published in Paris — one day in Dublin, and the traveler carries a first edition through Bloom's streets, calling the ordinary inexhaustible.",
+     "corrected": "James Joyce's Ulysses, one day in Dublin on 16 June 1904, is published by Sylvia Beach in Paris on 2 February 1922."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "One Day in Dublin",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: published in Paris on 2 February 1922, a first edition of a thousand copies printed in Dijon; banning and burning attributed to US and British customs and postal authorities; the traveler's claim to have walked Bloom's streets with a first edition recast. Poem rewritten from a French compositor. Date annotated; region narrowed.",
+  "check": [
+   "Proportion of the text Joyce added on proofs (often given as about a third)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed compositor in Dijon: setting English he could not read, the proofs returning covered in the Irishman's additions, the words that looked like nonsense, the last chapter with no full stops, the rush to finish for the author's birthday; the traveler removed.",
+  "original_sha256": "995448096f53e39bb7675967f67945d8a9fa6badca648ebfb56231bc8dcebaf6",
+  "reviewed": "2026-12-08"
+ },
+ "3410": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (The Criterion 16 October; The Dial November; book December)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "London, United Kingdom, and New York, USA"
+    },
+    "description": {
+     "original": "Eliot publishes The Waste Land — the traveler reads it in London and says every age gets the poem it deserves; this one got ashes and a voice sifting through them.",
+     "corrected": "T. S. Eliot publishes The Waste Land in October 1922, a poem of five sections shaped by Ezra Pound's editing."
+    }
+   },
+   "reason": "Date annotated with the three publications; region corrected from England to London and New York (the poem first appeared in both); short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "April Is the Cruellest Month",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: publication history in the Criterion, The Dial and the December book with notes; Pound's editing named; the quotation 'What the thunder said' is the title of section five; 'erudite and bleeding' and 'every age gets the poem it deserves' recast. Poem rewritten from a fellow bank clerk. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Lloyds Bank clerk: the quiet American at the desk among the ledgers, his leave of absence, the magazine with his name in it, the clerk reading it on the train and recognising the crowd on London Bridge and the typist at teatime, puzzled by the languages but caught by the voices; the traveler removed.",
+  "original_sha256": "b49154eaf859088b5564244e49bac78a3b6093522fcdfba6761284bd9a05dcb1",
+  "reviewed": "2026-12-08"
+ },
+ "3411": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (premiere 4 March)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Marble Hall, Berlin Zoological Garden, Germany"
+    },
+    "description": {
+     "original": "Nosferatu brings Dracula to the screen in 1922 — the traveler sits in a Berlin cinema and notes the film survived the court-ordered destruction, like vampires do.",
+     "corrected": "F. W. Murnau's Nosferatu, an unauthorised Dracula, premieres in Berlin in March 1922; a court later orders its prints destroyed, but copies survive."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Vampire Rises",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: not Dracula by name (Count Orlok, without permission); the destruction order came in 1925; 'horror's first masterpiece' hedged (earlier horror films, Caligari); the plague-rat image is the film's own; 'German Expressionism taught Hollywood everything' recast. Poem rewritten from an orchestra violinist at the premiere. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed violinist in the premiere orchestra: playing in the dark beneath the screen, glimpsing the shadow on the stairs, the audience in evening dress, the money worth less each week, the sense of plague and the dead of the war; the traveler removed.",
+  "original_sha256": "526e990a46c75b51c3d4bb660dfb61af25701830beb804bd98fc53fe38dbcd79",
+  "reviewed": "2026-12-08"
+ },
+ "3412": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1922 CE",
+     "corrected": "1922 CE (first injection 11 January; purified extract 23 January)"
+    },
+    "region": {
+     "original": "Toronto, Canada",
+     "corrected": "Toronto General Hospital, Ontario, Canada"
+    },
+    "description": {
+     "original": "A dying 14-year-old gets the first insulin injection in Toronto and lives — the traveler stands outside the ward and honors the discoverers who sold the patent for a dollar.",
+     "corrected": "Fourteen-year-old Leonard Thompson becomes the first person treated with insulin at Toronto General Hospital in January 1922 and recovers."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The First Shot",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the first injection on 11 January failed, and success came with Collip's purer extract on 23 January; patent rights were assigned to the University of Toronto for one dollar each, not sold to the world; the 'belongs to the world' saying is attributed, not recorded; Thompson lived until 1935. Poem rewritten from a ward nurse. Date annotated; region narrowed.",
+  "check": [
+   "Leonard Thompson's weight on admission (usually given as about 65 pounds)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed ward nurse: the wasted boy, the smell of acetone on his breath, the first injection and its abscess, the second injection, the falling sugar, the boy asking for food, the doctors' quarrels in the corridor; the traveler and the slogan ending recast.",
+  "original_sha256": "f817e62ee641a026e6094d48f858509c0425d7c23c9f6c13e884fa0c99cb850d",
+  "reviewed": "2026-12-08"
+ },
+ "3413": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1923 CE",
+     "corrected": "1923 CE (1 September, 11:58 a.m.)"
+    },
+    "region": {
+     "original": "Tokyo, Japan",
+     "corrected": "Tokyo, Yokohama and the Kanto plain (epicentre under Sagami Bay), Japan"
+    },
+    "description": {
+     "original": "The 1923 Great Kanto earthquake destroys Tokyo and Yokohama, killing 140,000 — the traveler walks the ruins and records the mobs' murder of Koreans as the disaster's second, human crime.",
+     "corrected": "The Great Kanto earthquake of 1 September 1923 and its fires devastate Tokyo and Yokohama, and mobs murder thousands of Koreans."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Tokyo Falls",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: death toll given as disputed (about 105,000 in the 2004 re-count, older figures about 140,000); Korean deaths given as a disputed range (hundreds officially, about six thousand by Korean investigators); the Amakasu killings named; 'earthquake-proof' recast. Poem rewritten from a Honjo woman who hid a Korean neighbour. Date annotated; region narrowed.",
+  "check": [
+   "Number of Koreans killed in the 1923 massacres",
+   "Total death toll of the earthquake"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed woman of Honjo: the rice pot at noon, the ground lifting, the fires, the crowd going to the depot ground and the woman turning back to the river, the rumours, the vigilantes with bamboo spears checking pronunciation, and hiding the Korean neighbour under the floor; the traveler and the closing aphorism recast.",
+  "original_sha256": "097ec702002944ad96befc015a079bb7a1190c62ae3350f2df6b98e1f47324ed",
+  "reviewed": "2026-12-08"
+ },
+ "3414": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1923 CE",
+     "corrected": "1923 to 1924 CE (putsch 8 to 9 November 1923; trial February to April 1924)"
+    },
+    "region": {
+     "original": "Munich, Germany",
+     "corrected": "Bürgerbräukeller and Odeonsplatz, Munich, and Landsberg prison, Bavaria, Germany"
+    },
+    "description": {
+     "original": "Hitler's 1923 beer-hall putsch fails and he writes Mein Kampf in prison — the traveler watches the trial and notes the republic showed him mercy; he would show it none.",
+     "corrected": "Hitler's Beer Hall Putsch in Munich fails on 8 to 9 November 1923; his trial in 1924 makes him famous, and he serves only nine months."
+    }
+   },
+   "reason": "Date widened to the putsch and the 1924 trial; region extended to Landsberg; short description rewritten (release after about nine months).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Hitler's First Gamble",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: fourteen putschists and four policemen died at the Odeonsplatz, sixteen putschists in all; a five-year sentence with release after about nine months; Mein Kampf vol 1 was dictated in prison and published in 1925; 'the blueprint, ignored by the world' left to entry 3432. Poem rewritten from a beer-hall waitress. Date widened to the putsch and the trial; region narrowed.",
+  "check": [
+   "Who fired first at the Odeonsplatz"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed waitress: the crowded hall, the speech, the pistol shot into the ceiling, the men with the machine gun at the door, the beer bill left unpaid by the putschists, inflation money, the shooting the next morning, and the newspapers of the trial; the traveler removed.",
+  "original_sha256": "d9a33ecc946020892df628f90e9fad4a7ee17fac3cbad7d90c1fe9977b347951",
+  "reviewed": "2026-12-08"
+ },
+ "3415": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1923 CE",
+     "corrected": "1923 CE (29 October)"
+    },
+    "region": {
+     "original": "Turkey",
+     "corrected": "Grand National Assembly, Ankara, Turkey"
+    },
+    "description": {
+     "original": "Ataturk proclaims the Turkish Republic in 1923 — the traveler stands in Ankara as a general remakes a nation: fez banned, alphabet Latinized, caliphate abolished.",
+     "corrected": "The Grand National Assembly proclaims the Republic of Turkey in Ankara on 29 October 1923, with Mustafa Kemal as president."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Ataturk's Republic",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the reforms the poem lists (fez ban 1925, alphabet 1928, caliphate abolished 1924) came after the proclamation, so the poem no longer shows them as one ceremony; the name Atatürk dates from 1934 (title kept as a later name); 'most successful revolution' recast as debated; minorities and repression noted. Poem rewritten from an Ankara schoolteacher. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Ankara schoolteacher: the muddy town become a capital, the gun salute at night, the teacher's brothers lost at Gallipoli and the Sakarya, the hope and the unknown future, and a short look ahead to the new letters she would one day teach; the traveler removed.",
+  "original_sha256": "6d1b0f85266496e6d36749429812f3ff2f7227df4bd862064ffd43006f36c184",
+  "reviewed": "2026-12-08"
+ },
+ "3416": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1923 CE",
+     "corrected": "1923 CE (first issue dated 3 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York City, USA"
+    },
+    "description": {
+     "original": "TIME's first issue hits newsstands in 1923 — the traveler buys a thin earnest copy and says the century learned to read itself weekly.",
+     "corrected": "Briton Hadden and Henry Luce publish the first issue of Time, the weekly news magazine, dated 3 March 1923."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The News Weekly",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: founded by Hadden and Luce, then aged twenty-five and twenty-four; Man of the Year began in 1927 and the red border came later, so they are not part of the first issue; 'invented the newsmagazine' hedged (Literary Digest and others); circulation figure hedged. Poem rewritten from a travelling salesman. Date annotated; region narrowed.",
+  "check": [
+   "Circulation of the first issue (often given as about nine thousand)",
+   "When the red cover border was introduced"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed travelling salesman: no time for the four daily papers, the thin magazine at the station stand, the old Speaker on the cover, the week arranged in departments, reading it all between two towns, and the salesman's sense that someone else had chosen what mattered; the traveler removed.",
+  "original_sha256": "25d33534bb1222a9ec5497c64b5f88e029cfd49e662ad794d0627f91bfbee041",
+  "reviewed": "2026-12-08"
+ },
+ "3417": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1923 CE",
+     "corrected": "1923 CE (opened 18 April)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "East 161st Street and River Avenue, the Bronx, New York City, USA"
+    },
+    "description": {
+     "original": "Yankee Stadium opens in the Bronx in 1923 — the traveler sits in the stands on opening day and calls it a temple of summer afternoons whose memories wouldn't demolish.",
+     "corrected": "Yankee Stadium opens in the Bronx on 18 April 1923 with a Babe Ruth home run; the Yankees win their first World Series that October."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The House That Ruth Built",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: announced crowd about 74,000 but probably nearer 60,000 (disputed); the 'House That Ruth Built' nickname credited to Fred Lieb; the colour line and the Negro league games added; stadium closed in 2008 after eighty-five seasons. Poem rewritten from a concrete worker. Date annotated; region narrowed.",
+  "check": [
+   "Actual opening-day attendance at Yankee Stadium"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed concrete worker: pouring the stands through a winter, the size of the place, the ticket bought with a day's pay, Sousa's band, Ruth's home run into the seats his crew had poured, and his son on his shoulders; the traveler removed.",
+  "original_sha256": "e7be334188883025c37d8b5c441170fcff66f5343e55e9cc5dff7c569c56314f",
+  "reviewed": "2026-12-08"
+ },
+ "3418": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1923 CE",
+     "corrected": "1923 CE (studio founded 16 October)"
+    },
+    "region": {
+     "original": "California, USA",
+     "corrected": "Kingswell Avenue, Los Feliz, Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "Walt and Roy Disney found their studio in Hollywood in 1923 — the traveler walks past the garage on Kingswell Avenue where the entertainment empire began.",
+     "corrected": "Walt and Roy Disney found their cartoon studio on Kingswell Avenue in Los Angeles in October 1923 to make the Alice Comedies."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Mouse House Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the studio began in Uncle Robert Disney's garage and then a rented office at 4651 Kingswell Avenue, in Los Feliz rather than Hollywood proper; founding dated from the Winkler contract of 16 October 1923; Mickey came in 1928. Poem rewritten from a Kingswell Avenue neighbour. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed neighbour on Kingswell Avenue: the thin young man from Kansas City with a borrowed camera, the older brother doing the books, the little girl in the yard acting with nothing, the lights burning at night, the neighbour lending sugar and doubting; the traveler and the empire list removed.",
+  "original_sha256": "0f4408ed15a2648471ccf5249ebd9de7287d25ffa8247b7ec371246a374d1c0b",
+  "reviewed": "2026-12-08"
+ },
+ "3419": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1924 CE",
+     "corrected": "1924 CE (died 21 January; funeral 27 January)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Gorki, near Moscow, and the Hall of Columns and Red Square, Moscow, Soviet Union"
+    },
+    "description": {
+     "original": "Lenin dies in 1924 and Stalin seizes the levers — the traveler stands in the mourners' line in the Moscow cold and thinks the revolution died here too; it just took seventy years to bury.",
+     "corrected": "Lenin dies on 21 January 1924; his body lies in state in Moscow and is later embalmed, while Stalin moves against his rivals."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Lenin Dies, Stalin Waits",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Lenin lay in state in the Hall of Columns before burial in a temporary wooden tomb on Red Square, so the poem no longer shows the embalmed body on Red Square at the funeral; Trotsky's absence and the disputed reason given; 'the revolution died here too' recast as a historians' debate on continuity. Poem rewritten from a Moscow textile worker. Date annotated; region narrowed.",
+  "check": [
+   "Temperature in Moscow on 27 January 1924 (usually reported as extreme cold, below minus twenty-five Celsius)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Moscow textile worker: the queue in the frozen night, the bonfires, the hall with the red cloth, the small yellow face in the coffin, the women weeping, the man with the pipe among the honour guard, and the worker's unease about the heirs; the traveler and the hindsight about seventy years removed.",
+  "original_sha256": "ff5f8c51a31a33d531d02335b88f686be5a19a2eabf7c8d9a1adf056f31fba0d",
+  "reviewed": "2026-12-08"
+ },
+ "3420": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1924 CE",
+     "corrected": "1924 CE (25 January to 5 February; recognised as Olympic in 1925)"
+    },
+    "region": {
+     "original": "Chamonix, France",
+     "corrected": "Chamonix, Haute-Savoie, France"
+    },
+    "description": {
+     "original": "The first Winter Olympics open at Chamonix in 1924 — the traveler stands at the ski jump in the cold and watches humans do beautifully what they were never designed to do.",
+     "corrected": "An International Winter Sports Week at Chamonix in early 1924, with about 250 athletes from sixteen nations, is later recognised as the first Winter Olympics."
+    }
+   },
+   "reason": "Date annotated with the 1925 recognition; region narrowed; short description rewritten (Olympic status recognised after the event).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Winter Gets Its Games",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the event was called the International Winter Sports Week and recognised as the first Winter Olympics only in 1925; about 250 athletes (a figure that varies by source) from sixteen nations; Anders Haugen's late bronze noted. Poem rewritten from a Chamonix guide. Date annotated; region narrowed.",
+  "check": [
+   "Exact number of athletes and of women competitors at Chamonix 1924"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Chamonix guide: tramping the snow on the jump at dawn, the foreign teams, the Norwegians who flew, the little Norwegian girl skating, the hockey players from Canada, and the guide's sense of his mountains turned into a stage; the traveler removed.",
+  "original_sha256": "8b3285566f67b39f84fc07507444e130135841917b4674b6d8c10001436cebc0",
+  "reviewed": "2026-12-08"
+ },
+ "3421": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1924 CE",
+     "corrected": "1924 CE (6 April to 28 September)"
+    },
+    "region": {
+     "original": "Worldwide",
+     "corrected": "Round the world from Sand Point, Seattle, Washington, USA"
+    },
+    "description": {
+     "original": "American Army planes circle the globe in 175 days in 1924 — the first aerial circumnavigation, and the traveler tracks the Douglas World Cruisers on their 26,000-mile route.",
+     "corrected": "Two of four US Army Douglas World Cruisers complete the first flight around the world, from April to September 1924."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Around the World by Air",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Lindbergh's 1927 flight was a solo Atlantic crossing, not around the world (the first solo circumnavigation was Wiley Post in 1933), so that line is removed; Seattle crashed in Alaska and Boston sank in the Atlantic, with all crews surviving; distance given as varying by source. Poem rewritten from a sailor on the Richmond. Date annotated; region narrowed.",
+  "check": [
+   "Total distance of the 1924 world flight (sources differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed sailor on the cruiser Richmond: the long watch for the planes, the Boston down on the swell with its crew on the wings, hoisting the aircraft and losing it, the two fliers' silence, and the news weeks later of the others reaching home; the traveler removed.",
+  "original_sha256": "368e074b5173acad4e10793c8f3d500f1e0000c9ac97a10a0e65bb8540506aca",
+  "reviewed": "2026-12-08"
+ },
+ "3422": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1924 CE",
+     "corrected": "1924 CE (signed 2 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., and Native nations across the United States"
+    },
+    "description": {
+     "original": "Native Americans are granted US citizenship in 1924 — the traveler sits with elders who fought in the Great War for a country that didn't count them, and calls it justice, late and incomplete.",
+     "corrected": "The Indian Citizenship Act of June 1924 makes all Native Americans born in the United States citizens, though several states keep denying them the vote."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Citizens at Last",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: about two thirds were already citizens, including many veterans under the 1919 law, so the act covered the remaining third; some nations, notably the Haudenosaunee, rejected it; voting denied in several states until 1948 and later. Poem rewritten from an Onondaga veteran who sees the act both ways. Date annotated; region narrowed.",
+  "check": [
+   "Number of Native Americans made citizens by the 1924 act (often given as about 125,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Onondaga veteran: the war in France in an American uniform, the news of citizenship at the council house, the clan mothers' view that the Haudenosaunee were already a nation, his own mixed feelings, and the voting booth still shut in other states; the traveler and 'at last' recast.",
+  "original_sha256": "ada652940fe9aed827591db2393f17826bd40b4b0f8519c80339c077ee7e1cbf",
+  "reviewed": "2026-12-08"
+ },
+ "3423": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1924 CE",
+     "corrected": "1924 CE (manifesto October; Bureau opened 11 October)"
+    },
+    "region": {
+     "original": "Paris, France",
+     "corrected": "Paris (Place Blanche and rue de Grenelle), France"
+    },
+    "description": {
+     "original": "Breton's 1924 manifesto launches Surrealism — the traveler sits in Paris cafés with the movement and calls it the century's subconscious given a manifesto.",
+     "corrected": "André Breton's Manifesto of Surrealism, published in Paris in October 1924, launches a movement built on dreams and automatic writing."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Dreams Take Over",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Dalí's melting clocks (1931), Magritte's bowler hats (later 1920s) and the lobster telephone (1936) all came after 1924, so they are moved to significance and out of the 1924 scene; Goll's rival use of the word and Apollinaire's coinage noted; the exquisite corpse game dates from about 1925. Poem rewritten from a café waiter. Date annotated; region narrowed.",
+  "check": [
+   "When the exquisite corpse game was first played (usually given as about 1925)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed waiter at the Café Cyrano: the young men in the corner writing without looking, reading their dreams aloud, the tall serious one with the big head in charge, the quarrels and expulsions, the folded paper game, and the waiter's own dream; the traveler and the later images removed.",
+  "original_sha256": "d98f443ff2aeaf65fbc45858868c198d3e68c37ff6019de3321d92dac80cdfcb",
+  "reviewed": "2026-12-08"
+ },
+ "3424": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1924 CE",
+     "corrected": "1924 CE (100 metres 7 July; 400 metres 11 July)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Stade Olympique de Colombes, near Paris, France"
+    },
+    "description": {
+     "original": "The 1924 Paris Games give us Liddell and Abrahams — the traveler is in the stadium and says the Olympics at their best are not nations but persons.",
+     "corrected": "At the Paris Olympics of 1924 Harold Abrahams wins the 100 metres and Eric Liddell, who would not run on a Sunday, wins the 400 metres."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Chariots of Fire",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Liddell knew of the Sunday heats months in advance (the film's shipboard discovery is fiction); the film came fifty-seven years later; both men's results and dates added; how much antisemitism Abrahams faced is debated. Poem rewritten from a fellow divinity student in the stand. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Edinburgh divinity student: the Sunday Liddell spent preaching in a Paris church instead of running, the heat in the stadium, the outside lane, the head thrown back, the piper and the note slipped into his hand, and the student's own reflection on faith; the traveler removed.",
+  "original_sha256": "e0d05f4fd46ca363b2792895734fe2b6058af5fe8d375aa663d9f92402bc9188",
+  "reviewed": "2026-12-08"
+ },
+ "3425": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1924 CE",
+     "corrected": "1924 CE (Thanksgiving, 27 November)"
+    },
+    "region": {
+     "original": "New York, USA",
+     "corrected": "Harlem to Herald Square, Manhattan, New York City, USA"
+    },
+    "description": {
+     "original": "Macy's first Thanksgiving parade marches down Broadway in 1924 with live zoo animals — the traveler stands on the curb and says traditions are just habits that survived.",
+     "corrected": "Macy's holds its first Thanksgiving Day parade in New York on 27 November 1924, with employees in costume and borrowed zoo animals."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Parade Begins",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: it was called a Christmas parade; the route ran from Harlem to Herald Square, much of it not on Broadway; Gimbels in Philadelphia held a Thanksgiving parade from 1920, so it was not the first; 'ten thousand employees' removed as an unchecked figure; the zoo animals given as the usual account. Poem rewritten from an immigrant employee in clown costume. Date annotated; region narrowed.",
+  "check": [
+   "Whether the animals came from the Central Park Zoo",
+   "Number of employees who marched"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Macy's stock clerk from Bavaria: dressing as a clown at dawn in Harlem, walking beside an elephant, the crowds getting thicker downtown, children on fathers' shoulders, Santa crowned on the balcony, and his memory of processions in his home village; the traveler removed.",
+  "original_sha256": "ebaf5379a9e8fd77e66744334d24ff84f3ab5ef307406495ec8504920952a6d4",
+  "reviewed": "2026-12-08"
+ },
+ "3426": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1925 CE",
+     "corrected": "1925 CE (published 10 April)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York City (Charles Scribner's Sons) and Great Neck, Long Island, USA"
+    },
+    "description": {
+     "original": "Fitzgerald publishes The Great Gatsby in 1925 — the traveler reads it fresh and calls it America's autobiography, written in advance; it flopped first, then the century caught up.",
+     "corrected": "F. Scott Fitzgerald publishes The Great Gatsby in April 1925; modest early sales gave way to its later fame as a classic."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Jazz Age's Novel",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the book sold about twenty thousand copies in its first year with mixed reviews, disappointing but not a flop; the wartime Armed Services Editions and the 1950s revival named; written largely on the Riviera; 'America's autobiography written in advance' recast. Poem rewritten from a Scribner bookshop clerk. Date annotated; region narrowed.",
+  "check": [
+   "First-year sales of The Great Gatsby (usually about twenty thousand)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Scribner bookshop clerk: the stack of blue-covered books with the eyes on the jacket, the customers asking for something gay and getting something sad, the clerk reading it after closing, the author's face from the newspapers, the copies that did not sell, and the clerk's private sense of its worth; the traveler and the hindsight recast.",
+  "original_sha256": "22de3bd7c4eb04aa8cdca57645874f6ad68510f5ebdbd7a4dc2c3144db7050b8",
+  "reviewed": "2026-12-08"
+ },
+ "3427": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1925 CE",
+     "corrected": "1925 CE (10 to 21 July)"
+    },
+    "region": {
+     "original": "Tennessee, USA",
+     "corrected": "Rhea County Courthouse, Dayton, Tennessee, USA"
+    },
+    "description": {
+     "original": "The Scopes trial puts evolution on trial in Dayton, Tennessee — the traveler sits in the courtroom-circus and says the verdict was guilty but the judgment of history was otherwise.",
+     "corrected": "Teacher John Scopes is tried in Dayton, Tennessee, in July 1925 for teaching evolution, with Bryan against Darrow, and fined one hundred dollars."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Monkey Trial",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the trial was a staged test case brought by the ACLU and Dayton boosters; the Tennessee Supreme Court overturned the conviction on a technicality in 1927; 'the first trial of the century broadcast on radio' recast as among the first trials broadcast live; Inherit the Wind identified as fiction; 'the judgment of history' recast as an ongoing debate. Poem rewritten from a Rhea County farm wife. Date annotated; region narrowed.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed farm wife: lemonade on the lawn, the town full of reporters, preachers, a chimpanzee and hot-dog stands, Mr Bryan whom her father had voted for, the lawyer from Chicago, the questioning under the trees, and her own faith and doubts; the traveler and the verdict of history removed.",
+  "original_sha256": "9b666e2ae1e138e1da518951e636ee3c9d083e513b998c4387488eeb77ef5dbd",
+  "reviewed": "2026-12-08"
+ },
+ "3428": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1925 CE",
+     "corrected": "1925 to 1926 CE (Stooky Bill 2 October 1925; Royal Institution demonstration 26 January 1926)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "22 Frith Street, Soho, London, United Kingdom"
+    },
+    "description": {
+     "original": "Baird demonstrates television in London in 1925 — a flickering dummy's face, thirty lines, and the traveler says the century's window began in a cold Soho attic.",
+     "corrected": "John Logie Baird transmits the first television image with shades of grey in his Soho workshop in October 1925 and demonstrates it in January 1926."
+    }
+   },
+   "reason": "Date widened to 1925 to 1926 (first image and public demonstration); region narrowed; short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Television Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Stooky Bill image was on 2 October 1925 and the public demonstration on 26 January 1926; who invented television depends on the definition (Jenkins, Farnsworth, Zworykin, Takayanagi); thirty-line detail kept; 'a Scotsman with a cough' recast. Poem rewritten from the office boy (William Taynton, unnamed in the poem). Date widened to 1925 to 1926; region narrowed.",
+  "check": [
+   "Payment Baird gave William Taynton (often said to be half a crown)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the office boy downstairs: the noise and smell from the attic, the tall Scotsman bursting down the stairs, the hot lamps, sitting before the spinning disc, Baird's shout from the next room, the coin, and the boy's sense of having been seen by a machine; the traveler removed.",
+  "original_sha256": "7977f93d9ae60137222b5b53c90b74d33c0252bdc60d215f99806d8ba782aa5d",
+  "reviewed": "2026-12-08"
+ },
+ "3429": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1925 CE",
+     "corrected": "1925 CE (5 to 16 October; signed in London 1 December)"
+    },
+    "region": {
+     "original": "Switzerland",
+     "corrected": "Locarno, Ticino, Switzerland, on Lake Maggiore"
+    },
+    "description": {
+     "original": "Europe's foreign ministers promise peace at Locarno in 1925 — the traveler walks Lake Maggiore and says peace needs more than spirit; Locarno had champagne but needed teeth.",
+     "corrected": "The Locarno Treaties of October 1925 guarantee Germany's western borders and open the way for Germany to join the League of Nations."
+    }
+   },
+   "reason": "Date annotated; region corrected from 'Switzerland' to Locarno, Ticino, on Lake Maggiore; short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Spirit of Locarno",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Locarno is in Ticino, Switzerland, on Lake Maggiore (region narrowed); treaties initialled 16 October and signed 1 December; eastern borders not guaranteed; Germany joined the League in 1926; 'it needed an army' recast as a debated judgement. Poem rewritten from a Locarno boatman. Date annotated; region narrowed.",
+  "check": [
+   "Details of the statesmen's excursion on Lake Maggiore during the conference"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Locarno boatman: the town filling with motor cars and journalists, the Frenchman with the drooping moustache, the stout German, the Englishman with the monocle, an afternoon on the lake when the enemies laughed together, and the boatman's own war and doubt; the traveler and the 'champagne and teeth' ending recast.",
+  "original_sha256": "087b74c15bd6b1fffe234e4c13f87e7bbfc17511a0c7522f99144199b0f88eb7",
+  "reviewed": "2026-12-08"
+ },
+ "3430": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1925 CE",
+     "corrected": "1925 CE (Heligoland in June; paper received 29 July)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Heligoland and the University of Göttingen, Germany"
+    },
+    "description": {
+     "original": "Heisenberg invents matrix mechanics in 1925 — the traveler admits he can't follow every equation but honors the young German who reimagined reality on Heligoland.",
+     "corrected": "On Heligoland in June 1925 Werner Heisenberg conceives the matrix mechanics that Born and Jordan develop into the first full quantum mechanics."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Quantum Leap",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: the Heligoland story rests on Heisenberg's later recollections and is hedged; 'position and momentum divorced' is the 1927 uncertainty principle, so moved to significance; Born and Jordan's role in recognising matrices and completing the theory added; 'only the measurable is real, the rest is poetry' removed as an invented quotation. Poem rewritten from the Heligoland landlady, who in Heisenberg's account thought his face swollen from a fight. Date annotated; region narrowed.",
+  "check": [
+   "Details of Heisenberg's Heligoland account (later recollection)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Heligoland landlady: the young man arriving with a face so swollen she thought he had been beaten, the clean sea air, his long walks and nights at the table with papers, reciting Goethe on the cliffs, and the dawn he came in saying he had seen something; the traveler and the closing claims removed.",
+  "original_sha256": "ba52d577c2b6f973a6a508a1f579c5aa2e979070b65e7b3bcc571b9185debebd",
+  "reviewed": "2026-12-08"
+ },
+ "3431": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1925 CE",
+     "corrected": "1925 CE (first issue dated 21 February)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Manhattan, New York City, USA"
+    },
+    "description": {
+     "original": "The New Yorker publishes its first issue in 1925 — the traveler buys one for fifteen cents and says it taught the country how to be funny on purpose.",
+     "corrected": "Harold Ross and Jane Grant launch The New Yorker, a weekly of wit and reporting, with its first issue dated 21 February 1925."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Wit, Weekly",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: Jane Grant co-founded it and Fleischmann financed it; White and Thurber joined the staff later in the 1920s and the fact-checking department developed later, so they are not part of the first issue; the near collapse in 1925 given with differing accounts; 'it lived forever' recast. Poem rewritten from a stenographer in the office. Date annotated; region narrowed.",
+  "check": [
+   "Circulation low point in 1925 and the meeting that saved the magazine"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed stenographer: the gap-toothed editor with the hair standing up, the questions pencilled in the margins, the famous wits who promised pieces and did not deliver, the magazine almost dying in the summer, and the narrator taking a copy home to her mother in Brooklyn; the traveler and the century-long claims removed.",
+  "original_sha256": "d6769b6196d5e21d60b6df020ec0a2631883f1592955218c975309dacc109095",
+  "reviewed": "2026-12-08"
+ },
+ "3432": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1925 CE",
+     "corrected": "1925 CE (volume one 18 July; volume two December 1926)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Munich (Franz Eher Verlag), Bavaria, Germany"
+    },
+    "description": {
+     "original": "Mein Kampf is published in 1925 — Hitler's blueprint, ignored by the world, and the traveler holds the turgid book and says when a man writes down his crimes in advance, believe him.",
+     "corrected": "The first volume of Hitler's Mein Kampf, setting out his antisemitism and plans for conquest in the east, is published in Munich in July 1925."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "The Book of Hate",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: first volume July 1925 and second December 1926; the first year sold modestly (about nine thousand copies); the blueprint question given as the intentionalist and functionalist debate; 'ignored by the world' recast as partly read and widely underestimated; 'the century didn't' recast. Poem rewritten from a Munich bookseller. Date annotated; region narrowed.",
+  "check": [
+   "First-year sales of Mein Kampf volume 1 (about nine thousand is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed Munich bookseller: the parcel from the party press, the heavy and badly written book, reading the passages about the Jews and the east, customers' shrugs, the Jewish book-binder next door, and the bookseller's decision to put the book under the counter; the closing warning kept but given to the narrator's own regret.",
+  "original_sha256": "871ed4938c0d0ce08cbd60cb097aaace637a81a7c9b4388f121b9a3d6882d00c",
+  "reviewed": "2026-12-08"
+ },
+ "3433": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1926 CE",
+     "corrected": "1926 CE (4 to 12 May; miners out until about December)"
+    },
+    "region": {
+     "original": "England",
+     "corrected": "Great Britain (railways, docks, transport and coalfields)"
+    },
+    "description": {
+     "original": "Two million British workers strike for nine days in 1926 — the traveler walks the picket lines and says the strike proved the state could outlast its workers; the workers learned harder.",
+     "corrected": "The TUC calls a general strike across Britain from 4 to 12 May 1926 in support of locked-out miners, who fight on alone until winter."
+    }
+   },
+   "reason": "Date annotated; region corrected from England to Great Britain (the strike covered Scotland and Wales too); short description rewritten.",
+   "corrected": "2026-12-08",
+   "pass": "Batch 3394-3433 (delegated run)"
+  },
+  "title": "Nine Days That Shook Britain",
+  "fit": "minor",
+  "notes": "Serves its era; corrections: numbers given as a range (about 1.5 to nearly 2 million besides the miners); the strike covered Britain, not England only (region corrected to Great Britain); the 1927 Act outlawed general and sympathetic strikes; 'the unions broke' recast as falling membership and a turn to politics; the debate over TUC betrayal added. Poem rewritten from a London bus driver. Date annotated; region corrected.",
+  "check": [
+   "Number of workers on strike besides the miners"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from an unnamed London bus driver: coming out at midnight in solidarity with miners he had never met, the student in a blazer driving his bus with a policeman beside him and wire over the windows, the football match between strikers and police, the news of the calling off, going back to worse terms, and the miners left alone through the summer; the traveler removed.",
+  "original_sha256": "8bd137be6915dbf56cea916f78b9ed326023bda3ed7423e1f28f9cff7f38d3b0",
+  "reviewed": "2026-12-08"
  }
 }
