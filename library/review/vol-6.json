@@ -2517,5 +2517,1285 @@
   "poem_change": "Rewritten from a white schoolgirl in the crowd: the hot morning, the shouting boys, the line of soldiers with rifles, the nine walking up between them, her own hand over her mouth, the shame she felt later; the traveler, the 'girl my daughter's age' pose and the demanding closing line removed.",
   "original_sha256": "006747b47e97331704139e8a838b93de59ee6f0db4554227520f28a9a7d400df",
   "reviewed": "2026-12-09"
+ },
+ "3674": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1957",
+     "corrected": "1957 CE (launched 4 October Greenwich time, 5 October Moscow time)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Baikonur, Kazakhstan, USSR (heard worldwide)"
+    },
+    "description": {
+     "original": "Sputnik became the first satellite, its beep circling the globe every 96 minutes; the traveler stood in a Kansas field listening on shortwave as the Space Age began with a beep.",
+     "corrected": "On 4 October 1957 the Soviet Union launches Sputnik 1, a 58-centimetre sphere that circles the Earth every 96 minutes sending radio beeps; the launch begins the Space Age and alarms the United States."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Beep Heard Round the World",
+  "fit": "minor",
+  "notes": "Serves its era; the poem's sphere, beep and ninety-six minutes are right. Corrections: the satellite itself was too faint for most naked-eye sightings, which were mostly the rocket stage; the beeps were heard by amateur and professional receivers, not 'in sleep for years'; the final closing idea of America hearing it 'in its sleep for years' is dropped. Date given by both Greenwich and Moscow reckoning; region narrowed to Baikonur.",
+  "check": [
+   "The frequencies (20.005 and 40.002 megahertz) are the usual figures",
+   "Naked-eye visibility of the sphere itself is debated; the rocket body was brighter"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Kansas radio amateur at a shortwave set: the receiver, the beeps timed ninety-six minutes apart, the faint rocket body rather than the sphere, the fear and wonder of that night; the invented crowd in a field and the 'heard it in its sleep' closing removed.",
+  "original_sha256": "5721f5878880fe142f25db839c18b856cab4b4eb38c325b99fea57556f875ed9",
+  "reviewed": "2026-12-09"
+ },
+ "3675": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1957",
+     "corrected": "1957 CE (3 November)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Baikonur, Kazakhstan, and Moscow, USSR"
+    },
+    "description": {
+     "original": "Laika the stray dog rode Sputnik 2 into orbit with no way home and died within hours; the traveler never forgave it and asks the world to remember her name.",
+     "corrected": "On 3 November 1957 the Soviet Union sends Laika, a Moscow stray, into orbit on Sputnik 2 with no way to bring her back; she dies within hours, though Soviet accounts long said she lived about a week."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "A Dog in Orbit",
+  "fit": "minor",
+  "notes": "Serves its era; the stray, the one-way flight and her early death are in line with the later account. Corrections: Laika was the first animal in orbit, not 'the first living thing in space' (fruit flies and other animals had flown above the atmosphere earlier); the invented later visit to the Brussels exhibit, and the exact scene of 'barking at the stars', are dropped; her death time is hedged.",
+  "check": [
+   "UNKNOWN: whether any of the dog's recorded heartbeat data prove the time of death; the later accounts are from Soviet participants",
+   "Whether Laika was among the dogs shown at the Brussels exhibition is not stated here"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Moscow institute technician: the stray found on the street, the training box, the tin capsule that could not come down, the later admission that she lived only a few hours; the invented Brussels visit and the claim that she was the first living thing in space removed.",
+  "original_sha256": "6d9fd5685307e32465e95b0f82a709412a594998167016aaeacaac00eda9fdf4",
+  "reviewed": "2026-12-09"
+ },
+ "3676": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1957 CE",
+     "corrected": "1957 to 1958 CE (Wham-O's disc sold from 1957; name Frisbee 1957 or 1958)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "California and the United States"
+    },
+    "description": {
+     "original": "The Frisbee took flight on beaches everywhere; the traveler threw one into salt air and watched physics and joy sail back and forth until sunset.",
+     "corrected": "A plastic flying disc, first made by Fred Morrison and sold from 1957 by the Wham-O company as the Frisbee, spreads across American beaches and parks as a cheap toy."
+    }
+   },
+   "reason": "Date widened to 1957 to 1958 (invention, Wham-O purchase and the Frisbee name are dated differently by sources); region set to California; short description rewritten (pie-tin origin is legend; Morrison's saucer came first).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Flying Disc",
+  "fit": "minor",
+  "notes": "Serves its era; the pie-tin origin, the plastic disc and the beach are right. Corrections: the exact invention date is uncertain and the Wham-O name date is 1957 or 1958; the poem's 'college kids tossing pie tins' is a legend, now flagged; the 'sell that' scene is replaced by the beach itself. Date widened to 1957-1958.",
+  "check": [
+   "The Frisbie pie tin story is tradition, not documented proof",
+   "Exact date Wham-O adopted the name Frisbee (1957 or 1958)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a beach lifeguard in nineteen fifty-eight: the plastic disc, the spin, the hush before a catch, with the pie-tin story presented as what people said, not as fact; the invented seller and the 'no screen' closing removed.",
+  "original_sha256": "b293a42fcbf2ae535090ba1f75919e84d75d5a134c23d0067432beef18a7f567",
+  "reviewed": "2026-12-09"
+ },
+ "3677": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1958",
+     "corrected": "1958 CE (14 July; Nuri al-Said killed 15 July)"
+    },
+    "region": {
+     "original": "Iraq",
+     "corrected": "Baghdad, Iraq"
+    },
+    "description": {
+     "original": "Iraq's king was overthrown in a bloody coup and a republic rose; the traveler walked Baghdad's tank-lined streets as martial music looped on the radio.",
+     "corrected": "On 14 July 1958 army officers overthrow the monarchy of Iraq, killing King Faisal II and the crown prince in Baghdad; Prime Minister Nuri al-Said is killed the next day and a republic begins."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Baghdad's Bloody Summer",
+  "fit": "minor",
+  "notes": "Serves its era; the dawn coup, the killing of the king and the republic are right. Corrections: the British forces had already left Iraq's bases by 1959 and British influence went on in oil, not 'left' on that day; the oil company stayed to 1961 and later; 'every strongman since' is too sweeping and is made specific; the event was also a popular celebration. Region narrowed to Baghdad.",
+  "check": [
+   "The exact numbers killed at the palace vary by source",
+   "Whether the Free Officers intended the killing of the whole royal family is disputed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Baghdad shopkeeper: the shutters, the radio announcement, tanks at the corners, the crowd and the second day's violence, with the oil company still at its desk; the sweeping claim about every later ruler removed.",
+  "original_sha256": "e8795d79987e1a727b3ff58e505e1c5c5a19002b81e8ec982b10531e845b9c5a",
+  "reviewed": "2026-12-09"
+ },
+ "3678": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1958",
+     "corrected": "1958 CE (signed 29 July; began work 1 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., USA (NASA, formerly NACA centres in Virginia, California and Ohio)"
+    },
+    "description": {
+     "original": "America created NASA to catch the Soviets in space; the traveler toured offices of slide rules and crew cuts where engineers talked about the moon like farmers talk about rain.",
+     "corrected": "President Eisenhower signs the law creating NASA on 29 July 1958; the civilian agency starts work on 1 October, built on the older NACA research centres, to run America's space program."
+    }
+   },
+   "reason": "Date annotated (signed 29 July, began 1 October); region narrowed; short description corrected (the Act's own wording is peaceful purposes, not only catching the Soviets) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "NASA Is Born",
+  "fit": "minor",
+  "notes": "Serves its era; slide rules, crew cuts and a quick rise are right. Corrections: the Act's own language is about peaceful purposes, not only 'catching the Soviets'; the Moon was not yet the stated goal (Apollo was announced in 1961, Mercury started in October 1958); NASA grew out of NACA first and gained the rocket teams later. Date widened to the signing and the start day.",
+  "check": [
+   "How many NACA staff transferred on 1 October 1958 (about eight thousand is often given)",
+   "When the Moon first became a stated NASA goal (early lunar probe plans of 1958 versus Apollo in 1961)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a former NACA engineer in autumn nineteen fifty-eight: the old wind-tunnel sign repainted, the slide rule, the new letters on the door, orbit before the Moon; the line about catching the Soviets as the single task and the farmers talking of rain removed.",
+  "original_sha256": "33893e12400d76de2654aaafd9e3bba2c3d9e73e2c2aa5df9be97a5f09a7c5eb",
+  "reviewed": "2026-12-09"
+ },
+ "3679": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1958",
+     "corrected": "1958 CE (idea 24 July; first demonstration 12 September)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Texas Instruments, Dallas, Texas, USA"
+    },
+    "description": {
+     "original": "Jack Kilby soldered a whole circuit onto a sliver of germanium; the traveler held one of the first chips — a crumb from which every computer would descend.",
+     "corrected": "In the summer of 1958 Jack Kilby of Texas Instruments builds a working circuit on a single piece of germanium, shown on 12 September, the first integrated circuit; Robert Noyce soon follows with a silicon version."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Chip",
+  "fit": "minor",
+  "notes": "Serves its era; Kilby alone in the lab in vacation season, the germanium sliver and the notebook phrase are right. Corrections: the idea was written in July and the demonstration was on 12 September; the earliest device was a germanium oscillator with hand-bonded gold wires, not yet the later silicon planar chip; 'every computer descends from that crumb' is trimmed to its credit with Noyce. The traveler holding one is replaced by a technician.",
+  "check": [
+   "The exact wording of Kilby's notebook phrase ('extreme miniaturization' is the common quotation) should be checked against the Texas Instruments archive",
+   "Whether Kilby's first demonstration involved only the oscillator on 12 September"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Texas Instruments technician in September nineteen fifty-eight: the empty lab in vacation weeks, the germanium bar, the oscilloscope wave, the doubt of the managers, and the later silicon method at Fairchild; the invented moment of holding a first chip and the sweeping claim of descent removed.",
+  "original_sha256": "121316421829997758dc0da15077f46971d78e402bd611b6f64d017bf12d258e",
+  "reviewed": "2026-12-09"
+ },
+ "3680": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1958",
+     "corrected": "1958 CE (26 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York, Gander (Newfoundland) and Paris"
+    },
+    "description": {
+     "original": "Pan Am's 707 crossed the Atlantic in eight hours; the traveler watched blue silk unroll below as the world got small enough to visit for the weekend.",
+     "corrected": "On 26 October 1958 a Pan American Boeing 707 begins the airline's jet service from New York to Paris with a stop at Gander, cutting the crossing to about eight hours; British Comet jets had started three weeks earlier."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Jet Shrinks the Atlantic",
+  "fit": "minor",
+  "notes": "Serves its era; the speed and the old liner comparison are right. Corrections: the flight stopped at Gander for fuel and took a little over eight hours; the BOAC Comet 4 had begun jet crossings three weeks earlier; 'we outran the sun' is not literally true flying east; 'economy' was then called tourist class. Region widened to New York, Gander and Paris.",
+  "check": [
+   "Exact flight time and passenger count of the 26 October 1958 service (sources give slightly different figures)",
+   "Which Paris airport was used"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a first-flight passenger: the dress-up, the roar, the stop at Gander, the liner time of days against hours, with the BOAC Comet mentioned; the line about outrunning the sun and the claim of an economy seat removed.",
+  "original_sha256": "146ff39290abc407c6149ce4cdb3784996f530d7497fa63b47cdc99d4789e776",
+  "reviewed": "2026-12-09"
+ },
+ "3681": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1958",
+     "corrected": "1958 CE (launched 18 December; message released 19 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cape Canaveral, Florida, and the United States"
+    },
+    "description": {
+     "original": "A satellite relayed Eisenhower's Christmas message from orbit; the traveler listened with an Ohio family while a boy whispered that the president was in space.",
+     "corrected": "On 18 December 1958 the United States launches Project SCORE, the first communication satellite, and on 19 December it relays a recorded Christmas message from President Eisenhower from orbit."
+    }
+   },
+   "reason": "Date corrected: the satellite was launched 18 December and the message released 19 December, not on Christmas Eve; region narrowed; short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "A Voice from Orbit",
+  "fit": "minor",
+  "notes": "Serves its era; the taped greeting from a satellite and the family listening are fitting. Corrections: the message went out on 19 December, not on Christmas Eve; the satellite was the entire Atlas stage; 'static and stars' is poetic. The boy's remark about the President being in space is kept as a child's joke, not as fact. Date widened to 18 to 19 December.",
+  "check": [
+   "Exact wording of the President's message (given only in paraphrase here)",
+   "Whether recording took place on 18 or an earlier date"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Ohio family listening: the radio, the greeting from an orbiting tape recorder, the boy's remark and the mother's quiet, the date set right in the middle of the week before Christmas; the Christmas Eve claim and the closing about static and stars removed.",
+  "original_sha256": "2dd96e1af6fae0103f6e5f74a59dad753d4ec254752eec528997f4ee07e82126",
+  "reviewed": "2026-12-09"
+ },
+ "3682": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1958 CE",
+     "corrected": "1958 CE (craze from spring; peak in autumn)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States"
+    },
+    "description": {
+     "original": "The Hula Hoop craze swept America's sidewalks, twenty-five million sold in months; the traveler lasted eleven seconds in an Oregon schoolyard to the children's delight.",
+     "corrected": "The Wham-O company sells the plastic Hula Hoop in 1958 and it becomes a craze, with sales claimed at twenty-five million in four months before it fades."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Hips in Motion",
+  "fit": "fits",
+  "notes": "Serves its era; the plastic ring, the sidewalks, the crowd and the sales claim fit. Minor corrections made in the description: the sales numbers are company claims, the hoop's inspiration was Australian gym hoops, and the fad faded within a year. Date annotated as the craze's peak year.",
+  "check": [
+   "The 25 million in four months is a company claim, with later 100 million figures not verified",
+   "Reports of bans abroad are not checked here"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a mother on a sidewalk in autumn nineteen fifty-eight: the plastic color, the gym-class origin, the number on the lips of the salesmen, her own failed try; the traveler's eleven-second schoolyard turn and the closing sentiment removed.",
+  "original_sha256": "f6f70b4c0d67c97d5b05fa4d792c74daed74ded96b71fad6a7f3e3544cd36219",
+  "reviewed": "2026-12-09"
+ },
+ "3683": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1959",
+     "corrected": "1959 CE (Batista fled 1 January; Castro entered Havana 8 January)"
+    },
+    "region": {
+     "original": "Cuba",
+     "corrected": "Havana, Cuba"
+    },
+    "description": {
+     "original": "Castro's rebels entered Havana to roaring crowds and promises; the traveler walked with the caravan and watched the promises curdle into firing squads.",
+     "corrected": "After Batista flees on 1 January 1959, Fidel Castro's rebels take power in Cuba and Castro enters Havana on 8 January to huge crowds; trials and the turn to the Soviet side follow."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Fidel Takes Havana",
+  "fit": "minor",
+  "notes": "Serves its era; flowers, crowds and early hope are right. Corrections: Castro entered Havana on 8 January after Che and Cienfuegos had arrived on 2 January; the executions began in the months after; the line that Cuba became 'Moscow's aircraft carrier' within two years oversimplifies a shift that the historians date between 1960 and 1961 and explain differently. Date annotated.",
+  "check": [
+   "The number of executions in 1959 (estimates vary widely)",
+   "When Castro decided on a Soviet alignment"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Havana street vendor: the first days of January, the rebels with rosaries and beards, the caravan's arrival, the hope and the first signs of unease; the traveler's walk and the 'revolutions eat their promises' closing removed.",
+  "original_sha256": "be2a5311e0ce195a7d436c3685e3b8ad73f5ffba3e4a2e7e566cbc8008d791df",
+  "reviewed": "2026-12-09"
+ },
+ "3684": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1959",
+     "corrected": "1959 CE (Alaska 3 January; Hawaii 21 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Alaska (Juneau) and Hawaii (Honolulu), USA"
+    },
+    "description": {
+     "original": "Alaska and Hawaii joined the Union, giving the flag fifty stars; the traveler celebrated in Honolulu beside an old fisherman unsure whether to cheer.",
+     "corrected": "Alaska joins the Union on 3 January 1959 and Hawaii on 21 August 1959, becoming the 49th and 50th states; the Hawaii vote offered only statehood or territory, a point Native Hawaiians still debate."
+    }
+   },
+   "reason": "Date corrected: only Alaska joined in January; Hawaii joined on 21 August 1959; region widened to both states; short description rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Two New Stars",
+  "fit": "minor",
+  "notes": "Serves its era; the new stars and the fisherman's doubt are right. Corrections: only Alaska joined in January, Hawaii joined in August; the fifty-star flag came in 1960; the claim that statehood simply 'stretched the promise' is replaced with the fisherman's own question. Date widened; region set to Juneau and Honolulu.",
+  "check": [
+   "The turnout and percentage in the Hawaii plebiscite are given in different forms by different sources (about 94 percent in favour)",
+   "Whether the flag-design story of Robert Heft is fully documented"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an old Hawaiian fisherman on Oahu on the August day of statehood: the leis, the speeches, the flag not yet changed, his own mixed feelings and the question of whose islands they are; the claim that both stars were sewn on in one January removed.",
+  "original_sha256": "11896a47226f2910a192a7d9d3d09c64f24f4276bb1690fee49e5b6fb05dd33e",
+  "reviewed": "2026-12-09"
+ },
+ "3685": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1959",
+     "corrected": "1959 CE (9 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York, USA (American International Toy Fair)"
+    },
+    "description": {
+     "original": "Barbie debuted at a New York toy fair and gave little girls a grown-up future in a striped swimsuit; the traveler watched skeptical buyers get outvoted by their wives.",
+     "corrected": "Mattel shows the Barbie doll at the New York Toy Fair on 9 March 1959; designed by Ruth Handler after a German doll, she sells strongly and becomes one of the best-known toys."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Here Comes Barbie",
+  "fit": "minor",
+  "notes": "Serves its era; the fair, the swimsuit, Ruth Handler and the girl-with-a-future idea fit. Corrections: Barbie's design owed a debt to the German Lilli doll; the story of wives outvoting buyers is not documented and is dropped; the sales claim 'outsold every philosophy' is dropped. The traveler's attendance is replaced by a buyer.",
+  "check": [
+   "The first-year sales number is Mattel's figure",
+   "Whether the first-day orders at the fair were small is told in different ways"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a department-store toy buyer at the fair: the display, the striped swimsuit, the doubt of colleagues, the debt to the German doll and the order he places; the invented wives who outvote the men and the closing line on philosophies removed.",
+  "original_sha256": "ae2d8caf41100036d0091a92dbe8b2c46ea34e5ac44d81c2153017ed2574e47f",
+  "reviewed": "2026-12-09"
+ },
+ "3686": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1959",
+     "corrected": "1959 CE (24 July)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Sokolniki Park, Moscow, USSR"
+    },
+    "description": {
+     "original": "Nixon and Khrushchev argued capitalism versus communism in a model Moscow kitchen; the traveler watched two empires fight the Cold War with cake mix.",
+     "corrected": "On 24 July 1959 Vice President Nixon and Premier Khrushchev argue about capitalism, communism and consumer goods in a model kitchen at the American exhibition in Moscow."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Kitchen Debate",
+  "fit": "minor",
+  "notes": "Serves its era; the model kitchen, the finger-pointing and the contest of ways of life are right. Corrections: 'we'll bury you' was said in 1956, not in the kitchen; the claim that Khrushchev said our kitchens will be better is hedged; cake mix is not documented in the debate (the kitchen had a washing machine and a dishwasher). The traveler stood ten feet away is replaced by an interpreter.",
+  "check": [
+   "Exact words exchanged in the kitchen (transcripts differ in wording)",
+   "Whether cake mix was shown anywhere in the exhibition"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an interpreter in the model kitchen: the washing machine, the finger-pointing, the argument over choice and the tone of two men who knew the cameras were on, with the 1956 phrase noted as older; the invented cake mix and the closing joke about the apocalypse doing the dishes removed.",
+  "original_sha256": "9e215780efd5036f25b5e3c601fe9a267e628c5741a435cadeb4dec5d7154202",
+  "reviewed": "2026-12-09"
+ },
+ "3687": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1959",
+     "corrected": "1959 to 1960 CE (shown 16 September 1959; delivered from 1960)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York and Rochester, USA"
+    },
+    "description": {
+     "original": "The Xerox 914 made office copies easy at the press of a button; the traveler watched Manhattan secretaries gather like a revival meeting as the copier handed out power.",
+     "corrected": "The Haloid Xerox 914, shown in September 1959 and delivered from 1960, is the first successful plain-paper copier; it weighs about 650 pounds and is leased to offices."
+    }
+   },
+   "reason": "Date widened to 1959 to 1960 (shown 1959, delivered 1960); region narrowed; short description corrected (samizdat link removed) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Press a Button, Copy the World",
+  "fit": "misfit",
+  "notes": "Serves its era; the weight, the fire risk and the crowd of office staff are right. Corrections: the machine was shown in September 1959 and delivered in 1960; the samizdat claim is wrong, since Soviet copiers were locked up and samizdat used typewriters and carbon paper; 'copied power' is replaced by a plainer line. Date widened to 1959 to 1960.",
+  "check": [
+   "The exact figures for the lease and the 914's speed vary a little between sources",
+   "Whether the demonstration was on 16 September 1959"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Manhattan office secretary: the huge machine, the smell and the warmth, the first copy and the crowd of staff, the end of the carbon sheet; the false link to samizdat and the closing line on handing out power removed.",
+  "original_sha256": "2ec23d02e45b4ca7c9f9ee05fb821f7d60d3b0a8e45fd719a740a89c92f8df46",
+  "reviewed": "2026-12-09"
+ },
+ "3688": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1959",
+     "corrected": "1959 CE (signed 1 December; in force 23 June 1961)"
+    },
+    "region": {
+     "original": "Antarctica",
+     "corrected": "Washington, D.C., USA (the treaty covers Antarctica)"
+    },
+    "description": {
+     "original": "Twelve nations set Antarctica aside for peace and science; the traveler stood on the Ross Ice Shelf and watched the one treaty about looking, learning, and leaving only bootprints hold.",
+     "corrected": "On 1 December 1959 twelve nations sign the Antarctic Treaty in Washington, reserving the continent for peace and science and freezing, not ending, their territorial claims."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "A Continent for Science",
+  "fit": "minor",
+  "notes": "Serves its era; twelve nations, science and peace are right. Corrections: the treaty did not erase territorial claims but froze them; it was signed in Washington on 1 December and took effect in 1961; the notion of 'no footprints' is replaced because bases and fuel did leave marks on the ice. The traveler on the Ross Ice Shelf is replaced by a scientist at an unnamed station.",
+  "check": [
+   "Which American stations were occupied in the 1959 to 1960 summer",
+   "Later membership numbers change over time"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a scientist at an American station in the Antarctic summer after the signing: the wind and the weather, the news by radio, the frozen claims, the rule of open stations; the sweeping 'no footprints' closing and the traveler's treaty-breaking list removed.",
+  "original_sha256": "74165d280efb7f2674d568adb1d5f1e1936c92aa1049e7534168dca9fe87c6cc",
+  "reviewed": "2026-12-09"
+ },
+ "3689": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1960",
+     "corrected": "1960 CE (1 April)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cape Canaveral, Florida, USA (launch and Earth orbit)"
+    },
+    "description": {
+     "original": "The first weather satellite photographed Earth's clouds; the traveler watched meteorologists weep in the tracking station as the sky grew eyes.",
+     "corrected": "TIROS 1, launched on 1 April 1960, is the first weather satellite to send television pictures of Earth's clouds, working for 78 days."
+    }
+   },
+   "reason": "Date corrected from February to 1 April 1960; region narrowed; short description rewritten to match (meteorologists' tears not documented).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Eyes on the Weather",
+  "fit": "minor",
+  "notes": "Serves its era; the first cloud pictures and the hope for forecasters are right. Corrections: the launch was in April, not February; the meteorologists weeping is not documented and is dropped; the first pictures were crude, and it took years for the data to serve forecasts. Region set to Cape Canaveral and the ground stations.",
+  "check": [
+   "The number of TIROS 1 pictures varies in the literature",
+   "The ground stations that received the first images (Fort Monmouth and others)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a forecaster at a ground station: the first gray frame, the cloud spiral, the doubt about what it showed, the fisherman and farmer who would use it; the invented tears of the meteorologists and the closing about seeing the fist coming removed.",
+  "original_sha256": "0c513bbcdad32b339d1901ceaf0896daf2d6d74154c336a59111145a30957e85",
+  "reviewed": "2026-12-09"
+ },
+ "3690": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1960",
+     "corrected": "1960 CE (21 April; building from 1956)"
+    },
+    "region": {
+     "original": "Brazil",
+     "corrected": "Brasília, Federal District, Brazil"
+    },
+    "description": {
+     "original": "Brazil opened Brasilia, a city built from scratch in the wilds; the traveler walked its vast gleaming avenues and saw a utopia that looks best from the air.",
+     "corrected": "On 21 April 1960 Brazil inaugurates Brasília, a new capital planned by Lúcio Costa and designed by Oscar Niemeyer on the central plateau, still unfinished at the opening."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "A Capital from Nothing",
+  "fit": "minor",
+  "notes": "Serves its era; the red dust, the curves of concrete, the plane-shaped plan and the bused workers are right. Corrections: the city took about four years, not three, and was unfinished at the opening; most workers were housed in camps and satellite towns, not 'bused on opening day'; government offices moved slowly. The traveler on a tour is replaced by a worker.",
+  "check": [
+   "The number of workers who built the city (figures range widely)",
+   "The date by which most ministries moved from Rio"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a candango on opening day: the red dust, the cranes still standing, the ceremony he is kept from, the camp beyond the hills; the invented traveler on the avenues and the closing remark on utopias seen from the air removed.",
+  "original_sha256": "cf2225cfe5b4ff396034cc45a6738866595ec23dabaa89be1cc8fc3a0d67e8cf",
+  "reviewed": "2026-12-09"
+ },
+ "3691": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1960",
+     "corrected": "1960 CE (1 May; Paris summit 16 to 17 May)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Sverdlovsk, USSR, and Paris, France"
+    },
+    "description": {
+     "original": "The Soviets downed an American U-2 spy plane and produced the pilot alive; the traveler saw the wreckage photos as secrets heavy enough to sink a summit.",
+     "corrected": "On 1 May 1960 a Soviet missile brings down an American U-2 spy plane near Sverdlovsk; the pilot Gary Powers is captured alive and the Paris summit collapses two weeks later."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Spy Plane Falls",
+  "fit": "fits",
+  "notes": "Serves its era; the height, the missile, the cover story, the pilot kept alive and the failed summit are right. Small corrections made in the description only: the cover story was a weather plane; Khrushchev withheld the news of the pilot for two days; the wreckage was shown in Moscow. Region set to Sverdlovsk and Paris.",
+  "check": [
+   "The altitude and manner of the hit are debated in the literature",
+   "The fate of the accompanying Soviet fighter (a MiG was lost to friendly fire in some accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from a Soviet newspaper reader's side: the black wing, the pilot shown alive, the American denial, the empty chairs at Paris; the traveler's wreckage photos and the closing line on secrets weighing enough to sink a summit are replaced by a quieter ending.",
+  "original_sha256": "067974291883872db9e976ac16be706cabdeffb815744ecd94062ebb9d80e088",
+  "reviewed": "2026-12-09"
+ },
+ "3692": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1960",
+     "corrected": "1960 CE (9 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (FDA, Washington, D.C.)"
+    },
+    "description": {
+     "original": "The FDA approved the birth-control pill; the traveler listened to a Chicago nurse weep with relief as biology stopped being destiny, swallowed with breakfast.",
+     "corrected": "On 9 May 1960 the US Food and Drug Administration approves Enovid as the first birth-control pill, a decision that changes family planning but at first reaches mostly married women."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Pill",
+  "fit": "minor",
+  "notes": "Serves its era; the daily tablet, the nurse and the change in women's lives are right. Corrections: in 1960 the pill was often given only to married women and with some difficulty, and in some states it was restricted; 'biology stopped being destiny' is rephrased as an effect with limits; the early pill's side effects are added. The traveler's interview is replaced by the nurse's own voice.",
+  "check": [
+   "Whether 9 May or another day is the best date for the FDA's announcement",
+   "Early user numbers in 1960 to 1962 vary by source"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Chicago clinic nurse: the small case, the questions of married and unmarried women, the doctor's caution, her own sisters' stories before; the claim that biology stopped being destiny and the line about the quietest revolution removed.",
+  "original_sha256": "886a76563d491b5c2d6f74da7244a9be03b8b9c540839d55e68c9aa7b73bd5c3",
+  "reviewed": "2026-12-09"
+ },
+ "3693": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1960",
+     "corrected": "1960 CE (from about 17 August; Indra Club to early October)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "St. Pauli, Hamburg, West Germany"
+    },
+    "description": {
+     "original": "The Beatles ground through Hamburg club gigs, unknown and deafening; the traveler caught a set at the Indra and felt something being forged in the cellar.",
+     "corrected": "From August 1960 the Beatles, five members at that time, play long nightly sets in Hamburg clubs, first at the Indra, before returning to Liverpool."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Five Lads in Hamburg",
+  "fit": "minor",
+  "notes": "Serves its era; five lads, a cellar, leather and sweat, and the harsh schedule fit. Corrections: the first club was the Indra, and the sets were long but not eight hours; the audience was small at first; the region is Hamburg's St. Pauli district, not 'Europe'; 'terrible and magnificent' is the poem's judgment, not a recorded view. The traveler's visit is replaced by a bartender.",
+  "check": [
+   "Exact length of the Indra and Kaiserkeller sets (accounts differ)",
+   "Who was present at specific sets in August 1960"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a bartender at the Indra: the cold cellar, the sailors and the half-empty room, the long hours, the drummer's pounding, the neighbours' complaint; the invented eight-hour nights and the closing line on the world getting loud removed.",
+  "original_sha256": "41c770af541455b90a620198921b48e8dec01f681b6b3be3d4f5ec06abe14d64",
+  "reviewed": "2026-12-09"
+ },
+ "3694": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1960",
+     "corrected": "1960 CE (17 independences, 1 January to 28 November)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Sub-Saharan Africa (Cameroon, Togo, Madagascar, the Congo, Somalia, Nigeria and others)"
+    },
+    "description": {
+     "original": "Seventeen African nations won independence in a single year; the traveler road-tripped from celebration to celebration as the map changed colors faster than printers could follow.",
+     "corrected": "In 1960 seventeen African territories, mostly French colonies plus the Belgian Congo, Nigeria and Somalia, gain independence, the year known as the Year of Africa."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Africa's Year of Freedom",
+  "fit": "minor",
+  "notes": "Serves its era; seventeen nations, flags and the hope are right. Corrections: Leopoldville, Dakar, Yaoundé and Lagos are right as places but the independences were spread across the year; the count of seventeen is conventional; the Congo crisis began within days; the poem's 'Africa stood up all at once' is replaced by the Lagos scene. The road-trip traveler is replaced by a Lagos newspaper seller. Region set to sub-Saharan Africa.",
+  "check": [
+   "The count of seventeen is conventional; some lists differ over Madagascar, Mali, Senegal and Somalia",
+   "Exact times of independence ceremonies"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Lagos newspaper seller on the first of October: the green and white flag, the crowd on the racecourse, the news of other flags during the year, and the worry about the Congo; the invented road trip and the lines on hangovers and the Cold War buying sides removed.",
+  "original_sha256": "c890bfec27615aa1bb3320192cc77a1d945b2624f1756b630be9fb56f94a1f1c",
+  "reviewed": "2026-12-09"
+ },
+ "3695": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1961",
+     "corrected": "1961 CE (20 January)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "US Capitol, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Kennedy took office promising a New Frontier in the January cold; the traveler stood in the freezing crowd and felt the country get twenty years younger.",
+     "corrected": "On 20 January 1961, in snow and bitter cold, John F. Kennedy is sworn in as the 35th US president and gives an address urging Americans to ask what they can do for their country."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected ('New Frontier' came from the 1960 nomination speech, not the inaugural) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "A New Generation",
+  "fit": "minor",
+  "notes": "Serves its era; the snow, the cold, the bareheaded young president, the famous line and the poet are right. Corrections: 'New Frontier' was a phrase from the July 1960 nomination speech, not the inaugural; Kennedy wore a top hat to the ceremony but spoke without his overcoat; the poem's Frost note is made exact (the glare stopped him). Closing sentiment about the frontier's shortness is hindsight and is reduced.",
+  "check": [
+   "Temperature at noon (about twenty degrees Fahrenheit is commonly given)",
+   "The length of the address (about fourteen minutes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a man in the crowd on the plaza: the snow shovelled off the stand, the plumes of breath, the old poet fighting the glare, the young man in the thin coat and his short speech; the claim that he promised a New Frontier and the closing about the frontier stretching forever removed.",
+  "original_sha256": "3d64aaa065c740566679dd23037ee5b597cbc68f565eb59b6487e75cf048ee77",
+  "reviewed": "2026-12-09"
+ },
+ "3696": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1961",
+     "corrected": "1961 CE (12 April; Moscow celebration 14 April)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Baikonur, Kazakhstan, and Moscow, USSR"
+    },
+    "description": {
+     "original": "Gagarin orbited the Earth in 108 minutes and came home a hero; the traveler celebrated in Moscow's streets as every child learned the sky had a door in it.",
+     "corrected": "On 12 April 1961 Yuri Gagarin of the Soviet Union becomes the first person in space, orbiting the Earth once in Vostok 1 in 108 minutes."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "A Man Among the Stars",
+  "fit": "minor",
+  "notes": "Serves its era; the hundred and eight minutes, 'Poyekhali' and the joy in the streets are right. Corrections: Gagarin did not land in his capsule but ejected and parachuted, a fact hidden for years; the later 'blue marble' phrase is not his; 'came home a god' is dropped. The celebration in Moscow was on 14 April, two days after the flight. The traveler is replaced by a schoolteacher.",
+  "check": [
+   "Exact maximum altitude (about 327 kilometres is often given)",
+   "The wording of Gagarin's remarks from orbit varies between translations"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Moscow schoolteacher: the news on the radio in the morning, the children at the window, the farm boy's name, the flight lasting less than two hours, the parade two days later; the 'blue marble' phrase, 'came home a god' and the closing line about a door in the sky removed.",
+  "original_sha256": "e108b120d84a9c1f7b1f299fe929bd7ca8e836bdc2fb518621e202714e5d7f10",
+  "reviewed": "2026-12-09"
+ },
+ "3697": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1961",
+     "corrected": "1961 CE (17 to 19 April)"
+    },
+    "region": {
+     "original": "Cuba",
+     "corrected": "Bay of Pigs (Playa Girón), Cuba"
+    },
+    "description": {
+     "original": "CIA-backed exiles invaded Cuba and were crushed in three days without the promised air cover; the traveler watched the prisoners paraded as Kennedy publicly took the blame.",
+     "corrected": "On 17 April 1961 about 1,400 CIA-trained Cuban exiles land at the Bay of Pigs and are defeated within three days; Kennedy takes public responsibility."
+    }
+   },
+   "reason": "Date annotated to 17 to 19 April; region narrowed; short description corrected (whether air cover was promised is disputed) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Bay of Pigs",
+  "fit": "minor",
+  "notes": "Serves its era; the exiles, the failure within three days and Kennedy's public acceptance of blame are right. Corrections: the exiles were told no American forces would be used, and whether they were 'promised' air cover is disputed; the invasion began on 17 April; 'paraded in Havana' was a televised interrogation as well. The traveler is replaced by a Havana teacher.",
+  "check": [
+   "Casualty counts on both sides are given in several versions",
+   "Whether the exiles were given an explicit promise of American air cover"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Havana schoolteacher watching on television: the planes overhead, the news of the landing, the captured men on the screen and their questions, and the President's speech from the north; the traveler at the parade and the line about not trusting plans that need everything to go right removed.",
+  "original_sha256": "3815580fa478f21fc955c5a714168690dc7553f714e7d952c63e80b29a46762c",
+  "reviewed": "2026-12-09"
+ },
+ "3698": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1961",
+     "corrected": "1961 CE (4 May to autumn; Anniston 14 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., Alabama and Mississippi, USA"
+    },
+    "description": {
+     "original": "Black and white Freedom Riders braved mobs to desegregate Southern buses; the traveler rode through Anniston listening to them sing while the mob rocked the bus.",
+     "corrected": "From 4 May 1961 black and white Freedom Riders test bus segregation in the South and are attacked in Alabama; the Interstate Commerce Commission orders desegregation in the autumn."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Freedom Rides",
+  "fit": "minor",
+  "notes": "Serves its era; the mixed groups, the burning bus, the courage and the Interstate Commerce Commission ruling are right. Corrections: the Anniston bus was attacked and burned on the highway outside town, after which the riders were beaten in Birmingham and Montgomery; the sing-along while the mob rocked the bus is not documented; most riders were young adults and students, not only 'kids'. The traveler riding through Anniston is replaced by a rider.",
+  "check": [
+   "Whether the riders sang during the Anniston attack (singing is reported in jail, not clearly on the bus)",
+   "Number of riders (about four hundred in the summer by most counts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a rider on the Trailways bus: the Mother's Day morning, the smoke ahead, the men who climbed aboard in Birmingham, the training in nonviolence, the jail singing that followed; the invented singing during the Anniston attack and the closing line on courage as a timetable removed.",
+  "original_sha256": "e94d26367b12961cfe3da5241505eacafb08a063dbb3d071f9fde95ea6c495ac",
+  "reviewed": "2026-12-09"
+ },
+ "3699": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1961",
+     "corrected": "1961 CE (night of 12 to 13 August; concrete from 15 August)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Berlin, Germany (Bernauer Strasse)"
+    },
+    "description": {
+     "original": "East Germany sealed Berlin with concrete and wire overnight; the traveler walked to Bernauer Strasse where people waved from windows at a street that had become another country.",
+     "corrected": "On the night of 12 to 13 August 1961 East Germany seals the border in Berlin with barbed wire, soon replaced by concrete; the Berlin Wall stands until 1989."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Wall Goes Up",
+  "fit": "minor",
+  "notes": "Serves its era; the overnight wire, then concrete, the Bernauer Strasse windows and the weeping are right. Corrections: the wall was first wire; soldiers at the start were told to stop crossing, with the shoot-to-kill practice developing later; the closure began on Sunday the 13th, and the concrete came on the 15th. The traveler waking to hammers is replaced by a West Berliner.",
+  "check": [
+   "The number of people killed at the Berlin Wall (140 is the figure of the Potsdam and Wall Memorial research, other estimates are higher)",
+   "The date of the first fatal jump (22 August 1961)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a resident of West Berlin on Bernauer Strasse: the barbed wire, the packing of belongings, the neighbours calling from windows, the bricks laid in the doorways, a mother passing a child down; the 'soldiers with orders to shoot' as a start and the closing line on wire and weeping removed.",
+  "original_sha256": "63b2d35dc9203e305e8e7572357003e3f04f43a0e663057749a72c786dafb194",
+  "reviewed": "2026-12-09"
+ },
+ "3700": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1961 CE",
+     "corrected": "1961 to 1962 CE (begun autumn 1961; playable early 1962)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Massachusetts Institute of Technology, Cambridge, Massachusetts, USA"
+    },
+    "description": {
+     "original": "MIT students coded Spacewar! on a PDP-1, two ships dueling around a pixel sun; the traveler lost gloriously and saw the ancestor of every video game.",
+     "corrected": "Students at MIT write Spacewar!, a two-player space game, on a PDP-1 computer in 1961 to 1962, an early and influential computer game though not the first."
+    }
+   },
+   "reason": "Date widened to 1961 to 1962; region narrowed to MIT; short description corrected (Spacewar! was not the first computer game) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "War in a Computer",
+  "fit": "minor",
+  "notes": "Serves its era; the PDP-1, two ships, a central star and torpedoes of dots are right. Corrections: the machine was in a laboratory room, not a basement; the date is 1961 to 1962 and not a single moment; 'the ancestor of every video game' is overstated since Tennis for Two and OXO came earlier; the traveler playing is replaced by a student. Region set to Cambridge, Massachusetts.",
+  "check": [
+   "The room where the PDP-1 stood at MIT",
+   "Which parts of Spacewar were added by whom (members' accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an MIT graduate student: the big machine, the round screen, the two ships and the sun in the middle, the late hours, the match he lost, the earlier little games he did not know of; the claim of 'every video game' and the closing line on fun being the point removed.",
+  "original_sha256": "6a1a25744de9a3009fad078b1e2f152d65610499fb171f5f98cf6a874931e2cf",
+  "reviewed": "2026-12-09"
+ },
+ "3701": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1962",
+     "corrected": "1962 CE (2 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Rogers, Arkansas, USA"
+    },
+    "description": {
+     "original": "Sam Walton opened the first Walmart in Arkansas; the traveler had his purchase bagged by Sam himself and saw a revolution that started with hatred of high prices.",
+     "corrected": "Sam Walton opens the first Wal-Mart discount store in Rogers, Arkansas, on 2 July 1962, a low-price formula that grows into the largest retailer in the United States."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Sam's Little Store",
+  "fit": "minor",
+  "notes": "Serves its era; the Arkansas discount store, the low price and the owner on the floor are right. Corrections: the first Wal-Mart opened on 2 July 1962 (not February) and was a discount store, not a dimestore; 'Sam bagged my purchase' is not documented; 'eat Main Street alive' is replaced by a neutral note. The traveler is replaced by a local shopper.",
+  "check": [
+   "Whether the 1950 Bentonville store or the 1962 Rogers store is counted as the first",
+   "The store's address and early size"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Rogers shopper on opening week in July nineteen sixty-two: the stack of goods, the low sign, the owner in his shirtsleeves asking about prices, the worry of the old dry-goods man on the square; the invented bagging scene and the line on eating Main Street removed.",
+  "original_sha256": "13191b1780d06965bcc8810e8cac3a44653ed1b98f6061a1ad547949b8d8b832",
+  "reviewed": "2026-12-09"
+ },
+ "3702": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1962",
+     "corrected": "1962 CE (New Yorker serial 16 to 30 June; book 27 September)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (New York and Maryland)"
+    },
+    "description": {
+     "original": "Rachel Carson warned that pesticides were silencing nature; the traveler walked a quiet Pennsylvania orchard with her and watched one dying woman's book bring the eagles back.",
+     "corrected": "Rachel Carson's Silent Spring appears in The New Yorker in June 1962 and as a book in September, warning of pesticide damage to birds and people and helping start the environmental movement."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Silent Spring",
+  "fit": "minor",
+  "notes": "Serves its era; the silenced birds, the industry attack and the long recovery are right. Corrections: the first public form was a June serial in The New Yorker, the book in September; Carson's cancer was private, not a public fact then; 'the eagles came back' needs the Endangered Species Act and the ban together; she was not hysterical and did not call for a total ban. The traveler's walk with Carson is replaced by an orchardist. Region set to the United States (Maryland and New York).",
+  "check": [
+   "Exact dates of the three New Yorker instalments (16, 23 and 30 June is the usual listing)",
+   "The scale of recovery of eagle numbers and its causes"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an orchardist reading the magazine: the sprayer in the rows, the morning silence, the neighbour who calls it hysterical, the chapter about the town without birds; the invented walk with Carson and the closing couplet on one dying woman and the sky's singers removed.",
+  "original_sha256": "d8efe043950dedb98c26a8512c64b933177249cee2d6f95f903192fd0a8c5855",
+  "reviewed": "2026-12-09"
+ },
+ "3703": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1962",
+     "corrected": "1962 CE (independence 5 July; referendum 1 July)"
+    },
+    "region": {
+     "original": "Algeria",
+     "corrected": "Algiers and Algeria"
+    },
+    "description": {
+     "original": "After eight years of war, Algeria won independence from France; the traveler stood in Algiers as ululations poured from balconies and the Casbah finally exhaled.",
+     "corrected": "Algeria becomes independent on 5 July 1962 after about seven and a half years of war with France; the exact death toll is disputed, and many settlers and harkis flee or are killed."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Algeria Free at Last",
+  "fit": "minor",
+  "notes": "Serves its era; the long war, the flag, the cries from balconies and the old fighters weeping fit. Corrections: the 'million dead' is an official Algerian figure and historians give a lower range, so it is hedged; the French dropped their claim by treaty and referendum, not simply 'left'; the day brought violence as well as joy (Oran); the flag has a red star as well as the crescent. The traveler in Algiers is replaced by a teacher.",
+  "check": [
+   "Total deaths in the war (estimates range from about 300,000 to 1.5 million)",
+   "Number of harkis killed after independence (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Algiers schoolteacher: the cease-fire in March, the vote, the cries on the fifth of July, the flag with the red star, the neighbours who left by the harbour, the hope and the worry; the traveler on the balcony and the closing line on maps staying while people change them removed.",
+  "original_sha256": "2c92c18c4e5377b0d28d64fc3da51864bdc237826dcce2b1759a30e4b4ab5a83",
+  "reviewed": "2026-12-09"
+ },
+ "3704": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1962",
+     "corrected": "1962 CE (found 5 August; funeral 8 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Brentwood and Westwood, Los Angeles, USA"
+    },
+    "description": {
+     "original": "Marilyn Monroe died at thirty-six, alone in Brentwood; the traveler stood outside the chapel mourning not the symbol but Norma Jeane, the person Hollywood forgot to make.",
+     "corrected": "Marilyn Monroe is found dead at her Brentwood home on 5 August 1962 at age 36, of a barbiturate overdose ruled a probable suicide; her funeral is held on 8 August."
+    }
+   },
+   "reason": "Date annotated (found 5 August; funeral 8 August); short description corrected (she was found by her housekeeper's alarm, not simply alone; cause debated) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Goodbye, Marilyn",
+  "fit": "minor",
+  "notes": "Serves its era; the age, the Brentwood house, the crowds and the mourning are right. Corrections: she was found in the early hours of 5 August, with her housekeeper at the house, so 'alone' is less exact; 'the most photographed woman alive' cannot be checked and is dropped; the funeral was private, with fans outside. The traveler who covered the funeral for no one is replaced by a woman in the crowd.",
+  "check": [
+   "Cause and manner of death are debated (probable suicide; accidental overdose; theories of murder reviewed and not supported)",
+   "Crowd size outside the chapel (reports vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a woman in the crowd outside the chapel: the heat, the small group of mourners inside, the flowers, the fans who remember her as a girl in a film, and the real name; the traveler covering the funeral and the lines on the goddess and the symbol removed.",
+  "original_sha256": "db3f4374ba401d62ccfab8b62f9232a8c9b47656e248a1e91c1eaa06d1925ed1",
+  "reviewed": "2026-12-09"
+ },
+ "3705": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1962",
+     "corrected": "1962 CE (London premiere 5 October)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "London Pavilion, London, UK"
+    },
+    "description": {
+     "original": "Dr. No introduced 007 to the world; the traveler watched a packed London cinema gasp as one man in a tuxedo outwitted empires for two glorious hours.",
+     "corrected": "Dr. No, the first James Bond film, premieres in London on 5 October 1962 with Sean Connery as agent 007 and begins a long-running series."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Bond, James Bond",
+  "fit": "minor",
+  "notes": "Serves its era; the casino line, the dinner jacket, the cinema crowd and the sense of Cold War as spectacle are right. Corrections: Dr. No has few gadgets (those come in later films); the premiere was 5 October; Bond is described by Fleming as of Scottish and Swiss parentage, so 'a Scotsman' fits the actor, not the whole character; 'shaken martinis' belongs more strongly to later films. The traveler in a cinema seat is replaced by an usher.",
+  "check": [
+   "Exact budget and earnings (budget about one million dollars is the usual figure)",
+   "When the 'shaken, not stirred' line first appears in the film series"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a cinema usher: the queue in Piccadilly, the quiet of the casino scene, the line that made people sit up, the girl on the beach, the laughter and the applause; the 'gadgets' that gasped the audience and the closing sentence on the tuxedo removed.",
+  "original_sha256": "87f19aaeeedd5591cf5a298fca61179637629124a4f8b6c4751913736b241c5b",
+  "reviewed": "2026-12-09"
+ },
+ "3706": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1962",
+     "corrected": "1962 CE (released 5 October; peaked at 17 in December)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "Liverpool and London, UK"
+    },
+    "description": {
+     "original": "The Beatles released their first single, \"Love Me Do\"; the traveler bought the 45 in Manchester where the clerk shrugged \"local lads\" — local lads who would own the planet.",
+     "corrected": "The Beatles' first single, Love Me Do, is released on 5 October 1962 and reaches number 17 in Britain; the song uses a harmonica and a session drummer on one version."
+    }
+   },
+   "reason": "Short description corrected: the single was recorded in London, the band had four members, and the Manchester clerk is dropped; date annotated; region set to Liverpool and London.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Love Me Do",
+  "fit": "minor",
+  "notes": "Serves its era; the harmonica, the rough sound and the number seventeen fit. Corrections: the band was four members, not five; the single was recorded with a session drummer on one version; the clerk in Manchester is moved to Liverpool, since the group were local to Liverpool, not Manchester; 'own the planet within a year' is hedged to the next year and a half. The traveler is replaced by a Liverpool buyer.",
+  "check": [
+   "Which pressings carry which drummer",
+   "Whether Epstein's shop bought many copies to lift the chart position (disputed)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Liverpool customer: the sleeve, the shop clerk who knows the group, the harmonica, the plain words, the fact that it climbed to seventeen and no further; the Manchester clerk, the line on owning the planet and the closing on a harmonica and a plea removed.",
+  "original_sha256": "d4b29c0522a388ccb91a20ec6a64f7c93b075dec733ec429cd6ecd229ff52248",
+  "reviewed": "2026-12-09"
+ },
+ "3707": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1962",
+     "corrected": "1962 CE (16 to 28 October)"
+    },
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Washington, D.C., Moscow and Cuba"
+    },
+    "description": {
+     "original": "Soviet missiles in Cuba brought the world to the edge of nuclear war for thirteen days; the traveler watched Washington crackle with tension, one radar blip from the end.",
+     "corrected": "From 16 to 28 October 1962 the United States and the Soviet Union face each other over Soviet missiles in Cuba; a naval quarantine and a secret deal end the crisis."
+    }
+   },
+   "reason": "Date annotated; region widened to the three capitals; short description corrected (blockade was called a quarantine; secret Turkey deal) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Thirteen Days",
+  "fit": "minor",
+  "notes": "Serves its era; the thirteen days, the blockade, the fear and the two men backing down are right. Corrections: the radar 'blip' is a poetic reference and not a part of the crisis; the quarantine was announced on 22 October; the secret Turkey deal and the Soviet tactical weapons in Cuba matter for how close it was; Khrushchev backed down in public but got a deal. The traveler in Washington is replaced by a clerk. Region set to Washington, Moscow and Cuba.",
+  "check": [
+   "Exact count of Soviet troops and nuclear warheads in Cuba (tens of thousands of troops; warheads figures vary)",
+   "Whether Arkhipov alone prevented a torpedo launch (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a government clerk in Washington: the long meetings, the radio speech, the grocery shelves cleared, the quiet in the corridors, the Saturday when the plane was lost, the Sunday relief; the 'misread radar blip' and the claim of never being so scared removed.",
+  "original_sha256": "6c96c07828a65d18f223164097685c6402bc7e81193e38e19fb668d0003f1594",
+  "reviewed": "2026-12-09"
+ },
+ "3708": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1963",
+     "corrected": "1963 CE (16 to 19 June)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Baikonur, Kazakhstan, and Yaroslavl, USSR"
+    },
+    "description": {
+     "original": "Tereshkova became the first woman in space, orbiting forty-eight times; the traveler learned she hid her spacesickness and proved the stars don't check chromosomes.",
+     "corrected": "On 16 June 1963 Valentina Tereshkova of the Soviet Union becomes the first woman in space, making 48 orbits in Vostok 6 over three days."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "A Woman in Orbit",
+  "fit": "minor",
+  "notes": "Serves its era; the textile worker, the parachutist, the forty-eight orbits and the propaganda motive fit. Corrections: that Tereshkova 'sang to mission control' is not confirmed here and is dropped; the difficulties of the flight (nausea, orientation error) are described in later accounts and are hedged; the poem's 'I met her years later' is removed. The traveler is replaced by a mill worker from her own town.",
+  "check": [
+   "Details of her illness and the orientation error, which come from later accounts",
+   "Whether she sang during the flight (some accounts say she sang a song; not checked)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a textile worker in Yaroslavl: the loom floor, the loudspeaker, the call sign Seagull, the neighbour's daughter who is now in the sky, the knowledge that the flight was also a show; the claim of the traveler meeting her and the line on chromosomes removed.",
+  "original_sha256": "bab7d763dcf06706c16d6b0310574abc05dc398f8beba0f8fbeeaea86b776691",
+  "reviewed": "2026-12-09"
+ },
+ "3709": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1963",
+     "corrected": "1963 CE (1 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (Post Office Department, Washington, D.C.)"
+    },
+    "description": {
+     "original": "America got ZIP codes and the mail moved faster; the traveler watched an Ohio postmaster sell five digits to skeptical farmers — and empires fall while the numbers remain.",
+     "corrected": "On 1 July 1963 the US Post Office puts the five-digit ZIP Code into nationwide use to speed mail sorting, with the cartoon Mr. ZIP as its mascot."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The ZIP Code",
+  "fit": "fits",
+  "notes": "Serves its era; the five digits, Mr. ZIP and the farmer doubts fit. Small corrections made in the description only: the code began on 1 July 1963, and its credit is shared; the line about empires falling is kept as the poem's reflection. The traveler watching a postmaster is replaced by the postmaster himself.",
+  "check": [
+   "Inventor credit (Robert Moon or the wider department)",
+   "Mail volume figures for 1950 and 1963"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a village postmaster in Ohio: the leaflet, the cartoon with the mailbag, the farmers who say they have no need for a number, the first sorted bag, the machine in the city; the closing reflection on empires falling and a continent finding itself removed.",
+  "original_sha256": "9d94443d489137624270c5eb3267fee60df53a57da0e1b2716a63038b57218bd",
+  "reviewed": "2026-12-09"
+ },
+ "3710": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1963",
+     "corrected": "1963 CE (28 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Lincoln Memorial and National Mall, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "King told 250,000 marchers of his dream at the Lincoln Memorial; the traveler stood packed on the Mall and felt the crowd become one held breath.",
+     "corrected": "On 28 August 1963 Martin Luther King Jr. delivers his 'I Have a Dream' speech to a crowd of about 250,000 at the Lincoln Memorial at the March on Washington."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "I Have a Dream",
+  "fit": "fits",
+  "notes": "Serves its era; the crowd size, the Lincoln Memorial, the preacher from Atlanta, Mahalia Jackson's call and the sense of a single breath are right. Small corrections made in the description only: the attendance figure is an estimate and the 'dream' passage was partly improvised. The 'speech outlived the century's noise' closing is kept in softer form.",
+  "check": [
+   "Crowd estimates range from about 200,000 to over 300,000",
+   "Who first said 'Tell them about the dream' and the exact moment of the shift in the text"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a demonstrator on the Mall: the long walk, the heat, the shared sandwiches, the songs, the minister's words about the check, then the change in his voice, the woman's shout and the crowd's silence; the generalised closing about dreams that are true removed.",
+  "original_sha256": "e3fe5fed92fe4cb8ae104b37dec6b7d0621a2189ffa0fb64df20a2fadc9777a9",
+  "reviewed": "2026-12-09"
+ },
+ "3711": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1963",
+     "corrected": "1963 CE (22 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Dealey Plaza and Parkland Hospital, Dallas, Texas, USA"
+    },
+    "description": {
+     "original": "Kennedy was shot in Dallas and a nation watched its grief on live television; the traveler stood three blocks from Dealey Plaza as the century broke in half.",
+     "corrected": "On 22 November 1963 President Kennedy is shot in Dallas and dies; the Warren Commission blamed Lee Harvey Oswald alone, a finding many Americans still doubt."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description corrected (live television mourning, but the shooter's identity and conspiracy are debated) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Dallas, November 22",
+  "fit": "minor",
+  "notes": "Serves its era; the motorcade, the shots, the shock and the television mourning are right. Corrections: Cronkite's announcement came after the hospital's news, about 1:38 pm Central; the word 'Camelot' came about two weeks later; the claim that this was the first national wound of the broadcast age is too strong, since earlier events such as Roosevelt's death were shared on radio; who fired the shots is disputed and the poem does not claim it. The traveler three blocks away is replaced by a teacher.",
+  "check": [
+   "The exact number of shots and shooters is disputed (Warren Commission three shots, Oswald alone; HSCA probable conspiracy)",
+   "Times: shooting about 12:30 pm, death about 1:00 pm Central"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Dallas schoolteacher: the intercom, the radio on a desk, the children's silence, the rain-cleared sky of the morning, the long hours with the television; the 'century broke in half', the Camelot line and the line on the first shared wound of the broadcast age removed.",
+  "original_sha256": "2784ad691b1c902f7c47a99eede309120907c6252c0f101bdaffbe95c6740172",
+  "reviewed": "2026-12-09"
+ },
+ "3712": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1963",
+     "corrected": "1963 CE (23 November; repeated 30 November)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "BBC Television Centre, London, UK"
+    },
+    "description": {
+     "original": "Doctor Who premiered the day after Kennedy's assassination — a blue box bigger inside than out; the traveler watched the cheap, wonderful first episode of a show about time that outlived everyone's time.",
+     "corrected": "On 23 November 1963, the day after Kennedy's death, the BBC shows the first episode of Doctor Who, the start of a science fiction series that runs, with a long break, to the present."
+    }
+   },
+   "reason": "Date annotated; region narrowed; short description rewritten to match the corrected entry (third person, accurate figures).",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "The Doctor Arrives",
+  "fit": "misfit",
+  "notes": "Serves its era; the day after Kennedy, the blue box, the cavemen and the cheap wonder are right. Corrections: the Doctor's two hearts and the idea of regeneration came later (regeneration in 1966, the two hearts in 1971), so a 1963 viewer could not know them; the 'sixty years' remark is hindsight and has been moved to the description. Kept date as 23 November (the broadcast), with the repeat on the 30th.",
+  "check": [
+   "Audience figures (about four and a half million for the first showing and about six million for the repeat are usual)",
+   "Exact broadcast time (about 5:16 pm)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a London viewer on the evening of the broadcast: the aftermath of the news, the foggy junkyard, the humming blue box, the cheap sets and the old man's odd temper; the later two hearts, the regeneration and the 'sixty years' removed from the poem.",
+  "original_sha256": "e5999cbfc6b3b5abc91cd1ee141f010fd5d10a5f0c36d7eaf4d8ee9b3ab11335",
+  "reviewed": "2026-12-09"
+ },
+ "3713": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1963",
+     "corrected": "1963 CE (midnight 11 to 12 December)"
+    },
+    "region": {
+     "original": "Kenya",
+     "corrected": "Uhuru Gardens, Nairobi, Kenya"
+    },
+    "description": {
+     "original": "Kenya won independence with Kenyatta's oath in a roaring Nairobi stadium; the traveler stood beside a weeping Kikuyu elder whose grandchildren would be Kenyans, not subjects.",
+     "corrected": "Kenya becomes independent from Britain at midnight on 11 to 12 December 1963, with Jomo Kenyatta as prime minister and the new flag raised at Uhuru Gardens in Nairobi."
+    }
+   },
+   "reason": "Date annotated to the midnight of 11 to 12 December; region narrowed to Uhuru Gardens; short description corrected (the ceremony was at Uhuru Gardens, not a stadium; Kenyatta was already prime minister) and rewritten to match.",
+   "corrected": "2026-12-09",
+   "pass": "Batch 3674-3713 (delegated run)"
+  },
+  "title": "Kenya's Uhuru",
+  "fit": "minor",
+  "notes": "Serves its era; the flag changing at midnight, the vast crowd and the weeping old man are right. Corrections: the ceremony was at Uhuru Gardens, not Nairobi Stadium, and Kenyatta was already Prime Minister (the oath is not the main act); the flag lowering took place at midnight; 'Mau Mau's blood bought this day' is a contested claim and is rephrased. The traveler standing beside the old man is replaced by the old man himself.",
+  "check": [
+   "Crowd size at Uhuru Gardens",
+   "Mau Mau death toll (official, Anderson and Elkins figures differ widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an old Kikuyu man at Uhuru Gardens: the midnight, the dust, the lowered flag, the new colours, the years in the forest and the camps, the young ones round him; the oath in the stadium and the traveler listening removed, with the 'not subjects, Kenyans' remark kept as his own.",
+  "original_sha256": "4950ff2a829b06d14c9788971a025ab82c6c67f5799d63bbfefc99cb22823cff",
+  "reviewed": "2026-12-09"
  }
 }
