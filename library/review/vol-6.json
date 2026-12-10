@@ -5600,5 +5600,1238 @@
   "poem_change": "Rewritten as a Beijing textile worker: the midnight announcement on the loudspeaker, the black armbands made in her own factory, the three minutes of silence with sirens and whistles, required weeping and her private thoughts of a brother sent to the countryside; crystal coffin removed.",
   "original_sha256": "0e306f24a6b3c9a0e8a4b07780bcf2cfb9a71b7fdce2184229bd60c52968d597",
   "reviewed": "2026-12-10"
+ },
+ "3794": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1976",
+     "corrected": "1976 CE (premiere 21 November; wider release into early 1977)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Philadelphia, Pennsylvania, USA (premiere in New York)"
+    },
+    "description": {
+     "original": "A nobody boxer went the distance and underdogs cheered; the traveler stood with a roaring theater as Stallone's three-day script told broke, tired America to get up.",
+     "corrected": "Rocky premieres in New York on 21 November 1976: Sylvester Stallone's low-budget story of a Philadelphia club fighter who goes fifteen rounds with the champion, loses on points, and wins three Oscars including Best Picture."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Rocky",
+  "fit": "minor",
+  "notes": "Serves its era. 'Wrote it in three days, shot it in twenty-eight' is the filmmakers' own account and is now attributed; the audience standing is kept as one viewer's experience; the traveler is replaced by a Philadelphia dock worker. YAML pass: date annotated with the New York premiere, region narrowed to Philadelphia, short description rewritten in the third person.",
+  "check": [
+   "Exact budget (figures from about 960,000 to 1.1 million dollars are given)",
+   "Number of shooting days (twenty-eight is the commonly reported figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a laid-off dock worker watching the film in a Philadelphia cinema: the cold streets he knows on the screen, the fight lost on points, the audience on its feet; the traveler and the slogan ending replaced.",
+  "original_sha256": "d48529ab707ada2956c2573a2a42c6764939cd6b90f23ca811ba9abbffb1b7a1",
+  "reviewed": "2026-12-10"
+ },
+ "3795": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1977",
+     "corrected": "1977 CE (23 to 30 January)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (ABC television network)"
+    },
+    "description": {
+     "original": "The Roots miniseries gripped America for eight nights; the traveler watched the finale in Atlanta as a grandmother whispered \"that's us\" and slavery became a family story.",
+     "corrected": "From 23 to 30 January 1977 ABC broadcasts Roots on eight straight nights; Alex Haley's family saga of Kunta Kinte and his descendants draws one of the largest audiences in US television history, while his research is later questioned."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Roots",
+  "fit": "minor",
+  "notes": "Serves its era. 'A hundred million viewers' is an estimate for the final episode and is now hedged; the grandmother's words are kept as a family memory in a period voice, not as a reported fact; the traveler is replaced. Haley's research and plagiarism disputes are added. YAML pass: date annotated with the eight nights, short description rewritten in the third person.",
+  "check": [
+   "Audience estimate for the final episode (about 100 million; some sources give up to 130 million who saw part of the series)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a schoolteacher watching the final night with her family in Atlanta: the names read aloud, the quiet in the room, the grandmother's memory of her own grandmother; the traveler replaced.",
+  "original_sha256": "0fa2bd45d1f4b04617ba7fca37e8bb9555eaee8e8fd2bcf7d339e562d70ef591",
+  "reviewed": "2026-12-10"
+ },
+ "3796": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1977",
+     "corrected": "1977 CE (25 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Hollywood, California, and about thirty to forty US cinemas"
+    },
+    "description": {
+     "original": "Star Wars premiered and movies became myth; the traveler stood in Grauman's opening-day line as a Star Destroyer rumbled overhead and the audience gasped as one.",
+     "corrected": "On 25 May 1977 George Lucas's Star Wars opens in a few dozen US cinemas and becomes the highest-earning film to date, changing Hollywood toward effects-driven blockbusters and merchandise."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "A Galaxy Far, Far Away",
+  "fit": "minor",
+  "notes": "Serves its era. The theatre was named Mann's Chinese Theatre from nineteen seventy-three (Grauman's is kept as its common name); 'Lucas bottled Joseph Campbell' is hedged as Lucas's later account; 'told ever since, in every galaxy' trimmed; traveler replaced by an usher. YAML pass: date annotated, region narrowed, short description rewritten in the third person.",
+  "check": [
+   "Exact number of opening-day theatres (32 is the figure most often given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teenage usher at the Chinese Theatre: the line around the block, the gasp at the opening ship, the return audience mouthing lines by the second week; the traveler and closing slogan replaced.",
+  "original_sha256": "fc652a387cd1900257f2ec810c67f6a0f81efbb5341c4dd50bc71bfce4e8c3a4",
+  "reviewed": "2026-12-10"
+ },
+ "3797": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1977",
+     "corrected": "1977 CE (introduced April; shipping from June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cupertino, California, USA (introduced in San Francisco)"
+    },
+    "description": {
+     "original": "Apple's ready-made computer plugged into home TVs; the traveler carried one home like a newborn as living rooms went digital one beige box at a time.",
+     "corrected": "Introduced in April 1977 and shipped from June, Steve Wozniak's Apple II is a ready-made personal computer with colour graphics and built-in BASIC that plugs into a television; VisiCalc in 1979 gives businesses a reason to buy it."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Apple II",
+  "fit": "minor",
+  "notes": "Serves its era. 'VisiCalc came later, and the offices fell' is accurate in order (1979) but hedged on cause; 'homes went digital that summer' softened, as few homes bought one in 1977; the traveler is replaced by a teacher. YAML pass: date annotated (April introduction, June shipping), region narrowed to Cupertino, short description rewritten in the third person.",
+  "check": [
+   "First shipping date (10 June 1977 is the usual figure)",
+   "Total Apple II family sales (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a maths teacher unpacking a school's first Apple II: the box, the plain case, the blinking cursor, the students crowding in after the bell; the traveler and the closing refrain replaced.",
+  "original_sha256": "27caf9d2bf741efb4309f1e012c782265246bc3789ef33cbe2c2aaf48963d773",
+  "reviewed": "2026-12-10"
+ },
+ "3798": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1977",
+     "corrected": "1977 CE (16 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Graceland, Memphis, Tennessee, USA"
+    },
+    "description": {
+     "original": "Elvis died at forty-two; the traveler drove to flower-buried Graceland gates as the world learned even kings are mortal — and the King never really left.",
+     "corrected": "On 16 August 1977 Elvis Presley is found dead at Graceland in Memphis, aged forty-two; tens of thousands of mourners gather, and the cause, a heart condition with prescription drugs as a likely factor, is still debated."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The King of Rock'n'Roll Dies",
+  "fit": "minor",
+  "notes": "Serves its era. 'Beautiful ruin' kept as a mourner's view; cause of death given as disputed; 'Graceland became a shrine' moved to its correct later date (opened 1982); 'left the building' phrase explained; the traveler is replaced by a florist. YAML pass: date annotated, region narrowed to Memphis, short description rewritten in the third person.",
+  "check": [
+   "Number of mourners at Graceland (tens of thousands; figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Memphis florist who runs out of flowers the week of the funeral: the vans to Graceland, the heat, the women in their best dresses, her own memory of hearing him on the radio in nineteen fifty-four; the traveler and the 'never left' ending replaced.",
+  "original_sha256": "fcc0cac03390edd9c85a9a9dd043f8282d98b4f78bf136024fd7013bef097994",
+  "reviewed": "2026-12-10"
+ },
+ "3799": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1977",
+     "corrected": "1977 CE (Voyager 2 launched 20 August; Voyager 1 on 5 September)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cape Canaveral, Florida, USA (mission run from Pasadena, California)"
+    },
+    "description": {
+     "original": "Voyager launched carrying Earth's sounds on a golden record; the traveler watched it ride into the dark — still flying, still carrying our songs to the stars.",
+     "corrected": "In August and September 1977 NASA launches Voyager 2 and Voyager 1, each carrying a gold-plated record of greetings, Earth sounds and music; both later enter interstellar space."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Golden Record",
+  "fit": "minor",
+  "notes": "Serves its era. 'A baby's laugh' changed to laughter and the mother-and-child sounds actually on the record; the traveler at the Cape is replaced by a JPL technician; 'still flies' updated with the interstellar crossing dates and hedged for current status. YAML pass: date annotated with both launches, region narrowed to Cape Canaveral, short description rewritten in the third person.",
+  "check": [
+   "Current operating status of both Voyagers (changes year by year)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Jet Propulsion Laboratory technician who handled the record before launch: the gold disc and its cover, the list of sounds, the long odds of anyone finding it; the traveler and the 'we sent our best' refrain replaced.",
+  "original_sha256": "f84ed194f4289e635f256170eb897e431d95dcff5190aeee77fa5ed104da468b",
+  "reviewed": "2026-12-10"
+ },
+ "3800": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1977",
+     "corrected": "1977 CE (released mid-December, usually 16 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Bay Ridge, Brooklyn, New York City, USA"
+    },
+    "description": {
+     "original": "Saturday Night Fever ignited disco worldwide; the traveler stood in a Studio 54 corner watching beautiful people dance like the world was ending beautifully.",
+     "corrected": "In December 1977 Saturday Night Fever opens, with John Travolta as a Brooklyn paint-store clerk who rules a disco floor; its Bee Gees soundtrack spreads disco worldwide before the backlash of 1979."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Disco Inferno",
+  "fit": "minor",
+  "notes": "Serves its era. 'Disco Inferno' is a Trammps song on the soundtrack, not a Bee Gees song, and is now named correctly; 'everyone in America owned a white suit' softened; 'burned out in two years' given its real course; the traveler at Studio 54 is replaced by a Brooklyn shop girl. YAML pass: date annotated, region narrowed to Bay Ridge, Brooklyn, short description rewritten in the third person.",
+  "check": [
+   "Total soundtrack sales (figures given range widely by year and source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Bay Ridge shop girl dancing in a neighbourhood club: the week at the counter, the hair spray and the R train, the lit floor, the boys copying the film; the traveler and the white-suit ending replaced.",
+  "original_sha256": "cce09e840c8d1cc25a920e930e185bc5464918172d88a45004bfc95ec3af5107",
+  "reviewed": "2026-12-10"
+ },
+ "3801": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1978",
+     "corrected": "1978 CE (16 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (filmed in the Los Angeles area; set in a 1950s high school)"
+    },
+    "description": {
+     "original": "Grease sang the fifties back with summer nights and Thunderbirds; the traveler sang along at a drive-in as nostalgia became rocket fuel with a soundtrack.",
+     "corrected": "On 16 June 1978 the film Grease opens, with John Travolta and Olivia Newton-John; its idealised fifties high school and hit songs make it the highest-earning film musical to date."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Grease",
+  "fit": "minor",
+  "notes": "Serves its era. 'Thunderbirds' kept as the gang (T-Birds); 'nostalgia as rocket fuel' softened and the real fifties added; the traveler is replaced by a mother who lived the decade. YAML pass: date annotated, region given as filmed in the Los Angeles area, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a mother who was a teenager in the real fifties watching Grease at a drive-in with her daughter: the songs her daughter sings, what the film leaves out, her own memory; the traveler and the 'better with a soundtrack' ending replaced.",
+  "original_sha256": "f15a571ede85b8fbe3fd83003491764de167f4bc9d65f9a0a5e0995cfe1b232f",
+  "reviewed": "2026-12-10"
+ },
+ "3802": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1978",
+     "corrected": "1978 CE (19 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Indiana, USA (syndicated nationally)"
+    },
+    "description": {
+     "original": "Garfield the cat debuted in the funnies, hating Mondays and loving lasagna; the traveler clipped the first strips of the deepest philosophy — a cat nap.",
+     "corrected": "On 19 June 1978 Jim Davis's comic strip Garfield, about a fat, lazy, lasagna-loving cat and his owner Jon Arbuckle, debuts in about forty newspapers and grows into one of the most syndicated strips in the world."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "I Hate Mondays",
+  "fit": "minor",
+  "notes": "Serves its era. 'Kicks a dog off the table' fixed, as Odie arrived weeks after the first strip; 'Lasagna sales rose' removed as unsupported; 'forty years of strips' updated; the traveler is replaced by an office clerk. YAML pass: date annotated, region narrowed to Indiana, short description rewritten in the third person.",
+  "check": [
+   "Number of launch newspapers (41 is the figure usually given)",
+   "Date of Odie's first appearance (August 1978 is usually given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Indianapolis insurance clerk who finds the new strip on a Monday: the coffee, the commute, the cat who says what the office cannot; the traveler and the 'cat nap philosophy' ending replaced.",
+  "original_sha256": "baf7540040eccffdefaadb3c732772e806b5a745bb220c5408c365e01a50dd72",
+  "reviewed": "2026-12-10"
+ },
+ "3803": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1978",
+     "corrected": "1978 CE (25 July)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "Oldham, Lancashire, England, UK"
+    },
+    "description": {
+     "original": "Louise Brown was born through IVF, the first test-tube baby; the traveler stood outside the Oldham hospital as infertility met hope in a petri dish.",
+     "corrected": "On 25 July 1978 Louise Brown is born at Oldham General Hospital, the first person known to have been born after in vitro fertilisation, by the work of Patrick Steptoe, Robert Edwards and Jean Purdy."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Test-Tube Baby",
+  "fit": "minor",
+  "notes": "Serves its era. 'Conceived in a dish in Oldham' adjusted (the egg was collected and fertilised at Kershaw's Cottage Hospital nearby, per most accounts); 'two doctors' widened to include Jean Purdy; 'first' hedged against the Indian claim; 'Vatican frowned' given as general Church opposition; the traveler is replaced by a midwife. YAML pass: date annotated, region narrowed to Oldham, Lancashire, short description rewritten in the third person.",
+  "check": [
+   "Where the egg collection and fertilisation took place (Kershaw's Cottage Hospital, Royton, is usually given)",
+   "Current estimate of IVF births worldwide"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a night-shift midwife at Oldham: the police on the doors, the reporters in the car park, the ordinary cry of an ordinary baby; the traveler and the 'small miracle' ending replaced.",
+  "original_sha256": "9b312524e78f6a0b04a342ef653eb7e0ca6c40560c94cf9eb0b476c14fb85523",
+  "reviewed": "2026-12-10"
+ },
+ "3804": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1978",
+     "corrected": "1978 CE (5 to 17 September; signed at the White House 17 September)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Camp David, Maryland, USA (Egypt and Israel)"
+    },
+    "description": {
+     "original": "Egypt and Israel signed peace after thirteen days at Camp David; the traveler watched the exhausted leaders emerge like survivors and learned peace costs peacemakers everything.",
+     "corrected": "From 5 to 17 September 1978 Jimmy Carter, Anwar Sadat and Menachem Begin negotiate at Camp David; the Accords, signed at the White House, lead to the Egypt-Israel peace treaty of March 1979."
+    }
+   },
+   "reason": "Region corrected from 'Middle East' to Camp David, Maryland, USA (the talks and signing took place in the United States); date annotated; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Peace at Camp David",
+  "fit": "minor",
+  "notes": "Serves its era. The signing was at the White House, not at the gates of Camp David; 'Begin would be haunted by it' removed as unsupported (his later withdrawal from public life is usually linked to the Lebanon war and his wife's death); 'costs the people nothing' removed; the traveler is replaced by a steward. YAML pass: date annotated, region corrected from 'Middle East' to Camp David, Maryland, USA, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Navy steward at Camp David: the cabins, the walks in the woods, the breakfasts eaten in silence, the morning the Egyptians packed their bags and the evening it was signed; the traveler and the moral ending replaced.",
+  "original_sha256": "80163d97ddbb0b4fa8fb28212ca7d6510ab0c0e28f6b491082dc826ddf69180a",
+  "reviewed": "2026-12-10"
+ },
+ "3805": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1978",
+     "corrected": "1978 CE (18 November)"
+    },
+    "region": {
+     "original": "Guyana",
+     "corrected": "Jonestown and Port Kaituma, north-western Guyana"
+    },
+    "description": {
+     "original": "Nine hundred died in Jonestown at a cult leader's order; the traveler flew in with recovery teams to the worst thing he'd ever seen — and a phrase for blind obedience.",
+     "corrected": "On 18 November 1978 more than nine hundred members of the Peoples Temple die at Jonestown, Guyana, most poisoned on Jim Jones's orders, including over three hundred children, after Congressman Leo Ryan is killed at Port Kaituma."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Kool-Aid",
+  "fit": "minor",
+  "notes": "Serves its era but needed care. 'Drank the poison at one man's order' changed to show coercion and murder of children; the Kool-Aid phrase given with its Flavor Aid correction and the families' objection; the traveler flying in with recovery teams replaced by a Dover mortuary worker, as the bodies were flown to Dover Air Force Base. YAML pass: date annotated, region narrowed to Jonestown and Port Kaituma, short description rewritten in the third person.",
+  "check": [
+   "Number of children among the dead (304 is often given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a mortuary worker at Dover Air Force Base, where the bodies were flown: the transfer cases, the children's sizes, the names on the lists, and the refusal to make the dead a joke; the traveler and the slogan ending replaced.",
+  "original_sha256": "afa2ae9bfeec55f3ca97c24160fbaf29aa332e1e01ca7cda10a4ae541c3b4120",
+  "reviewed": "2026-12-10"
+ },
+ "3806": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1978",
+     "corrected": "1978 CE (Third Plenum 18 to 22 December; dating of the reform era disputed)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Beijing and rural Anhui, China"
+    },
+    "description": {
+     "original": "Deng launched market reforms and China woke up; the traveler stood in Shenzhen when it was fishing boats and watched the cranes rise like bamboo.",
+     "corrected": "In December 1978 the Chinese Communist Party's Third Plenum turns to economic modernisation under Deng Xiaoping; historians debate whether reform began there or with farmers' own changes, such as those in Xiaogang village."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "China Opens the Door",
+  "fit": "minor",
+  "notes": "Serves its era but with errors. 'To get rich is glorious' is a misattribution and is now noted as such; Shenzhen was not yet a zone in December 1978 and was not a mere fishing village; the traveler in Shenzhen is replaced by a Xiaogang farmer; 'outperformed every ideology' removed. YAML pass: date annotated with the plenum, region narrowed to Beijing and Anhui, short description rewritten in the third person.",
+  "check": [
+   "Exact date of the Xiaogang secret contract (late November or December 1978; accounts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Xiaogang farmer who pressed his thumbprint on the secret contract: the hunger, the fear of punishment, the promise to raise each other's children if the leaders were jailed; the traveler and the cranes replaced.",
+  "original_sha256": "2213bec5dca23be7088d0b12ec853ab999183c7bcd6f0dcbfc845faadcd1817b",
+  "reviewed": "2026-12-10"
+ },
+ "3807": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1979",
+     "corrected": "1979 CE (Shah left 16 January; Khomeini returned 1 February; victory 11 February)"
+    },
+    "region": {
+     "original": "Iran",
+     "corrected": "Tehran, Iran"
+    },
+    "description": {
+     "original": "The Shah fled and Khomeini returned to a roaring Iran; the traveler stood at the airport as 2,500 years of throne ended in weeks and decades of enmity began.",
+     "corrected": "The Shah leaves Iran on 16 January 1979, Ayatollah Khomeini returns from Paris on 1 February to vast crowds, and the monarchy falls on 11 February; Iran becomes an Islamic Republic on 1 April."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Shah Falls",
+  "fit": "minor",
+  "notes": "Serves its era. 'The Shah fled in tears' kept as reported emotion but hedged; 'the Peacock Throne, 2,500 years old' corrected (the Pahlavi dynasty dated from 1925 and the 2,500-year claim was royal propaganda); 'gone in weeks' given the real year-long course; the traveler at the airport replaced by a student. YAML pass: date annotated with departure, return and victory day, region narrowed to Tehran, short description rewritten in the third person.",
+  "check": [
+   "Crowd size on 1 February 1979 (estimates run from one to several million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tehran student in the crowds for Khomeini's return: the year of marches, a friend shot in the autumn, different hopes among those marching, and a doubt the student does not yet speak; the traveler and the 'all started on the runway' ending replaced.",
+  "original_sha256": "f1c4ca14d97a2d0641a9ce4ebf54744889eba31a02783640d43fce5c4048c641",
+  "reviewed": "2026-12-10"
+ },
+ "3808": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1979",
+     "corrected": "1979 CE (28 March; advisory evacuation 30 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Middletown, near Harrisburg, Pennsylvania, USA"
+    },
+    "title": {
+     "original": "The Meltdown That Wasn't",
+     "corrected": "Three Mile Island"
+    },
+    "description": {
+     "original": "A Pennsylvania reactor half-melted but containment held; the traveler sat in jammed Harrisburg evacuation traffic and learned fear is the real fallout, with the longest half-life.",
+     "corrected": "On 28 March 1979 a stuck valve and operator errors cause a partial meltdown at Three Mile Island near Harrisburg, Pennsylvania; the containment holds, many residents leave, and US nuclear expansion stalls."
+    }
+   },
+   "reason": "Retitled from 'The Meltdown That Wasn't' (about half the core melted, a partial meltdown); date annotated with the advisory evacuation; region narrowed to Middletown near Harrisburg; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Three Mile Island",
+  "fit": "misfit",
+  "notes": "Misfit in the original title and lines: about half the core melted, so 'the meltdown that wasn't' contradicts the poem's own 'core half-melted'; retitled Three Mile Island. Evacuation was advisory (pregnant women and young children within five miles), not ordered; 'no new plants for decades' made precise; the traveler replaced by a Middletown mother. YAML pass: date annotated, region narrowed to Middletown near Harrisburg, title corrected, short description rewritten in the third person.",
+  "check": [
+   "Number of people who left the area (about 140,000 is often given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Middletown mother who leaves with her children on the Friday: the cooling towers from the kitchen window, the conflicting radio reports, the jammed road, the doubt that stays; the traveler and the 'fear is the fallout' ending replaced.",
+  "original_sha256": "a0c6866aa1953db9d28c767d650f311798f0237d826143280d0f900ad2646484",
+  "reviewed": "2026-12-10"
+ },
+ "3809": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1979",
+     "corrected": "1979 CE (US release 25 May; UK release September)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "Shepperton Studios, England, UK (released first in the USA)"
+    },
+    "description": {
+     "original": "Alien stalked the screen and horror went cosmic; the traveler sat in a frozen London audience as Ripley became a hero and space became a haunted house.",
+     "corrected": "Ridley Scott's Alien, made at Shepperton Studios in England, opens in the US on 25 May 1979: a crew hunted by a creature with acid for blood until only Ellen Ripley, played by Sigourney Weaver, survives."
+    }
+   },
+   "reason": "Date annotated to separate the May US release from the September UK release; region narrowed to Shepperton Studios; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "In Space No One Can Hear You",
+  "fit": "minor",
+  "notes": "Serves its era. The London screening dates to September 1979, after the May US release; 'final girl' is a later critical term (Carol Clover) and is noted as such; the traveler is replaced by a Shepperton set carpenter. YAML pass: date annotated with both releases, region narrowed to Shepperton Studios, short description rewritten in the third person.",
+  "check": [
+   "UK release date (early September 1979; the 6th is usually given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Shepperton set carpenter watching the finished film in London: the corridors he built from scrap, the cold sound stage, the audience screaming at what he knew was rubber and paint; the traveler and the scream-pun ending replaced.",
+  "original_sha256": "2aaa8affca5299d8fe5c1d683e485b20e82912712c3746cb923bee79f3e4bcb1",
+  "reviewed": "2026-12-10"
+ },
+ "3810": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1979",
+     "corrected": "1979 CE (1 July in Japan; abroad from 1980)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Tokyo, Japan"
+    },
+    "description": {
+     "original": "Sony's Walkman put stereo on hips worldwide; the traveler walked Tokyo in his own soundtrack as public space went private, one headphone at a time.",
+     "corrected": "On 1 July 1979 Sony puts the Walkman TPS-L2 on sale in Japan, a pocket stereo cassette player with headphones that makes listening private and portable and sells in very large numbers worldwide."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Music in Your Pocket",
+  "fit": "minor",
+  "notes": "Serves its era. 'The world got headphones that July' softened, as the overseas launch came in 1980; the claim that it was the first step toward smartphones hedged as hindsight; the traveler is replaced by a Tokyo office worker. YAML pass: date annotated, region narrowed to Tokyo, short description rewritten in the third person.",
+  "check": [
+   "How fast the first run sold out (accounts vary from one to three months)",
+   "Total cassette Walkman sales (about 200 million is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tokyo office worker who buys the first Walkman with a summer bonus: the crowded train, the private music, a stranger's look; the traveler and the 'small screen' ending replaced.",
+  "original_sha256": "1b1ed6da69b4fd7b482a6777cbe91cb86817e29b301a2d2ac705934c93f6bc16",
+  "reviewed": "2026-12-10"
+ },
+ "3811": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1979",
+     "corrected": "1979 to 1981 CE (seized 4 November 1979; 444 days to 20 January 1981)"
+    },
+    "region": {
+     "original": "Iran",
+     "corrected": "US Embassy, Tehran, Iran"
+    },
+    "description": {
+     "original": "Militants seized the US embassy in Tehran and held hostages 444 days; the traveler covered it from outside the walls as a presidency broke and a nation learned the word hostage.",
+     "corrected": "On 4 November 1979 Iranian students seize the US Embassy in Tehran and take sixty-six hostages; fifty-two are held for 444 days, and a failed rescue in April 1980 kills eight US servicemen."
+    }
+   },
+   "reason": "Date widened to the full 444 days; region narrowed to the embassy; short description rewritten in the third person (sixty-six taken, fifty-two held).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "444 Days",
+  "fit": "minor",
+  "notes": "Serves its era. 'Fifty-two Americans taken' corrected to sixty-six taken and fifty-two held for the full 444 days; 'it broke Carter's presidency' hedged; the traveler outside the walls replaced by a hostage's wife; the final runway scene left to entry 3820. YAML pass: date annotated with both ends, region narrowed to the embassy in Tehran, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a hostage's wife at home: the first television pictures, the blindfold, the ribbon on the oak, the counting of days; the traveler and the 'count them' ending replaced.",
+  "original_sha256": "2916574ee8306ba09f4e30bef4edec70bd82890bbbbcf37fd62df5c398115005",
+  "reviewed": "2026-12-10"
+ },
+ "3812": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1979",
+     "corrected": "1979 CE (album 30 November; stage shows 1980 to 1981)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "London, UK"
+    },
+    "description": {
+     "original": "Pink Floyd's Wall rose brick by brick across stadium stages; the traveler watched it built and torn down nightly in London — some walls only fall from inside.",
+     "corrected": "On 30 November 1979 Pink Floyd release The Wall, Roger Waters's rock opera of isolation; Another Brick in the Wall, Part 2, sung with Islington schoolchildren, is a Christmas number one, and the stage show follows in 1980."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Wall",
+  "fit": "minor",
+  "notes": "Serves its era. The tour played arenas (Los Angeles, Uniondale, Earls Court, Dortmund), not stadiums, and began in February 1980, so a London concert in November 1979 is impossible and is removed; the traveler is replaced by one of the Islington schoolchildren; 'some walls only fall from inside' replaced. YAML pass: date annotated with album and tour dates, region narrowed to London, short description rewritten in the third person.",
+  "check": [
+   "Number of Islington Green pupils who sang (about twenty-three is often given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as one of the Islington Green schoolchildren who sang on the single: the afternoon at the studio, the fuss at school, hearing herself on the radio at Christmas; the traveler at a concert that could not have happened and the closing moral replaced.",
+  "original_sha256": "2ac487a1d372c24080a7089c4a149670c07dbc2cffc7f7d73eeec9dc7259c0ea",
+  "reviewed": "2026-12-10"
+ },
+ "3813": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1979",
+     "corrected": "1979 CE (24 to 27 December; withdrawal completed 15 February 1989)"
+    },
+    "region": {
+     "original": "Afghanistan",
+     "corrected": "Kabul and the Amu Darya crossing at Termez (Afghanistan and the USSR)"
+    },
+    "description": {
+     "original": "Soviet tanks rolled into Afghanistan on Christmas Eve for a ten-year quagmire; the traveler crossed the broken-tooth mountains and watched an empire bleed white.",
+     "corrected": "From 24 December 1979 Soviet troops enter Afghanistan and kill its leader Hafizullah Amin; the war lasts until February 1989, kills about fifteen thousand Soviet soldiers and far more Afghans, and drives millions into exile."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Bear Invades",
+  "fit": "minor",
+  "notes": "Serves its era. Tanks crossed on 25 December, which in the USSR was not a holiday; 'Christmas Eve' kept as the Western framing; 'a million Afghans' widened to the range of estimates; Stingers dated to 1986; 'ended empires' hedged; the traveler with the mujahideen replaced by a Soviet conscript. YAML pass: date annotated with start and withdrawal, region narrowed to Kabul and Termez, short description rewritten in the third person.",
+  "check": [
+   "Afghan death toll (estimates from about 500,000 to 2 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young Soviet conscript crossing the pontoon bridge into Afghanistan: the briefing that called it international duty, the cold, the strange mountains, the letter home that cannot say where he is; the traveler and the 'another's illusions' ending replaced.",
+  "original_sha256": "9e8c02f2210475f536f31391874b8873d57368a8207ded0dbf449caaf357aac2",
+  "reviewed": "2026-12-10"
+ },
+ "3814": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1980",
+     "corrected": "1980 CE (18 May, 8:32 a.m.)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Skamania County, Washington, USA"
+    },
+    "description": {
+     "original": "Mount St. Helens erupted sideways, flattening 230 square miles; the traveler watched the sky turn black at noon as ash fell like gray snow on live television.",
+     "corrected": "At 8:32 a.m. on 18 May 1980 Mount St. Helens in Washington collapses and erupts sideways, flattening about 230 square miles of forest and killing fifty-seven people, the deadliest eruption in US history."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Mountain Blows",
+  "fit": "minor",
+  "notes": "Serves its era. 'The most violent eruption in American history' corrected (Novarupta 1912 was far larger; St. Helens was the deadliest and costliest); 'on live television' removed, as the blast was not broadcast live; the traveler thirty miles out replaced by a farm wife under the ash cloud. YAML pass: date annotated with the time, region narrowed to Skamania County, Washington, short description rewritten in the third person.",
+  "check": [
+   "Height of the eruption column (about 15 miles, or 24 kilometres, is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a farm wife in eastern Washington, far from the mountain, when the ash cloud turns afternoon to night: the streetlights coming on, the grey snow, the radio, the wheat buried; the traveler and the 'autopsy' ending replaced.",
+  "original_sha256": "021d5fc7461c1b7f473d954ed6e800a740cd47ee609aae8fa83b73ebdc8c8d80",
+  "reviewed": "2026-12-10"
+ },
+ "3815": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1980",
+     "corrected": "1980 CE (1 June, 6 p.m. Eastern)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Atlanta, Georgia, USA"
+    },
+    "description": {
+     "original": "CNN launched with twenty-four-hour news; the traveler stood in the nervous Atlanta newsroom as the world got faster, louder, and endless — the scroll before the scroll.",
+     "corrected": "On 1 June 1980 Ted Turner launches CNN from Atlanta, the first twenty-four-hour television news channel, mocked at first and later famous for live coverage of the 1991 Gulf War."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "News Never Sleeps",
+  "fit": "minor",
+  "notes": "Serves its era. 'When the networks did thirty minutes' kept as the half-hour evening news; 'Everyone laughed. Then they watched' hedged (losses for several years); the scroll is noted as a later feature; the traveler in the newsroom replaced by a night editor. YAML pass: date annotated with the time, region narrowed to Atlanta, short description rewritten in the third person.",
+  "check": [
+   "Number of subscribing households at launch (about 1.7 million is usually given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young night editor in the first weeks: the cheap equipment, the hours nobody else wanted, a story at three in the morning that goes out live and unfinished; the traveler and the 'scroll before the scroll' ending replaced.",
+  "original_sha256": "6986651a12a271e6f3a61c5443e93e67ae7230ec6f5d3458d39883dd8475fb39",
+  "reviewed": "2026-12-10"
+ },
+ "3816": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1980",
+     "corrected": "1980 CE (Japan from late May; US from October)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Tokyo, Japan"
+    },
+    "description": {
+     "original": "A yellow dot munched ghosts through neon mazes; the traveler fed quarters into a Tokyo cabinet, hypnotized, as a pizza-inspired hero taught games to have personality.",
+     "corrected": "In May 1980 Namco releases Toru Iwatani's Puck Man in Japan, renamed Pac-Man for the US that autumn; the maze game of a dot-eating hero and four ghosts becomes one of the most successful arcade games ever."
+    }
+   },
+   "reason": "Date corrected from July 1980 to the late-May Japanese release with the October US release; region narrowed to Tokyo; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Pac-Man",
+  "fit": "minor",
+  "notes": "Serves its era. 'Fed quarters into a Tokyo cabinet' corrected to hundred-yen coins; 'the first game character, the first mascot' hedged; the pizza story attributed to Iwatani; the traveler replaced by a Tokyo schoolboy. YAML pass: date corrected from July to the May Japanese release with the October US release, region narrowed to Tokyo, short description rewritten in the third person.",
+  "check": [
+   "Exact Japanese release date (22 May 1980 is usually given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tokyo schoolboy spending his allowance in a game centre: the hundred-yen coins, the ghosts' different habits, the girls who play too, the hum of the machines; the traveler and the quarters replaced.",
+  "original_sha256": "9894d8c2490e60e7be3bb98ebf897113f310b54db4eff8abdb0d54d6ac55339a",
+  "reviewed": "2026-12-10"
+ },
+ "3817": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1980",
+     "corrected": "1980 CE (19 July to 3 August)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Moscow, USSR"
+    },
+    "description": {
+     "original": "America skipped the Moscow Olympics over Afghanistan; the traveler watched the half-empty opening ceremony as the Cold War played on fields and sport lost to politics.",
+     "corrected": "From 19 July to 3 August 1980 the Moscow Olympics are held without the United States and some sixty other nations, which boycott over the Soviet invasion of Afghanistan; the USSR tops the medal table."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Boycotted Games",
+  "fit": "minor",
+  "notes": "Serves its era. 'Sixty-five nations out' hedged to the range of counts; 'the doves' removed as unverified; 'the Soviets won everything unopposed' corrected (East Germany and others competed strongly); 'half the world missing' softened; the traveler at the opening replaced by an American athlete who stayed home. YAML pass: date annotated with the Games, region narrowed to Moscow, short description rewritten in the third person.",
+  "check": [
+   "Number of boycotting nations (counts range from about 60 to 66)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an American rower who made the team and stayed home: the years of training, the vote, the opening ceremony on a neighbour's television, the medal that never came; the traveler and the 'Los Angeles would return the favor' ending replaced.",
+  "original_sha256": "74f1cfca58b9630ddd3fd0ce772d706d05abf849bd8dcd81ee943d5b832ad8b5",
+  "reviewed": "2026-12-10"
+ },
+ "3818": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1980",
+     "corrected": "1980 CE (strike from 14 August; agreement 31 August; union founded 17 September)"
+    },
+    "region": {
+     "original": "Poland",
+     "corrected": "Lenin Shipyard, Gdańsk, Poland"
+    },
+    "description": {
+     "original": "Polish workers founded Solidarity in the Gdansk shipyard; the traveler breathed welding smoke and singing as ten million members widened the crack that would split the bloc.",
+     "corrected": "In August 1980 a strike at the Lenin Shipyard in Gdańsk, led by Lech Wałęsa, wins the Gdańsk Agreement; Solidarity, the first independent union in the Soviet bloc, is founded on 17 September with about ten million members to come."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Solidarity",
+  "fit": "minor",
+  "notes": "Serves its era. 'With a union charter in his pocket' removed as unsupported; 'ten million members' hedged to nine to ten million; 'nine years later it split the bloc open' kept as the 1989 elections; the traveler is replaced by a shipyard welder. YAML pass: date annotated with strike, agreement and founding, region narrowed to the Lenin Shipyard, Gdańsk, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a shipyard welder who stays inside through the strike: the flowers on the gate, the Mass, the demands on plywood boards, the signing with a big souvenir pen; the traveler and the closing moral replaced.",
+  "original_sha256": "cc89872ca6509ae1adfe21a7d3113c26ebfd07d91cc7b24362ae4d70dca7cc62",
+  "reviewed": "2026-12-10"
+ },
+ "3819": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1980",
+     "corrected": "1980 CE (8 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "The Dakota, New York City, USA"
+    },
+    "description": {
+     "original": "John Lennon was shot outside the Dakota; the traveler stood in Central Park at midnight as thousands sang \"Imagine\" in the cold for the dreamer of peace.",
+     "corrected": "On the night of 8 December 1980 John Lennon is shot dead outside the Dakota in New York by Mark David Chapman; crowds gather in grief, and on 14 December millions observe ten minutes of silence."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Imagine, Silenced",
+  "fit": "minor",
+  "notes": "Serves its era. Four of five shots struck him; 'Central Park filled by midnight' corrected (crowds gathered outside the Dakota that night; the large Central Park gathering was the vigil of 14 December); the traveler two blocks away replaced by a hospital nurse. YAML pass: date annotated, region narrowed to the Dakota, New York City, short description rewritten in the third person.",
+  "check": [
+   "Exact time of death (11:07 or 11:15 p.m. are both given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Roosevelt Hospital nurse leaving her shift as the news spreads: the police car at the emergency doors, the doctors' faces, a radio in the lobby, the crowd at the Dakota on her walk home; the traveler and the repeated 'imagine' ending replaced.",
+  "original_sha256": "e50290de5cdde9d6dad80d75273e75a6ca5d0cb64365bf01a51dbb6dae439383",
+  "reviewed": "2026-12-10"
+ },
+ "3820": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1981",
+     "corrected": "1981 CE (released 20 January; home 25 January)"
+    },
+    "region": {
+     "original": "Iran",
+     "corrected": "Tehran, Algiers, Wiesbaden (West Germany) and Newburgh, New York, USA"
+    },
+    "description": {
+     "original": "After 444 days the hostages flew home to yellow ribbons; the traveler watched families sprint across the tarmac as a nation exhaled in pure joy.",
+     "corrected": "On 20 January 1981, minutes after Ronald Reagan's inauguration, the fifty-two American hostages leave Tehran under the Algiers Accords; after Algiers and Wiesbaden they reach their families in New York on 25 January."
+    }
+   },
+   "reason": "Region corrected from 'Iran' alone to the route home (Tehran, Algiers, Wiesbaden, Newburgh); date annotated with release and homecoming; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Hostages Come Home",
+  "fit": "minor",
+  "notes": "Serves its era. 'Timed to spite Carter' hedged as a debated motive; the homecoming placed correctly at Stewart airport after Algiers and Wiesbaden; 'blindfolded, beaten, paraded' kept with reported abuses; the traveler at the airbase replaced by a hostage's daughter; the 'pure joy' ending softened. YAML pass: date annotated with release and homecoming, region corrected from 'Iran' to Tehran, Algiers, Wiesbaden and Newburgh, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a hostage's teenage daughter meeting her father at Stewart airport: the cold, the waiting, the thinner man who comes down the stairs, the ribbons on the fence; the traveler and the 'tears were pure joy' ending replaced.",
+  "original_sha256": "3dc86fc806ea0c3330cc4e87b57f4612242d9f0afdd69305a926c338be5cfd84",
+  "reviewed": "2026-12-10"
+ },
+ "3821": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1981",
+     "corrected": "1981 CE (launched 12 April; landed 14 April)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Kennedy Space Center, Florida, USA (landed at Edwards, California)"
+    },
+    "description": {
+     "original": "Columbia flew as the first reusable spaceship; the traveler felt the launch roar like a second heart as humanity got a thirty-year pickup truck to the stars.",
+     "corrected": "On 12 April 1981 the Space Shuttle Columbia, flown by John Young and Robert Crippen, makes the first orbital flight of a reusable spacecraft and lands two days later in California; the shuttle flies until 2011."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Reusable Rocket",
+  "fit": "minor",
+  "notes": "Serves its era. 'First reusable spaceship' qualified for orbit (the X-15 was reused suborbitally) and the expendable tank noted; 'thirty years' kept (1981 to 2011); 'teachers and senators flown' kept; the traveler on the causeway replaced by a local motel owner. YAML pass: date annotated with launch and landing, region narrowed to Kennedy Space Center, Florida, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Titusville motel owner who has watched since the Apollo years: the lean years after Apollo, the full rooms again, the strange new craft, the sound that arrives late; the traveler and the 'pickup truck' ending replaced.",
+  "original_sha256": "5f0888dc690fe632df0db0546149ce7398aafa5110c12735fe1eccaba13dce63",
+  "reviewed": "2026-12-10"
+ },
+ "3822": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1981",
+     "corrected": "1981 CE (CDC report 5 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Los Angeles, New York and San Francisco, USA (CDC report from Atlanta)"
+    },
+    "description": {
+     "original": "Doctors named a mysterious killer that became AIDS; the traveler walked San Francisco's Castro as posters multiplied and friends vanished — and the dying taught the living to fight.",
+     "corrected": "On 5 June 1981 a CDC report describes five young gay men in Los Angeles with a rare pneumonia, the first official notice of the disease named AIDS in 1982; the virus itself had spread unseen for decades."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "A New Plague",
+  "fit": "minor",
+  "notes": "Serves its era. 'The CDC's little bulletin noted it first' is accurate for official notice but the virus is older (now dated); the traveler walking the Castro replaced by a Castro waiter; 'the world was slow to name it' kept with the 1982 naming; the patient zero myth noted as false. YAML pass: date annotated, region narrowed to Los Angeles with New York and San Francisco, short description rewritten in the third person.",
+  "check": [
+   "Global death toll (UNAIDS estimates of about 40 to 42 million by the early 2020s)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Castro waiter over the first years: the clipping on the bulletin board, the friends who grow thin, the empty shifts, the candles and the anger; the traveler and the 'dying taught the living' ending replaced.",
+  "original_sha256": "e3e4015831e9bfa5492e28ecdea0cda6e906f946fad77c21539293b73dc34b83",
+  "reviewed": "2026-12-10"
+ },
+ "3823": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1981",
+     "corrected": "1981 CE (29 July)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "St Paul's Cathedral, London, UK"
+    },
+    "description": {
+     "original": "Charles wed Diana before a billion viewers; the traveler stood in the hopeful crowds outside St. Paul's on the July morning the world believed in princesses.",
+     "corrected": "On 29 July 1981 Prince Charles marries Lady Diana Spencer at St Paul's Cathedral before an estimated 750 million television viewers, in a year of recession and riots in Britain."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Fairy-Tale Wedding",
+  "fit": "minor",
+  "notes": "Serves its era. 'A billion watching' hedged to the usual estimate of about 750 million; 'It wasn't. We know that now' kept as hindsight; recession and riots added; the traveler in the crowds replaced by a Sheffield steelworker's wife at a street party. YAML pass: date annotated, region narrowed to St Paul's Cathedral, London, short description rewritten in the third person.",
+  "check": [
+   "Global television audience (about 750 million is the usual figure; up to a billion is sometimes claimed)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Sheffield steelworker's wife at a street party in a hard year: bunting on the terrace, a husband out of work, the dress on a hired television, the riots in the news that same month; the traveler and the 'believed in princesses' ending replaced.",
+  "original_sha256": "801d07b4ea191b651977d7ddce65c620259e80701099d771a6a253b378f72733",
+  "reviewed": "2026-12-10"
+ },
+ "3824": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1981",
+     "corrected": "1981 CE (1 August, 12:01 a.m.)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York and New Jersey, USA (by satellite to US cable systems)"
+    },
+    "description": {
+     "original": "MTV launched playing videos all day; the traveler watched in a bar as pop went visual and the world started listening to music with its eyes.",
+     "corrected": "At 12:01 a.m. on 1 August 1981 MTV begins broadcasting with the Buggles' Video Killed the Radio Star, launching a twenty-four-hour music video channel that changes how pop music is made and sold."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "I Want My MTV",
+  "fit": "minor",
+  "notes": "Serves its era. The 'I Want My MTV' slogan dates from 1982 (noted); 'made stars overnight and broke them by lunch' kept as a teenager's view; the near-exclusion of Black artists added; the traveler in a bar replaced by a suburban teenager. YAML pass: date annotated with the launch time, region narrowed to New York and New Jersey, short description rewritten in the third person.",
+  "check": [
+   "Number of households reached at launch (figures from about 1.5 to 2.5 million are given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a suburban teenager watching the new channel through a long summer night: the cable box, the VJs, the songs from England, the parents' puzzlement; the traveler and the 'listening with our eyes' ending replaced.",
+  "original_sha256": "5ee47ac6c4090ecdc02cf32d6fa5f8a6a27f717ceb80f760ef3e9b0ee26f6370",
+  "reviewed": "2026-12-10"
+ },
+ "3825": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1981",
+     "corrected": "1981 CE (announced 12 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Boca Raton, Florida, USA (announced in New York)"
+    },
+    "description": {
+     "original": "IBM's PC legitimized the personal computer; the traveler watched nervous suits and thrilled hackers as offices digitized by the million and computing grew up.",
+     "corrected": "On 12 August 1981 IBM announces its Personal Computer, built in Boca Raton with outside parts and Microsoft's DOS; its open design makes it the business standard and spawns a market of clones."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Blue Box",
+  "fit": "minor",
+  "notes": "Serves its era. 'I was at the launch; the suits were nervous, the hackers thrilled' kept as a team member's view; 'offices digitized by the million' moved to the years after; 'Microsoft rode it to the stars' made precise; the traveler is replaced by a Boca Raton engineer. The title's 'blue box' refers to Big Blue, not the phone-hacking device of the same name. YAML pass: date annotated, region narrowed to Boca Raton, Florida, and New York, short description rewritten in the third person.",
+  "check": [
+   "Venue of the announcement (the Waldorf-Astoria in New York is usually given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a member of the Boca Raton team: the year of secret work in a warehouse, the parts bought from outside, the dress code, and a doubt about what they had given away; the traveler and the 'computing grew up' ending replaced.",
+  "original_sha256": "a769b6086e8cc79210da70e567e9f8a7fba0354ad6a8377fff3fa27f1becd0db",
+  "reviewed": "2026-12-10"
+ },
+ "3826": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1982",
+     "corrected": "1982 CE (2 April to 14 June)"
+    },
+    "region": {
+     "original": "South Atlantic",
+     "corrected": "Falkland Islands and South Georgia, South Atlantic"
+    },
+    "description": {
+     "original": "Britain and Argentina fought over the windswept Falklands; the traveler covered it from a press ship in gunmetal seas as the empire fought its last colonial war.",
+     "corrected": "On 2 April 1982 Argentina invades the Falkland Islands; a British task force retakes them, and Argentina surrenders on 14 June after a war that kills 649 Argentines, 255 Britons and three islanders."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Falklands",
+  "fit": "minor",
+  "notes": "Serves its era. 'The empire's last colonial war' given as a debated claim; 'fought over sheep farms and pride' kept as one view; casualty figures and the Belgrano controversy added; the traveler on a press ship replaced by an islander held at Goose Green, where the settlement's people were confined in the community hall during the occupation. YAML pass: date annotated with invasion and surrender, region narrowed to the Falkland Islands and South Georgia, short description rewritten in the third person.",
+  "check": [
+   "Number of Goose Green residents held in the community hall (about 114 is usually given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an islander at Goose Green held with her neighbours in the community hall: the young Argentine conscripts, the cold, the battle outside, the British paratroopers at the door; the traveler and the 'eight thousand miles from home' ending replaced.",
+  "original_sha256": "5fee7db290bc2a54ba4853abc663abb4f8409f403a2f605089ceadbc7a181189",
+  "reviewed": "2026-12-10"
+ },
+ "3827": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1982",
+     "corrected": "1982 CE (11 June; Cannes premiere in May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Los Angeles area, California, USA"
+    },
+    "description": {
+     "original": "E.T. melted hearts worldwide; the traveler wept in a theater of children as bicycles flew across the moon and childhood believed in magic again.",
+     "corrected": "On 11 June 1982 Steven Spielberg's E.T. the Extra-Terrestrial opens, the story of a lonely suburban boy who hides a lost alien; it becomes the highest-earning film to date."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Phone Home",
+  "fit": "minor",
+  "notes": "Serves its era. 'Melted every heart on earth' softened; 'childhood believed in magic again' replaced; the divorce theme added; the traveler in a theatre full of children replaced by a divorced father on his weekend. YAML pass: date annotated, region narrowed to the Los Angeles area, California, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a divorced father on his weekend with his children: the long line, the house on screen with no father in it, his son's hand, the drive back to their mother's; the traveler and the 'magic again' ending replaced.",
+  "original_sha256": "899f6f34ed4a39489ab774637ab5fc528adbe3efa2ccc4e4e135762ff66236cd",
+  "reviewed": "2026-12-10"
+ },
+ "3828": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1982",
+     "corrected": "1982 CE (25 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "Blade Runner's rainy neon future divided critics and invented cyberpunk; the traveler sat in a half-empty theater watching the most influential sci-fi film ever flop — then not.",
+     "corrected": "On 25 June 1982 Ridley Scott's Blade Runner, adapted from Philip K. Dick, opens to poor box office; its rain-soaked, neon Los Angeles of 2019 later makes it one of the most influential science fiction films."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Rain and Neon",
+  "fit": "minor",
+  "notes": "Serves its era. 'Invented cyberpunk' corrected (Gibson's stories were contemporary); 'the most influential sci-fi film ever' hedged as opinion; 'it flopped, then it didn't' kept with its later reputation; the traveler is replaced by a student. YAML pass: date annotated, region narrowed to Los Angeles, short description rewritten in the third person.",
+  "check": [
+   "US opening box office and budget (figures vary by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Los Angeles college student at an opening-weekend screening: the dry June evening outside, the rain inside, the replicant's last speech, the walk out into the real city; the traveler and the 'living in it now' ending replaced.",
+  "original_sha256": "6d2aaae26d23b68ccbf288e567448ed66df3342eb2112bda9e93c072a402f0b5",
+  "reviewed": "2026-12-10"
+ },
+ "3829": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1982",
+     "corrected": "1982 CE (1 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Walt Disney World, near Orlando, Florida, USA"
+    },
+    "description": {
+     "original": "Epcot opened with corporate pavilions and a geodesic sphere; the traveler ate around the \"world\" in an afternoon as the sponsored future turned out to be prophecy.",
+     "corrected": "On 1 October 1982 EPCOT Center opens at Walt Disney World, with corporate-sponsored Future World pavilions around the Spaceship Earth sphere and a World Showcase of national pavilions."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Future, Sponsored",
+  "fit": "minor",
+  "notes": "Serves its era. 'The future, sponsored by Exxon' kept (Exxon sponsored Universe of Energy); 'the joke was prophecy' replaced with the park's later history; the original EPCOT city plan added; the traveler is replaced by a retired teacher. YAML pass: date annotated, region narrowed to Walt Disney World near Orlando, Florida, short description rewritten in the third person.",
+  "check": [
+   "Total construction cost (estimates from about 800 million to over a billion dollars)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired teacher who saw the nineteen thirty-nine World's Fair as a girl: the sphere, the sponsors' names, the dinner in pretend France, and her thought about whose tomorrow it is; the traveler and the 'prophecy' ending replaced.",
+  "original_sha256": "ce64fefeb0cab90e45d2769ba7a2884fda4624369e20a8ccce3c5891d942dc39",
+  "reviewed": "2026-12-10"
+ },
+ "3830": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1982",
+     "corrected": "1982 CE (30 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "Michael Jackson's Thriller became the best-selling album of all time; the traveler levitated at a New York listening party when the bassline hit.",
+     "corrected": "On 30 November 1982 Michael Jackson releases Thriller, produced by Quincy Jones; seven top-ten singles and its videos make it widely reported as the best-selling album of all time."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Thriller",
+  "fit": "minor",
+  "notes": "Serves its era. 'Forty million and counting' updated to a hedged range; 'the best-selling album of all time' kept as the usual claim, hedged; the moonwalk dated to May 1983; the traveler at a New York listening party replaced by a record-store clerk in Gary, Indiana, Jackson's birthplace. YAML pass: date annotated, region narrowed to Los Angeles, short description rewritten in the third person.",
+  "check": [
+   "Worldwide sales (estimates range from about 50 to 70 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a record-store clerk in Gary, Indiana, Jackson's home town: the boxes that come in and go out, customers of every kind, the night of the moonwalk on television; the traveler and the 'beating heart' ending replaced.",
+  "original_sha256": "06ec77afbe61a66f2a4a1d9311a7703a2767a06663c71f698a4bbee1a6263136",
+  "reviewed": "2026-12-10"
+ },
+ "3831": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1982",
+     "corrected": "1982 to 1983 CE (implanted 1 to 2 December 1982; Clark died 23 March 1983)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Salt Lake City, Utah, USA"
+    },
+    "description": {
+     "original": "A permanent artificial heart beat inside Barney Clark's chest for 112 days; the traveler stood outside the hospital as the soul's seat got a warranty.",
+     "corrected": "On 2 December 1982 surgeons in Salt Lake City implant the Jarvik-7 artificial heart in Barney Clark, the first intended as permanent; he lives 112 days, amid fierce debate over medical ethics."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "A Heart of Plastic",
+  "fit": "minor",
+  "notes": "Serves its era. 'A permanent artificial heart' kept as accurate for intent, with the 1969 temporary implant added; 'came with a warranty' replaced; Clark's complications and the FDA's 1990 withdrawal added; the traveler outside the hospital replaced by an ICU nurse. YAML pass: date annotated with the implant and his death, region narrowed to Salt Lake City, Utah, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an ICU nurse on the case: the sound of the air pump, the tubes through the skin, the wife reading to him, the reporters downstairs, and what he said; the traveler and the 'warranty' ending replaced.",
+  "original_sha256": "1377160d4504b7fa136b1d70e5b452bf5d2033cc09705444907c729b0cb3d55c",
+  "reviewed": "2026-12-10"
+ },
+ "3832": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1983",
+     "corrected": "1983 CE (announced 19 January; shipping from mid-year)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cupertino, California, USA"
+    },
+    "description": {
+     "original": "Apple's Lisa brought the mouse to offices; the traveler pushed the little gray box around in Cupertino as pointing began replacing typing.",
+     "corrected": "On 19 January 1983 Apple announces the Lisa, a $9,995 business computer with a mouse and graphical desktop drawn partly from Xerox PARC; it fails in sales, but its ideas pass to the Macintosh."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "The Mouse Goes Mainstream",
+  "fit": "minor",
+  "notes": "Serves its era. The Lisa did not bring the mouse to offices first (Xerox Star, 1981) and is noted; 'the Lisa flopped, too dear' kept; 'the mouse won' moved to the years after; the traveler demoing it in Cupertino replaced by an office manager at a dealer. YAML pass: date annotated with announcement and shipping, region narrowed to Cupertino, California, short description rewritten in the third person.",
+  "check": [
+   "Number of Lisa units sold (accounts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a law-firm office manager trying a Lisa at a dealer: the little box on a cord, the pictures of folders, the trash can, the price that ends it; the traveler and 'your hand extended' ending replaced.",
+  "original_sha256": "5ec0f8bff5c817edc4bec28819c3b4b07ec229082af907d8ac111be0f800ed5a",
+  "reviewed": "2026-12-10"
+ },
+ "3833": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1983",
+     "corrected": "1983 CE (23 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "The White House, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Reagan proposed space-based missile shields; the traveler watched Washington split between thrilled hawks and aghast scientists as the arms race threatened orbit.",
+     "corrected": "On 23 March 1983 Ronald Reagan proposes a defence to destroy Soviet missiles in flight, launched in 1984 as the Strategic Defense Initiative and mocked as Star Wars; its role in ending the Cold War is debated."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3794-3833 (delegated run)"
+  },
+  "title": "Shields in Space",
+  "fit": "minor",
+  "notes": "Serves its era. 'Lasers and mirrors in orbit' changed, as the speech named no technology; 'some say that spending ended the Cold War' kept as a disputed view and the counter-view given; 'it never quite worked' made precise; the traveler is replaced by a physicist watching the speech. YAML pass: date annotated, region narrowed to the White House, Washington, D.C., short description rewritten in the third person.",
+  "check": [
+   "Origin of the 'Star Wars' nickname (usually credited to Senator Edward Kennedy on 24 March 1983)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Washington physicist watching the address: the hope in the President's voice, the arithmetic of decoys and lasers, the colleagues phoning one another, and the fear and wish he holds at once; the traveler and 'ended the Cold War' ending replaced.",
+  "original_sha256": "694d219d3ddeb27d318841368729b9b58509d48ca668b500b22253e6903aad42",
+  "reviewed": "2026-12-10"
  }
 }
