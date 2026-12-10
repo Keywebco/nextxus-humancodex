@@ -6833,5 +6833,1242 @@
   "poem_change": "Rewritten as a Washington physicist watching the address: the hope in the President's voice, the arithmetic of decoys and lasers, the colleagues phoning one another, and the fear and wish he holds at once; the traveler and 'ended the Cold War' ending replaced.",
   "original_sha256": "694d219d3ddeb27d318841368729b9b58509d48ca668b500b22253e6903aad42",
   "reviewed": "2026-12-10"
+ },
+ "3834": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1983",
+     "corrected": "1983 CE (launched 18 June; landed 24 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Kennedy Space Center, Florida, USA (landing at Edwards Air Force Base, California)"
+    },
+    "description": {
+     "original": "Sally Ride became America's first woman in space aboard Challenger; the traveler heard history's edge in the launch roar as she proved the stars don't check chromosomes.",
+     "corrected": "On 18 June 1983 Challenger lifts off on mission STS-7 carrying the physicist Sally Ride, the first American woman in space, who works the shuttle's robot arm and later spends years drawing girls into science."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Sally Rides",
+  "fit": "minor",
+  "notes": "Serves its era. The traveler is replaced by a schoolgirl at her classroom television; 'came home a hero' and the closing line kept in spirit but tied to Ride's own reluctance to be a symbol; the robot arm work is described accurately as releasing and recapturing the German SPAS platform. YAML pass: date annotated with launch and landing, region narrowed to Kennedy Space Center, short description rewritten in the third person.",
+  "check": [
+   "Exact wording of the press questions put to Ride before the flight (accounts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a schoolgirl watching STS-7 on a classroom television: the countdown, the reporters' questions, the robot arm, the T-shirts; the traveler and the chromosome line replaced.",
+  "original_sha256": "1591b8771dd5280744cca1e04b3727cffc3cf98002acd649090b477bcf9afc30",
+  "reviewed": "2026-12-10"
+ },
+ "3835": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1983",
+     "corrected": "1983 CE (1 September local time; 31 August in Greenwich time)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Sea of Japan near Moneron Island, off Sakhalin, USSR"
+    },
+    "description": {
+     "original": "The Soviets shot down Korean Air Lines Flight 007, killing 269; the traveler heard the news in Tokyo as disbelief curdled to horror in the Cold War's hottest autumn.",
+     "corrected": "On 1 September 1983 a Soviet interceptor shoots down Korean Air Lines Flight 007 after it strays over Sakhalin, killing all 269 aboard; Moscow denies it, then admits it, and a navigation error is the likely cause."
+    }
+   },
+   "reason": "Region corrected from 'USSR' to the sea near Moneron Island off Sakhalin; date annotated with the time-zone difference; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Lost Airliner",
+  "fit": "minor",
+  "notes": "Serves its era. 'The Soviets lied, then admitted' made precise (denial, then admission on 6 September with the spy-plane claim); 'the Cold War's hottest autumn in twenty years' softened; navigation error as the likely cause stated, with spy theories hedged. The traveler in Tokyo is replaced by a Hokkaido fisherman (wreckage and remains washed ashore on Hokkaido). YAML pass: date annotated with the time-zone note, region corrected from 'USSR' to the sea near Moneron Island off Sakhalin, short description rewritten in the third person.",
+  "check": [
+   "Exact local time of the missile strike (about 3:26 a.m. Sakhalin time is commonly given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Hokkaido fisherman who finds debris on the beach and hears two governments argue on the radio; the traveler and 'trigger-happy empire' replaced with a quieter, grieving view.",
+  "original_sha256": "373dbd892eb87f294ffcbe2344c039453662e49f97d470ae0bffc0b08095ef93",
+  "reviewed": "2026-12-10"
+ },
+ "3836": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1983",
+     "corrected": "1983 CE (landing 25 October; hostilities declared over in early November)"
+    },
+    "region": {
+     "original": "Caribbean",
+     "corrected": "Grenada (St George's and Point Salines)"
+    },
+    "description": {
+     "original": "America invaded tiny Grenada in the Cold War's smallest war; the traveler landed with the press corps as students waved and the island went back to nutmeg and beaches.",
+     "corrected": "On 25 October 1983 US and Caribbean forces invade Grenada after the murder of Maurice Bishop, citing American medical students; nineteen Americans and about seventy Grenadians and Cubans die, and the UN General Assembly deplores it."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Grenada Invasion",
+  "fit": "minor",
+  "notes": "Serves its era. Population corrected from 100,000 to about 90,000; 'nine days' replaced with the disputed length of the fighting; the traveler 'landed with the press corps' removed (reporters were barred for two days); Grenadian and Cuban dead and the hospital bombing added; 'history barely noticed' removed. YAML pass: date annotated, region narrowed from 'Caribbean' to Grenada (St George's and Point Salines), short description rewritten in the third person.",
+  "check": [
+   "Exact Cuban and Grenadian death counts (sources give 24 to 25 Cubans and about 45 Grenadians)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an older Grenadian woman who mourns Bishop, fears the soldiers who killed him, and watches the helicopters with mixed relief; the traveler and the nutmeg-and-beaches ending replaced.",
+  "original_sha256": "4cbc5c39dcbefe257063a6c0357950f4649fb789d912c50a65393d89a70fec86",
+  "reviewed": "2026-12-10"
+ },
+ "3837": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1983",
+     "corrected": "1983 CE (about 7 to 11 November)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "NATO Western Europe and Soviet forces in East Germany and Poland"
+    },
+    "description": {
+     "original": "NATO's Able Archer war game nearly triggered real Soviet retaliation; the traveler read the declassified files years later with cold hands — the closest call nobody knew.",
+     "corrected": "In November 1983 NATO's Able Archer command-post exercise alarms Soviet intelligence, and some Soviet units reportedly go on higher alert; historians still disagree on how close the world came to war."
+    }
+   },
+   "reason": "Region narrowed from 'Europe' to NATO Europe and Soviet forces in East Germany and Poland; date annotated; short description rewritten in the third person with the historians' dispute stated.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Scare",
+  "fit": "misfit",
+  "notes": "MISFIT in the original, fixed by rewriting the poem: the poem stated as fact that missiles were readied, bombers fueled and 'we were minutes from the end', and that nobody in the West knew. How dangerous Able Archer was is a live dispute; Western intelligence learned of Soviet alarm through Gordievsky within months; reports concern heightened readiness of some air units, not fuelled bombers on the edge of launch. The new poem gives a period voice inside the uncertainty. YAML pass: date annotated (about 7 to 11 November), region narrowed to NATO Europe and Soviet forces in East Germany and Poland, short description rewritten in the third person with the dispute stated.",
+  "check": [
+   "Exact start date of Able Archer 83 (some sources give 2 November, most give 7 November)",
+   "Which Soviet units were placed on higher readiness and how far (the 1990 PFIAB review and later studies differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Soviet radar officer in East Germany who watches strange NATO traffic, waits through the night, and never learns how close or far it was; the traveler, the declassified files and the 'minutes from the end' claim replaced.",
+  "original_sha256": "e03f4901e384d774928d39ec829a2733a02212d04aee2296325c2f98f13b403e",
+  "reviewed": "2026-12-10"
+ },
+ "3838": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1984",
+     "corrected": "1984 CE (22 January)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Tampa Stadium, Florida, USA (CBS national broadcast)"
+    },
+    "description": {
+     "original": "Apple's \"1984\" ad aired once during the Super Bowl; the traveler watched the stadium gasp as a hammer shattered Big Brother's face and marketing went epic.",
+     "corrected": "On 22 January 1984 Apple's 1984 commercial, directed by Ridley Scott, airs nationally during Super Bowl XVIII: a runner hurls a hammer through Big Brother's screen to announce the Macintosh."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Hammer Throw",
+  "fit": "minor",
+  "notes": "Serves its era. 'I watched it live, the stadium crowd gasping' replaced by a television viewer at home (most of the audience was at home); 'aired once' qualified (the December 1983 Idaho broadcast); 'IBM never saw it coming' removed as unsupported. YAML pass: date annotated (22 January), region narrowed to Tampa Stadium and the CBS broadcast, short description rewritten in the third person.",
+  "check": [
+   "Production cost of the commercial (figures from about 370,000 to 900,000 dollars are quoted)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teenage computer-club boy watching with his father: the grey hall, the hammer, the father's puzzled question, the boy's sense of a dare; the traveler and the 'neither did we' ending replaced.",
+  "original_sha256": "05007e66955444bd965a7d48c2bc489df35bb723080986aa217e1935fa8d054c",
+  "reviewed": "2026-12-10"
+ },
+ "3839": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1984",
+     "corrected": "1984 CE (24 January)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Flint Center, Cupertino, California, USA"
+    },
+    "description": {
+     "original": "The Macintosh's smiling face brought computers to the rest of us; the traveler unboxed one in January as windows, icons, and a mouse won the future if not the market.",
+     "corrected": "On 24 January 1984 Steve Jobs introduces the Apple Macintosh in Cupertino, a $2,495 computer with a mouse, windows and icons that draws on Xerox PARC's work and finds its lasting home in design and publishing."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Hello, Macintosh",
+  "fit": "minor",
+  "notes": "Serves its era. 'Every computer since is just a Mac, refined' replaced by the shared inheritance from Xerox PARC and Windows; 'It won the future' hedged; the traveler 'unboxed one in January' replaced by a designer who buys one later that year (first deliveries were small). YAML pass: date annotated (24 January), region narrowed to the Flint Center in Cupertino, short description rewritten in the third person.",
+  "check": [
+   "Exact wording of the Macintosh's spoken self-introduction at the launch (transcripts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a San Francisco designer who has drawn with ink for years and meets the mouse, MacPaint and the smiling face; the traveler and the 'every computer since' ending replaced.",
+  "original_sha256": "c6d53bdc8e96738b359491f0c3875a92640c2aca6207f326b7b66ef62521bb45",
+  "reviewed": "2026-12-10"
+ },
+ "3840": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1984",
+     "corrected": "1984 CE (album 25 June; film 27 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Minneapolis, Minnesota, USA (tour opened in Detroit on 4 November)"
+    },
+    "description": {
+     "original": "Prince's Purple Rain peaked and pop got its genius; the traveler watched the Detroit tour as five-foot-two of pure voltage bent the laws of physics.",
+     "corrected": "In June 1984 Prince and the Revolution release Purple Rain, with the film following in July; the album holds the top of the US chart for twenty-four weeks and the tour opens in Detroit that November."
+    }
+   },
+   "reason": "Date annotated to separate the June album and July film releases; region corrected from 'USA' to Minneapolis with the Detroit tour opening; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Purple Rain",
+  "fit": "minor",
+  "notes": "Serves its era. 'He played everything, wrote everything' qualified (Purple Rain is credited to the Revolution, and Wendy and Lisa contributed); 'pop got its genius' softened; the traveler at the Detroit show replaced by a local teenager (the tour did open in Detroit on 4 November 1984). YAML pass: date annotated (album 25 June, film 27 July), region narrowed to Minneapolis (recording) with the Detroit tour opening, short description rewritten in the third person.",
+  "check": [
+   "United States sales certification of Purple Rain (thirteen million is often given; check RIAA)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Detroit teenager at Joe Louis Arena on the tour's first night: the borrowed ticket, the smoke, the mother's warning about the record, the final song; the traveler and 'honestly, ever since' replaced.",
+  "original_sha256": "96cb3852269125b31bcd020489e722bf5f64699c31e16179aca90a174c6021d0",
+  "reviewed": "2026-12-10"
+ },
+ "3841": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1984",
+     "corrected": "1984 CE (28 July to 12 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "Los Angeles hosted a sunny, Soviet-free Olympics; the traveler covered Carl Lewis's four golds at a party with half the guests missing, dancing anyway.",
+     "corrected": "From 28 July to 12 August 1984 Los Angeles hosts a privately funded Olympics with a record 140 nations despite a Soviet-led boycott; Carl Lewis wins four golds and the Games end with a large surplus."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Games Go On",
+  "fit": "minor",
+  "notes": "Serves its era. 'Half the world stayed home' corrected: a record 140 nations took part while 14 boycotted; 'the first to do it right' corrected (1932 Los Angeles also reported a surplus; 1984 was the first large modern surplus); the traveler 'covered those Games' replaced by a volunteer driver. YAML pass: date annotated (28 July to 12 August), region narrowed to Los Angeles, short description rewritten in the third person.",
+  "check": [
+   "Exact surplus figure (232.5 million dollars is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a volunteer driver who ferries athletes and watches Lewis and Retton on a television in the parking lot, aware of the empty Eastern lanes; the traveler and the 'half the guests missing' image corrected.",
+  "original_sha256": "b998499c9a8e20715fe3bd4169d021ed642ff43ed2907197a96889697636f3f4",
+  "reviewed": "2026-12-10"
+ },
+ "3842": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1984",
+     "corrected": "1984 CE (31 October; violence to about 3 November)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "New Delhi, India"
+    },
+    "description": {
+     "original": "Indira Gandhi was killed by her own guards; the traveler watched Delhi burn in revenge pogroms as the subcontinent's old demons fed again.",
+     "corrected": "On 31 October 1984 Prime Minister Indira Gandhi is shot by two of her Sikh bodyguards in New Delhi, months after Operation Blue Star; in the days after, mobs kill thousands of Sikhs."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Assassination",
+  "fit": "minor",
+  "notes": "Serves its era. 'The pogrom was pure hate' sharpened to the evidence of organized killing and police inaction; the disputed toll stated; the traveler 'in Delhi that week' replaced by a Sikh schoolteacher whose neighbours hide him. YAML pass: date annotated (31 October, violence to about 3 November), region narrowed to New Delhi, short description rewritten in the third person.",
+  "check": [
+   "Total deaths in the November 1984 violence (official and independent counts differ widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Sikh schoolteacher in east Delhi who cuts his hair to survive while Hindu neighbours hide his family; the traveler and the 'old demons' ending replaced.",
+  "original_sha256": "696729f5528140461dcfa421fa632272ad005a257bbef7033a2520d96cc856a8",
+  "reviewed": "2026-12-10"
+ },
+ "3843": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1984",
+     "corrected": "1984 CE (night of 2 to 3 December)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Bhopal, Madhya Pradesh, India"
+    },
+    "description": {
+     "original": "Gas leaked in Bhopal, killing thousands in their sleep; the traveler walked hospital corridors of the blinded as the world's worst industrial disaster settled for coins.",
+     "corrected": "On the night of 2 to 3 December 1984 methyl isocyanate gas leaks from the Union Carbide plant in Bhopal, killing thousands in the first days and many more over the years; the 1989 settlement is widely called too small."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Poison Cloud",
+  "fit": "minor",
+  "notes": "Serves its era. 'Thousands died that night' kept with the disputed toll given; the sabotage claim and the maintenance explanation both stated; the traveler 'a week later' replaced by a mother from Jayaprakash Nagar; 'coins' replaced by the settlement figure. YAML pass: date annotated (night of 2 to 3 December), region narrowed to Bhopal, Madhya Pradesh, short description rewritten in the third person.",
+  "check": [
+   "Death toll in the first days (estimates range from about 2,250 to more than 8,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a mother waking in a settlement beside the plant: the smell like burning chillies, the run through the dark, the hospital, the later settlement; the traveler and the 'settled cheaper' pun replaced with a quieter ending.",
+  "original_sha256": "55767efabb5f67aa08a7e6870b404c942f5f249d2800d5da755230a6441be508",
+  "reviewed": "2026-12-10"
+ },
+ "3844": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1985",
+     "corrected": "1985 CE (recorded 28 January; released 7 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "A&M Studios, Hollywood, California, USA"
+    },
+    "description": {
+     "original": "Pop stars sang \"We Are the World\" for famine relief; the traveler stood outside the studio as limos arrived and the simplest song fed thousands.",
+     "corrected": "On 28 January 1985 more than forty American pop stars record We Are the World at A&M Studios for famine relief in Africa; the single raises tens of millions of dollars and sets a pattern for celebrity charity."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "We Are the World",
+  "fit": "minor",
+  "notes": "Serves its era. 'Forty-five stars' made 'more than forty' (counts vary with soloists and chorus); 'fed thousands' replaced by the hedged fundraising figure and the debate over aid in Ethiopia; the traveler 'outside A&M Studios' replaced by a studio engineer. YAML pass: date annotated (recorded 28 January, released 7 March), region narrowed to A&M Studios, Hollywood, short description rewritten in the third person.",
+  "check": [
+   "Total sales of the single (claims of about 20 million worldwide circulate; check a reliable source)",
+   "Total funds raised by USA for Africa"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a studio engineer who watches the stars arrive from the awards, the sign on the door, the long night of solo lines; the traveler and the 'cynics scoffed, the hungry ate' ending replaced with a more doubtful view.",
+  "original_sha256": "4d0caffba7318a642bbd6ed86080280ee6794fec4f9b1a34945009f21f8266d4",
+  "reviewed": "2026-12-10"
+ },
+ "3845": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1985",
+     "corrected": "1985 CE (11 March)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Moscow, USSR"
+    },
+    "description": {
+     "original": "A young reformer took the Kremlin with glasnost and perestroika; the traveler watched the un-Soviet candor of the man who meant to save the system and ended it.",
+     "corrected": "On 11 March 1985 Mikhail Gorbachev, aged fifty-four, becomes Soviet leader; his later reforms of glasnost and perestroika, meant to renew socialism, help end the Cold War and, unintentionally, the Soviet Union."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Gorbachev",
+  "fit": "minor",
+  "notes": "Serves its era. 'Glasnost, perestroika' at his accession dated (the slogans came mainly from 1986); 'his first press conferences' replaced, since he took office without one, by his walkabouts and television appearances; 'the most consequential accident in modern history' hedged as a live debate; the birthmark simile kept in the new poem in plainer words. YAML pass: date annotated (11 March), region narrowed to Moscow, short description rewritten in the third person.",
+  "check": [
+   "Source of Gromyko's 'nice smile but iron teeth' remark (reported second-hand)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Moscow factory worker who has buried three leaders in three years and watches the new one talk without paper; the traveler and the 'consequential accident' ending replaced.",
+  "original_sha256": "e5bd556ed23c6592085a7169f4294acfdda7e6c0ca90e4877809410c51d14392",
+  "reviewed": "2026-12-10"
+ },
+ "3846": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1985",
+     "corrected": "1985 CE (published 16 May)"
+    },
+    "region": {
+     "original": "Antarctica",
+     "corrected": "Halley Bay, Antarctica (British Antarctic Survey, Cambridge)"
+    },
+    "description": {
+     "original": "Scientists found a hole in the ozone; the traveler read the wound-like graphs as the world actually acted — banning CFCs and proving we can fix what we break.",
+     "corrected": "On 16 May 1985 British Antarctic Survey scientists report in Nature a deep seasonal loss of ozone over Antarctica, leading to the Montreal Protocol of 1987 and a slow recovery still under way."
+    }
+   },
+   "reason": "Region narrowed to Halley Bay with the British Antarctic Survey; date annotated with the Nature publication; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Hole in the Sky",
+  "fit": "minor",
+  "notes": "Serves its era. 'The one environmental crisis humanity fixed' hedged (recovery is projected for about the 2060s and still under way); 'the hole slowly healing' qualified; the traveler reading the paper in a library replaced by a Halley Bay observer; 'British scientists found it' credited by name. YAML pass: date annotated (published 16 May), region narrowed to Halley Bay, Antarctica, short description rewritten in the third person.",
+  "check": [
+   "Projected recovery date for the Antarctic ozone hole (the 2022 WMO assessment gives about 2066)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Halley Bay scientist checking the Dobson instrument and doubting his own figures before believing them; the traveler and the 'when we decide to' ending replaced.",
+  "original_sha256": "55a6b70d950ab437ad6e3eba0a4599fd9e85eb12a31993bf6ece592b94db08f6",
+  "reviewed": "2026-12-10"
+ },
+ "3847": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1985",
+     "corrected": "1985 CE (3 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Hollywood, California, USA (Universal Studios)"
+    },
+    "description": {
+     "original": "A DeLorean hit eighty-eight miles per hour and time travel went mainstream; the traveler roared with the opening-weekend crowd at the clock tower as nostalgia met physics.",
+     "corrected": "On 3 July 1985 Back to the Future opens: Robert Zemeckis's comedy sends Marty McFly back to 1955 in a DeLorean time machine and becomes the top-earning US film of the year."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Back to the Future",
+  "fit": "minor",
+  "notes": "Serves its era. The traveler at the opening weekend replaced by a father who was himself a teenager in 1955; 'Zemeckis bottled nostalgia and physics' kept in spirit; 'every adult wanted a redo' used as the poem's theme. YAML pass: date annotated (3 July), region narrowed to Hollywood (Universal Studios), short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a father who was a teenager in 1955 and sees his own town through his son's laughter; the traveler and the 'Great Scott' ending replaced.",
+  "original_sha256": "7767d8164c2a707b54d198d71a834b61e62650fd229d9a815b9535b3de3c3e42",
+  "reviewed": "2026-12-10"
+ },
+ "3848": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1985",
+     "corrected": "1985 CE (13 July)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "Wembley Stadium, London, UK, and JFK Stadium, Philadelphia, USA"
+    },
+    "description": {
+     "original": "Two stadiums, one cause — Live Aid fed the hungry; the traveler stood among 72,000 Wembley voices as Freddie Mercury commanded like a general of joy.",
+     "corrected": "On 13 July 1985 Live Aid links concerts at Wembley and Philadelphia for Ethiopian famine relief; Queen's set is long remembered, and the money raised and its use are still debated."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Live Aid",
+  "fit": "minor",
+  "notes": "Serves its era. '127 million dollars' replaced by the hedged total and a note that figures vary; 'beamed it to a billion' hedged as an unverifiable estimate; 'proof that a guitar can be a bread truck' softened by the aid-diversion debate; the traveler replaced by a nurse in the crowd. YAML pass: date annotated (13 July), region narrowed to Wembley Stadium, London, and JFK Stadium, Philadelphia, short description rewritten in the third person.",
+  "check": [
+   "Philadelphia attendance (about 89,000 to 100,000 in different sources)",
+   "Total raised by Band Aid and Live Aid"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Leeds nurse in the Wembley crowd: the heat, Geldof's swearing, Queen's twenty minutes, the money she gives by telephone; the traveler and the bread-truck line replaced.",
+  "original_sha256": "c28f892b9e48d04fbc7e2774672edfec507cbcb5fd9527afa1c6d5dd7fc8e5b9",
+  "reviewed": "2026-12-10"
+ },
+ "3849": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "It's-a Me, Mario",
+     "corrected": "Super Mario Bros."
+    },
+    "date": {
+     "original": "September 1985",
+     "corrected": "1985 CE (13 September in Japan; North America from October)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Kyoto, Japan (Nintendo)"
+    },
+    "description": {
+     "original": "Super Mario Bros. revived video games; the traveler played 1-1 in a Tokyo arcade as a red-overalled plumber became the most famous fictional character on earth.",
+     "corrected": "On 13 September 1985 Nintendo releases Super Mario Bros. in Japan for the Famicom; with the Nintendo Entertainment System it helps revive the North American home game market and makes Mario a global mascot."
+    }
+   },
+   "reason": "Retitled from 'It's-a Me, Mario' (a 1990s catchphrase) to Super Mario Bros.; date annotated; region narrowed to Kyoto; short description rewritten in the third person (home console, not arcade).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Super Mario Bros.",
+  "fit": "minor",
+  "notes": "Serves its era, with fixes. The original title 'It's-a Me, Mario' used a catchphrase that dates from the 1990s (the 1985 game has no voice), so the entry is retitled Super Mario Bros.; 'I played it in a Tokyo arcade' corrected, since it was a home console game for the Famicom; 'jumped over the video game crash' qualified (the crash was North American); 'revived the industry single-handedly' and 'most famous fictional character on earth' hedged. YAML pass: title, date (13 September), region (Kyoto, Japan) and short description corrected.",
+  "check": [
+   "North American release date of the game (October 1985 with the NES test launch is usual)",
+   "The 1990 survey comparing Mario's and Mickey Mouse's recognition"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tokyo child who plays the Famicom cartridge at home, learns World 1-1 by failing, and hums Kondo's tune; the traveler, the arcade and the catchphrase removed.",
+  "original_sha256": "17d8cbd3c6319c3236f7bc21a3bba74ada1eeaffa6b700072708c29d0bdde9a6",
+  "reviewed": "2026-12-10"
+ },
+ "3850": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1986",
+     "corrected": "1986 CE (28 January, 11:39 a.m. Eastern)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Kennedy Space Center, Florida, USA"
+    },
+    "description": {
+     "original": "The shuttle broke apart on live TV, killing seven including a teacher; the traveler watched from the press site as the sky said no and the nation's heart broke with it.",
+     "corrected": "On 28 January 1986 the shuttle Challenger breaks apart seventy-three seconds after launch, killing seven, including the teacher Christa McAuliffe; a failed O-ring seal in the cold is the cause."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Challenger",
+  "fit": "minor",
+  "notes": "Serves its era. 'Gone on live TV' qualified (most viewers saw it on replay; CNN and NASA's classroom feed carried it live); the O-ring cause and the engineers' warning added; 'because they would have wanted it' removed as unsupported; the traveler at the press site replaced by a New Hampshire teacher. YAML pass: date annotated (28 January, 11:39 a.m. Eastern), region narrowed to Kennedy Space Center, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a New Hampshire fourth-grade teacher watching with her class: the paper hats, the cold, the forked smoke, the questions the children ask; the traveler and the 'sky said no' ending replaced.",
+  "original_sha256": "acc19834bfd12ec9dec49a5f62a27a985a1fbefbc59abd53142d436d1418bc88",
+  "reviewed": "2026-12-10"
+ },
+ "3851": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1986",
+     "corrected": "1986 CE (22 to 25 February)"
+    },
+    "region": {
+     "original": "Philippines",
+     "corrected": "EDSA, Metro Manila, Philippines"
+    },
+    "description": {
+     "original": "Millions ousted Marcos in the Philippines' People Power revolution; the traveler marched on EDSA as nuns with rosaries faced tanks and won by showing up.",
+     "corrected": "From 22 to 25 February 1986 huge crowds on EDSA in Manila shield rebel soldiers and force Ferdinand Marcos into exile; Corazon Aquino becomes president in the largely peaceful People Power revolution."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "People Power",
+  "fit": "minor",
+  "notes": "Serves its era. 'Millions' hedged to hundreds of thousands and possibly more than a million; 'no shots that mattered' replaced by the largely non-violent course of events; the military rebels' role and the US part added; the traveler 'marched in that sea of people' replaced by a nun on EDSA. YAML pass: date annotated (22 to 25 February), region narrowed to EDSA, Metro Manila, short description rewritten in the third person.",
+  "check": [
+   "Crowd size on EDSA at its height (estimates range widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young nun kneeling before a tank, offering a sandwich to a soldier her brother's age; the traveler and the 'won by showing up' ending replaced.",
+  "original_sha256": "2cfb63ae1785913a66b1387fbabfd0485bb1a2df1d46f896bcbe8a358de42846",
+  "reviewed": "2026-12-10"
+ },
+ "3852": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1986",
+     "corrected": "1986 CE (26 April, 1:23 a.m.)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Chernobyl and Pripyat, Ukrainian SSR, USSR"
+    },
+    "description": {
+     "original": "Reactor 4 exploded at Chernobyl, drifting radiation across Europe; the traveler walked the abandoned schoolbooks of Pripyat as the lie poisoned the empire.",
+     "corrected": "On 26 April 1986 reactor 4 at Chernobyl explodes during a test, spreading radiation across Europe; Pripyat is evacuated the next day, Soviet secrecy delays the news, and the long-term toll is disputed."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Chernobyl",
+  "fit": "minor",
+  "notes": "Serves its era. 'A pillar of fire' kept in spirit (a glow and burning graphite were seen); 'the Soviets lied for days' made precise (silence until the Swedish detection and the TASS note of 28 April, Gorbachev's address on 14 May); the disputed death toll added; the traveler 'reported from the exclusion zone later' replaced by an evacuee. YAML pass: date annotated (26 April, 1:23 a.m.), region narrowed to Chernobyl and Pripyat, Ukrainian SSR, short description rewritten in the third person.",
+  "check": [
+   "Pripyat population at evacuation (about 49,000 is usual)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Pripyat schoolteacher on the evacuation bus, told she will be back in three days, leaving her pupils' exercise books on the desk; the traveler and the 'lie poisoned the empire' ending replaced.",
+  "original_sha256": "629d36a65098dbbdcc7df4d4041f1448c157805e053fd1cbc968376039ff313f",
+  "reviewed": "2026-12-10"
+ },
+ "3853": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1986",
+     "corrected": "1986 CE (16 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "San Diego, California, USA (NAS Miramar)"
+    },
+    "description": {
+     "original": "Top Gun's fighter jets and volleyball defined the eighties; the traveler cheered the flybys in a packed theater as the Navy's recruiting soared on pure adrenaline.",
+     "corrected": "On 16 May 1986 Top Gun opens: Tony Scott's Navy fighter-pilot film with Tom Cruise, made with Pentagon help, becomes the top US film of the year, though claims of a recruiting boom are exaggerated."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Top Gun",
+  "fit": "minor",
+  "notes": "Serves its era. 'The Navy's recruiting soared' hedged (the 500 percent figure is unsupported; recruiting tables at cinemas are documented); 'Tony Scott bottled testosterone' kept in spirit; the traveler in a packed theatre replaced by a recruiter outside one. YAML pass: date annotated (16 May), region narrowed to San Diego (NAS Miramar), short description rewritten in the third person.",
+  "check": [
+   "Evidence for any measured rise in Navy aviation enlistment after the film"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a San Diego Navy recruiter at a table outside a cinema, honest about what the film leaves out; the traveler and the 'with a grin' ending replaced.",
+  "original_sha256": "3e41fef43807615b2d7f5f6aa37d3a483b99010ac2873b9b768e06feb5758051",
+  "reviewed": "2026-12-10"
+ },
+ "3854": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1986",
+     "corrected": "1986 CE (8 September)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Chicago, Illinois, USA (national syndication)"
+    },
+    "description": {
+     "original": "Oprah's show went national; the traveler watched the first broadcast as a woman who listened like nobody ever had began hosting America's therapy session.",
+     "corrected": "On 8 September 1986 The Oprah Winfrey Show goes national from Chicago; Oprah Winfrey's confessional, empathetic style makes it the highest-rated talk show in US television history."
+    }
+   },
+   "reason": "Date corrected from August to 8 September 1986, the national debut; region narrowed to Chicago; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Hello, Oprah",
+  "fit": "minor",
+  "notes": "Serves its era. Date corrected from August to 8 September 1986; 'listening like nobody had ever listened' kept as a viewer's feeling; 'the most influential woman in media' tied to later decades; the traveler replaced by a Memphis viewer. YAML pass: date corrected and annotated, region narrowed to Chicago with national syndication, short description rewritten in the third person.",
+  "check": [
+   "Number of stations carrying the first national broadcast (figures around 120 to 138 are quoted)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Memphis woman ironing during the first national show, who hears a Mississippi voice like her own; the traveler and the 'therapy session' ending replaced.",
+  "original_sha256": "cf2b54c336d5bd94ad241a4d99891075a50d50b91139904c819bd6ddb90a2a76",
+  "reviewed": "2026-12-10"
+ },
+ "3855": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1986",
+     "corrected": "1986 CE (11 to 12 October)"
+    },
+    "region": {
+     "original": "Iceland",
+     "corrected": "Höfði House, Reykjavik, Iceland"
+    },
+    "description": {
+     "original": "Reagan and Gorbachev nearly ended the arms race in Reykjavik; the traveler waited in Arctic wind outside Hofdi House as the deal died and the trust was born.",
+     "corrected": "On 11 and 12 October 1986 Reagan and Gorbachev meet at Höfði House in Reykjavik and come close to sweeping nuclear cuts, but the talks fail over limits on missile defence research."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Almost Deal",
+  "fit": "minor",
+  "notes": "Serves its era. 'Alone but for translators' qualified (a few advisers attended some sessions); 'Star Wars ... killed it' made precise (the laboratory limit on SDI research); 'the trust was built that weekend' hedged as a later interpretation; the traveler outside replaced by an Icelandic policeman. YAML pass: date annotated (11 to 12 October), region narrowed to Höfði House, Reykjavik, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Icelandic policeman at the door of Höfði House who sees the two leaders arrive and leave in the dark; the traveler and the 'small white house' ending recast.",
+  "original_sha256": "1eb89da27a44c45e0874160f963be172914e5608989758a44f5124d489fed464",
+  "reviewed": "2026-12-10"
+ },
+ "3856": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1986",
+     "corrected": "1986 CE (revealed 3 November; diversion announced 25 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., USA"
+    },
+    "description": {
+     "original": "America learned of arms-for-hostages in the Iran-Contra scandal; the traveler covered the riveting hearings as denials towered and the basement light stayed on.",
+     "corrected": "In November 1986 Americans learn that the Reagan administration secretly sold arms to Iran to free hostages and diverted profits to the Contras, setting off the Iran-Contra scandal and hearings."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Secret Deal",
+  "fit": "minor",
+  "notes": "Serves its era. 'Shredding parties' made plain (North and Fawn Hall shredded documents); 'Reagan survived it' kept, with the debate over what he knew; the convictions overturned and the pardons added; the traveler 'covered the hearings' replaced by a committee staff aide. YAML pass: date annotated (revealed 3 November; diversion announced 25 November), region narrowed to Washington, D.C., short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a committee aide behind the table watching North in his uniform and the mail pouring in for him; the traveler and the 'basement light' pun replaced with a plainer ending.",
+  "original_sha256": "b9ad112f8155b5921574b7e5eefbb40246e245459e91a1c8c862a3856c5672a6",
+  "reviewed": "2026-12-10"
+ },
+ "3857": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1987",
+     "corrected": "1987 CE (11 October; NAMES Project organized in June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "National Mall, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "The AIDS Memorial Quilt unfolded on the National Mall; the traveler walked a football field of handmade grief where names became faces, one sewn panel at a time.",
+     "corrected": "On 11 October 1987 the AIDS Memorial Quilt is laid out on the National Mall for the first time, 1,920 panels sewn in memory of people who died of AIDS, during the march for lesbian and gay rights."
+    }
+   },
+   "reason": "Date corrected from March to 11 October 1987, the first display on the Mall; region narrowed to the National Mall; short description rewritten in the third person. The entry now sits out of date order.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Quilt",
+  "fit": "minor",
+  "notes": "Serves its era. YAML date corrected from March to 11 October 1987 (first display on the Mall); the entry now sits out of date order between the March and June 1987 entries, which a later ordering pass may wish to move; 'a football field of grief' kept as 'larger than a football field'; the traveler replaced by a Kansas mother. YAML pass: date corrected, region narrowed to the National Mall, Washington, D.C., short description rewritten in the third person.",
+  "check": [
+   "Exact month Cleve Jones made the first panel (February 1987 is often given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Kansas mother kneeling by the panel she sewed for her son, among strangers reading names aloud; the traveler and the 'sewn panel' ending recast.",
+  "original_sha256": "5230843ed415f37b03611796f1812ba2a85fd764aa256e8c257166b6579287b3",
+  "reviewed": "2026-12-10"
+ },
+ "3858": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1987",
+     "corrected": "1987 CE (12 June)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Brandenburg Gate, West Berlin, West Germany"
+    },
+    "description": {
+     "original": "Reagan dared Gorbachev to tear down the Wall at the Brandenburg Gate; the traveler stood in the cheering crowd as words became hammers two years later.",
+     "corrected": "On 12 June 1987 Ronald Reagan, at the Brandenburg Gate in West Berlin, calls on Gorbachev to tear down this wall; the Wall opens in November 1989, and the speech's role is debated."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Tear Down This Wall",
+  "fit": "minor",
+  "notes": "Serves its era. 'Two years later, they did' made precise (about two and a half years, opened by the 9 November 1989 announcement and crowds; demolition came in 1990); 'words are just words ... tell that to Berlin' hedged by the debate over the speech's effect; the traveler 'in the crowd' replaced by an East Berliner who could only hear it faintly. YAML pass: date annotated (12 June), region narrowed to the Brandenburg Gate, West Berlin, short description rewritten in the third person.",
+  "check": [
+   "Crowd size at the speech (estimates range from about 20,000 to 45,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an East Berlin pensioner behind police lines who hears only fragments carried on the wind; the traveler and the 'tell that to Berlin' ending replaced.",
+  "original_sha256": "5c255c8e7b88923adf50a799d4339b485c50c90c206aa2d2c3d9cd58f621fb3b",
+  "reviewed": "2026-12-10"
+ },
+ "3859": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1987",
+     "corrected": "1987 CE (19 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York City, USA, and world markets"
+    },
+    "description": {
+     "original": "Markets crashed worldwide on Black Monday; the traveler stood on Wall Street watching the ticker fall like an elevator as paper fortunes vanished in a day.",
+     "corrected": "On 19 October 1987, Black Monday, the Dow falls about 22.6 percent in one day, the largest one-day percentage drop in its history; causes are debated and the August peak is not regained until 1989."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Black Monday",
+  "fit": "minor",
+  "notes": "Serves its era. 'By year's end the market recovered' corrected: the Dow ended 1987 slightly up on the year but far below its August peak, regained only in 1989; 'nobody knew why' replaced by the main competing explanations; 'traders wept on the floor' removed as unsourced; the traveler replaced by a floor clerk. YAML pass: date annotated (19 October), region narrowed to New York City with world markets, short description rewritten in the third person.",
+  "check": [
+   "Exact Dow close on 31 December 1987 (about 1,939) and date the August 1987 peak was regained (about August 1989)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a floor clerk running order slips while the tape runs hours late and his own small savings fall; the traveler and the 'same sand' ending replaced.",
+  "original_sha256": "b831ef959e7a49e16709123d8f247a8f9ce9625a0c8aa029bef8b563f19c1444",
+  "reviewed": "2026-12-10"
+ },
+ "3860": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1987",
+     "corrected": "1987 CE (8 December; in force 1 June 1988)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "East Room, White House, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "The superpowers signed the INF treaty, scrapping a whole class of nuclear missiles; the traveler watched two old enemies sign as history ran in reverse toward peace.",
+     "corrected": "On 8 December 1987 Reagan and Gorbachev sign the INF Treaty at the White House, the first agreement to eliminate a whole class of nuclear missiles, with on-site inspection."
+    }
+   },
+   "reason": "Region narrowed from 'USA' to the East Room of the White House; date annotated with entry into force; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Missiles Come Down",
+  "fit": "minor",
+  "notes": "Serves its era. 'The first time the superpowers destroyed weapons instead of building them' made precise (the first treaty to eliminate a whole class of nuclear weapons); later withdrawal in 2019 added; 'the wall would follow' hedged; the traveler watching the signing replaced by a Greenham Common protester. YAML pass: date annotated (8 December), region corrected from 'USA' to the East Room of the White House, Washington, D.C., short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Greenham Common protester who has camped at the base fence for years and watches the signing on a battery television; the traveler and the 'running in reverse' ending recast.",
+  "original_sha256": "0d9560e84d1e1c552043c63a8024d58532e9eacebdeb8d433c1b139b36a016a0",
+  "reviewed": "2026-12-10"
+ },
+ "3861": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1987",
+     "corrected": "1987 CE (from 8 December; end dated 1991 or 1993)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Jabalia, Gaza Strip, and the West Bank"
+    },
+    "description": {
+     "original": "Palestinians rose in the First Intifada, stones against soldiers; the traveler watched Gazan boys with slingshots face rifles as the un-dodgeable question was forced.",
+     "corrected": "From 8 December 1987 Palestinians in Gaza and the West Bank rise in the First Intifada against Israeli occupation, with stones, strikes and boycotts; Hamas is founded, and the uprising's end is dated 1991 or 1993."
+    }
+   },
+   "reason": "Region narrowed from 'Middle East' to Jabalia, Gaza Strip, and the West Bank; date annotated with the disputed end; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Stones in Gaza",
+  "fit": "minor",
+  "notes": "Serves its era. 'Six years' tied to the disputed end date (1991 or 1993); 'the imbalance obscene' replaced by evidence from both sides and counts; casualty figures hedged; Hamas's founding and Palestinian-on-Palestinian killings added; the traveler 'in Gaza that winter' replaced by a Jabalia schoolteacher. YAML pass: date annotated (from 8 December 1987, end disputed), region narrowed from 'Middle East' to Jabalia, Gaza Strip, and the West Bank, short description rewritten in the third person.",
+  "check": [
+   "B'Tselem counts for December 1987 to September 1993 (roughly 1,070 Palestinians killed by Israeli forces and about 160 to 180 Israelis killed by Palestinians)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Jabalia schoolteacher whose classroom is shut and whose pupils are in the street, fearful for them and of them; the traveler and the 'whose land is this?' ending replaced.",
+  "original_sha256": "b693c1381c6a29c60684ab88b8c6ae8109f9ec3fbe656f5b11b56f3d9eb4bd8c",
+  "reviewed": "2026-12-10"
+ },
+ "3862": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1987",
+     "corrected": "1987 CE (18 December)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Tokyo, Japan (Square)"
+    },
+    "description": {
+     "original": "A last-ditch game saved its company and took role-playing games global; the traveler played the Tokyo import and learned desperation is a game designer.",
+     "corrected": "On 18 December 1987 Square releases Final Fantasy in Japan for the Famicom, directed by Hironobu Sakaguchi; the story that it was named as a last-ditch game is disputed."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Final Fantasy",
+  "fit": "minor",
+  "notes": "Serves its era. The bankruptcy origin of the name is given as a disputed legend with Sakaguchi's 2023 account; 'invented a genre's golden age' qualified (Dragon Quest came first); 'I played the import in Tokyo' corrected (in Tokyo it was a domestic release). YAML pass: date annotated (18 December), region narrowed to Tokyo, short description rewritten in the third person.",
+  "check": [
+   "Japanese first-run sales (figures from about 400,000 to 520,000 are quoted)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tokyo schoolboy who buys the game with New Year money and plays four warriors with his friends' names; the traveler, the import and the 'desperation' ending replaced.",
+  "original_sha256": "e491576971cd7ad0f25ee0b40113708e32e5aa55abe583c6a2448935b530eb3d",
+  "reviewed": "2026-12-10"
+ },
+ "3863": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1988",
+     "corrected": "1988 CE (13 to 28 February)"
+    },
+    "region": {
+     "original": "Canada",
+     "corrected": "Calgary, Alberta, Canada"
+    },
+    "description": {
+     "original": "The Winter Olympics came to Calgary; the traveler cheered the Jamaican bobsled team and Eddie the Eagle as underdogs proved the Games are about joy.",
+     "corrected": "From 13 to 28 February 1988 Calgary hosts the Winter Olympics, remembered for the Jamaican bobsleigh team and Eddie the Eagle; the organizers report a surplus that funds the venues."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Calgary Games",
+  "fit": "misfit",
+  "notes": "MISFIT in the original, fixed by rewriting the poem: the poem's turn rested on 'The Games lost money. Nobody cared', but Calgary's organizers reported an official surplus of about C$32 million (other counts differ) that funded the venues' endowment, the opposite of a loss. The new poem keeps the underdogs without the false claim. Also corrected: Eddie Edwards finished last, which the original's 'soaring (briefly)' implied. YAML pass: date annotated (13 to 28 February), region narrowed to Calgary, Alberta, short description rewritten in the third person.",
+  "check": [
+   "How the Calgary surplus should be counted (official C$32 million; other figures from about C$84 million to larger totals including endowments)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Calgary volunteer on the bobsleigh run who watches the Jamaican sled crash and the crew walk it home, and hears the Chinook come in; the traveler and the 'Games lost money' claim removed.",
+  "original_sha256": "f758e119a7be6244b1a2a04e3ce12b29b9f4a3ac54074de2cc1971b0535ef5a1",
+  "reviewed": "2026-12-10"
+ },
+ "3864": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1988",
+     "corrected": "1988 CE (April in the USA; 16 June in the UK)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "Cambridge, England (published in New York and London)"
+    },
+    "description": {
+     "original": "Hawking's universe in plain words became a bestseller; the traveler heard the robotic voice fill a Cambridge hall as mind beat matter, literally.",
+     "corrected": "In spring 1988 Stephen Hawking publishes A Brief History of Time, explaining the Big Bang and black holes with one equation; it becomes one of the best-selling science books ever."
+    }
+   },
+   "reason": "Date corrected from March to the April US and June UK publication; region narrowed to Cambridge; short description rewritten in the third person (one equation, not none).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "A Brief History of Time",
+  "fit": "minor",
+  "notes": "Serves its era. 'No equations' corrected (one equation, E = mc squared); date corrected from March to the April US and June UK publication; 'Mind over matter ... and the matter lost' softened; the traveler 'heard him lecture at Cambridge' replaced by a London bus driver reading on breaks. YAML pass: date corrected and annotated, region narrowed to Cambridge with US and UK publication, short description rewritten in the third person.",
+  "check": [
+   "Exact length of the Sunday Times best-seller run (237 weeks is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a London bus driver who reads a page at a time at the terminus and loses and finds the thread; the traveler and the 'matter lost' ending replaced.",
+  "original_sha256": "10c3cf2a95584237147bb6cfdf13167733abc930d7534c797b47938dec41da2c",
+  "reviewed": "2026-12-10"
+ },
+ "3865": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1988",
+     "corrected": "1988 CE (23 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "US Senate, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "A NASA scientist warned Congress about climate change; the traveler sat in the hearing room on the hottest June on record as the warning was filed and the planet kept warming.",
+     "corrected": "On 23 June 1988 NASA scientist James Hansen tells a US Senate committee that global warming has been detected and is caused by greenhouse gases, putting climate change on front pages."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Greenhouse Warning",
+  "fit": "minor",
+  "notes": "Serves its era. 'The hottest June on record outside' replaced by the documented heat of that day; 'Hansen was right about everything' hedged (projections broadly held up); 'Climate change entered politics that day' qualified by earlier hearings; the traveler in the hearing room replaced by a Nebraska farmer in the 1988 drought. YAML pass: date annotated (23 June), region narrowed to the US Senate, Washington, D.C., short description rewritten in the third person.",
+  "check": [
+   "Exact temperature in Washington on 23 June 1988 (98 degrees Fahrenheit is commonly reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Nebraska farmer whose corn fails in the 1988 drought while a scientist on the radio talks about the whole planet; the traveler and the 'still ignoring' ending replaced.",
+  "original_sha256": "c9a03eaf9faa2a1f2123ab14cba7ed96d07f9326ec2734866f5361d7aa267cf8",
+  "reviewed": "2026-12-10"
+ },
+ "3866": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1988",
+     "corrected": "1988 CE (premiere 12 July; wide release 22 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Century City, Los Angeles, California, USA (Fox Plaza)"
+    },
+    "description": {
+     "original": "Die Hard redefined the action hero with a barefoot, bleeding cop; the traveler howled with the opening-weekend crowd as Christmas got explosions.",
+     "corrected": "In July 1988 Die Hard opens: Bruce Willis plays John McClane, a barefoot New York cop fighting thieves in a Los Angeles tower, creating a vulnerable new kind of action hero."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Yippee-Ki-Yay",
+  "fit": "minor",
+  "notes": "Serves its era. 'Every action movie since is just John McClane in a different building' softened to the documented 'Die Hard on a' formula; 'Action got a soul' kept in spirit; the traveler 'opening weekend' replaced by a night cleaner in a Century City tower. YAML pass: date annotated (premiere 12 July, wide 22 July), region narrowed to Century City, Los Angeles (Fox Plaza), short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Century City night cleaner who sees the film and then sees her own tower differently; the traveler and the 'different building' ending replaced.",
+  "original_sha256": "3b429dd51756ebc6c2ef63fa051ece004a821c9eeb27f7b1c2f246bd4d5fa2ec",
+  "reviewed": "2026-12-10"
+ },
+ "3867": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1988",
+     "corrected": "1988 CE (17 September to 2 October)"
+    },
+    "region": {
+     "original": "Korea",
+     "corrected": "Seoul, South Korea"
+    },
+    "description": {
+     "original": "Seoul hosted the world for the last Cold War Olympics; the traveler watched the opening ceremony as a divided land showed the world a Korea beyond the DMZ.",
+     "corrected": "From 17 September to 2 October 1988 Seoul hosts about 160 nations at the Olympics, while North Korea and a few allies stay away; Ben Johnson's hundred-metre gold is stripped for doping."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Seoul's Games",
+  "fit": "minor",
+  "notes": "Serves its era. 'Everyone finally showing up' corrected (North Korea, Cuba, Ethiopia, Nicaragua and a few others stayed away; about 160 nations came); 'last Cold War Games' kept as broadly fair; the doves at the opening kept in the poem; the traveler in the stadium replaced by a former protester working as a volunteer. YAML pass: date annotated (17 September to 2 October), region narrowed to Seoul, South Korea, short description rewritten in the third person.",
+  "check": [
+   "Number of participating national teams (159 or 160 in different counts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Seoul student who marched in June 1987 and now guides foreign guests at the Olympic stadium, watching the doves and Johnson's fall; the traveler and 'the world applauded' replaced.",
+  "original_sha256": "42a9109c13537bc84e7302b2daafdf494ce0edd002db2f003b78c56d09dfc678",
+  "reviewed": "2026-12-10"
+ },
+ "3868": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1988",
+     "corrected": "1988 CE (7 December, 11:41 a.m. local time)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Spitak and Leninakan, Armenian SSR, USSR"
+    },
+    "description": {
+     "original": "An earthquake buried Armenian towns, killing 25,000; the traveler dug with rescue teams as the Cold War paused and the world sent help — the earth doesn't care about blocs.",
+     "corrected": "On 7 December 1988 an earthquake destroys Spitak and much of Leninakan in Soviet Armenia, killing about 25,000 or more; the Soviet Union accepts large-scale foreign aid for the first time since the Second World War."
+    }
+   },
+   "reason": "Region narrowed from 'USSR' to Spitak and Leninakan, Armenian SSR; date annotated with the correct local time (11:41 a.m., not 7:58 a.m.); short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Earth Shakes Armenia",
+  "fit": "minor",
+  "notes": "Serves its era. Time corrected from '7:58 a.m.' to 11:41 a.m. local time; the disputed death toll stated; 'even the Cold War paused for it' made precise (the first large-scale foreign aid accepted since the Second World War); Karabakh context and anger at construction added; the traveler 'flew in with the rescue teams' replaced by a local teacher. YAML pass: date annotated (7 December, 11:41 a.m. local), region narrowed to Spitak and Leninakan, Armenian SSR, short description rewritten in the third person.",
+  "check": [
+   "Final death toll (official about 25,000; other estimates up to about 50,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Leninakan teacher at the ruins of her school, digging beside foreign rescuers and listening for voices; the traveler and the 'earth doesn't care about blocs' ending replaced.",
+  "original_sha256": "2e5e61588b2c59c07ab3711bbb8a9309806ea213eb442da0ec5ba9558d585ce7",
+  "reviewed": "2026-12-10"
+ },
+ "3869": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1989",
+     "corrected": "1989 CE (15 February)"
+    },
+    "region": {
+     "original": "Afghanistan",
+     "corrected": "Friendship Bridge, Termez (Uzbek SSR) and Hairatan, Afghanistan"
+    },
+    "description": {
+     "original": "The Red Army limped out of Afghanistan after ten years; the traveler watched the hollow-eyed column cross the Friendship Bridge home to collapse.",
+     "corrected": "On 15 February 1989 General Boris Gromov crosses the Friendship Bridge at Termez, completing the Soviet withdrawal from Afghanistan after a war that killed about 15,000 Soviet soldiers and far more Afghans."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Soviets Leave",
+  "fit": "minor",
+  "notes": "Serves its era. '15,000 dead' kept as the official figure with the debate stated; Afghan deaths and refugees added; 'Moscow went home to collapse' hedged as a debated link; the traveler 'watched the column cross' replaced by a conscript's mother at Termez. YAML pass: date annotated (15 February), region narrowed to the Friendship Bridge, Termez and Hairatan, short description rewritten in the third person.",
+  "check": [
+   "Exact wording of Gromov's remark on the bridge (several versions are reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a mother from Ryazan at Termez waiting for her son among the returning columns, remembering the zinc coffins of others; the traveler and the 'lessons cost an empire' ending replaced.",
+  "original_sha256": "03852ba39a6a2f9d2edd550d6b3242325839194814cc549b20b4a27a5e3afec9",
+  "reviewed": "2026-12-10"
+ },
+ "3870": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1989",
+     "corrected": "1989 CE (5 June)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Chang'an Avenue near Tiananmen Square, Beijing, China"
+    },
+    "description": {
+     "original": "One man faced down tanks on Chang'an Avenue; the traveler watched the column stop as the bravest photograph ever taken entered history without a name.",
+     "corrected": "On 5 June 1989, the day after the Tiananmen crackdown, an unknown man stands in front of a column of tanks on Chang'an Avenue in Beijing; his name and fate remain unknown."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Tank Man",
+  "fit": "minor",
+  "notes": "Serves its era. 'I was on Chang'an Avenue' replaced by an observer in the Beijing Hotel, where the photographs were taken; 'he climbed up, he talked' kept, with the content of the talk unknown; 'China erased him' made precise (the image is censored; his name and fate are unknown); the disputed death toll added; 'the bravest photograph' recast as the man's courage. YAML pass: date annotated (5 June), region narrowed to Chang'an Avenue near Tiananmen Square, Beijing, short description rewritten in the third person.",
+  "check": [
+   "Whether the people who led him away were bystanders or security personnel (unknown)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Beijing Hotel worker at a window above Chang'an Avenue watching the man and the tanks, then forbidden to speak of it; the traveler on the avenue and the 'no caption' ending replaced.",
+  "original_sha256": "c4da7ccaa94ae4cf479704faeeadbe7e79a9ea9b9f793d1d64b74e84f761cb79",
+  "reviewed": "2026-12-10"
+ },
+ "3871": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1989",
+     "corrected": "1989 CE (23 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (filmed at Pinewood Studios, England)"
+    },
+    "description": {
+     "original": "Tim Burton's Batman darkened the summer; the traveler saw the Bat-symbol take over as superheroes grew up and Hollywood learned to print money with capes.",
+     "corrected": "On 23 June 1989 Tim Burton's Batman opens, with Michael Keaton and Jack Nicholson; its dark Gotham and huge marketing make it the year's top US film and a model for later superhero films."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "Batman",
+  "fit": "minor",
+  "notes": "Serves its era. 'Superheroes grew up' qualified (the comics had already turned dark with Miller and Moore); 'proved comics could be cinema' and 'put on the cape, print money' hedged with the debate over its role in the later superhero boom; the traveler 'opening weekend' replaced by a Chicago comic-shop owner. YAML pass: date annotated (23 June), region narrowed to Pinewood Studios, England (filmed) and US release, short description rewritten in the third person.",
+  "check": [
+   "Worldwide gross (about 411 million dollars in most sources)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Chicago comic-shop owner who has sold Miller's Dark Knight for years and now sees queues of newcomers; the traveler and the 'print money' ending replaced.",
+  "original_sha256": "202e7e49004c21f8ca4f58c06ecdf461762de9eecaa5a958c215570eed4bd442",
+  "reviewed": "2026-12-10"
+ },
+ "3872": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1989",
+     "corrected": "1989 CE (25 August UTC; evening of 24 August in California)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Neptune, outer Solar System (mission run from the Jet Propulsion Laboratory, Pasadena, California)"
+    },
+    "description": {
+     "original": "Voyager 2 passed Neptune, completing its grand tour; the traveler watched the blue crescent fade as the greatest journey ever taken sailed on into the dark.",
+     "corrected": "On 25 August 1989 Voyager 2 passes Neptune and Triton, finding the Great Dark Spot and geysers and completing its tour of the four giant planets before heading on toward interstellar space."
+    }
+   },
+   "reason": "Region corrected from 'USA' to Neptune with JPL; date annotated with the time-zone difference; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Pale Blue Farewell",
+  "fit": "minor",
+  "notes": "Serves its era. 'Then the camera turned off' corrected (Voyager 2's cameras kept working after Neptune and were switched off later to save power; the famous camera shutdown after a farewell image belongs to Voyager 1 in 1990); the title's echo of the Pale Blue Dot explained in the text; 'the greatest journey ever taken' hedged; 'still sailing, still calling home' dated to the mid-2020s; the traveler 'at mission control' replaced by a JPL imaging engineer. YAML pass: date annotated (25 August UTC, 24 August Pacific), region narrowed to Neptune with the Jet Propulsion Laboratory, Pasadena, short description rewritten in the third person.",
+  "check": [
+   "When Voyager 2's cameras were finally switched off (accounts give the late 1990s)",
+   "Current operating status of Voyager 2 at the time of reading"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a JPL imaging engineer who has worked on Voyager for twelve years and watches the last crescents arrive line by line; the traveler at mission control and the 'best wishes' ending replaced.",
+  "original_sha256": "09254198e2f29190251b1af4af8ba3242c89899725f159be73629a6675193cf4",
+  "reviewed": "2026-12-10"
+ },
+ "3873": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1989",
+     "corrected": "1989 CE (9 November; first gate opened about 11:30 p.m.)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Berlin (Bornholmer Strasse and the Brandenburg Gate), East and West Germany"
+    },
+    "description": {
+     "original": "Berliners danced atop the Wall as the Cold War cracked open; the traveler stood on the concrete that night, hugging strangers as hammers rang.",
+     "corrected": "On 9 November 1989 a mistaken announcement by Günter Schabowski sends East Berliners to the border, and the guards open the gates; Berliners climb the Wall, and Germany reunites within a year."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3834-3873 (delegated run)"
+  },
+  "title": "The Wall Comes Down",
+  "fit": "minor",
+  "notes": "Serves its era. 'The guards shrugged' made precise (Harald Jäger opened Bornholmer Strasse under pressure, without orders); 'twenty-eight years' kept (1961 to 1989); 'Everyone did' softened; the traveler 'on top of the Wall that night' replaced by an East Berlin nurse; Schabowski's mistake and the deaths at the Wall added. YAML pass: date annotated (9 November, gates opened about 11:30 p.m.), region narrowed to Berlin (Bornholmer Strasse and the Brandenburg Gate), short description rewritten in the third person.",
+  "check": [
+   "Number of deaths at the Berlin Wall (the Berlin Wall Memorial research counts at least 140)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an East Berlin nurse who hears the press conference, walks to Bornholmer Strasse in her work shoes and crosses into the West with strangers; the traveler and the 'I danced on the Wall' ending replaced.",
+  "original_sha256": "a2afed7c4370eaed633e80c554d34bca76ab5d86d26395f9420d61ed3fa061ab",
+  "reviewed": "2026-12-10"
  }
 }
