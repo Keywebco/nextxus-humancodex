@@ -4316,5 +4316,1278 @@
   "poem_change": "Rewritten in the voice of the café waitress: the Mirror headline, the questionnaire, Lennon's quiet exit the autumn before, the lawsuit to come; the 'lawyer's letter' line corrected and the closing kept.",
   "original_sha256": "9d6ea2284f81e9674758dd756b333039e77f0192dab0700edfc672cb6b8b93ff",
   "reviewed": "2026-12-10"
+ },
+ "3754": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1970",
+     "corrected": "1970 CE (22 April)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York City and across the United States"
+    },
+    "description": {
+     "original": "Twenty million Americans rallied for the planet on the first Earth Day; the traveler marched in New York among accountants with signs and chanting grandmothers.",
+     "corrected": "On 22 April 1970 the first Earth Day brings an estimated twenty million Americans to teach-ins, clean-ups and rallies, including a car-free Fifth Avenue in New York; within three years the EPA and new clean air and water laws follow."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Earth Day",
+  "fit": "minor",
+  "notes": "Serves its era. 'Twenty million' is the organisers' estimate and is now hedged; 'went mainstream that day' softened; the traveler is replaced by a New York clerk. YAML pass: date annotated, region narrowed, short description rewritten in the third person.",
+  "check": [
+   "Twenty million participants is the organisers' estimate",
+   "Length of the Fifth Avenue closure that day"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a New York clerk walking on a car-free Fifth Avenue: the quiet street, colleagues with hand-lettered signs, grandmothers among students, the smog over the river; the traveler and the slogan ending replaced.",
+  "original_sha256": "b34c51df1b5de779fbe58867f2522c72f92d25712188e58db3f3ff98b1997f57",
+  "reviewed": "2026-12-10"
+ },
+ "3755": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1970",
+     "corrected": "1970 CE (4 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Kent, Ohio, USA"
+    },
+    "description": {
+     "original": "Guardsmen killed four student protesters at Kent State; the traveler stood on the bloodstained asphalt days later as campuses erupted and the war came home.",
+     "corrected": "On 4 May 1970 Ohio National Guardsmen fire about sixty-seven rounds in thirteen seconds at Kent State University, killing four students and wounding nine during protests against the invasion of Cambodia; a national student strike follows."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Kent State",
+  "fit": "minor",
+  "notes": "Serves its era. The traveler visiting the campus 'days later' is impossible, because the university was closed for weeks after the shooting; replaced by a student who was there. Lyric quotation removed from the poem. Jackson State added to the description. YAML pass: date annotated, region narrowed, short description rewritten without the bloodstain scene.",
+  "check": [
+   "Order-to-fire audio analysis (2010) is disputed",
+   "Number of campuses closed in the strike varies by source"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a sophomore on the Commons: the tear gas, the guardsmen turning at the top of the hill, the thirteen seconds, the four names, the silence and the closed campus; the visitor and the lyric quotation removed.",
+  "original_sha256": "1f4847ae39810f77c8e5f5365a83f9f334b83980e51f0cc6e4d825068019c6b9",
+  "reviewed": "2026-12-10"
+ },
+ "3756": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1970",
+     "corrected": "1970 CE (28 June; Chicago 27 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York City, Chicago and Los Angeles, USA"
+    },
+    "description": {
+     "original": "A year after Stonewall, gay pride marches filled American streets; the traveler walked up Sixth Avenue and watched dignity move at the speed of people done asking permission.",
+     "corrected": "On 28 June 1970, a year after Stonewall, the first Christopher Street Liberation Day march walks from Greenwich Village to Central Park, with marches in Chicago and Los Angeles the same weekend; the yearly Pride marches grow from them."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Pride Marches",
+  "fit": "minor",
+  "notes": "Serves its era. The marches were called Christopher Street Liberation Day, not yet Pride; crowd sizes are estimates and now hedged; 'first' is qualified by the earlier Annual Reminder pickets. The traveler is replaced by a marcher. YAML pass: date annotated, region narrowed to New York, Chicago and Los Angeles, short description rewritten.",
+  "check": [
+   "Crowd estimates for the New York march vary widely",
+   "Chicago march held Saturday 27 June 1970"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young marcher on Sixth Avenue: fear at the starting point in the Village, faces at office windows, the crowd growing block by block, arrival at the Sheep Meadow; the traveler and the closing maxim replaced.",
+  "original_sha256": "e709e3cc16d02a92d6cd68266ba85c36e585aa8dd25e72c1d495206d9cc9ca05",
+  "reviewed": "2026-12-10"
+ },
+ "3757": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1970",
+     "corrected": "1970 CE (main fighting about 17 to 27 September; PLO driven out by July 1971)"
+    },
+    "region": {
+     "original": "Jordan",
+     "corrected": "Amman and northern Jordan"
+    },
+    "description": {
+     "original": "Jordan's army crushed Palestinian fighters and expelled the PLO; the traveler heard artillery in Amman as Arab brotherhood showed its tank-tread limits.",
+     "corrected": "In September 1970 King Hussein's army fights the Palestinian armed groups in Amman and the north after the Dawson's Field hijackings and turns back a Syrian incursion; the PLO is driven out by July 1971 and moves to Lebanon."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Black September",
+  "fit": "minor",
+  "notes": "Serves its era but compresses events: the PLO was not expelled in the ten days, but by July 1971; 'thousands dead' is a disputed range; the flippant closing about family quarrels replaced. The traveler is replaced by an Amman resident. YAML pass: date annotated with the span, region narrowed, short description rewritten.",
+  "check": [
+   "Death toll estimates vary widely by source",
+   "Exact start date of the main fighting (16 or 17 September) varies"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Palestinian schoolteacher in Amman: the curfew, shelling between hills, water running out, both her brother with the fighters and her neighbour in the army, the ceasefire and Nasser's death; the traveler and the epigram replaced.",
+  "original_sha256": "b4df3f48669d71a1c9889002a2d5a037eade11e7b7a9380903ccfc31c0c1383b",
+  "reviewed": "2026-12-10"
+ },
+ "3758": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1971",
+     "corrected": "1971 CE (30 or 31 March, sources differ)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Seattle, Washington, USA"
+    },
+    "description": {
+     "original": "Starbucks opened as a tiny Seattle coffee shop with a mermaid logo; the traveler bought a pound in '72 and smelled an empire starting in one good cup.",
+     "corrected": "In March 1971 three Seattle friends open Starbucks at 2000 Western Avenue near Pike Place Market, selling fresh-roasted beans by the pound, not drinks, under a brown two-tailed siren logo."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "A Little Coffee Shop",
+  "fit": "minor",
+  "notes": "Serves its era. The first shop was at 2000 Western Avenue, not the current Pike Place store; it sold beans, not cups; the logo was brown, not green. The traveler is replaced by a shopper. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Opening day 30 or 31 March 1971 varies by source",
+   "Year of move to 1912 Pike Place (1976 or 1977)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a laid-off Boeing worker's wife buying a pound of beans: the smell from the door, the brown siren, the scoop and the paper bag, the hand grinder at home; the green mermaid and empire ending replaced.",
+  "original_sha256": "bae5a6ef6262a3cdbb6029ac2ed41687004be1b8a1e64b3dc5221930c9fc3817",
+  "reviewed": "2026-12-10"
+ },
+ "3759": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1971",
+     "corrected": "1971 CE (late in the year; exact date unknown)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cambridge, Massachusetts, USA (ARPANET)"
+    },
+    "description": {
+     "original": "Tomlinson sent the first email and gave the @ sign its purpose; the traveler learned even he forgot the first message — but the little curled \"a\" became the century's hinge.",
+     "corrected": "Late in 1971 Ray Tomlinson at BBN in Cambridge sends the first network email between two computers on the ARPANET and chooses the @ sign to join user and host; he later could not recall the test message."
+    }
+   },
+   "reason": "Date corrected from March 1971 to late 1971 (Tomlinson's own dating); region narrowed; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The @ Sign",
+  "fit": "minor",
+  "notes": "Serves its era but the YAML date March 1971 is unsupported; Tomlinson placed it in late 1971. 'Most important character of the century' is opinion, softened. The traveler, who claims to have met Tomlinson, is replaced by a colleague at the next terminal. YAML pass: date corrected, region narrowed, short description rewritten.",
+  "check": [
+   "Exact date of the first network email is unknown",
+   "Claim that email was most ARPANET traffic by the mid-1970s rests on period estimates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a colleague in the BBN machine room: two PDP-ten machines side by side, the Teletype's clatter, the choice of the little-used at sign, a test line of nonsense letters; the traveler's meeting with Tomlinson removed.",
+  "original_sha256": "a98eee66a4eb8781dac09c0d814e79d851007dbe93fd4d85b3b2edcc62c65039",
+  "reviewed": "2026-12-10"
+ },
+ "3760": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1971",
+     "corrected": "1971 CE (13 to 30 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York and Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Leaked Pentagon Papers revealed years of Vietnam lies; the traveler read them in a 2 a.m. newsroom as the press fought Nixon's gag order and won.",
+     "corrected": "From 13 June 1971 the New York Times, then the Washington Post, publish the Pentagon Papers, a secret history of Vietnam decisions leaked by Daniel Ellsberg; on 30 June the Supreme Court rules 6 to 3 against stopping them."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Pentagon Papers",
+  "fit": "minor",
+  "notes": "Serves its era. 'They'd known it was unwinnable' overstates the documents, which show private doubt and pessimism, not a single verdict; hedged in the poem. The papers ended in 1967 and do not cover Nixon. The traveler is replaced by a copy editor. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Page count of about seven thousand is the usual figure; counts vary by edition"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a night copy editor: the bundles of photocopies, the court order, the Post picking up the story, the reader learning that four presidents had doubts they did not share; 'they knew it was unwinnable' softened.",
+  "original_sha256": "2724badca99b48664da5d5749a7089c3f4cf2fc083c2c64273955a35df8fb6a9",
+  "reviewed": "2026-12-10"
+ },
+ "3761": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1971",
+     "corrected": "1971 CE (15 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., and Camp David, USA"
+    },
+    "description": {
+     "original": "Nixon cut the dollar from gold on a Sunday night broadcast; the traveler watched old-timers shake their heads as money became a shared hallucination floating on faith.",
+     "corrected": "On Sunday 15 August 1971 President Nixon announces on television that the dollar's convertibility into gold is suspended, with a wage and price freeze and an import surcharge, beginning the end of the Bretton Woods system."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Nixon Kills Gold",
+  "fit": "minor",
+  "notes": "Serves its era. 'Floating on nothing but faith' and 'shared hallucination' are opinion; the description explains that fiat money rests on law and central banks. 'Temporarily' is Nixon's own word. The traveler is replaced by a machinist in a bar. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Bonanza pre-emption is widely reported"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a machinist who remembers the Depression watching the speech in a bar: the cowboy show pre-empted, the word temporarily, the price freeze cheered, the gold window closed; the 'hallucination' close replaced with the old man's unease.",
+  "original_sha256": "791ad447a03c364d534561213facb40a808e6f757f4c2f1970bf3be216cb68be",
+  "reviewed": "2026-12-10"
+ },
+ "3762": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1971",
+     "corrected": "1971 CE (announced 15 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Santa Clara Valley, California, USA, for Busicom of Japan"
+    },
+    "description": {
+     "original": "Intel's 4004 put a computer on a fingernail-sized chip; the traveler held the giddy engineers' speck and watched the computer begin its journey into every pocket.",
+     "corrected": "On 15 November 1971 Intel announces the 4004, a four-bit processor on one chip with about 2,300 transistors, designed for the Busicom calculator; it is often called the first commercial microprocessor, a claim others dispute."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Chip That Thinks",
+  "fit": "minor",
+  "notes": "Serves its era. The price of thirty dollars is not supported and is removed; 'first microprocessor' is now qualified; 'every rocket' and the single-chip ancestry are simplified. The traveler is replaced by a technician. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Launch price of the 4004 varies by source",
+   "First-microprocessor claims (MP944, TI, Four-Phase) remain disputed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a test technician under the microscope: the die smaller than a fingernail, the Busicom calculator on the bench, the engineers arguing whether anyone would buy it; the price and the 'into your pocket' ending replaced.",
+  "original_sha256": "8cce1c4e78333d833048ed44a5b436cab52549a443cbdefc3140d1d5a67050c1",
+  "reviewed": "2026-12-10"
+ },
+ "3763": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1971",
+     "corrected": "1971 CE (declared 26 March; surrender 16 December)"
+    },
+    "region": {
+     "original": "Bangladesh",
+     "corrected": "East Pakistan (now Bangladesh) and West Bengal, India"
+    },
+    "description": {
+     "original": "Bangladesh broke away in blood after a million dead; the traveler walked Calcutta's refugee camps, then watched a scarred nation rise singing in its own language.",
+     "corrected": "On 16 December 1971 Pakistan's forces in the east surrender in Dhaka to Indian and Bangladeshi forces after nine months of war and mass killing; about ten million refugees had fled to India and Bangladesh becomes independent."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Bangladesh Is Born",
+  "fit": "minor",
+  "notes": "Serves its era. 'A million dead' is a contested figure; the description now gives the range. 'Baptized' is an odd word for a mostly Muslim nation and is removed. The traveler is replaced by a refugee in the Salt Lake camp. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "War death toll estimates vary from about 300,000 to 3 million",
+   "Prisoner count of about 93,000 includes civilians"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a refugee mother in a camp near Calcutta: the walk from Jessore, the monsoon and cholera, the salt and sugar water, the radio announcing the surrender, a song by Tagore; the traveler and 'baptized' replaced.",
+  "original_sha256": "ced27e228f17420c5a04aced71869db7e4eca144eee29c9bd5b1faaa5a370fce",
+  "reviewed": "2026-12-10"
+ },
+ "3764": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1972",
+     "corrected": "1972 CE (21 to 28 February)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Beijing, Hangzhou and Shanghai, China"
+    },
+    "description": {
+     "original": "Nixon shook Mao's hand in Beijing, parting the bamboo curtain; the traveler watched him wield chopsticks like a bomb-disposal man as the Cold War's geometry changed.",
+     "corrected": "From 21 to 28 February 1972 President Nixon visits China, meets Mao Zedong and Zhou Enlai, and signs the Shanghai Communiqué, opening relations after more than two decades of non-recognition."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Nixon in China",
+  "fit": "minor",
+  "notes": "Serves its era. Nixon's phrase was 'the week that changed the world', not 'shook'; 'twenty-five years of silence' corrected, since the break dated from 1949 and the two sides held ambassadorial talks. The traveler is replaced by a viewer at home. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Length of the first Mao meeting (about an hour) per US records"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an American housewife watching on live television: the snowy tarmac, the chopsticks, the toasts with mao-tai, her husband who fought in Korea; the cliché lines and 'silence' claim replaced.",
+  "original_sha256": "a9401e01eb36ab4117310d40ec4271e3aced0a73fb9fd338bb71df7114b0a729",
+  "reviewed": "2026-12-10"
+ },
+ "3765": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1972",
+     "corrected": "1972 CE (17 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Burglars were caught at the Watergate in a \"third-rate burglary\"; the traveler watched two young reporters pull the thread until the presidency unraveled.",
+     "corrected": "In the early hours of 17 June 1972 five men tied to Nixon's re-election committee are arrested inside the Democratic headquarters at the Watergate; the cover-up that follows leads to the President's resignation."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Break-In",
+  "fit": "minor",
+  "notes": "Serves its era. 'Nobody thought it mattered' overstated and softened; 'garage source' kept as Felt's garage meetings are documented in All the President's Men. The traveler is replaced by a newsroom clerk. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Purpose of the break-in remains disputed",
+   "Count of officials convicted varies by how it is counted"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Post night clerk: the Saturday police log, the tape on the latch, the rubber gloves and new hundred-dollar bills, two young reporters taking the story; the summary lines about tapes and resignation tightened.",
+  "original_sha256": "b1ff425644a1697e0ffbe7d01bf0c3392afc8f91f464074470c006e15e6c8b51",
+  "reviewed": "2026-12-10"
+ },
+ "3766": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1972",
+     "corrected": "1972 CE (5 to 6 September)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Munich and Fürstenfeldbruck, West Germany"
+    },
+    "description": {
+     "original": "Terrorists murdered eleven Israeli athletes at the Munich Olympics; the traveler heard Jim McKay say \"they're all gone\" as terrorism found television and never let go.",
+     "corrected": "On 5 and 6 September 1972 Black September attackers seize Israeli team members at the Munich Olympic Village; eleven Israelis and a West German policeman die, most in a failed rescue at Fürstenfeldbruck."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Munich",
+  "fit": "minor",
+  "notes": "Serves its era but the poem said the attackers took eleven Israelis; they killed two in the apartment and took nine hostage, eleven died in all. YAML region 'Germany' corrected to West Germany. The traveler is replaced by a volunteer hostess. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Night timeline at Fürstenfeldbruck reconstructed differently by sources"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a volunteer hostess in her pale blue Olympic dress: the morning news, the masked man on the balcony, the false midnight report of rescue, Jim McKay's words, the memorial and the Games resumed; the 'took eleven' error corrected.",
+  "original_sha256": "df22eac6a76f07679a811ca27475661cc10b3f242099a59e99f8e4b197237252",
+  "reviewed": "2026-12-10"
+ },
+ "3767": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1972",
+     "corrected": "1972 CE (8 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Wilkes-Barre, Pennsylvania, USA (programmes sent from New York)"
+    },
+    "description": {
+     "original": "HBO launched with uncut movies and no ads; the traveler watched launch night in a Manhattan bar as people laughed at paying for TV — then stopped laughing.",
+     "corrected": "On 8 November 1972 Home Box Office begins service to a few hundred cable homes in Wilkes-Barre, Pennsylvania, with a film and a hockey game and no commercials, starting pay television in America."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Cable's Big Bet",
+  "fit": "misfit",
+  "notes": "MISFIT fixed: the poem's launch night in a Manhattan bar could not happen, since HBO's first transmission went only to cable subscribers in Wilkes-Barre, Pennsylvania; 'a few thousand subscribers' corrected to a few hundred. Rewritten in Wilkes-Barre. YAML pass: date annotated, region corrected to Wilkes-Barre, short description rewritten.",
+  "check": [
+   "First-night subscriber count (about 365) varies by source",
+   "Order of the first night's film and hockey game varies by source"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a Wilkes-Barre living room: the new box on the set, the monthly fee argued over, a Paul Newman film with no commercials, the Rangers game, the neighbours laughing at paying for TV; the Manhattan bar and 'three hundred channels' close replaced.",
+  "original_sha256": "b7c71189306f182b07a3d0a7e0c5148bf15a983b8fee56d2b062947203176c59",
+  "reviewed": "2026-12-10"
+ },
+ "3768": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1972",
+     "corrected": "1972 CE (tavern test August or September; production from 29 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Sunnyvale, California, USA"
+    },
+    "description": {
+     "original": "Atari's Pong blipped onto bar screens and the coin box overflowed; the traveler twisted the knob in Sunnyvale as a bouncing dot built an industry.",
+     "corrected": "In late summer 1972 Atari tests Pong, a two-paddle table-tennis video game by Allan Alcorn, in a Sunnyvale tavern; it becomes the first widely successful coin-operated video game."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Pong",
+  "fit": "minor",
+  "notes": "Serves its era. 'The first video game the public ever loved' is qualified by Computer Space and the Odyssey; the YAML date November 1972 is the production date, the tavern test was earlier. The traveler is replaced by a bar regular. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Tavern test began August or September 1972, sources differ",
+   "Coin-box story comes from participants' accounts"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a bar regular at Andy Capp's: the wooden cabinet beside the pinball, the one-line instruction, the knob, the bloop, the line of players and the jammed coin box; the 'every esports arena' close replaced.",
+  "original_sha256": "358c37a7b0dc4d4cacadee6c59b4e4706f56e8d8af601e476aa0955b01e9e08b",
+  "reviewed": "2026-12-10"
+ },
+ "3769": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1972",
+     "corrected": "1972 CE (7 to 19 December; on the Moon 11 to 14 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Taurus-Littrow valley, the Moon (launched from Florida, USA)"
+    },
+    "description": {
+     "original": "The last Moonwalkers left their bootprints in December 1972; the traveler watched the splashdown knowing the plaque still waits on the moon while we stayed home.",
+     "corrected": "In December 1972 Apollo 17's Eugene Cernan and Harrison Schmitt spend three days in the Taurus-Littrow valley, the last humans so far to walk on the Moon, while Ronald Evans orbits overhead."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Last Footprints",
+  "fit": "minor",
+  "notes": "Serves its era but misquotes the plaque: 'We came in peace for all mankind' is from the Apollo 11 plaque; the Apollo 17 plaque is paraphrased instead. The traveler is replaced by a teacher. YAML pass: date annotated, region corrected to Taurus-Littrow on the Moon with launch from Florida, short description rewritten.",
+  "check": [
+   "Sample mass of about 110 kilograms per NASA",
+   "Photographer of The Blue Marble"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Houston teacher with her class: the night launch, the orange soil, Cernan's last words on the ladder, the empty valley afterward; the misquoted plaque line corrected and the 'still here' ending replaced.",
+  "original_sha256": "722e144574f9a7ee008c619a644ef06bfded5a55b5c1545f49927e3630ca4261",
+  "reviewed": "2026-12-10"
+ },
+ "3770": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1973",
+     "corrected": "1973 CE (22 January)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., and Dallas, Texas, USA"
+    },
+    "description": {
+     "original": "The Court legalized abortion and ignited the culture war; the traveler stood outside as two crowds gathered, already shouting past each other into fifty years of division.",
+     "corrected": "On 22 January 1973 the Supreme Court rules 7 to 2 in Roe v. Wade that the constitutional right of privacy covers a woman's decision to end a pregnancy; the ruling is overturned in 2022."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Roe v. Wade",
+  "fit": "minor",
+  "notes": "Serves its era but the scene of two crowds outside the Court that morning is unlikely, since the decision came without notice; 'culture war ignited overnight' is now qualified, as the conflict was already growing. The traveler is replaced by a Dallas nurse who has seen both sides. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Size of crowds at the Court on decision day is not documented"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Dallas nurse who has treated women after illegal abortions and knows Catholic colleagues who will grieve the news: the radio bulletin, LBJ's death the same day, the split at the nurses' station; the Court-steps crowd scene and 'two Americas' ending replaced.",
+  "original_sha256": "4457e24d33be1b534110bb8da30a22516d857b3c3ca46379a103828c544d92d9",
+  "reviewed": "2026-12-10"
+ },
+ "3771": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1973",
+     "corrected": "1973 CE (signed 27 January; last US troops left 29 March)"
+    },
+    "region": {
+     "original": "Vietnam",
+     "corrected": "Paris, France, and South Vietnam"
+    },
+    "description": {
+     "original": "America signed its way out of Vietnam with \"peace with honor\"; the traveler watched the troops fly out as the war ground on without them toward Saigon's fall.",
+     "corrected": "On 27 January 1973 the Paris Peace Accords are signed and Nixon calls it peace with honor; American prisoners come home and the last US troops leave in March, but the war goes on until Saigon falls in 1975."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Peace with Honor?",
+  "fit": "minor",
+  "notes": "Serves its era. Kissinger initialled but did not sign; the foreign ministers signed on 27 January; the YAML region 'Vietnam' does not reflect that it was signed in Paris. The traveler is replaced by a South Vietnamese interpreter. YAML pass: date annotated, region corrected to Paris and South Vietnam, short description rewritten.",
+  "check": [
+   "Number of returned POWs, 591, per Department of Defense"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a South Vietnamese interpreter seeing the last American troops off: the American officer who taught him idioms, the ceasefire flags, the last planes in March, his own family staying behind; 'honor thin as paper' kept in spirit, the closing restatement replaced.",
+  "original_sha256": "a21314d1cf4334d0d8bf5f349a52d253af287614c12bdd757edfa0fc81a97451",
+  "reviewed": "2026-12-10"
+ },
+ "3772": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1973",
+     "corrected": "1973 CE (US 1 March; UK later in March, sources differ)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "London, UK (released first in the USA)"
+    },
+    "description": {
+     "original": "Pink Floyd's Dark Side of the Moon began its fourteen-year chart run; the traveler dropped the needle and watched white light split into every color of the decade.",
+     "corrected": "In March 1973 Pink Floyd release The Dark Side of the Moon, recorded at Abbey Road, an album about time, money and madness that stays on the US album chart for more than fourteen years."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Dark Side",
+  "fit": "minor",
+  "notes": "Serves its era; the fourteen-year chart run is accurate for the US Billboard chart, now specified. 'Soundtrack of half the planet' is hyperbole and is removed. The traveler is replaced by a London student. YAML pass: date annotated with the two release dates, region narrowed, short description rewritten.",
+  "check": [
+   "UK release date varies by source",
+   "Sales of about 45 million are an estimate"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a London student with a borrowed turntable during strikes and power cuts: the heartbeat, the clocks, the cash register, the wordless vocal, the prism poster on the wall; the 'what the seventies did to us' close replaced.",
+  "original_sha256": "c1dbe663eb89872e2fca888d7f8acf3a5009b8e124eb816e697692c1619bf3b9",
+  "reviewed": "2026-12-10"
+ },
+ "3773": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1973",
+     "corrected": "1973 CE (launched 14 May; first crew 25 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Earth orbit (launched from Florida; controlled from Houston, USA)"
+    },
+    "description": {
+     "original": "Skylab hosted America's first space-station crews in a converted rocket stage; the traveler toured the backup module and saw humanity keep an address above the sky.",
+     "corrected": "In May 1973 Skylab, America's first space station, is damaged at launch; its first crew saves it with a hand-deployed parasol sunshade, and three crews live aboard for a total of about 171 days."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "A House in Orbit",
+  "fit": "minor",
+  "notes": "Serves its era. The backup workshop is at the Smithsonian in Washington, not Houston; 'six years humanity had an address' is softened, as crews lived aboard only about 171 days. The traveler is replaced by a flight controller. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Total crewed days of about 171 per NASA",
+   "Esperance littering fine is widely reported"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a flight controller in Houston: the torn shield, rising temperatures, the parasol pushed out through the airlock, the first night the readings fell; the museum tour and closing summary replaced.",
+  "original_sha256": "df52bdf99b81b2c086b9b8a662e80a7da539a1f8fb26aeb9fb94f2750a8d86fe",
+  "reviewed": "2026-12-10"
+ },
+ "3774": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1973",
+     "corrected": "1973 CE (6 to about 25 October)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Suez Canal, Sinai and Golan Heights (Egypt, Syria and Israel)"
+    },
+    "description": {
+     "original": "Egypt and Syria attacked Israel on Yom Kippur; the traveler heard Tel Aviv's sirens as the superpowers teetered at DEFCON 3 and the oil weapon loaded.",
+     "corrected": "On 6 October 1973, on Yom Kippur, Egypt and Syria attack Israel across the Suez Canal and on the Golan; after about three weeks of fighting and a superpower alert, a ceasefire takes hold."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The October War",
+  "fit": "minor",
+  "notes": "Serves its era. 'Eighteen days' is replaced by the disputed end dates; the war's three names are given; 'nearly broke' is now framed as the early Golan crisis. The traveler is replaced by a reservist. YAML pass: date annotated, region corrected from 'Middle East' to the Suez Canal, Sinai and Golan, short description rewritten.",
+  "check": [
+   "Casualty figures vary by source",
+   "Taxis and private cars used to reach units are widely reported"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tel Aviv reservist called from a synagogue on Yom Kippur: the sirens at two, the empty roads filling, the ride north in a stranger's car, the Golan and the long war; the summary of superpower moves moved into the description.",
+  "original_sha256": "1dbfadf99c39507e76fb2c6bfa34cc0fc15dc6429c247ab300af5968ffb20d76",
+  "reviewed": "2026-12-10"
+ },
+ "3775": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1973",
+     "corrected": "1973 to 1974 CE (cuts from 17 October 1973; embargo lifted March 1974)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Arab oil states and the United States (New Jersey)"
+    },
+    "description": {
+     "original": "Arab states cut oil shipments and gas lines snaked around the block; the traveler waited in a New Jersey line as the world learned the desert held a lever.",
+     "corrected": "From 17 October 1973 Arab oil producers cut output and embargo the United States, and oil prices roughly quadruple by January 1974; gas lines and odd-even rationing follow that winter."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Oil Shock",
+  "fit": "minor",
+  "notes": "Serves its era. The lines peaked in the winter of 1973 to 1974, after the October announcement, and their cause is disputed; 'prices quadrupled' is accurate for the posted price by January 1974. The traveler is replaced by a commuter. YAML pass: date annotated as 1973 to 1974, region corrected from 'Middle East' to the Arab oil states and the United States, short description rewritten.",
+  "check": [
+   "Size of the US aid request, about 2.2 billion dollars",
+   "Role of price controls in causing gas lines is debated"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a New Jersey commuter: the plate ending in an odd number, the line round the block at six, the flag signs at stations, the thermostat down, the neighbour's new small car; the 'desert lever' maxim replaced.",
+  "original_sha256": "1144134e3eaf34e0b5c877e22d259480eb5ca3505edb7603dd78d07131225463",
+  "reviewed": "2026-12-10"
+ },
+ "3776": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1973",
+     "corrected": "1973 CE (26 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (set and partly filmed in Georgetown, Washington, D.C.)"
+    },
+    "description": {
+     "original": "The Exorcist terrified audiences worldwide; the traveler stood in a Georgetown line wrapping the block as horror grew up and priests debated a film like theology.",
+     "corrected": "On 26 December 1973 The Exorcist, William Friedkin's film of William Peter Blatty's novel, opens to long lines and reports of fainting, and becomes the first horror film nominated for Best Picture."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Exorcist",
+  "fit": "minor",
+  "notes": "Serves its era. 'The Vatican weighed in' is not supported and is removed; the speaker's opening-week Georgetown screening is not documented, so the poem no longer places it there. 'Horror grew up' is qualified by Rosemary's Baby. The traveler is replaced by a schoolteacher. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Cinemas showing the film on opening day, a small number, figure varies by source",
+   "Fainting reports may be inflated by publicity"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Catholic schoolteacher in a cinema line: the cold, a rosary in a woman's pocket, the hospital scenes, the old priest arriving in the fog; the 'pea soup' and Vatican lines replaced, and her faith tested rather than simply possessed.",
+  "original_sha256": "c8b07846703370918d3e28c76389986e714761e05e8d606b2f09f6ad988cc968",
+  "reviewed": "2026-12-10"
+ },
+ "3777": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1974",
+     "corrected": "1974 CE (first issue dated 4 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York, USA (sold nationwide)"
+    },
+    "description": {
+     "original": "People magazine debuted with Mia Farrow on the cover; the traveler bought it at a newsstand and watched celebrity culture get the bible that would eat the world.",
+     "corrected": "In March 1974 Time Inc. launches People magazine, with Mia Farrow on the first cover, a weekly of personalities and human interest that becomes a pillar of celebrity culture."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Hello, People",
+  "fit": "minor",
+  "notes": "Serves its era; the poem's cultural judgement is opinion and is now framed through Boorstin's argument. 'Famous for being famous' is Boorstin's idea from 1961, credited. The traveler is replaced by a cashier. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "First issue print run and sales figures vary by source",
+   "Cover price of 35 cents per contemporary reports"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a supermarket cashier: the new rack by the gum, Mia Farrow's face, customers with Watergate in the headlines buying it anyway, the cashier reading it on her break; the 'eat the world' close replaced with her own small turning away.",
+  "original_sha256": "6d4076f546e0436b14a0462eecb68b23ffba6dcc2b6141c6c62a6a1c35bb9e3a",
+  "reviewed": "2026-12-10"
+ },
+ "3778": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1974",
+     "corrected": "1974 CE (late March, most often 29 March)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Lintong, near Xi'an, Shaanxi, China"
+    },
+    "description": {
+     "original": "Farmers digging a well unearthed China's buried terracotta warriors; the traveler walked the pits at Xi'an among thousands of patient stone faces staring east.",
+     "corrected": "In March 1974 farmers digging a well near Xi'an find fragments of fired clay soldiers, the first sign of the Terracotta Army buried near the tomb of Qin Shi Huang, the first emperor."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Clay Army",
+  "fit": "minor",
+  "notes": "Serves its era. The figures are fired clay, not stone, and 'thousands' found at once is corrected, since the scale emerged over years of excavation; 'each face different' qualified. The traveler is replaced by a farmer. YAML pass: date annotated, region narrowed, short description rewritten without 'stone faces'.",
+  "check": [
+   "Discovery date most often given as 29 March 1974",
+   "Total figure estimate of about 8,000 across the pits"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a well-digging farmer: the drought, the hard red layer, the clay head that looked back, the fear of bad luck, the official on his bicycle, the long years of digging; 'patient as stone' replaced and the closing aphorism removed.",
+  "original_sha256": "c16527ca0434f826fe7ac521610491d9fc58966aceb2feb40431159129bb84c1",
+  "reviewed": "2026-12-10"
+ },
+ "3779": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1974",
+     "corrected": "1974 CE (26 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Troy, Ohio, USA"
+    },
+    "description": {
+     "original": "A pack of gum became the first barcode scan in an Ohio supermarket; the traveler heard the beep that rewired checkout, inventory, and modern retail.",
+     "corrected": "On 26 June 1974 a ten-pack of Juicy Fruit gum, rung up at 67 cents at a Marsh supermarket in Troy, Ohio, becomes the first product sold by scanning a Universal Product Code."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Beep",
+  "fit": "minor",
+  "notes": "Serves its era, but 'ten cents of gum' is wrong: the ten-pack rang up at 67 cents. 'First barcode scan' qualified to the first UPC scan in a store. The traveler is replaced by a shopper. YAML pass: date annotated, region narrowed, short description rewritten with the correct price.",
+  "check": [
+   "Time of the scan, about 8:01 a.m., per Marsh and Smithsonian accounts"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a shopper in line at Marsh: the reporters and company men in the aisle, the gum held up like a prize, the red light, the beep and the printed receipt, the cashier's grin; price corrected to sixty-seven cents.",
+  "original_sha256": "ee4881a1f8924af940a2441daf1f3ea9d927846d3a26b716918245f0af5c24e6",
+  "reviewed": "2026-12-10"
+ },
+ "3780": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1974",
+     "corrected": "1974 CE (8 to 9 August)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Watergate forced Nixon's resignation; the traveler watched the farewell V-sign from the White House lawn as evidence, press, and law proved nobody is above it.",
+     "corrected": "On 9 August 1974 Richard Nixon resigns the presidency, the only president to do so, after the Watergate tapes show his role in the cover-up; Gerald Ford is sworn in at noon."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Nixon Resigns",
+  "fit": "minor",
+  "notes": "Serves its era. 'The jowls' is mockery out of place and is removed; 'I am not a crook' was said in November 1973, not in the resignation speech, so the poem no longer implies it. The traveler is replaced by a stenographer. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Number of officials convicted varies by how it is counted"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young stenographer: typing up the speech, the East Room farewell with its talk of his mother, the walk to the helicopter, the V sign, Ford's oath at noon; the jowls and stray quotation replaced.",
+  "original_sha256": "e5ad2637169275c1a5b09504a66a66ea45f57b29e57f17c769c94ef9bc9efc8c",
+  "reviewed": "2026-12-10"
+ },
+ "3781": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1974",
+     "corrected": "1974 CE (12 September)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Addis Ababa, Ethiopia"
+    },
+    "description": {
+     "original": "Ethiopia's emperor was deposed by his own army; the traveler walked empty Addis Ababa halls as three thousand years of kingdom ended with an old man in a Volkswagen.",
+     "corrected": "On 12 September 1974 the military Derg deposes Emperor Haile Selassie, ruler since 1930, after famine, strikes and mutinies; he dies in custody in 1975 and the monarchy ends."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Lion Falls",
+  "fit": "minor",
+  "notes": "Serves its era. 'Three thousand years a kingdom' is tradition, now set against historians' dating; 'god to the Rastafari' kept as their belief; the Volkswagen is widely reported and now hedged. The traveler is replaced by a palace servant. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Emperor's reported reply about the revolution comes from later accounts",
+   "Volkswagen detail comes from widely repeated accounts",
+   "Cause of death in August 1975 is disputed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an old palace servant: the famine film on the New Year's television, the officers in the morning, the small car at the gate, the lions not fed, the servant's mixed loyalty and grief; the 'old man in a Beetle' ending replaced.",
+  "original_sha256": "adc0100ad6f291b4ba509e220fd8405d2ac916d821d9024b99e3f158c8f31efe",
+  "reviewed": "2026-12-10"
+ },
+ "3782": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "1974 CE",
+     "corrected": "1974 CE (first prototype, spring; sold in Budapest from 1977, worldwide from 1980)"
+    },
+    "region": {
+     "original": "Hungary",
+     "corrected": "Budapest, Hungary"
+    },
+    "description": {
+     "original": "Rubik's Cube twisted onto shelves with 43 quintillion combinations; the traveler scrambled one in Budapest while the next table solved it — every desk's 2 a.m. tormentor.",
+     "corrected": "In spring 1974 Ernő Rubik, a Budapest design teacher, builds the first wooden prototype of his Magic Cube and takes about a month to solve it; it reaches Budapest shops in 1977 and the world in 1980."
+    }
+   },
+   "reason": "Date annotated to separate the 1974 prototype from sale in 1977 and 1980; region narrowed; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Cube",
+  "fit": "misfit",
+  "notes": "MISFIT fixed: the poem set a café full of players solving the cube in 1974, when only Rubik's own prototype existed; shops sold it from 1977 and the world from 1980. Rewritten around the prototype. YAML pass: date annotated with the invention and sale dates, region narrowed, short description rewritten.",
+  "check": [
+   "Prototype material, wood, per Rubik's account",
+   "Sales estimate of several hundred million varies by source"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a student in Rubik's studio: the wooden blocks and rubber bands, the first twist, the colours lost, his month of trying, the cube on his desk among drawings; the café scene and 'every desk' ending replaced.",
+  "original_sha256": "b8f33746bb495d926b252bedb1918fc19890c8e0ba62a545e4d218638f9f2f02",
+  "reviewed": "2026-12-10"
+ },
+ "3783": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1975",
+     "corrected": "1975 CE (4 April traditional; partnership formalised 1977)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Albuquerque, New Mexico, USA"
+    },
+    "description": {
+     "original": "Gates and Allen founded Microsoft in Albuquerque; the traveler met the two kids coding through the night on their bet that software would become king.",
+     "corrected": "In April 1975 Bill Gates and Paul Allen form Micro-Soft in Albuquerque to sell their BASIC for the Altair 8800 kit computer, betting that software will matter more than hardware."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Two Kids and a Computer",
+  "fit": "minor",
+  "notes": "Serves its era. 'Biggest company on earth' is now 'at times the most valuable'; the founding date is traditional. The traveler who 'met them' is replaced by a MITS worker. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Name Micro-Soft first appears in a late 1975 document",
+   "Gates's memoir Source Code published 2025"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a MITS assembly worker: the Altair kits on the benches, the paper tape, the first BASIC prompt, the two young men sleeping in the motel and working in the lab at night; the 'everyone laughed' line replaced.",
+  "original_sha256": "60320a0b5e69d2a43ca06b64d0832d07e3297c3d43e824e767ffcd27644ec606",
+  "reviewed": "2026-12-10"
+ },
+ "3784": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1975",
+     "corrected": "1975 CE (29 to 30 April)"
+    },
+    "region": {
+     "original": "Vietnam",
+     "corrected": "Saigon, South Vietnam (now Ho Chi Minh City)"
+    },
+    "description": {
+     "original": "Helicopters lifted off the Saigon embassy roof as tanks crashed the palace gates; the traveler watched from a nearby rooftop as twenty years ended in confusion.",
+     "corrected": "On 29 and 30 April 1975 American helicopters evacuate about seven thousand people from Saigon as North Vietnamese forces arrive; tanks break into the Independence Palace and South Vietnam surrenders."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Saigon Falls",
+  "fit": "minor",
+  "notes": "Serves its era. 'Tanks crashed the palace gates by noon' is close; the time is late morning. The war's length and the Vietnamese death toll are disputed and now given as ranges. The traveler on a rooftop is replaced by a Saigon woman. YAML pass: date annotated, region narrowed to Saigon, short description rewritten.",
+  "check": [
+   "Evacuation total of about 7,000 per US accounts",
+   "Time of the palace gate break-in varies slightly by source"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Saigon typist who worked for the Americans: the burned papers, the white Christmas song on the radio as the evacuation signal, the helicopters over the roofs, the crowd outside the embassy, the tanks at the palace, her own choice to stay; the casualty arithmetic moved to the description.",
+  "original_sha256": "896f1b97e30666e8189a96caaaab658cdc93cb3ad60f15c340f4ab4b06527e7a",
+  "reviewed": "2026-12-10"
+ },
+ "3785": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1975",
+     "corrected": "1975 CE (20 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "United States (filmed on Martha's Vineyard, Massachusetts)"
+    },
+    "description": {
+     "original": "Jaws emptied the beaches on two notes and birthed the summer blockbuster; the traveler sat in a screaming opening-weekend crowd as a 27-year-old Spielberg rewrote Hollywood.",
+     "corrected": "On 20 June 1975 Steven Spielberg's Jaws opens wide across America with heavy TV advertising and becomes the highest-earning film to that date, usually credited with creating the summer blockbuster."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Jaws",
+  "fit": "minor",
+  "notes": "Serves its era, but Spielberg was 28 at release, not 27; 'invented the modern movie' and 'nobody swam' are overstated and softened. The traveler is replaced by an usher. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Opening screen count about 409 or 464, sources differ",
+   "Beach attendance drop is anecdotal"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teenage usher in a cinema: lines down the block, the two low notes, the head in the boat, popcorn in the air, the usher's own summer by the lake; the 'formula' ending replaced.",
+  "original_sha256": "3fc5730220174b6b16c47989bc03164d6fec2ead20141a975fa94396bad01c7e",
+  "reviewed": "2026-12-10"
+ },
+ "3786": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1975",
+     "corrected": "1975 CE (launched 15 July; docked 17 July)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Earth orbit (launched from Baikonur, USSR, and Florida, USA)"
+    },
+    "description": {
+     "original": "American and Soviet ships docked and enemies shook hands in orbit; the traveler watched live as détente floated in zero gravity above a twice-nearly-destroyed planet.",
+     "corrected": "On 17 July 1975 an American Apollo and a Soviet Soyuz dock in orbit, and Thomas Stafford and Alexei Leonov shake hands through the hatch, a symbol of détente."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Handshake in Space",
+  "fit": "minor",
+  "notes": "Serves its era. 'Nearly destroyed twice' is not supported and is corrected to the Cuban crisis and nuclear fear in general; '140 miles up' is about right and given in kilometres. The YAML region 'Space' is replaced. The traveler is replaced by a Moscow viewer. YAML pass: date annotated, region named as Earth orbit with launch sites, short description rewritten.",
+  "check": [
+   "Docking altitude about 220 kilometres per NASA"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Moscow girl whose father worked on the docking ring: the television in the kitchen, Leonov's grin, the American's careful Russian, the gifts of seeds and pins, her father's quiet pride; the 'one crew' close replaced.",
+  "original_sha256": "b35ef05db8070750968f2ab2a5ae430a25a92ff62e6f99568e01fe246d8eae73",
+  "reviewed": "2026-12-10"
+ },
+ "3787": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1975",
+     "corrected": "1975 CE (11 October)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York City, USA"
+    },
+    "description": {
+     "original": "Saturday Night Live premiered with its gang of twenty-somethings; the traveler sat in the first-season audience as comedy got dangerous, live, and unforgiving.",
+     "corrected": "On 11 October 1975 NBC's Saturday Night, later Saturday Night Live, premieres live from New York with host George Carlin and the Not Ready for Prime Time Players."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Live from New York",
+  "fit": "minor",
+  "notes": "Serves its era. The show was called NBC's Saturday Night until 1977; 'fifty years it's been running' is correct as of its fiftieth season. The traveler is replaced by an audience member. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Order of the cold open and Chase's line per broadcast recording"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a student in the studio audience: free tickets from a friend at NBC, the cold open with the bees and the English lesson, Carlin's monologue, the sense that anything could go wrong live; the summary close replaced.",
+  "original_sha256": "6e790d98b24a020574e2a18c8a32ad5189dc6243db306992f0d60df379455a40",
+  "reviewed": "2026-12-10"
+ },
+ "3788": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1975",
+     "corrected": "1975 CE (7 December)"
+    },
+    "region": {
+     "original": "East Timor",
+     "corrected": "Dili and East Timor"
+    },
+    "description": {
+     "original": "Indonesia seized East Timor and the world looked away through twenty-four years of dying; the traveler filed stories nobody printed and learned the world chooses what to notice.",
+     "corrected": "On 7 December 1975 Indonesia invades East Timor, a day after Ford and Kissinger meet Suharto; a truth commission later counts at least 102,800 conflict deaths before independence is won."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Forgotten Invasion",
+  "fit": "minor",
+  "notes": "Serves its era. 'A quarter of the population dead' is the upper range; the truth commission figures are now given. The traveler, 'one of the few who went', is replaced by a Timorese girl. YAML pass: date annotated, region named as Dili and East Timor, short description rewritten.",
+  "check": [
+   "Death toll per the CAVR report of 2005, with range"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Timorese girl in Dili: the planes at dawn, the parachutes over the harbour, the family flight into the hills, the radio going silent, the outside world not answering; 'the world chooses' maxim kept in spirit but shown, not stated.",
+  "original_sha256": "4393ab1416def3e9e5d7e7377bd5fd7da674ae0d940e1c4979584ec8e20fca98",
+  "reviewed": "2026-12-10"
+ },
+ "3789": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1976",
+     "corrected": "1976 CE (1 April; incorporated 3 January 1977)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Los Altos and Mountain View, California, USA"
+    },
+    "description": {
+     "original": "Two Steves started Apple in a Los Altos garage on April Fool's Day; the traveler breathed the soldering smoke of fifty circuit boards and impossible optimism.",
+     "corrected": "On 1 April 1976 Steve Jobs, Steve Wozniak and Ronald Wayne found the Apple Computer Company; their first order is fifty Apple I boards for the Byte Shop, built partly in a Los Altos garage."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Apple Is Born",
+  "fit": "minor",
+  "notes": "Serves its era. The garage's role is now qualified by Wozniak's own account; 'most valuable company in human history' is hedged to market value, which moves daily. Ronald Wayne added. The traveler is replaced by a teenage helper. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Ages and Wayne's share sale per Wayne's and Isaacson's accounts",
+   "Price of 500 dollars per board for the Byte Shop order"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a neighbour teenager stuffing chips into boards for a few dollars: the garage on Crist Drive, the solder smell, the barefoot older boy who talks about beauty, the engineer who barely talks, the fifty boards in boxes; the 'most valuable company' ending replaced.",
+  "original_sha256": "274bc6906b3af77af593af35e551c7200173213f981caecc4d44f7acda142948",
+  "reviewed": "2026-12-10"
+ },
+ "3790": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1976",
+     "corrected": "1976 CE (4 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "New York Harbor, Philadelphia and across the United States"
+    },
+    "description": {
+     "original": "America turned two hundred with tall ships and fireworks; the traveler sailed the harbor parade as a wounded nation blew out its candles grinning.",
+     "corrected": "On 4 July 1976 the United States marks two hundred years of independence with tall ships in New York Harbor, fireworks nationwide and celebrations that mix pride, commerce and dissent."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Two Hundred Candles",
+  "fit": "minor",
+  "notes": "Serves its era. The traveler sailing with the parade is replaced by a boy watching from a pilot boat; the dating sentence adds the second of July vote and August signing. YAML pass: date annotated, region narrowed to New York Harbor and the nation, short description rewritten.",
+  "check": [
+   "Number of tall ships in Operation Sail varies by how they are counted"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Brooklyn boy on his father's pilot boat: the sails coming up the Narrows, the fireboats spraying, the hydrants painted as soldiers, his father's Vietnam silence, the night fireworks over the Statue of Liberty; the 'still arguing' close replaced.",
+  "original_sha256": "92607665376b13c87ab2a3a334e88ca54d042b26ddc8b3f4c7e3c8096f1e24f8",
+  "reviewed": "2026-12-10"
+ },
+ "3791": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1976",
+     "corrected": "1976 CE (20 July)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Chryse Planitia, Mars (controlled from Pasadena, California, USA)"
+    },
+    "title": {
+     "original": "Footprints on Mars",
+     "corrected": "Viking Lands on Mars"
+    },
+    "description": {
+     "original": "Viking landed and sent the first photos from Mars; the traveler cheered at mission control as humanity stood on another planet by robot proxy.",
+     "corrected": "On 20 July 1976 NASA's Viking 1 lander touches down on Chryse Planitia and sends back the first clear pictures from the surface of Mars, then tests the soil for signs of life."
+    }
+   },
+   "reason": "Retitled from 'Footprints on Mars' (no person landed); date annotated; region named as Chryse Planitia with JPL control; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Viking Lands on Mars",
+  "fit": "minor",
+  "notes": "Serves its era. The title 'Footprints on Mars' misleads, since no person landed, and is changed to Viking Lands on Mars; 'first photo from the surface' qualified by Mars 3's brief signal; the pink sky correction added. The traveler is replaced by a JPL technician. YAML pass: title, date, region and short description corrected.",
+  "check": [
+   "Mars 3 signal duration of about twenty seconds per Soviet reports",
+   "Viking 1 operations ended November 1982"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a JPL technician watching the first image build: the long delay of the signal, the strip of picture growing on the monitor, the footpad, the rocks, the cheer, the sky's colour argued over the next day; 'Forty years later' close replaced.",
+  "original_sha256": "7417022f9861ec2b48024e0348157fc85c9be7f13dd519f093557bbaaaba9881",
+  "reviewed": "2026-12-10"
+ },
+ "3792": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1976",
+     "corrected": "1976 CE (28 July, 3:42 a.m. local time)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Tangshan, Hebei, China"
+    },
+    "description": {
+     "original": "An earthquake flattened Tangshan, killing hundreds of thousands; the traveler walked ruins where rescuers dug with bare hands and pride refused foreign help.",
+     "corrected": "At 3:42 a.m. on 28 July 1976 a great earthquake destroys Tangshan in northern China; the official death toll is about 242,000, and China declines foreign aid."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "The Earth Shakes Tangshan",
+  "fit": "minor",
+  "notes": "Serves its era. 'The century's worst quake by toll' is disputed, as Haiyuan in 1920 is comparable; death figures now give the official count and the unsupported higher estimates; magnitude disputed. The traveler walking the ruins is replaced by a survivor, since foreigners were kept out. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Official death toll 242,419 published 1979",
+   "Magnitude 7.8 Chinese figure against about 7.5 to 7.6 moment magnitude"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a survivor: the hot night, the light before the quake, the roof coming down, a neighbour's hands digging, her husband found in the afternoon, the rain and the tents, help from abroad refused; the 'pride in rubble' lines softened into her own words.",
+  "original_sha256": "d4bc77ccf10d204e217bc4d640b8b438865fd9f1a8125dbec93aebec96aa3a0f",
+  "reviewed": "2026-12-10"
+ },
+ "3793": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1976",
+     "corrected": "1976 CE (died 9 September; memorial 18 September)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Beijing, China"
+    },
+    "description": {
+     "original": "Mao died and China exhaled after decades of campaigns; the traveler filed past the crystal coffin in Beijing as a million mourners breathed out.",
+     "corrected": "On 9 September 1976 Mao Zedong dies in Beijing; a million people attend the memorial meeting in Tiananmen Square, and within a month the Gang of Four is arrested."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3754-3793 (delegated run)"
+  },
+  "title": "Mao Is Gone",
+  "fit": "misfit",
+  "notes": "MISFIT fixed: the poem had mourners filing past the crystal coffin in 1976, but the crystal sarcophagus and mausoleum date from 1977; in September 1976 the body lay in state in the Great Hall. 'A million filing past' corrected to the million at the memorial meeting. The traveler is replaced by a textile worker. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Size of the 18 September memorial crowd, about a million, per official reports",
+   "Famine death estimates vary widely"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Beijing textile worker: the midnight announcement on the loudspeaker, the black armbands made in her own factory, the three minutes of silence with sirens and whistles, required weeping and her private thoughts of a brother sent to the countryside; crystal coffin removed.",
+  "original_sha256": "0e306f24a6b3c9a0e8a4b07780bcf2cfb9a71b7fdce2184229bd60c52968d597",
+  "reviewed": "2026-12-10"
  }
 }
