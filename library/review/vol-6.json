@@ -5077,7 +5077,18 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten as a supermarket cashier: the new rack by the gum, Mia Farrow's face, customers with Watergate in the headlines buying it anyway, the cashier reading it on her break; the 'eat the world' close replaced with her own small turning away.",
   "original_sha256": "6d4076f546e0436b14a0462eecb68b23ffba6dcc2b6141c6c62a6a1c35bb9e3a",
-  "reviewed": "2026-12-10"
+  "reviewed": "2026-12-10",
+  "pending_verification": {
+   "details": [
+    "35 cent cover price",
+    "first print run"
+   ],
+   "status": "pending source verification; must be checked before the next library pass",
+   "visible_note": "Note: two details, the 35 cent cover price and the first print run, are pending source verification and must be checked before the next library pass.",
+   "visible_note_location": "library/data/revised-6f.json, entry 3777, end of 'context' (rendered under 'The world around it')",
+   "shipped_as_is": "Roger, 2026-12-10 10:35 AM CT: ship Volume 6 entries 3754-3793 with the accuracy flags as-is; do not hold for the source check on these two details.",
+   "recorded": "2026-12-10"
+  }
  },
  "3778": {
   "yaml_pass": {
