@@ -1,12 +1,12 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>The Living Library: 4,300 poems through history | NextXus HumanCodex</title>
+<title>The Galactic Library: 4,300 poems through history | NextXus HumanCodex</title>
 <meta name="twitter:card" content="summary">
 <meta property="og:site_name" content="Next-Xus Federation">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://next-xus.org/library/">
 <meta property="og:description" content="4,300 poems from deep time to tomorrow, one for each moment in the history of the world. Free to browse, free to download, free to print.">
-<meta property="og:title" content="The Living Library: 4,300 poems through history | NextXus HumanCodex">
+<meta property="og:title" content="The Galactic Library: 4,300 poems through history | NextXus HumanCodex">
 <link rel="canonical" href="https://next-xus.org/library/">
 <meta name="robots" content="index, follow">
 <meta name="description" content="4,300 poems from deep time to tomorrow, one for each moment in the history of the world. Free to browse, free to download, free to print.">
@@ -20,7 +20,7 @@
 #astq:focus,#fq:focus,#q:focus{outline:4px solid #d4af37;outline-offset:2px}
 #astris h2{font-size:1.6rem}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"The Living Library: 4,300 poems through history | NextXus HumanCodex","url":"https://next-xus.org/library/","isPartOf":{"@type":"WebSite","name":"Next-Xus Federation","url":"https://next-xus.org/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"The Galactic Library: 4,300 poems through history | NextXus HumanCodex","url":"https://next-xus.org/library/","isPartOf":{"@type":"WebSite","name":"Next-Xus Federation","url":"https://next-xus.org/"}}</script>
 </head><body>
 <style>
 .ai-greeting{display:flex;gap:16px;align-items:center;background:#101412;border:2px solid #c9a84c;border-radius:16px;padding:16px;margin:16px auto;max-width:900px}
@@ -37,7 +37,7 @@ body{padding-bottom:90px}
 <div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#00ff88,#c9a84c);display:flex;align-items:center;justify-content:center;font-size:1.8rem;font-weight:800">📚</div>
 <div>
 <h2>Library Guide</h2>
-<p>Galactic Living Library. Poems and volumes. Volume 1 edited. Ask or listen. <button onclick="document.getElementById('chatPanel').classList.add('open')" style="background:#00ff88;border:none;padding:6px 12px;border-radius:6px;font-weight:700;cursor:pointer">Open Chat</button></p>
+<p>Galactic Library. Poems and volumes. Volume 1 edited. Ask or listen. <button onclick="document.getElementById('chatPanel').classList.add('open')" style="background:#00ff88;border:none;padding:6px 12px;border-radius:6px;font-weight:700;cursor:pointer">Open Chat</button></p>
 </div>
 </div>
 <div class="chat-panel" id="chatPanel">
@@ -55,8 +55,8 @@ body{padding-bottom:90px}
 const synth=window.speechSynthesis;let voiceEnabled=false;
 const statusEl=document.getElementById('voiceStatus');
 function speak(t){if(!voiceEnabled||!synth)return;synth.cancel();const u=new SpeechSynthesisUtterance(t);u.rate=0.95;synth.speak(u);statusEl.textContent='Speaking…';u.onend=()=>statusEl.textContent='Voice ready';}
-document.getElementById('btnEnable').onclick=()=>{voiceEnabled=!voiceEnabled;statusEl.textContent=voiceEnabled?'Voice ready':'Voice off';document.querySelectorAll('.voice-bar button.alt').forEach(b=>b.disabled=!voiceEnabled);if(voiceEnabled)speak('Voice enabled. This is the Galactic Living Library.');};
-document.getElementById('btnThisPage').onclick=()=>speak('The Galactic Living Library. Poems about events. Six volumes. Volume 1 is edited and approved. The other five need editing and approval. Free for all.');
+document.getElementById('btnEnable').onclick=()=>{voiceEnabled=!voiceEnabled;statusEl.textContent=voiceEnabled?'Voice ready':'Voice off';document.querySelectorAll('.voice-bar button.alt').forEach(b=>b.disabled=!voiceEnabled);if(voiceEnabled)speak('Voice enabled. This is the Galactic Library.');};
+document.getElementById('btnThisPage').onclick=()=>speak('The Galactic Library. Poems about events. Six volumes. Volume 1 is edited and approved. The other five need editing and approval. Free for all.');
 document.getElementById('btnHelp').onclick=()=>speak('Ask in the chat about any volume or poem. Free. Own your code. The Library grows.');
 const msgs=document.getElementById('chatMessages');
 const inp=document.getElementById('chatInput');
@@ -187,12 +187,12 @@ if (isOwner) document.getElementById('aiStatus').textContent = 'Owner mode: max 
 <a href="https://keywebco.github.io/">Store</a>
 </nav></header>
 <main id="main">
-<h1>The Living Library</h1>
+<h1>The Galactic Library</h1>
 <p class="lead">4,300 poems, one for each moment in the history of the world, from deep time to tomorrow. Read them free. Download them free. Print them free. Forever.</p>
 <figure style="margin:14px 0"><img src="images/library-banner.jpg" alt="A spiral of glowing bookshelves in space around a great open book, with a pyramid, a steamship, a trilobite and a starship drifting through the galaxy" width="1600" height="685" style="width:100%;height:auto;border-radius:10px"></figure>
-<div class="card" style="margin:14px 0"><b>Watch: the Galactic Living Library.</b>
+<div class="card" style="margin:14px 0"><b>Watch: the Galactic Library.</b>
 <div id="vid" style="position:relative;aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden;margin-top:8px">
-<button type="button" id="vplay" aria-label="Play the Galactic Living Library video" style="all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative"><img src="https://i.ytimg.com/vi/HCFR7R6HHX4/hqdefault.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;opacity:.85"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:700;color:#fff;background:rgba(0,0,0,.25)">&#9654; Play video</span></button></div>
+<button type="button" id="vplay" aria-label="Play the Galactic Library video" style="all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative"><img src="https://i.ytimg.com/vi/HCFR7R6HHX4/hqdefault.jpg" alt="" loading="lazy" style="width:100%;height:100%;object-fit:cover;opacity:.85"><span style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:700;color:#fff;background:rgba(0,0,0,.25)">&#9654; Play video</span></button></div>
 <p class="note">A few seconds, with text. It loads from YouTube only when you press play. <a href="https://youtu.be/HCFR7R6HHX4" rel="noopener">Open on YouTube</a></p></div>
 
 <div class="card" style="margin:14px 0"><b>The raw files are free.</b> Six plain text files, one per volume. <a href="https://github.com/Keywebco/nextxus-humancodex/tree/main/library/data">Download them from GitHub</a>. They are meant to be copied, printed and shared.</div>
@@ -240,7 +240,7 @@ if (isOwner) document.getElementById('aiStatus').textContent = 'Owner mode: max 
 <li><b>Sponsor, $35 or more (coming soon):</b> every special feature, for life.</li>
 <li><b>Each year:</b> we may ask for a donation of any amount. It is never required.</li>
 </ul>
-<p>If the library helps you, you can also support it with whatever you choose. <a class="btn" href="https://keywebster.gumroad.com/l/decwf" rel="noopener">Support the Living Library</a></p>
+<p>If the library helps you, you can also support it with whatever you choose. <a class="btn" href="https://keywebster.gumroad.com/l/decwf" rel="noopener">Support the Galactic Library</a></p>
 
 <h2>About this library</h2>
 <p>Each poem sits at one moment in the history of the world, with its date and place. Each poem is an original work. It may be improved over time, but it stays at its own number and in its own place, so you may come back and find it changed. Keep a copy of the version you first read. Over time it will grow beyond poetry into a record of historical fact, with each poem gaining an article that cites its sources.</p>
@@ -265,6 +265,6 @@ if (isOwner) document.getElementById('aiStatus').textContent = 'Owner mode: max 
 <script src="../assets/voice.js"></script>
 <script src="library.js"></script>
 <script src="astris.js"></script>
-<script>document.getElementById("vplay").addEventListener("click",function(){var v=document.getElementById("vid");v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/HCFR7R6HHX4?autoplay=1&rel=0" title="Galactic Living Library" style="width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';});</script>
+<script>document.getElementById("vplay").addEventListener("click",function(){var v=document.getElementById("vid");v.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/HCFR7R6HHX4?autoplay=1&rel=0" title="Galactic Library" style="width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>';});</script>
 <script src="reader.js"></script><script src="quickstart.js"></script>
 </body></html>
