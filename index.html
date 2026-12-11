@@ -59,13 +59,13 @@ const synth=window.speechSynthesis;let voiceEnabled=false;
 const statusEl=document.getElementById('voiceStatus');
 function speak(t){if(!voiceEnabled||!synth)return;synth.cancel();const u=new SpeechSynthesisUtterance(t);u.rate=0.95;synth.speak(u);statusEl.textContent='Speaking…';u.onend=()=>statusEl.textContent='Voice ready';}
 document.getElementById('btnEnable').onclick=()=>{voiceEnabled=!voiceEnabled;statusEl.textContent=voiceEnabled?'Voice ready':'Voice off';document.querySelectorAll('.voice-bar button.alt').forEach(b=>b.disabled=!voiceEnabled);if(voiceEnabled)speak('Voice enabled. This is the NextXus HumanCodex Commons.');};
-document.getElementById('btnThisPage').onclick=()=>speak('This is the front door to the HumanCodex and the Galactic Living Library. Poems, volumes, and free resources. Volume 1 is edited; the others are in progress.');
+document.getElementById('btnThisPage').onclick=()=>speak('This is the front door to the HumanCodex and the Galactic Library. Poems, volumes, and free resources. Volume 1 is edited; the others are in progress.');
 document.getElementById('btnHelp').onclick=()=>speak('Ask in the chat about the Library volumes, poems, or how everything stays free. Own your code.');
 const msgs=document.getElementById('chatMessages');
 const inp=document.getElementById('chatInput');
 function add(w,t){const d=document.createElement('div');d.innerHTML='<strong>'+w+':</strong> '+t;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
 function reply(q){q=q.toLowerCase();
-if(q.includes('library')||q.includes('volume')||q.includes('poem'))return 'The Galactic Living Library holds poems and six volumes. Volume 1 is edited. The other five need editing and approval. Free for everyone.';
+if(q.includes('library')||q.includes('volume')||q.includes('poem'))return 'The Galactic Library holds poems and six volumes. Volume 1 is edited. The other five need editing and approval. Free for everyone.';
 if(q.includes('commons'))return 'The Commons is the front door. It leads to the Library, the Codex, and the free path.';
 if(q.includes('own')||q.includes('free'))return 'Everything here is free. The point is to own your code and sites, not lease them.';
 return 'Ask about the Library volumes, poems, the Codex, or the free ownership principle.';
@@ -223,7 +223,7 @@ if (isOwner) document.getElementById('aiStatus').textContent = 'Owner mode: max 
 <p class="lead">History of the galaxy, the universe and everything, told through poetry and researched through open sources.</p>
 <div class="grid">
 <div class="card"><h3>Research center</h3><p>One search across encyclopedias, scientific papers, journals, archived books and NASA images. Every result links to its source.</p><a class="btn" href="research/index.html">Open</a></div>
-<div class="card card-living"><img class="librarian" src="library/images/astris.jpg" alt="Astris, the librarian: a calm, smiling being with golden-bronze skin, a jeweled headdress and a veil of glass beads, against a starry night" width="96" height="96" loading="lazy"><div class="living-text"><h3>The Living Library</h3><p>4,300 poems, one for each moment in the history of the world, from deep time to tomorrow, in 22 eras. Free to read, search, print and download, forever. Meet <b>Astris</b>, the librarian, who finds entries for any question you ask. <b>Free. No account. No tracking.</b></p><a class="btn" href="library/index.html">Open the library</a> <a class="btn alt" href="https://keywebster.gumroad.com/l/decwf" rel="noopener">Support the library</a></div></div>
+<div class="card card-living"><img class="librarian" src="library/images/astris.jpg" alt="Astris, the librarian: a calm, smiling being with golden-bronze skin, a jeweled headdress and a veil of glass beads, against a starry night" width="96" height="96" loading="lazy"><div class="living-text"><h3>The Galactic Library</h3><p>4,300 poems, one for each moment in the history of the world, from deep time to tomorrow, in 22 eras. Free to read, search, print and download, forever. Meet <b>Astris</b>, the librarian, who finds entries for any question you ask. <b>Free. No account. No tracking.</b></p><a class="btn" href="library/index.html">Open the library</a> <a class="btn alt" href="https://keywebster.gumroad.com/l/decwf" rel="noopener">Support the library</a></div></div>
 <div class="card"><h3>Archives</h3><p>The Federation&rsquo;s own dated record of what it has built.</p><a class="btn" href="https://next-xus.net/nextxus-archives/">Open</a></div>
 </div>
 
