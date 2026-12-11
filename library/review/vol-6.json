@@ -9323,5 +9323,1229 @@
   "poem_change": "Rewritten as a father at the cinema with his son, moved by Woody's fear of being replaced and remembering his own cowboy doll; 'So did a new art form' replaced.",
   "original_sha256": "996a95f66f014e20e04fcc8108a508777480d929957950e017377a074e513ef7",
   "reviewed": "2026-12-10"
+ },
+ "3914": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1996",
+     "corrected": "1996 CE (27 February, Japan)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Game Freak and Nintendo, Tokyo and Kyoto, Japan"
+    },
+    "description": {
+     "original": "Pokémon launched on Game Boy and the world set out to catch them all; the traveler watched Tokyo kids trade via link cable as four words colonized childhood.",
+     "corrected": "On 27 February 1996 Nintendo releases Pocket Monsters Red and Green for the Game Boy in Japan; children collect and trade creatures over the link cable, and the game grows into the global Pokémon franchise."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Gotta Catch 'Em All",
+  "fit": "minor",
+  "notes": "Serves its era. 'Gotta catch 'em all' is the 1998 English slogan, not a 1996 Japanese phrase; the poem now keeps it in the title only and has the boy speak of the collection in his own terms. 'Highest-grossing franchise in history' hedged as an estimate; 'GO' (2016) moved to the description. The traveler replaced by a Tokyo schoolboy. YAML pass: date annotated with the release day, region narrowed to Game Freak and Nintendo in Tokyo and Kyoto, short description rewritten in the third person.",
+  "check": [
+   "Exact franchise revenue totals (estimates vary widely by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tokyo schoolboy trading with a friend over the link cable in 1996; the 1998 English slogan and 'Pokémon GO' removed from the 1996 voice; the hidden Mew and the insect-collecting origin added; the traveler removed.",
+  "original_sha256": "557ce97dfa1da776a28b1eafe39d954028f3ac8d9992e6699234bc5d89d9e726",
+  "reviewed": "2026-12-10"
+ },
+ "3915": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1996",
+     "corrected": "1996 CE (10 to 11 May)"
+    },
+    "region": {
+     "original": "Nepal",
+     "corrected": "Mount Everest: south side, Nepal, and north ridge, Tibet, China"
+    },
+    "description": {
+     "original": "A storm killed eight climbers on Everest in a single day; the traveler heard the radios crackle at base camp as the mountain collected its price, itemized.",
+     "corrected": "On 10 and 11 May 1996 a storm strikes climbers high on Mount Everest; eight die, including the guides Rob Hall and Scott Fischer, in the deadliest event on the mountain until 2014."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Death on Everest",
+  "fit": "minor",
+  "notes": "Serves its era. 'Eight climbers died in a single day' made precise (eight died across 10 and 11 May, on both sides of the mountain); 'worst disaster on Everest then' kept as 'deadliest until 2014'. The traveler replaced by a Sherpa radio operator at base camp. YAML pass: date annotated with 10 to 11 May, region widened from 'Nepal' to Everest's south side in Nepal and north side in Tibet, short description rewritten in the third person.",
+  "check": [
+   "Exact number of climbers on the summit push on 10 May (accounts give roughly thirty or more)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Sherpa radio operator at base camp hearing the storm and the last radio calls; the deaths on the north side added; 'in a single day' corrected to the night of 10 to 11 May; the traveler removed.",
+  "original_sha256": "037856c7c542157d6245d432edefd90c69f8c1de6efdf69aa70f6ed5bc6e13a0",
+  "reviewed": "2026-12-10"
+ },
+ "3916": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1996",
+     "corrected": "1996 CE (27 July, about 1:20 a.m.)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Centennial Olympic Park, Atlanta, Georgia, USA"
+    },
+    "description": {
+     "original": "A bomb marred the Atlanta Olympics; the traveler covered the celebration turned crime scene as the Games went on — that's the point of them.",
+     "corrected": "On 27 July 1996 a pipe bomb explodes in Centennial Olympic Park during the Atlanta Games, killing Alice Hawthorne and injuring more than a hundred; the guard Richard Jewell is wrongly suspected, and Eric Rudolph is caught in 2003."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Atlanta Blast",
+  "fit": "minor",
+  "notes": "Serves its era. 'One dead' made precise (Alice Hawthorne killed by the bomb; cameraman Melih Uzunyol died of a heart attack); 'hiding in the hills' kept as about five years in the North Carolina mountains, arrested in a town in 2003. Richard Jewell's role and wrongful naming added. The traveler replaced by a volunteer usher. YAML pass: date annotated with the hour, region narrowed to Centennial Olympic Park, Atlanta, short description rewritten in the third person.",
+  "check": [
+   "Exact injury count (sources give 111 or 'more than 100')"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a volunteer usher in the park on the night of the bombing; Richard Jewell's warning and wrongful naming added; the second death made accurate; the traveler and the closing refrain removed.",
+  "original_sha256": "56b232c6f3e7389b346784bbd1503e7080ecc2b11d51cbb0a6e508e7f85b3987",
+  "reviewed": "2026-12-10"
+ },
+ "3917": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1996",
+     "corrected": "1996 CE (US number one from August; song released 1993)"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Dos Hermanas, Seville, Spain, and Miami, Florida, USA"
+    },
+    "description": {
+     "original": "A Spanish dance craze swept the world's weddings; the traveler did the Macarena at three weddings as proof joy needs no translation — just a beat and permission.",
+     "corrected": "In August 1996 Los del Río's Macarena, a 1993 Spanish song remixed in Miami, reaches number one in the United States, and its simple line dance spreads to weddings and stadiums worldwide."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Hey, Macarena",
+  "fit": "minor",
+  "notes": "Serves its era. The song is from 1993; August 1996 is the American chart peak, now said plainly; the lyrics' actual story added to the description. 'Every wedding on earth' kept in the poem's voice as exaggeration. The traveler replaced by a grandmother at an Ohio wedding. YAML pass: date annotated with the 1993 release and 1996 chart peak, region narrowed to Dos Hermanas, Seville, and Miami, short description rewritten in the third person.",
+  "check": [
+   "Total worldwide sales of the single (figures vary by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a grandmother at an Ohio wedding dancing to a song she cannot understand; the song's real lyric subject added with gentle irony; 'joy needs no translation' kept as an idea but shown, not stated; the traveler removed.",
+  "original_sha256": "24ea1c95bcefa7dcf13db55b6b7e6d1143580884883b949b1f8b9e81db5af6ea",
+  "reviewed": "2026-12-10"
+ },
+ "3918": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1996",
+     "corrected": "1996 CE (23 November, Japan)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Bandai, Tokyo, Japan"
+    },
+    "description": {
+     "original": "Tamagotchi's digital pets beeped for feeding in pockets worldwide; the traveler watched Osaka kids grieve pixel deaths and learned love doesn't require fur.",
+     "corrected": "On 23 November 1996 Bandai releases the Tamagotchi in Japan, an egg-shaped digital pet that children must feed and clean, starting a worldwide toy craze and school bans."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Digital Pet",
+  "fit": "minor",
+  "notes": "Serves its era. 'Ten million sold' hedged (millions within months, tens of millions across versions; counts differ); 'Osaka' replaced by an unnamed Japanese school since no specific source places the scene there. The traveler replaced by a schoolgirl. YAML pass: date annotated with the release day, region narrowed to Bandai, Tokyo, short description rewritten in the third person.",
+  "check": [
+   "Bandai's cumulative sales figures for Tamagotchi (reported totals differ by year and source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Japanese schoolgirl caring for her Tamagotchi in class and losing it; school bans and the online graves added; the closing joke kept as a gentler last line; the traveler removed.",
+  "original_sha256": "d3559b1d180fc04b52e2f169566932bc49886aa3f391f99d3ec1ba06fbdcedd9",
+  "reviewed": "2026-12-10"
+ },
+ "3919": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1996",
+     "corrected": "1996 CE (launched 4 December; landed 4 July 1997)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Cape Canaveral, Florida, USA, and Ares Vallis, Mars"
+    },
+    "description": {
+     "original": "Mars Pathfinder launched with the Sojourner rover; the traveler watched it leave the Cape as humanity's first rover rolled onto Martian soil and waved back.",
+     "corrected": "On 4 December 1996 NASA launches Mars Pathfinder; on 4 July 1997 it lands in Ares Vallis and its rover Sojourner becomes the first wheeled vehicle to drive on Mars."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "To Mars",
+  "fit": "minor",
+  "notes": "Serves its era. 'Humanity's first rover' made precise (first wheeled rover to drive on another planet; Soviet Lunokhods drove on the Moon; a Soviet Mars rover of 1971 never worked); 'watched the launch at the Cape' replaced by the landing at JPL. The traveler replaced by an engineer. YAML pass: date annotated with launch and landing, region narrowed to Cape Canaveral and Ares Vallis, Mars, short description rewritten in the third person.",
+  "check": [
+   "Exact number of bounces on landing (NASA gives about fifteen or more)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a JPL engineer on landing day; the airbag bounces, the named rocks and the rover's name from Sojourner Truth added; the traveler removed.",
+  "original_sha256": "e43542b599e64bb98f35baf81f3ac245355ecdf0fdd902f2428755b6b80bad8b",
+  "reviewed": "2026-12-10"
+ },
+ "3920": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1997",
+     "corrected": "1997 CE (announced 22 February; born 5 July 1996)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "Roslin Institute, Midlothian, near Edinburgh, Scotland, UK"
+    },
+    "description": {
+     "original": "A sheep named Dolly was cloned in Scotland; the traveler visited the ordinary-looking animal that broke biology open — the future arriving woolly and blinking.",
+     "corrected": "On 22 February 1997 the Roslin Institute in Scotland reveals Dolly, a sheep born in July 1996 and the first mammal cloned from an adult cell, setting off worldwide debate about cloning."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Dolly",
+  "fit": "minor",
+  "notes": "Serves its era. 'The first mammal copied' corrected to the first mammal cloned from an adult cell (embryo-cell clones such as Megan and Morag came earlier); her death at six from lung disease made precise; the date of birth (July 1996) and announcement (February 1997) separated. The traveler replaced by a Roslin animal technician. YAML pass: date annotated with birth and announcement, region narrowed to the Roslin Institute, Midlothian, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Roslin animal technician caring for Dolly; 'first mammal copied' corrected; the 277 attempts, the press, her lambs and her death added; the traveler removed.",
+  "original_sha256": "26cfbadd0530d68d3eeb79800c1c479f905d0e6203af221e42e21db1c2104a15",
+  "reviewed": "2026-12-10"
+ },
+ "3921": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1997",
+     "corrected": "1997 CE (26 June)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "Bloomsbury, London, and Edinburgh, UK"
+    },
+    "description": {
+     "original": "Harry Potter appeared in print; the traveler bought the slim first edition as a boy under the stairs taught a generation to live in books.",
+     "corrected": "On 26 June 1997 Bloomsbury publishes J. K. Rowling's Harry Potter and the Philosopher's Stone in a small first printing; word of mouth builds it into one of the best-selling series in history."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Boy Who Lived",
+  "fit": "minor",
+  "notes": "Serves its era. 'I bought the first edition' replaced (only about 500 first-printing hardbacks, many to libraries); 'a generation started reading that June' hedged (the success built over 1997 and 1998); 'broke single mother' made accurate (on benefits for a time while writing in Edinburgh, before publication). The traveler replaced by a children's librarian. YAML pass: date annotated with publication day, region narrowed to Bloomsbury, London, and Edinburgh, short description rewritten in the third person.",
+  "check": [
+   "Exact number of publishers who rejected the manuscript (commonly given as twelve)",
+   "First hardback print run (commonly given as 500)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a small-town children's librarian receiving one of the first copies; the slow word-of-mouth success shown; 'I bought the first edition' and 'a generation started reading that June' removed; the traveler removed.",
+  "original_sha256": "2012da49ef02dc48882a3c77bfd31739c8adc523c7032109576345a5f6011c1f",
+  "reviewed": "2026-12-10"
+ },
+ "3922": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1997",
+     "corrected": "1997 CE (midnight, 30 June to 1 July)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Convention and Exhibition Centre, Wan Chai, Hong Kong"
+    },
+    "description": {
+     "original": "Britain returned Hong Kong at midnight; the traveler stood in the rain as a century and a half of empire ended with a flag, a promise, and a yacht sailing out.",
+     "corrected": "At midnight on 30 June to 1 July 1997 Britain hands Hong Kong back to China under the formula one country, two systems; Prince Charles and Governor Chris Patten sail away on Britannia."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Handover",
+  "fit": "minor",
+  "notes": "Serves its era. 'History's largest peaceful transfer of people' hedged (about six and a half million people passed peacefully; no source checked for 'largest'); 'The promise held, for a while' kept as a debated point, with the main views given in the description. The traveler replaced by a ferry worker. YAML pass: date annotated with midnight 30 June to 1 July, region narrowed from 'China' to Wan Chai, Hong Kong, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Star Ferry worker in the rain at midnight; the leases, the flags, Britannia's departure and the mixed mood added; 'largest peaceful transfer' removed; the traveler removed.",
+  "original_sha256": "5871e63422f69d048d4ee5677bb393a70f1af41e743da601a632bdfe6132415a",
+  "reviewed": "2026-12-10"
+ },
+ "3923": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1997",
+     "corrected": "1997 CE (31 August, about 12:23 a.m. Paris time; funeral 6 September)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Pont de l'Alma underpass, Paris, France, and London, UK"
+    },
+    "description": {
+     "original": "Diana died in Paris at thirty-six; the traveler walked flower-carpeted Kensington as the world grieved the people's princess like family.",
+     "corrected": "On 31 August 1997 Diana, Princess of Wales, dies after a car crash in the Pont de l'Alma underpass in Paris; Britain mourns with a sea of flowers, and her funeral on 6 September is watched worldwide."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The People's Princess",
+  "fit": "minor",
+  "notes": "Serves its era. 'Millions of them' made relative (often estimated at over a million bouquets); 'buried in the world's heart' kept as metaphor, with her actual grave on the island at Althorp mentioned in the poem. The Queen's bow and televised address dated. The traveler replaced by a London nurse. YAML pass: date annotated with the hour, region narrowed to the Pont de l'Alma, Paris, with the mourning in London, short description rewritten in the third person.",
+  "check": [
+   "Number of bouquets left in London (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a London nurse bringing flowers to Kensington Palace; the inquest-era facts kept out of the 1997 voice; the Queen's bow and Elton John's song kept; her grave at Althorp added; the traveler removed.",
+  "original_sha256": "d1dac8cd88d981212ee7c3b36041aac0b94dad6c9e889df6c417b7a85e64c7a4",
+  "reviewed": "2026-12-10"
+ },
+ "3924": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1997",
+     "corrected": "1997 CE (spreading after the Japanese launch of 1 November 1996 and the US launch of March 1997)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Toshiba, Matsushita) and the United States"
+    },
+    "description": {
+     "original": "DVDs replaced videotapes; the traveler bought his first player as the be-kind-rewind era ended and the living room became a cinema.",
+     "corrected": "The DVD, launched in Japan in November 1996 and in the United States in March 1997, spreads through 1997, offering films on a disc with menus and sharp pictures and slowly replacing videotape."
+    }
+   },
+   "reason": "Date kept in 1997 to hold the volume's order, annotated with the Japanese launch of 1 November 1996 and the US launch of March 1997; region widened from 'Japan' to Japan and the United States; short description rewritten (videotape did not die in November 1997).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Shiny Disc",
+  "fit": "minor",
+  "notes": "Minor time slip. The DVD launched in Japan in November 1996, not November 1997, and in the United States in March 1997; 'Videotapes died that November' corrected (VHS lingered for years; DVD overtook it in the early 2000s). The YAML date is kept at 1997 so the volume's order holds, with the span annotated. The traveler replaced by a shop clerk. YAML pass: date annotated with the 1996 to 1997 launches, region widened from 'Japan' to Japan and the United States, short description rewritten in the third person.",
+  "check": [
+   "Year DVD overtook VHS in the United States (depends on sales versus rentals)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Chicago shop clerk demonstrating an early DVD player in late 1997; 'Videotapes died that November' corrected to a gradual change; region codes and the format war added; the traveler removed.",
+  "original_sha256": "9e9e9180c372b563e53951dd8e74515ed6ead0ec17dcf7e1914f1e2e4dced2d0",
+  "reviewed": "2026-12-10"
+ },
+ "3925": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1997",
+     "corrected": "1997 CE (19 December, North America; Tokyo premiere 1 November)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Paramount and Twentieth Century Fox, USA (filmed at Rosarito, Mexico)"
+    },
+    "description": {
+     "original": "Titanic sailed into box-office history; the traveler sobbed with the opening-week crowd as the biggest film ever proved love stories float the heaviest ships.",
+     "corrected": "On 19 December 1997 James Cameron's Titanic opens in North America; the romance aboard the doomed liner becomes the first film to earn a billion dollars and wins eleven Academy Awards."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Ship of Dreams",
+  "fit": "minor",
+  "notes": "Serves its era. 'The biggest film ever, then' kept and made precise (first film to pass a billion dollars; record held until Avatar). The repeat-viewing audience is shown through a teenage girl rather than the traveler. YAML pass: date annotated with the release day and Tokyo premiere, region narrowed to Paramount and Fox, with filming at Rosarito, Mexico, short description rewritten in the third person. revised-6.json held an older overlay for this entry, replaced by build_batch.py.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teenage girl seeing the film for the fourth time; the real 1912 dead and the class divide added; 'Hearts went on' kept as a closing echo; the traveler removed.",
+  "original_sha256": "b98551482a613a7619c66b0de8bf10fcf0dd2e237fe6a65acbb029b7a6830035",
+  "reviewed": "2026-12-10"
+ },
+ "3926": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1998",
+     "corrected": "1998 CE (7 to 22 February)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Nagano Prefecture, Japan"
+    },
+    "description": {
+     "original": "Japan hosted the Winter Olympics at Nagano; the traveler watched snowboarding debut as the counterculture got certified and tradition met the halfpipe.",
+     "corrected": "From 7 to 22 February 1998 Nagano hosts the Winter Olympics, where snowboarding and women's ice hockey make their debuts and the Czech Republic wins the first hockey tournament with NHL players."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Nagano Games",
+  "fit": "minor",
+  "notes": "Serves its era. 'Tara's triple-triple' kept and made precise (a triple loop and triple loop combination); the snowboarding rebels and Terje Håkonsen's boycott added to show the 'counterculture, certified' idea fairly. The traveler replaced by a local Japanese rider. YAML pass: date annotated with 7 to 22 February, region narrowed to Nagano Prefecture, short description rewritten in the third person.",
+  "check": [
+   "Exact number of participating nations (usually given as 72)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a local Nagano snowboarder watching the first Olympic halfpipe; the temple bell, the fog, the Rebagliati affair and the hockey final added; the traveler removed.",
+  "original_sha256": "582cd75265c3ca006499a015975015c45242a72c4aacd40037c82fbc4773a744",
+  "reviewed": "2026-12-10"
+ },
+ "3927": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1998",
+     "corrected": "1998 CE (27 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "FDA, Maryland, and Pfizer, New York, USA (discovered at Sandwich, Kent, UK)"
+    },
+    "description": {
+     "original": "Viagra was approved and medicine went bold; the traveler watched the jokes turn to frank talk as the little blue pill ended the whispering about the bedroom.",
+     "corrected": "On 27 March 1998 the US Food and Drug Administration approves Pfizer's Viagra, first developed as a heart drug, as the first pill for erectile dysfunction, opening frank public talk on the subject."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Little Blue Pill",
+  "fit": "minor",
+  "notes": "Serves its era. 'Billions in sales' made relative (over a billion dollars a year for Pfizer for many years); the angina origin and the insurance-versus-contraception debate added. The traveler replaced by a pharmacist. YAML pass: date annotated with the approval day, region narrowed to the FDA in Maryland and Pfizer in New York and Sandwich, Kent, short description rewritten in the third person.",
+  "check": [
+   "Exact individuals credited with the discovery (Pfizer accounts differ; names given are those commonly cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Ohio pharmacist filling the first prescriptions; the angina trials, nitrate warnings and the shame lifting added; 'Boldness comes in blue' replaced; the traveler removed.",
+  "original_sha256": "3f150d6bd082dbba2538565489d8244865be357835d600b5825facb95ffb9c55",
+  "reviewed": "2026-12-10"
+ },
+ "3928": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1998",
+     "corrected": "1998 CE (11 and 13 May; Pakistan 28 and 30 May)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Pokhran, Rajasthan, India, and Chagai district, Balochistan, Pakistan"
+    },
+    "description": {
+     "original": "India and Pakistan tested nuclear weapons weeks apart; the traveler felt Delhi's pride and dread as the world learned to live with the unthinkable, thought daily.",
+     "corrected": "In May 1998 India tests five nuclear devices at Pokhran and Pakistan answers with tests in Balochistan, making South Asia openly nuclear and drawing worldwide sanctions."
+    }
+   },
+   "reason": "Region widened from 'India' to Pokhran and Chagai; date annotated with both countries' tests; short description rewritten in the third person (Pakistan claimed six tests, not five).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Subcontinent's Bombs",
+  "fit": "minor",
+  "notes": "Serves its era. 'Five blasts each' corrected (India five, Pakistan claimed six, five on 28 May and one on 30 May; outside experts dispute yields and numbers); 'a million troops on the border' moved to 2001 to 2002, where it belongs. The traveler replaced by a Delhi schoolteacher. YAML pass: date annotated with 11 to 30 May, region widened from 'India' to Pokhran, Rajasthan, and Chagai, Balochistan, short description rewritten in the third person.",
+  "check": [
+   "Yields of the 1998 tests (official claims and seismic estimates differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Delhi schoolteacher torn between pride and fear; the test counts corrected; the 2001 to 2002 border standoff removed from 1998; the traveler removed.",
+  "original_sha256": "42cb200a28c60381b546607614d16f3d2f62403456c121b9a7afa66e7f77c2a5",
+  "reviewed": "2026-12-10"
+ },
+ "3929": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1998",
+     "corrected": "1998 CE (10 June to 12 July; final 12 July)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Stade de France, Saint-Denis, and the Champs-Élysées, Paris, France"
+    },
+    "description": {
+     "original": "France won the World Cup at home; the traveler danced on the Champs-Élysées with a million people as football united the republic one header at a time.",
+     "corrected": "On 12 July 1998 France beats Brazil three-nil in the World Cup final at the Stade de France, with two Zidane headers, and a multi-ethnic team is hailed as a picture of the republic."
+    }
+   },
+   "reason": "Date annotated from 'June 1998' to the 10 June to 12 July tournament and final; region narrowed to the Stade de France and Paris; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "France's Summer",
+  "fit": "minor",
+  "notes": "Serves its era. Date corrected from June to the 10 June to 12 July tournament and final; 'Football did what politics couldn't, united the republic' hedged as a hope debated since (2002 Le Pen, 2005 riots). The traveler replaced by a Saint-Denis teenager. YAML pass: date annotated with the tournament and final, region narrowed to the Stade de France, Saint-Denis, and Paris, short description rewritten in the third person.",
+  "check": [
+   "Size of the Champs-Élysées crowd (commonly estimated at over a million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Saint-Denis teenager walking to the Champs-Élysées after the final; Le Pen's anthem jibe, the projected face on the Arc and the later doubts added; the traveler removed.",
+  "original_sha256": "bc9f00d321a77911a8bbe7e30facb3a7f4794b1b4a8709ce535ccc366f321cdf",
+  "reviewed": "2026-12-10"
+ },
+ "3930": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1998",
+     "corrected": "1998 CE (incorporated 4 September)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Menlo Park and Stanford University, California, USA"
+    },
+    "description": {
+     "original": "Two students started Google in a Menlo Park garage; the traveler typed into the clean white page as the world's questions got answers and a verb was born.",
+     "corrected": "On 4 September 1998 Stanford students Larry Page and Sergey Brin incorporate Google in a Menlo Park garage; their link-based ranking makes it the web's leading search engine."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Google",
+  "fit": "minor",
+  "notes": "Serves its era. 'Two Stanford students, a garage' kept and made precise (incorporated 4 September 1998, Susan Wojcicki's garage at Menlo Park); the misspelling story hedged; 'organized the world's information' kept as the founders' own goal. The founding-date dispute (1997 domain, 1998 incorporation, 27 September birthday) stated. The traveler replaced by a Stanford graduate student. YAML pass: date annotated with incorporation, region narrowed to Menlo Park and Stanford, short description rewritten in the third person.",
+  "check": [
+   "Origin of the misspelling story for the name (accounts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Stanford graduate student trying the new search engine in autumn 1998; PageRank's link idea and the cluttered rival portals added; 'the world organized itself around them' kept as a closing thought; the traveler removed.",
+  "original_sha256": "8a6db1146a1b80aa080f06b84054aaa27a8bdb0d177e9a89f0d5f83a1e78aebc",
+  "reviewed": "2026-12-10"
+ },
+ "3931": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1998",
+     "corrected": "1998 CE (16 to 19 December)"
+    },
+    "region": {
+     "original": "Iraq",
+     "corrected": "Baghdad and other targets in Iraq"
+    },
+    "description": {
+     "original": "Allied jets struck Iraq in Operation Desert Fox; the traveler watched the green flashes as the standoff ground on — the war that wasn't, before the war that was.",
+     "corrected": "From 16 to 19 December 1998 the United States and Britain bomb Iraq in Operation Desert Fox after inspectors report non-cooperation; weapons inspectors do not return until 2002."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Desert Fox",
+  "fit": "minor",
+  "notes": "Serves its era. 'Allied jets' made precise (the United States and Britain only); 'The inspectors were gone' kept and dated (withdrawn just before the strikes; none returned until November 2002); 'the war that wasn't, before the war that was' kept as a fair framing. Ramadan began on about 19 to 20 December 1998, so the poem says it was about to begin. The traveler replaced by a Baghdad grocer. YAML pass: date annotated with 16 to 19 December, region narrowed to Baghdad and other Iraqi targets, short description rewritten in the third person.",
+  "check": [
+   "Iraqi casualties from Desert Fox (Iraqi and Western figures differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Baghdad grocer under the bombing and the sanctions; the inspectors' withdrawal, the impeachment timing and the coming of Ramadan added; the traveler removed.",
+  "original_sha256": "ccfead9a83cefc73942f8d86619d30c162136d82918e189bcf874f869f2b09c8",
+  "reviewed": "2026-12-10"
+ },
+ "3932": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1999",
+     "corrected": "1999 CE (1 January; first trading 4 January)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "European Central Bank, Frankfurt, and eleven member states"
+    },
+    "description": {
+     "original": "Eleven nations adopted the euro; the traveler stood in Frankfurt as francs, marks, and lire vanished into the boldest monetary experiment ever.",
+     "corrected": "On 1 January 1999 eleven European Union countries adopt the euro as their shared currency under the new European Central Bank in Frankfurt; notes and coins follow in 2002."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Euro",
+  "fit": "minor",
+  "notes": "Serves its era. 'Francs, marks, lire, gone' corrected (they stayed in use as cash until 2002); 'The boldest monetary experiment ever' hedged as a contemporaries' view; 'It held. It holds.' kept with the debt crisis and Draghi pledge in the description; the euro sign spoken as words for screen readers. The traveler replaced by a Frankfurt bank clerk. YAML pass: date annotated with the launch and first trading day, region narrowed to the European Central Bank, Frankfurt, and the eleven member states, short description rewritten in the third person.",
+  "check": [
+   "Bulgaria's entry on 1 January 2026 as the twenty-first member (confirm against the European Central Bank)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Frankfurt bank clerk on the first trading day; the three-year gap before cash corrected; the German attachment to the mark and the debt crisis to come added; the euro symbol character removed; the traveler removed.",
+  "original_sha256": "e656ce0696ac9ab554b8c86aebe450e14be1c05f4db9417e4d23f83408c905e4",
+  "reviewed": "2026-12-10"
+ },
+ "3933": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1999",
+     "corrected": "1999 CE (24 March to 10 June)"
+    },
+    "region": {
+     "original": "Serbia",
+     "corrected": "Federal Republic of Yugoslavia (Serbia and Kosovo), with refugee camps in Albania and Macedonia"
+    },
+    "description": {
+     "original": "NATO bombed Serbia over Kosovo in its first war; the traveler covered the refugee columns from the border as the alliance fought without a UN mandate.",
+     "corrected": "From 24 March to 10 June 1999 NATO bombs Yugoslavia over Kosovo without UN Security Council approval, while Serbian forces drive hundreds of thousands of Kosovo Albanians from their homes."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Bombs Over Belgrade",
+  "fit": "minor",
+  "notes": "Serves its era. 'Its first ever' war hedged (NATO had flown combat missions over Bosnia from 1994; this was its first large campaign against a sovereign state without UN approval); 'the embassy accidentally bombed' made a disputed point (NATO says error, China rejects that); 'Kosovo was freed, sort of' kept with the 2008 independence and recognition dispute in the description. The traveler replaced by a Kosovo Albanian refugee mother. YAML pass: date annotated with 24 March to 10 June, region widened from 'Serbia' to Yugoslavia (Serbia and Kosovo) and the refugee camps, short description rewritten in the third person.",
+  "check": [
+   "Number of Kosovo Albanian refugees and displaced (UNHCR figures of over 800,000 refugees; counts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Kosovo Albanian mother crossing the border as refugees while NATO bombs; the embassy strike moved to a disputed line; the Serbian view acknowledged; the traveler removed.",
+  "original_sha256": "a3e0972ef876565f1bbbd03984616b8619be8f17d2257c659853e167dbc0b72b",
+  "reviewed": "2026-12-10"
+ },
+ "3934": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1999",
+     "corrected": "1999 CE (20 April)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Columbine High School, Jefferson County, near Littleton, Colorado, USA"
+    },
+    "description": {
+     "original": "Two teens killed thirteen at Columbine; the traveler stood among the crosses on the hill as America grieved and argued over the first of what wouldn't be the last.",
+     "corrected": "On 20 April 1999 two students kill twelve classmates and a teacher at Columbine High School in Colorado, an attack that becomes the template studied by later school shooters and changes police tactics."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Columbine",
+  "fit": "minor",
+  "notes": "Serves its era. 'It was the first' corrected (earlier school shootings, including 1997 and 1998 cases, came before; Columbine became the template); 'the crosses on the hill' kept with the fact that there were fifteen, including two for the killers that were removed. The traveler replaced by a waiting parent. YAML pass: date annotated with the day, region narrowed to Columbine High School, Jefferson County, Colorado, short description rewritten in the third person.",
+  "check": [
+   "Number wounded (sources give 21 by gunfire and 24 in all)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a parent waiting at Leawood Elementary for news; 'it was the first' corrected; the fifteen crosses and the waiting police added; the traveler removed.",
+  "original_sha256": "086492f602f27acb3f9353f61247de6fd36b89e69e88c6224ddabecb73ed4042",
+  "reviewed": "2026-12-10"
+ },
+ "3935": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1999",
+     "corrected": "1999 CE (19 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "American cinemas (Lucasfilm, California; Twentieth Century Fox)"
+    },
+    "description": {
+     "original": "Star Wars returned with midnight lines around the block; the traveler queued with lightsabers and costumes as the hype became the movie and the duel was worth the wait.",
+     "corrected": "On 19 May 1999 Star Wars Episode One: The Phantom Menace opens after years of hype; fans queue for days, and the film tops the year's box office despite a mixed reception."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Phantom Menace",
+  "fit": "minor",
+  "notes": "Serves its era. 'Sixteen years later' kept (1983 to 1999); the mixed reception and later reassessment given plainly; 'worth the wait, almost' kept as the fan's verdict. The traveler replaced by a camping fan. YAML pass: date annotated with the release day, region narrowed to American cinemas and Lucasfilm, California, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a twenty-six-year-old fan camping for the midnight show; the trailer craze, the disappointment and the Darth Maul duel kept; the traveler removed.",
+  "original_sha256": "04c8a6dfe56e152374ae52bd37c5c3dbec677e3cac4e1f56d2a5869570cc89c2",
+  "reviewed": "2026-12-10"
+ },
+ "3936": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1999",
+     "corrected": "1999 CE (June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Northeastern University, Boston, Massachusetts, and California, USA"
+    },
+    "description": {
+     "original": "Napster shared music for free and the industry panicked; the traveler downloaded from the impossible library as a nineteen-year-old broke the business to save the song.",
+     "corrected": "In June 1999 eighteen-year-old Shawn Fanning releases Napster, letting millions share music files for free and setting off the record industry's first great fight with the internet."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Napster",
+  "fit": "minor",
+  "notes": "Serves its era. 'A nineteen-year-old's code' corrected (Fanning was eighteen at release and turned nineteen in November 1999); 'streaming is Napster, legalized' hedged as an influence; 'broke the industry to save the song' kept as the student's view with the economists' disagreement in the description. Napster's court fight is left for entry 3950. The traveler replaced by a Boston freshman. YAML pass: date annotated with the release month, region narrowed to Northeastern University, Boston, and California, short description rewritten in the third person.",
+  "check": [
+   "Exact release date of the first public Napster version (June 1999 commonly given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Boston college freshman watching his dormitory discover Napster; Fanning's age corrected; the court fight moved to 3950; the traveler removed.",
+  "original_sha256": "4a46a1f4edccc799a2a4fa55dce77a82a0cdd6fd379f7e05be6ef5110c18fead",
+  "reviewed": "2026-12-10"
+ },
+ "3937": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1999",
+     "corrected": "1999 CE (night of 31 December)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Control rooms and computer centres worldwide (Center for Year 2000 Strategic Stability, Colorado Springs)"
+    },
+    "description": {
+     "original": "The world braced for computer meltdown at midnight; the traveler stocked candles and watched nothing happen — humanity's quietest triumph, debugged in advance.",
+     "corrected": "On the night of 31 December 1999 the world watches as midnight passes with only minor computer glitches after years of costly work to fix the year-2000 date bug."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Y2K Scare",
+  "fit": "minor",
+  "notes": "Serves its era. 'Billions spent fixing code, which is why nothing happened' kept as the engineers' view, with the dispute over how serious the danger was stated plainly; the joint American and Russian missile warning center added. The 2000 aftermath and minor glitches are left for entry 3944. The traveler replaced by a power engineer. YAML pass: date annotated with the night of 31 December, region narrowed from 'Global' to control rooms and computer centres worldwide, short description rewritten in the third person.",
+  "check": [
+   "Total world spending on Y2K fixes (estimates range widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a power company engineer on duty on 31 December 1999; the two-digit dates and the joint missile center added; the closing line kept as the engineers' view; the traveler removed.",
+  "original_sha256": "eb23f10c9260ace543512234ae464a14cd020b9ae56ec271830f92b6521622a5",
+  "reviewed": "2026-12-10"
+ },
+ "3938": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 2000",
+     "corrected": "2000 CE (Nasdaq peak 10 March)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Nasdaq, New York, and Silicon Valley and San Francisco, California, USA"
+    },
+    "description": {
+     "original": "Technology stocks crashed and the dot-com party ended; the traveler walked silent Silicon Valley foosball rooms as trillions evaporated and the internet survived leaner.",
+     "corrected": "On 10 March 2000 the Nasdaq index peaks and then falls, ending the dot-com boom; start-ups such as Pets.com fold, and the index loses almost four-fifths of its value by 2002."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Bubble Pops",
+  "fit": "minor",
+  "notes": "Serves its era. The peak and fall dated (10 March 2000 peak; low in October 2002); 'trillions evaporated' kept as market value lost over two years; the long tail of failures is left for entry 3946. The traveler replaced by a start-up programmer. YAML pass: date annotated with the peak, region narrowed to the Nasdaq in New York and Silicon Valley and San Francisco, short description rewritten in the third person.",
+  "check": [
+   "Total market value lost in the crash (estimates around five trillion dollars)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a San Francisco start-up programmer watching the share price fall; the Super Bowl ads, stock options and survivors kept; the traveler removed.",
+  "original_sha256": "1202dde3e09597766c9ea2191012ed5fa064a79d0cf451e15e1bc5e3b46fbcb6",
+  "reviewed": "2026-12-10"
+ },
+ "3939": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 2000",
+     "corrected": "2000 CE (26 June)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "East Room, White House, Washington, DC, USA, with London by satellite"
+    },
+    "description": {
+     "original": "Scientists unveiled the draft human genome; the traveler heard \"the book of life\" at the press conference and learned we're barely different from a mouse.",
+     "corrected": "On 26 June 2000 President Clinton, with Tony Blair by satellite, announces rough drafts of the human genome from the public project and Celera Genomics, the so-called book of life."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Book of Life",
+  "fit": "minor",
+  "notes": "Serves its era. 'Three billion letters, read' hedged (a rough draft covering about 90 percent); 'barely different from a mouse' corrected (the humbling finding was the small gene count, about twenty thousand; humans share many genes with mice but the genomes differ substantially); 'I was at the press conference' replaced. The rival-project story is completed by entry 3945. The traveler replaced by a lab technician. YAML pass: date annotated with the announcement day, region narrowed to the White House, Washington, with London by satellite, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a sequencing lab technician watching the announcement; 'barely different from a mouse' corrected to the small gene count; 'draft' made explicit; the traveler removed.",
+  "original_sha256": "772199cc337abd4a224d4c0bdd2dfd2727dc156558dae68f2b945fe8b4300f98",
+  "reviewed": "2026-12-10"
+ },
+ "3940": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 2000",
+     "corrected": "2000 CE (25 July)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Charles de Gaulle Airport and Gonesse, near Paris, France"
+    },
+    "description": {
+     "original": "Concorde crashed near Paris; the traveler stood in the grounded silence at Charles de Gaulle as the supersonic dream faded and the future got slower.",
+     "corrected": "On 25 July 2000 Air France Concorde Flight 4590 catches fire after striking runway debris at Charles de Gaulle and crashes at Gonesse, killing 113; Concorde retires in 2003."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Fall of Concorde",
+  "fit": "minor",
+  "notes": "Serves its era. 'A tire burst on the runway' made precise (a metal strip from another aircraft caused it); 'Concorde flew again, briefly' kept (November 2001 to 2003); 'too loud, too thirsty, too fragile' kept as contemporaries' judgement. The traveler replaced by a Gonesse resident. YAML pass: date annotated with the day, region narrowed to Charles de Gaulle Airport and Gonesse, near Paris, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Gonesse resident who saw the burning aircraft; the metal strip, the German passengers and the hotel added; the closing waiting line kept; the traveler removed.",
+  "original_sha256": "4a9b1f5081fbb3b925e0a1fb4e468bc6c62d9d7568897115e585a581be8aef33",
+  "reviewed": "2026-12-10"
+ },
+ "3941": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 2000",
+     "corrected": "2000 CE (15 September to 1 October)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Sydney Olympic Park, Homebush Bay, Sydney, Australia"
+    },
+    "description": {
+     "original": "Sydney hosted a joyful Olympics; the traveler heard 100,000 voices as Cathy Freeman flew — sunshine, sport, and spirit at the millennium's first party.",
+     "corrected": "From 15 September to 1 October 2000 Sydney hosts a celebrated Summer Olympics, opened with Cathy Freeman lighting the cauldron, and the IOC's head calls it the best Games ever."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Sydney's Games",
+  "fit": "minor",
+  "notes": "Serves its era. 'Best ever' attributed to Samaranch; 'Australia did it perfectly' hedged with the doping, cost and Indigenous protest; Freeman's race moved to entry 3947, so this entry covers the Games as a whole and the cauldron lighting. 'The last innocent Games' kept as a hindsight question. The traveler replaced by a volunteer. YAML pass: date annotated with 15 September to 1 October, region narrowed to Sydney Olympic Park, Homebush Bay, short description rewritten in the third person.",
+  "check": [
+   "Number of volunteers (commonly given as about 47,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired schoolteacher volunteering at Olympic Park; the cauldron lighting, the joint Korean march and the reconciliation walk added; Freeman's race moved to 3947; the traveler removed.",
+  "original_sha256": "eb18ce17f21a672d8953c008efcc38e04bfad2bf2c9da7f832461b6f329400a4",
+  "reviewed": "2026-12-10"
+ },
+ "3942": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 2000",
+     "corrected": "2000 CE (launched 31 October; docked 2 November)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Baikonur Cosmodrome, Kazakhstan, and low Earth orbit"
+    },
+    "description": {
+     "original": "The first crew boarded the International Space Station; the traveler watched as humanity took up continuous off-world residence — still there, every ninety minutes.",
+     "corrected": "On 2 November 2000 the first crew, William Shepherd, Yuri Gidzenko and Sergei Krikalev, boards the International Space Station, beginning continuous human presence in orbit."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "A House Above Earth",
+  "fit": "minor",
+  "notes": "Serves its era. 'American, Russian, together' kept; 'twenty-five years and counting' made precise (continuous occupation from 2 November 2000; 25 years in November 2025); 'humanity's longest address beyond the sky' kept as fair (it passed Mir's record in 2010). The traveler replaced by a cosmonaut's wife at Baikonur. YAML pass: date annotated with launch and docking, region narrowed from 'Space' to Baikonur, Kazakhstan, and low Earth orbit, short description rewritten in the third person.",
+  "check": [
+   "Exact length of Expedition One (about 136 days)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a cosmonaut's wife watching the launch from Baikonur; the crew, the three modules and the cost argument added; 'still there, every ninety minutes' kept; the traveler removed.",
+  "original_sha256": "97c622d9905066495d89c8a3fe5ccd4a26fa64f2fbe76500cc4fe6f8f3bf59df",
+  "reviewed": "2026-12-10"
+ },
+ "3943": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 2000",
+     "corrected": "2000 CE (7 November to 13 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Florida, USA (Tallahassee and the Palm Beach, Broward and Miami-Dade recounts)"
+    },
+    "description": {
+     "original": "America's election hung on Florida recounts and the Court decided; the traveler stood in Tallahassee as paper scraps chose a president and the century ended contested.",
+     "corrected": "After the 7 November 2000 election, Florida's vote between Bush and Gore is too close to call; for weeks officials examine punch-card ballots and their hanging chads, and Bush is certified the winner by 537 votes."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Hanging Chad",
+  "fit": "minor",
+  "notes": "Serves its era. 'The presidency by 537 votes' kept as the certified margin; 'I was in Tallahassee' replaced by a Palm Beach recount room; the Supreme Court decision is left for entry 3948; the 2001 media review's split results given plainly. The traveler replaced by an election volunteer. YAML pass: date annotated with 7 November to 13 December, region narrowed to Florida (Tallahassee and the Palm Beach, Broward and Miami-Dade recounts), short description rewritten in the third person.",
+  "check": [
+   "Gore's national popular vote margin (about 540,000 votes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Palm Beach County recount volunteer judging chads; the butterfly ballot, the media and the lawyers added; the Supreme Court's role moved to 3948; the traveler removed.",
+  "original_sha256": "8342e1e8562a90b2d40cdc70ee7845f6816fd1ce62b09746283b25b769da0f65",
+  "reviewed": "2026-12-10"
+ },
+ "3944": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2000 CE",
+     "corrected": "2000 CE (1 January; leap day 29 February)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Computer centres and command centres worldwide"
+    },
+    "description": {
+     "original": "The Y2K panic spent billions fixing two-digit dates, then the millennium arrived without a glitch — humanity's most expensive scare that never happened.",
+     "corrected": "On 1 January 2000 the feared year-2000 computer failures amount to only minor glitches, after years of work and huge spending to fix two-digit dates; a leap-day test follows on 29 February."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Night the Computers Didn't Break",
+  "fit": "minor",
+  "notes": "Serves its era. 'Nothing broke at all' made precise (minor glitches, including a spy-satellite ground system and wrong dates on websites; the leap day of 29 February 2000 was a second test); the closing couplet ('the work we've shirked') rewritten, since the work had been done. The rhymed form kept. This entry covers the aftermath, and 3937 the night itself. The traveler replaced by a bank programmer. YAML pass: date annotated with 1 January and 29 February, region narrowed from 'Global' to computer centres and command centres worldwide, short description rewritten in the third person. revised-6.json held an older overlay for this entry, replaced by build_batch.py.",
+  "check": [
+   "Details of the satellite ground-system failure (reported by the Defense Department; duration given as several hours)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a bank programmer walking home on New Year's morning; the rhymed form kept; minor glitches and the leap day added; the closing couplet about shirked work replaced; the traveler removed.",
+  "original_sha256": "86b8b3b7da9ca65569c92faf33deec55ac532ac7e50a3ee4df9cd21734912676",
+  "reviewed": "2026-12-10"
+ },
+ "3945": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2000 CE",
+     "corrected": "2000 CE (draft posted 7 July; papers February 2001)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Twenty sequencing centres in six countries, led by the Sanger Centre, Hinxton, UK, and UC Santa Cruz, California, USA"
+    },
+    "description": {
+     "original": "The Human Genome Project's working draft printed humanity's three billion DNA letters — the instruction book of a species, read for the first time.",
+     "corrected": "On 7 July 2000 the public Human Genome Project posts its first assembled draft of the human genome online, free to all, built from twenty centres and stitched together at Santa Cruz."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Reading the Human Instruction Book",
+  "fit": "minor",
+  "notes": "Serves its era. 'Printed out and stacked higher than a man is tall' removed (no source for a printed stack in 2000; printed genome volumes came later as exhibits); 'a working draft' kept. This entry covers the public project's work and free release, and 3939 the White House announcement. The traveler replaced by a Sanger Centre night-shift worker. YAML pass: date annotated with the July 2000 online draft and February 2001 papers, region narrowed from 'Global' to the twenty sequencing centres, led by the Sanger Centre, Hinxton, and Santa Cruz, California, short description rewritten in the third person.",
+  "check": [
+   "Exact time Jim Kent took to write GigAssembler (commonly given as about four weeks)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Sanger Centre night-shift worker; the printed stack removed; the free daily release and the Santa Cruz assembler added; 'none of us knew how to cook' kept as the closing image; the traveler removed.",
+  "original_sha256": "48c43eab3b74cf02e5cfcf494eb0bcaa37cd82e2521809c8ef87b980e9ccfd08",
+  "reviewed": "2026-12-10"
+ },
+ "3946": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2000 CE",
+     "corrected": "2000 to 2002 CE (from the March 2000 peak to the October 2002 low)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "San Francisco and Silicon Valley, New York, and London"
+    },
+    "description": {
+     "original": "The dot-com bubble burst and wiped out trillions — the internet's first gold rush collapsed into empty offices and abandoned whiteboards.",
+     "corrected": "From 2000 to 2002 the dot-com boom unwinds: Boo.com, Pets.com, Webvan and many others fail, and trillions of dollars in market value vanish, though the internet's infrastructure remains."
+    }
+   },
+   "reason": "Date widened from '2000 CE' to the 2000 to 2002 unwinding; region narrowed from 'Global' to the main centres; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Dot-Com Crash",
+  "fit": "minor",
+  "notes": "Serves its era. Pets.com, Webvan and the Herman Miller chairs kept, with dates; Boo.com added for the 'Global' scope; 'Trillions gone' kept as market value lost; the March 2000 peak is left for 3938. The traveler replaced by an office-furniture liquidator. YAML pass: date annotated with the 2000 to 2002 span, region narrowed from 'Global' to San Francisco, Silicon Valley, New York and London, short description rewritten in the third person.",
+  "check": [
+   "Total spent by Boo.com (reported figures range from about 120 to 135 million dollars)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an office-furniture liquidator emptying start-ups; Herman Miller chairs and whiteboards kept; Boo.com, Webvan and Kozmo added; the closing gold-rush image kept; the traveler removed.",
+  "original_sha256": "469bf0b44b2186d5a56762610998349aa44857c715d7b390b12f2816790410fa",
+  "reviewed": "2026-12-10"
+ },
+ "3947": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2000 CE",
+     "corrected": "2000 CE (25 September)"
+    },
+    "region": {
+     "original": "Oceania",
+     "corrected": "Stadium Australia, Sydney, Australia"
+    },
+    "description": {
+     "original": "Sydney's 2000 Olympics crowned Cathy Freeman's 400m gold — a moment of national healing watched by a whole continent holding its breath.",
+     "corrected": "On 25 September 2000 Aboriginal runner Cathy Freeman wins the Olympic 400 metres in Sydney and runs her lap of honour with both the Australian and Aboriginal flags."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Sydney's Friendly Games",
+  "fit": "minor",
+  "notes": "Serves its era. 'They called them the friendly games' hedged as a popular description of the Games' mood (the official verdict quoted was Samaranch's 'best ever'); 'seventeen days' kept (15 September to 1 October); the race made precise (49.11 seconds, 25 September, about 112,000 spectators). The traveler replaced by an Aboriginal grandmother in Queensland. YAML pass: date annotated with 25 September, region narrowed from 'Oceania' to Stadium Australia, Sydney, short description rewritten in the third person.",
+  "check": [
+   "Crowd at the 400 metres final (commonly given as about 112,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Aboriginal grandmother watching in a Queensland community hall; the two flags, the sitting down on the track and the unfinished apology added; 'the friendly games' kept as a hope; the traveler removed.",
+  "original_sha256": "0ffb0c9182b93f76a363d9a0203b7cad2efb7da5ee7c46b275909d0aa860bed1",
+  "reviewed": "2026-12-10"
+ },
+ "3948": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2000 CE",
+     "corrected": "2000 CE (ruling 12 December; concession 13 December)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Supreme Court, Washington, DC, and Florida, USA"
+    },
+    "description": {
+     "original": "The 2000 US election came down to Florida's recount and a Supreme Court ruling — a presidency decided by judges, leaving half the nation unconvinced.",
+     "corrected": "On 12 December 2000 the US Supreme Court's ruling in Bush v. Gore halts the Florida recount; Al Gore concedes the next day and George W. Bush becomes president-elect."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "A President Picked by Judges",
+  "fit": "minor",
+  "notes": "Serves its era. 'Nine robes in Washington said stop' made precise (five justices stopped the count; seven saw an equal protection problem); the 2001 ballot review's split results given plainly; 'nobody was ever quite sure again' kept as the student's feeling. This entry covers the Supreme Court; 3943 covers the Florida recount. The traveler replaced by a student outside the Court. YAML pass: date annotated with 12 and 13 December, region narrowed from 'North America' to the Supreme Court, Washington, with Florida, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a college student outside the Supreme Court on the night of the ruling; the five-to-four count and Gore's concession added; the tennis tiebreaker image kept; the traveler removed.",
+  "original_sha256": "9fd1cd307e73942f93747fb218b0173f3b0805500dae8430f2255048239bd7bd",
+  "reviewed": "2026-12-10"
+ },
+ "3949": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2000 CE",
+     "corrected": "2000 CE (announced 1 September; on sale late 2000)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Nokia, Espoo and Salo, Finland, and worldwide"
+    },
+    "description": {
+     "original": "The Nokia 3310 sold over a hundred million units and became legend for surviving anything — the toughest phone ever made, still unmatched.",
+     "corrected": "On 1 September 2000 Nokia announces the 3310, a cheap and tough mobile phone with the game Snake II that sells over a hundred million and becomes a legend of durability."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Indestructible Phone",
+  "fit": "minor",
+  "notes": "Serves its era. 'A hundred million sold' kept and made precise (about 126 million, widely cited, approximate); 'it never broke' and 'we never have, not once' toned down to the meme's mix of truth and exaggeration; 'twenty-five years since' made relative. The traveler replaced by a Finnish teenager. YAML pass: date annotated with the announcement and late-2000 launch, region narrowed from 'Global' to Nokia in Espoo and Salo, Finland, and worldwide, short description rewritten in the third person.",
+  "check": [
+   "Total units sold (about 126 million is the figure widely cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Helsinki teenager texting in winter; the snake game, the covers and the battery kept; the claims of 'never broke' and 'never matched' softened; the traveler removed.",
+  "original_sha256": "1c33c51eb0da72a71ad398b70606385bc7bd96707eb4fec233c5a1cfb69e1b94",
+  "reviewed": "2026-12-10"
+ },
+ "3950": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2000 CE",
+     "corrected": "2000 CE (lawsuits April; injunction 26 July)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "San Francisco and San Mateo, California, USA"
+    },
+    "description": {
+     "original": "Napster let millions of teenagers trade songs freely before the lawsuits shut it down — but the window it opened could never be closed again.",
+     "corrected": "In 2000 Napster peaks in popularity while Metallica, Dr. Dre and the record industry sue; a judge orders it to stop, and its free service shuts in July 2001."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Music Set Free",
+  "fit": "minor",
+  "notes": "Serves its era. 'Some kid in a dorm room' kept (the 1999 launch is entry 3936; this entry covers the 2000 court fight); 'The industry never recovered' corrected (revenue fell for over a decade, then recovered through streaming to around its old nominal peak); 'every teenager on Earth' kept as voice. The traveler replaced by a session drummer. YAML pass: date annotated with the 2000 lawsuits and injunction, region narrowed from 'Global' to San Francisco and San Mateo, California, short description rewritten in the third person.",
+  "check": [
+   "Number of usernames delivered by Lars Ulrich (commonly given as about 335,000)",
+   "Napster peak registered users (often given as about 80 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Los Angeles session drummer caught between fans and lawsuits; Metallica, the injunction and the later streaming recovery added; 'the industry never recovered' corrected; the window image kept; the traveler removed.",
+  "original_sha256": "bdeedc815df174e056837b37d98922c51f853808f03dc4b1eae8e625ccb2b8a4",
+  "reviewed": "2026-12-10"
+ },
+ "3951": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2001 CE",
+     "corrected": "2001 CE (announced 23 October; on sale 10 November)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Apple, Cupertino, California, USA"
+    },
+    "description": {
+     "original": "The iPod's launch began the end of the album — a thousand songs in a pocket dissolved the record store and the long-player forever.",
+     "corrected": "On 23 October 2001 Steve Jobs unveils the iPod, a thousand songs in your pocket, which grows into the best-selling music player and changes how people buy and hear music."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "A Thousand Songs in Your Pocket",
+  "fit": "minor",
+  "notes": "Serves its era. 'The record store became a memory' and 'never listened to an album straight through again' softened (sales came over years; albums survived and vinyl revived); 'the day the album died' kept as the clerk's feeling with the debate in the description; the iPod not the first MP3 player, now said plainly. The traveler replaced by a record-store clerk. YAML pass: date annotated with announcement and sale dates, region narrowed from 'Global' to Apple, Cupertino, California, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Chicago record-store clerk who buys an early iPod; the scroll wheel, the price and the slow change kept; the claims that the album died and the stores vanished at once softened; the traveler removed.",
+  "original_sha256": "08cc825347330060efaf982c983ecb280fac36bfab21ac11d22382eb2a9c080b",
+  "reviewed": "2026-12-10"
+ },
+ "3952": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2001 CE",
+     "corrected": "2001 CE (bankruptcy filed 2 December)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Houston, Texas, USA"
+    },
+    "description": {
+     "original": "Enron's accounting fraud produced the largest US bankruptcy ever — workers' pensions vanished and a giant fell on cooked books.",
+     "corrected": "On 2 December 2001 Houston energy giant Enron files for bankruptcy, then the largest in US history, after hidden losses come to light; employees lose savings, and the scandal leads to the Sarbanes-Oxley Act."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "The Giant That Cooked Its Books",
+  "fit": "minor",
+  "notes": "Serves its era. 'The smartest guys in the room, they called themselves' corrected (the phrase is the title of the 2003 book by McLean and Elkind, not a company motto); 'the biggest bankruptcy America had ever seen' made 'then' (WorldCom passed it in 2002); 'the handcuffs' kept, as arrests came in 2002 to 2004. The traveler replaced by a pipeline worker. YAML pass: date annotated with the 2 December filing, region narrowed from 'North America' to Houston, Texas, short description rewritten in the third person.",
+  "check": [
+   "Total employee retirement losses (estimates of one to two billion dollars vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Enron pipeline worker who lost his savings; the 'smartest guys' phrase reattributed; the shredding, the blocked accounts and Sarbanes-Oxley kept; the traveler removed.",
+  "original_sha256": "d919ff92fd24a219ae690c812d49d125f8735d5eb1d715262dca44fbbe749f95",
+  "reviewed": "2026-12-10"
+ },
+ "3953": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2001 CE",
+     "corrected": "2001 CE (postmarks 18 September and 9 October)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Trenton, New Jersey; Washington, DC; New York; Boca Raton, Florida; Connecticut, USA"
+    },
+    "description": {
+     "original": "Anthrax-laced letters killed five and terrorized America in late 2001 — fear arrived in the mailbox in the shadow of the September attacks.",
+     "corrected": "From September 2001 letters containing anthrax are mailed to news outlets and two senators, killing five people, including two Washington postal workers; the FBI later names a scientist who died before trial, a conclusion some doubt."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3914-3953 (delegated run)"
+  },
+  "title": "Fear in the Mail",
+  "fit": "minor",
+  "notes": "Serves its era. 'A postman who never came home' made accurate (two postal workers at the Brentwood plant, Thomas Morris Jr. and Joseph Curseen Jr., died); 'five dead, seventeen sick' kept; the disputed conclusion naming Bruce Ivins stated plainly. The traveler replaced by a Brentwood mail sorter. YAML pass: date annotated with the 18 September and 9 October postmarks, region narrowed from 'North America' to Trenton, New Jersey, Washington, New York, Boca Raton and Connecticut, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Brentwood mail sorter who worked beside the two postal workers who died; the senators' letters, the testing gap and the unsettled investigation added; 'We sealed the letters. We kept the fear.' kept as the close; the traveler removed.",
+  "original_sha256": "c0df6f6343d12137d5373b72449a29afd0cf460db9c7d2bcf9a585aee947d757",
+  "reviewed": "2026-12-10"
  }
 }
