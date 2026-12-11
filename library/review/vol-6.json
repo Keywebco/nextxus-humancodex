@@ -8070,5 +8070,1258 @@
   "poem_change": "Rewritten as an East Berlin nurse who hears the press conference, walks to Bornholmer Strasse in her work shoes and crosses into the West with strangers; the traveler and the 'I danced on the Wall' ending replaced.",
   "original_sha256": "a2afed7c4370eaed633e80c554d34bca76ab5d86d26395f9420d61ed3fa061ab",
   "reviewed": "2026-12-10"
+ },
+ "3874": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1989",
+     "corrected": "1989 CE (17 November to 29 December)"
+    },
+    "region": {
+     "original": "Czechoslovakia",
+     "corrected": "Prague (Národní třída, Wenceslas Square, Letná) and Bratislava, Czechoslovakia"
+    },
+    "description": {
+     "original": "Czechs jingled keys in Wenceslas Square and ousted the communists peacefully; the traveler heard the jingling like bells as the gentlest revolution unlocked the future.",
+     "corrected": "From 17 November 1989, after police beat student marchers in Prague, huge crowds in Wenceslas Square jingle their keys and a general strike follows; the Communist regime falls within weeks and Václav Havel is elected president on 29 December."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Velvet Revolution",
+  "fit": "minor",
+  "notes": "Serves its era. 'The gentlest revolution ever' hedged (Poland and Hungary also negotiated peacefully; the police beating of 17 November is the starting point); 'in weeks' kept (17 November to 29 December); Havel's election by the Federal Assembly made precise; the traveler replaced by a student. YAML pass: date annotated with start and Havel's election, region narrowed to Prague and Bratislava, short description rewritten in the third person.",
+  "check": [
+   "Number at the largest Letná rally (commonly given as about 750,000 to 800,000; estimates vary)",
+   "Origin of the phrase Velvet Revolution (often credited to Rita Klímová; uncertain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Prague student beaten on Národní třída who returns to Wenceslas Square with her keys; the strike, the flowers for the police and Havel's election added; the traveler and 'gentlest revolution ever' removed.",
+  "original_sha256": "08f31f347c1149b041fa5a2d81ae51ef6aa456a1b582b2c303558322ddbba547",
+  "reviewed": "2026-12-10"
+ },
+ "3875": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1989",
+     "corrected": "1989 CE (17 December; weekly series from 14 January 1990)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Fox network, Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "The Simpsons got their own show; the traveler watched the Christmas premiere as a yellow four-fingered family became America's funhouse mirror for thirty-five years.",
+     "corrected": "On 17 December 1989 Fox airs Simpsons Roasting on an Open Fire, the first full episode of Matt Groening's cartoon family, which becomes the longest-running American scripted prime-time series."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Springfield, USA",
+  "fit": "minor",
+  "notes": "Serves its era. 'Thirty-five years it's been running' made relative (the show was still running in the mid-2020s, 37 seasons by 2026); 'the longest sitcom in history' narrowed to the longest-running American scripted prime-time series; 'smarter than the live-action shows' left as opinion in the child's voice; the traveler replaced by a boy and his father. YAML pass: date annotated (17 December premiere; weekly series 14 January 1990), region narrowed to Fox in Los Angeles, short description rewritten in the third person.",
+  "check": [
+   "Episode count at a given date (more than 750 by the mid-2020s)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a boy watching Simpsons Roasting on an Open Fire with his father: the lost bonus, the mall Santa, the losing greyhound; the traveler and the 'thirty-five years' tally replaced.",
+  "original_sha256": "cf9cf4e6a49ad50623c7fa65bd0ac649a3673cb132852ed00aa01678b87acfaa",
+  "reviewed": "2026-12-10"
+ },
+ "3876": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1990",
+     "corrected": "1990 CE (11 February, late afternoon)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Victor Verster Prison near Paarl and the Grand Parade, Cape Town, South Africa"
+    },
+    "description": {
+     "original": "After twenty-seven years, Mandela walked free with fist raised; the traveler stood in the singing crowd as a firebrand emerged a statesman, unbroken.",
+     "corrected": "On 11 February 1990 Nelson Mandela walks out of Victor Verster Prison with Winnie, fist raised, after about twenty-seven years in prison, and speaks that evening from Cape Town's City Hall."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Mandela Walks Free",
+  "fit": "minor",
+  "notes": "Serves its era. 'He'd gone in a young firebrand' qualified (he was 44 at his arrest); 'apartheid's end began that day' hedged as one view among several; 'No bitterness' tied to his own later words; the release fist and Winnie kept; the traveler replaced by a township teacher. YAML pass: date annotated (11 February, afternoon), region narrowed to Victor Verster Prison near Paarl and Cape Town, short description rewritten in the third person.",
+  "check": [
+   "Exact time he walked out of the gate (late afternoon, about four o'clock, is usual)",
+   "Anecdote that he borrowed Winnie's glasses to read his City Hall speech (widely reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a township teacher waiting on Cape Town's Grand Parade for the late speech: the long wait, the crowd's songs, the grey-haired man seen for the first time; the traveler and 'no bitterness' replaced.",
+  "original_sha256": "17fdc774cac4e98ce6c42a6cfbf5a7a7b62871b149f9196dbc2aa32a7a02b588",
+  "reviewed": "2026-12-10"
+ },
+ "3877": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1990",
+     "corrected": "1990 CE (11 March, evening vote)"
+    },
+    "region": {
+     "original": "Lithuania",
+     "corrected": "Supreme Council, Vilnius, Lithuanian SSR"
+    },
+    "description": {
+     "original": "Lithuania declared independence, the first Soviet republic to break away; the traveler stood in Vilnius among barricades of books as a small nation's choir sang the superpower apart.",
+     "corrected": "On 11 March 1990 Lithuania's Supreme Council votes to restore independence, the first Soviet republic to break away; Moscow answers with a show of force and an oil blockade."
+    }
+   },
+   "reason": "Region narrowed from 'Lithuania' to the Supreme Council in Vilnius; date annotated; short description rewritten in the third person (the barricades of January 1991 removed from March 1990).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Baltic Break",
+  "fit": "minor",
+  "notes": "Serves its era, with a time fix. The original placed the barricades and Soviet tanks around the declaration; the concrete barricades and the deadly assault belong to January 1991, while March 1990 saw paratroopers and armoured vehicles as a show of force, then the April blockade. 'Moscow fumed, then blinked' replaced (blockade, then force). 'The anthem sung in parliament' kept. The traveler replaced. YAML pass: date annotated (11 March, evening vote), region narrowed to the Supreme Council in Vilnius, short description rewritten in the third person.",
+  "check": [
+   "Exact vote count (124 for, 6 abstaining is usual)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a deputy's daughter outside the parliament the night of the vote, then the paratroopers and the oil blockade that spring; the January 1991 barricades moved out of March 1990, the traveler removed.",
+  "original_sha256": "f1ee1b2bf07e030a6ed17c889e95bd9060b4144e967d51032558640e14cefff9",
+  "reviewed": "2026-12-10"
+ },
+ "3878": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1990",
+     "corrected": "1990 CE (launched 24 April; repaired December 1993)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Kennedy Space Center, Florida, USA, and low Earth orbit"
+    },
+    "description": {
+     "original": "Hubble launched with flawed vision; the traveler watched NASA's groans turn to glory as astronauts gave it glasses and it became humanity's greatest eye.",
+     "corrected": "In April 1990 the Hubble Space Telescope is launched with a flawed mirror that blurs its images; astronauts fit corrective optics in December 1993 and it goes on to transform astronomy."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Blurry Telescope",
+  "fit": "minor",
+  "notes": "Serves its era. 'Billion-dollar telescope myopic' kept (about 1.5 billion dollars); 'gave it glasses' explained (COSTAR and the new camera WFPC2); the Deep Field and Pillars placed in 1995, after the repair; 'humanity's greatest eye' left as opinion. The traveler replaced by an engineer. YAML pass: date annotated (launch 24 April, release 25 April, repair December 1993), region narrowed to Kennedy Space Center and orbit, short description rewritten in the third person.",
+  "check": [
+   "Mirror error size (usually given as about 2.2 micrometres at the edge)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an optical engineer who sees the first blurred star, reads the inquiry and watches the 1993 spacewalks; the traveler and 'second chance in orbit' moral replaced.",
+  "original_sha256": "512ab4455bc6515669ce9f69a437e55b0e9bca53162c424807124777bbd988fd",
+  "reviewed": "2026-12-10"
+ },
+ "3879": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1990",
+     "corrected": "1990 CE (2 August, before dawn)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Kuwait City, Kuwait"
+    },
+    "description": {
+     "original": "Saddam Hussein seized Kuwait overnight; the traveler watched refugees stream south as the world drew a line and the desert burned on the horizon.",
+     "corrected": "On 2 August 1990 Iraqi forces overrun Kuwait within hours; the UN condemns the invasion the same day, and hundreds of thousands of Kuwaitis and foreign workers flee."
+    }
+   },
+   "reason": "Region narrowed from 'Middle East' to Kuwait City; date annotated; short description rewritten in the third person (the oil-well fires of February 1991 removed from August 1990).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Invasion of Kuwait",
+  "fit": "minor",
+  "notes": "Serves its era, with a time fix. 'Kuwait's oil burned on the horizon' moved out of August 1990: the wells were set on fire by retreating Iraqi forces in February 1991. 'Swallowed overnight' kept (the city fell within hours). The refugees broadened to foreign workers, who were most of those who fled. The traveler replaced by an Egyptian teacher. YAML pass: date annotated (2 August, before dawn), region narrowed to Kuwait City, short description rewritten in the third person.",
+  "check": [
+   "Number of Iraqi troops in the first wave (about 100,000 is usual)",
+   "Numbers who fled Kuwait (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Egyptian teacher in Kuwait City who hears tanks before dawn and joins the road south and west through the desert to Jordan; the burning oil wells, which belong to February 1991, removed.",
+  "original_sha256": "fae6b8b8ff43abe509a056968b309a207ee7419e295f09f5e44b32af116ce56d",
+  "reviewed": "2026-12-10"
+ },
+ "3880": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1990",
+     "corrected": "1990 CE (formal start 1 October; draft 2000, declared complete 2003)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "National Institutes of Health and Department of Energy, USA, with international partners"
+    },
+    "description": {
+     "original": "Scientists launched the Human Genome Project to read our DNA; the traveler toured the humming labs as humanity began opening the book of life.",
+     "corrected": "On 1 October 1990 the Human Genome Project formally begins its effort to read the roughly three billion letters of human DNA; a draft follows in 2000 and the project is declared complete in 2003."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Genome Quest",
+  "fit": "minor",
+  "notes": "Serves its era. 'Thirteen years' kept as hindsight (1990 to 2003, planned 15); 'all three billion letters' kept (about 3.1 billion base pairs); 'sequencing machines humming' qualified for 1990, when much work was still done on slab gels; 'barely understood a word' kept as opinion. The traveler replaced by a graduate student. YAML pass: date annotated (formal start 1 October; draft 2000, declared complete 2003), region narrowed to NIH and DOE with international partners, short description rewritten in the third person.",
+  "check": [
+   "Exact gene count (usually about 20,000 protein-coding genes; estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a graduate student reading gels by hand in 1990, imagining the three billion letters; the traveler and 'the book of life, opened' cliché softened.",
+  "original_sha256": "08200f97c4f7e7c8648a2d92ab186304c4fb5b7064ef86a009ffc6fe02c6d449",
+  "reviewed": "2026-12-10"
+ },
+ "3881": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "October 1990",
+     "corrected": "1990 CE (midnight, 2 to 3 October)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Reichstag, Berlin, Germany"
+    },
+    "description": {
+     "original": "East and West Germany reunited less than a year after the Wall fell; the traveler watched Berlin weep together as forty-five years of division healed.",
+     "corrected": "At midnight on 3 October 1990 East Germany joins the Federal Republic and Germany is reunited, less than a year after the Berlin Wall opened."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "One Germany",
+  "fit": "minor",
+  "notes": "Serves its era. 'Forty-five years divided' explained (1945 occupation, two states from 1949); 'the wound healed' hedged (the economic shock in the East and lasting divides); 'the anthem whole' left out; 'one year of paperwork' kept (the treaties). The traveler replaced by a Leipzig railway worker. YAML pass: date annotated (midnight 2 to 3 October), region narrowed to Berlin (Reichstag), short description rewritten in the third person.",
+  "check": [
+   "Size of the Reichstag crowd (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Leipzig railway worker at the Reichstag at midnight who already worries about his yard's future; 'the wound healed' and 'the Cold War's body, made one' replaced.",
+  "original_sha256": "fc1654967731aa20f23de78005b77242e839abe0aa8b042acf56ebf8fbec8c08",
+  "reviewed": "2026-12-10"
+ },
+ "3882": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1991",
+     "corrected": "1991 CE (17 January Baghdad time; ceasefire 28 February)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Baghdad, Iraq; Kuwait; Saudi Arabia"
+    },
+    "description": {
+     "original": "Allied jets pounded Iraq on live television; the traveler watched from a Dhahran rooftop as the Gulf War became a broadcast and war became a show.",
+     "corrected": "On 17 January 1991 a US-led coalition begins bombing Iraq, shown live on television; a ground offensive frees Kuwait in about a hundred hours and a ceasefire follows on 28 February, with Saddam Hussein left in power."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Desert Storm",
+  "fit": "minor",
+  "notes": "Serves its era. 'Smart bombs down chimneys' qualified (guided weapons were a small share of tonnage; the briefing videos shaped the image); 'forty-two days' kept (counts run 42 to 43); 'war became a show' kept as the period critique. The traveler on a Dhahran roof replaced by a Baghdad mother, giving the side television did not show. YAML pass: date annotated (17 January Baghdad time; ceasefire 28 February), region narrowed to Baghdad, Kuwait and Saudi Arabia, short description rewritten in the third person.",
+  "check": [
+   "Iraqi military and civilian death estimates (vary widely)",
+   "Share of guided munitions (often given as under ten percent of tonnage)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Baghdad mother on the first night: the tracer fire, the power cut, the water carried from the river, the shelter she chose not to use; the traveler's hotel roof and 'war became a show' replaced.",
+  "original_sha256": "e1b369d801008fc4c93f87e22f1459984c46f37f2a5fa07de11bbd6f30805111",
+  "reviewed": "2026-12-10"
+ },
+ "3883": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1991",
+     "corrected": "1991 CE (3 July, United States)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "American cinemas (Carolco Pictures; Industrial Light and Magic, California)"
+    },
+    "description": {
+     "original": "Terminator 2's liquid metal wowed audiences; the traveler gasped with the opening-weekend crowd as computer effects grew up and \"hasta la vista\" entered the language.",
+     "corrected": "On 3 July 1991 Terminator 2: Judgment Day opens, its liquid-metal T-1000 showing what computer effects can do, and 'Hasta la vista, baby' becomes a worldwide catchphrase."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Hasta La Vista",
+  "fit": "minor",
+  "notes": "Serves its era. 'Walked through prison bars' corrected to the hospital's security bars; 'Cameron spent a fortune' kept (about 100 million dollars, among the most expensive films to date); 'entered the language' kept, noting the phrase was already in a 1987 song. The traveler replaced by a teenager. YAML pass: date annotated (3 July, United States), region narrowed to American cinemas with Carolco and ILM in California, short description rewritten in the third person.",
+  "check": [
+   "Budget figure (reported between about 94 and 102 million dollars)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teenager at the multiplex: the chrome man rising from the floor, the bars, the line everyone repeats in the car park, and a flicker of the film's nuclear fear; the traveler and 'Hollywood's machines had just arrived' replaced.",
+  "original_sha256": "dd08a3a0ee40663bf129c5409b564aeac68f2405611f2309ca4ab670850bedee",
+  "reviewed": "2026-12-10"
+ },
+ "3884": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1991",
+     "corrected": "1991 CE (6 August public post; public domain 30 April 1993)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "CERN, near Geneva, Switzerland"
+    },
+    "description": {
+     "original": "Berners-Lee shared the Web with the world, patent-free; the traveler saw the little NeXT machine with its \"do not power down\" sticker — history's most valuable gift, given away.",
+     "corrected": "On 6 August 1991 Tim Berners-Lee at CERN invites the public to try his World Wide Web, served from a NeXT computer; CERN puts the software in the public domain in April 1993."
+    }
+   },
+   "reason": "Region narrowed from 'Europe' to CERN near Geneva; date annotated with the public-domain release of 1993; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The World Wide Web",
+  "fit": "minor",
+  "notes": "Serves its era, with a time fix. 'Free for everyone, no patent' is true in spirit, but CERN's formal public-domain release came on 30 April 1993, not August 1991; 'the most valuable gift in history' hedged; 'the internet got its face' kept, since the internet itself was older. The sticker kept, paraphrased. The traveler replaced by a visiting physicist. YAML pass: date annotated (6 August public post; public domain 1993), region narrowed to CERN near Geneva, short description rewritten in the third person.",
+  "check": [
+   "Exact wording of the NeXT label (usually quoted as 'This machine is a server. DO NOT POWER IT DOWN!!')"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a visiting physicist who reads the post, opens a page and follows a link into another lab's document; the 'gift in history' line and the traveler replaced.",
+  "original_sha256": "8ddc850977157535f759cb156e8b8e9665f1de56ccc66c29c4b3aef5af37aead",
+  "reviewed": "2026-12-10"
+ },
+ "3885": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1991",
+     "corrected": "1991 CE (18 to 21 August)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "Moscow (the White House) and Foros, Crimea, USSR"
+    },
+    "description": {
+     "original": "Hardliners seized Gorbachev and Yeltsin stood on a tank; the traveler manned the Moscow barricades as the three-day coup crumbled and the empire gasped its last.",
+     "corrected": "From 18 to 21 August 1991 hardliners detain Mikhail Gorbachev in Crimea and send tanks into Moscow; Boris Yeltsin stands on a tank to defy them, and the coup collapses in three days."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Coup That Failed",
+  "fit": "minor",
+  "notes": "Serves its era. The closing 'with a drunk on a tank' replaced: it is unfair to the event (Yeltsin's drinking became a later public issue, but there is no reliable account that he was drunk on the tank on 19 August) and the shaking hands belong to Yanayev's press conference; 'the image that ended the Soviet Union' hedged; the three deaths added. The traveler replaced by a medical student. YAML pass: date annotated (18 to 21 August), region narrowed to Moscow (White House) and Foros, Crimea, short description rewritten in the third person.",
+  "check": [
+   "Size of the crowd at the White House (estimates vary from tens of thousands upward)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a medical student on the barricades: Swan Lake on television, the tank, Yanayev's hands, the tunnel where three men died, the dawn when the tanks turned away; 'a drunk on a tank' removed.",
+  "original_sha256": "6713ce6cb2d8f7d4acf05219bfd006d48775c71825621dc94f1b9cf915b6ca87",
+  "reviewed": "2026-12-10"
+ },
+ "3886": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1991",
+     "corrected": "1991 CE (single 10 September; album 24 September)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Seattle and Aberdeen, Washington, USA (recorded at Sound City, Van Nuys, California)"
+    },
+    "description": {
+     "original": "Nirvana's roar ended the hair-metal era; the traveler heard it in a record store as kids went still then wild — the eighties dying on a power chord.",
+     "corrected": "In September 1991 Nirvana releases Smells Like Teen Spirit and the album Nevermind, carrying grunge and alternative rock into the American mainstream."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Smells Like Teen Spirit",
+  "fit": "minor",
+  "notes": "Serves its era. 'The hair-metal era died overnight' hedged (it declined over a few years); 'nothing in pop was polished again' removed; 'A quiet-loud-quiet roar from Seattle' kept (the band was from Aberdeen and Olympia, recorded in California, part of the Seattle scene). The traveler replaced by a teenager. YAML pass: date annotated (single 10 September; album 24 September), region narrowed to Seattle and Aberdeen, Washington, with Van Nuys recording, short description rewritten in the third person.",
+  "check": [
+   "Date the video first aired on MTV (120 Minutes, late September 1991, is usual)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teenager in a record store where the clerk plays the single and the shop goes still; the deodorant joke, the sneer at being entertained; 'hair metal died overnight' and the traveler replaced.",
+  "original_sha256": "4c959169d15563697d15f48f717eafb9a7e40558755315824c00def89fdcf434",
+  "reviewed": "2026-12-10"
+ },
+ "3887": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1991",
+     "corrected": "1991 CE (1 December)"
+    },
+    "region": {
+     "original": "Ukraine",
+     "corrected": "Kyiv and all regions of Ukraine"
+    },
+    "description": {
+     "original": "Ukraine voted overwhelmingly for independence; the traveler stood in Kyiv's determined lines as the empire's breadbasket walked away by ballot.",
+     "corrected": "On 1 December 1991 about ninety percent of Ukrainian voters approve independence, with a majority in every region, and Leonid Kravchuk is elected president."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Ukraine's Blue and Yellow",
+  "fit": "minor",
+  "notes": "Serves its era. 'Ninety percent voted yes' kept (about 90.3 percent); 'Moscow's centuries of rule' qualified (western Ukraine joined the Soviet Union only in 1939 to 1945); 'the blue and yellow rising over Kyiv' kept (raised over parliament in September 1991). The traveler replaced by an eastern Russian-speaking miner, reflecting the breadth of the vote. YAML pass: date annotated (1 December), region narrowed to Kyiv and all regions of Ukraine, short description rewritten in the third person.",
+  "check": [
+   "Exact referendum figures (turnout about 84.2 percent; yes about 90.3 percent)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Russian-speaking retired miner in Donetsk who votes yes for wages and dignity as much as for the flag; the traveler and 'no one imagined what the future held' replaced with a closing image.",
+  "original_sha256": "e012662b127bade2997621a418560657024a9d97739f80e11118627882a5629d",
+  "reviewed": "2026-12-10"
+ },
+ "3888": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1991",
+     "corrected": "1991 CE (25 December resignation and flag; 26 December formal dissolution)"
+    },
+    "region": {
+     "original": "USSR",
+     "corrected": "The Kremlin, Moscow"
+    },
+    "description": {
+     "original": "The Soviet Union dissolved as the red flag came down over the Kremlin; the traveler stood in falling snow as seventy-four years ended with paperwork, not war.",
+     "corrected": "On 25 December 1991 Mikhail Gorbachev resigns and the red flag is lowered over the Kremlin; the next day the Soviet Union is formally dissolved into fifteen independent states."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Red Flag Comes Down",
+  "fit": "minor",
+  "notes": "Serves its era. 'Christmas night' qualified (Western Christmas; Orthodox Christmas falls on 7 January); 'seventy-four years' explained (from 1917; the Union dates from 1922); 'No war' hedged (wars followed in several former republics); 'quietly' kept. The traveler and 'the traveler exhaled' removed; a pensioner speaks. YAML pass: date annotated (25 December resignation and flag; 26 December formal dissolution), region narrowed to the Moscow Kremlin, short description rewritten in the third person.",
+  "check": [
+   "Exact time the flag was lowered (about 7:32 p.m. Moscow time is usual)",
+   "Anecdote that Gorbachev's pen failed and he borrowed one from CNN's Tom Johnson (widely reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Moscow pensioner who sees the resignation on television, queues for bread and walks to see the new flag; the traveler and the 'so did the world' close replaced.",
+  "original_sha256": "13548de861947720a14b310801ff2d27a24bdfa9aafbd615346fe34b3a73c8c2",
+  "reviewed": "2026-12-10"
+ },
+ "3889": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1992",
+     "corrected": "1992 CE (signed 7 February; in force 1 November 1993)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Provinciehuis, Maastricht, Netherlands"
+    },
+    "description": {
+     "original": "Europe signed the Maastricht Treaty, shaping the EU and the coming euro; the traveler watched gray suits sign two thousand years of trying to stop fighting.",
+     "corrected": "On 7 February 1992 twelve European states sign the Maastricht Treaty, creating the European Union and setting the path to a single currency, the euro."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Euro Dream",
+  "fit": "minor",
+  "notes": "Serves its era. 'Open borders' corrected: the passport-free area came from the separate Schengen agreements; the single market came from the Single European Act of 1986; 'two thousand years of trying to stop fighting' hedged as a long dream, with the postwar project dated from 1950 to 1957. The traveler replaced by a schoolboy and his grandfather. YAML pass: date annotated (signed 7 February; in force 1 November 1993), region narrowed to the Provinciehuis in Maastricht, Netherlands, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Maastricht schoolboy and his grandfather, who remembers the liberation of 1944, watching the black cars arrive by the river; 'oldest enemies sharing a wallet' and the traveler replaced.",
+  "original_sha256": "0c88bbdf12170303afb8ad0c6dbf8eb3902119d611ef5770bde22b10a7107c55",
+  "reviewed": "2026-12-10"
+ },
+ "3890": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1992",
+     "corrected": "1992 CE (29 April to about 4 May)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "South Central Los Angeles and Koreatown, California, USA"
+    },
+    "description": {
+     "original": "The Rodney King verdict sparked six days of LA riots; the traveler walked smoke-filled South Central as America watched its reflection burn.",
+     "corrected": "On 29 April 1992 a jury acquits four Los Angeles police officers in the beating of Rodney King, and about six days of unrest follow, killing about sixty-three people and devastating South Central and Koreatown."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Los Angeles Burns",
+  "fit": "minor",
+  "notes": "Serves its era. 'Six days, sixty dead, a billion in damage' kept with figures hedged (about 63 deaths; about one billion dollars); 'Korean shopkeepers on their roofs' kept; 'centuries of tinder' kept as a judgment about history. The traveler in South Central replaced by two voices from the communities most affected. YAML pass: date annotated (29 April to about 4 May), region narrowed to South Central Los Angeles and Koreatown, short description rewritten in the third person.",
+  "check": [
+   "Death toll (about 63 is the usual figure; earlier counts were lower)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in two voices, a Black grandmother who watched the verdict and a Korean-American daughter on a roof, ending with Rodney King's plea; the traveler and 'looked away, again' replaced.",
+  "original_sha256": "f0f73a3cda5a42094b4595e19a86665a1436620c67f7383393e00d5c0bd89038",
+  "reviewed": "2026-12-10"
+ },
+ "3891": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1992",
+     "corrected": "1992 CE (21 May premiere)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "SoHo loft, New York City, USA (MTV)"
+    },
+    "description": {
+     "original": "MTV locked strangers in a loft and reality TV was born; the traveler watched the first season as television stopped telling stories and started filming people.",
+     "corrected": "On 21 May 1992 MTV premieres The Real World, filming seven strangers sharing a SoHo loft, a show that sets the pattern for much of reality television."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Real World",
+  "fit": "minor",
+  "notes": "Serves its era. 'Reality television was born' hedged (earlier precursors: Candid Camera, An American Family, Cops); 'confessionals' kept (they were part of the first season); 'eliminations' moved to later shows (Big Brother 1999, Survivor 2000). The traveler replaced by a college student. YAML pass: date annotated (21 May premiere), region narrowed to the SoHo loft in New York City, short description rewritten in the third person.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a college student in an Ohio dormitory lounge watching strangers argue about race and ambition, sensing the camera's pull; 'eliminations' and 'we're still watching' replaced with an ending about wanting to be filmed.",
+  "original_sha256": "e770b4b1818948d166d786362051b16a78ceb6f3418fb961cada8d9d826a1dcf",
+  "reviewed": "2026-12-10"
+ },
+ "3892": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1992",
+     "corrected": "1992 CE (3 to 14 June)"
+    },
+    "region": {
+     "original": "Brazil",
+     "corrected": "Riocentro, Rio de Janeiro, Brazil"
+    },
+    "description": {
+     "original": "Nations gathered in Rio for the planet's first summit; the traveler sat through thousand-page texts as the world admitted in one room that the house was on fire.",
+     "corrected": "From 3 to 14 June 1992 representatives of 172 governments meet at the Earth Summit in Rio de Janeiro and open the climate and biodiversity treaties for signature."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Earth Summit",
+  "fit": "minor",
+  "notes": "Serves its era. 'The planet's first summit' corrected: the UN's first environment conference was Stockholm, 1972; Rio was the largest to that date; '172 nations' kept; 'the house was on fire' left as a metaphor (the wording echoes much later campaigners). The traveler replaced by an interpreter. YAML pass: date annotated (3 to 14 June), region narrowed to Riocentro, Rio de Janeiro, short description rewritten in the third person.",
+  "check": [
+   "Number of heads of state or government present (often given as 108 or about 100 to 117; counts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an interpreter in the booths turning promises into Portuguese, hearing the girl's speech and the arguments over who pays; 'the planet's first summit' and the traveler removed.",
+  "original_sha256": "192ccfd153cc117b25ff8feb6c3b8db42dff38d90bb9f5ff7447d9a866c950df",
+  "reviewed": "2026-12-10"
+ },
+ "3893": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1992",
+     "corrected": "1992 CE (16 September; suspension announced that evening)"
+    },
+    "region": {
+     "original": "UK",
+     "corrected": "London (the City, Bank of England and Treasury), UK"
+    },
+    "description": {
+     "original": "Britain crashed out of the ERM on Black Wednesday; the traveler stood in the screaming City as sixteen billion vanished by teatime and markets beat governments.",
+     "corrected": "On 16 September 1992, Black Wednesday, Britain is forced to take the pound out of the European Exchange Rate Mechanism after a day of heavy selling, despite emergency interest rate rises."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Black Wednesday",
+  "fit": "minor",
+  "notes": "Serves its era. 'Soros broke the Bank of England' kept as the famous phrase, with his role hedged; 'sixteen billion spent ... gone by teatime' replaced: reserves spent are given in varying amounts, the official cost was later put at about 3.3 billion pounds, and the suspension came in the evening; 'markets bigger than governments' kept as a lesson people drew. The traveler replaced by a dealer. YAML pass: date annotated (16 September; suspension announced that evening), region narrowed to London (the City, Bank of England and Treasury), short description rewritten in the third person.",
+  "check": [
+   "Reserves spent during the day (figures vary in published accounts)",
+   "Soros's profit (reported at about one billion dollars)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young dealer on a London trading floor through the rate rises to Lamont's evening statement; the 'sixteen billion gone by teatime' figure and the traveler replaced.",
+  "original_sha256": "7bc16e83c548e11a4ae0756dc892140dca5348e03333eab49e87a048fae6efb0",
+  "reviewed": "2026-12-10"
+ },
+ "3894": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1992",
+     "corrected": "1992 CE (landing 9 December)"
+    },
+    "region": {
+     "original": "Somalia",
+     "corrected": "Mogadishu and Baidoa, Somalia"
+    },
+    "description": {
+     "original": "American troops landed in Somalia on a humanitarian mission that turned dark; the traveler stood on Mogadishu's beaches as hope met warlords and the lesson haunted a generation.",
+     "corrected": "On 9 December 1992 US troops land at Mogadishu, met by television lights, to protect famine relief in Somalia; the mission later turns into fighting, and the deaths of 1993 lead to withdrawal."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Into Somalia",
+  "fit": "minor",
+  "notes": "Serves its era. 'Night-vision green' replaced by the reporters' television lights that famously met the landing; 'eighteen Americans dead' moved to October 1993, ten months later; 'We left in coffins' hedged (most troops came home; the deaths drove the withdrawal); 'the lesson haunted a generation' kept, tied to Rwanda. The traveler replaced by a Marine. YAML pass: date annotated (landing 9 December), region narrowed to Mogadishu with Baidoa, short description rewritten in the third person.",
+  "check": [
+   "Somali death toll in the Battle of Mogadishu (estimates range widely, from a few hundred to more than a thousand)",
+   "Famine deaths 1991 to 1992 (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Marine wading ashore into camera lights, then guarding food convoys to Baidoa, with a forward look to October 1993; the traveler and 'We left in coffins' replaced.",
+  "original_sha256": "0d833c418e57969f572779cf60585c9de0045a7526ab772503796236494b121d",
+  "reviewed": "2026-12-10"
+ },
+ "3895": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1993",
+     "corrected": "1993 CE (26 February, about 12:17 p.m.)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "World Trade Center, Lower Manhattan, New York City, USA"
+    },
+    "description": {
+     "original": "A truck bomb rocked the World Trade Center in 1993; the traveler evacuated down smoke-filled stairs past terror's first warning — filed away until the towers fell.",
+     "corrected": "On 26 February 1993 a truck bomb explodes beneath the North Tower of the World Trade Center, killing six people and injuring more than a thousand; Ramzi Yousef's group is caught and convicted."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The First Strike",
+  "fit": "minor",
+  "notes": "Serves its era. 'Six dead, a thousand hurt' kept; 'a crater five stories deep' hedged (several levels); 'Ramzi Yousef, the blind sheikh's men' qualified (Abdel-Rahman was convicted of a related plot; his direct role in this bombing is disputed). The traveler replaced by an office worker who walks down the stairs. YAML pass: date annotated (26 February, about 12:17 p.m.), region narrowed to the World Trade Center, Lower Manhattan, short description rewritten in the third person.",
+  "check": [
+   "Size of the crater (accounts vary between four and six levels)",
+   "Weight of the bomb (about 600 to 700 kilograms in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an office worker who walks down eighty floors in smoke and darkness, then reads about the arrests; the hindsight about 2001 kept only as a quiet last line, the traveler removed.",
+  "original_sha256": "2f7a0be2957b683ec885c6f771490f804e121e26a5505834d6d01167d087a7de",
+  "reviewed": "2026-12-10"
+ },
+ "3896": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1993",
+     "corrected": "1993 CE (version 1.0 for Unix in April)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "NCSA, University of Illinois at Urbana-Champaign, USA"
+    },
+    "description": {
+     "original": "The Mosaic browser painted the Web in pictures; the traveler downloaded it that spring as the internet went from text to images and the masses logged on.",
+     "corrected": "In April 1993 the NCSA at the University of Illinois releases Mosaic, an easy browser that shows pictures within web pages, helping bring the Web to the general public."
+    }
+   },
+   "reason": "Region narrowed to NCSA at the University of Illinois; date annotated; short description rewritten in the third person (not the first graphical browser).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Mosaic",
+  "fit": "minor",
+  "notes": "Serves its era. 'The first graphical browser' corrected: earlier graphical browsers existed (WorldWideWeb on NeXT, Erwise, ViolaWWW); Mosaic made inline images and easy installation popular; 'two students' corrected to a student and a staff programmer; 'Mosaic became Netscape' qualified (same leader, new code). The traveler replaced by a graduate student. YAML pass: date annotated (version 1.0 for Unix, April), region narrowed to NCSA at the University of Illinois at Urbana-Champaign, short description rewritten in the third person.",
+  "check": [
+   "Exact release date of Mosaic 1.0 for Unix (22 April 1993 is often given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a graduate student in a computer lab who opens a page and sees a picture beside the words for the first time; 'from nerds to everyone' softened, the traveler removed.",
+  "original_sha256": "ca73f9479cd3b2653296d8d3fa498836e93970a238fab938b98f37fc6240ab57",
+  "reviewed": "2026-12-10"
+ },
+ "3897": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1993",
+     "corrected": "1993 CE (vote 23 to 25 April; independence 24 May)"
+    },
+    "region": {
+     "original": "Eritrea",
+     "corrected": "Asmara, Eritrea"
+    },
+    "description": {
+     "original": "Eritrea won independence after thirty years of war with a 99.8% vote; the traveler danced in Asmara's highland air as fighters became builders.",
+     "corrected": "In April 1993 Eritreans vote about 99.8 percent for independence from Ethiopia after a war of about thirty years, and independence is declared on 24 May."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Eritrea's Freedom",
+  "fit": "minor",
+  "notes": "Serves its era. '99.8 percent yes' kept; 'the most decisive independence vote ever' hedged; 'Africa's longest war' hedged ('often called'); 'the fighters became builders' qualified by what followed (no elections, the constitution never in force, the 1998 war). The traveler replaced by a former fighter. YAML pass: date annotated (vote 23 to 25 April; independence 24 May), region narrowed to Asmara, short description rewritten in the third person.",
+  "check": [
+   "Exact referendum figures (99.83 percent yes is usual)",
+   "Share of women among EPLF fighters (often given as about a third)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a woman veteran who voted in Asmara after years in the trenches at Nakfa, ending on a hope that history would test; the traveler and 'fighters became builders' replaced.",
+  "original_sha256": "0543b054a3d29b67d3b340ee55b87e0456cb9808b3d3fc7e5fb56dbfb3c416b2",
+  "reviewed": "2026-12-10"
+ },
+ "3898": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1993",
+     "corrected": "1993 CE (11 June, United States)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Universal Pictures, USA (filmed on Kauai, Hawaii, and in California)"
+    },
+    "description": {
+     "original": "Jurassic Park's dinosaurs walked again in pixels; the traveler felt the T. rex's footstep shake the theater as computer effects roared into a new era.",
+     "corrected": "On 11 June 1993 Steven Spielberg's Jurassic Park opens, blending animatronics and computer-generated dinosaurs, and becomes the highest-earning film to that date."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Jurassic Park",
+  "fit": "minor",
+  "notes": "Serves its era. 'Sixty-five million years' qualified (the film mixes Jurassic and Cretaceous dinosaurs); 'CGI so real' kept, noting animatronics did much of the work and the computer-made shots total only a few minutes; 'Life finds a way' kept (Ian Malcolm). The traveler replaced by a child who becomes a palaeontologist. YAML pass: date annotated (11 June, United States), region narrowed to Universal Pictures with filming on Kauai, Hawaii, short description rewritten in the third person.",
+  "check": [
+   "Running time of computer-generated dinosaur footage (often given as about four to six minutes)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a child in the cinema who feels the water shiver in the cup and grows up to dig fossils, learning the film got some things wrong; 'sixty-five million years, resurrected' and the traveler replaced.",
+  "original_sha256": "2783d2d65c5c6f9a29e1df42ff8c01b8b109a2c141dcc0d6d0a9e34eed041c72",
+  "reviewed": "2026-12-10"
+ },
+ "3899": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1993",
+     "corrected": "1993 CE (13 September)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "White House South Lawn, Washington, D.C., USA (talks negotiated in Norway)"
+    },
+    "description": {
+     "original": "Rabin and Arafat shook hands on the White House lawn; the traveler held his breath in the sun as peace got its chance for one September afternoon.",
+     "corrected": "On 13 September 1993 Yitzhak Rabin and Yasser Arafat shake hands on the White House lawn as the first Oslo Accord is signed, beginning limited Palestinian self-rule."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Handshake",
+  "fit": "minor",
+  "notes": "Serves its era. 'Mutual recognition, Gaza-Jericho first' kept (the recognition letters came on 9 September; Gaza-Jericho self-rule followed in May 1994); 'what followed: assassinations, intifadas' kept as hindsight; 'the future opened' softened. The traveler on the lawn replaced by two television viewers, one on each side. YAML pass: date annotated (13 September), region narrowed to the White House South Lawn with the Norwegian back channel, short description rewritten in the third person.",
+  "check": [
+   "Size of the crowd on the lawn (about 3,000 is usual)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as two viewers, a Gaza teacher and a Tel Aviv reservist, watching Rabin's hesitation and Arafat's outstretched hand; the traveler on the lawn and 'the future opened' replaced.",
+  "original_sha256": "87b99d0b5ff6661c082d327a9581b32a2096ca7cb9424dcebdb69ff0d7fd322f",
+  "reviewed": "2026-12-10"
+ },
+ "3900": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1993",
+     "corrected": "1993 CE (premiere 30 November; release 15 December)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Filmed in Kraków, Poland; released in the USA"
+    },
+    "description": {
+     "original": "Spielberg filmed the Holocaust in black and white; the traveler sat in a silent theater as the girl in the red coat walked through horror and the world wept.",
+     "corrected": "In December 1993 Steven Spielberg's Schindler's List, filmed largely in black and white in Kraków, opens, telling how Oskar Schindler saved more than a thousand Jews in the Holocaust."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Schindler's List",
+  "fit": "minor",
+  "notes": "Serves its era. 'No one moving, no one coughing' kept as experience; the Talmud line kept and attributed (Mishnah Sanhedrin 4:5); 'cinema's conscience' left as opinion; the critics' objections added. 'The girl in the red coat: the only color' qualified (the candles and the closing scene are also in colour). The traveler replaced by a survivor and her granddaughter. YAML pass: date annotated (premiere 30 November; release 15 December), region narrowed to filming in Kraków with American release, short description rewritten in the third person.",
+  "check": [
+   "Number of Jews on Schindler's lists (about 1,100 to 1,200; counts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Kraków survivor in a New York cinema who recognises the streets and keeps her own counting; the traveler and 'remembered in color' replaced.",
+  "original_sha256": "f0ea966e02f2371b96593bebf24bf67d6e06cfff90a81bee43c88c1ac7b98664",
+  "reviewed": "2026-12-10"
+ },
+ "3901": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "January 1994",
+     "corrected": "1994 CE (17 January, 4:31 a.m.)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Northridge and the San Fernando Valley, Los Angeles, California, USA"
+    },
+    "description": {
+     "original": "An earthquake jolted Los Angeles, collapsing freeways; the traveler stood in the dust at 4:31 a.m. as California learned again the ground is temporary.",
+     "corrected": "At 4:31 a.m. on 17 January 1994 a magnitude 6.7 earthquake strikes under the San Fernando Valley, collapsing freeways and apartment buildings and killing about fifty-seven people."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Northridge Shakes",
+  "fit": "minor",
+  "notes": "Serves its era. '6.7' kept; 'fifty-seven dead' kept with the variant counts noted; 'twenty billion in damage' hedged; 'the 10 freeway broken like a toy' kept (the Santa Monica Freeway, I-10, collapsed). The traveler replaced by a nurse. The closing 'with better building codes' kept in spirit. YAML pass: date annotated (17 January, 4:31 a.m.), region narrowed to Northridge and the San Fernando Valley, Los Angeles, short description rewritten in the third person.",
+  "check": [
+   "Exact death toll (57 is usual; other counts are higher)",
+   "Damage total (estimates range from about 20 to more than 40 billion dollars)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a nurse who wakes to the shaking, drives in the dark past gas fires and fallen walls to her hospital; the traveler and the shrug refrain replaced.",
+  "original_sha256": "ac26520189d5320f9ad49d906297af3f24009418ff449d5fc7c3943e20e873c3",
+  "reviewed": "2026-12-10"
+ },
+ "3902": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "February 1994",
+     "corrected": "1994 CE (12 to 27 February)"
+    },
+    "region": {
+     "original": "Norway",
+     "corrected": "Lillehammer, Hamar and Gjøvik, Norway"
+    },
+    "description": {
+     "original": "Norway hosted a fairy-tale Winter Olympics at Lillehammer; the traveler spent the snowy fortnight at the last innocent Games — small, beautiful, human.",
+     "corrected": "From 12 to 27 February 1994 Lillehammer hosts the Winter Olympics, remembered for huge, warm crowds, Dan Jansen's gold and the Kerrigan and Harding drama."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Lillehammer Games",
+  "fit": "minor",
+  "notes": "Serves its era. 'The last innocent Olympics' hedged as opinion (the Kerrigan attack came before; the Salt Lake City bid scandal later); 'Tonya-Nancy drama' and 'Dan Jansen's golden skate' kept; 'Norway did it right' kept as a common view. The traveler replaced by a spectator. YAML pass: date annotated (12 to 27 February), region narrowed to Lillehammer, Hamar and Gjøvik, Norway, short description rewritten in the third person.",
+  "check": [
+   "Number of athletes and nations (about 1,700 athletes from 67 nations is usual)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Norwegian grandmother along the ski trail: the torch-bearing jumper, the bonfires, the crowds, a foreign skater's gold; 'before the money took over completely' and the traveler replaced.",
+  "original_sha256": "03bde38fcc7aaf809bfcb5ffaa70a928b0e172d931b34e432a4b4db15de6ff6b",
+  "reviewed": "2026-12-10"
+ },
+ "3903": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1994",
+     "corrected": "1994 CE (7 April to mid-July)"
+    },
+    "region": {
+     "original": "Rwanda",
+     "corrected": "Kigali and across Rwanda"
+    },
+    "description": {
+     "original": "Hutus slaughtered Tutsis for a hundred days while the world did nothing; the traveler was there and carries what he won't describe — humanity's shame, filed under \"never again,\" again.",
+     "corrected": "From 7 April 1994, after the president's plane is shot down, Hutu Power forces and militias murder an estimated half a million to eight hundred thousand or more Tutsi and moderate Hutu in about a hundred days, while the UN force is cut back."
+    }
+   },
+   "reason": "Region narrowed to Kigali and across Rwanda; date annotated; short description rewritten in the third person with the perpetrators named precisely and the death toll given as a range.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Rwanda's Hundred Days",
+  "fit": "minor",
+  "notes": "Serves its era. 'Eight hundred thousand dead' hedged as a range (about 500,000 to 800,000 or more; the Rwandan government counts over a million); 'Tutsis slaughtered by Hutu militias' made precise (soldiers, presidential guard and Interahamwe; Hutu opponents also killed; many Hutu did not take part, some hid Tutsi); 'the world watched and did nothing' kept with specifics (the UN cut, the word genocide). The traveler who 'won't describe' replaced by a survivor's careful voice. YAML pass: date annotated (7 April to mid-July), region narrowed to Kigali and across Rwanda, short description rewritten in the third person.",
+  "check": [
+   "Death toll (estimates range from about 500,000 to more than one million)",
+   "Who shot down the presidential plane (unresolved)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a survivor hidden in a neighbour's ceiling who hears the radio and the roadblocks, and speaks of the neighbour who saved her; graphic detail kept restrained, the traveler's 'I won't describe' replaced.",
+  "original_sha256": "a0dda4cc2c594b1ac8331c3034ef4fa31348dff19b1ff0183101444f7e007fba",
+  "reviewed": "2026-12-10"
+ },
+ "3904": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "May 1994",
+     "corrected": "1994 CE (voting 26 to 29 April; inauguration 10 May)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Soweto and across South Africa; Union Buildings, Pretoria"
+    },
+    "description": {
+     "original": "Mandela won South Africa's first free election; the traveler stood in Soweto's miles-long lines as eighty-year-olds voted for the first time and the long walk completed.",
+     "corrected": "In April 1994 South Africans of all races vote together for the first time, queuing for hours; on 10 May Nelson Mandela is inaugurated president in Pretoria."
+    }
+   },
+   "reason": "Date annotated to separate the April vote from the 10 May inauguration; region narrowed; short description rewritten in the third person.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "President Mandela",
+  "fit": "minor",
+  "notes": "Serves its era. 'The lines stretched for miles' kept; 'eighty-year-olds' kept (many elderly voted for the first time); 'President Mandela' placed correctly: voting was in April and the inauguration on 10 May. 'Apartheid's end, sealed by ballot' kept. The traveler replaced by a Soweto voter. YAML pass: date annotated (voting 26 to 29 April; inauguration 10 May), region narrowed to Soweto and the Union Buildings, Pretoria, short description rewritten in the third person.",
+  "check": [
+   "Number of voters (about 19.7 to 20 million in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a seventy-year-old domestic worker who queues all day in Soweto, marks her first ballot and watches the inauguration on television; the traveler and 'completed, together' replaced.",
+  "original_sha256": "62c69a59757384179204c94e7e2b587671aa557c378aae6afd461946c5495d60",
+  "reviewed": "2026-12-10"
+ },
+ "3905": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "June 1994",
+     "corrected": "1994 CE (15 June limited; 24 June wide)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Walt Disney Feature Animation, Burbank, California, USA"
+    },
+    "description": {
+     "original": "The Lion King's roar filled theaters; the traveler wept with the neighbor's kids at Mufasa's death as Hamlet with lions became animation's crown jewel.",
+     "corrected": "In June 1994 Disney releases The Lion King, a hand-drawn story of a lion cub whose father is murdered, which becomes one of the most successful animated films ever made."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Lion King",
+  "fit": "minor",
+  "notes": "Serves its era. 'The highest-grossing hand-drawn film ever' hedged as 'often cited'; 'Hamlet with lions' kept (the filmmakers acknowledged it); 'Elton's songs' kept with Tim Rice; the stampede noted as computer-animated. The traveler replaced by a father with his neighbour's children, keeping the original's scene. YAML pass: date annotated (15 June limited; 24 June wide), region narrowed to Walt Disney Feature Animation in Burbank, California, short description rewritten in the third person.",
+  "check": [
+   "Box office ranking among traditionally animated films (often cited as the highest-grossing)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a father with the neighbour's children watching the stampede, then explaining death on the drive home; 'Shakespeare would have approved' and the traveler replaced.",
+  "original_sha256": "4bcd2c76ae3b41d8b40fa4acd1a12de1aa0ecfac2169c09957040f753c7c3871",
+  "reviewed": "2026-12-10"
+ },
+ "3906": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "September 1994",
+     "corrected": "1994 CE (22 September; finale 6 May 2004)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "NBC; filmed at Warner Bros., Burbank, California; set in Manhattan, USA"
+    },
+    "description": {
+     "original": "Friends premiered with six friends and a coffee shop; the traveler watched the pilot as Central Perk became everyone's living room for ten years.",
+     "corrected": "On 22 September 1994 NBC premieres Friends, a comedy about six young adults in Manhattan and their coffee house, which runs ten seasons and becomes a global favourite."
+    }
+   },
+   "reason": "Region narrowed from 'USA' to NBC and Warner Bros., Burbank, with the Manhattan setting; date annotated; short description rewritten in the third person (no 1999 catchphrase).",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The One Where It Begins",
+  "fit": "minor",
+  "notes": "Serves its era, with time fixes. 'Pivot! Pivot!' moved out of 1994: it comes from a 1999 episode; 'about nothing but friendship' changed, since 'a show about nothing' is Seinfeld's phrase; 'coffee-shop comedy ruled the decade' hedged. The traveler replaced by a young temp worker. YAML pass: date annotated (22 September; finale 6 May 2004), region narrowed to NBC, filmed at Warner Bros. in Burbank, set in Manhattan, short description rewritten in the third person.",
+  "check": [
+   "Finale audience (about 52.5 million is usual)",
+   "Working titles (reported; accounts vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a temp worker and her roommates watching the runaway bride walk into the coffee house, seeing their own unsettled lives; the 1999 'Pivot!' line and the Seinfeld phrase removed.",
+  "original_sha256": "6ab73cae2ef967bf4136c731b307e3ee46172b23b8fae8475f1fdbe19781d4ec",
+  "reviewed": "2026-12-10"
+ },
+ "3907": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "December 1994",
+     "corrected": "1994 CE (3 December in Japan; North America 9 September 1995)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Tokyo, Japan (Sony Computer Entertainment)"
+    },
+    "description": {
+     "original": "Sony's gray box plugged in and video games grew up; the traveler bought one in Tokyo as CDs beat cartridges and gaming's center moved to Sony's living room.",
+     "corrected": "On 3 December 1994 Sony releases the PlayStation in Japan, a CD-based console built for 3D games, which becomes the first home console to sell more than a hundred million units."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "PlayStation",
+  "fit": "minor",
+  "notes": "Serves its era. 'Nintendo's cartridges couldn't compete' hedged (Nintendo's cartridge machine, the N64, came in 1996 and did well in some markets); 'the gray box won the generation, and the next, and the next' qualified (the PlayStation 2 was the best seller; later generations were contested); 'made games adult' hedged as a view about marketing. The traveler replaced by a Tokyo office worker. YAML pass: date annotated (3 December in Japan; North America 9 September 1995), region narrowed to Tokyo (Sony Computer Entertainment), short description rewritten in the third person.",
+  "check": [
+   "First-day sales in Japan (about 100,000 is widely reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tokyo office worker in the Akihabara queue who plays Ridge Racer that night in a small flat; the traveler and 'the next, and the next' replaced.",
+  "original_sha256": "676d0fd1e35f4dff7e0bea47ba8b3724cde33f3671ed014099c3f62a100717ce",
+  "reviewed": "2026-12-10"
+ },
+ "3908": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "March 1995",
+     "corrected": "1995 CE (20 March, about 8 a.m.)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Tokyo subway (Kasumigaseki), Japan"
+    },
+    "description": {
+     "original": "A cult gassed Tokyo's subway with sarin; the traveler stood in the sealed stations as the modern world inhaled a new fear on the morning commute.",
+     "corrected": "On 20 March 1995 members of the Aum Shinrikyo cult release sarin on Tokyo subway trains, killing more than a dozen people and sending thousands to hospital."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Poison in the Subway",
+  "fit": "minor",
+  "notes": "Serves its era. 'Twelve dead' updated (twelve at once or soon after; later deaths raise the toll to thirteen or fourteen depending on the count); 'thousands choking' kept (more than five thousand sought care); 'the panic quiet and Japanese' replaced, since it repeats a stereotype; 'believers with chemistry sets' qualified (trained scientists made the sarin). The traveler replaced by a station attendant. YAML pass: date annotated (20 March, about 8 a.m.), region narrowed to the Tokyo subway at Kasumigaseki, short description rewritten in the third person.",
+  "check": [
+   "Final death toll (13 or 14 depending on counting later deaths)",
+   "Number who sought treatment (about 5,500 to 6,300 in different counts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a station attendant who sees colleagues carry out the wet newspaper bundle and fall, and who later reads Murakami's interviews; the stereotype and the traveler removed.",
+  "original_sha256": "d1bb5457e2cc419173142d4fb0f1175148139fa3c584c2715edc4a3f73c6585c",
+  "reviewed": "2026-12-10"
+ },
+ "3909": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "April 1995",
+     "corrected": "1995 CE (19 April, 9:02 a.m.)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Alfred P. Murrah Federal Building, Oklahoma City, Oklahoma, USA"
+    },
+    "description": {
+     "original": "A truck bomb killed 168 in Oklahoma City, nineteen of them children; the traveler stood in the rescue silence as America learned terror has a local address.",
+     "corrected": "On 19 April 1995 Timothy McVeigh's truck bomb destroys the front of the Murrah Federal Building in Oklahoma City, killing 168 people, including nineteen children."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Oklahoma City",
+  "fit": "minor",
+  "notes": "Serves its era. '168 dead, nineteen of them children in the daycare' made precise (most, not all, of the children were in the day care centre); 'the deadliest domestic attack' kept as domestic terrorism; 'Not from abroad. From within' kept, with the early wrong suspicions added. The traveler replaced by a firefighter. YAML pass: date annotated (19 April, 9:02 a.m.), region narrowed to the Murrah Federal Building, downtown Oklahoma City, short description rewritten in the third person.",
+  "check": [
+   "Number of children in the day care centre among the nineteen (fifteen is usually given)",
+   "Bomb weight (about 4,000 to 5,000 pounds in most accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a firefighter working the rubble, hearing the early talk of foreigners and then the news of the arrest; the traveler and 'terror has a local address' line replaced.",
+  "original_sha256": "c4d61be820d087274d61f11706186f173adf6d2e672b8ac277dc86f979e13fc3",
+  "reviewed": "2026-12-10"
+ },
+ "3910": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "July 1995",
+     "corrected": "1995 CE (town fell 11 July; killings to about 19 July)"
+    },
+    "region": {
+     "original": "Bosnia",
+     "corrected": "Srebrenica and Potočari, eastern Bosnia and Herzegovina"
+    },
+    "description": {
+     "original": "Serb forces murdered 8,000 Muslims at Srebrenica under UN watch; the traveler walked the mass-grave fields where \"never again\" proved to be just words.",
+     "corrected": "In July 1995 Bosnian Serb forces capture the UN safe area of Srebrenica and murder more than eight thousand Bosniak men and boys, a crime international courts rule to be genocide."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Srebrenica",
+  "fit": "minor",
+  "notes": "Serves its era. '8,000 Muslim men and boys' kept as more than eight thousand; 'the Dutch battalion stood aside' qualified (lightly armed and outnumbered, air support late; Dutch courts later found partial state liability); 'Europe's worst crime since World War II' hedged and tied to the court rulings; 'I walked those fields later' replaced by a mother's voice. YAML pass: date annotated (town fell 11 July; killings to about 19 July), region narrowed to Srebrenica and Potočari, eastern Bosnia and Herzegovina, short description rewritten in the third person.",
+  "check": [
+   "Number killed (more than 8,000 is the usual figure; DNA identifications continue)",
+   "Dutch battalion strength (a few hundred soldiers; figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a mother at Potočari separated from her husband and son, who decades later buries a few bones identified by DNA; graphic detail kept restrained, 'the world stood aside' kept as her charge.",
+  "original_sha256": "3cfa06585729325ba91c9a8b2a33e1c7a2d13b93a9ac9f29e6fb664876389a47",
+  "reviewed": "2026-12-10"
+ },
+ "3911": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "August 1995",
+     "corrected": "1995 CE (24 August; midnight launches)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Redmond, Washington, USA, and stores worldwide"
+    },
+    "description": {
+     "original": "Windows 95's Start button clicked and PCs went mainstream; the traveler cheered with nerds at a midnight opening as the desktop metaphor conquered the world.",
+     "corrected": "On 24 August 1995 Microsoft launches Windows 95, with midnight sales and the Rolling Stones' Start Me Up, introducing the Start button and taskbar to millions of homes."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "Start Me Up",
+  "fit": "minor",
+  "notes": "Serves its era. 'Personal computers went mainstream' hedged (they were spreading already; Windows 95 sped it); 'the desktop metaphor conquered' qualified (Xerox and the Mac came first); 'It crashed. It still won' kept as a fair period view; 'Microsoft's peak' left as opinion. The traveler replaced by a teenager. YAML pass: date annotated (24 August; midnight launches), region narrowed to Redmond, Washington, and stores worldwide, short description rewritten in the third person.",
+  "check": [
+   "Rolling Stones licence fee (undisclosed; press figures vary)",
+   "Copies sold in the first weeks (several million is usual; figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teenager in a midnight line who installs it from floppy disks at dawn and clicks Start; the traveler and 'the whole world clicking Start' replaced.",
+  "original_sha256": "ba4a10d24363d9cc4a60da9787ca780ec423910568077d65fd88b49ac43fcc40",
+  "reviewed": "2026-12-10"
+ },
+ "3912": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1995",
+     "corrected": "1995 CE (4 November, about 9:40 p.m.)"
+    },
+    "region": {
+     "original": "Israel",
+     "corrected": "Kings of Israel Square (now Rabin Square), Tel Aviv, Israel"
+    },
+    "description": {
+     "original": "Rabin was assassinated after a Tel Aviv peace rally; the traveler stood in the candlelit square as the hopes for peace dimmed and never quite relit.",
+     "corrected": "On 4 November 1995 Israeli Prime Minister Yitzhak Rabin is assassinated by a Jewish extremist after a peace rally in Tel Aviv, a blow to the Oslo peace process."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "The Peacemaker Falls",
+  "fit": "minor",
+  "notes": "Serves its era. 'Rabin's last words were about peace. His killer's were about God' replaced: Rabin's last public words were his speech and the song, but his final words are not reliably known; Amir's claim of divine sanction kept as reported to the court. 'The hopes for peace dimmed ... never quite relit' kept as a view, with the debate stated. The traveler replaced by a high-school girl. YAML pass: date annotated (4 November, about 9:40 p.m.), region narrowed to Kings of Israel Square, Tel Aviv, short description rewritten in the third person.",
+  "check": [
+   "Crowd size at the rally (often given as about 100,000 or more)",
+   "Exact time of the shooting (about 9:40 p.m. is usual)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a high-school girl who sang the Song for Peace near the stage and lit candles at the spot; the claim about last words removed, the traveler replaced.",
+  "original_sha256": "2bb27131f2251b01f05e1c5cd641d375ba6d3f6a4ed1b808e21f44d0cde93553",
+  "reviewed": "2026-12-10"
+ },
+ "3913": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "November 1995",
+     "corrected": "1995 CE (22 November, United States)"
+    },
+    "region": {
+     "original": "USA",
+     "corrected": "Pixar Animation Studios, Point Richmond, California, USA"
+    },
+    "description": {
+     "original": "Toy Story's pixels charmed the world; the traveler cried with the adults at \"to infinity and beyond\" as animation went digital and a new art form came alive.",
+     "corrected": "On 22 November 1995 Pixar and Disney release Toy Story, the first feature film made entirely with computer animation, about a cowboy doll and a space ranger toy."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person without the traveler and with corrected facts.",
+   "corrected": "2026-12-10",
+   "pass": "Batch 3874-3913 (delegated run)"
+  },
+  "title": "To Infinity",
+  "fit": "minor",
+  "notes": "Serves its era. 'No hand-drawn cells' kept (the film was entirely computer animated, though artists drew storyboards and designs by hand); 'Pixar's first feature, a revolution' kept; 'the audience of adults crying' kept as experience. The traveler replaced by a father and his child. YAML pass: date annotated (22 November, United States), region narrowed to Pixar in Point Richmond, California, short description rewritten in the third person.",
+  "check": [
+   "Worldwide gross (about 360 to 370 million dollars in its first release; figures vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a father at the cinema with his son, moved by Woody's fear of being replaced and remembering his own cowboy doll; 'So did a new art form' replaced.",
+  "original_sha256": "996a95f66f014e20e04fcc8108a508777480d929957950e017377a074e513ef7",
+  "reviewed": "2026-12-10"
  }
 }
