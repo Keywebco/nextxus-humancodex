@@ -11748,5 +11748,1233 @@
   "poem_change": "Rewritten as a retired librarian holding her first Kindle in December 2007; 'people started reading more' hedged in the description; the grey screen, the minute-long download and the worry about ownership added; the traveler removed.",
   "original_sha256": "fc16627a213a3ec76532867c38deabd34c713955365320343a700e60367a3a33",
   "reviewed": "2026-12-11"
+ },
+ "3994": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2007 CE",
+     "corrected": "2007 CE (New Century bankruptcy 2 April; BNP Paribas freeze 9 August; Northern Rock run 14 September)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "United States (mortgage lenders and Wall Street), spreading to Britain and Europe"
+    },
+    "description": {
+     "original": "The subprime mortgage crisis began — houses bought with unpayable loans, foreclosure signs blooming like weeds, the great boom rotting from inside.",
+     "corrected": "In 2007 the American subprime mortgage market collapsed: lenders such as New Century failed, mortgage-bond funds froze in August, and Britain saw a run on Northern Rock, the start of the credit crunch that led to the global crisis of 2008."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Cracks Show",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'never meant to be repaid' overstates intent (many loans were expected to be refinanced while prices rose), 'Global' hides that the crisis began in the United States, and its traveler watched from outside. Poem rewritten in the voice of a California broker with teaser rates, refinancing and the August freeze. YAML pass: date annotated with the April, August and September milestones; region narrowed to the United States, then Britain and Europe; short description rewritten without the overstatement.",
+  "check": [
+   "Exact share of subprime loans among 2006 mortgage originations (estimates differ by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Stockton mortgage broker in August 2007: teaser rates, no-document loans and the refinancing that stopped; 'never meant to be repaid' softened; the traveler removed.",
+  "original_sha256": "77491ef1e7f3ead9b0665cc75c310280196290f9709bf3a7dfb161a34d1acdb3",
+  "reviewed": "2026-12-11"
+ },
+ "3995": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2007 CE",
+     "corrected": "2007 CE (27 April to about 18 May)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Tallinn, Estonia"
+    },
+    "title": {
+     "original": "The First Cyber Siege",
+     "corrected": "The Cyber Siege of Estonia"
+    },
+    "description": {
+     "original": "Hackers hammered wired Estonia offline — banks, government, everything — the first cyber siege in history, with no soldiers and no shots fired.",
+     "corrected": "After Estonia moved a Soviet war memorial in April 2007, waves of denial-of-service attacks disrupted its government, banks and news sites for about three weeks; often called the first cyberattack on a whole country, it led to NATO's cyber defence centre in Tallinn, though who directed it is still disputed."
+    }
+   },
+   "reason": "Retitled from 'The First Cyber Siege' (whether it was the first is contested); date annotated with 27 April to about 18 May; region narrowed from 'Europe' to Tallinn, Estonia; short description rewritten (disruption, not total shutdown; attribution disputed).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Cyber Siege of Estonia",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the first cyber siege in history' is contested, 'the most wired nation on Earth' and 'a million hijacked computers' are unverified, and 'Banks offline... ATMs, all of it, gone' overstates disruptions that came in waves. Poem rewritten in the voice of a Tallinn responder; retitled from 'The First Cyber Siege' to 'The Cyber Siege of Estonia'. YAML pass: title changed, date annotated with 27 April to about 18 May, region narrowed from 'Europe' to Estonia, short description rewritten with the hedge.",
+  "check": [
+   "Number of computers in the botnets used (estimates vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tallinn incident responder: the Bronze Soldier move, waves of junk traffic, foreign help and the unproven question of who sent it; 'first in history' and 'ATMs all gone' removed; the traveler removed; retitled.",
+  "original_sha256": "6839075e7919802317788b77ba1c40baad03d656b3d24ac7522ab9418d0b9951",
+  "reviewed": "2026-12-11"
+ },
+ "3996": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2007 CE",
+     "corrected": "2007 CE (fuel price rise 15 August; marches and crackdown September, peak 24 to 27 September)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Rangoon (Yangon), Pakokku and other cities, Burma (Myanmar)"
+    },
+    "description": {
+     "original": "Burmese monks marched in saffron robes against the junta — prayer against rifles — until the guns came and the world watched on shaky phone video.",
+     "corrected": "Burmese monks, refusing alms from soldiers, led marches against the junta in September 2007 after fuel prices soared; the army fired on crowds and raided monasteries, killing at least dozens by UN count, while phone video carried the crackdown to the world."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Saffron Monks March",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'saffron' is the outside media's name (Burmese robes are mostly maroon), its traveler watched from outside, and 'did nothing much' is a judgment better placed in the description. Poem rewritten in a young monk's voice with the overturned bowl, the Metta Sutta and the crackdown. YAML pass: date annotated with August to September, region narrowed from 'Asia' to Rangoon, Pakokku and other Burmese cities, short description rewritten with the hedged toll.",
+  "check": [
+   "Death toll of the September 2007 crackdown (official 13 or so against at least 31 per the UN rapporteur; others higher)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young monk in the Rangoon march: the fuel prices, Pakokku, the overturned bowl, the loving-kindness chant and the night raids; robe colour corrected; the traveler removed.",
+  "original_sha256": "213c886a57e999f8632de824354e73503276cf83293365711d9123575e28ebcd",
+  "reviewed": "2026-12-11"
+ },
+ "3997": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2007 CE",
+     "corrected": "2007 CE (UN estimate of the urban-rural crossover, placed in 2007 or 2008)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, with the fastest urban growth in Asia, Africa and Latin America"
+    },
+    "description": {
+     "original": "In 2007 humanity became majority-urban for the first time since farming began — no ceremony, just the slow drift from village to megacity.",
+     "corrected": "Around 2007 or 2008, by UN estimates, more people lived in towns and cities than in the countryside for the first time in history, a milestone with no single day, driven by migration in Asia, Africa and Latin America."
+    }
+   },
+   "reason": "Date annotated as a UN estimate (2007 or 2008); region given as worldwide; short description rewritten ('first since farming began' corrected to first in history).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Humanity Moves to Town",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'for the first time since we planted wheat' implies humanity was once majority urban (it never was before), and the crossover year is a UN estimate, not a single moment. Poem rewritten in the voice of a Dhaka migrant worker. YAML pass: date annotated with the UN estimates (2007 or 2008), region given as worldwide with the fastest growth in Asia, Africa and Latin America, short description rewritten.",
+  "check": [
+   "Exact crossover year differs between UN revisions and alternative definitions"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a garment worker newly arrived in Dhaka: the bus from the village, the shared room, the money sent home; 'since we planted wheat' corrected to a first in history; the traveler removed.",
+  "original_sha256": "5b6672f12b53e57061b6fbed7bf20a006b62b93db832e18588666e4cec5a495a",
+  "reviewed": "2026-12-11"
+ },
+ "3998": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2007 CE",
+     "corrected": "2007 CE (27 December)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Liaquat Bagh, Rawalpindi, Pakistan"
+    },
+    "description": {
+     "original": "Benazir Bhutto was assassinated at a campaign rally in Rawalpindi — the bravest woman in South Asian politics, gone in the dust of a December blast.",
+     "corrected": "Benazir Bhutto, twice prime minister of Pakistan and the first woman elected to lead a Muslim-majority country, was killed by a gunman and suicide bomber after a rally in Rawalpindi on 27 December 2007; who was responsible is still disputed."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Benazir Falls",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the bravest woman in South Asian politics' is opinion, 'Pakistan... burned for days' compresses the riots, and its traveler claimed to be at the rally. Poem rewritten in a party worker's voice; description gives her record and the disputes over cause and responsibility. YAML pass: date annotated with 27 December, region narrowed from 'Asia' to Liaquat Bagh, Rawalpindi, short description rewritten with the hedge.",
+  "check": [
+   "Number killed in the Rawalpindi attack (reports range about 20 to 24 besides Bhutto)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a party worker at Liaquat Bagh: the homecoming, the roof hatch, the blast and the riots, with the unsolved question of who was behind it; the traveler removed.",
+  "original_sha256": "79ca0fe735aab58da201f07b880285702eccc9005e30568147a96666f0e8c835",
+  "reviewed": "2026-12-11"
+ },
+ "3999": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2008 CE",
+     "corrected": "2008 CE (Lehman bankruptcy 15 September; TARP law 3 October)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "New York and Washington, USA, with the panic spreading worldwide"
+    },
+    "description": {
+     "original": "Lehman Brothers collapsed and the world economy seized up — governments wrote unsayable checks while ordinary people lost houses for tower sins.",
+     "corrected": "Lehman Brothers filed for the largest bankruptcy in American history on 15 September 2008; within days AIG was rescued, money markets froze, and governments worldwide poured public money into failing banks."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Day the Banks Froze",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'unsayable checks' and 'tower sins' are vivid but vague, and 'Global' hides the New York centre. Poem rewritten in a Lehman employee's voice with the weekend, AIG and the frozen money markets. YAML pass: date annotated with 15 September and the TARP law of 3 October, region narrowed to New York and Washington with the panic spreading worldwide, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Lehman employee on 15 September 2008: the box, the cameras, Merrill sold, AIG and the frozen markets; 'tower sins' made concrete; the traveler removed.",
+  "original_sha256": "c857c60b68c4247ca1c81a363161044e5321021e4d4cc358b7f1175373e345eb",
+  "reviewed": "2026-12-11"
+ },
+ "4000": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2008 CE",
+     "corrected": "2008 CE (8 August, opening ceremony)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Beijing National Stadium (Bird's Nest), Beijing, China"
+    },
+    "description": {
+     "original": "Beijing's Olympics opened with the greatest ceremony ever staged — two thousand drummers as one body, five thousand years painted in light.",
+     "corrected": "Beijing's Olympics opened on 8 August 2008 with Zhang Yimou's vast ceremony of 2,008 drummers and scenes of Chinese history, a showcase of China's rise that also drew controversy over staged effects, Tibet and human rights."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "One World, One Dream",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the greatest ceremony ever staged' is opinion, and 'five thousand years' repeats a contested official framing; the traveler watched from outside. Poem rewritten in a drummer's voice with the training, the lucky eights and the earthquake. YAML pass: date annotated with 8 August, region narrowed from 'Asia' to Beijing, short description rewritten with the controversies hedged.",
+  "check": [
+   "Total cost of the Beijing Games (estimates around 40 billion US dollars vary widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a fou drummer at the opening: months of drilling, the lit drums, the eights and the Sichuan dead remembered; 'greatest ever' left to the description; the traveler removed.",
+  "original_sha256": "5ab2ef8f5711512baf9b32a2828991bd9c99f7fdc537fc2e9f115b404f19d18b",
+  "reviewed": "2026-12-11"
+ },
+ "4001": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2008 CE",
+     "corrected": "2008 CE (4 November)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Grant Park, Chicago, Illinois, USA"
+    },
+    "description": {
+     "original": "Barack Obama's election drew a quarter million to Grant Park — \"Yes we can,\" three syllables carrying four hundred years of waiting.",
+     "corrected": "Barack Obama won the presidency on 4 November 2008 and spoke to a vast crowd in Chicago's Grant Park, becoming the first African American elected president of the United States."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Yes We Can",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'a quarter million' is the high estimate of the crowd, and its traveler watched from outside. Poem rewritten in a Chicago teacher's voice with Mississippi memory, the long count and the speech. YAML pass: date annotated with 4 November, region narrowed from 'North America' to Grant Park, Chicago, short description rewritten with the hedged crowd figure.",
+  "check": [
+   "Grant Park crowd size (estimates range roughly 125,000 to 240,000)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired Black schoolteacher in Grant Park: her grandmother turned away from the polls in Mississippi, the long wait, the speech and its caution; the traveler removed.",
+  "original_sha256": "adfa620f39f73de31800e6229c90628b74c77000ac3cb1fa8c7ef241613e3b16",
+  "reviewed": "2026-12-11"
+ },
+ "4002": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2008 CE",
+     "corrected": "2008 CE (first beam 10 September; magnet incident 19 September)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "CERN, on the French-Swiss border near Geneva"
+    },
+    "description": {
+     "original": "The Large Hadron Collider fired up beneath the Swiss-French border — seventeen miles of tunnel built to rewind the universe to its first trillionth of a second.",
+     "corrected": "The Large Hadron Collider at CERN sent its first beams around its 27-kilometre ring on 10 September 2008; nine days later a faulty magnet connection shut it down for more than a year before collisions began."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Machine That Sees the Beginning",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'rewind the universe to its first trillionth of a second' is loose (it recreates conditions shortly after the Big Bang, it does not rewind time), and its traveler watched from outside; the breakdown nine days later was missing. Poem rewritten in a young physicist's voice with the first circuit, the black hole fear and the helium leak. YAML pass: date annotated with 10 and 19 September, region narrowed to CERN on the French-Swiss border near Geneva, short description rewritten.",
+  "check": [
+   "Exact number of magnets damaged in the 19 September 2008 incident (CERN reported about 53 needing repair)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young CERN physicist: the first beam's circuit, the two dots on the screen, the doomsday headlines and the helium leak nine days later; 'rewind' corrected; the traveler removed.",
+  "original_sha256": "e92faa4fff61ecfae7a59bfab30be9cca16015f1e9d286cdb8198e03da20a477",
+  "reviewed": "2026-12-11"
+ },
+ "4003": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2008 CE",
+     "corrected": "2008 CE (31 October)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "The internet (a cryptography mailing list); author's location unknown"
+    },
+    "description": {
+     "original": "A mysterious Satoshi Nakamoto published the nine-page Bitcoin paper — money without a bank, without a king, without anyone in charge.",
+     "corrected": "On 31 October 2008 the unknown Satoshi Nakamoto posted the nine-page Bitcoin paper, describing electronic cash without banks, secured by a shared public ledger and computing work."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Nine Pages That Made Money",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'without anyone in charge' simplifies consensus rules and the developers who maintain them, and its traveler watched from outside. Poem rewritten in the voice of a cryptographer reading the post, with the precursors, the doubts and the bailouts. YAML pass: date annotated with 31 October, region given as the internet with the author unknown, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a sceptical cryptographer on Halloween night 2008: the mailing list, the earlier failed schemes, double spending and the bank bailouts; the traveler removed.",
+  "original_sha256": "ad982830505cf903eacf96d1888bffa23722f5ea8f8a4c0aa07672b70b6ebc4e",
+  "reviewed": "2026-12-11"
+ },
+ "4004": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2008 CE",
+     "corrected": "2008 CE (26 to 29 November)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "South Mumbai, India (Taj Mahal Palace, Oberoi-Trident, CST station, Nariman House)"
+    },
+    "description": {
+     "original": "Terrorists held Mumbai for sixty hours of fire — the Taj burning on live TV — and the city that never stops refused to stop.",
+     "corrected": "Ten Lashkar-e-Taiba gunmen who came by sea attacked a station, a cafe, hotels and a Jewish centre in Mumbai from 26 to 29 November 2008, killing about 166 people in a siege watched live on television."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Mumbai Under Siege",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the city that never stops refused to stop' overstates the days when Mumbai did shut down, and its traveler watched from outside. Poem rewritten in the voice of a Taj worker; staff are widely reported to have guided guests to safety, and several died. YAML pass: date annotated with 26 to 29 November, region narrowed from 'Asia' to south Mumbai, short description rewritten with the hedged death toll.",
+  "check": [
+   "Death toll (commonly given as 166 victims, some counts differ slightly)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Taj waiter guiding guests through the back corridors: the shots, the dome on fire, the long night and the dead colleagues; 'never stops' softened; the traveler removed.",
+  "original_sha256": "b16313e28c9846e34619cc198c8134c0fb4f9bddadfd09b29c26fea2237dca3c",
+  "reviewed": "2026-12-11"
+ },
+ "4005": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2008 CE",
+     "corrected": "2008 CE (10 July)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Apple, Cupertino, California, USA, with the store open in dozens of countries"
+    },
+    "description": {
+     "original": "The App Store opened with 500 apps and turned the smartphone from a phone into a universe — a store in every pocket for everything imaginable.",
+     "corrected": "Apple's App Store opened on 10 July 2008 with about 500 apps, letting outside developers sell programs for the iPhone and starting the app economy, under Apple's review and its thirty percent cut."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "A Million Pockets, A Million Apps",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'a store in every pocket for everything imaginable' is hindsight, and its traveler watched from outside; Apple's gatekeeping and thirty percent cut were missing. Poem rewritten in the voice of a hobby developer on launch day. YAML pass: date annotated with 10 July, region narrowed to Apple, Cupertino, with the store open in dozens of countries, short description rewritten.",
+  "check": [
+   "Number of countries where the App Store opened on day one (reported as 62)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a part-time developer in Ohio on launch day: the approval wait, the first sales, the thirty percent and the gold-rush talk; the traveler removed.",
+  "original_sha256": "c1e6900c499248cbaa2ab716dd3cfa65e18eaccc04e0c17f2e7eba8769ed6faa",
+  "reviewed": "2026-12-11"
+ },
+ "4006": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2009 CE",
+     "corrected": "2009 CE (genesis block 3 January; software released 9 January)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "The internet; Satoshi Nakamoto's identity and location unknown"
+    },
+    "description": {
+     "original": "The Bitcoin network went live with its genesis block — carrying a bank-bailout headline in its code, money honest about being made of trust.",
+     "corrected": "The Bitcoin network began on 3 January 2009 with its genesis block, which carried a Times headline about a second bank bailout; for months it had only a handful of users and its coins had no price."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Money Out of Thin Air",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'money honest about being made of trust' is a striking but contestable claim (Bitcoin was designed to replace trust in institutions with trust in code), and its traveler watched from outside. Poem rewritten in the voice of an early miner. YAML pass: date annotated with 3 January (genesis) and 9 January (software release), region given as the internet with the author unknown, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an early miner in January 2009: the Times headline in the first block, the laptop fan, coins with no price and the later lost files; the trust line corrected; the traveler removed.",
+  "original_sha256": "30041874217c7375f316269a1ed3acd4a1900a5b227bc546906eda64fa07be2b",
+  "reviewed": "2026-12-11"
+ },
+ "4007": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2009 CE",
+     "corrected": "2009 CE (identified April 2009; WHO pandemic 11 June 2009 to 10 August 2010)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Mexico and the United States first, then worldwide"
+    },
+    "description": {
+     "original": "H1N1 swept the globe as the first pandemic of the internet age — milder than feared, a rehearsal with real bodies that we should have studied harder.",
+     "corrected": "A new H1N1 swine-origin flu emerged in Mexico and the United States in April 2009 and became the first pandemic in four decades; milder than feared, it still killed far more people than confirmed counts showed."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Swine Flu Year",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'first pandemic of the internet age' is fair but 'a rehearsal with real bodies that we should have studied harder' is hindsight from COVID-19, and its traveler watched from outside. Poem rewritten in the voice of a Mexico City teacher during the shutdown. YAML pass: date annotated with April 2009 to August 2010, region narrowed from 'Global' to Mexico and the United States first, then worldwide, short description rewritten with the hedged toll.",
+  "check": [
+   "Global death toll (confirmed about 18,500 against modelled 151,700 to 575,400)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Mexico City teacher during the shutdown: blue masks, closed schools, the pork rumours, and the relief when it proved milder; hindsight moved to the description; the traveler removed.",
+  "original_sha256": "97caa6abda59ed165bd59683a5ad57b5cf527aa9f349beec23d3564f6d05afd1",
+  "reviewed": "2026-12-11"
+ },
+ "4008": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2009 CE",
+     "corrected": "2009 CE (20 January)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "United States Capitol and National Mall, Washington, D.C., USA"
+    },
+    "description": {
+     "original": "Nearly two million packed the National Mall for Obama's inauguration — the largest crowd Washington ever held, there to witness a door opening.",
+     "corrected": "Barack Obama was sworn in as president on 20 January 2009 before a crowd on the National Mall that officials estimated at about 1.8 million, though independent estimates were lower."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "A New President's Promise",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'Nearly two million' and 'the largest crowd Washington ever held' rest on the official estimate of about 1.8 million, which some independent estimates put lower, and its traveler watched from outside. Poem rewritten in the voice of an Atlanta grandmother on the Mall. YAML pass: date annotated with 20 January, region narrowed from 'North America' to the National Mall and Capitol, Washington, short description rewritten with the hedged crowd.",
+  "check": [
+   "Crowd size (official about 1.8 million; independent estimates lower)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Atlanta grandmother on the frozen Mall with her grandson: the cold, the jumbo screens, the fumbled oath and Aretha's hat; crowd claim hedged; the traveler removed.",
+  "original_sha256": "038a7d9ca369b87bfbcb9b55b9ecc7b81143e5c9dbbba034a2f7b7b6815c4167",
+  "reviewed": "2026-12-11"
+ },
+ "4009": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2009 CE",
+     "corrected": "2009 CE (launched 6 March; observations to 2018)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Earth-trailing solar orbit; launched from Cape Canaveral, Florida, run by NASA Ames, California"
+    },
+    "description": {
+     "original": "NASA's Kepler telescope stared at 150,000 stars to count their planets — and found thousands, proving the galaxy is crowded with worlds.",
+     "corrected": "NASA's Kepler telescope, launched on 6 March 2009, watched about 150,000 stars for years for the tiny dips of passing planets and went on to confirm more than 2,600, showing that planets are common."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Kepler's Planet Hunt",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'found thousands, proving the galaxy is crowded with worlds' runs ahead of 2009, when nothing had yet been found, and its traveler watched from outside. Poem rewritten in the voice of an unnamed long-serving Ames team member at the launch (not Borucki himself). YAML pass: date annotated with the 6 March launch and the mission to 2018, region given as Earth-trailing orbit with NASA Ames and Cape Canaveral, short description rewritten.",
+  "check": [
+   "Frequency of Earth-sized habitable-zone planets around Sun-like stars (estimates range widely)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a veteran NASA Ames scientist at the launch: the years of rejection, the staring at one patch of sky, the tiny dips and the question of life; 'found thousands' moved to the description; the traveler removed.",
+  "original_sha256": "e8f39319cc87080c67a5f4345ae842d7e126d68ccda2c14786a945731ad94d7a",
+  "reviewed": "2026-12-11"
+ },
+ "4010": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2009 CE",
+     "corrected": "2009 CE (7 to 19 December)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Bella Center, Copenhagen, Denmark"
+    },
+    "description": {
+     "original": "The Copenhagen climate summit collapsed without a binding deal — a hundred leaders, two weeks, and the hollow feeling of firefighters leaving a burning house.",
+     "corrected": "The Copenhagen climate summit of December 2009 ended without a binding treaty, only taking note of a short accord drafted by a few leaders, which nonetheless set the two-degree goal and voluntary pledges later used in Paris."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Copenhagen's Heartbreak",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'a hundred leaders, two weeks' is close, but it missed that the Accord, though weak, introduced the two-degree goal and voluntary pledges later used in Paris; its traveler watched from outside. Poem rewritten in the voice of a Pacific island delegate. YAML pass: date annotated with 7 to 19 December, region narrowed from 'Europe' to the Bella Center, Copenhagen, short description rewritten.",
+  "check": [
+   "Number of heads of state and government present (reports range about 115 to 120)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young Pacific island delegate on the last night: the snow, the closed rooms, the paper that is only noted, and the islands left out; the traveler removed.",
+  "original_sha256": "d7447f9526124744f1271e7e37e9469480cc69367d41862ff652b03c13d53658",
+  "reviewed": "2026-12-11"
+ },
+ "4011": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2009 CE",
+     "corrected": "2009 CE (election 12 June; mass protests from 13 June into the summer)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Tehran and other Iranian cities"
+    },
+    "description": {
+     "original": "Millions protested Iran's disputed election in a peaceful green wave — and the regime crushed it with batons, jails, and motorcycles.",
+     "corrected": "After Iran's disputed election of 12 June 2009, huge peaceful protests in the Green Movement filled Tehran; the regime crushed them with beatings, arrests, show trials and killings, including that of Neda Agha-Soltan."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Green Wave",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'millions' and 'peaceful' are broadly fair but the fraud question was stated as settled, and its traveler watched from outside. Poem rewritten in a Tehran student's voice with the rooftop cries, the silent march and Neda. YAML pass: date annotated with 12 June and the weeks after, region narrowed from 'Middle East' to Tehran and other Iranian cities, short description rewritten with the hedge.",
+  "check": [
+   "Size of the 15 June march (estimates hundreds of thousands to about three million)",
+   "Death toll of the crackdown (official about 36; opposition counts 70 or more)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tehran student: the green wristband, the silent march, the rooftop cries of Allahu Akbar, the Basij on motorbikes and Neda's video; fraud hedged; the traveler removed.",
+  "original_sha256": "4e671241bd8afd639d2cc1e227304f2c39e6307f1119cd775166f7bca318c7cc",
+  "reviewed": "2026-12-11"
+ },
+ "4012": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2009 CE",
+     "corrected": "2009 CE (16 August)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Olympic Stadium, Berlin, Germany"
+    },
+    "description": {
+     "original": "Usain Bolt ran 100 meters in 9.58 seconds in Berlin — smiling mid-race while history chased his shadow, a record still untouched.",
+     "corrected": "Usain Bolt ran the 100 metres in 9.58 seconds at the Berlin World Championships on 16 August 2009, breaking his own world record by more than a tenth of a second; it still stood in the mid-2020s."
+    }
+   },
+   "reason": "Date annotated with 16 August; region narrowed from 'Global' to the Olympic Stadium, Berlin; short description rewritten ('smiling mid-race' belongs to Beijing 2008, not Berlin; 'still untouched' dated to the mid-2020s).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Nine-Point-Five-Eight",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'smiling mid-race' belongs to Beijing 2008 and later races (in Berlin he ran through the line), and 'a record still untouched' needs a date; its traveler watched from outside. Poem rewritten in the voice of a Trelawny schoolgirl. YAML pass: date annotated with 16 August, region narrowed from 'Global' to the Olympic Stadium, Berlin, short description rewritten without the smiling claim.",
+  "check": [
+   "Whether the 9.58 record still stands at the time of reading (it stood in the mid-2020s)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a schoolgirl sprinter in Bolt's home parish watching on a rum-shop TV: the hush, the start, the clock and the street erupting; 'smiling mid-race' removed; the traveler removed.",
+  "original_sha256": "3236211c9aaa5b3a02b1b4456d4686e18e769593ef71295d969fa16ff4d5cc4c",
+  "reviewed": "2026-12-11"
+ },
+ "4013": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2010 CE",
+     "corrected": "2010 CE (announced 27 January; on sale in the US 3 April)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Apple, San Francisco and Cupertino, California, USA"
+    },
+    "description": {
+     "original": "The iPad turned the computer into a sheet of glass — toddlers swiped before they could read, and the machine dissolved into something held like a magazine.",
+     "corrected": "Apple unveiled the iPad on 27 January 2010 and sold millions within months, creating the modern tablet market and starting debates about reading, publishing and young children's screen use."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Tablet Arrives",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'toddlers swiped before they could read' was observed but became a debate later, and 'the machine dissolved' is poetic hindsight; its traveler watched from outside. Poem rewritten in the voice of a grandmother watching a toddler. YAML pass: date annotated with 27 January (announcement) and 3 April (US sale), region narrowed to Apple, San Francisco and Cupertino, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a grandmother watching her granddaughter swipe photographs: the armchair launch, the glass slab, wonder and worry; the traveler removed.",
+  "original_sha256": "c27c128666b3f9a215e377b45542b4aaa4c0ba230b2c0a74a1e723d4068d43c6",
+  "reviewed": "2026-12-11"
+ },
+ "4014": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2010 CE",
+     "corrected": "2010 CE (6 October)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "San Francisco, California, USA (launched in Apple's App Store)"
+    },
+    "description": {
+     "original": "Instagram launched with a dog photo and quietly rewrote beauty, fame, and self-image — a mirror that taught the world to pose.",
+     "corrected": "Instagram launched on 6 October 2010 as a free iPhone app for square, filtered photos; it grew fast, was bought by Facebook in 2012, and later stood at the centre of debates over social media and self-image."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Instagram's First Photo",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'quietly rewrote beauty, fame, and self-image' is hindsight and its claims about the first photo were loose; its traveler watched from outside. Poem rewritten in the voice of a San Francisco art student on launch day, with the hindsight placed in the description. YAML pass: date annotated with 6 October, region narrowed from 'Global' to San Francisco with launch in Apple's App Store, short description rewritten.",
+  "check": [
+   "Exact first Instagram photo and date (accounts differ slightly; commonly a dog photographed by Systrom in Mexico in July 2010)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an art student on launch day: the square frame, the filters that make now look like then, her first coffee photo and a flicker of doubt; hindsight moved to the description; the traveler removed.",
+  "original_sha256": "c3158e2982bf0b7b277ba0e0aefc82fe9a27dffe6231c74a4af112abf5bfb143",
+  "reviewed": "2026-12-11"
+ },
+ "4015": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2010 CE",
+     "corrected": "2010 CE (17 December; Ben Ali fled 14 January 2011)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Sidi Bouzid, Tunisia"
+    },
+    "description": {
+     "original": "A Tunisian fruit vendor's self-immolation set the region ablaze — one man's refusal of humiliation lit the Arab Spring.",
+     "corrected": "Mohamed Bouazizi, a street vendor in Sidi Bouzid, set himself on fire on 17 December 2010 after officials seized his goods; the protests that followed drove President Ben Ali out within a month and helped spark the Arab Spring."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "A Fruit Vendor's Fire",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'one man's refusal... lit the Arab Spring' is broadly fair but simplifies the causes, the slap and the 'graduate' myth were disputed, and 'Africa' is vague; its traveler watched from outside. Poem rewritten in the voice of a fellow vendor in Sidi Bouzid (an imagined, unnamed friend). YAML pass: date annotated with 17 December 2010 to 14 January 2011, region narrowed from 'Africa' to Sidi Bouzid, Tunisia, short description rewritten.",
+  "check": [
+   "Whether Bouazizi was slapped by the inspector (disputed; she was cleared in court)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a fellow market vendor in Sidi Bouzid: the confiscated scales, the governor's closed door, the fire, and the protests spreading; the slap kept as rumour; the traveler removed.",
+  "original_sha256": "ea800e982179b9ec93091c7ff838bed75a0cc7215bcc15da0d3e0f14ac3db383",
+  "reviewed": "2026-12-11"
+ },
+ "4016": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2010 CE",
+     "corrected": "2010 CE (12 January, 4:53 p.m. local time)"
+    },
+    "region": {
+     "original": "Latin America",
+     "corrected": "Port-au-Prince and Leogane, Haiti"
+    },
+    "description": {
+     "original": "A 35-second earthquake leveled Port-au-Prince — palace, cathedral, hospitals — and the world promised everything Haiti is still waiting for.",
+     "corrected": "A magnitude 7.0 earthquake struck near Port-au-Prince on 12 January 2010, destroying much of the capital; the death toll is disputed, and much of the promised aid never reached Haitians."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Haiti Shakes",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the world promised everything Haiti is still waiting for' is broadly fair but vague, the death toll and duration need hedging, and 'Latin America' is broad; its traveler watched from outside. Poem rewritten in the voice of a Port-au-Prince teacher. YAML pass: date annotated with 12 January, 4:53 p.m. local, region narrowed to Port-au-Prince and Leogane, short description rewritten with the hedges.",
+  "check": [
+   "Death toll (Haitian government up to 316,000; other studies about 46,000 to 160,000)",
+   "Duration of shaking (commonly about 35 seconds)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Port-au-Prince teacher: the school collapsing, the singing in the streets at night, neighbours digging by hand, and the long wait for promised help; the traveler removed.",
+  "original_sha256": "7b715ac2dfe33db45ccba86b376ffef5966d649bee60dd139b44a55eff69e7f0",
+  "reviewed": "2026-12-11"
+ },
+ "4017": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2010 CE",
+     "corrected": "2010 CE (20 April to 15 July; well sealed September)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Gulf of Mexico, about 40 miles off Louisiana, USA"
+    },
+    "description": {
+     "original": "Deepwater Horizon exploded and bled crude into the Gulf for 87 days on live feed — the marshes black, the pelicans dying, our reach exceeding our grip.",
+     "corrected": "The Deepwater Horizon rig exploded on 20 April 2010, killing eleven workers; BP's Macondo well spilled millions of barrels into the Gulf of Mexico for 87 days, the largest accidental marine oil spill."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Oil in the Gulf",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'pelicans dying' and 'marshes black' are true in places but general; the eleven deaths and the disputed volume were missing; 'North America' is broad; its traveler watched from outside. Poem rewritten in the voice of a Plaquemines shrimper. YAML pass: date annotated with 20 April to 15 July, region narrowed to the Gulf of Mexico off Louisiana, short description rewritten with the eleven killed and hedged volume.",
+  "check": [
+   "Total oil spilled (government estimate about 4.9 million barrels; court figure about 3.19 million for penalties)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Plaquemines shrimper laying boom: the eleven dead, the spill camera on TV, the closed waters and the split between oil and shrimp; the traveler removed.",
+  "original_sha256": "397071cb01b6682b2ef3f47522a3aed0c7c63f32405439736cc30128547dcbcf",
+  "reviewed": "2026-12-11"
+ },
+ "4018": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2010 CE",
+     "corrected": "2010 CE (11 June to 11 July)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "South Africa (ten stadiums in nine cities; final at Soccer City, Johannesburg)"
+    },
+    "description": {
+     "original": "South Africa hosted the first World Cup on African soil — vuvuzelas droning, fan parks dancing, a continent's pride on full display.",
+     "corrected": "South Africa hosted the first World Cup in Africa from 11 June to 11 July 2010, a source of continental pride amid debate over costs, while Spain won the final."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The World's Cup in Africa",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'a continent's pride on full display' is fair but the costs and criticisms were missing; 'Africa' is broad; its traveler watched from outside. Poem rewritten in the voice of a Soweto fan. YAML pass: date annotated with 11 June to 11 July, region narrowed to South Africa, nine host cities, short description rewritten.",
+  "check": [
+   "Total public cost of the tournament for South Africa (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Soweto fan at the Johannesburg fan park: Tshabalala's goal, the vuvuzela, the early exit, Ghana's heartbreak and the stadium-or-houses question; the traveler removed.",
+  "original_sha256": "6eca007b1374736efef76ba0246d99748304ce29ddd31fb1e91fbac55faf3f65",
+  "reviewed": "2026-12-11"
+ },
+ "4019": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2010 CE",
+     "corrected": "2010 CE (publication began 28 November; full release September 2011)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "United States embassies worldwide; published from New York, London, Hamburg, Paris and Madrid"
+    },
+    "description": {
+     "original": "WikiLeaks dumped a quarter-million secret diplomatic cables — every embassy's unfiltered gossip, read by the whole planet at once.",
+     "corrected": "From 28 November 2010 WikiLeaks and five newspapers began publishing some of about 251,000 United States diplomatic cables leaked by Chelsea Manning, a landmark in debates over secrecy, transparency and press freedom."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Cables Spill",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'every embassy's unfiltered gossip, read by the whole planet at once' overstates (the cables were American and released gradually), and its traveler watched from outside. Poem rewritten in the voice of an American diplomat finding her cable in print. YAML pass: date annotated with 28 November 2010 and the full release of September 2011, region narrowed to United States embassies worldwide, with publication from New York, London, Hamburg, Paris and Madrid, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an American diplomat who finds her own candid cable in the morning paper: the frank words, the named contact she now fears for, and the argument over secrecy; 'whole planet at once' corrected; the traveler removed.",
+  "original_sha256": "2d807958495b12879ce22f6547cdd7110fd6fcffb0d59a539488469b89c826e4",
+  "reviewed": "2026-12-11"
+ },
+ "4020": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2011 CE",
+     "corrected": "2011 CE (25 January to 11 February)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Tahrir Square, Cairo, with Alexandria, Suez and other Egyptian cities"
+    },
+    "description": {
+     "original": "Tahrir Square's eighteen days toppled Mubarak — millions refusing to go home, and the Arab Spring blazed outward from that recipe.",
+     "corrected": "Eighteen days of protest centred on Cairo's Tahrir Square, from 25 January 2011, forced President Hosni Mubarak to resign on 11 February, the most dramatic moment of the Arab Spring."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Square Fills",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'millions refusing to go home' is the high estimate, and the Arab Spring 'blazed outward from that recipe' overlooks that it began in Tunisia; 'Africa' is broad; its traveler watched from outside. Poem rewritten in the voice of a young Coptic protester. YAML pass: date annotated with 25 January to 11 February, region narrowed to Tahrir Square, Cairo, with Alexandria and Suez, short description rewritten with the hedges.",
+  "check": [
+   "Crowd sizes on the largest days (estimates hundreds of thousands to more than a million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young Coptic woman in the square: the internet cut, the camel charge, Christians guarding Muslims at prayer, and the night of the resignation; the traveler removed.",
+  "original_sha256": "b32493f5a57ed1f0d209d699e20ed656cd350b256bd7e1546fd9df3ef353f8a3",
+  "reviewed": "2026-12-11"
+ },
+ "4021": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2011 CE",
+     "corrected": "2011 CE (11 March, 2:46 p.m. local time)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Tohoku coast and Fukushima Daiichi nuclear plant, Japan"
+    },
+    "description": {
+     "original": "Japan's earthquake and tsunami melted down Fukushima's reactors — the wave killed 20,000, the atoms scattered a fear that closed reactors worldwide.",
+     "corrected": "A magnitude 9 earthquake and tsunami struck northeast Japan on 11 March 2011, leaving nearly 18,500 dead or missing, and caused three meltdowns at the Fukushima Daiichi nuclear plant."
+    }
+   },
+   "reason": "Date annotated with 11 March, 2:46 p.m. local; region narrowed from 'Asia'; short description rewritten (toll of 20,000 hedged as nearly 18,500 dead or missing; 'closed reactors worldwide' removed).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Wave That Split Atoms",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the wave killed 20,000' needs hedging (about 15,900 confirmed dead and about 2,500 missing, plus disaster-related deaths) and 'closed reactors worldwide' overstates (Germany and others, not all); its traveler watched from outside. Poem rewritten in the voice of an Iwate fisherman's wife. YAML pass: date annotated with 11 March, 2:46 p.m. local, region narrowed from 'Asia' to the Tohoku coast and Fukushima Daiichi, short description rewritten with the hedges.",
+  "check": [
+   "Total death toll including disaster-related deaths (definitions differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a fisherman's wife on the Iwate coast: the long shaking, the warning, the black wave over the wall, the old tsunami stone, and the fear from Fukushima to the south; the traveler removed.",
+  "original_sha256": "e58dfbcddfdc7698c579e2216fd09e5bf468d1307052b178bf95875e0f2e758b",
+  "reviewed": "2026-12-11"
+ },
+ "4022": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2011 CE",
+     "corrected": "2011 CE (2 May local time; 1 May in Washington)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Abbottabad, Pakistan"
+    },
+    "description": {
+     "original": "US Navy SEALs killed Osama bin Laden in Abbottabad — a decade of hunting ended in forty minutes, and ten years of grief found release.",
+     "corrected": "United States Navy SEALs killed Osama bin Laden in a raid on his compound in Abbottabad, Pakistan, on 2 May 2011, ending a ten-year manhunt and straining relations with Pakistan."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Most Wanted Man Falls",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'ten years of grief found release' is true for many but not all, and 'Asia' is vague; its traveler watched from outside. Poem rewritten in the voice of a 9/11 firefighter's widow (an imagined, unnamed person). YAML pass: date annotated with 2 May local (1 May in Washington), region narrowed from 'Asia' to Abbottabad, Pakistan, short description rewritten.",
+  "check": [
+   "Who fired the fatal shots (accounts by former SEALs conflict)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a 9/11 firefighter's widow hearing the news at night: the crowds chanting, her own mixed feeling, and the empty chair that does not change; the traveler removed.",
+  "original_sha256": "6a39f3fdaa84a05ceb6c3f0045943f60a4141e2fb9450d06fd0e49fbc239c316",
+  "reviewed": "2026-12-11"
+ },
+ "4023": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2011 CE",
+     "corrected": "2011 CE (5 October)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Palo Alto, California, USA, with memorials at Apple stores worldwide"
+    },
+    "description": {
+     "original": "Steve Jobs died and the world mourned a salesman like a saint — shrines of flowers and half-eaten apples outside stores worldwide.",
+     "corrected": "Steve Jobs, co-founder of Apple, died on 5 October 2011 aged 56, mourned worldwide with flowers and notes at Apple stores, while debate continued over his methods and legacy."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Goodbye to the Showman",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'mourned a salesman like a saint' and 'half-eaten apples' are vivid but one-sided; his achievements and the criticisms both belong in the description, and 'Global' is broad; its traveler watched from outside. Poem rewritten in the voice of a Fifth Avenue store worker. YAML pass: date annotated with 5 October, region narrowed to Palo Alto, California, with memorials at Apple stores worldwide, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Fifth Avenue Apple store worker at dawn: the glass cube covered in sticky notes, bitten apples, candles, and a quiet doubt about the cult and the factories; the traveler removed.",
+  "original_sha256": "188f8d0f72216987368e32aefc451a4a51967f2158d91cca1942ace10d893311",
+  "reviewed": "2026-12-11"
+ },
+ "4024": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2011 CE",
+     "corrected": "2011 CE (26 November)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Cape Canaveral, Florida, USA, with the Jet Propulsion Laboratory, Pasadena"
+    },
+    "description": {
+     "original": "A car-sized nuclear rover launched for Mars — the most ambitious machine ever aimed at another world, riding fire toward its seven minutes of terror.",
+     "corrected": "NASA launched the car-sized Curiosity rover, powered by a plutonium heat source rather than solar panels, toward Mars on 26 November 2011, the most capable machine sent to another planet to that time."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Curiosity Leaves Earth",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'nuclear rover' could suggest a reactor (it uses a radioisotope generator), 'the most ambitious machine ever aimed at another world' needs 'to that time', and its traveler watched from outside. Poem rewritten in the voice of a young JPL engineer. YAML pass: date annotated with 26 November, region narrowed from 'Space' to Cape Canaveral, Florida, with JPL, Pasadena, short description rewritten.",
+  "check": [
+   "Total mission cost (reported about 2.5 billion US dollars)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young JPL engineer at the launch: the years in the clean room, the plutonium heart, the eight-month cruise and the landing still ahead; 'nuclear' clarified; the traveler removed.",
+  "original_sha256": "34b34a0d528d21c3b34ea2ee5fb2486f04ee70b72a7da14935dfeb4404bcc3b0",
+  "reviewed": "2026-12-11"
+ },
+ "4025": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2011 CE",
+     "corrected": "2011 CE (referendum 9 to 15 January; independence 9 July)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Juba, South Sudan"
+    },
+    "description": {
+     "original": "South Sudan voted itself into existence — dancing in Juba's dust on independence day, the world's youngest nation born in joy.",
+     "corrected": "South Sudan voted for independence in January 2011 and became the world's newest country on 9 July 2011 amid celebration in Juba, before civil war broke out in 2013."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The World's Youngest Nation",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'born in joy' is true of the day but needs the context of the wars before and after, and 'Africa' is broad; its traveler watched from outside. Poem rewritten in the voice of a returning refugee teacher. YAML pass: date annotated with the January referendum and 9 July independence, region narrowed to Juba, South Sudan, short description rewritten.",
+  "check": [
+   "Death toll of the second civil war (about two million is a commonly cited estimate)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teacher returned from Kakuma camp dancing in Juba: the vote, the new flag, the dust and the hopes, with a quiet worry about old rivalries; the traveler removed.",
+  "original_sha256": "99b432b22fee4634389c9bf87fd0344eea1421c93f74740eeb2f8473b9658c01",
+  "reviewed": "2026-12-11"
+ },
+ "4026": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2011 CE",
+     "corrected": "2011 CE (17 September to 15 November)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Zuccotti Park, Lower Manhattan, New York, USA, with camps in many cities"
+    },
+    "description": {
+     "original": "Occupy protesters camped in Zuccotti Park with no leaders and one phrase — \"we are the 99%\" — and changed the conversation even after the tents were cleared.",
+     "corrected": "Occupy Wall Street camped in Zuccotti Park from 17 September to 15 November 2011 with no official leaders and the slogan we are the 99 percent, shifting public talk about inequality."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Tents of Wall Street",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'no leaders and one phrase' is fair, but 'changed the conversation' needs the evidence and the debate, and 'Global' hides the New York origin; its traveler watched from outside. Poem rewritten in the voice of an indebted graduate in the park. YAML pass: date annotated with 17 September to 15 November, region narrowed to Zuccotti Park, New York, with camps in many cities, short description rewritten.",
+  "check": [
+   "Who first coined 'we are the 99 percent' (credit is disputed)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an indebted graduate sleeping in the park: the human microphone, the library tent, the rain, the bankers looking down and the night eviction; the traveler removed.",
+  "original_sha256": "5790c21fb06d566cf5554ed762d07894b3fb348a3d0f756e14a260f3d04a2fad",
+  "reviewed": "2026-12-11"
+ },
+ "4027": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2012 CE",
+     "corrected": "2012 CE (4 July)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "CERN, near Geneva, Switzerland"
+    },
+    "description": {
+     "original": "The Higgs boson turned up at the Large Hadron Collider — fifty years of hunting ended with a bump in the data and tears in the auditorium.",
+     "corrected": "On 4 July 2012 the ATLAS and CMS teams at CERN announced a new particle consistent with the Higgs boson, predicted in 1964, as Peter Higgs wept in the audience."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The God Particle Found",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'fifty years of hunting' is close (forty-eight years) and the title's nickname needs the caveat that Higgs and most physicists disliked it; its traveler watched from outside. Poem rewritten in the voice of a young CMS physicist at the seminar; title kept as the popular name, with the caveat given in the description. YAML pass: date annotated with 4 July, region narrowed to CERN near Geneva, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young CMS physicist at the seminar: the overnight queue, the bump in the plots, five sigma, Higgs wiping his eyes and the nickname gently refused; the traveler removed.",
+  "original_sha256": "e76a537f3c3a12814947804fac4926848847a134e7023e165a427285ac056b1b",
+  "reviewed": "2026-12-11"
+ },
+ "4028": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2012 CE",
+     "corrected": "2012 CE (5 August Pacific time; 6 August UTC)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Gale Crater, Mars, with the Jet Propulsion Laboratory, Pasadena, California"
+    },
+    "description": {
+     "original": "Curiosity survived its seven minutes of terror — heat shield, parachute, then a sky crane lowering the rover to Mars on cables.",
+     "corrected": "Curiosity landed in Gale Crater on Mars on 6 August 2012 UTC after a seven-minute descent ending with a sky crane that lowered it on cables, all completed before signals reached Earth."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Seven Minutes of Terror",
+  "fit": "minor",
+  "notes": "Serves its era. The original is broadly accurate, but 'survived' needs the fourteen-minute signal delay and 'Space' is vague; its traveler watched from outside. Poem rewritten in the voice of a landing team member. YAML pass: date annotated with 5 August Pacific time and 6 August UTC, region narrowed to Gale Crater, Mars, with JPL, Pasadena, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a JPL landing team member: the delay, the calls of parachute and sky crane, the cheer at touchdown and the first dusty picture; the traveler removed.",
+  "original_sha256": "b9e3688cdf2582ca07b84e9735a0f2c264a68e6e465d104b8fdead062fb9ae39",
+  "reviewed": "2026-12-11"
+ },
+ "4029": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2012 CE",
+     "corrected": "2012 CE (opening 27 July; Games to 12 August)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Olympic Stadium, Stratford, east London, England"
+    },
+    "description": {
+     "original": "London's Olympics opened with the Queen apparently parachuting in with Bond — wit, rain held off, and Bolt defending his crowns.",
+     "corrected": "London's Olympics opened on 27 July 2012 with Danny Boyle's Isles of Wonder, including a film in which the Queen met James Bond and a stunt double parachuted into the stadium."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "London's Summer",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'rain held off' is doubtful (there were showers that evening) and 'the Queen apparently parachuting in' needs the stunt double; its traveler watched from outside. Poem rewritten in the voice of a nurse volunteer in the NHS segment; Bolt's defence of his titles moved to the description. YAML pass: date annotated with 27 July to 12 August, region narrowed to the Olympic Stadium, Stratford, east London, short description rewritten.",
+  "check": [
+   "Weather during the opening ceremony (reports mention showers)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired nurse dancing in the NHS segment: the rehearsals in the rain, the glowing beds, the Queen's film and the brief national hug; 'rain held off' removed; the traveler removed.",
+  "original_sha256": "c7925d4b75019b889a7ce0f6846a816752388cca3ebf6ad47465491351a50d03",
+  "reviewed": "2026-12-11"
+ },
+ "4030": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2012 CE",
+     "corrected": "2012 CE (landfall 29 October)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "New York City and the New Jersey shore, USA"
+    },
+    "description": {
+     "original": "Superstorm Sandy drowned New York's subways and shore towns — the city improvised kindness in the dark, and started listening to the warning.",
+     "corrected": "Sandy, post-tropical at landfall, drove a record storm surge into New York on 29 October 2012, flooding subways and shore towns and leaving millions without power."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Sandy Floods New York",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'started listening to the warning' is hopeful hindsight, and Sandy was post-tropical at landfall; 'North America' is broad; its traveler watched from outside. Poem rewritten in the voice of a public housing resident without power. YAML pass: date annotated with 29 October landfall, region narrowed to New York City and the New Jersey shore, short description rewritten.",
+  "check": [
+   "United States death toll (direct and indirect counts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an elderly public housing resident on the fourteenth floor without power: the blackout, the stairs, the volunteers with soup and the sea in the subway; the traveler removed.",
+  "original_sha256": "e0f5818204269698d6624ccc168fa00c60f7b2a1185d3213d03b95da11a13aeb",
+  "reviewed": "2026-12-11"
+ },
+ "4031": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2012 CE",
+     "corrected": "2012 CE (released 15 July; one billion views 21 December)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Gangnam, Seoul, South Korea, spreading worldwide through YouTube"
+    },
+    "description": {
+     "original": "Psy's horse dance became the first billion-view video — a joke with a beat that gave the world one shared dance floor.",
+     "corrected": "Psy's Gangnam Style, a satire of Seoul's wealthy Gangnam district, became the first YouTube video to reach a billion views on 21 December 2012."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "Gangnam Goes Global",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the world has one dance floor now' is hyperbole, 'without a single translated word' misses the satire foreign viewers did not get, and 'Global' hides the Seoul setting; its traveler watched from outside. Poem rewritten in the voice of a Gangnam office worker. YAML pass: date annotated with 15 July release and 21 December billion views, region narrowed to Gangnam, Seoul, with YouTube worldwide, short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Gangnam office worker watching the world dance: the satire of coffee and status the world misses, the horse dance in flash mobs abroad, and the strange pride; the traveler removed.",
+  "original_sha256": "c65bc01fc6005df879dbed07c4dc2bc18c508db5d302cabc464780e7be6de3f5",
+  "reviewed": "2026-12-11"
+ },
+ "4032": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2012 CE",
+     "corrected": "2012 CE (9 October)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Mingora, Swat Valley, Pakistan"
+    },
+    "description": {
+     "original": "Malala was shot for going to school and survived to shame the world — the Taliban tried to silence a schoolgirl and created its loudest voice.",
+     "corrected": "The Pakistani Taliban shot fifteen-year-old Malala Yousafzai and two classmates on their school van in Swat on 9 October 2012; she survived to become a global advocate for girls' education."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "The Schoolgirl Who Would Not Stop",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'shamed every power that had looked away' and 'the conscience of nations' are hindsight about her later fame, and the two wounded classmates were missing; 'Asia' is broad; its traveler watched from outside. Poem rewritten in the voice of an imagined, unnamed classmate. YAML pass: date annotated with 9 October, region narrowed to Mingora, Swat Valley, Pakistan, short description rewritten.",
+  "check": [
+   "Outcome of the Pakistani trial (reports in 2015 said eight of ten announced convictions were acquittals)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a classmate returning to school after the shooting: the van, the question, the empty desk, fear and the decision to keep going; hindsight moved to the description; the traveler removed.",
+  "original_sha256": "859dded3ff0b3bd5445baae95aa7460f854d15c4b94d9520de9b903604a31b49",
+  "reviewed": "2026-12-11"
+ },
+ "4033": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2012 CE",
+     "corrected": "2012 CE (14 October)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "The stratosphere above Roswell, New Mexico, USA"
+    },
+    "description": {
+     "original": "Felix Baumgartner skydived from 39 kilometers up — stepping off the edge of space, falling faster than sound, and living to tell it.",
+     "corrected": "Felix Baumgartner jumped from about 39 kilometres above New Mexico on 14 October 2012, falling faster than the speed of sound before opening his parachute."
+    }
+   },
+   "reason": "Date annotated with 14 October; region narrowed from 'Space' to the stratosphere above Roswell; short description rewritten ('edge of space' removed: 39 km is below the Karman line).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 3994-4033 (delegated run)"
+  },
+  "title": "A Man Falls from the Edge of Space",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'from the edge of space' is popular but loose (39 km is in the stratosphere, below the Karman line), the 'phone booth' capsule is fair, and its traveler watched from outside. Poem rewritten in an imagined voice for Joseph Kittinger as capcom, labelled imagined; title kept as the popular phrase with the caveat in the description. YAML pass: date annotated with 14 October, region narrowed from 'Space' to the stratosphere above Roswell, New Mexico, short description rewritten.",
+  "check": [
+   "Exact freefall time and top speed (official figures 4 min 19 s and about 1,357.6 km/h; earlier reports differed slightly)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Kittinger, the 1960 jumper, talking Baumgartner through the checklist from the ground: the thin balloon, the step, the spin and the chute; 'edge of space' caveat given in the description; the traveler removed.",
+  "original_sha256": "aa9855fce81faaf86da8dcc0de1e9a2f0ebaada03a048ff4374b5a3416e771c3",
+  "reviewed": "2026-12-11"
  }
 }
