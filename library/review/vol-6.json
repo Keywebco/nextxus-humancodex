@@ -7576,7 +7576,13 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten as a Kansas mother kneeling by the panel she sewed for her son, among strangers reading names aloud; the traveler and the 'sewn panel' ending recast.",
   "original_sha256": "5230843ed415f37b03611796f1812ba2a85fd764aa256e8c257166b6579287b3",
-  "reviewed": "2026-12-10"
+  "reviewed": "2026-12-10",
+  "order_pass": {
+   "change": "Display position moved in data/list.json from before 3858 to between 3858 (12 June 1987) and 3859 (19 October 1987); search-6 rebuilt in list order.",
+   "kept": "Entry number 3857 unchanged (numbers are permanent, nothing renumbered); vol-6.yaml keeps its file order by number; poem and text unchanged.",
+   "reason": "Roger, 2026-12-11 7:41 AM CT: 'Put it with the correct date.' The AIDS Memorial Quilt was first shown on 11 October 1987.",
+   "recorded": "2026-12-11"
+  }
  },
  "3858": {
   "yaml_pass": {
@@ -11676,7 +11682,12 @@
   "poem_rewritten": true,
   "poem_change": "Rewritten in the voice of Tombaugh's daughter at the launch; the nine-and-a-half-year journey, the ashes and the coming change in Pluto's status hinted; the traveler removed.",
   "original_sha256": "5cb95c3b5b52729f774f69602a4645104fa0f97251215b8334e9436b7557ded2",
-  "reviewed": "2026-12-11"
+  "reviewed": "2026-12-11",
+  "imagined_label": {
+   "change": "Announcement line now begins 'Imagined.' and reads 'an imagined daughter of Clyde Tombaugh'; shown above the poem and included in the spoken text. Same change in pipeline/batches/vol6-3954-3993.json so a rebuild keeps it.",
+   "reason": "Roger, 2026-12-11 7:41 AM CT: the poem is fine as it is; he is going to label it imagined.",
+   "recorded": "2026-12-11"
+  }
  },
  "3992": {
   "yaml_pass": {
