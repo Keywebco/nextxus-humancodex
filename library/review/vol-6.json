@@ -12976,5 +12976,1213 @@
   "poem_change": "Rewritten as an imagined Kittinger, the 1960 jumper, talking Baumgartner through the checklist from the ground: the thin balloon, the step, the spin and the chute; 'edge of space' caveat given in the description; the traveler removed.",
   "original_sha256": "aa9855fce81faaf86da8dcc0de1e9a2f0ebaada03a048ff4374b5a3416e771c3",
   "reviewed": "2026-12-11"
+ },
+ "4034": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2013 CE",
+     "corrected": "2013 CE (13 March)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Saint Peter's Square, Vatican City (Rome)"
+    },
+    "description": {
+     "original": "Francis became the first Latin American pope — asking the crowd's prayers before his blessing, riding in a Ford Focus, washing prisoners' feet.",
+     "corrected": "On 13 March 2013 the Argentine Jesuit Jorge Mario Bergoglio became Pope Francis, the first pope from the Americas, the first Jesuit pope and the first named for Francis of Assisi; he asked the crowd to pray for him before he blessed them, and soon chose a guesthouse over the papal apartment."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "A Pope Named for the Poor",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'first pope from the Americas' and 'first Jesuit' are right, but the Ford Focus and the feet-washing ran together in one moment and 'Europe' hid Vatican City; its traveler watched from outside. Poem rewritten in the voice of an Argentine pilgrim in the square, keeping the prayer request and the later signs as reports. YAML pass: date annotated with 13 March; region narrowed to Saint Peter's Square, Vatican City; short description rewritten.",
+  "check": [
+   "Share of the world's Catholics living in Latin America in 2013 (about forty percent is the usual figure; sources differ by a few points)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Argentine pilgrim in Saint Peter's Square on 13 March 2013: white smoke, 'good evening', the bow for the crowd's prayer, and the later Santa Marta, Casal del Marmo and Ford Focus reports; the traveler removed.",
+  "original_sha256": "907a79726ef6bc9c0b29ed9dbfc13ea4a985bc3d32fb9c59f0be30c175441c9d",
+  "reviewed": "2026-12-11"
+ },
+ "4035": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2013 CE",
+     "corrected": "2013 CE (first stories 5 to 6 June; Snowden named 9 June; Russian asylum 1 August)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Hong Kong, Washington and Moscow (NSA programs in the United States and abroad)"
+    },
+    "description": {
+     "original": "Edward Snowden revealed the NSA was watching everyone — every call, every email — and fled to Moscow as the debate split the world.",
+     "corrected": "In June 2013 the contractor Edward Snowden revealed through the Guardian and the Washington Post that the NSA was collecting Americans' phone records in bulk and data from internet companies; he fled to Moscow, and whether he is a whistleblower or a traitor is still argued."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Man Who Carried the Secrets",
+  "fit": "minor",
+  "notes": "Serves its era. The original said 'everyone was being watched, every call, every email'; the bulk program collected call records (metadata), and content collection was aimed at foreign targets, though Americans were swept in incidentally. Its traveler watched from outside, and 'Global' hid Hong Kong, Washington and Moscow. Poem rewritten in the voice of an ordinary American reader; the metadata point is in the poem. YAML pass: date annotated with 5 June, 9 June and 1 August; region narrowed; short description rewritten.",
+  "check": [
+   "Number of documents Snowden took (official estimates up to about 1.5 to 1.7 million; journalists say they held far fewer); left out of the text except as disputed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an American office worker reading the June 2013 stories: the Verizon order, PRISM, the Hong Kong video and the Moscow transit zone; 'every call, every email' corrected to call records; the traveler removed.",
+  "original_sha256": "3a2267b1d3209ec1bd97a305235b6af1de6a50dd8bd04281561a036a8992dd05",
+  "reviewed": "2026-12-11"
+ },
+ "4036": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2013 CE",
+     "corrected": "2013 CE (died 5 December; memorial 10 December; burial 15 December)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Houghton (Johannesburg), Soweto, Pretoria and Qunu, South Africa"
+    },
+    "description": {
+     "original": "Nelson Mandela died at 95 — twenty-seven years in prison, one walk to a free presidency, and a world that bowed to proof hatred can be outlived.",
+     "corrected": "Nelson Mandela died at home in Johannesburg on 5 December 2013, aged 95, after twenty-seven years in prison and a presidency that ended apartheid's rule; leaders from across the world gathered for his memorial in Soweto, while South Africans still debate his legacy."
+    }
+   },
+   "reason": "Date annotated with 5, 10 and 15 December; region narrowed from 'Africa'; short description rewritten (the walk to freedom was from Victor Verster, not Robben Island; legacy noted as debated).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Madiba's Long Walk Ends",
+  "fit": "minor",
+  "notes": "Serves its era. The original had the one walk begin 'from a cell on Robben Island'; Mandela walked free from Victor Verster prison near Paarl after leaving Robben Island in 1982. Its traveler stood outside the hospital and in the lines. Poem rewritten in the voice of a Soweto mourner in the Pretoria queue; the Victor Verster gate is now correct. YAML pass: date annotated with 5 December and the memorial and burial; region narrowed to Johannesburg, Soweto, Pretoria and Qunu; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Soweto woman in the lying-in-state line at the Union Buildings: singing at the hospital in the winter, Victor Verster gate (not Robben Island) for the walk to freedom, the rain at FNB Stadium; the traveler removed.",
+  "original_sha256": "c48034661d4b4cbec45571920ebe574f19004eaa8aed0fbb6a95e3c2ec7ec9ed",
+  "reviewed": "2026-12-11"
+ },
+ "4037": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2013 CE",
+     "corrected": "2013 CE (landing 14 December)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Mare Imbrium (Sea of Rains), the Moon; launched from Xichang, China"
+    },
+    "description": {
+     "original": "China's Chang'e-3 landed the Jade Rabbit rover on the Moon — the first soft landing in 37 years, and a message: the Moon has new visitors.",
+     "corrected": "China's Chang'e 3 made the first soft landing on the Moon since 1976 on 14 December 2013, in the Sea of Rains, and released the small rover Yutu, the Jade Rabbit, which stopped driving after its second lunar night but kept sending data for months."
+    }
+   },
+   "reason": "Date annotated with 14 December; region given as Mare Imbrium on the Moon; short description rewritten (the flag was painted on the craft, not planted by robot arm; Yutu kept sending data after it stopped driving).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Jade Rabbit Hops",
+  "fit": "minor",
+  "notes": "Serves its era. The original said a flag was 'planted by robot arm'; the flag was painted on the lander and rover, which photographed each other. It placed the landing 'in the Bay of Rainbows'; the landing was in northern Mare Imbrium near Sinus Iridum. 'America had stopped going' is kept only for landings. Poem rewritten in the voice of a Sichuan teacher. YAML pass: date annotated with 14 December; region narrowed to Mare Imbrium on the Moon; short description rewritten.",
+  "check": [
+   "Exact distance Yutu drove (about 114 metres is the figure usually reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Sichuan schoolteacher watching with her class: the ramp, the painted flag (not planted), the folk legend of Chang'e and the rabbit, the first landing since 1976; the traveler and the robot-arm flag removed.",
+  "original_sha256": "cdf817ac3c621f7a329a1d972ebb0ae9d8f79b2fef3c41f1a2a889ad0a248a4f",
+  "reviewed": "2026-12-11"
+ },
+ "4038": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2013 CE",
+     "corrected": "2013 CE (8 November)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Eastern Samar and Leyte (Guiuan, Tacloban), the Philippines"
+    },
+    "description": {
+     "original": "Super Typhoon Haiyan devastated the Philippines at record strength — Tacloban flattened, a preview of stronger storms where the poorest pay first.",
+     "corrected": "Super Typhoon Haiyan (Yolanda) struck the central Philippines on 8 November 2013 with one of the strongest landfalls on record by some estimates; its storm surge devastated Tacloban, and about 6,300 people died with more than a thousand missing."
+    }
+   },
+   "reason": "Date annotated with 8 November; region narrowed from 'Asia'; short description rewritten ('record strength' hedged as one agency's estimate; toll given by official count).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Haiyan's Fury",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'strongest landfalling typhoon ever recorded' is one agency's estimate (JTWC); PAGASA's ten-minute figure was lower and Goni (2020) was later rated as strong or stronger; 'Tacloban ceased to exist' overstates. Its traveler walked the city weeks later. Poem rewritten in the voice of a Tacloban survivor; the wind record is no longer claimed. YAML pass: date annotated with 8 November; region narrowed to Eastern Samar and Leyte; short description rewritten.",
+  "check": [
+   "Highest storm-surge height in Tacloban (reports range from about five to seven metres by location)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Tacloban fisherman's wife days after the surge: 'storm surge' not understood, the sea coming in, ships in Anibong, rebuilding; the record-wind claim and the traveler removed.",
+  "original_sha256": "239612e7907c3df69d889ac522140255ba03715ff0efb91631ad808c7be33000",
+  "reviewed": "2026-12-11"
+ },
+ "4039": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2013 CE",
+     "corrected": "2013 CE (13 July, night of the Zimmerman verdict)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Oakland and Los Angeles, California, and online; Sanford, Florida (the case)"
+    },
+    "description": {
+     "original": "\"Black lives matter\" was written online for the first time — three words that traveled from a post to a worldwide reckoning.",
+     "corrected": "On the night George Zimmerman was acquitted of killing Trayvon Martin, 13 July 2013, Alicia Garza wrote that Black lives matter and Patrisse Cullors made it a hashtag; with Opal Tometi they built a network that grew into a nationwide movement after Ferguson in 2014."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Three Words on a Facebook Post",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'written online for the first time' cannot be proven and its poem ran ahead to Ferguson, Baltimore and Minneapolis as if seen that night; its traveler watched from outside. Poem rewritten in the voice of an Oakland nurse on 13 July 2013, with the later spread left to the description. YAML pass: date annotated with 13 July; region narrowed to Oakland and Los Angeles, online; short description rewritten without 'first time'.",
+  "check": [
+   "Exact wording of Garza's original Facebook post (quoted differently in later accounts); text paraphrases rather than quotes it"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Oakland nurse on the night of the verdict: the hoodie, the phone, a friend's post saying our lives matter and the hashtag that followed; the later cities kept out of the poem; the traveler removed.",
+  "original_sha256": "6a824238e94e0be0364c90420e93ac9d21ccec151a6610c9cde53ac170d99afa",
+  "reviewed": "2026-12-11"
+ },
+ "4040": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2013 CE",
+     "corrected": "2013 CE (15 April; manhunt to 19 April)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Boylston Street, Boston, and Watertown, Massachusetts, USA"
+    },
+    "description": {
+     "original": "The Boston Marathon bombing killed three at the finish line — and a year later a million lined the route: Boston Strong, a city that runs toward.",
+     "corrected": "Two pressure-cooker bombs exploded about twelve seconds apart at the Boston Marathon finish line on 15 April 2013, killing three and injuring more than 260; after a manhunt and a day-long lockdown the surviving bomber was found in a boat in Watertown."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Terror at the Finish Line",
+  "fit": "minor",
+  "notes": "Serves its era. The original said the bombs went off 'ten seconds apart' (about twelve) and gave the 2014 crowd as 'a million' as fact (an estimate); its traveler came back a year later. Poem rewritten in the voice of a finish-line medical-tent nurse who runs in 2014. YAML pass: date annotated with 15 to 19 April; region narrowed to Boylston Street, Boston and Watertown; short description rewritten.",
+  "check": [
+   "Exact number injured (figures of about 264 to more than 280 are given in different reports)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a finish-line medical-tent nurse: two blasts, tourniquets, the Watertown lockdown and her 2014 run; 'ten seconds' corrected to about twelve and the million crowd hedged; the traveler removed.",
+  "original_sha256": "536e82db810eb0f0c90005dd620c72b20a568bf34468aadd410465e52d04cdcc",
+  "reviewed": "2026-12-11"
+ },
+ "4041": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2014 CE",
+     "corrected": "2014 CE (outbreak from December 2013; WHO emergency 8 August 2014; ended 2016)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Guinea, Liberia and Sierra Leone, West Africa"
+    },
+    "description": {
+     "original": "Ebola ravaged West Africa — 11,000 dead — and health workers in moonsuits became the bravest people on Earth, beating it with courage and tracing.",
+     "corrected": "The West African Ebola epidemic of 2013 to 2016 struck Guinea, Liberia and Sierra Leone, with more than 11,300 reported deaths; health workers, safe burial teams and contact tracers, and late in the epidemic a new vaccine, brought it under control."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Ebola's Cruel Year",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'eleven thousand dead' is close (over 11,300 reported, likely an undercount) and 'beaten by courage and contact tracing' leaves out safe burials and the vaccine trial; its traveler watched the workers go in. Poem rewritten in the voice of a Liberian nurse. YAML pass: date annotated with the December 2013 start, March 2014 notification and the 2016 end; region narrowed to Guinea, Liberia and Sierra Leone; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Liberian nurse in a Monrovia treatment unit: suiting up, the chlorine, the burial teams, the rumours and the survivors who come back to help; the traveler removed.",
+  "original_sha256": "9c3d47b6042ebe478d719306b73e9e9bb9442a0991bdd5861881bfa91c67c3f6",
+  "reviewed": "2026-12-11"
+ },
+ "4042": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2014 CE",
+     "corrected": "2014 CE (July to August)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "United States first, then worldwide online"
+    },
+    "description": {
+     "original": "The Ice Bucket Challenge flooded ALS research with $200 million — the silliest, most successful medical fundraiser in history.",
+     "corrected": "In summer 2014 millions poured ice water over their heads and dared friends to follow, raising more than 100 million dollars for the American ALS Association in about a month and about 220 million worldwide, money later linked to new research on the disease."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Ice Water for a Cure",
+  "fit": "minor",
+  "notes": "Serves its era. The original called it 'the most successful fundraiser in medical history' (an opinion) and put the total at 200 million (worldwide estimates are about 220 million); its traveler watched the planet do it. Poem rewritten in the voice of a family with an ALS patient. YAML pass: date annotated with July to August 2014; region given as the United States first, then worldwide online; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a daughter filming her father with ALS during the challenge: the bucket, the dare, the money and the disease behind the joke; 'most successful in medical history' removed; the traveler removed.",
+  "original_sha256": "a5008a9b5ee21fd1fcd8f3cd12d32baf5096bdf761c30c516fc2cc19fb49ab18",
+  "reviewed": "2026-12-11"
+ },
+ "4043": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2014 CE",
+     "corrected": "2014 CE (12 November)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Comet 67P/Churyumov-Gerasimenko; controlled from Darmstadt, Cologne and Toulouse"
+    },
+    "description": {
+     "original": "The Philae lander touched down on a tumbling comet after ten years of travel — bounced twice, landed anyway, and rode it around the Sun.",
+     "corrected": "On 12 November 2014 the European lander Philae touched down on Comet 67P after a ten-year journey aboard Rosetta; its harpoons failed, it bounced and settled in shadow, and it worked for about sixty hours, the first soft landing on a comet."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Landing on a Comet",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'bounced twice' simplifies (Philae touched down more than twice, including a grazing contact); 'rode it around the Sun' is true only through perihelion. Its traveler watched from outside. Poem rewritten in the voice of a young engineer at ESA's control centre in Darmstadt (Philae itself was run from Cologne and Toulouse). YAML pass: date annotated with 12 November; region given as Comet 67P with control from Darmstadt, Cologne and Toulouse; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young engineer in Darmstadt: the twenty-eight-minute light delay, the cheer at touchdown, the harpoons that did not fire, the bounce, the battery running down; the traveler removed.",
+  "original_sha256": "0357eb820620e898e7820ed8001297192d0d4cf37eee1a91bd92eb88193f2102",
+  "reviewed": "2026-12-11"
+ },
+ "4044": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2014 CE",
+     "corrected": "2014 CE (8 March)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Kuala Lumpur, Malaysia, to the southern Indian Ocean"
+    },
+    "description": {
+     "original": "MH370 disappeared with 239 aboard and was never found — the transponder dark, the ocean keeping its secrets, aviation's greatest mystery.",
+     "corrected": "Malaysia Airlines flight 370 vanished on 8 March 2014 with 239 people aboard after turning back across Malaysia; satellite data put its end in the southern Indian Ocean, debris later washed ashore, but the main wreckage has not been found despite repeated searches."
+    }
+   },
+   "reason": "Date annotated with 8 March; region narrowed from 'Asia'; short description rewritten ('never found' updated: debris found, main wreckage not found as of December 2026, search resumed 6 December 2026).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Vanished Plane",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'never found' is dated; as of December 2026 the main wreckage is still not found, though debris confirmed the plane went into the sea, and a new search phase began on 6 December 2026. 'Aviation's greatest mystery' is an opinion. Its traveler watched from outside. Poem rewritten in the voice of a Beijing family member. YAML pass: date annotated with 8 March; region given as Kuala Lumpur to the southern Indian Ocean; short description rewritten.",
+  "check": [
+   "Search status after December 2026 (a new phase began 6 December 2026 for about sixty days; recheck before publication)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a wife in a Beijing family hotel: the last words, the turned-off transponder, the satellite arc, the anger at officials, and her refusal to say he is dead; the traveler removed.",
+  "original_sha256": "d12e2160cfe9c5dc8d48869a404545dd9d262bb2c2fc07aa53900f79ab5a0465",
+  "reviewed": "2026-12-11"
+ },
+ "4045": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2014 CE",
+     "corrected": "2014 CE (seizures from 27 February; referendum 16 March; annexation 18 March)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Crimea (Simferopol and Sevastopol), Ukraine"
+    },
+    "description": {
+     "original": "Russia seized Crimea with unmarked soldiers and a gunpoint referendum — the old map tore, the West frowned, and nobody acted like it was a rehearsal.",
+     "corrected": "In late February and March 2014 Russian troops without insignia seized Crimea from Ukraine; after a referendum under occupation that no independent observers verified, Russia annexed the peninsula on 18 March, a move most of the world does not recognise."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Crimea Taken",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'gunpoint referendum' is fair as a description of an unrecognised vote under occupation; its line 'nobody acted like it was a rehearsal' reads as hindsight, and 'Europe' hid Crimea. Its traveler watched from outside. Poem rewritten in the voice of a Ukrainian officer's wife in Sevastopol. YAML pass: date annotated with 27 February, 16 and 18 March; region narrowed to Crimea; short description rewritten (result given as officially announced, not verified).",
+  "check": [
+   "Turnout and result of the 16 March vote (officially about 83 percent turnout and 96.8 percent for joining Russia; not independently verified)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Ukrainian officer's wife in Sevastopol: the soldiers without patches, the base gates, the ballot, the choice to stay or leave; the hindsight line removed; the traveler removed.",
+  "original_sha256": "a5435f344ee4f00c1dc3842e76dd5c9fa824dc3ab19dc386d675dd7c9764d04f",
+  "reviewed": "2026-12-11"
+ },
+ "4046": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2014 CE",
+     "corrected": "2014 CE (Mosul taken 10 June; caliphate declared 29 June; al-Nuri sermon 4 July)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Mosul, Iraq, and Raqqa, Syria"
+    },
+    "description": {
+     "original": "ISIS proclaimed its brutal caliphate across Iraq and Syria — black flags spreading like a stain, ancient temples falling, evil gone viral.",
+     "corrected": "On 29 June 2014, weeks after seizing Mosul, the Islamic State declared a caliphate across Iraq and Syria under Abu Bakr al-Baghdadi; it went on to commit genocide against the Yazidis and destroy ancient sites before losing its last territory in 2019."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Caliphate Declared",
+  "fit": "minor",
+  "notes": "Serves its era. The original's lines are fair, but 'ancient temples falling' belongs to 2015 rather than 2014 and its images were general; its traveler watched from outside. Poem rewritten in the voice of a Christian teacher in Mosul, ending with her flight in July 2014 when Christians were told to convert, pay or leave. YAML pass: date annotated with 10 and 29 June and 4 July; region narrowed to Mosul and Raqqa, Iraq and Syria; short description rewritten.",
+  "check": [
+   "Population under Islamic State rule at its height (estimates range widely, often about eight to ten million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Christian schoolteacher in Mosul in June and July 2014: the army's flight, the black flag, the sermon at al-Nuri, the letter N painted on Christian homes, and her departure; the traveler removed.",
+  "original_sha256": "2f6b985441eec764547280b514abc79cd0f99da680a424fb748cd3d477ae9a69",
+  "reviewed": "2026-12-11"
+ },
+ "4047": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2014 CE",
+     "corrected": "2014 CE (28 September to 15 December)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Admiralty, Causeway Bay and Mong Kok, Hong Kong"
+    },
+    "description": {
+     "original": "Hong Kong students held the streets for 79 days under a sea of yellow umbrellas — the most polite occupation in history, asking only for a real vote.",
+     "corrected": "From 28 September 2014 Hong Kong protesters, shielding themselves from tear gas and pepper spray with umbrellas, occupied main roads for seventy-nine days to demand genuine universal suffrage; Beijing made no concessions."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Yellow Umbrellas in Hong Kong",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'most polite occupation in history' is an opinion and its traveler watched from outside; the umbrellas were of every colour, with yellow becoming the symbol. Poem rewritten in the voice of a student camped on Harcourt Road. YAML pass: date annotated with 28 September to 15 December; region narrowed to Admiralty, Causeway Bay and Mong Kok; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a student camped on Harcourt Road: tear gas and umbrellas, the study corner, the Lennon Wall, the demand for a real vote; 'most polite occupation in history' removed; the traveler removed.",
+  "original_sha256": "090b9c70f1909006f19696d361101db7c26f4f121158772360db1039e8325caf",
+  "reviewed": "2026-12-11"
+ },
+ "4048": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (12 December)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Le Bourget, Paris, France (COP21)"
+    },
+    "description": {
+     "original": "196 nations adopted the Paris climate accord — every country on Earth promising to hold the warming line, the gavel falling to tears and cheers.",
+     "corrected": "On 12 December 2015, at COP21 near Paris, the 196 parties to the UN climate convention adopted the Paris Agreement, aiming to hold warming well below 2 degrees and pursue 1.5, through national pledges that are voluntary and, so far, not enough to meet the goal."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Paris Signs for the Planet",
+  "fit": "minor",
+  "notes": "Serves its era. The original said '196 nations' (195 countries plus the European Union made 196 parties) and 'every country on Earth promising to hold the warming line' (the pledges were voluntary and did not add up to the goal). Its traveler watched from outside. Poem rewritten in the voice of a Pacific islands delegate. YAML pass: date annotated with 12 December; region narrowed to Le Bourget, Paris; short description rewritten.",
+  "check": [
+   "Warming implied by the 2015 pledges (estimates around 2.7 to 3.5 degrees depending on study and assumptions)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young Pacific island delegate: the sleepless nights, the 1.5 degree fight, Fabius's green gavel, and the doubt that pledges are not deeds; '196 nations' and 'every country promising' corrected; the traveler removed.",
+  "original_sha256": "6f65874537c7d93dcfb8870dfab8f981e618ab6da561bce005b46670480e2bdf",
+  "reviewed": "2026-12-11"
+ },
+ "4049": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (21 December)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Cape Canaveral, Florida (Landing Zone 1), with SpaceX in Hawthorne, California, USA"
+    },
+    "description": {
+     "original": "SpaceX landed an orbital booster upright for the first time — rockets had never come back standing up, and spaceflight got cheap overnight.",
+     "corrected": "On 21 December 2015 a SpaceX Falcon 9 first stage returned and landed upright at Cape Canaveral after launching satellites, the first orbital-class booster to do so, a step toward reusable rockets that cut launch costs over the following years."
+    }
+   },
+   "reason": "Date annotated with 21 December; region narrowed from 'Space'; short description rewritten ('rockets had never come back standing up' corrected to first orbital-class booster; 'cheap overnight' removed).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Rocket Lands Standing Up",
+  "fit": "minor",
+  "notes": "Serves its era. The original said 'rockets had never come back standing up' (Blue Origin's suborbital New Shepard landed a month earlier, and the DC-X made test landings in the 1990s) and 'spaceflight got cheap overnight' (costs fell over years). Its traveler watched from outside. Poem rewritten in the voice of a SpaceX engineer at Hawthorne. YAML pass: date annotated with 21 December; region narrowed to Cape Canaveral, with control from Hawthorne; short description rewritten ('first orbital-class booster').",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a SpaceX engineer on the Hawthorne factory floor: earlier crashes on the drone ship, the boost-back, the landing on the pad, the chant; 'never come back standing up' and 'cheap overnight' corrected; the traveler removed.",
+  "original_sha256": "223aa56d3ea33b962e3c27904829900b164802d236089f14aae079f53a151ce8",
+  "reviewed": "2026-12-11"
+ },
+ "4050": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (14 July)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Pluto; mission control at Johns Hopkins APL, Laurel, Maryland, USA"
+    },
+    "description": {
+     "original": "New Horizons revealed Pluto's great icy heart — Tombaugh Regio, bigger than Texas — and the demoted planet had the most beautiful last laugh.",
+     "corrected": "NASA's New Horizons flew past Pluto on 14 July 2015 after nine and a half years in space, revealing ice plains, mountains of water ice and a bright heart-shaped region, Tombaugh Regio, about 1,600 kilometres across, on a world many still call a planet."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Pluto's Heart",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'bigger than Texas' is a loose comparison (the heart is about 1,600 km across) and 'the demoted planet' is fine as feeling; its traveler watched from outside. Poem rewritten in the voice of a Kansas teacher who once taught that Pluto was the ninth planet; Tombaugh's farm is in Burdett, Kansas. YAML pass: date annotated with 14 July; region given as Pluto, with mission control at Laurel, Maryland; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired Kansas teacher near Tombaugh's farm: the ninth planet she once taught, the 2006 demotion, his ashes aboard, the heart in the first picture; the traveler removed.",
+  "original_sha256": "b31ab4a7ad2b58d5e34f84a16cb2f661da2988207635533235d70a412c5bb2ab",
+  "reviewed": "2026-12-11"
+ },
+ "4051": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (26 June)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Supreme Court, Washington, D.C., and county offices across the USA"
+    },
+    "description": {
+     "original": "The Supreme Court legalized same-sex marriage across America 5-4 — couples who waited forty years lined up for licenses as the arc bent.",
+     "corrected": "On 26 June 2015 the US Supreme Court ruled 5 to 4 in Obergefell v. Hodges that states must license and recognise marriages between people of the same sex, and couples in the remaining states with bans lined up for licenses."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Love Wins",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'legalized same-sex marriage across America' is the plain-language sense (the Court required states to license and recognise such marriages); 'the arc bent' is fine. Its traveler watched from outside. Poem rewritten in the voice of a Nashville man with his partner of forty years (Tennessee was one of the states in the case). YAML pass: date annotated with 26 June; region narrowed to the Supreme Court, Washington, D.C., and county offices nationwide; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Nashville man in line at the clerk's office with his partner of forty years: the radio at ten, the vote of five to four, the license, the dissent heard on the same day; the traveler removed.",
+  "original_sha256": "a20a257432643077686ee6b69da9eaf50b33d8a0094748c5d7b0f3f311af3234",
+  "reviewed": "2026-12-11"
+ },
+ "4052": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (attacks 7 to 9 January; marches 11 January)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Paris, France"
+    },
+    "description": {
+     "original": "Terrorists murdered Paris cartoonists, and millions marched in reply — \"Je suis Charlie,\" four million pencils held up to the sky.",
+     "corrected": "On 7 January 2015 gunmen killed twelve people at the Paris office of Charlie Hebdo, and an associate killed a policewoman and four Jewish hostages at a kosher supermarket; on 11 January about 3.7 million people marched across France under the slogan Je suis Charlie."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Je Suis Charlie",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'four million pencils held up to the sky' blurs the official count (about 3.7 million marched across France) with the pencils some carried, and it left out the Hypercacher victims. Its traveler watched from outside. Poem rewritten in the voice of a retired Paris printer, naming the kosher shop and the Muslim officer. YAML pass: date annotated with 7 to 11 January; region narrowed to Paris; short description rewritten.",
+  "check": [
+   "Copies sold of the 14 January 2015 survivors' issue (figures from about five to eight million are reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired Paris printer at the 11 January march: pencils, the Hypercacher victims, Ahmed Merabet, the I am not Charlie argument; 'four million pencils' corrected; the traveler removed.",
+  "original_sha256": "dd174aeadcc72672dd6e12418d6f882498d1987114b4034af60c1ab17ae9d729",
+  "reviewed": "2026-12-11"
+ },
+ "4053": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (through the year; Alan Kurdi 2 September)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Aegean Sea, Lesbos and the Balkan route to Germany and Sweden"
+    },
+    "description": {
+     "original": "A million refugees crossed the Mediterranean in a year — the largest movement since WWII — as Europe argued with itself about its own soul.",
+     "corrected": "In 2015 more than a million refugees and migrants, about half of them Syrians, reached Europe by sea, most crossing from Turkey to Greek islands and walking the Balkan route north, as Europe divided over welcome, fences and the rules of asylum."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Long Walk to Europe",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'largest movement of people since the Second World War' is often said but is a contested comparison; 'a million crossed the Mediterranean' is close (just over one million sea arrivals by UNHCR count). Its traveler stood on Lesbos. Poem rewritten in the voice of a Syrian teacher crossing to Lesbos and walking the Balkan route. YAML pass: date annotated with the 2015 milestones; region narrowed to the Aegean, Lesbos and the Balkan route to Germany; short description rewritten.",
+  "check": [
+   "Deaths in the Mediterranean in 2015 (IOM reported about 3,700 to 3,800)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Syrian teacher from Aleppo: the smuggler's dinghy, the fake life jackets, the volunteers on Lesbos, the Balkan walk, the fence in Hungary and the station in Munich; the traveler removed.",
+  "original_sha256": "59f4ff7115be66f1540f2e687f924ac7396d7ade435572933d20a33bc65ca88a",
+  "reviewed": "2026-12-11"
+ },
+ "4054": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (25 April; aftershock 12 May)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Gorkha district and the Kathmandu Valley, Nepal"
+    },
+    "description": {
+     "original": "A 7.8 earthquake killed 9,000 in Nepal and toppled ancient temples — centuries of carved wood became dust, and the survivors rebuilt by hand.",
+     "corrected": "A magnitude 7.8 earthquake centred in Gorkha district struck Nepal on 25 April 2015, killing nearly 9,000 people, flattening villages and toppling temples and towers in the Kathmandu Valley, many later rebuilt by hand."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Nepal Shakes",
+  "fit": "minor",
+  "notes": "Serves its era. The original put the quake 'right under Kathmandu' (the epicentre was in Gorkha, about 75 km northwest, though the rupture reached under the valley), gave 'nine thousand dead' as exact (nearly nine thousand) and had headless gods' statues and 'ninety seconds' as fact. Its traveler walked the rubble. Poem rewritten in the voice of a Kathmandu woodcarver. YAML pass: date annotated with 25 April and 12 May; region narrowed to Gorkha and the Kathmandu Valley; short description rewritten.",
+  "check": [
+   "Exact death toll (about 8,800 to 9,000 in Nepal, with more in India, China and Bangladesh, by different counts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Kathmandu woodcarver in Durbar Square: noon on Saturday, Kasthamandap down, the carved struts saved from the rubble, the worship that goes on; 'right under Kathmandu', 'ninety seconds' and headless statues removed; the traveler removed.",
+  "original_sha256": "a5194eaed8042168d5d1efd7b32ac658b302d32fffdb80d21744be9494dc5734",
+  "reviewed": "2026-12-11"
+ },
+ "4055": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2015 CE",
+     "corrected": "2015 CE (26 to 27 February)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Colonsay and Scotland, then worldwide online"
+    },
+    "description": {
+     "original": "One blurry dress photo split the planet — blue-black or white-gold — the first truly global argument about nothing, proving we see different worlds.",
+     "corrected": "In February 2015 a washed-out photo of a dress posted on Tumblr split the internet between white and gold and blue and black; the dress was blue and black, and scientists traced the split to how each brain guesses the light falling on it."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Dress That Broke the Internet",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'first truly global argument about nothing' is an opinion and its traveler watched it happen; the poem now names the real colours (blue and black) and the science of colour constancy. Poem rewritten in the voice of a Glasgow teenager. YAML pass: date annotated with 26 to 27 February; region given as Colonsay and Scotland, then worldwide online; short description rewritten.",
+  "check": [
+   "BuzzFeed page views in the first day (reported figures range from about 28 to 38 million)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Glasgow teenager in a family argument: the Tumblr post, the BuzzFeed poll, colour constancy explained, the real dress blue and black; the 'first global argument' claim removed; the traveler removed.",
+  "original_sha256": "c067fe5937e3ca9678a85d83ee0e8f3bb416480320627aad8e146dd05e00bf31",
+  "reviewed": "2026-12-11"
+ },
+ "4056": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (vote 23 June; result 24 June)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "United Kingdom and Gibraltar"
+    },
+    "description": {
+     "original": "The Brexit referendum shocked the world 52-48 — the pound fell, the PM resigned by lunch, and the arguing never stopped.",
+     "corrected": "On 23 June 2016 the United Kingdom voted by about 52 to 48 percent to leave the European Union; Prime Minister David Cameron announced his resignation the next morning, the pound fell sharply, and Britain left the EU in January 2020."
+    }
+   },
+   "reason": "Date annotated with 23 to 24 June; region narrowed from 'Europe'; short description rewritten ('the PM resigned by lunch' given as the morning announcement; exit date added).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Britain Votes Leave",
+  "fit": "minor",
+  "notes": "Serves its era. The original said 'a word that didn't exist' (Brexit was coined in 2012) and 'the polls said Remain' (polls were close; markets and commentators expected Remain); 'forty years half-joining' is loose (43 years). Its traveler rode the Tube. Poem rewritten in the voice of a Sunderland Leave voter, keeping the doubts of his Remain-voting granddaughter. YAML pass: date annotated with 23 to 24 June; region narrowed to the United Kingdom and Gibraltar; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired Sunderland welder watching the count: the early Sunderland result, 'take back control', his granddaughter's tears, Cameron's resignation and the falling pound; 'didn't exist' and 'polls said Remain' corrected; the traveler removed.",
+  "original_sha256": "895f116ec31e5704878e9b443e65bb77bcf0e3d9bdb8256f8d66f6c2cb21a151",
+  "reviewed": "2026-12-11"
+ },
+ "4057": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (8 November; called early 9 November)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "United States (decisive states Pennsylvania, Wisconsin and Michigan)"
+    },
+    "description": {
+     "original": "Donald Trump won the presidency against every poll — the map turned red state by state, and American politics broke in new ways.",
+     "corrected": "On 8 November 2016 Donald Trump, a businessman who had never held office, won the US presidency by carrying the Electoral College 304 to 227, while Hillary Clinton won the popular vote by about 2.9 million; key state polls had underestimated him."
+    }
+   },
+   "reason": "Date annotated with 8 to 9 November; region narrowed from 'North America'; short description rewritten ('against every poll' corrected: national polls were close, key state polls missed; popular vote noted).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Outsider Wins",
+  "fit": "minor",
+  "notes": "Serves its era. The original said 'The polls were wrong. All of them' (national polls were close; key state polls missed) and 'beat the most qualified candidate in American history' as fact (a claim made by Obama, an opinion); 'politics broke' is judgement. Its traveler watched the map turn red. Poem rewritten in the voice of a Wisconsin woman whose family split its vote, balanced between both sides. YAML pass: date annotated with 8 to 9 November; region narrowed to the United States, with the decisive states named; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Wisconsin woman watching with her divided family: the plant that closed, the father who voted Trump, the daughter who cries, the state called after two in the morning; 'all the polls wrong' and 'most qualified in history' removed; the traveler removed.",
+  "original_sha256": "e7ecbfe2f19b1e5efe57e432c0abc298962718317dcc9367282d25946a452cef",
+  "reviewed": "2026-12-11"
+ },
+ "4058": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (microcephaly surge late 2015; WHO emergency 1 February to 18 November 2016)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Northeastern Brazil (Recife), then Latin America and the Caribbean"
+    },
+    "description": {
+     "original": "The Zika virus spread through the Americas — a mosquito bite casting a shadow over every pregnancy, leaving fear and unanswerable questions.",
+     "corrected": "The Zika virus, spread mainly by mosquitoes, swept Brazil and the Americas in 2015 and 2016 and was found to cause microcephaly and other birth defects; the WHO declared an emergency from February to November 2016, and thousands of children were left with lifelong disabilities."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Zika's Shadow",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'I was in Recife that winter' is confusing for Brazil (the microcephaly surge was in the southern summer of 2015 to 2016) and its traveler watched from outside; it left out the WHO emergency and the poverty of most families affected. Poem rewritten in the voice of a Recife mother. YAML pass: date annotated with the 2015 surge and the WHO emergency of 1 February to 18 November 2016; region narrowed to northeastern Brazil, then Latin America and the Caribbean; short description rewritten.",
+  "check": [
+   "Number of confirmed congenital Zika cases in Brazil (figures run to several thousand; counts were revised several times)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young Recife mother in early 2016: the rash in pregnancy, the small head at the scan, the clinic queue, the mothers' group, the doctors from abroad; the confusing 'winter' and the traveler removed.",
+  "original_sha256": "826706821e917a0bb0141e4c9953417473b9ef20527e71e117c83071c68af434",
+  "reviewed": "2026-12-11"
+ },
+ "4059": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (released 6 July)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "United States, Australia and New Zealand first, then worldwide"
+    },
+    "description": {
+     "original": "Pokémon Go turned parks into monster-hunting grounds — millions chasing digital creatures, augmented reality's first irresistible proof.",
+     "corrected": "Pokémon Go, released on 6 July 2016, sent millions of players into parks and streets to catch cartoon creatures placed on a real-world map, the first location-based augmented-reality game to reach a mass audience."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Catching Monsters in the Street",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'augmented reality's first irresistible proof' is an opinion (the camera overlay was optional) and its traveler watched from outside. Poem rewritten in the voice of a retired Chicago mail carrier walking with his grandson. YAML pass: date annotated with 6 July; region given as the United States, Australia and New Zealand first, then worldwide; short description rewritten.",
+  "check": [
+   "Peak daily active users in July 2016 (estimates from analytics firms vary)",
+   "Scopely purchase of Niantic games business (announced March 2025; recheck date of completion)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a retired Chicago mail carrier walking with his grandson: the map of the neighbourhood, the crowds at the lakefront, strangers talking, the boost that fades; the traveler and the AR claim removed.",
+  "original_sha256": "d44993c19025e691e694b292f10cf0474dd72263baecf8fbf25c37cb20eed27a",
+  "reviewed": "2026-12-11"
+ },
+ "4060": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (9 to 15 March)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Four Seasons Hotel, Seoul, South Korea"
+    },
+    "description": {
+     "original": "AlphaGo defeated Go champion Lee Sedol 4-1 — move 37 made the master smile at a beauty no human had ever seen.",
+     "corrected": "In March 2016 in Seoul, DeepMind's AlphaGo beat the Go master Lee Sedol four games to one; its unexpected 37th move in game two stunned commentators, while Lee's own move 78 won game four, a landmark for artificial intelligence."
+    }
+   },
+   "reason": "Date annotated with 9 to 15 March; region narrowed from 'Global'; short description rewritten (move 37 'made the master smile' removed; Lee's game-four win added).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Machine Beats the Master",
+  "fit": "minor",
+  "notes": "Serves its era. The original said move 37 'made the master smile'; accounts say Lee left the room and took about fifteen minutes to reply, and Fan Hui called the move beautiful. Its traveler watched from outside. Poem rewritten in the voice of an elderly Seoul Go teacher, with Lee's game-four win kept. YAML pass: date annotated with 9 to 15 March; region narrowed to the Four Seasons Hotel, Seoul; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an elderly Seoul Go teacher in a club: the fifth-line shoulder hit, the empty chair, the commentators' doubt, the fourth game's wedge; 'made the master smile' corrected; the traveler removed.",
+  "original_sha256": "49f7da60d1820e4ca32d663c786e60291965c045fa518bb5f6176c67155b85a4",
+  "reviewed": "2026-12-11"
+ },
+ "4061": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (orbit 4 July Pacific time, 5 July UTC; first close pass 27 August)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Jupiter orbit; mission control at JPL, Pasadena, California, USA"
+    },
+    "description": {
+     "original": "Juno slipped into orbit around Jupiter — first pictures of blue storm-tossed poles, cyclones the size of continents waltzing.",
+     "corrected": "NASA's Juno entered orbit around Jupiter on 4 July 2016 and in the following months gave the first close views of its poles, crowded with clusters of giant cyclones, and found a dilute, fuzzy core deep inside the planet."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Juno Reaches Jupiter",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'first pictures of blue storm-tossed poles' takes enhanced-colour images as true colour and put the polar pictures at the arrival itself (they came from the August and later passes); 'size of continents' is fair. Its traveler watched from outside. Poem rewritten in the voice of a JPL flight engineer. YAML pass: date annotated with 4 July (5 July UTC) and the first close pass on 27 August; region given as Jupiter orbit, with control at JPL, Pasadena; short description rewritten.",
+  "check": [
+   "Current status of the Juno mission after its extended mission (extended into the mid-2020s; recheck before publication)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a JPL flight engineer on 4 July 2016: fireworks outside, the tones from the Doppler signal, the burn ending, and the later polar cyclones as promise; the enhanced-colour 'blue' and the traveler removed.",
+  "original_sha256": "280b44a5b82d9774151e28bfc156f60bc44485ca7ddaa25743d7a7edb05f9ec3",
+  "reviewed": "2026-12-11"
+ },
+ "4062": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (5 to 21 August)"
+    },
+    "region": {
+     "original": "Latin America",
+     "corrected": "Rio de Janeiro, Brazil"
+    },
+    "description": {
+     "original": "The Olympics went to South America for the first time — Bolt's triple-triple, the refugee team's march, Brazil's football gold in the Maracanã.",
+     "corrected": "Rio de Janeiro hosted the first Olympics in South America in August 2016, with Bolt's sprint golds, the first Refugee Olympic Team and Brazil's football gold, amid recession, impeachment and evictions; Bolt's 2008 relay gold was later stripped."
+    }
+   },
+   "reason": "Date annotated with 5 to 21 August; region narrowed from 'Latin America'; short description rewritten (Bolt's triple-triple no longer stands after the 2017 stripping of his 2008 relay gold).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Rio's Games",
+  "fit": "minor",
+  "notes": "Serves its era. The original celebrated 'Bolt's triple-triple' (his 2008 relay gold was stripped in January 2017, so the triple-triple no longer stands officially) and left out the recession, the impeachment and the evictions. Its traveler watched from outside. Poem rewritten in the voice of a favela volunteer, with Rafaela Silva's gold and Neymar's penalty. YAML pass: date annotated with 5 to 21 August; region narrowed to Rio de Janeiro; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a favela volunteer at the Maracanã: the green uniform, Rafaela Silva's judo gold, the refugee team, Neymar's penalty against Germany, and the evicted neighbours; the triple-triple corrected; the traveler removed.",
+  "original_sha256": "b9a7f0a505ede513f3f1acebe561d69160c109aae4cd1341443ba6ef53d883dc",
+  "reviewed": "2026-12-11"
+ },
+ "4063": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2016 CE",
+     "corrected": "2016 CE (camps April 2016 to February 2017; Backwater Bridge 20 to 21 November)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Cannonball River and Lake Oahe, near the Standing Rock Sioux Reservation, North Dakota, USA"
+    },
+    "description": {
+     "original": "Native-led protesters faced down a pipeline at Standing Rock — tipis in snow, prayer fires, water cannons — teaching America \"water is life.\"",
+     "corrected": "In 2016 thousands of Native Americans and allies camped near the Standing Rock Sioux Reservation to oppose the Dakota Access Pipeline under Lake Oahe, under the cry Mni Wiconi, water is life; police used water cannons in freezing cold, and the pipeline was completed in 2017."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Water Protectors at Standing Rock",
+  "fit": "minor",
+  "notes": "Serves its era. The original's tipis, prayer fires and water cannons are accurate, but 'teaching America water is life' overstates its reach and the poem did not say the pipeline was built and operates. Its traveler watched from outside. Poem rewritten in the voice of a Lakota grandmother at the camp. YAML pass: date annotated with April 2016 to February 2017 and the 20 to 21 November confrontation; region narrowed to the Cannonball River and Lake Oahe, North Dakota; short description rewritten.",
+  "check": [
+   "Greenpeace verdict amount and appeal outcome (a 2025 jury award of several hundred million dollars was later reduced by the judge; recheck before publication)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Lakota grandmother keeping the sacred fire in November 2016: the flags of many nations, Mni Wiconi, the cold night on the bridge, the river as relative; the traveler removed.",
+  "original_sha256": "a297000a22d4cb331a4efd497c16a1364104c2b55b812111e22599f0533a4a66",
+  "reviewed": "2026-12-11"
+ },
+ "4064": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (reports 5 and 10 October; Milano post 15 October)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "United States first, then worldwide"
+    },
+    "description": {
+     "original": "\"Me too\" became a roar — millions of women speaking at once, powerful men falling one by one, and the end of the silence abuse hid behind.",
+     "corrected": "After reports on Harvey Weinstein in October 2017, Alyssa Milano asked women to reply me too, a phrase Tarana Burke had used since 2006; millions did within days, bringing down powerful men and starting a worldwide debate on harassment, power and due process."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Me Too's Thunder",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'millions of women speaking at once' is close to Facebook's figures, but 'the end of the silence' overstates and 'powerful men falling one by one' is unbalanced without due-process debate. Its traveler watched from outside. Poem rewritten in the voice of an Ohio waitress who posts two words, crediting the phrase's earlier origin. YAML pass: date annotated with 5, 10 and 15 October; region given as the United States first, then worldwide; short description rewritten.",
+  "check": [
+   "Outcome of further Weinstein proceedings after the 2025 New York retrial (recheck before publication)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Ohio waitress in her fifties: the manager in 1984, the silence, the feed full of two words, the decision to type them; 'the end of the silence' softened; the traveler removed.",
+  "original_sha256": "58ae7df40feb4d97f4568857f8e380920fc9c4844cfd72e7ed2e375c918735e6",
+  "reviewed": "2026-12-11"
+ },
+ "4065": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (Harvey 25 August; Irma 6 to 10 September; Maria 18 to 20 September)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Texas, the northern Caribbean, Florida and Puerto Rico"
+    },
+    "description": {
+     "original": "Harvey, Irma, and Maria battered the Americas in one season — Houston drowned, the Caribbean flattened, Puerto Rico left in the dark.",
+     "corrected": "Hurricanes Harvey, Irma and Maria struck Texas, the Caribbean, Florida and Puerto Rico within four weeks in 2017; Harvey flooded Houston, Irma devastated Barbuda, and Maria left Puerto Rico without power for months, with a death toll still disputed."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Three Hurricanes in a Row",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'Houston drowned, the Caribbean flattened' is broad and it gave no death figures; the Maria toll is a live dispute. Its traveler watched from outside. Poem rewritten in the voice of a teacher in Utuado who has watched Harvey and Irma on television before Maria arrives. YAML pass: date annotated with 25 August, 6 to 10 September and 18 to 20 September; region narrowed to Texas, the northern Caribbean, Florida and Puerto Rico; short description rewritten.",
+  "check": [
+   "Overall 2017 season damage (NOAA figures about 265 billion dollars; other estimates differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a teacher in Utuado after Maria: watching Houston and Barbuda on television, the night of the storm, the blackout, the water lines, the death count that would not add up; the traveler removed.",
+  "original_sha256": "e2dce63b227916cc58a29fc129fc7fe137c9cf20744e5cf9ae8ea82350f64850",
+  "reviewed": "2026-12-11"
+ },
+ "4066": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (21 August)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Path of totality from Oregon to South Carolina, USA"
+    },
+    "description": {
+     "original": "The Moon's shadow raced coast to coast — twelve million in its path, the corona's white fire, and a whole country looking up at once.",
+     "corrected": "On 21 August 2017 a total solar eclipse crossed the United States from Oregon to South Carolina, the first coast-to-coast total eclipse since 1918; about twelve million people lived in the path and millions more travelled to see it."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Great American Eclipse",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'twelve million in its path' is right for residents; the poem was general and its traveler watched from outside. Poem rewritten in the voice of a Nebraska farmer whose field fills with visitors. YAML pass: date annotated with 21 August and the Oregon and South Carolina times; region narrowed to the path of totality from Oregon to South Carolina; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Nebraska farmer with visitors in his hayfield: the cars on the gravel road, the cardboard glasses, the cooling and the cattle, two minutes of totality, the corona and the cheering strangers; the traveler removed.",
+  "original_sha256": "ebe7dfbb7228b3c80dd75eb94d024fc0b1f098cbc0ee7c8d5fbf6e97175fadaa",
+  "reviewed": "2026-12-11"
+ },
+ "4067": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (from 25 August)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Northern Rakhine State, Myanmar, and Cox's Bazar, Bangladesh"
+    },
+    "description": {
+     "original": "Myanmar's army drove 700,000 Rohingya into Bangladesh — the fastest exodus of the century, a million people in bamboo and plastic at Cox's Bazar.",
+     "corrected": "After Rohingya militants attacked police posts on 25 August 2017, Myanmar's army burned villages and killed thousands of Rohingya; more than 700,000 fled to Bangladesh, and the campaign is the subject of genocide proceedings that Myanmar rejects."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "The Rohingya Flee",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'fastest exodus of the century' echoes UN language from the time but is not a fixed measure; 'a million people at Cox's Bazar' includes earlier waves. Its traveler watched from outside. Poem rewritten in the voice of a Rohingya mother. YAML pass: date annotated with 25 August onward; region narrowed to northern Rakhine State, Myanmar, and Cox's Bazar, Bangladesh; short description rewritten.",
+  "check": [
+   "Total deaths in the 2017 campaign (MSF at least 6,700 in the first month; the UN mission called 10,000 a conservative estimate)",
+   "Status of The Gambia v. Myanmar at the ICJ (proceedings continuing in the mid-2020s; recheck before publication)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Rohingya mother crossing the Naf: the burning village, the walk through the hills, the river crossing, the bamboo and plastic shelter, the word for citizen she has never had; the traveler removed.",
+  "original_sha256": "d6850f6d4161cbc086169c607c3854aec3ff7367b6c96bfe13473a8fca180715",
+  "reviewed": "2026-12-11"
+ },
+ "4068": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (peak 17 December)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, with major exchanges in the United States, Japan and South Korea"
+    },
+    "description": {
+     "original": "Bitcoin hit $20,000 and everyone suddenly knew crypto — taxi drivers day-trading, a mania that crashed but left the idea standing.",
+     "corrected": "In December 2017 the price of a bitcoin soared to about 20,000 dollars, depending on the exchange, amid a frenzy of coin offerings and new investors; it fell more than 80 percent in 2018, but cryptocurrency survived and later reached new highs."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Bitcoin's Wild Winter",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'Bitcoin hit 20,000' is about right (the peak varies by exchange, about 19,500 to just over 20,000) and its taxi drivers day-trading are anecdote, not data; its 'left the idea standing' is fair. Its traveler watched from outside. Poem rewritten in the voice of a New York taxi driver who buys near the top. YAML pass: date annotated with the 17 December peak; region given as worldwide, with exchanges in the United States, Japan and South Korea; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a New York taxi driver who buys near the peak: passengers' tips, the futures on the news, the iced-tea company, the fear of missing out and the doubt; the traveler removed.",
+  "original_sha256": "2ce818c367a3c8e40baaca955dcb323b5f001b209b8f0a69d7776c3fdc4e4e94",
+  "reviewed": "2026-12-11"
+ },
+ "4069": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (discovered 19 October)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Inner solar system; discovered from Haleakala, Maui, Hawaii"
+    },
+    "description": {
+     "original": "The interstellar rock Oumuamua streaked through our solar system — cigar-shaped, speeding up mysteriously, gone before we reached the door.",
+     "corrected": "In October 2017 astronomers in Hawaii discovered Oumuamua, the first known object from another star system to pass through ours; its odd shape and slight acceleration without a visible tail are still debated, with natural explanations favoured by most."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "A Visitor from Another Star",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'cigar-shaped' is one reading of the light curve (a flat disc is also possible), 'speeding up in a way nobody could explain' is now 'no agreed explanation', and 'we'll never know' is too strong. Its traveler watched the astronomers. Poem rewritten in the voice of a Hawaiian student at Pan-STARRS. YAML pass: date annotated with 19 October discovery and the September and October passages; region given as passing through the inner solar system, discovered from Haleakala, Maui; short description rewritten.",
+  "check": [
+   "Length and shape (estimates from about 100 to 1,000 metres, cigar or pancake, depend on assumed reflectivity)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Hawaiian astronomy student on Haleakala: the moving dot, the orbit that does not close, the naming in Hawaiian, the debate over comet, rock or sail; 'cigar-shaped' and 'we'll never know' hedged; the traveler removed.",
+  "original_sha256": "3c75a50902a572238c480ea47cd3163fab18f1878f356de4e3792608c73edb01",
+  "reviewed": "2026-12-11"
+ },
+ "4070": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (15 September)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Saturn; mission control at JPL, Pasadena, California, USA"
+    },
+    "description": {
+     "original": "Cassini burned up in Saturn's clouds after thirteen years — its signal fading in mission control, a funeral and love letter sent at once.",
+     "corrected": "On 15 September 2017 NASA's Cassini, after thirteen years and 294 orbits at Saturn, plunged into the planet to protect its possibly habitable moons, ending a mission that found an ocean under Enceladus and lakes on Titan."
+    }
+   },
+   "reason": "Date annotated with 15 September; region narrowed from 'Space'; short description rewritten (294 orbits, not 290).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Cassini's Last Dive",
+  "fit": "minor",
+  "notes": "Serves its era. The original said 'two hundred ninety orbits' (Cassini completed 294) and 'thirteen years' (true at Saturn, nearly twenty since launch). Its traveler watched in mission control. Poem rewritten in the voice of a Cassini flight engineer, with the plunge into Saturn to protect Enceladus and Titan. YAML pass: date annotated with 15 September; region given as Saturn, with control at JPL, Pasadena; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Cassini flight engineer before dawn on 15 September 2017: twenty years on the job, the 83-minute delay, the signal fading in Canberra, Enceladus and Titan protected; '290 orbits' corrected to 294; the traveler removed.",
+  "original_sha256": "71e270ecbfc6b22cca284fb47eabfd35702bb81f18b2f528db2b2d412b493a0f",
+  "reviewed": "2026-12-11"
+ },
+ "4071": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2017 CE",
+     "corrected": "2017 CE (decree 26 September 2017; ban lifted 24 June 2018)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Riyadh, Jeddah and Khobar, Saudi Arabia"
+    },
+    "description": {
+     "original": "Saudi Arabia lifted its ban on women drivers — the first morning brought laughter, tears, and a freedom that had been illegal the day before.",
+     "corrected": "King Salman decreed on 26 September 2017 that Saudi women could drive, and on 24 June 2018 the ban ended; activists who had campaigned for the right, such as Loujain al-Hathloul, were jailed weeks before it took effect."
+    }
+   },
+   "reason": "Date annotated with the 26 September 2017 decree and the 24 June 2018 start (year 2017 kept for list order); region narrowed from 'Middle East'; short description rewritten (first legal drives were in June 2018; activists jailed).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Saudi Women Take the Wheel",
+  "fit": "minor",
+  "notes": "Serves its era. The original put the first morning of driving under 2017; the decree was 26 September 2017 but the ban ended on 24 June 2018 (the YAML year is kept for list order and the date annotated). It left out the activists arrested weeks before. Its traveler watched the first morning. Poem rewritten in the voice of a Riyadh hospital pharmacist, naming the jailed women. YAML pass: date annotated with the decree and the June 2018 start; region narrowed to Riyadh, Jeddah and Khobar, Saudi Arabia; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Riyadh hospital pharmacist driving to work on 24 June 2018: the licence in her purse, the old driver, her father's blessing, the activists in prison; the traveler removed.",
+  "original_sha256": "543f21506ea95f842379b5216ebc1404150ad80af3c9a2802200151d13eaee02",
+  "reviewed": "2026-12-11"
+ },
+ "4072": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2018 CE",
+     "corrected": "2018 CE (announced 25 to 28 November)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Shenzhen, China; presented in Hong Kong"
+    },
+    "description": {
+     "original": "A Chinese scientist announced the first gene-edited babies — the world recoiled, he went to prison, and humanity hadn't decided if it wanted them.",
+     "corrected": "In November 2018 the Chinese scientist He Jiankui announced the birth of twin girls from embryos he had edited with CRISPR to resist HIV; scientists worldwide condemned the experiment, and a Chinese court sentenced him to three years in prison."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "Babies by Design",
+  "fit": "minor",
+  "notes": "Serves its era. The original called it 'the first gene-edited humans' (fair for babies born, though earlier mitochondrial replacement had altered embryos without gene editing) and its title 'Babies by Design' overstates a single gene change aimed at HIV resistance; the girls' later lives are unknown, not 'in secrecy' as fact. Its traveler watched the condemnation. Poem rewritten in the voice of a graduate student at the summit. YAML pass: date annotated with 25 to 28 November; region narrowed to Shenzhen, announced in Hong Kong; short description rewritten.",
+  "check": [
+   "Whether the twins were born in October or November 2018 (reports differ; October is most often given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Hong Kong graduate student at the summit on 28 November 2018: the full hall, the slides, the questions he could not answer, the gene meant to block HIV, and the two unseen children; the traveler removed.",
+  "original_sha256": "fdfb8604efc9964372c123372965448652096ea05d6c2157c4d6b80702a02bc6",
+  "reviewed": "2026-12-11"
+ },
+ "4073": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2018 CE",
+     "corrected": "2018 CE (landed 26 November; mission to December 2022)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Elysium Planitia, Mars; mission control at JPL, Pasadena, California, USA"
+    },
+    "description": {
+     "original": "InSight landed on Mars to feel its quakes — four years of listening to a cooling world's heartbeat, slower and older than ours.",
+     "corrected": "NASA's InSight landed on Mars on 26 November 2018 and, until its mission ended in December 2022, recorded more than 1,300 marsquakes and meteorite impacts, measuring the planet's crust, mantle and liquid core for the first time."
+    }
+   },
+   "reason": "Date annotated with 26 November 2018 and the end in December 2022; region narrowed from 'Space'; short description rewritten ('older than ours' removed: Mars and Earth formed at about the same time).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4034-4073 (delegated run)"
+  },
+  "title": "A Robot Listens to Mars's Heartbeat",
+  "fit": "minor",
+  "notes": "Serves its era. The original's last line called Mars's heartbeat 'older' than ours (Mars and Earth formed at about the same time) and its 'big core' was later revised to a smaller, denser core beneath molten rock. Its traveler watched the first tremors come in. Poem rewritten in the voice of a French SEIS seismologist. YAML pass: date annotated with 26 November landing and the mission to December 2022; region narrowed to Elysium Planitia, Mars; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a French SEIS seismologist hearing the first marsquake: the dome on the ground, the wind noise, the faint trace on sol 128, the meteor strikes and the core; 'older than ours' corrected; the traveler removed.",
+  "original_sha256": "af4a94e851181e8975c5135fbe1b7d1a47ed710c0f9ec81cd5ec67eaefd01acf",
+  "reviewed": "2026-12-11"
  }
 }
