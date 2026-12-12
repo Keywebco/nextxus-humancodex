@@ -16506,5 +16506,1245 @@
   "poem_change": "Rewritten as an imagined Kenyan beach cleaner: the sacks of bottles and flip-flops, the treaty on the radio, the slow change, the turtles; the claimed cleaner future softened and labelled 'Imagined.'",
   "original_sha256": "f0caa10165b0277719a4e4436da2a1ea52cf13c5b1d4fc9d42949039d61edada",
   "reviewed": "2026-12-11"
+ },
+ "4154": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2028 CE",
+     "corrected": "2028 CE (imagined; real record about 664 GW installed in 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, led by China, India, the USA and Europe (imagined)"
+    },
+    "description": {
+     "original": "The world installs a terawatt of solar in a single year — blue-black fields to the horizon, humanity finally building at the scale of its hunger.",
+     "corrected": "Imagined: the world installs a terawatt of solar in one year. As of December 2026 the record was about 664 GW, in 2025, with a dip forecast for 2026; a terawatt year by 2028 would need faster growth than central forecasts."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Terawatt of Sun",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original speaks as if the terawatt year happened ('I've flown over these futures'); as of 11 December 2026 the record is about 664 GW (2025) and 2026 was forecast to fall to about 612 GW (SolarPower Europe, June 2026). 'The fastest energy buildout in history' is plausible but not measured here. 'Ten thousand times what we need' softened to several thousand times total energy use. Poem rewritten in an unnamed installer's voice, traveler removed, labelled 'Imagined.'. YAML pass: date annotated as imagined with the real record; region kept broad but named the main markets; short description rewritten to begin 'Imagined:'.",
+  "check": [
+   "Recheck later SolarPower Europe and IEA figures for when (or whether) annual installations reach 1 TW."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined installer looking back on twenty years of building solar, with the real 2025 record of about 664 GW in mind; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "c9f827a73841f9e48101b41591d3f0418761db9e354236cfa2b0ec086d3cb431",
+  "reviewed": "2026-12-11"
+ },
+ "4155": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2029 CE",
+     "corrected": "2029 CE (imagined; NASA-ESA Mars Sample Return cancelled January 2026; China's Tianwen-3 targets about 2031)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Jezero Crater, Mars, and Earth laboratories (imagined)"
+    },
+    "description": {
+     "original": "A sample-return mission lands Martian rocks on Earth — sealed tubes, four billion years old, holding the answer to whether anything ever lived there.",
+     "corrected": "Imagined: Martian rock samples land on Earth. NASA-ESA Mars Sample Return was cancelled in January 2026, leaving Perseverance's tubes on Mars; China's Tianwen-3 aims to return samples around 2031."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "Pieces of Mars Come Home",
+  "fit": "minor",
+  "notes": "Imagined future entry, now unlikely as dated. The original has sealed tubes from Mars landing on Earth in 2029 as fact. As of 11 December 2026 NASA-ESA Mars Sample Return was cancelled (FY2026 law, January 2026) and China's Tianwen-3 targets return around 2031. 'Four billion years old' is roughly right for Jezero's oldest rocks but varies by sample; softened. 'The question we've asked for a century' is fair. Poem rewritten in an imagined scientist's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the cancellation and Tianwen-3 target; region narrowed to Jezero Crater and Earth laboratories; short description rewritten.",
+  "check": [
+   "Recheck the outcome of NASA's 2027 sample-retrieval study and Tianwen-3's launch before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined laboratory scientist waiting for Martian samples, aware the original campaign was cancelled and China plans its own return; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "3879af2e557e816778deb9a43e02a1c8912735cfad31b0339bd7050d596ffe80",
+  "reviewed": "2026-12-11"
+ },
+ "4156": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2029 CE",
+     "corrected": "2029 CE (13 April; flyby predicted, no risk of impact; viewing scenes imagined)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Near-Earth space; naked-eye viewing mainly from Europe, Africa and western Asia"
+    },
+    "description": {
+     "original": "The great asteroid Apophis passes closer than the satellites — a cosmic near-miss turned global festival, three billion people watching one rock go by.",
+     "corrected": "On 13 April 2029 the 375-metre asteroid Apophis will pass about 32,000 km above Earth, closer than geosynchronous satellites, with no risk of impact; up to two billion people may see it, and spacecraft will study it. Viewing scenes imagined."
+    }
+   },
+   "reason": "Date annotated with 13 April 2029 and 'no risk of impact' (the flyby itself is predicted, not imagined); region narrowed to near-Earth space and the naked-eye viewing area; short description rewritten (three billion viewers corrected to up to two billion; closer than geosynchronous, not all, satellites).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "Apophis Skims By",
+  "fit": "minor",
+  "notes": "Imagined future entry, though the flyby itself is firmly predicted (13 April 2029, about 32,000 km above the surface). The original's 'three billion people tracking one rock' is an imagined figure; ESA says up to two billion could see it with the naked eye. 'It will come back in '36' implied danger; impact in 2036 and 2068 was ruled out, so the line was removed. 'Closer than the satellites' corrected to closer than geosynchronous satellites (many satellites orbit far lower). Poem rewritten in an imagined teacher's voice, labelled 'Imagined.'. YAML pass: date annotated with 13 April and 'no risk of impact'; region narrowed to the naked-eye viewing area; short description rewritten.",
+  "check": [
+   "Recheck Ramses launch (spring 2028) and OSIRIS-APEX arrival before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined teacher watching the flyby with pupils; the implied 2036 danger and the three-billion figure removed; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "6878b33f2fc85b9b1f37c2e11b5da1018c2ce1cac7751a6e7f7aacb739b8f22f",
+  "reviewed": "2026-12-11"
+ },
+ "4157": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2029 CE",
+     "corrected": "2029 CE (imagined; nearly 500,000 kg removed from the patch by December 2026)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Great Pacific Garbage Patch, North Pacific between Hawaii and California (imagined)"
+    },
+    "description": {
+     "original": "Floating barriers clear the core of the Great Pacific Garbage Patch — the plastic coming home by the shipload, the sea forgiving but remembering.",
+     "corrected": "Imagined: The Ocean Cleanup clears the core of the Great Pacific Garbage Patch. As of December 2026 it had removed nearly 500,000 kg from a patch estimated at around 100,000 tonnes, and was testing new steering methods."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Ocean Cleanup's Big Win",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says the barriers cleared the core of the patch 'slowly, then all at once' as fact. As of 11 December 2026 The Ocean Cleanup reports nearly 500,000 kg removed from the patch (estimated around 100,000 tonnes), no cleaning there in 2025 and steering tests in 2026. 'The sea forgives' kept as theme. Poem rewritten in an imagined deckhand's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the real catch; region narrowed to the North Pacific between Hawaii and California; short description rewritten.",
+  "check": [
+   "Recheck The Ocean Cleanup's catch totals and any independent verification before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined deckhand sorting debris from the patch, with the real scale of the task; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "992ffe4869bf8af8bd442aefa2aeed81679c7657be4e1c48ec7cb39a2e1cba32",
+  "reviewed": "2026-12-11"
+ },
+ "4158": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2029 CE",
+     "corrected": "2029 CE (imagined; no large human ageing trial under way as of December 2026)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Clinical trial centres, mainly in the USA and Europe (imagined)"
+    },
+    "description": {
+     "original": "Rapamycin-class drugs enter large human lifespan trials — not immortality, just more good years; humanity negotiating with aging at last.",
+     "corrected": "Imagined: large trials test whether rapamycin-like drugs slow human ageing. As of December 2026 only small trials such as PEARL (2025) had run, and the planned TAME metformin trial had not started."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Longevity Drug Trial",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original describes rapamycin-class drugs 'in large human trials at last' as fact in 2029. As of 11 December 2026 PEARL (2025, small, 48 weeks) is the main human trial and TAME had not started. 'The oldest wish in medicine finally in a pill bottle' overstates; softened. Poem rewritten in an imagined volunteer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with PEARL and TAME status; region narrowed to clinical trial centres (imagined); short description rewritten.",
+  "check": [
+   "Recheck whether TAME or any large rapamycin-class ageing trial is registered before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined trial volunteer who does not know if she is on the drug or placebo; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "10e80800d954515c56b9754ea6cf86e967b24cb95b59581958daaf119d4d5bab",
+  "reviewed": "2026-12-11"
+ },
+ "4159": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2030 CE",
+     "corrected": "2030 CE (imagined; UNEP 2026 projects about 55 GtCO2e in 2030 under unconditional pledges)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide (imagined)"
+    },
+    "description": {
+     "original": "The world checks its 2030 pledges — emissions bending, barely, the first time in history the curve bowed down; not an ace, not a failure.",
+     "corrected": "Imagined: the world checks its 2030 climate pledges and finds emissions bending down. As of December 2026 a small dip was projected for 2026, and UNEP projected 2030 emissions far above 1.5-degree paths."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Climate Scoreboard",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says emissions bent down for the first time in history in 2030 as fact. As of 11 December 2026 the Global Carbon Project projected a possible small fall in 2026 (range -1.5% to +0.6%) tied to oil prices, and UNEP projected about 55 GtCO2e in 2030 under unconditional pledges. 'The first time in history the curve bowed down' is debatable: emissions fell in 2009 and 2020 during crises. Poem rewritten in an imagined analyst's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined; region kept broad (worldwide); short description rewritten.",
+  "check": [
+   "Recheck 2025 and 2026 emissions figures in the next Global Carbon Budget."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined analyst reading the 2030 numbers, with the crisis dips of 2009 and 2020 acknowledged; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "48d86718a838899414daa5c8c80cee383a1aaf26dd0524bd5e3ff69086405aef",
+  "reviewed": "2026-12-11"
+ },
+ "4160": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2030 CE",
+     "corrected": "2030 CE (imagined; NASA's March 2026 plan puts continuous crews from 2032)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Lunar south pole (imagined)"
+    },
+    "description": {
+     "original": "A permanent crewed lunar base endures its first full year — greenhouses glowing through fourteen-day nights, humanity's first airless address.",
+     "corrected": "Imagined: a crewed Moon base survives its first year. NASA's March 2026 plan builds a south-pole base in phases, with continuous crews from 2032; no one has walked on the Moon since 1972."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Moon Village's First Winter",
+  "fit": "minor",
+  "notes": "Imagined future entry, earlier than real plans. The original describes a permanent crewed base enduring its first full year in 2030 as fact. As of 11 December 2026 NASA's March 2026 plan puts continuous crews from 2032, and no crewed landing has occurred since 1972. 'Winter' kept as a poetic word; the Moon has only very slight seasons. 'Humanity's first airless address' fair. Poem rewritten in an imagined crew member's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with NASA's plan; region narrowed to the lunar south pole; short description rewritten.",
+  "check": [
+   "Recheck the Artemis landing schedule and Moon Base phases before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined crew member's letter through the lunar night; 'winter' framed as the long night; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "843432a6b02ae5830a20cf487af7473f45613a463564e0672c09af23ce368d39",
+  "reviewed": "2026-12-11"
+ },
+ "4161": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2030 CE",
+     "corrected": "2030 CE (imagined; coal about 33% of world electricity in 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, above all China and India (imagined)"
+    },
+    "description": {
+     "original": "Coal falls below a fifth of world electricity — the black rock's three-century reign ending in a decade's cliff, cooling towers going silent.",
+     "corrected": "Imagined: coal falls below a fifth of world electricity by 2030. In 2025 coal supplied about 33%, below a third for the first time, as solar and wind growth met almost all new demand."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Coal Cliff",
+  "fit": "minor",
+  "notes": "Imagined future entry, faster than forecasts. The original has coal below a fifth of world electricity in 2030 as fact. As of 11 December 2026 coal supplied about 33% in 2025 (Ember), below one third for the first time. 'Three-century reign' is fair for coal's industrial role. Poem rewritten in an imagined retired miner's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the 2025 share; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck Ember's coal share for 2026 and later."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined retired miner watching the demolition of the local power station; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "7222e38be558f57a90d053545b0b129a2309beb22ab60542502cbbf7def12f76",
+  "reviewed": "2026-12-11"
+ },
+ "4162": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2030 CE",
+     "corrected": "2030 CE (imagined; first draft atlas planned for 2027)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide research consortium (imagined)"
+    },
+    "description": {
+     "original": "Every type of human cell is mapped and named — 37 trillion cells catalogued, the body's complete parts list, medicine's new foundation.",
+     "corrected": "Imagined: the Human Cell Atlas is declared complete, mapping the body's cell types. As of December 2026 its first draft was planned for 2027."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Human Cell Atlas Finished",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says every type of human cell was mapped and named in 2030 as fact. As of 11 December 2026 the first draft was planned for 2027. '37 trillion cells catalogued' misreads the goal: the atlas maps cell types and states, not every individual cell; corrected. Poem rewritten in an imagined researcher's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the 2027 first-draft plan; region kept worldwide (international consortium); short description rewritten.",
+  "check": [
+   "Recheck the release of the HCA first draft (planned 2027)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined researcher on the day the atlas is called complete, correcting the idea that every individual cell was catalogued; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "3f44feae616ffee40cfab39912146e395ffc5b5cf4f53c880ca984afe7e96636",
+  "reviewed": "2026-12-11"
+ },
+ "4163": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2030 CE",
+     "corrected": "2030 CE (imagined; UN projects the crossing around 2029 to 2031)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Africa, with Lagos, Nairobi and Accra (imagined)"
+    },
+    "description": {
+     "original": "Africa's working-age population passes one billion — the youngest continent's energy becoming the world's workforce, markets, and momentum.",
+     "corrected": "Imagined: Africa's working-age population passes one billion. UN projections put this around 2030, as the youngest continent's workforce grows."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The African Century's Engine",
+  "fit": "minor",
+  "notes": "Imagined future entry, close to the UN projection. The original says Africa's working-age population passed one billion in 2030 as fact; UN WPP 2024 medium projections put this around 2029-2031. 'Becoming the world's workforce' overstates; softened to a growing share. Poem rewritten in an imagined young engineer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined (UN projection); region kept Africa with named cities; short description rewritten.",
+  "check": [
+   "Recheck the next UN World Population Prospects for the crossing year."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Lagos engineer on her morning commute, with both promise and difficulty; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "8c337bff10e8cc4b27055c61648b03e0770acb1bc3870870eabd29e79e99325a",
+  "reviewed": "2026-12-11"
+ },
+ "4164": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2030 CE",
+     "corrected": "2030 CE (imagined; about a quarter of Japanese care providers used any robot by 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Hospitals and care homes, led by Japan (imagined)"
+    },
+    "description": {
+     "original": "Care robots ease the global nursing shortage — lifting, fetching, monitoring, freeing human nurses for the human work of holding hands.",
+     "corrected": "Imagined: care robots ease the nursing shortage. As of December 2026 only about a quarter of Japanese care providers used any robot, mostly sensors, while Japan expected a large care-worker gap by 2040."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Year of the Robot Nurse",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says care robots eased the global nursing shortage in 2030 as fact. As of 11 December 2026 only about a quarter of Japanese long-term care providers used any robot, mostly monitoring sensors. Poem rewritten in an imagined night nurse's voice, keeping the theme of human touch, labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to hospitals and care homes, led by Japan; short description rewritten.",
+  "check": [
+   "Recheck adoption figures for care robots in Japan and elsewhere before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined night nurse working with a lifting robot, keeping the human-touch theme; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "2ad599aef0633841abf20c79d596d2c3042c97b38c6ae466187687c9f3aecb56",
+  "reviewed": "2026-12-11"
+ },
+ "4165": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2031 CE",
+     "corrected": "2031 CE (imagined; launched 14 October 2024, Earth flyby 3 December 2026, Jupiter arrival planned 11 April 2030)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Europa, Jupiter system (imagined)"
+    },
+    "description": {
+     "original": "The Europa Clipper flies through the moon's geysers and tastes the spray — water, salts, organics; not life found, but the kitchen where it could cook.",
+     "corrected": "Imagined: NASA's Europa Clipper samples material from Jupiter's icy moon Europa. Launched in 2024, it is due at Jupiter in April 2030 with flybys from 2031; Europa's plumes are unconfirmed."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Europa Clipper's First Taste",
+  "fit": "minor",
+  "notes": "Imagined future entry; the mission is real and on schedule. The original says Clipper flew through the moon's geysers and tasted water, salts and organics in 2031 as fact. Plumes are unconfirmed; Clipper can also sample dust and gas thrown off the surface. Poem rewritten in an imagined scientist's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with launch, Earth flyby (3 December 2026) and arrival (11 April 2030); region narrowed to Europa, Jupiter system; short description rewritten.",
+  "check": [
+   "Recheck Clipper's arrival and science-phase dates before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined mission scientist awaiting data, with plumes left uncertain; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "b9d83b0990ce3c09ff09bd9fe1af646abf506b7ad506e2277650cd1f347039ea",
+  "reviewed": "2026-12-11"
+ },
+ "4166": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2031 CE",
+     "corrected": "2031 CE (imagined; Casgevy approved November and December 2023 at about $2.2 million)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Nigeria and India (imagined)"
+    },
+    "description": {
+     "original": "CRISPR cures reach low-income countries at low cost — children in Nigeria and India cured of the pain their grandparents bore for life.",
+     "corrected": "Imagined: low-cost gene cures for sickle cell disease reach Nigeria and India. As of December 2026 Casgevy cost about $2.2 million and needed complex hospital care; cheaper one-dose therapies were early research."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Sickle-Cell Cure Goes Generic",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says CRISPR cures reached low-income countries cheaply in 2031 as fact ('children in Nigeria and India cured'). As of 11 December 2026 Casgevy cost about $2.2 million in the US and required stem-cell editing and chemotherapy; low-cost in-body therapies are early research. 'Goes Generic' kept as the title's hope. Poem rewritten in an imagined Nigerian mother's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the 2023 approvals; region narrowed to Nigeria and India; short description rewritten.",
+  "check": [
+   "Recheck any trials of in vivo sickle cell gene therapy in Africa or India before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined mother whose son receives a low-cost cure, with the reality of cost and access kept in view; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "0e33f89df67cf105eee8d67c28a368ec3fcfea28fa6463f51f71acf2312fc2a1",
+  "reviewed": "2026-12-11"
+ },
+ "4167": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2031 CE",
+     "corrected": "2031 CE (imagined; September 2026 minimum about 4.6 million km²)"
+    },
+    "region": {
+     "original": "Polar",
+     "corrected": "Arctic Ocean (imagined)"
+    },
+    "description": {
+     "original": "The Arctic Ocean opens blue in September for the first time in memory — milestone and mourning, the Northwest Passage simply open at last.",
+     "corrected": "Imagined: the Arctic Ocean is ice-free in September (below one million km²). The 2026 minimum was about 4.6 million km²; studies expect a first ice-free September between the 2030s and about 2050."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The First Ice-Free Arctic Summer",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says the Arctic Ocean opened blue in September 2031 as fact. As of 11 December 2026 the minimum was about 4.6 million km² (tied 10th lowest); projections for the first ice-free September range from the 2030s to around 2050. 'Ice-free' clarified as below one million km². Poem rewritten in an imagined Inuit hunter's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the 2026 minimum; region narrowed to the Arctic Ocean; short description rewritten.",
+  "check": [
+   "Recheck NSIDC minimum figures each September; recheck projections in new IPCC reports."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Inuit hunter looking at open water, holding both milestone and mourning; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "6b27fed7e2701b502350943bd64e947353054faecf795a31b87c178537659fab",
+  "reviewed": "2026-12-11"
+ },
+ "4168": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2032 CE",
+     "corrected": "2032 CE (imagined; Games planned; climate-positive clause softened in 2023)"
+    },
+    "region": {
+     "original": "Oceania",
+     "corrected": "Brisbane and South East Queensland, Australia (imagined)"
+    },
+    "description": {
+     "original": "Brisbane hosts a carbon-neutral Olympics — solar stadiums, a timber village, the biggest party on Earth leaving no footprint but memories.",
+     "corrected": "Imagined: Brisbane hosts the 2032 Olympics as a low-carbon Games. As of December 2026 venues were being built, and the contract's climate-positive promise had been softened in 2023."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "Brisbane's Green Games",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says Brisbane hosted a carbon-neutral Olympics 'leaving no footprint but memories' as fact. As of 11 December 2026 the Games are planned; the contractual climate-positive obligation was replaced in 2023 by weaker commitments. 'A timber village' and 'solar stadiums' not confirmed in current plans; removed. Poem rewritten in an imagined volunteer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to Brisbane and South East Queensland; short description rewritten.",
+  "check": [
+   "Recheck final venue plans and emissions accounting closer to 2032."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined volunteer at the opening, with the softened climate claim kept in view; unconfirmed 'timber village' and 'solar stadiums' removed; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "f4839e000b9806f37ffcc5bbfee7c976108ff3e8fa60972c69cb9df144293a55",
+  "reviewed": "2026-12-11"
+ },
+ "4169": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2032 CE",
+     "corrected": "2032 CE (imagined; no crewed Mars mission scheduled; launch windows fall in early 2031 and spring 2033, not 2032)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Launch site on Earth and Earth-Mars space (imagined)"
+    },
+    "description": {
+     "original": "The first crewed Mars mission departs Earth — six months of falling toward the red, the species that left Africa leaving Earth itself.",
+     "corrected": "Imagined: the first crewed Mars mission departs. As of December 2026 none was scheduled; SpaceX had dropped its 2026 plan, and efficient launch windows fall in 2031 and 2033, not 2032."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined, noting that efficient Earth-Mars launch windows fall in early 2031 and spring 2033, not 2032; region narrowed; short description rewritten.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "Mars, We Are Coming",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says the first crewed Mars mission departed Earth in 2032 as fact. As of 11 December 2026 none was scheduled; SpaceX skipped the 2026 window. Efficient Earth-Mars windows fall in about early 2031 and spring 2033, so a 2032 departure falls between windows; flagged in Dating. 'Six months of falling' roughly right for fast transfers. Poem rewritten in an imagined mother's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the launch-window note; region narrowed to launch site and Earth-Mars space; short description rewritten.",
+  "check": [
+   "Recheck crewed Mars plans (NASA, SpaceX) before publication; the 2032 date conflicts with launch windows."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined mother watching her child launch for Mars; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "eecc389661e3adcc72754894a9a50e8dc9490a4e8c148fd95ab0d3e78d66fb67",
+  "reviewed": "2026-12-11"
+ },
+ "4170": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2032 CE",
+     "corrected": "2032 CE (imagined; no rocky exoplanet with confirmed water vapour as of December 2026)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Observatories in Chile and in space (imagined)"
+    },
+    "description": {
+     "original": "A great telescope finds water vapor on a rocky world — not life, but air and water: a place where life wouldn't be crazy to try.",
+     "corrected": "Imagined: a telescope detects water vapour on a rocky exoplanet. As of December 2026 JWST had not confirmed water on any rocky world; the ELT plans science from late 2030."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Exoplanet With Air",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says a great telescope found water vapour on a rocky world in 2032 as fact. As of 11 December 2026 no rocky exoplanet had confirmed water vapour; TRAPPIST-1 e results were inconclusive. Poem rewritten in an imagined astronomer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to observatories in Chile and in space; short description rewritten.",
+  "check": [
+   "Recheck JWST and ELT results on rocky-planet atmospheres before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined astronomer confirming water vapour, keeping the scientist's caution; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "7759e54c6cef0f69fd3fede40c04193819c7bfd71a75dcbdfee72d26ac55f87b",
+  "reviewed": "2026-12-11"
+ },
+ "4171": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2032 CE",
+     "corrected": "2032 CE (imagined; earbuds translated about 11 to 40 languages in 2026)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide (imagined)"
+    },
+    "description": {
+     "original": "Real-time earbuds erase the language barrier — five thousand years of Babel dissolved; we finally hear each other, in a hundred tongues.",
+     "corrected": "Imagined: real-time earbuds remove the language barrier. In 2026 AirPods and Pixel Buds translated about 11 to 40 languages, with delays and errors; most of the world's 7,000 languages were unsupported."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Universal Translator, Really",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says earbuds erased the language barrier and 'five thousand years of Babel dissolved' in 2032 as fact. As of 11 December 2026 AirPods (about 11 languages) and Pixel Buds (about 40) translate with delays and errors; most of the world's ~7,000 languages unsupported. Poem rewritten in an imagined nurse's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck language counts and accuracy of translation earbuds before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined nurse using translation earbuds with a patient, including a translation error; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "1a12ec6d0420990dab2bdf7b3756b53024f99f3ca4f3e187c6d6e8377306de41",
+  "reviewed": "2026-12-11"
+ },
+ "4172": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2033 CE",
+     "corrected": "2033 CE (imagined; no crewed landing scheduled; a spring 2033 launch would arrive late 2033 at the earliest)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Mars surface (imagined)"
+    },
+    "description": {
+     "original": "Human feet touch Mars for the first time — the dust puffing in thin air, the species becoming two-planet in footprints, not theory.",
+     "corrected": "Imagined: the first human steps onto Mars. As of December 2026 no crewed landing was scheduled; NASA aims for the 2030s."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "Boots on Mars",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says human feet touched Mars in 2033 as fact. As of 11 December 2026 no crewed landing was scheduled. Timeline note: with the spring 2033 window, a crew would arrive around the end of 2033 at the earliest. Poem rewritten in an imagined first walker's voice (unnamed), labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to Mars surface (imagined); short description rewritten.",
+  "check": [
+   "Recheck crewed Mars plans before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined first walker's private moment before speaking to Earth; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "f6a16d6a53c8cd3c9caa4879d72ee01f2a23715a858ac2dec96edfbcbfd19eec",
+  "reviewed": "2026-12-11"
+ },
+ "4173": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2033 CE",
+     "corrected": "2033 CE (imagined; COP30 called for tripling adaptation finance by 2035, unquantified at COP31)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Climate-vulnerable countries, such as Bangladesh (imagined)"
+    },
+    "description": {
+     "original": "Rich nations finally fund climate adaptation at scale — sea walls, drought crops, raised streets; the invoice paid, costing less than the wars.",
+     "corrected": "Imagined: rich nations fund climate adaptation at scale. COP30 (2025) called for tripling adaptation finance by 2035, but COP31 (2026) still set no figure, and funding stayed far below needs."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Great Adaptation Bill",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says rich nations funded adaptation at scale in 2033 'costing less than the wars' as fact. As of 11 December 2026 COP30 called for tripling adaptation finance by 2035 without a baseline; COP31 kept it unquantified. 'Costing less than the wars' is an unsourced comparison; removed. Poem rewritten in an imagined Dhaka engineer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with COP30 and COP31 status; region narrowed to climate-vulnerable countries; short description rewritten.",
+  "check": [
+   "Recheck adaptation finance figures in the next UNEP Adaptation Gap Report."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined city engineer opening a funded flood defence; the unsourced 'less than the wars' comparison removed; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "12bea1d537ee6a2f7960782c3e912ac1f81d5e01db4ec86734c1f28fd092d125",
+  "reviewed": "2026-12-11"
+ },
+ "4174": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2033 CE",
+     "corrected": "2033 CE (imagined; Indus Waters Treaty held in abeyance by India since April 2025)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Hindu Kush Himalaya and its river basins (imagined)"
+    },
+    "description": {
+     "original": "Nations share Himalayan glacier data to manage Asia's rivers — old rivals cooperating; water proving stronger than borders.",
+     "corrected": "Imagined: Asian nations share Himalayan glacier data and cooperate on rivers. As of December 2026 India held the Indus Waters Treaty in abeyance and China-India river data sharing had lapsed."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Third Pole's Truce",
+  "fit": "minor",
+  "notes": "Imagined future entry, against current trends. The original says nations shared Himalayan glacier data and cooperated in 2033 as fact. As of 11 December 2026 India's suspension of the Indus Waters Treaty remained in force, China-India river data sharing had lapsed, and China was building the Medog project. Poem rewritten in an imagined Nepali glaciologist's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with current status; region narrowed to the Hindu Kush Himalaya and its river basins; short description rewritten.",
+  "check": [
+   "Recheck the Indus Waters Treaty dispute and any China-India data agreements before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Nepali glaciologist at a water agreement, with recent conflicts acknowledged; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "92933340e4192cae85ad7c66c2b3e1faa8ed16f192d14207ff511ac871064665",
+  "reviewed": "2026-12-11"
+ },
+ "4175": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2034 CE",
+     "corrected": "2034 CE (hosting confirmed 11 December 2024; tournament dates not yet set; scenes imagined)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Riyadh, Jeddah, Al Khobar, Abha and other Saudi host cities"
+    },
+    "description": {
+     "original": "Saudi Arabia hosts the World Cup — stadiums from sand, brilliant football, fierce scrutiny; the ball rolls and the questions roll with it.",
+     "corrected": "Saudi Arabia hosts the 2034 FIFA World Cup, confirmed on 11 December 2024; dates and final venues are not yet set, and worker-rights concerns persist after a stadium worker's death in 2025. Match scenes imagined."
+    }
+   },
+   "reason": "Date annotated with FIFA's 11 December 2024 confirmation and unset tournament dates; region narrowed from 'Middle East' to Saudi host cities; short description rewritten with worker-rights facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Kingdom's World Cup",
+  "fit": "minor",
+  "notes": "Imagined future entry; the hosting is confirmed (11 December 2024). The original's 'stadiums from sand, brilliant football' is imagined. Dates and final venues not set as of 11 December 2026; NEOM stadium reported shelved. Worker death of Muhammad Arshad (March 2025) noted. Poem rewritten in an imagined migrant worker's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the confirmation date and unset tournament dates; region narrowed to Saudi host cities; short description rewritten.",
+  "check": [
+   "Recheck tournament dates and final stadium list before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined migrant construction worker watching a match in a stadium he built; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "80b4cb1614cdc93a3bb74e640660cdbb4466cffcefb94ba21f0fc0e4d7a6db0c",
+  "reviewed": "2026-12-11"
+ },
+ "4176": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2034 CE",
+     "corrected": "2034 CE (imagined; no crewed Mars mission scheduled; original timeline conflicts with launch windows)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Splashdown and recovery on Earth (imagined)"
+    },
+    "description": {
+     "original": "The first Mars crew returns to Earth as heroes — two years on red dust, blinking in blue air; they left as astronauts, returned as ancestors.",
+     "corrected": "Imagined: the first Mars crew returns to Earth. As of December 2026 no crewed Mars mission was scheduled; a round trip would take two to three years."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Mars Crew Comes Home",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says the first Mars crew returned in 2034 after 'two years on red dust' as fact. As of 11 December 2026 no crewed Mars mission was scheduled. Timeline flag: the original's sequence (depart 2032, land 2033, return 2034 after two years on Mars) does not fit launch windows; 'two years on red dust' removed. 'Returned as ancestors' kept as image. Poem rewritten in an imagined astronaut's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the timeline note; region narrowed to splashdown and recovery on Earth; short description rewritten.",
+  "check": [
+   "Recheck crewed Mars mission plans before publication; the original timeline conflicts with launch windows."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined returning astronaut struggling with Earth's gravity; the impossible 'two years on red dust' timing removed; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "a9b01df4a8c56dbe44e02e562b89af7d4728b80477fdb66833572d0a8d3dc505",
+  "reviewed": "2026-12-11"
+ },
+ "4177": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2034 CE",
+     "corrected": "2034 CE (imagined; costs around €40/kg or more in 2026 against about €10/kg for parity)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide (imagined)"
+    },
+    "description": {
+     "original": "Cultured meat undercuts factory farming on price — dinner without slaughter, ten thousand years of husbandry ending with a price tag.",
+     "corrected": "Imagined: cultivated meat becomes cheaper than farmed meat. In 2026 costs were around €40/kg or more against about €10/kg for parity, and several places had banned it."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "Dinner Without Slaughter",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says cultured meat undercut factory farming on price in 2034, 'ten thousand years of husbandry ending with a price tag', as fact. As of 11 December 2026 costs were around €40/kg or more against a ~€10/kg parity threshold, with bans in Italy and several US states. Poem rewritten in an imagined farmer's widow's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with cost status; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck cultivated meat costs and approvals before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined farmer's widow tasting cultivated meat, holding both loss and acceptance; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "f3128e301aeda27ebad46c8cdb50dc0541e9dcf98764500a87e8f064e698920f",
+  "reviewed": "2026-12-11"
+ },
+ "4178": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2035 CE",
+     "corrected": "2035 CE (imagined; EU 2035 rule under revision as of December 2026)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "European Union (imagined)"
+    },
+    "description": {
+     "original": "The EU combustion-engine ban takes effect — the last new gasoline car, the twentieth century's greatest machine retired by law, replaced by silence.",
+     "corrected": "Imagined: the EU's 2035 end of new petrol and diesel car sales takes effect. As of December 2026 the rule was being reopened, with proposals to soften it and votes pending."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Last New Gasoline Car in Europe",
+  "fit": "minor",
+  "notes": "Imagined future entry, now uncertain. The original says the EU ban took effect in 2035 and retired the gasoline car by law as fact. As of 11 December 2026 the Commission had proposed a 90% target (December 2025), Parliament's committee backed further softening, a plenary vote was scheduled for mid-December 2026, and member states postponed their decision on 10 December 2026. Note: the rule covers new sales only. Poem rewritten in an imagined retired worker's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the revision status; region narrowed to the European Union; short description rewritten.",
+  "check": [
+   "Recheck the outcome of the Parliament vote (scheduled mid-December 2026) and Council position before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined retired Turin factory worker, noting the rule covers only new cars; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "87e32a501b42b143a53733e83d440190b6d65f66f36a9887114b8bbd1b10224e",
+  "reviewed": "2026-12-11"
+ },
+ "4179": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2035 CE",
+     "corrected": "2035 CE (imagined; IEA called the best solar the cheapest electricity ever in 2020 and projects solar the largest source by about 2035)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, with rural Kenya (imagined)"
+    },
+    "description": {
+     "original": "Solar becomes the cheapest power in history, everywhere — the decade the Sun won; we spent a century digging old sunlight, now we look up.",
+     "corrected": "Imagined: the decade solar becomes the world's leading power. Solar was already called the cheapest electricity ever in 2020; the IEA projects it becomes the largest source by about 2035."
+    }
+   },
+   "reason": "Future entry: date annotated noting the 2020 IEA 'cheapest electricity ever' statement (the original's 2035 milestone was already reached) and the projected 2035 largest-source milestone; short description rewritten.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Sun's Decade",
+  "fit": "minor",
+  "notes": "Imagined future entry with a dating issue. The original says solar became the cheapest power in history everywhere in 2035; the IEA already said the best solar projects gave some of the cheapest electricity ever in 2020, so the milestone is earlier than dated. The forward-looking milestone, solar as the largest electricity source by about 2035 (IEA WEO 2026, stated policies), is added. Poem rewritten in an imagined Kenyan teacher's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the 2020 cost milestone and the 2035 projection; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck IEA projections of when solar becomes the largest electricity source."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Kenyan village teacher whose school runs on solar, with the cost milestone placed correctly in 2020; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "75e5ba009818c06096e9c3ca91c4aeebed13d50df9238a309e3368122999aa59",
+  "reviewed": "2026-12-11"
+ },
+ "4180": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2035 CE",
+     "corrected": "2035 CE (imagined; only one plant, a cotton sprout on Chang'e 4 in 2019, has grown on the Moon)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Lunar base (imagined)"
+    },
+    "description": {
+     "original": "Lunar greenhouses yield their first harvest — lettuce and tomatoes in regolith, the oldest human art practiced where nothing was supposed to grow.",
+     "corrected": "Imagined: the first crops are harvested in a lunar greenhouse. As of December 2026 only a cotton sprout on China's Chang'e 4 (2019) had grown on the Moon, and it died within days."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Lunar Farm's First Harvest",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says lunar greenhouses yielded lettuce and tomatoes 'in regolith' in 2035 as fact. As of 11 December 2026 only Chang'e 4's cotton sprouted (2019) and died; Arabidopsis grew poorly in Apollo soil in the lab (2022). 'In regolith' softened: most plans use hydroponics or treated regolith. Poem rewritten in an imagined botanist's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to a lunar base (imagined); short description rewritten.",
+  "check": [
+   "Recheck LEAF and any lunar plant experiments before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined botanist harvesting the first lunar tomato, with the Chang'e 4 cotton sprout remembered; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "fa7cc3fac76a104fc7f456946a9c0767edb24d98a727a118cb1d23c55ddc89ed",
+  "reviewed": "2026-12-11"
+ },
+ "4181": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2035 CE",
+     "corrected": "2035 CE (imagined; about 589 million adults had diabetes in 2024)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide (imagined)"
+    },
+    "description": {
+     "original": "New therapies put type 2 diabetes into routine remission — half a billion people getting their lives back; the body wasn't failing, it was asking for help.",
+     "corrected": "Imagined: type 2 diabetes remission becomes routine. About 589 million adults had diabetes in 2024; remission is possible with major weight loss but often reverses."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The End of Type 2's Reign",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says new therapies put type 2 diabetes into routine remission for half a billion people in 2035 as fact. As of 11 December 2026 about 589 million adults had diabetes (IDF 2025), over 90% type 2; remission is possible with major weight loss but often reverses. Poem rewritten in an imagined bus driver's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with IDF figures; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck IDF figures and remission data from GLP-1 studies before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined bus driver whose diabetes goes into remission, with the risk of relapse acknowledged; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "d2ff4d703e1d1250db2943938dfa9aae1f0adf943314cf37029920f3d8d06b93",
+  "reviewed": "2026-12-11"
+ },
+ "4182": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2036 CE",
+     "corrected": "2036 CE (imagined; 2024 was the first single year above 1.5 degrees; long-term crossing expected earlier than 2036)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide (imagined)"
+    },
+    "description": {
+     "original": "The planet crosses 1.5 degrees of warming — not the end but the assignment; grief, then work, the adaptation age in full swing.",
+     "corrected": "Imagined: the long-term warming average is declared past 1.5 degrees. 2024 was the first single year above 1.5; most scientists expect the long-term crossing earlier than 2036."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The 1.5-Degree World",
+  "fit": "minor",
+  "notes": "Imagined future entry, probably dated late. The original says the planet crossed 1.5 degrees in 2036 as fact. 2024 was the first calendar year above 1.5 (about 1.55, WMO); the 20-year average was still slightly below in 2026 and is expected to pass around the late 2020s or early 2030s. Poem rewritten in an imagined young scientist's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the 2024 single-year crossing; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck WMO statements on the long-term 1.5 crossing."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined young scientist on the day the long-term crossing is declared; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "49874364587499cac66c937b646b7872df1a111f2a042a4b16125ad0ac603966",
+  "reviewed": "2026-12-11"
+ },
+ "4183": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2036 CE",
+     "corrected": "2036 CE (imagined; no crewed Mars mission scheduled)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Mars surface (imagined)"
+    },
+    "description": {
+     "original": "A second crew lands and the Mars foothold grows — the first were visitors, these are residents; one plants a flag, the other plants a garden.",
+     "corrected": "Imagined: a second crew lands on Mars and a base begins. As of December 2026 no crewed Mars mission was scheduled."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Mars Base's Second Crew",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says a second crew landed and the foothold grew in 2036 as fact. As of 11 December 2026 no crewed Mars mission was scheduled. Timeline: a mid-2035 launch window fits an early-2036 arrival. 'One plants a flag, the other plants a garden' kept as image. Poem rewritten in an imagined second-crew member's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to Mars surface (imagined); short description rewritten.",
+  "check": [
+   "Recheck crewed Mars plans before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined second-crew member finding traces left by the first; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "1c14a34703a7e599096ea5b948e11c4d8abad2ed75810ba7ea32a6320f6e520c",
+  "reviewed": "2026-12-11"
+ },
+ "4184": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2036 CE",
+     "corrected": "2036 CE (imagined; memory prosthesis tested only in epilepsy patients)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Research hospitals (imagined)"
+    },
+    "description": {
+     "original": "Brain implants restore lost memories in early trials — the Alzheimer's father recognizing his daughter; forgetting becoming optional.",
+     "corrected": "Imagined: brain implants help people with dementia hold new memories. As of December 2026 a memory prosthesis had been tested only briefly in epilepsy patients; no device restores lost memories."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Memory Prosthetic",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says brain implants restored lost memories in early trials in 2036, 'forgetting becoming optional', as fact. As of 11 December 2026 the USC/Wake Forest prosthesis improved memory formation in epilepsy patients (about 35-37% in early studies); no device restores lost memories, and cell death in Alzheimer's may make that impossible. Poem rewritten in an imagined daughter's voice, with the outcome kept partial, labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to research hospitals (imagined); short description rewritten.",
+  "check": [
+   "Recheck any new human trials of memory prostheses before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined daughter visiting her father in a memory-implant trial, with partial and uncertain results; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "158a17b84048fa9cdac03ad2d97affa2fc07bbfba825988b8e8df37097850e9e",
+  "reviewed": "2026-12-11"
+ },
+ "4185": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2037 CE",
+     "corrected": "2037 CE (imagined; M72/AS01E phase 3 results expected late 2028)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, above all India, Indonesia, the Philippines, Pakistan and Nigeria (imagined)"
+    },
+    "description": {
+     "original": "A new vaccine ends TB's reign as the top infectious killer — history's deadliest infection beaten with a shot, persistence, and the decision that every life counts.",
+     "corrected": "Imagined: a new vaccine ends tuberculosis's place as the top infectious killer. The M72/AS01E vaccine's phase 3 results are expected in late 2028; TB killed about 1.2 million people in 2024."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Tuberculosis Breakthrough",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says a new vaccine ended TB's reign as top infectious killer in 2037 as fact. As of 11 December 2026 M72/AS01E was in phase 3 (about 20,000 participants), results expected late 2028. TB caused about 1.23 million deaths in 2024 (WHO 2025 report). Poem rewritten in an imagined Mumbai health worker's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the trial timeline; region kept worldwide with named high-burden countries; short description rewritten.",
+  "check": [
+   "Recheck WHO's latest TB death count and the M72/AS01E results (expected late 2028)."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Mumbai health worker giving the new vaccine, remembering lives lost; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "bc13794805544eed99f609174b78b818776929ee55916cc586c3332d5ec1e44c",
+  "reviewed": "2026-12-11"
+ },
+ "4186": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2037 CE",
+     "corrected": "2034 CE (imagined; planned arrival late 2034 after a July 2028 launch; the original gave 2037)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Shangri-La dune fields, Titan, moon of Saturn (imagined)"
+    },
+    "description": {
+     "original": "The Dragonfly rotorcraft lands on Titan — hopping between dunes under orange skies, a nuclear dragonfly sampling prebiotic chemistry.",
+     "corrected": "Imagined: NASA's Dragonfly rotorcraft lands on Saturn's moon Titan to study prebiotic chemistry. Launch is planned for July 2028 and arrival for late 2034, not 2037 as the original said."
+    }
+   },
+   "reason": "Misfit fixed: year corrected from 2037 to 2034 (planned arrival late 2034 after a July 2028 launch); region narrowed from 'Space' to Titan's Shangri-La dunes; short description rewritten. The entry now sits out of date order among 2037 entries (list order kept for Roger's ordering pass).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "Dragonfly Touches Titan",
+  "fit": "misfit",
+  "notes": "Misfit fixed: wrong year. The original dates the landing to 2037; NASA's plan as of 11 December 2026 is launch July 2028 and arrival late 2034 (primary mission about three years, so 2037 would be near its end). YAML date corrected to 2034 (imagined; planned arrival), so the entry now sits out of date order among 2037 entries; flagged for Roger's ordering pass. 'Orange skies' fair; 'nuclear dragonfly' fair (radioisotope power). Poem rewritten in an imagined flight engineer's voice, labelled 'Imagined.'. YAML pass: date corrected to 2034 with the planned schedule; region narrowed to Titan's Shangri-La dunes; short description rewritten.",
+  "check": [
+   "Recheck Dragonfly's launch (July 2028) and arrival (late 2034) dates before publication; list order needs Roger's ordering pass."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined flight engineer awaiting the first images from Titan; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "5724c8fbf1348b76945b751bf77f267c65a6a2b19b5cd5059104d83f176f8883",
+  "reviewed": "2026-12-11"
+ },
+ "4187": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2037 CE",
+     "corrected": "2037 CE (imagined; fourth global bleaching event 2023 to 2025 hit about 84% of reef area)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Tropical coral reefs, such as Fiji (imagined)"
+    },
+    "description": {
+     "original": "Heat-proof corals are replanted across dying reefs — the white dead blooming color again; not the same, but alive, and that's enough.",
+     "corrected": "Imagined: heat-tolerant corals restore dying reefs. The fourth global bleaching event (2023-2025) hit about 84% of reef area; restoration so far is small-scale."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Great Coral Rescue",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says heat-proof corals were replanted across dying reefs in 2037 as fact. As of 11 December 2026 restoration is small-scale; the fourth global bleaching event (2023-2025) affected about 84% of reef area. 'Heat-proof' corrected to heat-tolerant. Poem rewritten in an imagined Fijian restorer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with bleaching data; region narrowed to tropical reefs; short description rewritten.",
+  "check": [
+   "Recheck restoration scale and any new bleaching events before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Fijian reef restorer checking her planted corals; 'heat-proof' corrected to heat-tolerant; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "de09a4fe9915ff0da3b87237d8c583814dbd13aca034d4c468cd589fa5c0123f",
+  "reviewed": "2026-12-11"
+ },
+ "4188": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2038 CE",
+     "corrected": "2038 CE (imagined; UN projects the population peak around 2084)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide (imagined)"
+    },
+    "description": {
+     "original": "Demographers call the top of the human wave — the peak nearing, the exponential age ending not with disaster but with diplomas.",
+     "corrected": "Imagined: demographers report world population growth slowing. The UN projects a peak of about 10.3 billion in the mid-2080s (IHME about 2064); a peak near 2038 is not expected."
+    }
+   },
+   "reason": "Misfit fixed: short description rewritten because a population peak near 2038 contradicts UN (about 2084) and IHME (about 2064) projections; date annotated as imagined; region kept worldwide.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Population Peak Nears",
+  "fit": "misfit",
+  "notes": "Misfit fixed. The original says demographers in 2038 call the top of the human wave, the peak nearing. UN WPP 2024 projects a peak around 2084 (about 10.3 billion); IHME around 2064 (about 9.7 billion). None of the main projections expects the peak near 2038. Title kept (the peak does draw nearer every year), event, short description and poem rewritten to follow projections. Poem rewritten in an imagined demographer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the projected peak; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck the next UN World Population Prospects (expected 2026 or later) for any change in the peak year."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined demographer presenting slowing growth, correcting the original's near-peak claim; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "f9e8567873dcde09e9e1568bc91b2f573b8a4e7275056a4650f538886289a0b2",
+  "reviewed": "2026-12-11"
+ },
+ "4189": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2038 CE",
+     "corrected": "2038 CE (imagined; no Venus balloon mission funded as of December 2026)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Venus cloud layer (imagined)"
+    },
+    "description": {
+     "original": "Airships sail Venus's clouds hunting life's chemistry — hell below, haven above, floating labs seeking the one thing that changes everything.",
+     "corrected": "Imagined: balloon laboratories explore Venus's clouds for signs of life. Soviet Vega balloons flew there in 1985; as of December 2026 no new balloon mission was funded."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Venus Balloon Fleet",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says airships sailed Venus's clouds hunting life's chemistry in 2038 as fact. As of 11 December 2026 DAVINCI (launch around late 2030) and VERITAS (around 2032) are planned, Venus Life Finder awaits Neutron, and aerobots are unfunded concepts. Note: balloons have already flown at Venus (Soviet Vega, 1985), so 'first' should not be implied. Poem rewritten in an imagined pilot's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined; region narrowed to Venus's cloud layer; short description rewritten.",
+  "check": [
+   "Recheck DAVINCI, VERITAS and Venus Life Finder schedules before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined balloon pilot steering from Earth, with the 1985 Vega balloons remembered; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "647f33f020a38f6734a329f911c6eda3dc15abe459d898018d549762e54375ca",
+  "reviewed": "2026-12-11"
+ },
+ "4190": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2038 CE",
+     "corrected": "2038 CE (imagined; presbyopia drops approved 2021 and 2025 give temporary help)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, with Accra, Ghana (imagined)"
+    },
+    "description": {
+     "original": "New therapies end age-related farsightedness — the 60-year-old reading fine print unaided; a small miracle celebrated like a holiday.",
+     "corrected": "Imagined: therapies end age-related farsightedness. Eye drops approved in 2021 and 2025 give temporary help; reading glasses remain the main treatment, and many people lack them."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Year Reading Glasses Died",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says new therapies ended presbyopia in 2038 as fact. As of 11 December 2026 Vuity (2021) and VIZZ (July 2025) give temporary near-vision help by narrowing the pupil; nothing reverses presbyopia; glasses remain the main treatment and many people lack them. Poem rewritten in an imagined tailor's voice, keeping the theme of access, labelled 'Imagined.'. YAML pass: date annotated as imagined with the drops already approved; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck any lens-softening presbyopia drugs in trials before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined tailor giving up his reading glasses, keeping access to cheap glasses in view; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "319c4d863b8b46de4e0140ca228fd1a73cb96ef060ce19e06a00159934bd19b9",
+  "reviewed": "2026-12-11"
+ },
+ "4191": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2039 CE",
+     "corrected": "2039 CE (imagined; about 634,000 malaria deaths in 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Malaria-endemic countries, mainly sub-Saharan Africa, such as Malawi (imagined)"
+    },
+    "description": {
+     "original": "The final recorded malaria death; eradication certified — millennia of fever ended not with war but with nets, shots, and patience.",
+     "corrected": "Imagined: the last malaria death and global eradication. WHO estimated about 634,000 deaths in 2025, with progress slowing; 47 countries and one territory were certified malaria-free."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Last Malaria Death",
+  "fit": "minor",
+  "notes": "Imagined future entry, very far from current trends. The original says the last malaria death came and eradication was certified in 2039 as fact. As of 11 December 2026 WHO estimated about 634,000 deaths in 2025, with progress slowing; 47 countries and one territory certified malaria-free. The Lancet Commission (2019) put possible eradication by 2050. 'With nets, and shots, and patience' kept as theme. Poem rewritten in an imagined nurse's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with WHO 2026 figures; region narrowed to malaria-endemic countries, mainly sub-Saharan Africa; short description rewritten.",
+  "check": [
+   "Recheck WHO malaria figures each December."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Malawian nurse at an eradication ceremony, remembering lost children; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "1003fd00040fd5386db5b1a3a3e09d41447231d0a84113f56bc22de7ce22cd34",
+  "reviewed": "2026-12-11"
+ },
+ "4192": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2039 CE",
+     "corrected": "2039 CE (imagined; Interstellar Probe a concept study with launch opportunities 2036 to 2042)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Launch site on Earth and the outer heliosphere (imagined)"
+    },
+    "description": {
+     "original": "A craft built to outrun the Sun's bubble departs for interstellar space — Voyager's grandchild, carrying our curiosity as its message.",
+     "corrected": "Imagined: a probe launches to explore beyond the Sun's bubble. As of December 2026 Interstellar Probe was a concept study (launch options 2036-2042); Voyager 1 reached one light-day from Earth in November 2026."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Interstellar Probe Launches",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says a craft built to outrun the Sun's bubble departed in 2039 as fact. As of 11 December 2026 Interstellar Probe is an APL concept study (launch opportunities 2036-2042), not approved. 'Fifty years to the edge' corrected: about 16 years to the heliopause within a 50-year design life. 'Voyager's grandchild' kept as image. Poem rewritten in an imagined old engineer's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with the concept study's launch range; region narrowed to launch site and the outer heliosphere; short description rewritten.",
+  "check": [
+   "Recheck any NASA decision on an interstellar mission before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Voyager veteran watching the successor launch; 'fifty years to the edge' corrected; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "6b9874ce4253c31ab67c1d53bcbc2a42f0b4def8ad76f4572c3a73f142a83d58",
+  "reviewed": "2026-12-11"
+ },
+ "4193": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2039 CE",
+     "corrected": "2039 CE (imagined; no national four-day-week law as of December 2026)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide (imagined)"
+    },
+    "description": {
+     "original": "The four-day week becomes law across dozens of nations — same pay, less grind; the machines took the fifth day and gave it back.",
+     "corrected": "Imagined: the four-day week becomes law in many countries. As of December 2026 no country had a national law; trials ran in the UK, Poland and elsewhere."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed or labelled imagined; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4154-4193 (delegated run)"
+  },
+  "title": "The Four-Day Week Wins",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says the four-day week became law across dozens of nations in 2039 as fact, with productivity up and burnout down. As of 11 December 2026 no country had a national four-day-week law; trials (UK 2022, Poland pilot through 2026) and compressed schemes (Belgium 2022, Tokyo 2025) exist; Spain's 37.5-hour week was rejected in September 2025. Poem rewritten in an imagined factory worker's voice, labelled 'Imagined.'. YAML pass: date annotated as imagined with trial status; region kept worldwide; short description rewritten.",
+  "check": [
+   "Recheck results of Poland's pilot and any national four-day-week laws before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined factory worker on the first legal Friday off; traveler removed, labelled 'Imagined.'.",
+  "original_sha256": "066af26ef9516b28dac9ef38288118d012c251571a2de3669e05c4fa8de19f5c",
+  "reviewed": "2026-12-11"
  }
 }
