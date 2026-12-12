@@ -15344,5 +15344,1167 @@
   "poem_change": "Rewritten in two voices, a mother in a kibbutz safe room and a mother in a Gaza shelter, each holding a child and listening; the traveler removed and the closing written so neither grief cancels the other.",
   "original_sha256": "c6c3d32ed4b1bef9f63f1c9712f53f88b6047e45fc840d6641f637bc37c6983b",
   "reviewed": "2026-12-11"
+ },
+ "4114": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2023 CE",
+     "corrected": "2023 CE (23 August)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Near the Moon's south pole (about 69 degrees south); mission control at ISRO, Bengaluru, India"
+    },
+    "description": {
+     "original": "Chandrayaan-3 landed where no craft ever had — the Moon's south pole — four years after the crash, the rehearsal become the performance.",
+     "corrected": "On 23 August 2023 India's Chandrayaan-3 lander touched down at about 69 degrees south, nearer the Moon's south pole than any craft before it, making India the fourth country to soft-land on the Moon, four years after its Chandrayaan-2 lander crashed."
+    }
+   },
+   "reason": "Date annotated with 23 August; region corrected from 'Space'; short description rewritten ('the Moon's south pole' corrected to about 69 degrees south, the nearest yet).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "India Touches the Moon's South Pole",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'where no craft ever had, the Moon's south pole' overstates: Vikram landed at about sixty-nine degrees south, the closest yet, but not at the pole itself, and a later American lander went farther south in February 2024. 'Fourth nation to soft-land' is right. Its traveler watched from outside. Poem rewritten in the voice of an ISRO engineer. YAML pass: date annotated with 23 August; region narrowed from 'Space' to the Moon's south polar region with control in Bengaluru; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a young ISRO engineer in the control room: the memory of the 2019 crash, the slow last minutes, the cheer, the rover's first tracks; 'where no craft had ever landed' at 'the pole' corrected to the nearest landing yet; the traveler removed.",
+  "original_sha256": "c40fe77bd9ea161b8ac09bf5b251fd38b956e280f003e967ccedc115be69c012",
+  "reviewed": "2026-12-11"
+ },
+ "4115": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2023 CE",
+     "corrected": "2023 CE (21 July; Oscars 10 March 2024)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Cinemas in the USA and worldwide"
+    },
+    "description": {
+     "original": "Barbie and Oppenheimer dueled at the box office on the same day — memes, pink suits, a billion in pink and an Oscar sweep, and both won.",
+     "corrected": "On 21 July 2023 Barbie and Oppenheimer opened on the same day and the internet turned them into the 'Barbenheimer' double feature; Barbie earned about $1.4 billion and Oppenheimer won seven Oscars, including best picture."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Barbenheimer",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'a billion in pink and an Oscar sweep in black-and-white' is broadly fair (Barbie about $1.4 billion; Oppenheimer seven Oscars, its black-and-white scenes only part of the film) and is kept as image, not as figures. 'Both won' is fair. The Japanese objection and the strike context were missing and are added. Its traveler watched from outside. Poem rewritten in an usher's voice. YAML pass: date annotated with 21 July; region narrowed from 'Global' to cinemas in the USA and worldwide; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a cinema usher working both screens: pink and black crowds in one queue, the long film and the bright one, the strike posters, the apology from Japan; the traveler removed.",
+  "original_sha256": "ce6ca5e03f4ad16c9095ef975cce8abaf29a72db6822925ce0bd855b77c24955",
+  "reviewed": "2026-12-11"
+ },
+ "4116": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2023 CE",
+     "corrected": "2023 CE (6 February)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "Kahramanmaraş, Hatay (Antakya) and nine other provinces of southern Turkey, and north-western Syria"
+    },
+    "description": {
+     "original": "Twin earthquakes killed 50,000 in Turkey and Syria — cities folded in the night, rescuers digging side by side across borders.",
+     "corrected": "On 6 February 2023 two earthquakes, of magnitude 7.8 and 7.5, struck southern Turkey and northern Syria nine hours apart, killing more than 55,000 people by most counts and destroying much of Antakya; rescue teams came from dozens of countries."
+    }
+   },
+   "reason": "Date annotated with 6 February; region narrowed from 'Asia'; short description rewritten ('50,000' corrected to more than 55,000 by most counts).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Great Quake",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'fifty thousand dead' understates (Turkey alone passed 53,000; with Syria the total is usually given as over 55,000, near 60,000 by some counts); 'two nations' rescuers digging side by side' is softened to many nations' teams. 'Didn't care about borders' is fair as feeling. Its traveler watched from outside. Poem rewritten in the voice of a teacher from Antakya. YAML pass: date annotated with 6 February; region narrowed from 'Asia' to southern Turkey and northern Syria; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Antakya schoolteacher: the first shock in the dark, the second at noon, the cold, the foreign teams, the anger at the builders, the class list; the toll corrected and the traveler removed.",
+  "original_sha256": "aacb8f5fe6b3d29f75fa4d1c56afebd9fd8c796141ad3dcf0d22690404c84baa",
+  "reviewed": "2026-12-11"
+ },
+ "4117": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2023 CE",
+     "corrected": "2023 CE (18 to 22 June)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "North Atlantic, near the Titanic wreck about 600 km south of St John's, Newfoundland"
+    },
+    "description": {
+     "original": "The Titan submersible imploded diving toward the Titanic — five lives, a game-controller sub, and the sea's indifference to hubris.",
+     "corrected": "On 18 June 2023 OceanGate's Titan submersible imploded on a dive to the Titanic, killing all five aboard; after a four-day search debris was found near the wreck, and a 2025 Coast Guard report called the disaster preventable."
+    }
+   },
+   "reason": "Date annotated with 18 to 22 June; region corrected from 'Space' to the North Atlantic; short description rewritten ('game-controller sub' detail dropped; Coast Guard finding added).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Sub That Vanished",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'built outside every regulation' is softened: OceanGate avoided voluntary classification, and the law had gaps; 'instant, merciful' is fair; 'the banging sounds' is kept but their meaning was never confirmed. Region 'Space' was wrong and is corrected to the North Atlantic. Its traveler watched from outside. Poem rewritten in a search crewman's voice. YAML pass: date annotated with 18 to 22 June; region corrected from 'Space' to the North Atlantic off Newfoundland; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a sonar operator on a search ship: the four days, the banging that gave hope, the countdown of air, the debris field, the drowned migrant boat no one counted; the traveler removed.",
+  "original_sha256": "88fef4f3c939b8b65678a06b961ceef4d5dbaa2a5e52e88def902a7c550d823f",
+  "reviewed": "2026-12-11"
+ },
+ "4118": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2023 CE",
+     "corrected": "2023 CE (announced 5 June; on sale 2 February 2024)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Cupertino, California, and Apple stores in the USA"
+    },
+    "description": {
+     "original": "Apple's Vision Pro put a $3,500 computer an inch from the eyes — floating windows, typing on air, the future pressing its face to the glass.",
+     "corrected": "Apple announced the Vision Pro headset in June 2023 and sold it from February 2024 at $3,499: a 'spatial computer' with floating windows, eye-tracking and pinch controls, praised for its displays but slow to find buyers."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "A Computer for Your Face",
+  "fit": "minor",
+  "notes": "Serves its era. The original dates the headset to 2023, which fits the announcement; it went on sale in February 2024, and that is noted. '$3,500' is the rounded $3,499 starting price. 'We're probably not ready' is fair as opinion. Its traveler watched from outside. Poem rewritten in the voice of an Apple store demonstrator. YAML pass: date annotated with announcement 5 June 2023 and release 2 February 2024; region narrowed from 'Global' to Cupertino and the USA; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a store demonstrator fitting the headset on customers: the fitting, the pinch, the floating windows, the eyes shown on the outside, the few who buy; the traveler removed.",
+  "original_sha256": "458729589613c1b7499b587fe8a3c55c56017620cd3680a7c3b4062fb300b84a",
+  "reviewed": "2026-12-11"
+ },
+ "4119": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2023 CE",
+     "corrected": "2023 CE (6 May)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Westminster Abbey, London, United Kingdom"
+    },
+    "description": {
+     "original": "Charles III was crowned at Westminster after a 70-year wait — the longest apprenticeship in history, the ancient ritual, the open question.",
+     "corrected": "On 6 May 2023 Charles III, aged 74 and heir for over seventy years, the longest in British history, was crowned in Westminster Abbey in a service smaller than his mother's, with the anointing hidden behind a screen."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "A New King Crowned at Last",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'longest apprenticeship in history' is limited to the longest-serving heir in British history; 'seventy-four' is right; 'the smaller, humbler affair' is fair (about 2,300 guests against about 8,000 in 1953). Its traveler watched from outside. Poem rewritten in the voice of a woman who saw both coronations. YAML pass: date annotated with 6 May; region narrowed from 'Europe' to Westminster Abbey, London; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a woman who saw both coronations: her childhood television in 1953, the rain on the Mall, the screen hiding the anointing, the protesters, the question of the young; the traveler removed.",
+  "original_sha256": "bee8f7923575ae08b717aea7e7639225454d2d68627a7cc96b5e1cb2d81fe68a",
+  "reviewed": "2026-12-11"
+ },
+ "4120": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (26 July)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "River Seine, Paris, France"
+    },
+    "description": {
+     "original": "The Paris Olympics opened on the Seine — 85 boats floating past 300,000 spectators, the whole city as the arena, rain and all.",
+     "corrected": "On 26 July 2024 the Paris Olympics opened on the River Seine, with about 85 boats carrying athletes past some 300,000 spectators in the rain, ending with Céline Dion singing from the Eiffel Tower; one tableau provoked religious protest."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Paris's River Games",
+  "fit": "minor",
+  "notes": "Serves its era. The original's eighty-five boats and three hundred thousand spectators are close to the official figures and are kept as approximate. 'Paris showing off' is fair. The Last Supper dispute and the rail sabotage were missing and are added. Its traveler watched from outside. Poem rewritten in the voice of a bouquiniste on the quay. YAML pass: date annotated with 26 July; region narrowed from 'Europe' to the River Seine, Paris; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a bouquiniste watching from her stall: the boats in the rain, the singing from the tower, the argument over the feast, the cauldron rising; the traveler removed.",
+  "original_sha256": "bebdd9095dc53eb175f90a3639655b4d91009a0377a5d1fe25bfb39f252584fe",
+  "reviewed": "2026-12-11"
+ },
+ "4121": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (8 April)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Path of totality from Mazatlán, Mexico, across the USA to Newfoundland, Canada"
+    },
+    "description": {
+     "original": "A total solar eclipse crossed Mexico, the US, and Canada — forty million in its path, the diamond ring, strangers hugging in noon-darkness.",
+     "corrected": "On 8 April 2024 a total solar eclipse crossed North America from Mazatlán to Newfoundland; about 32 million people in the US alone lived in the path, and millions more travelled to see the corona at midday."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Eclipse's Path",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'forty million in its path' is in range only with Mexico and Canada included (about 32 million in the US alone); 'Mazatlán to Newfoundland' is right. The narrator's 'again' is unclear and removed. Its traveler watched from outside. Poem rewritten in an Ohio farmer's voice. YAML pass: date annotated with 8 April; region narrowed from 'North America' to the path from Mazatlán, Mexico, through the USA to Newfoundland, Canada; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an Ohio farmer in his field with neighbours: the cold, the birds going quiet, the corona, the red flares at the edge, the traffic home; the traveler and the vague 'again' removed.",
+  "original_sha256": "c1be5f5f868246632d8682ef6130db0c5268cd2a92ffc5446f803f64bc600287",
+  "reviewed": "2026-12-11"
+ },
+ "4122": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (13 October)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Starbase, Boca Chica, Texas, USA"
+    },
+    "description": {
+     "original": "SpaceX caught a returning 20-story booster with the launch tower's arms — like chopsticks picking up a falling tree, the sky itself caught.",
+     "corrected": "On 13 October 2024 SpaceX caught the returning Super Heavy booster of its fifth Starship test flight with the launch tower's mechanical 'chopstick' arms at Starbase, Texas, a first in rocketry."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Chopsticks Catch",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'twenty-story booster' is about right (some 71 metres, nearer twenty-three storeys); 'SpaceX had been landing rockets for years' is right. 'Catching the sky itself' is kept as image. Its traveler watched from outside. Poem rewritten in the voice of a watcher on the beach across the water. YAML pass: date annotated with 13 October; region corrected from 'Space' to Starbase, Boca Chica, Texas; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a watcher on South Padre Island: the dawn launch, the double boom, the falling silver tower, the arms closing, the strangers cheering; the traveler removed.",
+  "original_sha256": "65a75e8d03fb17b21146226d0923c88219db4f7196f7f8be82ae8fd3ddec15cd",
+  "reviewed": "2026-12-11"
+ },
+ "4123": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (election 5 November; inauguration 20 January 2025)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "United States"
+    },
+    "description": {
+     "original": "Trump won a second, non-consecutive term — only the second in US history — the pendulum swinging hard back to the original.",
+     "corrected": "On 5 November 2024 Donald Trump defeated Kamala Harris, winning all seven swing states and the popular vote, and in January 2025 became the second president after Grover Cleveland to serve non-consecutive terms."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Comeback Election",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'only the second in US history' is right (Cleveland). 'The country tried the alternative and ordered the original again' is kept as one view and paired with the opposite view. Its traveler watched from outside. Poem rewritten in two unnamed neighbours' voices so both sides speak. YAML pass: date annotated with election 5 November 2024 and inauguration 20 January 2025; region narrowed from 'North America' to the United States; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as two neighbours on one street on election night, one glad and one afraid; the traveler and the one-sided closing lines removed.",
+  "original_sha256": "8955fcab73766f15b5d27cca990dfb10b4cca078129f781ff966a66b53294361",
+  "reviewed": "2026-12-11"
+ },
+ "4124": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (7 to 8 December)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Île de la Cité, Paris, France"
+    },
+    "description": {
+     "original": "Notre-Dame reopened five years after the fire — spire rebuilt, stone glowing clean, proof that some burned things come back.",
+     "corrected": "Notre-Dame de Paris reopened on 7 December 2024, five years after the 2019 fire, with its oak roof and spire rebuilt by traditional methods and its stone cleaned, meeting President Macron's five-year target."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Notre-Dame Rises Again",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'burned to the ground' overstates: the roof and spire burned, but the towers, walls and most of the vault survived; 'on schedule' is fair for the five-year target. 'Eight centuries of soot' is softened to lead dust and old grime. Its traveler watched from outside. Poem rewritten in a carpenter's voice. YAML pass: date annotated with 7 December; region narrowed from 'Europe' to Île de la Cité, Paris; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a carpenter who shaped the oak beams: the hand axes, the forest above the vault, the knock on the door, the clean pale stone; 'burned to the ground' corrected and the traveler removed.",
+  "original_sha256": "10721ae7becea9879ceaf7dda7f8a1ff2430ff0e6f0a33d91af9d22d793b0479",
+  "reviewed": "2026-12-11"
+ },
+ "4125": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (voting 19 April to 1 June; results 4 June)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "India"
+    },
+    "description": {
+     "original": "India voted with 968 million eligible — six weeks, a million polling stations, inked fingers held high, the mighty humbled by the count.",
+     "corrected": "India's 2024 general election, held in seven phases from April to June with about 968 million eligible voters and over 640 million votes cast, cost Narendra Modi's BJP its majority and returned coalition government."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The World's Biggest Election",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 968 million eligible, seven phases and about six weeks are right; 'a million polling stations' is right; 'some for a single voter in a forest' is right for the Gir booth. 'The result surprised everyone' is softened. Its traveler watched from outside. Poem rewritten in a polling officer's voice. YAML pass: date annotated with 19 April to 1 June, results 4 June; region narrowed from 'Asia' to India; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a polling officer carrying the machine into the forest for one voter: the jeep, the lions' country, the ink, the count on the news; the traveler removed.",
+  "original_sha256": "bb17ef13fd11027fa197141e60bc276e8b659ef9d3be8d68a057ba7785fdbe4c",
+  "reviewed": "2026-12-11"
+ },
+ "4126": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (Cameroon from 22 January; R21 from July)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Cameroon, Côte d'Ivoire and other African countries"
+    },
+    "description": {
+     "original": "New malaria vaccines reached African children at unprecedented scale — mothers queuing with babies, humanity's oldest enemy met with a needle.",
+     "corrected": "In January 2024 Cameroon began routine malaria vaccination of infants, followed by the R21 vaccine in other African countries; the vaccines partly protect young children in a disease that killed about 600,000 people a year, mostly under-fives."
+    }
+   },
+   "reason": "Date annotated with 22 January and later rollouts; region narrowed from 'Global'; short description rewritten (deaths are about 600,000 people a year, mostly young children, not 600,000 children).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Malaria Shot Rolls Out",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'killed six hundred thousand children a year' is wrong: about 600,000 people died of malaria in 2023, roughly three-quarters of them young children. 'Humanity's oldest enemy' is fair as image. 'They're losing' is softened: deaths were about 634,000 in 2025 (WHO 2026). Its traveler watched from outside. Poem rewritten in a health worker's voice. YAML pass: date annotated with 22 January 2024 and later rollouts; region narrowed from 'Global' to Cameroon and other African countries; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Cameroonian health worker: the cool box, the queue of mothers, the four doses, the rumours, the honest limits of the shot; the wrong '600,000 children' and the overconfident ending removed.",
+  "original_sha256": "7480c78a95dbbfba3ff3e215a678f74382cd45a1af81bff8e2f732ab1e9d172b",
+  "reviewed": "2026-12-11"
+ },
+ "4127": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (spacewalk 12 September; mission 10 to 15 September)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Earth orbit; launch and splashdown off Florida, USA"
+    },
+    "description": {
+     "original": "Polaris Dawn astronauts stepped outside their capsule — the first private spacewalk, no government, no agency, just a depressurized cabin and nerve.",
+     "corrected": "On 12 September 2024 Jared Isaacman and Sarah Gillis of the privately funded Polaris Dawn mission made the first commercial spacewalk, leaning out of a depressurised SpaceX Crew Dragon to test new suits."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The First Private Spacewalk",
+  "fit": "minor",
+  "notes": "Serves its era. The original is accurate in outline: no airlock, depressurised cabin, new suits; 'two of them stepped outside' is softened, since each was partly out of the hatch for a few minutes. 'A billionaire in a spacesuit doing what only governments did' is fair. Its traveler watched from outside. Poem rewritten in the voice of an unnamed crew member inside. YAML pass: date annotated with 12 September; region narrowed from 'Space' to Earth orbit, launch and recovery off Florida; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as one of the two crew members who stayed inside: the air leaving the cabin, the hatch, the boots and the blue Earth, the waiting; the traveler removed.",
+  "original_sha256": "5e6de3a9b89bc857b9f4274694e1c0f4c77006fb57968ab7fc5048210eb7e1bb",
+  "reviewed": "2026-12-11"
+ },
+ "4128": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2024 CE",
+     "corrected": "2024 CE (10 to 11 May; solar maximum announced October)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Skies across North America, Europe, and the southern hemisphere"
+    },
+    "description": {
+     "original": "The Sun's peak brought auroras over Texas and Spain — green and red ripples, neighbors in pajamas, the star reminding us it's still there.",
+     "corrected": "On 10 to 11 May 2024 the strongest geomagnetic storm since 2003 brought auroras to skies as far from the poles as Texas, Spain, Australia and New Zealand; the Sun's solar maximum was announced in October."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Solar Maximum Party",
+  "fit": "minor",
+  "notes": "Serves its era. The original's auroras over Texas and Spain are right. 'Places that hadn't seen them in living memory' is fair for many places but softened, since the 2003 storms were also seen far south. 'Farmers' almanacs and satellites agreed' is removed: the almanacs did not forecast it. Its traveler watched from outside. Poem rewritten in a Texas rancher's voice. YAML pass: date annotated with 10 to 11 May; region narrowed from 'Global' to skies across North America, Europe and the southern hemisphere; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Texas rancher outside at night: the phone alert, the pink sky, the GPS in the tractor going wrong, the old stories of red skies; the almanac line and the traveler removed.",
+  "original_sha256": "de3b032f2de221b6bf6a7222557979f0223565baa79149869f4b0bb9524c16b6",
+  "reviewed": "2026-12-11"
+ },
+ "4129": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2025 CE",
+     "corrected": "2025 CE (deployments 2024 to 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Warehouses and factories in the USA (Flowery Branch, Georgia; Spartanburg, South Carolina), with rivals in China"
+    },
+    "description": {
+     "original": "Humanoid robots began trial shifts in warehouses — careful as new employees on day one, the temp workers of the machine age clocking in.",
+     "corrected": "In 2024 and 2025 the first humanoid robots began trial and paid work, such as Agility's Digit moving totes for GXO in Georgia and Figure's pilot at BMW in South Carolina; numbers stayed small and tasks narrow."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Robots Clock In",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'trial shifts in warehouses' is right; 'in Ohio' is not a documented site and is replaced by the Georgia GXO site. 'Not the takeover, not yet' is fair. Numbers were small; noted. Its traveler watched from outside. Poem rewritten in a warehouse worker's voice. YAML pass: date annotated with 2024 to 2025 deployments; region narrowed from 'Global' to warehouses and factories in the USA, with rivals in China; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a warehouse worker beside Digit: its careful walk, its charging breaks, the managers' tablets, the jokes, the unspoken question; the undocumented Ohio scene and the traveler removed.",
+  "original_sha256": "4443af6394b0b224900746f23550b3a5ebc0afaec6da8dcfdba69d7e13033780",
+  "reviewed": "2026-12-11"
+ },
+ "4130": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, led by AI companies in the USA"
+    },
+    "description": {
+     "original": "AI assistants started booking, coding, and shopping on their own — the chatbots grew hands, and the tool became the employee.",
+     "corrected": "In 2025 AI companies released 'agents' that could act, not just answer: booking, shopping, browsing and writing code over many steps, usually with human checks, raising new questions about errors, security and work."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Agentic Turn",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'booking, coding, and shopping on their own' is fair if 'on their own' is read as with human approval; 'the tool became the employee' is kept as image. Mistakes and security problems were missing and are added. Its traveler watched from outside. Poem rewritten in an office manager's voice. YAML pass: date annotated with 2025; region narrowed from 'Global' to worldwide, led by companies in the USA; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an office manager handing tasks to an agent: the first booking, the code written overnight, the wrong hotel, the hidden instruction, the unease; the traveler removed.",
+  "original_sha256": "8383fc8f731f9d7d5d389cad83ae9546780d7e0f2de7df02cf96c5883a1a5b60",
+  "reviewed": "2026-12-11"
+ },
+ "4131": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2025 CE",
+     "corrected": "2025 CE (first US grocery sale 1 November; Singapore retail May 2024)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Singapore and California, USA"
+    },
+    "description": {
+     "original": "Lab-grown chicken reached supermarket shelves — it tasted like chicken because it was chicken, minus the farm, the feathers, the beak.",
+     "corrected": "Cultivated meat grown from animal cells reached its first shops: a Singapore butcher sold a product with 3% cultivated chicken in 2024, and in November 2025 a California grocery sold cultivated pork meatballs, while several US states banned it."
+    }
+   },
+   "reason": "Date annotated with the first retail sales; region narrowed from 'Global'; short description rewritten ('lab-grown chicken reached supermarket shelves' corrected to tiny first sales and state bans).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Meat Without the Farm",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'lab-grown chicken reached supermarket shelves' in 2025 overstates: the first retail sale (Singapore, 2024) had only three percent cultivated chicken, and the first US grocery sale (November 2025) was pork meatballs in one store; state bans were missing. 'It tasted like chicken because it was chicken' is softened. Its traveler watched from outside. Poem rewritten in a shopper's voice. YAML pass: date annotated with 2024 to 2025 first retail sales; region narrowed from 'Global' to Singapore and California, USA; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a shopper at the cooler: the small packet, the price, the label, the bans in other states, the taste at home; the overstatement about supermarket chicken and the traveler removed.",
+  "original_sha256": "26df671c252177fde7342ed23288574da15af451bee052e13593d5400725d1b1",
+  "reviewed": "2026-12-11"
+ },
+ "4132": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2025 CE",
+     "corrected": "2025 CE (flights 7 to 11, January to October)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Starbase, Texas, USA; splashdowns in the Gulf of Mexico and Indian Ocean"
+    },
+    "description": {
+     "original": "Starship's test flights quickened toward full reusability — the explosions becoming rhythm, the biggest rocket ever learning to come home.",
+     "corrected": "In 2025 SpaceX flew five Starship tests: boosters were caught in January and March but three upper stages broke up, before flights in August and October succeeded with controlled ocean splashdowns."
+    }
+   },
+   "reason": "Date annotated with flights January to October; region corrected from 'Space'; short description rewritten (no upper stage was recovered in 2025; three were lost).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Starship Finds Its Rhythm",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'the booster caught, the ship recovered' is wrong for 2025: boosters were caught in January and March, but no ship was recovered that year (ships splashed down in the ocean on flights 10 and 11; the first ship catch came in 2026). 'Stopped exploding' is softened (three ships lost early in the year). 'Fully reusable Moon rocket' is a goal, not yet achieved. Its traveler watched from outside. Poem rewritten in an engineer's voice. YAML pass: date annotated with flights January to October 2025; region narrowed from 'Space' to Starbase, Texas, with splashdowns in the Gulf of Mexico and Indian Ocean; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a SpaceX engineer looking back: the caught booster, the three lost ships and the debris, the two clean flights, the splashdown in the dark ocean; 'the ship recovered' corrected and the traveler removed.",
+  "original_sha256": "4d17784267da8efafcfb135f6836c0c28ff11d826100f135a116c833aba5d169",
+  "reviewed": "2026-12-11"
+ },
+ "4133": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Global",
+     "corrected": "Power grids in the USA (PJM region, Virginia), Ireland and other data-centre hubs"
+    },
+    "description": {
+     "original": "Power grids strained as the AI boom's electricity hunger collided with them — the cloud has a body, and the body needs feeding.",
+     "corrected": "In 2025 the electricity hunger of AI data centres strained grids in the US and Ireland, pushing up capacity prices and bills and prompting deals for new gas, renewable and nuclear power, including a Three Mile Island restart."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Year the Lights Flickered",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'grids strained' and 'prices spiking' are fair for PJM and Ireland; 'the year the lights flickered' is kept as image, though the AI boom did not cause blackouts (the April 2025 Iberian blackout had other causes, noted). 'Drank rivers of power' is kept as image. Its traveler watched from outside. Poem rewritten in a utility planner's voice. YAML pass: date annotated with 2025; region narrowed from 'Global' to the USA, Ireland and other data-centre regions; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Virginia utility planner: the windowless buildings in the fields, the queue of requests, the record auction, the reactor restarted, the household bill; the traveler removed.",
+  "original_sha256": "d691302b15b275f6f97f12022c9f114d9cafd71f68664f8bfa2d7a6435509f94",
+  "reviewed": "2026-12-11"
+ },
+ "4134": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2025 CE",
+     "corrected": "2025 CE (GSMA figures for 2024)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Sub-Saharan Africa"
+    },
+    "description": {
+     "original": "Cheap smartphones crossed 80% of sub-Saharan Africa — mobile money, market prices, school lessons, a century of wires leapfrogged.",
+     "corrected": "By 2024 smartphones made up about 54% of mobile connections in sub-Saharan Africa (GSMA), building on mobile money such as M-Pesa, though only about a quarter of people used mobile internet because of costs and skills."
+    }
+   },
+   "reason": "Date annotated with the GSMA year; region narrowed from 'Africa'; short description rewritten ('80% of sub-Saharan Africa' corrected to about 54% of connections, about a quarter of people online).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Africa's Phones Get Smarter",
+  "fit": "minor",
+  "notes": "Serves its era in spirit, but the original's 'cheap smartphones crossed 80% of sub-Saharan Africa' is wrong: smartphones were about 54% of mobile connections in 2024 and only about a quarter of people used mobile internet (GSMA); about 80% is a forecast for 2030. 'A century of wires leapfrogged' is kept as the leapfrogging view, with its critics. Its traveler watched from outside. Poem rewritten in a Nairobi trader's voice. YAML pass: date annotated with 2024 to 2025; region narrowed from 'Africa' to sub-Saharan Africa; short description rewritten.",
+  "check": [
+   "GSMA forecast of about 80% smartphone share of connections in sub-Saharan Africa by 2030: recheck the exact figure in the latest Mobile Economy Sub-Saharan Africa report."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Nairobi market trader with her first smartphone on instalments: the daily payments, the prices on the screen, her son's lessons, the bundles too dear, the neighbours still offline; the wrong 80% figure and the traveler removed.",
+  "original_sha256": "12b5475aeae3260f4792687896d02dd530696722f95c6c4f881ad60048d5e84c",
+  "reviewed": "2026-12-11"
+ },
+ "4135": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (6 to 22 February)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Milan, Cortina d'Ampezzo, Bormio, Livigno, Val di Fiemme and Anterselva, northern Italy"
+    },
+    "description": {
+     "original": "Milan and Cortina host the Winter Olympics — speed skaters, downhillers through the Tofane pines, winter's party in the beautiful mountains.",
+     "corrected": "From 6 to 22 February 2026 Milan and Cortina d'Ampezzo hosted the Winter Olympics across northern Italy; Norway topped the medal table, Klæbo won a record six golds and Italy won a record 30 medals."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Alpine Winter Games",
+  "fit": "minor",
+  "notes": "The original was written before the Games, as anticipation ('I can see it already'); it is now history and the poem has been rewritten in the past. 'Twenty years after Turin' is right. 'Downhillers through the Tofane pines' fits the women's races; the men raced at Bormio, noted. 'The country that invented the beautiful way to do everything' is removed as boast. Its traveler watched from outside. Poem rewritten in a volunteer's voice. YAML pass: date annotated with 6 to 22 February; region narrowed from 'Europe' to Milan, Cortina d'Ampezzo and other sites in northern Italy; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Cortina volunteer at the women's downhill: the cold dawn, the racers through the Tofane, grandparents who remembered 1956, the arguments over cost, the snow made by machine; the anticipatory 'I can see it already' and the boast removed.",
+  "original_sha256": "431118ddcb0b32514e81381a02df15154b4952098d39bf1291a52170535ce283",
+  "reviewed": "2026-12-11"
+ },
+ "4136": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (4 July)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Philadelphia, New York Harbor and across the USA"
+    },
+    "description": {
+     "original": "The United States celebrates 250 years — the declaration's argument still running, the experiment still arguing about its founding sentence.",
+     "corrected": "On 4 July 2026 the United States marked 250 years since the Declaration of Independence, with a time capsule buried in Philadelphia for 2276, a parade cancelled for extreme heat, and tall ships in New York Harbor."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "America at 250",
+  "fit": "minor",
+  "notes": "The original was written before the anniversary ('I walk the old streets in my mind'); it is now history and the poem has been rewritten with what happened: the heat, the cancelled parade, the time capsule, the storm. 'Still arguing about the founding sentence' is kept as the theme. Its traveler watched from outside. Poem rewritten in a teacher's voice. YAML pass: date annotated with 4 July; region narrowed from 'North America' to Philadelphia and across the USA; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a history teacher in the seven-hour line at Independence Hall: the heat, the capsule for 2276, Douglass's question, the storm and the midnight fireworks; the imagined walk replaced by the day as it happened.",
+  "original_sha256": "cd7f2adbd29ef018b8e176fa7c1c4526b60ed3c322213c424b3286e8d8e1e2bb",
+  "reviewed": "2026-12-11"
+ },
+ "4137": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (11 June to 19 July)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "USA, Mexico and Canada; final at East Rutherford, New Jersey"
+    },
+    "description": {
+     "original": "Forty-eight teams play across the US, Mexico, and Canada — 104 matches, sixteen cities, the biggest World Cup ever staged.",
+     "corrected": "From 11 June to 19 July 2026 the first 48-team World Cup was played across the USA, Mexico and Canada; Spain beat Argentina 1-0 after extra time in the New Jersey final before a record total attendance."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Biggest World Cup Ever",
+  "fit": "minor",
+  "notes": "The original was written before the tournament ('I can feel it coming'); it is now history and the poem has been rewritten with what happened, Spain beating Argentina in the final. Forty-eight teams, sixteen cities, three countries and 104 matches are right. 'From Dallas to Toronto' fits. Its traveler watched from outside. Poem rewritten in the voice of a Spanish-born cook. YAML pass: date annotated with 11 June to 19 July; region narrowed from 'North America' to the USA, Mexico and Canada, final in New Jersey; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a Spanish-born cook in New Jersey: the ticket prices, the bar full of Argentines, ninety goalless minutes, the extra-time goal, the call home; the anticipatory 'I can feel it coming' replaced by the final as it was played.",
+  "original_sha256": "d8ebaa2585db021bc34910161e944642b5e0a6e06b49b5e8b1c0e4fb7292f0ca",
+  "reviewed": "2026-12-11"
+ },
+ "4138": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, mainly richer and middle-income countries"
+    },
+    "description": {
+     "original": "Conversational AI becomes ordinary household help worldwide — grandparents adapting fastest, children never knowing the silence before.",
+     "corrected": "By 2026 talking to AI by voice had become routine for very many people, through Alexa+, Gemini, ChatGPT and others, bringing convenience along with concerns about errors, privacy and emotional reliance."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Year of the Talking Machines",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'ordinary household help worldwide' is broadly fair for rich and middle-income countries but overstated globally; 'grandparents adapting fastest' is not established by data and is softened to voice helping many older people. Lawsuits, hallucination and companionship concerns were missing and are added. Its traveler watched from outside. Poem rewritten in a grandmother's voice. YAML pass: date annotated with 2026; region narrowed from 'Global' to worldwide, mainly in richer countries; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a grandmother with poor eyesight: asking the speaker to read her letters, the wrong answer it once gave, saying thank you, the grandchildren who never knew silence; the unsupported 'grandparents adapt fastest' removed.",
+  "original_sha256": "fbcbd92725e99ca8c6756b5e9123ab000ff0ed8054ee61add651021ba66c09aa",
+  "reviewed": "2026-12-11"
+ },
+ "4139": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (1 to 10 April)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Around the Moon; launch from Kennedy Space Center, Florida; splashdown off San Diego, California"
+    },
+    "description": {
+     "original": "Artemis II carries four astronauts around the Moon — the farthest humans since 1972, Earthrise again for a new generation.",
+     "corrected": "From 1 to 10 April 2026 Artemis II flew Wiseman, Glover, Koch and Canada's Hansen around the Moon, the first crewed lunar voyage since 1972, reaching 252,756 miles from Earth, a new human distance record."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Four Astronauts Around the Moon",
+  "fit": "minor",
+  "notes": "The original was written before the flight ('I can see the launch already'); it is now history and the poem has been rewritten in the past with what happened. 'Ten days', 'the farthest humans since 1972' (in fact farther than any humans ever) and 'first crew to leave Earth orbit in over half a century' are right. 'The dress rehearsal for the landing' is updated: Artemis III became an Earth-orbit test, the landing moved to Artemis IV. Its traveler watched from outside. Poem rewritten in the voice of an older watcher. YAML pass: date annotated with 1 to 10 April; region narrowed from 'Space' to around the Moon, launch from Kennedy Space Center, Florida, splashdown off San Diego; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a woman who saw Apollo as a girl: the black-and-white television then, the launch now, the far side, the new distance record, the four faces at the hatch; the anticipatory 'I can see it already' replaced by the flight as it happened.",
+  "original_sha256": "30bf68a1d440129afd241bacea63ca10b30e7c8ac2fa7a9f20ed75f816d24b6e",
+  "reviewed": "2026-12-11"
+ },
+ "4140": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (World Malaria Report, 9 December)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Malaria-endemic countries, mainly sub-Saharan Africa"
+    },
+    "description": {
+     "original": "Vaccines and gene-drive mosquitoes push malaria deaths to historic lows — the red zones fading, humanity's oldest killer losing millennial ground.",
+     "corrected": "The WHO's December 2026 report found malaria deaths still about 634,000 in 2025 and the 2025 targets missed, even as more countries were certified malaria-free; gene-drive mosquitoes remained in the laboratory."
+    }
+   },
+   "reason": "Date annotated with the 9 December 2026 WHO report; region narrowed from 'Global'; short description rewritten (gene-drive mosquitoes were not released and deaths were not at historic lows).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Malaria Map Shrinks",
+  "fit": "misfit",
+  "notes": "Misfit as written: the original says vaccines and gene-drive mosquitoes pushed malaria deaths to historic lows in 2026. No gene-drive mosquitoes had been released, and deaths were about 634,000 in 2025 (WHO 2026), not at historic lows. The title is kept because the map of malaria-free countries did shrink (five certified in 2024-2025). Poem rewritten around the real December 2026 report. Its traveler watched from outside. YAML pass: date annotated with the 9 December 2026 report; region narrowed from 'Global' to malaria-endemic countries, mainly sub-Saharan Africa; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a programme officer reading the 2026 report: the new countries coloured free, the deaths that did not fall, the resistant parasite, the money withdrawn, the gene drives still in the lab; the false 'historic lows' and 'we're winning' removed.",
+  "original_sha256": "23d89d1ad001838e4f467f8f5b2ae05e63c75093f0a8012473a266b1075517f3",
+  "reviewed": "2026-12-11"
+ },
+ "4141": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (UN and Japanese counts, 2024 to 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide, led by Japan"
+    },
+    "description": {
+     "original": "Record numbers turn 100 as longevity gains spread — the centenarian club's membership exploding, a hundred years becoming a plan, not a miracle.",
+     "corrected": "Record numbers of people reached 100 in the mid-2020s, about 720,000 worldwide by UN estimates and nearly 100,000 in Japan, though the oldest age has not risen and some longevity records are disputed."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Centenarian Club Grows",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'record numbers turn 100' is right; 'membership exploding' is kept as fair image (about 720,000 worldwide in 2024, UN estimate). 'A hundred years becoming a plan, not a miracle' is softened: it remains rare, under one in ten thousand people. The blue-zone data dispute is added. Its traveler watched from outside. Poem rewritten in an Okinawan nurse's voice. YAML pass: date annotated with 2025 to 2026 counts; region narrowed from 'Global' to worldwide, led by Japan; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a care-home nurse in Okinawa: the silver cups in September, the women who outnumber the men, their plain advice, the doubtful records, the young who are fewer; the traveler removed.",
+  "original_sha256": "a4611af6b7702f22e1e3e16de065b257908439629d416da76272c9c3e2138d88",
+  "reviewed": "2026-12-11"
+ },
+ "4142": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (generator building begun in spring; site work from July 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Malaga, Chelan County, Washington, USA"
+    },
+    "description": {
+     "original": "The first commercial fusion plant breaks ground — from ignition to concrete, the thirty-years-away joke finally retiring.",
+     "corrected": "In 2026 Helion began building the generator hall of its Orion fusion plant in Washington state, intended to supply Microsoft; the company calls it the first fusion power plant, though fusion has not yet produced net electricity."
+    }
+   },
+   "reason": "Date annotated with spring 2026 (site work from July 2025); region narrowed from 'Global'; short description rewritten ('first commercial fusion plant' given as the company's claim; no net electricity yet).",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Fusion Clock Ticks",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original's 'first commercial fusion plant breaks ground' in 2026 is broadly right for Helion's Orion (site work from July 2025, generator building begun spring 2026), but 'first' is the company's claim and the plant has not shown net electricity. 'Ignition in '22' is right (NIF). 'The thirty-years-away joke finally retiring' is softened. Its traveler watched from outside. Poem rewritten in an excavator operator's voice. YAML pass: date annotated with spring 2026 (site work from July 2025); region narrowed from 'Global' to Malaga, Chelan County, Washington, USA; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an excavator operator digging the generator-building foundation: the river, the old dams and the Hanford story, the engineers' talk of the Sun, his doubts and hopes; the overconfident ending removed.",
+  "original_sha256": "8a080e1be339dec4799abef2e3e049fce982db0daa355e6564d0033fa5e10675",
+  "reviewed": "2026-12-11"
+ },
+ "4143": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2026 CE",
+     "corrected": "2026 CE (Delphi-2M published September 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Research centres in Britain, Germany and Denmark; clinics in the USA and elsewhere"
+    },
+    "description": {
+     "original": "AI begins spotting diseases years before symptoms — medicine's oldest dream, from treating the sick to warning the well.",
+     "corrected": "In 2025 to 2026 AI models such as Delphi-2M began estimating people's risk of over a thousand diseases years ahead, though experts stressed they give probabilities, not certainty, and were not yet ready for routine care."
+    }
+   },
+   "reason": "Date annotated with the exact day or span; region narrowed from the broad label; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Year Medicine Went Predictive",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original's 'AI begins spotting diseases years before symptoms' is fair for research (Delphi-2M, 2025) and some approved tools; 'it already knows' overstates, since such models give probabilities, not certainty, and most were not yet in routine care. Its traveler watched from outside. Poem rewritten in a family doctor's voice. YAML pass: date annotated with 2025 to 2026; region narrowed from 'Global' to research centres in Britain, Germany and Denmark and clinics in the USA and elsewhere; short description rewritten.",
+  "check": [
+   "2025 FDA authorisation of an AI five-year breast cancer risk tool from mammograms (Clairity Breast): recheck name and date before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a family doctor with an AI risk report: the probabilities on the screen, the patient's fear, the false alarm last month, what can and cannot be known; the overconfident 'it already knows' removed.",
+  "original_sha256": "97c0b03471efc9b2005d49ecc3e688455c98b46aff3950cd785cdf972bed6291",
+  "reviewed": "2026-12-11"
+ },
+ "4144": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2027 CE",
+     "corrected": "2027 CE (imagined; the first Artemis landing is planned for Artemis IV in 2028)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "The Moon's south polar region (imagined)"
+    },
+    "description": {
+     "original": "Artemis III lands and a woman's boot prints join Armstrong's in the lunar dust — half the human race finally seeing itself in the footprints.",
+     "corrected": "Imagined: the first woman walks on the Moon. As of December 2026 NASA plans Artemis III in 2027 as an Earth-orbit test, with the first Artemis landing, including the first woman, planned for Artemis IV in 2028."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The First Woman Walks the Moon",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original presents the first woman on the Moon in 2027 as seen ('I have seen this one already') and quotes 'words she says' heard 'in the future's echo'. As of 11 December 2026 Artemis III (2027) is an Earth-orbit test, and the first Artemis landing is planned for Artemis IV in 2028, so the year is a forecast that no longer matches NASA's plan; the entry's place in the list is kept and the poem is labelled 'Imagined.' Its traveler is removed. Poem rewritten as an imagined girl watching, with no invented quotation. YAML pass: date annotated as imagined, with the 2028 plan; region narrowed from 'Space' to the Moon's south polar region (imagined); short description rewritten as imagined.",
+  "check": [
+   "Recheck Artemis IV landing date and crew before publication; the 2028 plan may change."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined girl watching the landing with her grandmother, who remembers Apollo: no invented first words, no claimed vision of the future; labelled 'Imagined.'",
+  "original_sha256": "d6b40fc580f27deec95cfb28744895fe09177cd3493735d59bf8e28c79c3294a",
+  "reviewed": "2026-12-11"
+ },
+ "4145": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2027 CE",
+     "corrected": "2027 CE (imagined)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Quantum laboratories in the USA, Europe and China (imagined)"
+    },
+    "description": {
+     "original": "A quantum computer solves a useful chemistry problem no supercomputer could — the strange physics finally earning its keep, smelling like new medicine.",
+     "corrected": "Imagined: a quantum computer solves a useful chemistry problem beyond any supercomputer. As of December 2026 quantum advantage had been claimed only on specially chosen tasks, and those claims were contested."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Quantum Advantage Goes Practical",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says a quantum computer solved a useful chemistry problem in 2027 'in hours' and that 'I've watched this future arrive'. As of 11 December 2026 there are advantage claims only on specially chosen tasks (Google, October 2025), themselves challenged by a December 2026 classical preprint, and no accepted useful chemistry advantage. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined; region narrowed from 'Global' to quantum laboratories in the USA, Europe and China (imagined); short description rewritten as imagined.",
+  "check": [
+   "Recheck the December 2026 classical challenge to Google's Quantum Echoes result and any new advantage claims before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined chemist waiting on a quantum result: the cold machine, the error-corrected qubits, the classical check, the cautious joy; the claimed vision of the future removed and labelled 'Imagined.'",
+  "original_sha256": "ec1444e519708f17934b5b4967889b461b555ccccb80dae6d0a770d3bc07224b",
+  "reviewed": "2026-12-11"
+ },
+ "4146": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2027 CE",
+     "corrected": "2027 CE (imagined; large-scale African production targeted for about 2030 to 2040)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Senegal, Rwanda and South Africa (imagined)"
+    },
+    "description": {
+     "original": "Vaccine plants across Africa make routine shots close to home — sovereignty in a vial; next pandemic, Africa supplies instead of waiting.",
+     "corrected": "Imagined: African plants making routine vaccines at home. As of December 2026 Africa still imported almost all its vaccines, with plants in Senegal, Rwanda and South Africa being built or expanded toward a 2040 goal."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The African Vaccine Factory",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says plants across Africa make routine shots close to home in 2027 and that 'I've seen the clean rooms'. As of 11 December 2026 Africa still imports almost all its vaccines; Dakar makes yellow fever vaccine and its large new plant is targeted for about 2030; Kigali has not begun commercial production; Aspen does fill-and-finish. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined; region narrowed from 'Africa' to Senegal, Rwanda and South Africa (imagined); short description rewritten as imagined.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Dakar technician: the memory of waiting for Covid doses, the white suits, the first vials, the honest note that it is a beginning; labelled 'Imagined.'",
+  "original_sha256": "93f979b96156811daf3f5072fca4087fca04f4d481e21a6d8fa2496027d795c0",
+  "reviewed": "2026-12-11"
+ },
+ "4147": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2027 CE",
+     "corrected": "2027 CE (imagined for Europe; China passed half in 2025)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "China and Europe"
+    },
+    "description": {
+     "original": "Electric cars pass half of new sales in China and Europe — the combustion century ending not with a ban but with a better deal and a test drive.",
+     "corrected": "Imagined for Europe: electric cars pass half of new sales. China passed that mark in 2025 (about 55%, plug-in hybrids included), while Europe was near 30% in 2025 to 2026."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Electric Tipping Point",
+  "fit": "minor",
+  "notes": "Imagined future entry, half true already. The original says electric cars pass half of new sales in China and Europe in 2027. China passed half in 2025 (about 55%, IEA; plug-in hybrids included); Europe was about 28% in 2025 and 31% in early 2026, so half in Europe by 2027 is a forecast and unlikely on current trends. 'I've driven these future streets' and 'gas stations turning into cafés' are imagined. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined, with the real China 2025 share; region narrowed from 'Global' to China and Europe (imagined for Europe); short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined German petrol-station owner: fewer fill-ups, chargers in the car park, the Chinese cars, his father's pumps, the café; labelled 'Imagined.' and the 'future streets' traveler removed.",
+  "original_sha256": "7ae0bd2228fe6cf0fb97327fd8e7e1c1f89b86cc7b68ddca6111101ca4ad1150",
+  "reviewed": "2026-12-11"
+ },
+ "4148": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2027 CE",
+     "corrected": "2027 CE (imagined; first slowing drugs approved 2023 to 2024)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "USA, Europe and Japan (imagined)"
+    },
+    "description": {
+     "original": "New Alzheimer's drugs slow the disease enough to matter — one more Christmas of remembered names, one more good year; sometimes the gift is just more time.",
+     "corrected": "Imagined: Alzheimer's drugs that slow the disease enough to matter. As of December 2026 lecanemab and donanemab slowed decline modestly, with real risks and debated value, and newer drugs were still in trials."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Mind Held a Little Longer",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original presents drugs slowing Alzheimer's 'months becoming years' in 2027 as seen ('I've sat with the families in this future'). As of 11 December 2026 lecanemab and donanemab slow decline modestly (roughly a quarter to a third over 18 months in trials), with real risks and debated value; newer drugs are still in trials. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined, with the real 2023-2024 approvals; region narrowed from 'Global' to the USA, Europe and Japan (imagined); short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined husband caring for his wife: the diagnosis, the injections, the scans, the risk, the extra Christmas, honest that it is time not cure; labelled 'Imagined.' and the traveler removed.",
+  "original_sha256": "c6743e55e2ac675626435f1dfc034031c16450ef841f95e1aa74355c096cdd34",
+  "reviewed": "2026-12-11"
+ },
+ "4149": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2027 CE",
+     "corrected": "2027 CE (imagined; system built 2009 to 2026)"
+    },
+    "region": {
+     "original": "Asia",
+     "corrected": "India"
+    },
+    "description": {
+     "original": "India's digital rails make welfare fully paperless for a billion people — the farmer paid instantly, the middleman's cut gone, dignity at scale.",
+     "corrected": "Imagined: fully paperless welfare for a billion Indians. As of December 2026 Aadhaar, bank accounts and UPI already carried most payments, though exclusion and savings claims remained disputed."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Paperless Billion",
+  "fit": "minor",
+  "notes": "Imagined future entry, largely real already. The original says welfare becomes fully paperless for a billion people in 2027 and the 'middleman's cut, gone'. As of 11 December 2026 Aadhaar, Jan Dhan, UPI and Direct Benefit Transfer already carry most payments, but paper and offline processes remain, savings claims are disputed, and exclusion through failed authentication is documented. 'I've watched it work in the future' is imagined. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined, with the real system; region narrowed from 'Asia' to India; short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined widow in Jharkhand: the old ration shop and the middleman, the fingerprint that failed once, the pension arriving by message, her grandson's phone; labelled 'Imagined.' with exclusion kept in view.",
+  "original_sha256": "082924dd112aae4591627838aaad6d84282723c47b254ca40580fa24530a3f98",
+  "reviewed": "2026-12-11"
+ },
+ "4150": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2028 CE",
+     "corrected": "2028 CE (imagined; Games planned 14 to 30 July)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "Los Angeles, California, USA (imagined)"
+    },
+    "description": {
+     "original": "Air taxis ferry fans across the LA Olympics — quiet, electric, the Jetsons at last running on schedule above the crawling 405.",
+     "corrected": "Imagined: air taxis carrying fans at the Los Angeles 2028 Olympics. As of December 2026 Archer was the official air taxi provider and had flown a first test in Los Angeles, but certification was still pending."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "Los Angeles's Flying Games",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says air taxis ferried fans across the LA Olympics as seen ('I've ridden them in this future'). As of 11 December 2026 Archer is the official LA28 air taxi provider and has made a first test flight in Los Angeles, but certification is pending and passenger service is not assured; any service would carry mainly officials and some fans. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined, with the Games dates; region narrowed from 'North America' to Los Angeles, California, USA (imagined); short description rewritten.",
+  "check": [
+   "Recheck Archer's FAA certification status and LA28 air taxi plans before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Metro bus driver on the 405: the crawling lanes, the air taxi passing overhead with a few passengers, the crowded bus that actually carries the fans; labelled 'Imagined.' and the traveler removed.",
+  "original_sha256": "720ab80e11f773439e2c07b3281d6ead2ef344aa698e942f074d6f422ad7e71a",
+  "reviewed": "2026-12-11"
+ },
+ "4151": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2028 CE",
+     "corrected": "2028 CE (imagined; Gateway paused 24 March 2026)"
+    },
+    "region": {
+     "original": "Space",
+     "corrected": "Lunar orbit (imagined)"
+    },
+    "description": {
+     "original": "The Moon-orbiting Gateway station welcomes its first crew — modules from four continents, a porch light on for the long trip down.",
+     "corrected": "Imagined: the Lunar Gateway station welcomes its first crew. In March 2026 NASA paused Gateway in its current form to focus on a Moon surface base, so this future is unlikely as written."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with NASA's 24 March 2026 pause of Gateway; region narrowed from 'Space'; short description rewritten to begin 'Imagined:'.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Lunar Gateway Opens",
+  "fit": "minor",
+  "notes": "Imagined future entry, now unlikely. The original says the Gateway welcomed its first crew in 2028 as seen ('I've floated through it in the future's telling'). On 24 March 2026 NASA paused Gateway in its current form to focus on a Moon surface base, so this future is unlikely as written. 'Modules from four continents' is roughly right for the planned partners (North America, Europe, Asia). The poem is labelled 'Imagined.' and the traveler removed. Roger may wish to decide whether to keep, retitle or replace this entry. YAML pass: date annotated as imagined, with the March 2026 pause; region narrowed from 'Space' to lunar orbit (imagined); short description rewritten.",
+  "check": [
+   "Recheck what NASA and partners decide about Gateway hardware before publication; Roger may wish to retitle or replace this entry."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined engineer who built part of a Gateway module and imagines the first crew, while knowing the station has been paused; labelled 'Imagined.' and the traveler removed.",
+  "original_sha256": "e3fcd73d773e37a0b8a032f6d624cb8b7a2a43b2af6943dfbb716f25859d3a0f",
+  "reviewed": "2026-12-11"
+ },
+ "4152": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2028 CE",
+     "corrected": "2028 CE (imagined; Helion targets initial operations in 2028)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Malaga, Washington, USA (imagined)"
+    },
+    "description": {
+     "original": "A fusion company feeds steady power into a real grid — seawater for fuel, the star in a bottle finally paying the electric bill.",
+     "corrected": "Imagined: the first fusion plant sends steady power to a grid. As of December 2026 no fusion plant had produced net electricity; Helion's Orion targeted initial operations in 2028 and full power later."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The First Commercial Fusion Plant",
+  "fit": "minor",
+  "notes": "Imagined future entry. The original says a fusion company feeds steady power into a grid in 2028, with 'seawater for fuel', as seen ('I've seen the control room in this future'). As of 11 December 2026 no fusion plant has made net electricity; Helion's Orion targets initial operations in 2028 but full power no earlier than 2029-2030 by reports; 'seawater' is corrected (deuterium yes, but also tritium from lithium or helium-3). 'The age of burning things starts its long goodbye' is softened. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined, with Helion's targets; region narrowed from 'Global' to Malaga, Washington, USA (imagined); short description rewritten.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined control-room operator at the first grid connection: the pulses, the meter, the small number of megawatts, the doubts of the old physicists; 'seawater' corrected and labelled 'Imagined.'",
+  "original_sha256": "6046e975be13972dd4487f9d28b8060cab358143ca58f5a6ddcca0971e407d81",
+  "reviewed": "2026-12-11"
+ },
+ "4153": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "2028 CE",
+     "corrected": "2028 CE (imagined; no treaty agreed as of December 2026)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Worldwide; negotiations in Nairobi and Geneva (imagined)"
+    },
+    "description": {
+     "original": "The global plastics treaty takes effect — single-use begins to die, beaches cleaner, the disposable century unwinding one refill at a time.",
+     "corrected": "Imagined: a global plastics treaty takes effect. As of December 2026 no treaty had been agreed after failed talks in Busan (2024) and Geneva (2025), with a new session planned for 2027."
+    }
+   },
+   "reason": "Future entry: date annotated as imagined with the real status as of 11 December 2026; region narrowed; short description rewritten to begin 'Imagined:' and give the real status.",
+   "corrected": "2026-12-11",
+   "pass": "Batch 4114-4153 (delegated run)"
+  },
+  "title": "The Plastic Treaty Bites",
+  "fit": "minor",
+  "notes": "Imagined future entry, unlikely as dated. The original says the global plastics treaty takes effect in 2028 and beaches are cleaner, as seen ('I've walked the beaches of this future'). As of 11 December 2026 no treaty is agreed (Busan 2024 and Geneva 2025 failed; a new session is planned for Nairobi in early 2027), and ratification would take years after agreement. The poem is labelled 'Imagined.' and the traveler removed. YAML pass: date annotated as imagined, with the negotiation status; region narrowed from 'Global' to worldwide negotiations based in Nairobi and Geneva (imagined); short description rewritten.",
+  "check": [
+   "Recheck the outcome of the planned 2027 Nairobi session before publication."
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an imagined Kenyan beach cleaner: the sacks of bottles and flip-flops, the treaty on the radio, the slow change, the turtles; the claimed cleaner future softened and labelled 'Imagined.'",
+  "original_sha256": "f0caa10165b0277719a4e4436da2a1ea52cf13c5b1d4fc9d42949039d61edada",
+  "reviewed": "2026-12-11"
  }
 }
