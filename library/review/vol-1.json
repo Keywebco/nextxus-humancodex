@@ -1,0 +1,1142 @@
+{
+ "0044": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Kanapoi, south-west of Lake Turkana, Kenya"
+    },
+    "description": {
+     "original": "At an ancient lakeshore, creatures with arms for climbing and legs for walking leave their bones in the Kenyan mud.",
+     "corrected": "At Kanapoi in northern Kenya, about 4.2 million years ago, Australopithecus anamensis lived by a river delta; its shin bone shows upright walking while long arms kept climbing useful."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Lake Walkers",
+  "fit": "minor",
+  "notes": "Serves its era. The original's lakeshore, mixed climbing and walking build and burial in mud are right; its traveler watched from outside and 'the cold settling of the silt' and 'Kenyan mud' are loose. Poem rewritten as a third-person scene with no traveler, keeping the climbing-and-walking body and adding the river delta and ash dating. YAML pass: region narrowed to Kanapoi; short description rewritten to name the species and the finds.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a third-person scene at the Kanapoi river mouth: the delta, the reeds, the shin bone that carries weight on two legs, the long arms still good for climbing, burial in sand and silt and the 1995 naming; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 38882738998af31de8cf7e03553afa3d090e832760893d22ae702d50d311d772); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "bd623333314fd6278849ec740ecbff1b15fe1af9c935c6fff346af9ffbc6a8dd",
+  "reviewed": "2026-12-12"
+ },
+ "0045": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Kanapoi, south-west of Lake Turkana, Kenya"
+    },
+    "description": {
+     "original": "A fossil jaw with human-like teeth and an ape-like skull marks the oldest known upright walker.",
+     "corrected": "The Kanapoi jaw KNM-KP 29281, about 4.1 to 4.2 million years old, is the type fossil of Australopithecus anamensis: ape-like parallel tooth rows, big thick-enamelled molars. Older bipeds such as Ardipithecus exist."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "A Jaw in the Mud",
+  "fit": "minor",
+  "notes": "The original and its short description called this jaw the oldest known upright walker and gave it almost human, small teeth. Ardipithecus (about 4.4 million years) and probably Orrorin (about 6 million) are older bipeds, the walking evidence at Kanapoi is the tibia not the jaw, and anamensis molars are large and thick-enamelled. Poem rewritten to the jaw's real features; the traveler-excavator removed. YAML pass: region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Kanapoi type jaw KNM-KP 29281: parallel tooth rows, big thick-enamelled molars, a sizeable canine, the separate shin bone as the walking evidence, and older bipeds acknowledged; 'oldest known upright walker' and 'almost human, small teeth' corrected. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 eb881112cb1590e94eabd1a3507052146c4b7214d4ef572da5b9cc24b274ceb6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "571ae269afecf316d824281c4abc2fdd437ec6b7748ffe8849bbcd1e7f491449",
+  "reviewed": "2026-12-12"
+ },
+ "0046": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Asa Issie, Middle Awash, Afar, Ethiopia"
+    },
+    "description": {
+     "original": "New fossil legs show walking had already won — the stride is upright even while the fingers still hook branches.",
+     "corrected": "At Asa Issie in Ethiopia's Middle Awash, about 4.1 to 4.2 million years ago, Australopithecus anamensis left jaws, teeth, hand and leg bones in wooded country above the older Ardipithecus beds."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Middle Awash Striders",
+  "fit": "minor",
+  "notes": "Serves its era. An earlier version said walking had already won and the stride was heel down, toe off, the same as ours; no prints survive at this age and gait details are uncertain, and the finds include jaws, teeth and hand bones, not just legs. Poem rewritten without the traveler, keeping legs that bear weight and hands that still climb. YAML pass: region narrowed to Asa Issie; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a scene at Asa Issie: wooded valley, kudu and colobus, weight-bearing leg bones, hands still fit for branches, the Ardipithecus beds below; the unsupported 'heel down, toe off, the same as mine' and the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 87404f5aecf9059671b2b1740c5517a97e3e94dd1503ee5f2b1deebda9fbf291); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "787cf0af8d85c79e3423127cc50830cdd724783998c8d2d77c8da0821629c31e",
+  "reviewed": "2026-12-12"
+ },
+ "0047": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Turkana basin, northern Kenya (reconstruction)"
+    },
+    "description": {
+     "original": "The walkers still build sleeping nests in trees, safe from the night's hunters — walking by day, roosting by night.",
+     "corrected": "Reconstruction: early australopiths about 4 million years ago probably still slept in tree nests, as all living great apes do. No fossil nest exists; the inference rests on ape behaviour and climbing anatomy."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "Night Nests",
+  "fit": "minor",
+  "notes": "Serves its era as a reconstruction, but the original and its short description stated tree nesting as observed fact. No fossil nest is known; the inference comes from living great apes and climbing anatomy. Poem rewritten to say so within the poem, without the traveler. YAML pass: region broadened to the Turkana basin; short description rewritten to mark the scene as an inference.",
+  "check": [
+   "Body mass range for Australopithecus anamensis (thirty to fifty kilograms is a rough span from published estimates; the larger males may exceed it)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as an openly imagined scene based on living apes: branches bent into a platform, leopards and hyenas below, nesting close together; ends on the fact that no nest fossilises; the traveler and the stated-as-fact claim removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 7964ac14e6250f92d2032f349b75c4ec73879bff69d41f60cdb7f2f1b57e8dac); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ab679770cfecf6694e29aba51b74da47a02037251a4b9b6ac6c0632aea73f749",
+  "reviewed": "2026-12-12"
+ },
+ "0048": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Allia Bay, east side of Lake Turkana, Kenya"
+    },
+    "description": {
+     "original": "Foot bones built for distance show these creatures ranged the savanna on two legs for hours at a time.",
+     "corrected": "Allia Bay fossils, about 3.9 to 4 million years old, show Australopithecus anamensis walking by a forested river. No foot bones show long-distance travel; arched feet and long ranging came later."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Long Journeys",
+  "fit": "misfit",
+  "notes": "Misfit in the original: it gave these walkers 'foot bones built for distance', 'short toes, strong arches' and three-hour savanna treks. No anamensis foot bones of that kind are known; arched australopith feet are attested later (Laetoli about 3.66 million years, Hadar metatarsal about 3.2 million), and long-distance ranging is a Homo erectus story. Poem rewritten to modest daily rounds by the river, with the later developments named as later. YAML pass: region narrowed to Allia Bay; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Allia Bay evidence: daily rounds between river, fruit trees and roots, a modest range, two legs over open stretches; the invented 'foot bones built for distance', arches and three-hour treks removed and placed in their later periods; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 d0983b10bb1200358545add560ff676e616b90bce1a32aafebce75a7d3044c15); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d2900ed651ba913dba44b8c7c0c138a1af42b098636010bf5b08573f2b0c60bb",
+  "reviewed": "2026-12-12"
+ },
+ "0049": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "As one walker fades, its cousin Australopithecus afarensis spreads across East Africa with a longer, freer stride.",
+     "corrected": "Lucy's species, Australopithecus afarensis, appears in Ethiopia's Afar about 3.9 million years ago. Scholars disagree whether it slowly replaced anamensis or branched off and overlapped with it."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Passing of the Torch",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'one walker fades, its cousin spreads' and 'longer, freer stride' present one side of a live debate as settled. The 2019 MRD skull suggests anamensis and afarensis overlapped; others keep the gradual-change model. Poem rewritten to give both views and to drop the torch as a literal claim. YAML pass: region narrowed to the Afar; short description rewritten.",
+  "check": [
+   "Belohdelie frontal date and attribution (about 3.9 million years; attribution to afarensis is debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to show the anagenesis and overlap views: the Belohdelie forehead, the 2019 MRD skull, two kinds possibly sharing the Afar; the literal 'torch' and the 'longer, freer stride' claim softened; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 143e9cb8b8324bde7bb70c7097a37dad5abd82b6d58cf02770794ef30b39cef6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "be629e85891542b3e79a031e222309524a41e97d90921f2bc4045f0a7b0d85cd",
+  "reviewed": "2026-12-12"
+ },
+ "0050": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,800,000 BCE",
+     "corrected": "c. 3,660,000 BCE"
+    },
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Laetoli, northern Tanzania"
+    },
+    "description": {
+     "original": "A volcano dusts the Laetoli plain with fine ash — soon it will keep a record no hand ever wrote.",
+     "corrected": "About 3.66 million years ago a volcano, probably Sadiman, dusted Laetoli in thin layers of ash, wetted by rain; the Footprint Tuff kept tracks of hares, birds, antelope and, later found, hominins."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Plain of Ash",
+  "fit": "minor",
+  "notes": "Serves its era. The original's ash fall and 'a record no hand ever wrote' are right, but its date of about 3.8 million years sits earlier than the Footprint Tuff (about 3.66 million). Poem rewritten to the layered ash, rain showers and animal tracks without a traveler. YAML pass: date set to about 3,660,000 BCE; region narrowed; short description rewritten. Note: entries 0050 and 0052 to 0055 all concern the same ash unit.",
+  "check": [
+   "Sadiman as the source volcano (usual view; not certain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Footprint Tuff: thin ash falls over weeks, rain between falls, hares, guinea fowl, antelope and rhinos crossing, the plain becoming a page; date aligned with the tuff; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 6e9e615cd4f7cf8fae548636128c32648eaefb2f86d64ff3467bf5bc4db93aac); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e2f3e9ac87e8c4dda13d5926c4c534f88401b2696e7719dcc27155611658a117",
+  "reviewed": "2026-12-12"
+ },
+ "0051": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,750,000 BCE",
+     "corrected": "c. 3,800,000 to 3,000,000 BCE"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "A female's long, strong arm bones show mothers carried their young for years while walking the open plains.",
+     "corrected": "Lucy's kind had an in-line big toe, so infants could not cling with their feet and brain growth was slow; mothers, perhaps helped by others, likely carried young for years. No fossil arm proves it."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "A Mother's Arms",
+  "fit": "misfit",
+  "notes": "Misfit in the original: it cited a female's long, strong arm bones as proof that mothers carried young for years. No such specimen exists. The real case is indirect (an in-line big toe meant infants could not foot-grip; slow brain growth meant long dependence). Poem rewritten to that evidence and openly hedged; the traveler removed. YAML pass: date broadened to a span, region generalised to the Afar, short description corrected.",
+  "check": [
+   "Afarensis female stature and body mass (about 1.1 metres and about 30 kilograms are common textbook estimates; ranges vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the in-line big toe, the infant who cannot foot-grip, the slow brain growth shown by the Dikika child, the mother's arms and help from others; the invented 'female's long, strong arm bones' evidence removed; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 a866028fabf73c34ff864699f7c5357afbd83a57b359ad23b2d7f7db9905883f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a10e8cba08230812fb383d924576c65bc6d2fc47cb4768dc4006d9e2fa83ab0e",
+  "reviewed": "2026-12-12"
+ },
+ "0052": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,700,000 BCE",
+     "corrected": "c. 3,660,000 BCE"
+    },
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Laetoli Site G, northern Tanzania"
+    },
+    "description": {
+     "original": "Fresh volcanic ash covers the ground, and three australopithecines walk across it side by side, their footprints hardening into stone.",
+     "corrected": "About 3.66 million years ago, at least three upright hominins, probably Australopithecus afarensis, left two parallel trails in damp ash at Laetoli Site G, uncovered by Mary Leakey's team in 1978 and 1979."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Crossing at Laetoli",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'three side by side' simplifies two trails made by at least three walkers (G1 alone; G2 with G3 stepping in its prints). Poem rewritten without the traveler, keeping the damp ash and the parallel trails. YAML pass: date set to about 3,660,000 BCE, the Footprint Tuff date; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the two Site G trails: G1 alone, G2 and G3 in one line, damp ash, a steady pace, the 1978 discovery and later conservation; 'three side by side' corrected; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 10f89989dfbf7591883d7ca3fde1bbc35c8d7cd0342706cba994e6f3c993bc83); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ed6075242a7d626e35cbc06f67d0a0e1324629c4aa13f5989288d8c8815e88e6",
+  "reviewed": "2026-12-12"
+ },
+ "0053": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,700,000 BCE",
+     "corrected": "c. 3,660,000 BCE"
+    },
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Laetoli Site G, northern Tanzania"
+    },
+    "description": {
+     "original": "The tiniest prints step carefully inside the largest ones — a child walking in an adult's tracks.",
+     "corrected": "On Laetoli's eastern trail a middle-sized walker stepped in a larger one's prints; the smallest walker went alone on the parallel trail. Why one followed in the other's steps is unknown."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Smallest Footprints",
+  "fit": "misfit",
+  "notes": "Misfit in the original and its short description: they said the tiniest prints step inside the largest, a child in an adult's tracks. At Site G the smallest walker (G1) used a separate trail; the one stepping in the larger prints (G3) was intermediate, and family ties are unknown. Poem rewritten to the real trail without the traveler. YAML pass: date set to about 3,660,000 BCE; region narrowed; short description corrected. Title kept, now read as referring to the smallest walker on the other trail.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the real Site G pattern: G2 leading, G3 stepping in its prints, G1 the smallest on the other trail; the 'child in the adult's tracks' claim corrected and the family reading hedged; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 e50792362f08a1e91ff15d9925c20fd5ca06f671346a2d21448aad69a4be451e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "54f1e818bd52636d913b6d41f785b3d73f5371613afe571a9a663f980fc6d08c",
+  "reviewed": "2026-12-12"
+ },
+ "0054": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,680,000 BCE",
+     "corrected": "c. 3,660,000 BCE"
+    },
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Laetoli, northern Tanzania"
+    },
+    "description": {
+     "original": "Rain pocks the ash trail after the walkers pass — proof the footprints were fresh within hours, a single morning's journey.",
+     "corrected": "Raindrop pits in Laetoli's Footprint Tuff record showers between thin ash falls over days to weeks; damp ash held the hominin prints sharply, though the walk cannot be timed to one morning."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "Rain on the Trail",
+  "fit": "minor",
+  "notes": "Serves its era. The original overstated: rain pocks on the hominin trail as proof of a single morning. Raindrop impressions occur in the tuff layers and show a short wet season of ash falls; the walk cannot be timed to a morning. Poem rewritten to the layered ash and rain without the traveler. YAML pass: date set to about 3,660,000 BCE (the 3.68 million date implied a false sequence); region narrowed; short description corrected.",
+  "check": [
+   "Whether any raindrop impressions are documented directly on the Site G hominin prints (not reported in the sources consulted)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the thin ash layers and the rain between them, damp ash setting like cement, raindrop pits in the tuff, and an honest 'days to weeks' in place of 'a single morning'; the traveler removed. Replaces the October 2026 overlay poem in revised-1.json (SHA-256 7347e05fdf917f451c7f01a9b5fe26f3cd3a1627973f7ab3095e70d97675b6ba); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "444f0d08fe1b60be8171c2ef40be8bb0921bea70f97721e1eac804c45f745bb5",
+  "reviewed": "2026-12-12"
+ },
+ "0055": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Laetoli Site S, northern Tanzania"
+    },
+    "description": {
+     "original": "New trails appear beside the old: a second large walker and another small one — a whole family group crossing together.",
+     "corrected": "In 2015 a team dug up new prints at Laetoli Site S, in the same 3.66-million-year-old ash: a very large walker, S1, and a smaller one, S2. Whether they travelled with the Site G group is unknown."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Second Party",
+  "fit": "minor",
+  "notes": "Serves its era. The original's second large walker and small one are close to Site S (S1 large, S2 smaller), but 'a whole family group crossing together' is a hypothesis, not a finding. Poem rewritten without the traveler, giving the 2015 dig, the size difference and the doubt. YAML pass: region narrowed to Laetoli Site S; short description corrected.",
+  "check": [
+   "S1 stature estimate (about 165 cm in Masao et al. 2016; the method carries wide error)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Laetoli Site S: test pits in 2015, S1 tall and S2 smaller, the same northward direction as Site G, the family-group reading given as a guess, and the Site A re-study; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 029a1968c2012572ed23a8d93709a0a3aaffbf362208c9263d60aef6bbd9f019); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e2cf53af1f0831aa6794bdef0eaed56cb54986739747879d790bdba459b71219",
+  "reviewed": "2026-12-12"
+ },
+ "0056": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,600,000 BCE",
+     "corrected": "c. 3,670,000 BCE (disputed; flowstone dates suggest about 2,200,000 BCE)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Silberberg Grotto, Sterkfontein Caves, South Africa"
+    },
+    "description": {
+     "original": "In a limestone cave, the most complete ancient skeleton ever found lies in stone — a climber-walker who fell in long ago.",
+     "corrected": "Little Foot, StW 573, recognised from foot bones in 1994 and freed from rock over 20 years, is the most complete australopith skeleton known; its age, about 3.67 or about 2.2 million years, is disputed."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "Little Foot",
+  "fit": "minor",
+  "notes": "Serves its era. The original's limestone cave, completeness and fall are right; but its date of about 3.6 million years is one side of a sharp dispute (cosmogenic about 3.67 million against flowstone about 2.2 million), and 'most complete ancient skeleton ever' should be most complete australopith. Poem rewritten without the traveler, around the boxes, the lamp search and the twenty-year excavation. YAML pass: date annotated as disputed; region narrowed; short description corrected.",
+  "check": [
+   "Earliest uranium-lead flowstone date publication for StW 573 (Walker et al. 2006 Science, about 2.2 million years; refined by later work)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the 1994 boxes, the 1997 lamp search by Motsumi and Molefe, the twenty-year extraction, the climbing arms and walking legs, and the two competing dates; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 3a9ba06630d612df63daa743e21b9990efdd8c07aa5e004905e09a65238331e5); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "294bd784c5cb50ad15ad51087471ece996c29bc7abf1346310409f726de2b918",
+  "reviewed": "2026-12-12"
+ },
+ "0057": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,600,000 BCE",
+     "corrected": "c. 3,580,000 BCE"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Korsi Dora, Woranso-Mille, Afar, Ethiopia"
+    },
+    "description": {
+     "original": "Afarensis leaves a trail with a stride any human would recognize — heel, arch, push — in a body built like an ape.",
+     "corrected": "Kadanuumuu, Afar for big man, a 3.58-million-year-old Australopithecus afarensis skeleton from Woranso-Mille, has long legs and a human-like rib cage, showing a confident upright stride in Ethiopia."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Man-Stride",
+  "fit": "minor",
+  "notes": "Serves its era once the evidence is corrected: the original and its short description said afarensis left a stride trail in Ethiopia, but no afarensis trail is known there (the trails are at Laetoli, Tanzania). The real Ethiopian evidence of about this date is the Kadanuumuu skeleton. Poem rewritten around it, without the traveler. YAML pass: date set to about 3,580,000 BCE; region narrowed to Woranso-Mille; short description corrected.",
+  "check": [
+   "Kadanuumuu stature estimate (published estimates vary; not given in the entry)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Kadanuumuu skeleton: long legs, rib cage, human-like shoulder blade, Lucy's small size explained by sex and size, and the 'big man' name; the non-existent Ethiopian footprint trail corrected; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 01d6e9c1652aa2bcbbcc7c7b1ee2d612d08ff928317b62cf5688a65e0b2bf84b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "dea05eed8280a1cfd9f1fc68bf82066ae221f3a35e5a93630890e9453f09001d",
+  "reviewed": "2026-12-12"
+ },
+ "0058": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Lomekwi, West Turkana, Kenya"
+    },
+    "description": {
+     "original": "A crushed skull with a flat face and small teeth reveals a second kind of walker sharing the lakes and plains.",
+     "corrected": "A crushed 3.5-million-year-old skull found at Lomekwi in 1999, Kenyanthropus platyops, has a flat face and small teeth; scholars debate whether it is a second kind of hominin or a distorted afarensis."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Flat-Faced One",
+  "fit": "fits",
+  "notes": "Fits its era. The original's crushed skull, flat face and small teeth, and a second kind of walker are right, though the skull's distortion makes the new genus debated; the traveler watched from outside. Poem rewritten in the third person, adding the distortion debate. YAML pass: region narrowed to Lomekwi, West Turkana; short description notes the debate.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around KNM-WT 40000: Justus Erus's 1999 find, the flat face and small molars, the cracks filled with expanding rock, White's distortion argument and the digital reconstructions; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 e30f8b72267cb854ff12d4108fa69308133cceed7a35be198a449fad4a74c2f7); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a54469f60decabc121e2c662afd742990843194cd84a754175a3a91a0c3801de",
+  "reviewed": "2026-12-12"
+ },
+ "0059": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Laetoli of the East",
+     "corrected": "Neighbours at Woranso-Mille"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Burtele and Waytaleyta, Woranso-Mille, Afar, Ethiopia"
+    },
+    "description": {
+     "original": "New footprints in Afar ash confirm the two-legged walk had spread across the whole of East Africa.",
+     "corrected": "Australopithecus deyiremeda, named in 2015 from jaws 3.5 to 3.3 million years old at Woranso-Mille, lived near Lucy's kind and ate more woodland plants. No Afar footprints of this age are known."
+    }
+   },
+   "reason": "Title corrected (retitle); region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "Neighbours at Woranso-Mille",
+  "fit": "misfit",
+  "notes": "Misfit in the original and its short description: they described new footprints in Afar ash at about 3.47 million years. No such footprints are known. The real find of this date and place is Australopithecus deyiremeda (named 2015). Entry retitled from 'The Laetoli of the East' to 'Neighbours at Woranso-Mille' and poem rewritten around deyiremeda; the traveler removed. YAML pass: title, region and short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten and retitled around Australopithecus deyiremeda: the jaws of Burtele and Waytaleyta, the Afar name 'close relative', the woodland diet against afarensis's broader one, and the debate over the species; the non-existent Afar footprints removed; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 a929c1ebbb9a68117daebb933b48ce47e9f2227ceb13f4d8e0b7676f71ee6c8b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "401e60689d4d96725d3b0f9632eb22de678a1731c4b48235fe3fca6c25a40660",
+  "reviewed": "2026-12-12"
+ },
+ "0060": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Burtele, Woranso-Mille, Afar, Ethiopia"
+    },
+    "description": {
+     "original": "A fossil foot with a grasping big toe shows not every walker walked the same way — some still climbed as a way of life.",
+     "corrected": "The 3.4-million-year-old Burtele foot, found in 2009, has a grasping big toe; in 2025 it was attributed to Australopithecus deyiremeda, a walker that still climbed, living near Lucy's kind."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Burtele Foot",
+  "fit": "fits",
+  "notes": "Fits its era. The original's grasping big toe and continued climbing are right; it now needs the 2025 attribution to Australopithecus deyiremeda (by association in the same layers). Poem rewritten without the traveler, adding the 2009 find, the 2012 paper and the 2025 attribution. YAML pass: region narrowed; short description updated.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the 2009 Burtele foot: eight bones, the spreading big toe, push-off features, afarensis's arched foot nearby, and the 2025 attribution to deyiremeda; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 ee76efa50507333b03820c66e7d6e408af4a6c7c9ceb6806c4f559fb3e06f015); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7a38f061e5ba355ef2fb459d379ece32c215ef03f44f1a9602dfb8e1a81d8263",
+  "reviewed": "2026-12-12"
+ },
+ "0061": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,300,000 BCE",
+     "corrected": "c. 3,300,000 BCE (layer age; its link to the tools is disputed by some)"
+    },
+    "region": {
+     "original": "Kenya",
+     "corrected": "Lomekwi 3, West Turkana, Kenya"
+    },
+    "description": {
+     "original": "At Lomekwi, someone learns to smash rocks together to make sharp flakes — tools hundreds of thousands of years older than any we knew.",
+     "corrected": "At Lomekwi 3 in Kenya, found in 2011, hominins struck big cobbles on anvils for sharp flakes about 3.3 million years ago, before Homo; the maker is unknown and some dispute the dating context."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Stone Breakers",
+  "fit": "minor",
+  "notes": "Serves its era. The original's Lomekwi tools and their great age are right; but the dating context is disputed and the maker is unknown, and its traveler watched from outside. Poem rewritten without the traveler, adding the wrong turn of 2011, the anvil technique, the dispute and the unknown maker. YAML pass: date annotated with the dispute; region narrowed to Lomekwi 3; short description corrected.",
+  "check": [
+   "Sammy Lokorodi credited with spotting the first Lomekwi tools (reported in press accounts of 2015)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Lomekwi 3: the wrong turn of 9 July 2011, the big cores struck against anvils, the sharp flakes, the unknown maker, the dating dispute and the capuchin comparison; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 6f6ae5d8dd89d716be6e39bfe6bd7405c3b665ef1b5d5ad90b26e288dec80af5); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "57b37e8419b179f7ca2b62e5459544e2d52c097879becab1ec931a0b1f9c35dd",
+  "reviewed": "2026-12-12"
+ },
+ "0062": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,300,000 BCE",
+     "corrected": "c. 3,300,000 BCE (layer age; its link to the tools is disputed by some)"
+    },
+    "region": {
+     "original": "Kenya",
+     "corrected": "Lomekwi 3, West Turkana, Kenya"
+    },
+    "description": {
+     "original": "River-worn stones bear pounding pits: great cobbles used as hammers to crack open nuts and marrow bones.",
+     "corrected": "Lomekwi's heavy anvils and hammerstones, about 3.3 million years old, are battered from striking cores; their food use, nuts or marrow or other, is unknown because no food remains survive."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "Anvils of the River",
+  "fit": "minor",
+  "notes": "Serves its era. An earlier version said river-worn cobbles were used to crack nuts and marrow bones; no food remains survive at Lomekwi, so the purpose is unknown (nut-cracking and marrow are hypotheses). Poem rewritten without the traveler, giving the bipolar and passive-hammer methods and the open question. YAML pass: date annotated with the dispute; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Lomekwi anvils: bipolar and passive-hammer methods, the battering pits, chimpanzee nut-cracking as a comparison, and an honest 'we do not know what for'; nuts and marrow kept only as guesses; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 37f5eb23413de67a4817303d5e955121d4468ea59937260415a8109a08d70edb); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "31fd8b232e5a2d4406f5974eabdbff33c53041b8ca001211f022c35a9700f645",
+  "reviewed": "2026-12-12"
+ },
+ "0063": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,300,000 BCE",
+     "corrected": "c. 3,390,000 BCE"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Dikika, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "Cut marks on a fossil rib show sharp stones were already slicing meat from bone.",
+     "corrected": "Two bones from Dikika, about 3.39 million years old, bear marks some read as stone-tool cuts by Lucy's kind; others argue trampling made them. No tools were found with them."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Marked Rib",
+  "fit": "minor",
+  "notes": "Serves its era, with corrections: the original and its short description state as fact that sharp stones were already slicing meat; the Dikika marks (about 3.39 million years) are contested as possible trampling. Accuracy flag: corrected date is older than 0061 and 0062 (3.3 million), so this entry sits out of order in the list; order kept. Poem rewritten without the traveler. YAML pass: date set to about 3,390,000 BCE; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the two Dikika bones of 2009: a rib and a thigh bone, the grooves, the 2010 claim, the trampling counter-argument and no tools found; 'already slicing meat' made a debated claim; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 bdd9a36ea083238a50111ab3c3acc8c45482c519ab6730b9a95ddcaf080c8cb9); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "db2a28c0bc281f8bf9b2c9bca971240cd5fb87b4d9dfd5d731c0cce5d2826302",
+  "reviewed": "2026-12-12"
+ },
+ "0064": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,200,000 BCE",
+     "corrected": "c. 3,180,000 BCE"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Hadar, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "Dinkinesh — \"you are marvelous\" — a young female's half-complete skeleton rises from the Afar dust, the most famous ancestor of all.",
+     "corrected": "Found at Hadar on 24 November 1974, Lucy, Dinkinesh, about 40 percent of a small female Australopithecus afarensis about 3.18 million years old, showed upright walking long before big brains."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "Lucy",
+  "fit": "minor",
+  "notes": "Serves its era. The original's Dinkinesh, Afar dust and half-complete skeleton are close (about forty percent survives); 'the most famous ancestor of all' is right for fame, but ancestry is debated. Poem rewritten without the traveler, adding the 1974 find, the song, the spine and the debate on her death. YAML pass: date set to about 3,180,000 BCE; region narrowed to Hadar; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the 24 November 1974 find: Johanson and Gray on the A.L. 288 slope, the Beatles song in camp, Dinkinesh, the walking pelvis and climbing arms, the bent spine and the debated fall; 'half-complete' corrected to about forty percent; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 87ce6ae64a38182fb660e99354ef5afd5a2b9c9d45e1c251b8e9ba5f2e57d931); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4fe1881f4b694877f18cb9d8d1e5a66d22122b51f9febaaf3e66fe54794d799e",
+  "reviewed": "2026-12-12"
+ },
+ "0065": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 3,200,000 BCE",
+     "corrected": "c. 3,300,000 BCE"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Dikika, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "A three-year-old's skeleton, found nearby, shows the new species grew up fast and climbed well.",
+     "corrected": "Selam, a 2-to-3-year-old Australopithecus afarensis found at Dikika in 2000, about 3.3 million years old, had climbing shoulders and walking legs, and her slow brain growth points to a long childhood."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Little One",
+  "fit": "minor",
+  "notes": "Serves its era with corrections: the original said the species grew up fast; the 2020 brain study found slow brain growth and a long childhood. Accuracy flag: Selam is about 3.3 million years old, older than Lucy (0064), so the corrected date places this entry out of order; order kept. Poem rewritten without the traveler. YAML pass: date set to about 3,300,000 BCE; region narrowed to Dikika; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Selam: the face in the sandstone on 10 December 2000, the long cleaning, the hyoid, the climbing shoulders and the slow brain growth; 'grew up fast' corrected; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 98a5bbcbdaeff211483eb3646478b07991895971d087f460fc0c45d3889baac7); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "905aab2a05381ead14300aefd6c2e95fd3f87d5c97064d44cce9b7ec2afc7abd",
+  "reviewed": "2026-12-12"
+ },
+ "0066": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "A Scar on the Bone",
+     "corrected": "The First Family"
+    },
+    "date": {
+     "original": "c. 3,150,000 BCE",
+     "corrected": "c. 3,200,000 BCE"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Hadar locality A.L. 333, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "A healed break in an arm bone tells of someone who was cared for — the injured one lived long enough to mend.",
+     "corrected": "At Hadar's A.L. 333, found in 1975, at least 17 Australopithecus afarensis of all ages lay buried about 3.2 million years ago; whether they died together, as in a flood, is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Family",
+  "fit": "misfit",
+  "notes": "Misfit in the original and its short description: they described a healed arm-bone break proving care. No such afarensis specimen is known; the earliest strong evidence of care is much later (Dmanisi D3444, about 1.8 million years). Entry retitled from 'A Scar on the Bone' to 'The First Family', the real Hadar find of about 3.2 million years, and poem rewritten around it, without the traveler. YAML pass: title, date (about 3,200,000 BCE), region and short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten and retitled around A.L. 333, the First Family: Michael Bush's 1975 find, at least seventeen individuals of all ages, the flood idea and Behrensmeyer's quieter burial; the invented healed fracture and care claim removed; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 b7c05f9cd20becddfab45996c82bee77b97f509002ce74128ef3f88e06c1dbab); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b45f04b1a88653d0624d8c6f8bcae32cc26ed794f3617e3d95478d843facc124",
+  "reviewed": "2026-12-12"
+ },
+ "0067": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Golden Jaw",
+     "corrected": "The Hadar Skull"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Hadar locality A.L. 444, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "A jawbone with human-like teeth appears in the Afar — the earliest whisper of our own genus, Homo.",
+     "corrected": "A.L. 444-2, a 3-million-year-old skull found at Hadar in 1992, was the first nearly complete Australopithecus afarensis skull, showing one variable species that changed little over about 900,000 years."
+    }
+   },
+   "reason": "Title corrected (retitle); region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Hadar Skull",
+  "fit": "misfit",
+  "notes": "Misfit in the original and its short description: they placed a Homo-like jaw, 'the earliest whisper of our own genus', in the Afar at about 3 million years, duplicating and misdating entry 0070 (Ledi-Geraru, about 2.8 million). The real Hadar find of this date is the afarensis skull A.L. 444-2. Entry retitled from 'The Golden Jaw' to 'The Hadar Skull' and poem rewritten around it, without the traveler. YAML pass: title, region and short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten and retitled around A.L. 444-2: the 1992 find, the large male skull, one variable species, stasis over nine hundred thousand years; the misdated 'earliest Homo' jaw removed and left to entry 0070; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 fa9e908ead984fe676fa5082e8e22936332baa29d79de370836706922a6afa9d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b4d725a8b4de5f9877d65b8f21d657d5b3cc9898cabfa738993f7b40cc4ed0a3",
+  "reviewed": "2026-12-12"
+ },
+ "0068": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,900,000 BCE",
+     "corrected": "c. 2,900,000 BCE (disputed; estimates for Member 4 range from about 3,700,000 to about 2,000,000 BCE)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Sterkfontein Caves, Cradle of Humankind, South Africa"
+    },
+    "description": {
+     "original": "Sterkfontein's limestone shafts gather the bones of walkers who slipped into the dark and never climbed out.",
+     "corrected": "Sterkfontein's shafts gathered bones of australopiths that fell or were carried in by leopards; its Member 4 holds more Australopithecus fossils than any other site, its age disputed from about 3.7 to 2 million years."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Cave of Falling Bones",
+  "fit": "minor",
+  "notes": "Serves its era. The original's limestone shafts and falling walkers are right; it omitted predators bringing bones in, and its date of about 2.9 million years sits within a live dispute (about 2.1 to 2.6 million by flowstone and fauna; about 3.4 to 3.7 million by cosmogenic dating). Poem rewritten without the traveler, adding the leopards and the dating dispute. YAML pass: date annotated as disputed; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Sterkfontein's shafts, the debris cones and breccia, leopards feeding in trees over the openings, Broom's 1936 skull and the two competing clocks; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 cfeb74841ed796469f27b12966343ac9f065dc3c92093ec40b456e07c1e4b3e8); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3bc681212fc1e20d71531f4a1887de926648fcb6385107d8ed903058eee0fc73",
+  "reviewed": "2026-12-12"
+ },
+ "0069": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,800,000 BCE",
+     "corrected": "c. 2,800,000 BCE (uncertain; estimates mostly about 3,000,000 to 2,500,000 BCE)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Buxton limeworks, Taung, North West Province, South Africa"
+    },
+    "description": {
+     "original": "A child's skull with a brain cast shaped like a human baby's proves the small-headed walkers stood upright.",
+     "corrected": "The Taung Child skull, given to Raymond Dart in 1924 and named Australopithecus africanus in 1925, showed upright posture by its spinal opening; doubted for two decades, it was probably killed by an eagle."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Taung Child",
+  "fit": "minor",
+  "notes": "Serves its era. The original's child skull, brain cast and upright posture are right in outline, but the upright evidence came mainly from the forward foramen magnum, Dart's brain-cast reading is disputed, and the date (about 2.8 million years) is uncertain. Poem rewritten without the traveler, adding the twenty years of doubt, Piltdown and the eagle. YAML pass: date annotated as uncertain; region narrowed to Taung; short description corrected.",
+  "check": [
+   "Taung Child age at death (about three years by older estimates; some later dental studies suggest slightly older or younger)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the 1924 limeworks block, Dart's knitting-needle cleaning, the brain cast and the foramen magnum, the twenty years of rejection, Piltdown and the eagle's talons; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 0575bec5fb3feed6d4fa2db8f3d0cddf896e4d66b873c3599ec140c7535cf697); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4761abe8d69772010e3d75b65378b405fdd12391149dc0fe9f53df2e0044137a",
+  "reviewed": "2026-12-12"
+ },
+ "0070": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,800,000 BCE",
+     "corrected": "c. 2,800,000 BCE (about 2.80 to 2.75 million years ago)"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Ledi-Geraru, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "A single jawbone in the Afar desert — the oldest fossil of the genus Homo — with teeth between ape and human.",
+     "corrected": "LD 350-1, a half jaw found at Ledi-Geraru in 2013 and about 2.8 million years old, is the oldest known fossil assigned to Homo; 2025 finds there show Homo living near an unnamed Australopithecus."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Lonely Jaw",
+  "fit": "fits",
+  "notes": "Fits its era. The original's single Afar jaw, oldest Homo and teeth between ape and human are right; its traveler watched from outside. Poem rewritten in the third person, adding the 2013 find, the date and the 2025 teeth that make the jaw less lonely. YAML pass: date annotated; region narrowed to Ledi-Geraru; short description sharpened.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around LD 350-1: Chalachew Seyoum's find on 29 January 2013, the five teeth, slim molars and primitive chin, the oldest Homo, and the 2025 teeth of Homo and an unnamed Australopithecus nearby; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 a44085aa41fd40e486bdfa2aa843dc658e56c0ccb89abc813523543c0e2037e1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "98bc303fba8d5cf877e281d94703a9515f5e489e73f0f15b5e005dc116dc9857",
+  "reviewed": "2026-12-12"
+ },
+ "0071": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Tanzania",
+     "corrected": "East Africa: Gona and Ledi-Geraru, Ethiopia, and Nyayanga, Kenya (tradition named for Olduvai Gorge, Tanzania)"
+    },
+    "description": {
+     "original": "At Olduvai Gorge, hammerstones knock sharp flakes from river pebbles — the first great tool tradition of humankind.",
+     "corrected": "The Oldowan, named for Olduvai Gorge, flaked sharp edges from cobbles with hammerstones; its oldest tools, about 2.6 million years, are in Ethiopia and Kenya, while Olduvai's own are about 2 million."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Oldowan Choppers",
+  "fit": "misfit",
+  "notes": "Misfit in the original and its short description: they placed hammerstone flaking at Olduvai Gorge about 2.6 million years ago. Olduvai's oldest Oldowan tools are about 2 million years old; the oldest Oldowan is at Gona and Ledi-Geraru (about 2.6 million) and Nyayanga (about 2.9 to 2.6 million). Poem rewritten to the named-for-Olduvai, begun-elsewhere story, without the traveler. YAML pass: region corrected; short description corrected; date kept.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Oldowan tradition: cobble, hammerstone and flake, the Leakeys' naming at Olduvai, the oldest sites at Gona, Ledi-Geraru and Nyayanga, Toth's experiments and the debated makers; the false 2.6-million-year Olduvai date and the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 24585a33bcb3f965e999322b7cc18f140f74048e2208f2c1ba03f7e547991cab); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b6fb846bbe6a71b78f77154041212d30395c433449d2a91de40acbe1053e2b2e",
+  "reviewed": "2026-12-12"
+ },
+ "0072": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,600,000 BCE",
+     "corrected": "c. 2,600,000 BCE (Nyayanga site range about 3,030,000 to 2,580,000 BCE; excavators prefer about 2,900,000)"
+    },
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Nyayanga, Homa Peninsula, Lake Victoria, Kenya"
+    },
+    "description": {
+     "original": "Animal bones scattered with cut-marked flakes mark a place where early hands learned to take meat from carcasses.",
+     "corrected": "At Nyayanga by Lake Victoria, between about 3 and 2.6 million years ago, hominins butchered hippos with Oldowan flakes; Paranthropus teeth lay with the tools. No Olduvai site is this old."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Butcher's Floor",
+  "fit": "misfit",
+  "notes": "Misfit in the original: it placed a butchery floor at Olduvai Gorge, Tanzania, about 2.6 million years ago. Olduvai's oldest Oldowan sites are about 2 million years old. The real butchery site of this age is Nyayanga, Kenya (about 3.03 to 2.58 million years). Poem rewritten around Nyayanga, without the traveler. YAML pass: date annotated with the Nyayanga range; region corrected to Kenya; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Nyayanga: hippo bones with cut marks, about three hundred and thirty flakes and cores, plant and meat wear, two Paranthropus molars, killed-or-found unknown; the false Olduvai setting and the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 8f171053f7026090d84ae9aa2c5dd3b474bd54e2e600b1996e4cc446dc74af3c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7de9fc321f488cfcf19dbb1d31edaff1ea816c55fa0c72f94ba2e9bde626b712",
+  "reviewed": "2026-12-12"
+ },
+ "0073": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Kada Gona, Gona, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "Fresh sharp edges at Kada Gona show tool-making spreading up the Rift Valley, hand to hand.",
+     "corrected": "At Kada Gona, Ethiopia, about 2.6 to 2.5 million years ago, toolmakers chose fine trachyte cobbles and struck skilled Oldowan flakes, among the oldest known; who made them is unknown."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Kada Gona Flakes",
+  "fit": "fits",
+  "notes": "Fits its era. The original's sharp edges at Kada Gona about 2.55 million years ago are right; 'spreading up the Rift Valley, hand to hand' is speculation, and its traveler watched from outside. Poem rewritten in the third person around stone choice and skill. YAML pass: region narrowed; short description sharpened.",
+  "check": [
+   "Proportion of trachyte among Kada Gona raw materials (trachyte is reported as the most common; exact share not given here)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Kada Gona: choosing trachyte from the river gravel, controlled strikes, hundreds of flakes, no maker found, and a garhi skull at Bouri as a possible neighbour; 'hand to hand up the Rift' made a guess; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 3b43b9497c12447ade4beb09332e9db2bcf55bb89e969182e22109bf087ef23c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a21298951becd8d30cf5c84e322d40e90ac83fb62633943045ae76e07facff68",
+  "reviewed": "2026-12-12"
+ },
+ "0074": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "West Turkana, Kenya"
+    },
+    "description": {
+     "original": "In the south, a heavy-jawed cousin grinds tough roots and nuts with massive chewing teeth.",
+     "corrected": "The Black Skull, KNM-WT 17000, found west of Lake Turkana in 1985 and about 2.5 million years old, is Paranthropus aethiopicus, the earliest robust hominin; its kind chewed tough plants more than nuts."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Nutcrackers",
+  "fit": "misfit",
+  "notes": "Misfit in the original: it placed a heavy-jawed robust hominin in South Africa about 2.5 million years ago; Paranthropus robustus appears there only about 2 million years ago. The robust hominin of this date is Paranthropus aethiopicus in Kenya and Ethiopia (Black Skull). Diet also corrected: isotopes and microwear show grasses and sedges rather than nuts. Poem rewritten without the traveler. YAML pass: region corrected to West Turkana; short description corrected. Title kept as the familiar nickname of the robust line.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around the Black Skull of 1985: manganese-black bone, the dished face and great crest, small braincase, the Nutcracker nickname, and isotopes showing grasses and sedges, not nuts; region moved from South Africa to Kenya; the traveler removed. Replaces the October 2026 overlay poem in revised-1b.json (SHA-256 4eea972393b059027c7f5150bd2ff00a0bca661eb51d02a8ae22416e22bb4a1a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "141d5d65d7063036e009c0821cecde38b7b2904a232ef39662d537812b7415a0",
+  "reviewed": "2026-12-12"
+ },
+ "0075": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,450,000 BCE",
+     "corrected": "c. 2,450,000 BCE (faunal estimate, about 2,500,000 to 2,300,000 BCE)"
+    },
+    "region": {
+     "original": "Malawi",
+     "corrected": "Uraha, Chiwondo Beds, northern Malawi"
+    },
+    "description": {
+     "original": "A jawbone found far to the south proves the tool-bearers were spreading beyond the Rift.",
+     "corrected": "The Uraha jaw, UR 501, found in northern Malawi in 1991 and about 2.5 to 2.3 million years old by faunal estimate, is an early Homo far south of the Rift; no tools were found with it."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Southern Frontier",
+  "fit": "minor",
+  "notes": "Serves its era. The original's southern jaw is right, but no tools were found with it ('tool-bearers' is unsupported) and its date is a faunal estimate. Poem rewritten without the traveler, adding the corridor idea, the dating method and the robust neighbour at Malema. YAML pass: date annotated as an estimate; region narrowed to Uraha; short description corrected.",
+  "check": [
+   "Tyson Msiska's role in the UR 501 find (reported as the finder in some accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around UR 501: the Chiwondo Beds by Lake Malawi, a large-toothed early Homo, a date read from pigs and elephants, the corridor idea and the Paranthropus jaw at Malema; 'tool-bearers' removed; the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 a3377dee40e2b82fb2f265510f53ddc751e63aa8e01c631563c4e263365a89d4); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c7a06d1a1c4359122f5e52ccfba971dc9ecd7609f38bd5b910d4a98708495b7c",
+  "reviewed": "2026-12-12"
+ },
+ "0076": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,400,000 BCE",
+     "corrected": "c. 2,330,000 BCE"
+    },
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Hadar locality A.L. 666, Afar region, Ethiopia"
+    },
+    "description": {
+     "original": "A new, larger-brained fossil — Homo habilis — has hands built for gripping stone tools.",
+     "corrected": "At Hadar in 1994 an upper jaw, A.L. 666-1, about 2.33 million years old and like Homo habilis, lay with Oldowan tools; habilis itself was named in 1964 from Olduvai fossils about 1.8 million years old."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Handy Man",
+  "fit": "misfit",
+  "notes": "Misfit in the original: it placed Homo habilis, with hands built for stone tools, at Olduvai about 2.4 million years ago. The Olduvai habilis fossils (OH 7, named 1964) are about 1.8 million years old; the oldest fossil linked to habilis of about this date is A.L. 666-1 at Hadar, Ethiopia (about 2.33 million), found with Oldowan tools. Poem rewritten around both, without the traveler. YAML pass: date set to about 2,330,000 BCE; region corrected to Hadar; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around A.L. 666-1 at Hadar with its Oldowan tools, and the 1964 naming of habilis from OH 7 at Olduvai: grip, brain size and the old idea that tools made us human; misplaced Olduvai date and the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 27445c3032ecffdbaf81eab7795eceb0aca7f0bc52d29402c8e7f57bfe43048f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5158cecd7128bc1f2067bc5410e9026caf5b81620eed23a4f7263ac2a3c46162",
+  "reviewed": "2026-12-12"
+ },
+ "0077": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,330,000 BCE",
+     "corrected": "c. 1,840,000 BCE"
+    },
+    "region": {
+     "original": "Tanzania",
+     "corrected": "FLK Zinjanthropus, Olduvai Gorge, Tanzania"
+    },
+    "description": {
+     "original": "Cut-marked bones beside habilis remains show the handy man ate meat often, taken from lion kills.",
+     "corrected": "At FLK Zinjanthropus in Olduvai Gorge, about 1.84 million years old, cut and cracked antelope bones lay with thousands of tools; scholars debate whether its butchers hunted, chased off lions or scavenged."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Skilled Scavenger",
+  "fit": "misfit",
+  "notes": "Misfit in the original: it placed cut-marked bones beside habilis at Olduvai about 2.33 million years ago, taken from lion kills. Olduvai's sites are no older than about 2 million years; the classic case is FLK Zinjanthropus at about 1.84 million, and lion-kill scavenging is one side of a live debate. Accuracy flag: the corrected date sits out of list order (after entries of 2.3 to 1.9 million). Poem rewritten without the traveler. YAML pass: date set to about 1,840,000 BCE; region narrowed; short description corrected.",
+  "check": [
+   "Artefact and bone counts at FLK Zinjanthropus (about 2,500 artefacts is the usual round figure; bone fragment counts vary by study)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around FLK Zinjanthropus: Mary Leakey's 1959 skull, the bone and stone floor, the Binford, Bunn, Blumenschine and Domínguez-Rodrigo positions, and two candidate butchers; misplaced 2.33-million-year date and the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 6e65cd52f7dbe7ddb3502d234373b09c341f23f37259bb20fa3d2e1f87d097ca); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "fd6cc1ddaf03af18f9b00e2686ccc4c0bea5a6a0c6d82db683275588910d95e0",
+  "reviewed": "2026-12-12"
+ },
+ "0078": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Lokalalei 2C, West Turkana, Kenya"
+    },
+    "description": {
+     "original": "A scatter of cores and flakes marks a place where stones were knapped again and again — an open-air tool workshop.",
+     "corrected": "At Lokalalei 2C in West Turkana, about 2.34 million years ago, knappers struck long series of flakes from single cobbles; refitting the pieces shows skilled, sustained work."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Workshop Floor",
+  "fit": "fits",
+  "notes": "Fits its era. The original's workshop of repeated knapping is right; it can be made exact (Lokalalei 2C, about 2.34 million years, refits of long flake series), and its traveler watched from outside. Poem rewritten in the third person around the refits. YAML pass: region narrowed to Lokalalei 2C; short description sharpened.",
+  "check": [
+   "Total artefact count at Lokalalei 2C (more than 2,000 reported; refitting groups listed in Roche et al. 1999)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Lokalalei 2C: gravel-bar cobbles, long flake series from single cores, the refit puzzle that rebuilds each decision, and cruder Lokalalei 1 nearby; the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 ae2755f44113cae9c6fe21f8ea48f3bc35a796490d407cf701880636384ac4be); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f05423e79410d74ce91fc716ae54457a96cc802f4927b66dff6fa05a0e0b6071",
+  "reviewed": "2026-12-12"
+ },
+ "0079": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 2,000,000 BCE",
+     "corrected": "c. 2,000,000 BCE (disputed; Member 4 dated by some to about 3,400,000 to 3,700,000 BCE)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Sterkfontein Caves, Cradle of Humankind, South Africa"
+    },
+    "description": {
+     "original": "A nearly perfect skull of Australopithecus africanus — \"Mrs. Ples\" — smiles out of the Sterkfontein limestone.",
+     "corrected": "Mrs Ples, Sts 5, blasted from Sterkfontein on 18 April 1947, is the most complete Australopithecus africanus skull, without teeth or jaw; its sex and its age, about 2 or about 3.5 million years, are disputed."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "Mrs. Ples",
+  "fit": "minor",
+  "notes": "Serves its era. The original's 'nearly perfect skull' is close, but it lacks teeth and jaw (so no smile), its sex is debated, and its date of about 2 million years is one side of a live dispute (about 2.0 to 2.05 million against Member 4 at about 3.4 to 3.7 million). Poem rewritten without the traveler. YAML pass: date annotated as disputed; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Sts 5: the 18 April 1947 blast, the skull split in two, no teeth and no jaw, the 'Mr Ples' question and the two competing clocks; 'smiles' corrected; the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 f32b776fa63442fe145cf88626b700e38629b7846102628fdf5049f3d9ffecae); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "38df2dff5356b30352e9c12ae32cf61df3748c2e09e0cc21f95647d096bf7361",
+  "reviewed": "2026-12-12"
+ },
+ "0080": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Malapa, Cradle of Humankind, South Africa"
+    },
+    "description": {
+     "original": "A new small-brained species with long arms and human-like hands climbs and walks at once.",
+     "corrected": "At Malapa in 2008, nine-year-old Matthew Berger found the first bone of Australopithecus sediba, about 1.977 million years old: small brain, long arms, a near-human hand. Its place as a Homo ancestor is debated."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Spring Child",
+  "fit": "fits",
+  "notes": "Fits its era. The original's small-brained new species with long arms and human-like hands is right; its date of about 1.98 million years matches (1.977 million); its traveler watched from outside. Poem rewritten in the third person around the 2008 find, the name and the debate over ancestry. YAML pass: region narrowed to Malapa; short description sharpened.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Malapa: Matthew Berger's find of 15 August 2008, the juvenile Karabo and the adult female, the Sesotho 'spring', the mosaic body, the precise date and the debate over ancestry; the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 05c598b850b550067254163cb4515d261865143f006a2e8d7472502533c7629c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c50f5e3d187671ecc0538a2f3a9cf4562e317660d9eb99da93618663c220a859",
+  "reviewed": "2026-12-12"
+ },
+ "0081": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 1,900,000 BCE",
+     "corrected": "c. 1,900,000 BCE (earliest Homo erectus disputed; Drimolen, South Africa, about 2,040,000 to 1,950,000 BCE)"
+    },
+    "region": {
+     "original": "Kenya",
+     "corrected": "Koobi Fora and West Turkana, Kenya"
+    },
+    "description": {
+     "original": "A tall, long-legged new human — Homo erectus — appears in Africa, built to run and to wander.",
+     "corrected": "Homo erectus, tall and long-legged with a bigger brain, appears in Kenya about 1.9 million years ago; a Drimolen skull may make South Africa earlier. Whether it was built to run is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Rise of Erectus",
+  "fit": "minor",
+  "notes": "Serves its era. The original's tall, long-legged new human in Africa about 1.9 million years ago is right; 'built to run' is one side of a debate, and the earliest erectus may be South African (Drimolen, about 2.04 to 1.95 million). Poem rewritten without the traveler, giving the Kenyan fossils, the running idea and the Drimolen child. YAML pass: date annotated with the dispute; region narrowed to Koobi Fora; short description corrected.",
+  "check": [
+   "Late survival of Homo erectus at Ngandong, Java (about 117,000 to 108,000 years ago, Rizal et al. 2020)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Homo erectus: KNM-ER 2598 and 3733, the Turkana Boy, long legs and the endurance-running debate, the Drimolen child as a rival earliest find, and the journey out of Africa; the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 b2f3754fc92b1f26f27d67aee434302ac1f2648288507552f5c50daf81860325); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0eac492fb8496f53787c5b23bd8ae5f75cf89f366865c525275dc0b23b1e8f87",
+  "reviewed": "2026-12-12"
+ },
+ "0082": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 1,850,000 BCE",
+     "corrected": "c. 2,000,000 BCE"
+    },
+    "region": {
+     "original": "Kenya",
+     "corrected": "Kanjera South, Homa Peninsula, Lake Victoria, Kenya"
+    },
+    "description": {
+     "original": "Stone flakes at Kanjera show erectus kin butchering whole antelope, working together to carry the meat.",
+     "corrected": "At Kanjera South by Lake Victoria, about 2 million years ago, hominins of unknown kind carried whole small antelope to the site and butchered them with Oldowan tools, likely after hunting them."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Butcher's Knife",
+  "fit": "minor",
+  "notes": "Serves its era with corrections: the original said erectus kin butchered and shared antelope about 1.85 million years ago. Kanjera South is about 2 million years old, its makers are unknown, and sharing is an inference. Accuracy flag: corrected date is older than 0080 and 0081, so the entry sits out of list order. Poem rewritten without the traveler. YAML pass: date set to about 2,000,000 BCE; region narrowed; short description corrected.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Kanjera South: whole small antelope carried in, head-to-hoof bones, cut marks and cracked marrow bones, few tooth marks, unknown makers and sharing as a guess; misdated 1.85 million and 'erectus kin' corrected; the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 be037c20279608d529f9a86ca5cddf9bc65b3a527881abdb28039380777a19a0); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3f46bcc3787d705410f16d65f11a184aa28bf2a10ca0085598c03a847d13cdd5",
+  "reviewed": "2026-12-12"
+ },
+ "0083": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 1,800,000 BCE",
+     "corrected": "c. 1,800,000 BCE (about 1,850,000 to 1,770,000 BCE)"
+    },
+    "region": {
+     "original": "Georgia",
+     "corrected": "Dmanisi, Kvemo Kartli, Georgia"
+    },
+    "description": {
+     "original": "Five skulls in the Caucasus mountains mark the first human steps out of Africa — small-brained wanderers in a cold new land.",
+     "corrected": "Five small-brained skulls at Dmanisi, Georgia, about 1.8 million years old, are among the earliest human fossils outside Africa, in a warm, dry land; older stone tools in China suggest earlier departures."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-12",
+   "pass": "Batch 0044-0083 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Gate of Dmanisi",
+  "fit": "minor",
+  "notes": "Serves its era with corrections: the original and its short description call these the first human steps out of Africa in a cold new land. Shangchen tools in China (about 2.1 million) are older, and Dmanisi's climate was warm and fairly dry, Mediterranean-like. Poem rewritten without the traveler, keeping five skulls, small brains and the toothless elder. YAML pass: date annotated; region narrowed to Dmanisi; short description corrected.",
+  "check": [
+   "D3444 survival time without teeth (years, per Lordkipanidze et al. 2005; exact span debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten around Dmanisi: the promontory above two rivers, warm dry country, sabre-toothed cats, five small-brained skulls, the toothless elder and the older Shangchen tools; 'first out of Africa' and 'cold new land' corrected; the traveler removed. Replaces the October 2026 overlay poem in revised-1c.json (SHA-256 f4265ff798314c534737a5f9f9ca12b73cec0641080c0bdac044484769a874c4); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a7fa8d4fee61bddb921385161595bf5c8b12a8cb7529d17b1f360c047c2dbaa6",
+  "reviewed": "2026-12-12"
+ }
+}
