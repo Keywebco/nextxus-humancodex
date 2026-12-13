@@ -3534,5 +3534,1259 @@
   "poem_change": "Rewritten to the Arabian and Levantine evidence: African tools in Oman and the Emirates, a finger bone in Saudi Arabia, genetic evidence for a later main dispersal; the 'ancestors of everyone outside Africa' claim replaced by an open question. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 e89bb92fec8f1d8b7f027b3dd38584c63cf9a3e9fc7d497e04a9fb1b44c2246b); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "f35ef557bca5d3e39900e9c58f33c9099c429a4bdded2c75466ab2a227d3b83b",
   "reviewed": "2026-12-13"
+ },
+ "0164": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Blombos Cave, southern Cape coast, South Africa"
+    },
+    "description": {
+     "original": "At Blombos Cave, red ochre mixed with fat and charcoal in abalone shells — the first artist's studio, where paint was made a hundred thousand years ago.",
+     "corrected": "Two abalone shells at Blombos Cave held a mixture of ground ochre, heated bone, charcoal and stone, about 100,000 years ago; it is the earliest known pigment recipe, though what it was used for is unknown."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Paint Workshop",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original spoke in the first person ('I found the studio'), called the kit 'the first artist's workshop in the world', placed the maker 'in the lamplight' (no lamps are known from this age) and had the maker 'planning a wall, a body, a story'. What the mixture was used for is unknown. Poem rewritten to the recipe the shells actually record. YAML pass: region narrowed; short description corrected and hedged.",
+  "check": [
+   "Use of the Blombos mixture (paint, adhesive, skin protection) is unknown",
+   "Which liquid was added is unknown"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated kit: two abalone shells, ground ochre, heated bone for fat, charcoal, grindstones, unknown liquid and unknown use; 'first artist's workshop', the lamplight and the first-person visitor removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 39f40fcd5a5347461ee13af21bb8acd1eeb8f8c0862ed3da907dcb5102a23ecb); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a9814af7cfd36f787b259f111d050d7f00c4865a3ff59415e594ccc6d9aab71a",
+  "reviewed": "2026-12-13"
+ },
+ "0165": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Boy with the Antlers",
+     "corrected": "The Child with the Antlers"
+    },
+    "region": {
+     "original": "Israel",
+     "corrected": "Qafzeh Cave, near Nazareth, Lower Galilee, Israel"
+    },
+    "description": {
+     "original": "At Qafzeh, a child was buried holding deer antlers — grief made visible in a grave, a parent's refusal to let a child go empty-handed.",
+     "corrected": "Qafzeh 11, a young person of about twelve or thirteen with a healed head injury, was buried about 90,000 to 100,000 years ago with deer antlers laid across the chest, one of the oldest known graves with an offering."
+    }
+   },
+   "reason": "Title corrected (retitle); region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Child with the Antlers",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Title and poem called the child a boy; the sex of Qafzeh 11 is unknown. The original had a first-person visitor among the mourners, said the antlers were 'carried far' (no evidence) and assumed a parent did the burying. Retitled The Child with the Antlers. Poem rewritten to the excavated grave and the healed head injury. YAML pass: title, region and short description corrected; date kept at about 100,000.",
+  "check": [
+   "Antler species: fallow deer in the 2019 site report, red deer in many summaries",
+   "Who buried the child (parent or other group member) is unknown"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the grave as excavated: a young person of twelve or thirteen, sex unknown, hands at the neck, antlers with part of the skull laid across the chest, a healed blow to the forehead; the 'boy', the first-person mourner and 'carried far' removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 a1f414a7e9c7471a39a5692d8bf6403e2db0257e987d8794abd3dd0b75f6be36); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "12a491c24d380226fd51fd7d3524a984757cc38bb0f5181a9da0e7f4e89891a5",
+  "reviewed": "2026-12-13"
+ },
+ "0166": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Israel",
+     "corrected": "Qafzeh Cave, near Nazareth, Lower Galilee, Israel"
+    },
+    "description": {
+     "original": "Red ochre stains the Qafzeh burials — the dead painted the color of the living, love going down into the earth with them.",
+     "corrected": "More than seventy pieces of mostly red ochre, ochre-stained tools and shells lie in the burial layers at Qafzeh Cave, about 90,000 to 100,000 years old; red was chosen deliberately, but there is no clear evidence the dead were painted."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Qafzeh Ochre",
+  "fit": "misfit",
+  "notes": "Misfit on claim. The original said the dead 'go down painted, faces dusted, bodies reddened' and had a first-person observer watch the anointing. The excavated evidence is ochre lumps, ochred tools and ochre-stained shells in the burial layers, not paint on the bodies. Poem rewritten to the ochre as found, with the symbolic reading given as one view. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Exact number of ochre pieces (reported as 71 in the 2003 study; given here as more than seventy)",
+   "Whether any burial carried ochre on the body"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated ochre: lumps scraped and ground, red preferred over yellow, ochre on tools and on shells carried from the coast, found in the same layers as the burials; the claim that the dead were painted and the first-person witness removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 fdf3e292f8e7d5c21d9f4d2fc607d64deb40581a45ac8fb7cd3ebc53f719a958); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a70e6565af5d5b397d43ddcba19436e9b6b469787039a611f24614af4437bdf1",
+  "reviewed": "2026-12-13"
+ },
+ "0167": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 90,000 BCE",
+     "corrected": "c. 75,000 BCE (engraved pieces c. 100,000 to 73,000)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Blombos Cave, southern Cape coast, South Africa"
+    },
+    "description": {
+     "original": "An ochre slab at Blombos carries deliberate cross-hatching — pattern for its own sake, the seed of writing planted ninety thousand years early.",
+     "corrected": "Pieces of red ochre at Blombos Cave carry deliberate cross-hatched engravings, the best known about 75,000 years old and others back to about 100,000; they are among the oldest accepted abstract designs, though not writing."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Engraved Stone",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 90,000 is a midpoint for engraved pieces spanning about 100,000 to 73,000; the famous slabs are about 75,000. The original called the pattern 'the seed of writing', which overstates it, and used a first-person visitor. Poem rewritten to the engraved bands, their repetition over time and the open question of meaning. YAML pass: date annotated (now out of list order, flagged), region narrowed, short description corrected.",
+  "check": [
+   "Catalogue numbers of the 2002 slabs (often given as SAM-AA 8937 and 8938) not verified here",
+   "Meaning of the pattern is unknown"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the engraved ochre and the 2018 drawn flake: a framed cross-hatched band repeated across thousands of years, sharpness test or symbol left open; 'seed of writing' and the first-person visitor removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 6fe8a4165097bc5ec506456748a438a69ce698f1960b59bec53ad3abbd7d385a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f32cf3fbcb0c754ba28247c5e4a551dbb147713c76852583189211ee2f77db24",
+  "reviewed": "2026-12-13"
+ },
+ "0168": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 85,000 BCE",
+     "corrected": "c. 70,000 BCE (undated; Middle Palaeolithic estimate)"
+    },
+    "region": {
+     "original": "Uzbekistan",
+     "corrected": "Teshik-Tash cave, Baysun-Tau mountains, southern Uzbekistan"
+    },
+    "description": {
+     "original": "A Neanderthal child buried ringed with ibex horns in the high mountains of Teshik-Tash — tenderness at the roof of the world.",
+     "corrected": "The remains of a Neanderthal child aged about eight to eleven were found at Teshik-Tash in 1938 with ibex horns reported around them; the site is undated and whether this was a ritual burial is disputed."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Teshik-Tash Child",
+  "fit": "misfit",
+  "notes": "Misfit on date and claim. The YAML date of about 85,000 has no basis: the site is undated, usually given as about 70,000 or simply Middle Palaeolithic. The original presented the horn 'crown' as certain ritual tenderness 'at the roof of the world'; the burial and the placing of the horns are disputed, and the cave is high but not 'the roof of the world'. Poem rewritten to the find and the doubts. YAML pass: date corrected (now out of list order, flagged), region narrowed, short description corrected.",
+  "check": [
+   "No direct or deposit date exists for Teshik-Tash",
+   "Whether the horns were deliberately placed",
+   "Exact altitude (given as about 1,800 m in Vishnyatsky 1999)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavation: child of eight to eleven, Neanderthal confirmed by DNA, horns reported in a ring, a cave full of ibex bone, burial and rite disputed; the certain 'crown' ritual and the 'roof of the world' removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 425bf64215a337e956b52f29b2997939b9db999e49962a2fd2c66c767759af60); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3a8b03fdcadffde717ec2575157de39822a4da42cbe663780a4ebb29c14d3b28",
+  "reviewed": "2026-12-13"
+ },
+ "0169": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 83,000 BCE",
+     "corrected": "c. 83,000 BCE or earlier (genetic estimate c. 83,000 to 170,000)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "Unknown (probably Africa)"
+    },
+    "description": {
+     "original": "Body lice split from head lice — a tiny parasite testifies that someone was wearing sewn skins 83,000 years ago: the first clothes, witnessed by a louse.",
+     "corrected": "A genetic study of body lice, which live in clothing, suggests people were wearing clothes regularly at least 83,000 and possibly 170,000 years ago; no clothing of that age survives."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Clothes",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML presented 83,000 as the moment of 'the first clothes' and 'sewn skins'; 83,000 is the lower bound of one genetic estimate (83,000 to 170,000), sewing is not shown, and the region is unknown. Poem rewritten around the louse evidence and the hide-working tools. YAML pass: date annotated, region corrected to unknown with Africa likely, short description corrected.",
+  "check": [
+   "Mutation rate assumptions behind the louse dates",
+   "Region where clothing began is unknown"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the louse genetics and Contrebandiers hide tools: a lineage that needs cloth, a date range of 83,000 to 170,000, no claim of sewing; the first-person witness and 'sewn skins' removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 e5e66b4f37c89f191fd551724cce00aed533bc655e43b1587bd86ca7026935c9); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3ee5e496579b885aad2146b8104ac6d8c239f53ba0ba2a4d22e1b5d0b5de353c",
+  "reviewed": "2026-12-13"
+ },
+ "0170": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 80,000 BCE",
+     "corrected": "c. 82,000 BCE"
+    },
+    "region": {
+     "original": "Morocco",
+     "corrected": "Grotte des Pigeons, Taforalt, north-eastern Morocco"
+    },
+    "description": {
+     "original": "Pierced shells stained red with ochre were strung into necklaces at Taforalt — eighty thousand years ago, and we still wear what the sea gives us.",
+     "corrected": "Pierced Nassarius sea-snail shells, some stained with red ochre and worn as if strung, were carried about 40 km inland to the Grotte des Pigeons at Taforalt about 82,000 years ago; older beads are known at Bizmoune."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Taforalt Beads",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the shells were 'strung into necklaces' and called the necklace 'the oldest unbroken fashion'; the wear suggests stringing or rubbing but the arrangement is unknown, and older beads are now known at Bizmoune. Poem rewritten to the thirteen shells and their journey inland. YAML pass: date adjusted to about 82,000, region narrowed, short description corrected.",
+  "check": [
+   "Whether the beads were strung as a necklace or worn otherwise"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated beads: Nassarius shells, pierced, ochred, worn, carried forty kilometres inland; necklace use given as likely, not certain; 'oldest unbroken fashion' and the stringing-by-firelight scene removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 12e6299425ae0fab43b3d154f11d628192045123e9035b21cf229676fa7a4b89); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ddffa772d9ed005385044647438ac2b851fdb51c54b1ff818b13f14f3ec39bbe",
+  "reviewed": "2026-12-13"
+ },
+ "0171": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Bed",
+     "corrected": "The Sibudu Bedding"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Sibudu rock shelter, KwaZulu-Natal, South Africa"
+    },
+    "description": {
+     "original": "At Sibudu Cave, sleepers piled sedges and sweet-smelling leaves into the first mattresses — the decision, 77,000 years ago, that rest deserved comfort.",
+     "corrected": "At Sibudu about 77,000 years ago people made beds of sedges and rushes topped with insect-repelling wild-quince leaves and later burned old bedding to clean the shelter; older grass bedding is known at Border Cave."
+    }
+   },
+   "reason": "Title corrected (retitle); region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Sibudu Bedding",
+  "fit": "misfit",
+  "notes": "Misfit on title. 'The First Bed' is no longer correct: grass bedding at Border Cave is about 200,000 years old (published 2020). The original's 'sweet-smelling leaves' and 'first mattresses' are replaced with the insect-repelling Cryptocarya leaves and the burning of old bedding. Retitled The Sibudu Bedding. YAML pass: title, region and short description corrected.",
+  "check": [
+   "Exact thickness and extent of the Sibudu bedding layers"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated bedding: sedges and rushes, river wild-quince leaves that repel insects, old beds burned to clean the shelter; 'first bed' and 'sweet-smelling' replaced, with Border Cave as the older case. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 c00757f1a16aecd81b1ea59936f54cb18b030b903783d3437f3f4c7434dc22ac); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a977bfc8664d21bcc32226dec97645145e581ac77f6a0997c8a927d89823d422",
+  "reviewed": "2026-12-13"
+ },
+ "0172": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Blombos Cave, southern Cape coast, South Africa"
+    },
+    "description": {
+     "original": "Forty-one pierced, carefully notched shells became a bracelet at Blombos — a small claim worn on the wrist: I was here, I made this, I am someone.",
+     "corrected": "Forty-one pierced shells of a small estuary snail, worn as if strung and some with ochre, come from layers at Blombos Cave about 75,000 years old; whether they formed a necklace, bracelet or clothing decoration is unknown."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Beads of Blombos",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML called the forty-one shells a bracelet and 'carefully notched'; they were pierced, worn as if strung, and whether they formed a bracelet, necklace or decoration is unknown. The original spoke for the wearer ('I was here, I made this'). Poem rewritten to the beads, their source and their stringing. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Distance to the estuaries where the snails were collected",
+   "How the beads were worn"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated beads: estuary snails carried to the cave, holes punched from inside with a bone point, cord wear, ochre traces, stringing style changing over time; the 'bracelet' and the first-person claim removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 d4e696bbd0c148cd4c503ef67de90989d4f3e1eb7df65895e6fb58ade89525a5); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a8344c78bd9856fc4580c888849aa4edebdc6e2ce28247952e0459492ba5addc",
+  "reviewed": "2026-12-13"
+ },
+ "0173": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Sumatra",
+     "corrected": "Toba caldera, northern Sumatra, Indonesia"
+    },
+    "description": {
+     "original": "Mount Toba's eruption blackened the sky for years and thinned humanity to a few thousand — we survived the end of the world, and every human alive descends from those who wouldn't die in the dark.",
+     "corrected": "The Toba super-eruption about 74,000 years ago spread ash from India to southern Africa; the old idea that it cut humanity to a few thousand is now widely doubted, since tools and sites show people carried on."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Sky Goes Dark",
+  "fit": "misfit",
+  "notes": "Misfit on claim. The YAML said Toba 'thinned humanity to a few thousand' and that every human descends from survivors 'who wouldn't die in the dark'. The bottleneck hypothesis is contested and most recent evidence shows continuity in India and southern Africa. Poem rewritten to the eruption and the evidence of survival, with the catastrophe given as an older view. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Severity and length of any volcanic winter after Toba",
+   "Whether Homo sapiens was in India before 74,000 (the Jwalapuram toolmakers are not identified by fossils)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the eruption and the debated aftermath: caldera, ash across the Indian Ocean, tools above and below the ash at Jwalapuram, Toba glass at Pinnacle Point; 'thinned humanity to a few thousand' and 'end of the world' removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 2bd620495486335a64f9086a88d122e77a6cf4c627afafa38a7d8853d0c14c3f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0b98f0f0fc5cb3dbfb2b586c7220b6d2c99b9c311f5ac1c5d111135efa1a84fd",
+  "reviewed": "2026-12-13"
+ },
+ "0174": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 72,000 BCE",
+     "corrected": "c. 72,000 BCE (c. 72,000 to 71,000 on one dating; longer and earlier on others)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Blombos Cave and other sites, South Africa"
+    },
+    "description": {
+     "original": "Leaf-shaped spearheads thinned to perfection flew from Still Bay workshops — in the shadow of Toba's ash, craft leapt forward and the weapon became beautiful.",
+     "corrected": "Still Bay bifacial points, made of heat-treated stone and finished by pressure flaking, are a southern African tradition dated about 72,000 to 71,000 years ago on one chronology and longer on others and any link to the Toba eruption is unproven."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Still Bay Points",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original tied the Still Bay to 'the shadow of Toba's ash' and said the points 'flew'; no causal link to Toba is shown, the tradition may predate it, and the points were spear tips and knives, not thrown arrows. Poem rewritten to heat treatment and pressure flaking. YAML pass: date annotated with the dispute, region narrowed, short description corrected.",
+  "check": [
+   "Length of the Still Bay (short 2008 chronology against longer later ones)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the craft: silcrete heated under the fire, bifacial thinning, pressure flaking with a bone tool, hafted as spear tips and knives; the Toba link and 'flew' removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 78380cf31d4d987170246fb270c506bb47cafc22889384a0569bda1136e7ea81); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "df6c5b8c603a7a7cd522e09e4b7df042d71da1cb80d68d2f0a8e8c5847d74dd6",
+  "reviewed": "2026-12-13"
+ },
+ "0175": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Howieson's Blades",
+     "corrected": "The Howiesons Poort Blades"
+    },
+    "date": {
+     "original": "c. 71,000 BCE",
+     "corrected": "c. 65,000 BCE (c. 65,000 to 60,000 on one dating; c. 100,000 or more to 52,000 on another)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Howiesons Poort, Eastern Cape, and other sites, South Africa"
+    },
+    "description": {
+     "original": "Tiny backed blades hafted in rows turned spears into saws — in the long shadow of Toba's ash, the answer to the end of the world was better tools, and keep going.",
+     "corrected": "The Howiesons Poort tradition of southern Africa made small backed blades glued into handles with a heated gum-and-ochre adhesive; it is dated about 65,000 to 60,000 years ago on one chronology and much earlier and longer on another."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Howiesons Poort Blades",
+  "fit": "misfit",
+  "notes": "Misfit on date and title. The YAML date of about 71,000 fits neither main chronology (about 65,000 to 60,000, or a long span from more than 100,000 to about 52,000). The title's spelling 'Howieson's' is changed to the standard Howiesons Poort. The original tied the blades to 'the long shadow of Toba's ash'; no link is shown. Poem rewritten to composite tools and compound glue. YAML pass: title, date (now out of list order, flagged), region and short description corrected.",
+  "check": [
+   "Start and end dates of the Howiesons Poort (short against long chronology)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to backed segments, gum-and-ochre glue heated to set, hafting as tips and barbs, spread across many sites; the Toba link and 'answer to the end of the world' removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 030ff8f87a66a4fe42adc2011ce5f4b87eb9b1afccca434184b8e0bcd8876691); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a727f98d7d206d6835c976f95d4d195980c0265faeb8ded2e7c7a25829a5adc1",
+  "reviewed": "2026-12-13"
+ },
+ "0176": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 70,000 BCE",
+     "corrected": "c. 50,000 BCE (upper Shanidar group c. 55,000 to 45,000)"
+    },
+    "region": {
+     "original": "Iraq",
+     "corrected": "Shanidar Cave, Zagros Mountains, Kurdistan Region of Iraq"
+    },
+    "description": {
+     "original": "A Neanderthal with a withered arm lived to old age at Shanidar — someone fed and sheltered him for decades, proof written in bone that compassion made us human before anything else did.",
+     "corrected": "Shanidar 1, a Neanderthal man of about forty to fifty with a withered arm, a crushed eye socket and hearing loss, lived about 50,000 years ago; his survival is read as evidence of care, though how much help he needed is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Healer of Shanidar",
+  "fit": "misfit",
+  "notes": "Misfit on date. The YAML date of about 70,000 fits the lower Shanidar group; Shanidar 1 is in the upper group, about 55,000 to 45,000 years ago. The original said he was fed 'for decades' and that compassion made us human 'before anything else did'; how long he was cared for is unknown. Title kept (the 'healer' is read as the group that cared for him). Poem rewritten to his injuries and the care debate. YAML pass: date corrected (now out of list order, flagged), region narrowed, short description corrected.",
+  "check": [
+   "How much help Shanidar 1 needed",
+   "Cause of the withered arm (fracture or paralysis)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to Shanidar 1's documented injuries and deafness, survival into his forties, the care debate and the doubted flower burial; 'for decades' and 'before anything else did' removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 2e9b27cac4a25b8ebf3acb6ce96dfacaf9b4b25258b5de92dcf44e953482033d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4ca152b24c8ccf11fc61fcc283437f52cf300fcfe288a26b20ba97bb75a2ba45",
+  "reviewed": "2026-12-13"
+ },
+ "0177": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 65,000 BCE",
+     "corrected": "c. 65,000 BCE (disputed; some argue c. 50,000 to 47,000)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Wallacea to Sahul (Australia and New Guinea)"
+    },
+    "description": {
+     "original": "The first people sailed beyond sight of land to reach Sahul — open-ocean voyagers carrying fire and children toward a continent no human had ever seen.",
+     "corrected": "People crossed the islands of Wallacea by sea to reach Sahul, the joined landmass of Australia and New Guinea, by about 65,000 years ago on one dating or about 50,000 on another; no boats survive."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Great Crossing",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the voyagers sailed 'beyond sight of land' toward a continent 'no human had ever seen' and spoke as a first-person witness. Whether land was out of sight on every crossing is debated, and the arrival date (65,000 against about 50,000) is disputed. Poem rewritten to the island chain, the unknown boats and the dating debate, with respect for Aboriginal accounts of always having been there. YAML pass: date annotated, region narrowed, short description corrected.",
+  "check": [
+   "Arrival date (65,000 against 50,000 to 47,000)",
+   "Route (northern against southern) and craft used"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Wallacean island chain, unknown craft, visible and invisible horizons, a founding group of many people and the disputed date; 'beyond sight of land', 'no human had ever seen' and the first-person witness removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 23d8871e0917dfa16163e8e2157ba07e8cdf3779a16b0c56c21607745c9498dd); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d9fc12dcf8d63187da3d717f5fad0c7e680e0104847b9db05bd2499bdc636f11",
+  "reviewed": "2026-12-13"
+ },
+ "0178": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Sibudu rock shelter, KwaZulu-Natal, South Africa"
+    },
+    "description": {
+     "original": "At Sibudu, stone-tipped arrows took flight — the ancestors of the bow, and the hunt changed shape: the kill could now come like weather, from far away.",
+     "corrected": "Impact fractures and residues on tiny stone tips at Sibudu, about 64,000 years old, are the earliest well-argued evidence of bow-and-arrow hunting; the bows themselves do not survive."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Arrows",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original treated the arrows as certain and called them 'ancestors of the bow'; the arrows imply the bow, which does not survive, and identification rests on fractures and residues. Title kept with 'first' meaning earliest known. Poem rewritten to the evidence. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Certainty of arrow (against spear) identification for the Sibudu tips"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the evidence: tiny tips with impact fractures and blood, bone and glue residues, the 2018 bone point, bows inferred not found; 'ancestors of the bow' and the hunt 'like weather' simplified. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 b081564b6c6b3d81746b7dd563d276a5f5573e2802e4ac7de4d4054a8dad0ebd); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "69b451a22d6adf39fdab20773482ceee7055d17e4db66bcf4274bf05c1c8f4af",
+  "reviewed": "2026-12-13"
+ },
+ "0179": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Ochre Quarries",
+     "corrected": "The Madjedbebe Ochre"
+    },
+    "date": {
+     "original": "c. 63,000 BCE",
+     "corrected": "c. 63,000 BCE (lowest band c. 65,000; disputed, some argue after c. 50,000)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Madjedbebe rock shelter, Mirarr country, Arnhem Land, Northern Territory, Australia"
+    },
+    "description": {
+     "original": "At Madjedbebe, the newcomers to Australia ground ochre and cooked at stone hearths — the vast new continent adopted one hearth at a time.",
+     "corrected": "The oldest layers of Madjedbebe rock shelter hold ground ochre, ochre crayons, ochre mixed with mica, grindstones and edge-ground axe fragments, dated to about 65,000 years ago on one view and after about 50,000 on another."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Madjedbebe Ochre",
+  "fit": "misfit",
+  "notes": "Misfit on title and claim. Madjedbebe is a rock shelter, not an ochre quarry; the ochre was used, ground and mixed there, not mined. The original also said 'the vast new continent adopted one hearth at a time', which is decoration. Retitled The Madjedbebe Ochre. Overlaps with 0177 (same site's dates); this entry focuses on the ochre and finds. YAML pass: title, date annotated with the dispute, region narrowed, short description corrected.",
+  "check": [
+   "Date of the lowest Madjedbebe band (65,000 against after 50,000)",
+   "Exact counts of ochre pieces (given here as hundreds)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated finds: ochre crayons and ground ochre with mica, grindstones, edge-ground axe fragments, partnership with the Mirarr, the dating dispute; the 'quarry' and 'one hearth at a time' removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 5b431916527466ea6bdb440655a2a8faa6151207861352f4e27142b495d64a3d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "27ad911bd3e0e5d67af53196d64454d012c7bf31dd0dce7732a6f741912892e4",
+  "reviewed": "2026-12-13"
+ },
+ "0180": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 60,000 BCE",
+     "corrected": "c. 60,000 BCE (disputed; Diepkloof's own dating is much older)"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Diepkloof Rock Shelter, Western Cape, South Africa"
+    },
+    "description": {
+     "original": "At Diepkloof, ostrich eggshells were engraved with looping patterns — the first decorated vessels, small things made beautiful for no nameable reason.",
+     "corrected": "At Diepkloof Rock Shelter, 270 fragments of ostrich eggshell water flasks carry engraved hatched bands and lines in styles that changed in order over time, usually dated about 60,000 years ago; the shells were engraved, not painted."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Painted Eggs",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The title says 'painted' but the Diepkloof eggshells were engraved, not painted; the title is kept as a long-standing name and the description and poem make the method plain. The original said they were made beautiful 'for no nameable reason'; the motifs follow an ordered tradition and the vessels were probably water flasks. Poem rewritten. YAML pass: date annotated with the dispute, region narrowed, short description corrected. Possible retitle for Roger: The Engraved Eggs.",
+  "check": [
+   "Age of the Diepkloof Howiesons Poort (about 60,000 against much older)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the engraved flasks: hatched bands and parallel lines, small mouth for water, motifs changing in order through the layers, water carried in dry country; 'no nameable reason' and the vaguer 'decorated vessels' removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 fe525059447222d63ee936ce1969367cea17acea9ea2b560b8218a537129f4e3); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a0218585d1d884ea071ab87e468e027ecf5e0cb93314ed128b7ee1789b4bdf05",
+  "reviewed": "2026-12-13"
+ },
+ "0181": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 60,000 BCE",
+     "corrected": "c. 50,000 BCE (ESR c. 56,000 to 47,000)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "La Chapelle-aux-Saints, Corrèze, France"
+    },
+    "description": {
+     "original": "A Neanderthal elder crippled by arthritis was buried with care at La Chapelle-aux-Saints — a people that keeps its old keeps its memory.",
+     "corrected": "A Neanderthal man of forty or more, toothless and arthritic, was buried in a dug pit at La Chapelle-aux-Saints about 50,000 years ago; found in 1908, he was misdescribed as a stooped brute until the 1950s."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Old Man of La Chapelle",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 60,000 is at the old end or beyond the range suggested by ESR (about 56,000 to 47,000). The original's 'crippled by arthritis' and 'a people that keeps its old keeps its memory' are kept in spirit but the poem now includes Boule's misreading and the 2014 burial evidence. YAML pass: date corrected (now out of list order, flagged), region narrowed, short description corrected.",
+  "check": [
+   "ESR date range for La Chapelle-aux-Saints (given as about 56,000 to 47,000)",
+   "Age at death (forties or older)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the man and his two lives: toothless, arthritic, buried in a dug pit soon after death, then misread as a stooped brute in 1911 and corrected in 1957 and 2019; the first-person mourner removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 816638c4c4f6a1095a57aba55d3ea86b29641b58d58ec466b1a0707ce2838ca9); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d44d94a548327d7af664a9a0d68f2212b8b61967b81aed3563ae4f6ffe069dc9",
+  "reviewed": "2026-12-13"
+ },
+ "0182": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 58,000 BCE",
+     "corrected": "c. 47,000 BCE (genetic estimate c. 50,000 to 43,000)"
+    },
+    "region": {
+     "original": "Middle East",
+     "corrected": "Probably western Asia (place not known)"
+    },
+    "description": {
+     "original": "In the Levant, modern humans and Neanderthals met and mixed — everyone outside Africa still carries their blood: one family, long before we admitted it.",
+     "corrected": "Genomes show that Homo sapiens and Neanderthals interbred over several thousand years, centred about 47,000 years ago, probably in western Asia; about one to two percent of most non-African DNA today is Neanderthal."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Meeting",
+  "fit": "misfit",
+  "notes": "Misfit on date and claim. The YAML date of about 58,000 is older than the 2024 genetic estimates (centred about 47,000, roughly 50,000 to 43,000). The YAML said 'everyone outside Africa' carries Neanderthal blood and that it happened 'in the Levant'; the place is inferred and many Africans also carry Neanderthal DNA. Poem rewritten to the genetic evidence. YAML pass: date corrected (now out of list order, flagged), region corrected to probable western Asia, short description corrected.",
+  "check": [
+   "Place of the main interbreeding (western Asia is inferred)",
+   "Whether there was one extended pulse or several"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the genetic evidence: no site, one to two percent Neanderthal DNA, a pulse of several thousand years about 47,000 years ago, children born and raised, probable western Asia; 'one family, long before we admitted it' and the certain Levant setting removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 67d1a8b136007665c1eb6936d7637d1eb9ed0f3297bec512ee166905465d3eed); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3e74a55af7ca905ffb0410acb6f6e6972088c263820a3c66bd40f660f299aba1",
+  "reviewed": "2026-12-13"
+ },
+ "0183": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 57,000 BCE",
+     "corrected": "c. 60,000 BCE"
+    },
+    "region": {
+     "original": "Israel",
+     "corrected": "Kebara Cave, Mount Carmel, Israel"
+    },
+    "description": {
+     "original": "A Neanderthal buried at Kebara with strange, deliberate rites — religion before it had a name: the human need to do it right for the dead.",
+     "corrected": "Kebara 2, a young Neanderthal man buried in a pit about 60,000 years ago, is the most complete Neanderthal torso and kept the first known Neanderthal hyoid; his skull was removed after decay, for reasons still debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Kebara Burial",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original spoke of 'strange, deliberate rites' and 'religion before it had a name'; the burial was deliberate and the skull was later removed, but whether the removal was a rite is debated. Poem rewritten to the burial, the missing skull and the hyoid. YAML pass: date corrected to about 60,000, region narrowed, short description corrected.",
+  "check": [
+   "Whether the skull was removed as a rite"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the burial as excavated: dug pit, body on its back, arm across the chest, hyoid in place, skull taken after decay, jaw left; 'religion before it had a name' given as a debated reading. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 cf460410f35a2b58cf7a95f49edab23bd1f68491a8aeb91617e40f14438cec54); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "99efee6d640649059d3c49bd8d23d4e46693275f3e69da299e199579c617a4f1",
+  "reviewed": "2026-12-13"
+ },
+ "0184": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 55,000 BCE",
+     "corrected": "c. 50,000 to 40,000 BCE (genetic estimates; disputed)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Asia and Oceania (meeting place unknown; Denisovans first identified at Denisova Cave, Altai, Siberia)"
+    },
+    "description": {
+     "original": "In the Altai Mountains, modern humans met the Denisovans — their blood still runs in the peoples of the Pacific: ancestors you never see, only carry.",
+     "corrected": "The Denisovans, identified in 2010 from a finger bone in Siberia, left DNA in living people of Asia and Oceania, most in Papuans, Aboriginal Australians and the Ayta Magbukon; where modern humans met them is unknown."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Denisovan Thread",
+  "fit": "misfit",
+  "notes": "Misfit on place. The YAML set the meeting 'in the Altai Mountains' of Siberia; Denisovans were identified there, but the mixing with modern humans that left DNA in Papuans and others probably happened farther south and east, and its place is unknown. The 'blood' language is replaced by DNA. Poem rewritten. YAML pass: date annotated with the genetic range, region corrected, short description corrected. Time-sensitive: 2025 Harbin skull reported as Denisovan.",
+  "check": [
+   "Where modern humans and Denisovans mixed",
+   "Number of Denisovan groups and dates of mixing",
+   "Harbin skull identification (reported 2025)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the DNA evidence: a finger bone in Siberia, ancestry in Papuans, Aboriginal Australians, the Ayta Magbukon and mainland Asians, the EPAS1 high-altitude gene, meeting place unknown; the Altai meeting and 'blood' removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 dab6118dea11625f8934f039f16c8e79e6c54bf1d3b929ead9fe86ab595c0ad6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "9673db8e6d2afa68f6195c94d2fe8567f19e505c01d675100c7a5d07a5c61d84",
+  "reviewed": "2026-12-13"
+ },
+ "0185": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 54,000 BCE",
+     "corrected": "c. 45,000 BCE (La Ferrassie 1 and 2 c. 54,000 to 40,000)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "La Ferrassie rock shelter, Dordogne, France"
+    },
+    "description": {
+     "original": "At La Ferrassie, Neanderthal adults and children lie in family graves beneath the rock shelter — family is older than our species, love older than our name for it.",
+     "corrected": "La Ferrassie rock shelter held at least seven Neanderthals, two adults and several children and infants, many apparently buried, the adults most likely about 45,000 years old; whether they were related is unknown."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The La Ferrassie Family",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 54,000 is the oldest possible limit for La Ferrassie 1 and 2; their likely age is about 45,000. The YAML called the graves 'family graves'; kinship is unknown, so the title is kept as a traditional name but the poem says plainly that relationship is not known. YAML pass: date corrected (now out of list order, flagged), region narrowed, short description corrected.",
+  "check": [
+   "Kinship of the La Ferrassie individuals (no published DNA study)",
+   "Exact number of individuals (at least seven)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated graves: two adults, several children and a newborn, pits and mounds described by early excavators, La Ferrassie 8 re-studied in 2020, kinship unknown, dated about 45,000; 'family is older than our species' softened to a question. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 43d844cd914fc1dbd513464d5209d56456bb2ed2ed63d068432c66cf3ee5cee6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "da057e474ca6898e8736e3e7ef7b90c00be5b01e26568dbc879bad3826153e3c",
+  "reviewed": "2026-12-13"
+ },
+ "0186": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 50,000 BCE",
+     "corrected": "c. 45,000 BCE (undated directly; layer estimates c. 50,000 to 30,000; disputed)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Denisova Cave, Altai Mountains, Siberia, Russia"
+    },
+    "description": {
+     "original": "A drilled, polished green-stone bracelet from Denisova Cave — high craft in the deep Ice Age, beauty as discipline in the long dark.",
+     "corrected": "Fragments of a polished green chloritolite bracelet with a drilled hole were found in Denisova Cave in 2008; its age, estimated between about 30,000 and 50,000 years, and whether Denisovans or modern humans made it are disputed."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Green-Stone Bracelet",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 50,000 is not established; the bracelet is undated directly, and estimates for its layer range from about 30,000 to about 49,000 or more. The original implied Denisovan making by context; the maker is unknown. Poem rewritten to the craft and the uncertainty. YAML pass: date annotated as disputed, region narrowed, short description corrected.",
+  "check": [
+   "Age of the bracelet (layer 11 dates range widely)",
+   "Maker (Denisovan or Homo sapiens)",
+   "Source of the chloritolite"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the object: green chloritolite ground and polished, a drilled hole, stone from elsewhere, found in a mixed layer, maker and age uncertain; 'high craft in the deep Ice Age' kept as craft, not as a dated claim. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 2cdebfc530facf99bb55e793367aa4c74b6a368a92ac742bb38363082854f234); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b89b94cbe49e83bcf14803b1ce3266625c33978e033d4539cfba93650bfcaaa5",
+  "reviewed": "2026-12-13"
+ },
+ "0187": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 50,000 BCE",
+     "corrected": "c. 49,000 BCE (disputed)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Warratyi rock shelter, northern Flinders Ranges, South Australia"
+    },
+    "description": {
+     "original": "A hearth at Warratyi anchors people to Australia's arid heart — where the fire is, is home, and the desert was learned one meal at a time.",
+     "corrected": "Warratyi rock shelter in the Flinders Ranges, found with Adnyamathanha elder Clifford Coulthard, held tools, a hearth, ochre and a Diprotodon bone in layers dated about 49,000 years ago, with gypsum pigment later; the oldest layers are debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Warratyi Hearth",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original treated the hearth as certain proof of the 'desert learned one meal at a time' and spoke as a first-person witness. The 49,000 date and the Diprotodon association have been questioned. Poem rewritten to the finds, the Adnyamathanha partnership and the doubts. YAML pass: date annotated, region narrowed, short description corrected.",
+  "check": [
+   "Security of the lowest Warratyi layers",
+   "Whether the Diprotodon bone was brought by people"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated finds: tools, hearth, ochre and later gypsum, a young Diprotodon bone and Genyornis eggshell, Clifford Coulthard's discovery and the doubts about the oldest layers; the first-person witness removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 f07e7380b48d5a058871f7bd1493bfee1ac4aaa4592790950ee337d87aa03555); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a01e04d331cf8ea9019e01f3722c22482b081501707fc115d10dbb5c70a380a7",
+  "reviewed": "2026-12-13"
+ },
+ "0188": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 48,000 BCE",
+     "corrected": "c. 47,500 BCE (direct dates c. 47,500 to 45,000)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Ilsenhöhle, beneath Ranis Castle, Thuringia, Germany"
+    },
+    "description": {
+     "original": "At Ranis, modern humans pushed into Ice Age Germany — pioneers with no map, walking into the cold on the long habit of going farther.",
+     "corrected": "Bone fragments from the Ilsenhöhle at Ranis, identified by proteins and DNA in 2024 as Homo sapiens and dated about 47,500 to 45,000 years ago, show modern humans in cold northern Europe and link them to leaf points once credited to Neanderthals."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Ranis Pioneers",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 48,000 is close; the direct dates are about 47,500 to 45,000. The original's 'pioneers with no map' and 'the long habit of going farther' are kept in spirit, but the poem now includes the leaf points once credited to Neanderthals, the cold, and the small population that left no later descendants. YAML pass: date adjusted, region narrowed, short description corrected. Time-sensitive: 2024 studies.",
+  "check": [
+   "Whether LRJ sites elsewhere were all made by Homo sapiens"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the 2024 findings: bone identified by proteins and DNA, leaf points once credited to Neanderthals, cold steppe, short visits, a small population related to the Zlatý kůň woman that left no later descendants; the first-person tone removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 d5d40f0b61caedace985ccaf45f6c9de210d75ff1c3e8810ccd556da054a9749); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "19098e69b2620ed8ee665e4a0fd571a90a0598cf824d8bf34f4a8027b53eac61",
+  "reviewed": "2026-12-13"
+ },
+ "0189": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 47,000 BCE",
+     "corrected": "c. 40,000 BCE (c. 42,000 to 38,000)"
+    },
+    "region": {
+     "original": "Australia",
+     "corrected": "Lake Mungo, Willandra Lakes, New South Wales, Australia"
+    },
+    "description": {
+     "original": "At Lake Mungo, a man was laid down with red ochre, then cremated — the oldest known cremation: fire, color, and witness for the dead.",
+     "corrected": "At Lake Mungo about 40,000 years ago, a young woman was cremated, the oldest known cremation, and a man was buried sprinkled with red ochre; both were returned to their Traditional Owners and reburied in 2022."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Mungo Dead",
+  "fit": "misfit",
+  "notes": "Misfit on claim and date. The YAML said 'a man was laid down with red ochre, then cremated', which merges two people: Mungo Lady was cremated, Mungo Man was ochred and not cremated. The date of about 47,000 is older than the burials (about 40,000). Poem rewritten to the two burials and their return. YAML pass: date corrected (now out of list order, flagged), region narrowed, short description corrected.",
+  "check": [
+   "Source of Mungo Man's ochre"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to two separate burials: Mungo Lady burned, broken and burned again; Mungo Man laid on his back with ochre; both about 40,000; returned in 1992 and 2017 and reburied in 2022; the merged cremation-with-ochre claim and the first-person witness removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 fe4946f416b025224cae31a4fba5a740d70c8f7a2b5c9c283ee90ea928fe5482); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ce66d7a9c1e57d60821a36287b97b057e99ba34fb9d593cc0859c7257984faaa",
+  "reviewed": "2026-12-13"
+ },
+ "0190": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 46,000 BCE",
+     "corrected": "c. 44,000 BCE (direct dates inconsistent; c. 50,000 to 40,000)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Okladnikov Cave, Altai Mountains, Siberia, Russia"
+    },
+    "description": {
+     "original": "Neanderthals hunted at Okladnikov, the easternmost reach of their world — masters of the cold, lords of the long winter, not yet failing.",
+     "corrected": "Okladnikov Cave in the Altai yielded Mousterian tools and a young person's arm bone whose DNA showed in 2007 that Neanderthals reached southern Siberia, near the Denisovans; the remains' age is uncertain."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Okladnikov Hunters",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original called the Okladnikov people 'lords of the long winter, not yet failing' and treated the date as secure. The direct dates are inconsistent (about 30,000 to 38,000 radiocarbon years, about 42,000 calendar years favoured), and 'easternmost reach' is shared with other Altai Neanderthal sites. Poem rewritten to the DNA find and the Altai meeting ground. YAML pass: date annotated as disputed, region narrowed, short description corrected.",
+  "check": [
+   "Age of the Okladnikov Neanderthal remains (inconsistent radiocarbon dates)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated and genetic evidence: Mousterian tools, a young arm bone with Neanderthal DNA, a river valley in the Altai, Denisovans nearby, the Denisova 11 child; 'lords of the long winter, not yet failing' removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 1cea403a4393be9739a3f97519a7248400b2a9fff0293355f418cb58bf8c3355); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4b014a5f5b175509c4feefeaddec81a6d79da8ec4afe9a685225fe99f0bb299e",
+  "reviewed": "2026-12-13"
+ },
+ "0191": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 45,000 BCE",
+     "corrected": "c. 45,500 BCE or earlier (minimum age)"
+    },
+    "region": {
+     "original": "Indonesia",
+     "corrected": "Leang Tedongnge, Maros-Pangkep karst, South Sulawesi, Indonesia"
+    },
+    "description": {
+     "original": "In a Sulawesi cave, painters outlined wild pigs in red and black — among the oldest stories ever told on stone, a telling you can still read by torchlight.",
+     "corrected": "A painting of a Sulawesi warty pig in dark red, with hand stencils, in Leang Tedongnge cave has a minimum age of 45,500 years; older Sulawesi rock art has since been dated to at least 51,200 and 67,800 years."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Pigs on the Wall",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the pigs were outlined 'in red and black' and called them 'among the oldest stories ever told'; the Leang Tedongnge pig is in dark red, and older Sulawesi art is now known. The 45,500 date is a minimum. Poem rewritten to the painting, the hand stencils and the minimum date. YAML pass: date adjusted to a minimum of 45,500, region narrowed, short description corrected. Time-sensitive: Muna Island stencil (January 2026).",
+  "check": [
+   "Reliability of uranium-series minimum ages on cave crusts"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Leang Tedongnge painting: dark red warty pig, hand stencils above it, other pigs flaking away, minimum age from a mineral crust, older Sulawesi art since found; 'red and black' and 'oldest stories ever told' corrected. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 6c2f2c01d1fb6132a79528a672391cb4d037acb9c48cfbc4757eba4de367a6d6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "412f31f22e32058a70cbc656ab5e452d99afe5d620ce1ff9ce6c6aa0ae01001d",
+  "reviewed": "2026-12-13"
+ },
+ "0192": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 45,000 BCE",
+     "corrected": "c. 45,000 BCE (c. 46,000 to 43,000)"
+    },
+    "region": {
+     "original": "Bulgaria",
+     "corrected": "Bacho Kiro Cave, near Dryanovo, northern Bulgaria"
+    },
+    "description": {
+     "original": "At Bacho Kiro, newcomers to Europe butchered cave bears beneath the Balkans' limestone hills — learning the new country's terms, and lasting.",
+     "corrected": "Homo sapiens bones from Bacho Kiro Cave, about 46,000 to 43,000 years old, come with blades and cave bear tooth pendants; their genomes show Neanderthal ancestors a few generations back and a lineage that did not continue in later Europeans."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bacho Kiro Hunters",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original's 'learning the new country's terms, and lasting' implies they endured; their lineage did not continue in later Europeans. Poem rewritten to the cave bear pendants, the recent Neanderthal ancestry and the lineage that ended in Europe. YAML pass: date annotated, region narrowed, short description corrected.",
+  "check": [
+   "Whether Neanderthal ornament-making was influenced by contact with these newcomers"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the 2020 and 2021 findings: bone identified by proteins and DNA, cave bear tooth pendants, Neanderthal ancestors six or seven generations back, kin of later East Asians rather than later Europeans; 'and lasting' corrected. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 3ca8d3e9193de7f4115785ed607a3a091d299d0bbf3cec5a3003d4b9b53f6782); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c3699a053d5de64d52e4c2ab8c706e0812f87761f4cab3c5f38288997d31d05c",
+  "reviewed": "2026-12-13"
+ },
+ "0193": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 44,000 BCE",
+     "corrected": "c. 50,000 BCE (skeletons c. 100,000 to 60,000; latest tools c. 50,000)"
+    },
+    "region": {
+     "original": "Indonesia",
+     "corrected": "Liang Bua cave, Flores, Indonesia"
+    },
+    "description": {
+     "original": "On Flores, the tiny people of Liang Bua faded — a whole other way of being human, gone like a held breath released.",
+     "corrected": "Homo floresiensis, a small-bodied human species found at Liang Bua on Flores in 2003, is known from skeletons about 100,000 to 60,000 years old and tools to about 50,000 years ago, when it disappears."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Little People of Flores",
+  "fit": "misfit",
+  "notes": "Misfit on date. The YAML date of about 44,000 reflects neither the skeletons (about 100,000 to 60,000) nor the latest tools (about 50,000). The original's 'gone like a held breath released' and first-person witnessing are replaced with what is known of their island and their end. Poem rewritten. YAML pass: date corrected (now out of list order, flagged), region narrowed, short description corrected.",
+  "check": [
+   "Date of extinction of Homo floresiensis",
+   "Whether Homo sapiens reached Flores before it vanished"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the island and the evidence: a one-metre adult, a small brain, stone tools, Stegodon and Komodo dragons, Mata Menge ancestors 700,000 years ago, the 2016 revised dates and the open question of contact; the first-person witness removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 1b71ee30b5f623d84f79329a6e74c0bb59ded60d663f0c818221d797d81d286e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e2a2160719f7223cd9228d89e59ad5afadd0d4451abfe06951e4164ecb02d29e",
+  "reviewed": "2026-12-13"
+ },
+ "0194": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 43,000 BCE",
+     "corrected": "c. 45,000 BCE or earlier (genetic estimate)"
+    },
+    "region": {
+     "original": "Czechia",
+     "corrected": "Koněprusy caves, Bohemian Karst, Czechia"
+    },
+    "description": {
+     "original": "A woman's skull at Zlatý kůň — among the oldest modern humans in Europe, one of the first of our kind to see those rivers and skies.",
+     "corrected": "The skull of a woman from Zlatý kůň in Czechia, found in 1950, was shown by her genome in 2021 to be at least 45,000 years old; she belonged to a small early population, related to the Ranis people, that left no descendants."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Woman of Zlatý Kůň",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 43,000 is younger than the genetic minimum of about 45,000. The original described her as 'one of the first of our kind to see those rivers and skies', which is fair, but the poem now includes the long-mistaken date, the glue, her Neanderthal ancestry and her population's end. YAML pass: date corrected, region narrowed, short description corrected.",
+  "check": [
+   "Exact Neanderthal ancestry percentage (given as about three percent)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the skull's history: found in 1950, dated wrongly for decades, glue that spoiled the radiocarbon, a genome over 45,000 years old with long Neanderthal stretches, kin of the Ranis people, a population with no descendants; the first-person tone removed. Replaces the October 2026 overlay poem in revised-1h.json (SHA-256 4763b4efc21ee336e57d54a1f941b6c37a6c9c5bf155d9671c0a22aa815e32f7); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "72e3c4a255c7a42ef0fb9671b1a71599feb35f353d324f4ba8a4e4516ace7439",
+  "reviewed": "2026-12-13"
+ },
+ "0195": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 43,000 BCE",
+     "corrected": "c. 130,000 BCE"
+    },
+    "region": {
+     "original": "Croatia",
+     "corrected": "Hušnjakovo rock shelter, Krapina, Croatia"
+    },
+    "description": {
+     "original": "At Krapina, Neanderthals strung polished eagle talons into jewelry — they adorned themselves too, and the old story calling them brutes falls apart.",
+     "corrected": "Eight white-tailed eagle talons with cut marks and polish from the Neanderthal site of Krapina, about 130,000 years old, are read as jewellery made long before modern humans reached Europe."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Eagle's Gift",
+  "fit": "misfit",
+  "notes": "Misfit on date. The YAML date of about 43,000 has no basis; the Krapina layers are about 130,000 years old, which matters because it shows Neanderthals made ornaments long before Homo sapiens arrived. The original's 'strung into jewelry' is the excavators' reading and is kept as their view. Poem rewritten. YAML pass: date corrected (now far out of list order, flagged; this entry belongs near the 130,000-year entries), region narrowed, short description corrected.",
+  "check": [
+   "Whether the talons were jewellery (accepted by many, not all)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the excavated talons: eight claws from at least three white-tailed eagles, cut marks, polish and notches, about 130,000 years old, before modern humans reached Europe; the YAML date and 'the old story calling them brutes falls apart' framing corrected. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 a789b9effe9ce55b4a5a36970b4b0e948a135b36b80703c2b25ad8fc86b003e6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ba20c3e515349c6ce948cfb6596165f895bd91457ba74e2fcdf4e4bd53e024ac",
+  "reviewed": "2026-12-13"
+ },
+ "0196": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 42,000 BCE",
+     "corrected": "c. 40,800 BCE or earlier (minimum age)"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "El Castillo cave, Puente Viesgo, Cantabria, Spain"
+    },
+    "description": {
+     "original": "Hand stencils bloom on El Castillo's walls, perhaps painted by Neanderthal hands — a hand reaching out of 42,000 years, saying: I was here.",
+     "corrected": "A red disk in El Castillo cave has a minimum age of about 40,800 years and a hand stencil about 37,300; whether Neanderthals or early modern humans made the oldest marks is unresolved."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Red Disks of El Castillo",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 42,000 is older than the published minimum (about 40,800 for the disk, 37,300 for a hand). The original said hand stencils were 'perhaps painted by Neanderthal hands'; the Neanderthal possibility applies chiefly to the dated red disk and is unresolved. Poem rewritten. YAML pass: date corrected to a minimum, region narrowed, short description corrected.",
+  "check": [
+   "Whether Neanderthals or Homo sapiens made the oldest El Castillo marks",
+   "Reliability of the 2018 Neanderthal-age claims"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the dated marks: a red disk with a minimum of about 40,800, a hand stencil of at least 37,300, crusts that give only minimum ages, maker unresolved; 'I was here' voice removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 d72b732d19e388b312a2492d3223d14f06319919038db0d351e4f7ae65268b7e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "37c8a882eb748e4fb93fbd47f0c2086a2b77d64d8d0db13f1009990d998dfccb",
+  "reviewed": "2026-12-13"
+ },
+ "0197": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 41,000 BCE",
+     "corrected": "c. 40,000 BCE (c. 42,000 to 37,000)"
+    },
+    "region": {
+     "original": "Romania",
+     "corrected": "Peștera cu Oase, south-western Carpathians, Romania"
+    },
+    "description": {
+     "original": "A jaw at Peștera cu Oase carries a Neanderthal ancestor just generations back — the mixing was recent and real: somebody's great-grandfather.",
+     "corrected": "The Oase 1 jaw from a Romanian cave, about 42,000 to 37,000 years old, belongs to an early modern man with six to nine percent Neanderthal DNA and a Neanderthal ancestor four to six generations back."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Oase Jaw",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 41,000 sits inside the calibrated range (about 42,000 to 37,000) and is kept with the range given. The original's 'somebody's great-grandfather' is close but the genetics says four to six generations. Poem rewritten to the find, the genome and the line that ended. YAML pass: date annotated, region narrowed, short description corrected.",
+  "check": [
+   "Names of the three cavers (as reported in the literature)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the jaw and the 2015 genome: cavers in 2002, cave bear bones, six to nine percent Neanderthal DNA, an ancestor four to six generations back, no known descendants; 'great-grandfather' corrected. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 db6e134a3c1e83c35a5e3939e7bed20f38a17fd2a3bc50fbb8d007d96fc48002); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5c0bc879dd2e5cfce280930d247145ab10cecd36e2e0152c07ecf2bab22ad75c",
+  "reviewed": "2026-12-13"
+ },
+ "0198": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 40,000 BCE",
+     "corrected": "c. 40,000 BCE (c. 40,000 to 35,000)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Hohlenstein-Stadel cave, Lone valley, Swabian Jura, Germany"
+    },
+    "description": {
+     "original": "From mammoth ivory rose a half-man, half-lion — the first god we can hold: imagination made solid, forty thousand years ago, ancestor of every temple.",
+     "corrected": "The Lion Man, a 31 cm mammoth-ivory figure with a human body and lion's head from Hohlenstein-Stadel, is about 40,000 years old; found in 1939 and reassembled by 2013, it is one of the oldest figurative carvings, its meaning unknown."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Lion Man",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original called it 'the first god we can hold' and 'ancestor of every temple'; that reading is speculative. Poem rewritten to the carving, its finding and reassembly, and the open meaning. YAML pass: date annotated, region narrowed, short description corrected.",
+  "check": [
+   "Sex of the figure (debated)",
+   "Exact age within about 40,000 to 35,000"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the object and its story: mammoth ivory, found 1939, recognised 1969, restored and re-assembled 2012 to 2013, about 31 cm, meaning left open; 'first god' and 'ancestor of every temple' given as interpretations. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 c464e2f67587578a55e89938a684076ec89194921814663f71a908e00565d88d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7362e680b25b5a303f93e9c8c93df4d1d22dc604f5e5fd54b893009d4a9ce554",
+  "reviewed": "2026-12-13"
+ },
+ "0199": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 40,000 BCE",
+     "corrected": "c. 40,000 BCE (c. 40,000 to 35,000; Geissenklösterle flutes possibly c. 43,000)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Hohle Fels cave, Ach valley, Swabian Jura, Germany"
+    },
+    "description": {
+     "original": "A vulture's wing bone pierced with finger holes played at Hohle Fels — the oldest known music: a thin sweet tune in the cave dark, and nothing was ever the same.",
+     "corrected": "A griffon vulture wing-bone flute with five finger holes from Hohle Fels, about 40,000 to 35,000 years old, is among the oldest known musical instruments; flutes from nearby Geissenklösterle may be older."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bone Flute",
+  "fit": "fits",
+  "notes": "Fits its era. The original's vulture wing bone, finger holes and Hohle Fels setting are correct; 'the oldest known music' and 'nothing was ever the same' are softened, since the Geissenklösterle flutes may be older and the Divje Babe claim is debated. Poem refreshed to the five holes, the notch and the ivory flutes. YAML pass: date annotated, region narrowed, short description corrected.",
+  "check": [
+   "Age of the Geissenklösterle flutes relative to Hohle Fels"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Refreshed to the excavated flute: griffon vulture wing bone, five finger holes, a V-shaped notch, ivory flutes alongside, the dating range; 'nothing was ever the same' and the first-person tone removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 9ec81c6ba5fc34c09539db8e45d53d80e87dc21fa42bcee081cf2effeb07f8d4); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "48a58991dad78bfe68240ec8a6bd936a86f71267f87a0fb52b9077303e86fb56",
+  "reviewed": "2026-12-13"
+ },
+ "0200": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 40,000 BCE",
+     "corrected": "c. 40,000 BCE (earliest layers c. 45,000 to 42,000)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Kostenki, Don River, near Voronezh, Russia"
+    },
+    "description": {
+     "original": "At Kostenki, mammoth-hunter camps on the Don were used for ten thousand years — home not as a place built once, but a place returned to until returning became home.",
+     "corrected": "The Kostenki sites on the Don River record Homo sapiens returning for over twenty thousand years, from layers beneath Italian volcanic ash dated about 45,000 to 42,000 years ago to mammoth-bone houses about 22,000 years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Don River Camps",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the camps were used 'for ten thousand years'; the Kostenki sites span from about 45,000 to 42,000 years ago to about 22,000, more than twenty thousand years. The mammoth-bone houses belong to the later layers. Poem rewritten. YAML pass: date annotated, region narrowed, short description corrected.",
+  "check": [
+   "Earliest Kostenki dates (some think too old)",
+   "Whether the carved ivory piece is a human head"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Kostenki record: twenty-plus sites, earliest layers under Italian volcanic ash, Black Sea shells, Kostenki 14 genome, mammoth-bone houses much later; 'ten thousand years' corrected. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 9f5874e4bce41b53de61765910bff345cea3f7f66264f53cf859fc36ad8d3e04); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "9bb58fd300b9be424f175a0fd9bcea88dbcb3298bb7e8413d828be7007d7093c",
+  "reviewed": "2026-12-13"
+ },
+ "0201": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 39,300 BCE",
+     "corrected": "c. 39,850 BCE"
+    },
+    "region": {
+     "original": "Italy",
+     "corrected": "Campi Flegrei (Phlegraean Fields), Campania, Italy"
+    },
+    "description": {
+     "original": "The Campanian Ignimbrite buried Campania in ash and darkened Europe's sky — as it fell, the Neanderthals faded: the saddest extinctions are the ones nobody witnesses.",
+     "corrected": "The Campanian Ignimbrite eruption of the Campi Flegrei near Naples, about 39,850 years ago, spread ash as far as the Don River; most Neanderthal sites had ended before or around it, so its role in their extinction is doubted."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Ash That Changed Everything",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 39,300 is slightly young (about 39,850). The original said 'as it fell, the Neanderthals faded', presenting a causal link; most Neanderthal sites end before or around the eruption, and modelling suggests short cooling. The first-person 'I witnessed' is removed. Poem rewritten. YAML pass: date corrected, region narrowed, short description corrected.",
+  "check": [
+   "Role, if any, of the eruption in Neanderthal decline"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the eruption and its evidence: Campi Flegrei, flows over the Campanian plain, ash to the Don, Heinrich Event 4, Neanderthal sites mostly ending before or around it; the causal claim and 'I witnessed' removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 f5b5bf1cab1330366886c90c338adeab4c28e7c5d9956ff4b1e154ca9fca3432); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "97d409b6eb518081309e3f0f8def552cba0772e8d25ef2b4d11401bccfd114ef",
+  "reviewed": "2026-12-13"
+ },
+ "0202": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 38,000 BCE",
+     "corrected": "c. 35,000 BCE (U-series c. 37,000 to 32,000; cave used from c. 50,000)"
+    },
+    "region": {
+     "original": "Borneo",
+     "corrected": "West Mouth, Great Cave of Niah, Sarawak, Malaysian Borneo"
+    },
+    "description": {
+     "original": "In Niah's great cave mouth rests the oldest modern human in Southeast Asia — a pioneer at the edge of the known, kept by the deep dark.",
+     "corrected": "The Deep Skull, found in 1958 in the Great Cave of Niah in Sarawak, is a young modern human directly dated to about 35,000 years ago, in a cave used from about 50,000; its people lived skilfully in rainforest."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Deep Skull of Niah",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the skull 'rests in the deep deposits' of the cave mouth (it was removed in 1958 and studied) and treated the age as about 38,000; the direct U-series date is about 35,200, with the cave used from about 50,000. The first-person voice is removed. Poem rewritten. YAML pass: date corrected, region narrowed, short description corrected.",
+  "check": [
+   "Whether the Deep Skull is older than its U-series date",
+   "Sex of the individual (often given as probably female)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the find and its re-examination: found 1958 in Hell Trench, charcoal date, doubts, the 2000s project and the U-series date, rainforest life with toxic plants made edible; 'rests in the deep deposits' and the first-person voice removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 a8aee5d2562e62bba27cf4d76e28737ff88421c9a9f84fed28321b66799cd74d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "58dba61696a5c1f73523ec07f403730f6cc2705567dc03f525ed642708092b7c",
+  "reviewed": "2026-12-13"
+ },
+ "0203": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 37,000 BCE",
+     "corrected": "c. 33,000 BCE (c. 34,000 to 33,000)"
+    },
+    "region": {
+     "original": "Wales",
+     "corrected": "Goat's Hole Cave, Paviland, Gower Peninsula, Wales"
+    },
+    "description": {
+     "original": "A young hunter buried in red ochre with ivory and shells at Paviland — legend called him the Red Lady; the name was wrong, the honor was right.",
+     "corrected": "The 'Red Lady of Paviland', found by William Buckland in 1823 and taken for a Roman woman, is a young man buried with red ochre, ivory ornaments and shells about 34,000 to 33,000 years ago, the oldest known ceremonial burial in western Europe."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0164-0203 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Red Lady of Paviland",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date of about 37,000 is too old; the 2008 dates give about 34,000 to 33,000. The original's 'twenty-something' is close (the man is usually given as about twenty-five to thirty) and 'buried like royalty' is decoration. The first-person witness at the grave is removed. Poem rewritten to the burial and Buckland's misreading. YAML pass: date corrected, region narrowed, short description corrected.",
+  "check": [
+   "Age at death of the Paviland man",
+   "Whether the mammoth skull was part of the burial"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the burial and its history: ochre, periwinkle shells, ivory rods and rings, mammoth skull, Gravettian culture, Buckland's Roman 'Red Lady', Jacobi and Higham's 2008 dates; 'buried like royalty' and the first-person witness removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 b0d84c74c3336b881e26b6272474cca15f7d4b61feb247fb5f4ba732ad64e12b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6fef8c7ab7c0651ab742966fdfe4d096fcd580661c9d1d48fb89b0b021c025b6",
+  "reviewed": "2026-12-13"
  }
 }
