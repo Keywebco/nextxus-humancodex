@@ -5295,5 +5295,1278 @@
   "poem_change": "Rewritten in a period voice: heating the flint under the hearth, the antler tool pressing off flakes, the light through the finished point, the master and the apprentice in the deep cold; 'finest work the world has known' dropped; useful and display points distinguished. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 33e7cb52904486f2910034425b5d68a6fc4a2a87656eb545e5bfd2a99c11ad27); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "c8959ee646ec7e8f3320a67658ff5e94aa82ec921a2e7ed4dd3af32761f62ea4",
   "reviewed": "2026-12-13"
+ },
+ "0220": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Fishermen",
+     "corrected": "The Fishers of Ohalo"
+    },
+    "date": {
+     "original": "c. 23,000 BCE",
+     "corrected": "c. 21,000 BCE (about 23,000 years ago in calendar years)"
+    },
+    "region": {
+     "original": "Israel",
+     "corrected": "Ohalo II, south-western shore of the Sea of Galilee, Israel"
+    },
+    "description": {
+     "original": "At Ohalo II, a drowned camp preserved nets, hooks, and fish bones in mud — the first fishermen we can prove, and even their footprints survived.",
+     "corrected": "At Ohalo II on the Sea of Galilee, a flooded camp of brush huts from about twenty-three thousand years ago preserved fish bones, twisted fibre, grass bedding and ground wild cereals, rare evidence of Ice Age daily life."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Fishers of Ohalo",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 23,000 BCE confuses years ago with BCE; Ohalo II is about 23,000 years ago, roughly 21,000 BCE. 'The first fishermen we can prove' is wrong: fishing is far older elsewhere. Bone hooks and preserved footprints are not reported from Ohalo II as far as checked; removed. Nets are an inference from cordage and fish remains. Traveller narrator removed. Poem rewritten. Retitled from The First Fishermen. YAML pass: title, date, region, short description.",
+  "check": [
+   "Whether any net sinkers or hooks were reported at Ohalo II (none found in the sources checked)",
+   "Exact count of brush huts (six is the usual figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the lake low in the cold years, twisted fibre, fish split and dried, wild barley ground on a flat stone, grass bedding renewed, the man buried at the camp, the lake rising over the camp; 'first fishermen we can prove', hooks and footprints dropped as claims. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 f60526a6ac342c71631a47cf46dc2b4f584f14498806a7c2022fa5d18eee28bc); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "160d5de4e505a117f48804488e4623fa8377d57a64d5c5d215b2015d93c9cc34",
+  "reviewed": "2026-12-13"
+ },
+ "0221": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 23,000 BCE",
+     "corrected": "c. 21,000 BCE (about 23,000 years ago in calendar years)"
+    },
+    "region": {
+     "original": "Okinawa",
+     "corrected": "Sakitari Cave, Nanjo, southern Okinawa Island, Ryukyu Islands, Japan"
+    },
+    "description": {
+     "original": "Fishhooks carved from sea-snail shells at Sakitari Cave — the sea providing the tool to take from the sea: a technology as true as hunger and tide.",
+     "corrected": "In Sakitari Cave on Okinawa, islanders ground fishhooks from sea-snail shells about twenty-three thousand years ago, among the oldest fishhooks known, alongside autumn feasts of freshwater crabs."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Shell Hooks",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 23,000 BCE is about two thousand years early; the hooks are about 23,000 years ago, roughly 21,000 BCE. The YAML and October poems call the hooks barbed; they are simple unbarbed curved hooks. 'Oldest fishhooks in the world' is shared with Jerimalai, East Timor. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Number of hooks recovered (one finished, one unfinished in the 2016 report)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: grinding the top-shell into a curve, the autumn crabs by the cave stream, the open sea that brought the ancestors, the hook tied to fibre line; 'barbed' and 'oldest in the world' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 eba52fa92b22abdb35275bcf046a9ecb3c8992a9727336efca5f886e5901a635); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "60492931eaede02bc8472a96c6e334fd94558a893609925457bf22e3b22dbfa7",
+  "reviewed": "2026-12-13"
+ },
+ "0222": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 22,000 BCE",
+     "corrected": "c. 30,000 BCE (about 32,000 years ago in calendar years)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Yana Rhinoceros Horn Site, lower Yana River, Yakutia, north-eastern Siberia, Russia"
+    },
+    "description": {
+     "original": "Bone needles stitched fitted fur clothing at Yana — tailored garments as complex as a modern closet, sewn against fifty below: we sewed the world before we built it.",
+     "corrected": "At the Yana site above the Arctic Circle in Siberia, about thirty-two thousand years ago, mammoth hunters left eyed bone needles, beads and ivory tools, evidence for sewn clothing that let people live in the far north."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Sewn World",
+  "fit": "minor",
+  "notes": "Serves its theme with a date correction. The YAML date c. 22,000 BCE is about eight thousand years too late; Yana is about 32,000 years ago, roughly 30,000 BCE. Fitted clothing is an inference from eyed needles and climate; no clothing survives. 'Coldest inhabited place on Earth' and 'as complex as a modern closet' are untestable; removed. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. List-order flag: the corrected date is older than neighbouring entries.",
+  "check": [
+   "Earliest securely dated eyed needle (claims from Denisova Cave and Mezmaiskaya differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the needle of ivory, sinew thread, a hood fitted to a child, a boot sewn double, beads on the collar, the mammoth steppe in the long dark; 'coldest inhabited place' and 'modern closet' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 7e86310ed9b9e01d5f5c1f26f0f62dfb92573d2a24cac5ce6016f2c9ad55bdf4); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5bd78d3d7df768714ede6b483bf411e4d47f64035def98484137df9afb554a37",
+  "reviewed": "2026-12-13"
+ },
+ "0223": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 22,000 BCE",
+     "corrected": "c. 26,000-13,000 years ago (about 24,000-11,000 BCE; the Solutrean levels about 22,000 BCE)"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Cova del Parpalló, Mondúver massif near Gandia, Valencia, Spain"
+    },
+    "description": {
+     "original": "Thousands of engraved stone tablets piled up at Parpalló — a library of pictures in a cave: the first collection, the first museum, kept for knowing.",
+     "corrected": "At the Cova del Parpalló near Gandia in eastern Spain, Ice Age people engraved and painted more than five thousand small stone slabs with horses, ibex, deer and signs over many thousands of years."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Parpalló Plaques",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The single YAML date c. 22,000 BCE fits only the Solutrean part of a long sequence (roughly 26,000 to 13,000 years ago). 'Library', 'first collection' and 'first museum' are modern metaphors without evidence of a deliberate archive; recast as accumulated drawings. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Exact count of plaquettes (figures of about five thousand and more are cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: drawing a horse on a flat stone by the cave mouth, drawing again over an older ibex, the child copying, the slabs piling over generations; 'first museum' and 'library' dropped as claims; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 d01a6b38e08aa935fcc906c4f3fe65713397949bd3e09aae21638bbaeb304627); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e63364bf9070c2aa987970223451a1a644e0350a7e213af6d9b32e17db127132",
+  "reviewed": "2026-12-13"
+ },
+ "0224": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 20,000 BCE",
+     "corrected": "c. 18,000 BCE (dating disputed: about 20,000 to 25,000 years ago; first proposed about 9000 BCE)"
+    },
+    "region": {
+     "original": "Congo",
+     "corrected": "Ishango, on the Semliki River outlet of Lake Edward, Democratic Republic of the Congo"
+    },
+    "description": {
+     "original": "The Ishango bone carries rows of deliberate notches — someone counting, perhaps the moon: every calendar and census descends from those firelit cuts.",
+     "corrected": "The Ishango bone, a notched baboon fibula from Lake Edward in central Africa, probably about twenty thousand years old, carries grouped cuts read as a tally, a lunar count or arithmetic; its meaning is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Counting Bone",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Dating is disputed (originally about 9000 BCE; now usually about 20,000 years ago or more); the YAML c. 20,000 BCE is at the older end and is now hedged. Region 'Congo' narrowed to Ishango, Lake Edward, Democratic Republic of the Congo. The moon count is one interpretation among several; 'every calendar and census descends' is overstatement, removed. Traveller narrator removed. Poem rewritten without claiming one meaning. YAML pass: date, region, short description.",
+  "check": [
+   "Current best age estimate for the Ishango bone (about 20,000 to 25,000 years ago cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the bone held by the lake, cuts made in groups, the maker not telling us why, several possible meanings (moons, fish, days) left open; 'every calendar and census descends' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 02c95a16a9c4358547cc0497e512ba98fe5b0737ddc9d81d12fe926d74dbc070); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "8530bd3b8c2b37b3572e4ef8cec1a038b5fb6bb1b78457d512affba822b830eb",
+  "reviewed": "2026-12-13"
+ },
+ "0225": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 20,000 BCE",
+     "corrected": "c. 20,000 BCE (the Last Glacial Maximum, about 26,500 to 19,000 years ago; boundaries differ by study)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Northern Hemisphere: ice sheets over North America and northern Europe, with dry ice-free steppe across Siberia"
+    },
+    "description": {
+     "original": "The Last Glacial Maximum buried the north in ice — humanity held on at the edges, and outwaited it: the ice is gone, we are still here.",
+     "corrected": "During the Last Glacial Maximum, about twenty-six to nineteen thousand years ago, ice sheets covered much of North America and northern Europe, seas fell about one hundred and twenty metres, and people held on in refuges."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Great Ice",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Region 'Siberia' widened: Siberia was mostly ice-free steppe while the great ice sheets lay over North America and northern Europe. 'The ice is gone' corrected: Greenland and Antarctica remain ice-covered. Whether Siberia was depopulated at the peak is debated; now said. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact sea-level fall at the maximum (about 120 to 130 metres cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a Siberian band moving south along a river in the dry cold, herds thinning, the story that the world was once warmer, holding on in a sheltered valley; 'the ice is gone' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 1a28a50a2cdcfd366c783a5d9b5b99b0e37709d29d734cf37782d5ae8e6b1ea2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "32aec0dce698cac5b46948c2515cd8c59f40ddc69d72a58797077d54c92c27ce",
+  "reviewed": "2026-12-13"
+ },
+ "0226": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 18,000 BCE",
+     "corrected": "c. 18,000 BCE (Beringia was dry land through much of the last glacial period; people entered the Americas by about 16,000 years ago or earlier; dates disputed)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Beringia: the exposed Bering land bridge between north-eastern Siberia and Alaska"
+    },
+    "description": {
+     "original": "Beringia joined Asia and America in a vast grassland — hunters followed the herds east, the sea rose behind them, and forward was America.",
+     "corrected": "During the last ice age, low seas exposed Beringia, a broad grassland joining Siberia and Alaska where people lived and from which they entered the Americas; the date and route of that entry are still debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bridge of Grass",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Beringia was a homeland, not only a passage; the standstill hypothesis is now mentioned. The timing and route of entry into the Americas are disputed (coastal route, ice-free corridor, White Sands early dates); stated plainly. The YAML poem's 'forward was America' implies foreknowledge; removed. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Opening date of the Bering Strait (about 11,000 years ago in recent studies)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the grass plain as home, following the horse and bison east without knowing of continents, the sea further each generation in the stories, the young people going on; 'forward was America' and the sea rising behind dropped as foreknowledge; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 7eeaa6674b34d3b0e76566a970f0c43f3a847154053b593ad4cdac198810ab04); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7338eca6068a659f4f5a4cdc75970926bf7f32fc75e6d78c6880ccbe209947a5",
+  "reviewed": "2026-12-13"
+ },
+ "0227": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 18,000 BCE",
+     "corrected": "c. 18,000 BCE (about 22,000 to 20,000 years ago by charcoal dates; link to the bones debated)"
+    },
+    "region": {
+     "original": "Okinawa",
+     "corrected": "Minatogawa fissure, Yaese, southern Okinawa Island, Ryukyu Islands, Japan"
+    },
+    "description": {
+     "original": "The Minatogawa skeletons keep watch on Okinawa — islanders at the edge of the known world, which from inside is always the center.",
+     "corrected": "The Minatogawa fossils from a limestone fissure in southern Okinawa, about twenty thousand years old, include one of East Asia's most complete Ice Age skeletons; their link to the later Jōmon people is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Minatogawa People",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The date c. 18,000 BCE is within the calibrated range (about 22,000 to 20,000 years ago) but rests on charcoal whose link to the bones is questioned; now said. Whether the fissure was a burial or a natural trap is debated; whether they were Jōmon ancestors is debated. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Number of individuals represented (figures from four to about nine are cited)",
+   "Exact excavation years (about 1968 to 1974)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the island at the centre of their world, reef and crab and limestone, the ancestors' canoe crossing in story, a burial or loss in the cracks of the stone left uncertain; 'edge of the known world' reflection kept as a theme; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 8317a6d4f7f559eeb03f5d96aaa2f4ac56e0ca196d29410feaac8efed96d366c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ae5671335ba04c1a3c9e9f7c36be23e009d93c79cdedf601eecf5b0ba7f3ad8e",
+  "reviewed": "2026-12-13"
+ },
+ "0228": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 17,000 BCE",
+     "corrected": "c. 18,000 BCE (dating disputed: early Magdalenian about 20,000 years ago, or Badegoulian about 21,000 years ago)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Lascaux Cave, Montignac, Vézère valley, Dordogne, France"
+    },
+    "description": {
+     "original": "At Lascaux, aurochs charge across the ceiling in the greatest gallery of the Ice Age — running for seventeen thousand years, and running still.",
+     "corrected": "In the Hall of the Bulls at Lascaux in the Dordogne, painters of roughly twenty thousand years ago laid huge aurochs, horses and deer across white calcite walls; the exact date and meaning are still debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Hall of Bulls",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Dating is disputed (early Magdalenian about 20,000 years ago, or Badegoulian about 21,000 per Ducasse and Langlais 2019); stated plainly. 'Greatest gallery of the Ice Age' is a judgement, softened. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact length of the largest aurochs (about 5.2 metres often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the painters on scaffolds of branches, lamps of fat, pigment blown and brushed, the aurochs placed over the bulge of the rock, horses before bulls, meaning left unspoken; 'greatest gallery' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 18d0f1367c4f09cf0ccf786f84827d0bdf19f044673cfb309f2ce3c6a4c9548e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "57755a419c36eb23311a5ca5fc2e872d5dcf847e042674bc8eab47f8ae6ee5f0",
+  "reviewed": "2026-12-13"
+ },
+ "0229": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 16,500 BCE",
+     "corrected": "c. 16,500 BCE (bison about 17,000 to 18,000 years ago by radiocarbon; some signs older than 35,000 years; phases debated)"
+    },
+    "region": {
+     "original": "Spain",
+     "corrected": "Altamira Cave, Santillana del Mar, Cantabria, Spain"
+    },
+    "description": {
+     "original": "On Altamira's low ceiling, bison crowd shoulder to shoulder in red and black — once called too beautiful to be ancient, but beauty was first.",
+     "corrected": "On the low ceiling of Altamira in Cantabria, Magdalenian painters of roughly seventeen to eighteen thousand years ago used the bulging rock to shape bison in red and black; at first experts dismissed them as forgeries."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Altamira Bison",
+  "fit": "minor",
+  "notes": "Serves its era. The date c. 16,500 BCE is one estimate; radiocarbon on the bison suggests about 17,000 to 18,000 years ago, and some signs are older than 35,000; dating stated plainly. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Number of bison on the great ceiling (counts differ, often given as about fifteen to twenty-five)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the painter lying on her back under the low ceiling, the bulge of rock becoming a bison, red and black, scraping for light; a closing turn to the much later disbelief kept as a quiet afterword; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 2a39f4fdcc0d2ff912b68b4732f2c98f663a22b4c91680b833e1514a0caebb9e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1ca3ca5fa1c8332ec534a8edc33ecc00980a60a6822584ba74c7435198f636ea",
+  "reviewed": "2026-12-13"
+ },
+ "0230": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Footprints at Monte Verde",
+     "corrected": "The Footprint at Monte Verde"
+    },
+    "date": {
+     "original": "c. 16,000 BCE",
+     "corrected": "c. 12,500 BCE (Monte Verde II, about 14,500 years ago; older claims disputed)"
+    },
+    "region": {
+     "original": "Chile",
+     "corrected": "Monte Verde, Chinchihuapi Creek, near Puerto Montt, Los Lagos, southern Chile"
+    },
+    "description": {
+     "original": "Footprints pressed into peat at Monte Verde put people in South America far earlier than the books said — believe the mud: the feet were here.",
+     "corrected": "At Monte Verde in southern Chile, about fourteen and a half thousand years ago, a peat-covered camp preserved a long hide tent, plant foods, meat and a child's footprint, evidence that overturned the Clovis-first model."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Footprint at Monte Verde",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 16,000 BCE is too early; Monte Verde II is about 14,500 years ago, roughly 12,500 BCE; the older Monte Verde I claim is widely doubted. 'Footprints' plural and 'pressed into peat' corrected: a single reported footprint, probably a child's, in clay near a hearth; peat later covered the site. Traveller narrator removed. Poem rewritten. Retitled from The Footprints at Monte Verde. YAML pass: title, date, region, short description.",
+  "check": [
+   "Whether the footprint is described as a child's in the primary report (secondary sources say so)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the long hide tent, seaweed carried from the coast, wild potatoes, the medicine plants, a child stepping in the wet clay by the hearth, the bog later closing over; 'believe the mud' theme kept; plural footprints and peat corrected; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 9ce0ed47ddd7c441a9d9d943cf115d71cbbe1f8fc4cfd3fbda094607f7e731ba); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "df3641ba45504d66b50bb220725c60ee614238b04be1c8ecd5dd7b33abbe7b6c",
+  "reviewed": "2026-12-13"
+ },
+ "0231": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 15,000 BCE",
+     "corrected": "c. 15,000 BCE (about 18,000 to 17,000 years ago; dates vary between dwellings)"
+    },
+    "region": {
+     "original": "Ukraine",
+     "corrected": "Mezhyrich, confluence of the Ros and Rosava rivers, Cherkasy region, central Ukraine"
+    },
+    "description": {
+     "original": "At Mezhirich, whole villages rose from mammoth bones — jawbone walls, tusk arches: the most honest architecture ever built, where nothing was wasted.",
+     "corrected": "At Mezhyrich in central Ukraine, roughly eighteen thousand years ago, Epigravettian people built dwellings from mammoth bones, with walls of jaws stacked in patterns, on a treeless steppe after the Last Glacial Maximum."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Mammoth-Bone Houses",
+  "fit": "minor",
+  "notes": "Serves its era. Date c. 15,000 BCE is a fair round figure (about 18,000 to 17,000 years ago); now annotated. 'Whole villages' softened to four dwellings. Whether the bones came from hunting or scavenging is debated. 'Most honest architecture ever built' is a judgement, removed. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Number of mammoth jaws in the base of dwelling one (about ninety-five is often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: gathering bones from the old killing ground and the river bank, stacking jaws chin to chin, tusks for the doorway arch, hides over the top, the painted skull, storage pits; hunting versus gathering bones left open; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 08972c10de88dff7d06fe1f26c601730c92ac08e72444c0a28698dc93456df3d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "62b3dc2ee31d912af9907e765b000d10b072551f96b7287bd6ddfc0ce90566ce",
+  "reviewed": "2026-12-13"
+ },
+ "0232": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 14,800 BCE",
+     "corrected": "c. 12,300 BCE (human coprolites about 14,300 years ago)"
+    },
+    "region": {
+     "original": "Oregon",
+     "corrected": "Paisley Five Mile Point Caves, Summer Lake basin, Lake County, south-central Oregon, USA"
+    },
+    "description": {
+     "original": "In Oregon's Paisley Caves, ancient human DNA survived in old hearth ash — the first Americans leaving their mark not in stone, but in themselves.",
+     "corrected": "In Oregon's Paisley Caves, dried human coprolites about fourteen thousand three hundred years old preserved DNA of people who lived in the Americas before Clovis; their dating has been debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Paisley Caves",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 14,800 BCE is too early; the human coprolites are about 14,300 years ago, roughly 12,300 BCE. 'DNA in old hearth ash' is wrong: it came from dried coprolites; corrected. Contamination debate stated. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Exact calibrated age of the oldest human coprolite (about 14,300 years ago)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a band sheltering in the lake-cut caves, rushes and wetland food, a candid nod to what they left behind, the dry air keeping it; 'hearth ash' corrected to coprolites in the description; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 250cdbe32a3d7ba948b381c5bec22506d5c580451506f1ab2c82f218d7c0112d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "925e8a9fc9d0f36ece8168b425be5a3d3ff277b2a56ff4defe309729e4e7637f",
+  "reviewed": "2026-12-13"
+ },
+ "0233": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 14,500 BCE",
+     "corrected": "c. 12,600 BCE (about 14,550 years ago)"
+    },
+    "region": {
+     "original": "Florida",
+     "corrected": "Page-Ladson site, sinkhole in the Aucilla River, Jefferson and Taylor counties, north-western Florida, USA"
+    },
+    "description": {
+     "original": "At Page-Ladson, hunters butchered a mastodon beside a Florida sinkhole — new to the southern country, learning it the old way: hungry, careful, brave.",
+     "corrected": "At Page-Ladson, a sinkhole now under the Aucilla River in Florida, people left stone tools beside mastodon bones and a cut-marked tusk about fourteen and a half thousand years ago, long before Clovis."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Page-Ladson Hunters",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 14,500 BCE is too early; the site is about 14,550 years ago, roughly 12,600 BCE. 'Butchered' hedged: butchery or scavenging of a mastodon, with cut marks on a tusk and tools nearby. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Who the site is named after (local people; names not confirmed in sources checked, so left out)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a dry land, the pond in the sinkhole, a mastodon dead or dying at the water, cutting the tusk from the skull, the stone blade dulling, the water rising over all later; 'hungry, careful, brave' kept as theme; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 779fd5496ef97254bd1a465802d210477e70d17021965c29037f3eeda71d9f33); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "30092d6cdb709b7f0f7ee81f407b4744b2e44b1e799141d0a9e12f02b2144f1a",
+  "reviewed": "2026-12-13"
+ },
+ "0234": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 14,500 BCE",
+     "corrected": "c. 14,500 BCE (about 17,000 to 15,500 years ago by radiocarbon)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Grotte de Niaux, Vicdessos valley near Tarascon-sur-Ariège, Ariège, French Pyrenees"
+    },
+    "description": {
+     "original": "Deep in Niaux, charcoal horses run across black walls, visible only by torchlight — hope drawn in charcoal in the deepest room of the mountain.",
+     "corrected": "Deep in the cave of Niaux in the French Pyrenees, Magdalenian artists of about sixteen thousand years ago drew bison, horses and ibex in black outline in the Salon Noir, far from daylight."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Niaux Horses",
+  "fit": "fits",
+  "notes": "Fits its era. The date c. 14,500 BCE is reasonable (about 17,000 to 15,500 years ago by radiocarbon). Bison outnumber horses in the Salon Noir; now said. 'Hope drawn in charcoal' is interpretation; recast without a single meaning. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Distance from the entrance to the Salon Noir (about seven hundred to eight hundred metres cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the long walk into the mountain with a torch, the black room, drawing the horse with charcoal and a quick line, the child's feet in the clay passage; 'hope drawn in charcoal' recast; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 8cfef3feeddbe215346439f7b06828aa94dceb22a6f970571ecbe068889ed3fa); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e53aac3805f9e6c928e47e13368fc9a53bb311eda69cf21c2209b2f2be033c29",
+  "reviewed": "2026-12-13"
+ },
+ "0235": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Dog",
+     "corrected": "The Oberkassel Dog"
+    },
+    "date": {
+     "original": "c. 14,200 BCE",
+     "corrected": "c. 12,200 BCE (about 14,200 years ago)"
+    },
+    "region": {
+     "original": "Germany",
+     "corrected": "Bonn-Oberkassel, Rhine valley, North Rhine-Westphalia, Germany"
+    },
+    "description": {
+     "original": "A puppy buried beside two people at Bonn-Oberkassel — nursed through illness, loved and mourned: the first dog was not tamed, it was welcomed.",
+     "corrected": "At Bonn-Oberkassel in Germany, about fourteen thousand two hundred years ago, a man and a woman were buried with a puppy that people had nursed through serious illness; it is the oldest undisputed dog burial."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Oberkassel Dog",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 14,200 BCE confuses years ago with BCE; the grave is about 14,200 years ago, roughly 12,200 BCE. 'The first dog' is overstated: it is the oldest undisputed dog burial; dog domestication is older and debated. Retitled from The First Dog. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Ages of the man and woman (recent estimates differ from the 1919 report)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the puppy sick with the shaking illness, kept warm and fed by hand, the man and woman, the death and the shared grave with red earth; 'not tamed, it was welcomed' kept as theme; 'first dog' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 eaae0f251e01392105875c4f36413ecd843e7bc422e741b60cbdaa38a547c56c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "fa09cf0db9ae4e6762a5e7d69878f7ea96496e60bd89216f07b556d4b5b4c2b1",
+  "reviewed": "2026-12-13"
+ },
+ "0236": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 14,000 BCE",
+     "corrected": "c. 14,000 BCE (Middle Magdalenian, roughly 17,000 to 15,000 years ago; not directly dated)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Tuc d'Audoubert, Volp caves, Montesquieu-Avantès, Ariège, French Pyrenees"
+    },
+    "description": {
+     "original": "Two life-sized bison modeled in clay lean against the wall at Tuc d'Audoubert — sculpture's first masterpiece, made for the making, left in the dark like a prayer.",
+     "corrected": "Deep in the cave of Tuc d'Audoubert in the Pyrenees, Magdalenian artists of roughly sixteen thousand years ago modelled two clay bison about sixty centimetres long, among the finest Ice Age clay sculptures."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Clay Bison",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The bison are about sixty centimetres long, not life-sized; corrected. 'Sculpture's first masterpiece' is wrong; carved figures are far older; removed. The dance interpretation of the heel prints is doubted. Date c. 14,000 BCE kept but annotated (not directly dated). Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact length of each bison (about 61 and 63 centimetres cited)",
+   "Year of the bison discovery within 1912 (July for the cave, October for the bison in some accounts)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: crawling deep with a lamp, pulling clay from the floor, shaping the female and the male behind her, smoothing the backs with a wet thumb, leaving them against the rock in the dark; 'life-sized' and 'first masterpiece' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 2e574dd298b313e6d6aaed81019b100fbadeb8d0687a855a1ccdbf433b6eea25); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b0e0b3e1e5a109e45fbfc531f2b9f2aa0c6916571373f20fc2dd9631950f8e90",
+  "reviewed": "2026-12-13"
+ },
+ "0237": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 14,000 BCE",
+     "corrected": "c. 12,400 BCE (about 14,400 years ago)"
+    },
+    "region": {
+     "original": "Jordan",
+     "corrected": "Shubayqa 1, Black Desert (Harrat al-Sham), north-eastern Jordan"
+    },
+    "description": {
+     "original": "At Shubayqa, wild grains were ground and baked on hearths — bread fourteen thousand years before the pyramids: the first loaf, broken and shared.",
+     "corrected": "At Shubayqa 1 in Jordan's Black Desert, Natufian people baked flatbread from wild cereals and club-rush tubers about fourteen thousand four hundred years ago, the oldest known bread, thousands of years before farming."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Bread",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 14,000 BCE is too early; the bread is about 14,400 years ago, roughly 12,400 BCE. 'Baked on hearths' kept; ingredients included club-rush tubers as well as wild cereals. 'Oldest bread' is as far as known, not proven to be the first. Overlaps entry 0247 (same site); 0247 now focuses on making bread and the feasting debate. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Exact cereals in the bread (wild barley, einkorn or oats were suggested)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: gathering wild grain and club-rush roots by the wetland, grinding in the basalt house, the dough on the hot stones, the bread shared; 'fourteen thousand years before the pyramids' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 b4ea7afd253234b13fb60988a51386c900fe1012dba9480f4e62001ac0e30f95); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b305dba6875b6f146f2bfa4ad08d6058fcf088c7865f49001587eec826ffc4f5",
+  "reviewed": "2026-12-13"
+ },
+ "0238": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 13,500 BCE",
+     "corrected": "c. 13,500 BCE (decorated Magdalenian spear-throwers about 17,000 to 14,000 years ago; the tool is older)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Magdalenian sites of south-western France: Montastruc, Le Mas d'Azil, La Madeleine"
+    },
+    "description": {
+     "original": "The atlatl — a hooked stick that hurls a spear twice as far — rewrote the hunt: all technology has ever been is the arm, made longer.",
+     "corrected": "In Magdalenian France, hunters carved spear-throwers of antler with leaping horses and other animals; the hooked shaft sent darts faster and farther than the hand alone, though the tool is older still."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Spear-Thrower",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. 'Twice as far' is hedged; the gain depends on dart, thrower and skill. The spear-thrower is older than this date (Solutrean at least), and possibly much older; now said. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Age of the Combe-Saunière spear-thrower hook (Solutrean; exact date varies by source)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: carving a leaping horse on the antler, fitting the dart into the hook, the long swing, the reindeer at a distance, teaching the boy; 'twice as far' dropped as a claim; 'all technology is the arm made longer' kept as theme; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 e23f9e0abb2a637e25b988f599daf775bfc9f85d0edfda52e3abfdac642d4c76); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4769455b72e950dc807b21fd120ab1cd648c38f58d097052df42dade53314a9d",
+  "reviewed": "2026-12-13"
+ },
+ "0239": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 13,200 BCE",
+     "corrected": "c. 11,000 BCE (Clovis about 13,050 to 12,750 years ago)"
+    },
+    "region": {
+     "original": "North America",
+     "corrected": "North America, from the Atlantic to the Pacific and from southern Canada to northern Mexico; type site Blackwater Draw, Clovis, New Mexico"
+    },
+    "description": {
+     "original": "Fluted Clovis spear points swept across North America with the mammoth hunters — an idea with legs: the mammoths are gone, the points remain, sharp as signatures.",
+     "corrected": "Fluted Clovis points spread across North America about thirteen thousand years ago, used by mobile hunters of mammoth, bison and smaller game; Clovis is no longer thought to be the first American culture."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Clovis Points",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 13,200 BCE is too early; Clovis is about 13,050 to 12,750 years ago, roughly 11,100 to 10,800 BCE. 'Mammoth hunters' softened: they hunted many animals; Clovis is no longer considered the first culture in the Americas. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than several following entries.",
+  "check": [
+   "Exact span of Clovis in calibrated years (about 13,050 to 12,750 years ago per Waters 2020; older studies give 13,250 to 12,800)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: choosing the good stone from far away, striking the flute, binding to the shaft, the mammoth at the waterhole, the cache of big points given to the earth; 'mammoths are gone, points remain' kept as theme; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 f1392f09574d0bb613c1a5228cb243530fe0ef87c84c467f7a9bda7e338133f5); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1fcc2f927086e02187391f2696a0eddd1ebacbeed576d19a156e9c719f39aa39",
+  "reviewed": "2026-12-13"
+ },
+ "0240": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 13,000 BCE",
+     "corrected": "c. 10,800 BCE (about 12,600 to 12,900 years ago)"
+    },
+    "region": {
+     "original": "New Mexico",
+     "corrected": "Anzick site, near Wilsall, Park County, Montana, USA"
+    },
+    "description": {
+     "original": "A toddler buried under red ochre with fine Clovis tools in New Mexico — the first Americans honored their smallest: it was never the mammoth, it was the child.",
+     "corrected": "Near Wilsall, Montana, about twelve thousand seven hundred years ago, a young boy was buried with more than a hundred Clovis stone and antler tools coated in red ochre; his genome links him to many living Native Americans."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Anzick Child",
+  "fit": "misfit",
+  "notes": "Misfit in its metadata, fixed. The YAML places the burial in New Mexico; it is near Wilsall, Montana. The date c. 13,000 BCE is too early; the burial is about 12,600 to 12,900 years ago, roughly 10,800 BCE. 'The first Americans' softened: Clovis people were not the first. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than several following entries.",
+  "check": [
+   "Exact number of artefacts in the cache (figures of about one hundred to over one hundred and twenty are cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the small boy laid under the rock ledge, the best points chipped by the best hands, red ochre poured over all, the grief of the band; 'it was never the mammoth, it was the child' kept as theme; New Mexico corrected; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 656d84fd80ac0ad4034980eaf89cc3add520d3e4fe83430206ed3d2cb7cb0047); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3ad5528d7e6aa3771be883325dc18ed1e09d38601445a63e52b15823e0a92afb",
+  "reviewed": "2026-12-13"
+ },
+ "0241": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 12,900 BCE",
+     "corrected": "c. 10,900-9,700 BCE (about 12,900 to 11,700 years ago)"
+    },
+    "region": {
+     "original": "Global",
+     "corrected": "Global, strongest around the North Atlantic (Greenland, northern Europe, North America)"
+    },
+    "description": {
+     "original": "The Younger Dryas snapped the thaw back into a thousand years of ice — adapt or starve: the world tried to end us again, and we refused, again.",
+     "corrected": "About twelve thousand nine hundred years ago, the Younger Dryas brought a sudden return of near-glacial cold, strongest around the North Atlantic, that lasted more than a thousand years; its cause is still debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Year the Cold Returned",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 12,900 BCE confuses years ago with BCE; the Younger Dryas began about 12,900 years ago, roughly 10,900 BCE. 'Global' narrowed: effects were strongest around the North Atlantic and varied elsewhere. The cause is debated (meltwater versus impact); stated. 'A thousand years of ice' softened. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than entries 0242 to 0244.",
+  "check": [
+   "Magnitude of Greenland cooling (about ten degrees or more cited; varies by study)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a northern band seeing the birch woods die back, the reindeer return, the lake freeze longer, the old grandmothers' stories of cold, people moving and adapting; 'the world tried to end us' softened; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 dd682602fda6e9bd8b6de52876ab0b8fdc5b74e31e30700cd1f4c92eea1c38d1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b2b9a485d8e2094012c552d8329f2c7f139c94c2af1ef2652d2a19cce31c9936",
+  "reviewed": "2026-12-13"
+ },
+ "0242": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 12,500 BCE",
+     "corrected": "c. 12,500 BCE (Natufian about 15,000 to 11,700 years ago; Early Natufian at this date; phase boundaries debated)"
+    },
+    "region": {
+     "original": "Israel",
+     "corrected": "The Levant: modern Israel, Palestine, Jordan, Lebanon and western Syria"
+    },
+    "description": {
+     "original": "In the Levant, the Natufians settled beside wild grain fields — villages before seeds: the world about to change more than ever, starting with staying put.",
+     "corrected": "In the Levant about fourteen and a half thousand years ago, Natufian hunter-gatherers built stone houses beside wild grain and buried their dead at home, settling before farming; how sedentary they were is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Natufian Harvest",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Region 'Israel' widened to the Levant. 'Villages before seeds' is fair; how sedentary the Natufians were is debated; now said. Date c. 12,500 BCE kept and annotated. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Attribution and date of the Ain Sakhri figurine (usually Natufian, about 11,000 years ago or older)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the hillside of wild wheat and barley ripening, oaks and almonds, gazelle, the shell headdress of the dead, the decision to stay through the winter; 'about to change more than ever' kept as theme without foreknowledge; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 7136e70fc1bf19054824be81d4c8b8d8aeb94482b6a8525e4f66d1a423defdb2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "27367023a9681296b38a85c3c1a712d685c2b9282ca1f4d048bc8ad420843843",
+  "reviewed": "2026-12-13"
+ },
+ "0243": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Village",
+     "corrected": "The Houses of Ain Mallaha"
+    },
+    "date": {
+     "original": "c. 12,000 BCE",
+     "corrected": "c. 12,000 BCE (Early Natufian, about 14,500 to 13,500 years ago; dates of levels debated)"
+    },
+    "region": {
+     "original": "Israel",
+     "corrected": "Ain Mallaha (Eynan), former Lake Hula, upper Jordan valley, northern Israel"
+    },
+    "description": {
+     "original": "At Ain Mallaha, round stone houses cluster by the lake — people stop wandering and a new age begins: everything, cities and nations and all of it, started here.",
+     "corrected": "At Ain Mallaha by the former Lake Hula in northern Israel, Natufian people built round stone houses and buried their dead beneath them, one with a puppy, about fourteen thousand years ago."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Houses of Ain Mallaha",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. 'The first village' and 'everything started here' are overstated; it is one of the earliest stone-built settlements, and whether it was lived in year-round is debated. Retitled from The First Village. Traveller narrator removed. Poem rewritten. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Sex and age of the person buried with the puppy (reported as elderly; sex uncertain)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: building the round houses by the spring and lake, fish and waterfowl, the old one buried with the puppy beneath the house, staying; 'everything started here' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 f721f704412d2baf744419ea020b3d3922cb51d9522ffdbe86d75033d837d1fa); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6d4a2b4d9060b466b2aa7a2e1154182bfb551b4cffdc705bfeadf43ef7e625f1",
+  "reviewed": "2026-12-13"
+ },
+ "0244": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 12,000 BCE",
+     "corrected": "c. 12,000 BCE (Natufian wild cereal harvesting, about 15,000 to 12,000 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant: hillsides of modern Israel, Jordan, Lebanon and Syria; harvesting tools from Kebara, el-Wad and other Natufian sites"
+    },
+    "description": {
+     "original": "Natufian foragers reap wild wheat with flint sickles, filling baskets from fields nobody planted and nobody owned.",
+     "corrected": "In the Levant about fourteen thousand years ago, Natufian foragers cut wild wheat and barley with sickles of flint blades set in bone handles, harvests that helped make settled life possible before farming."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wild Wheat Harvest",
+  "fit": "minor",
+  "notes": "Serves its era. 'Nobody owned' is a modern image; how Natufians thought about land rights is unknown; hedged. 'Flint sickles' clarified as flint blades set in bone or wood handles. Traveller narrator removed (YAML voice). Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact yield in Harlan's experiment (about one kilogram of clean grain per hour often cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: watching the wild stands ripen, the bone sickle with flint teeth, cutting before the ears shatter, carrying the sheaves, the shine on the blades; 'nobody owned' softened; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-11.json (SHA-256 0233882f7c2b1a897eb96558ae81db20dd655dfd7beb391aa24777c0a27bd75e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "21c92874760a85e48f193ec5ad5511c2e00cc47a1e8501b51ee932862beed3d3",
+  "reviewed": "2026-12-13"
+ },
+ "0245": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 11,800 BCE",
+     "corrected": "c. 11,800 BCE (Late Natufian; clear evidence for cultivation of wild cereals mostly about 11,500 to 10,500 years ago; debated)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant and northern Syria: wild cereal stands near Natufian and early Neolithic sites"
+    },
+    "description": {
+     "original": "Villagers tend and guard wild barley stands, weeding them like gardens without ever planting a single seed.",
+     "corrected": "In the Levant, some scholars argue, Late Natufian foragers began to tend stands of wild barley and wheat before domestication; clear evidence for such cultivation comes slightly later, and its timing is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Gardeners of the Hills",
+  "fit": "minor",
+  "notes": "Serves its theme as a hypothesis. Tending wild stands in the Natufian is suggested but not proven; clearer evidence for cultivation of wild cereals is PPNA (about 11,500 to 10,500 years ago). 'Guarded the barley from the goats' is anachronistic (no domestic goats); changed to wild animals. 'Without ever planting a single seed' is unknowable; removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Whether any Natufian site has direct evidence of cultivated wild cereals (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: tending the barley stand, pulling the thistles, chasing gazelle and boar, maybe scattering a handful of grain back where it grew thin; 'the gardener came before the seed' kept as theme; goats removed. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 89f87363d9074590bdf48cd4fec575d69ca906096f38a59a20cf7166d9db4d6c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b78022fb1032701e464e95bda327d33aa3845823535ffd79f5c2a9919c71f092",
+  "reviewed": "2026-12-13"
+ },
+ "0246": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 11,600 BCE",
+     "corrected": "c. 11,600 BCE (Natufian round houses, mostly Early Natufian about 15,000 to 13,500 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant: Ain Mallaha, Hayonim, el-Wad and Wadi Hammeh 27 near Pella, Jordan"
+    },
+    "description": {
+     "original": "Families build round stone huts with sunken floors — the first homes meant to stand for generations, not seasons.",
+     "corrected": "Natufian families in the Levant built round and oval houses with stone foundations, sunk into slopes and ridges such as Wadi Hammeh 27 in Jordan, rebuilding them over generations about fourteen thousand years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "Stone Houses on the Ridge",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. 'The first homes ever built to last' is overstated (Mezhyrich, Ohalo II and others are earlier). The date c. 11,600 BCE is at the Early-Late Natufian transition; the best stone houses are mostly earlier. Houses were rebuilt often, and sedentism is debated. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact dates of the main Wadi Hammeh 27 occupation (Early Natufian, about 14,500 to 14,000 years ago cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: digging into the ridge, setting stones, the carved stone by the door, rebuilding on old foundations, the valley below; 'first homes ever built to last' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 1fe76b416cf4a775d3c10f9a0c353c880ffd3ea220b0272802c2d1a6e3dc8496); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "db6685763183ae925b75673b2d1d13d009e06a2d77f3c67701ba75fd08441cbe",
+  "reviewed": "2026-12-13"
+ },
+ "0247": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Loaf of Bread",
+     "corrected": "Making Bread at Shubayqa"
+    },
+    "date": {
+     "original": "c. 11,400 BCE",
+     "corrected": "c. 12,400 BCE (about 14,400 years ago)"
+    },
+    "region": {
+     "original": "Jordan",
+     "corrected": "Shubayqa 1, Black Desert (Harrat al-Sham), north-eastern Jordan"
+    },
+    "description": {
+     "original": "Flatbread baked from wild grain in Jordan, long before anyone plants a field — food as ritual first, survival second.",
+     "corrected": "At Shubayqa 1 in Jordan, Natufian people made unleavened flatbread from husked, ground wild grain and club-rush roots about fourteen thousand four hundred years ago; some scholars think bread was then a special food."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "Making Bread at Shubayqa",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections; overlaps 0237 (same site). The YAML date c. 11,400 BCE is about a thousand years too late; Shubayqa bread is about 14,400 years ago, roughly 12,400 BCE. 'Food as ritual first' is a hypothesis; hedged. 'It rose into the smoke' implies leavening; the bread was probably unleavened; corrected. Traveller narrator removed. Poem rewritten. Retitled from The First Loaf of Bread to distinguish it from 0237. YAML pass: title, date, region, short description. List-order flag: corrected date is earlier than neighbouring entries 0244 to 0246.",
+  "check": [
+   "Whether the bread was cooked on hot stones or in ashes (both suggested)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the long labour of husking and grinding, sieving, mixing roots and grain, baking flat on the hearth for a gathering; leavening dropped; 'ritual before meal' recast as a question; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 9fe02c9ff0e2895da1abed989c74754b9aee5560d48b4c8b6198bf02e5f5be8b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1308e9628bbd0cb697ccb10cd3234ba81aec0bd9e1dbc6bd841b2b5b5670813b",
+  "reviewed": "2026-12-13"
+ },
+ "0248": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 11,200 BCE",
+     "corrected": "c. 10,000 BCE (about 12,000 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Hilazon Tachtit Cave, western Galilee, Israel"
+    },
+    "description": {
+     "original": "A lame elder woman buried with fifty tortoises, an eagle's wing, and a boar's leg — the oldest known shaman's funeral.",
+     "corrected": "At Hilazon Tachtit cave in Galilee, about twelve thousand years ago, a woman with a disability was buried with about fifty tortoise shells, an eagle's wing and other animal parts; excavators think she was a shaman."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Shaman's Grave",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 11,200 BCE is about 1,200 years too early; the burial is about 12,000 years ago, roughly 10,000 BCE. 'Shaman' is the excavators' interpretation, now hedged. Region narrowed to Hilazon Tachtit, western Galilee. 'Grandest funeral the world had yet seen' and 'queen' removed. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than entries 0249 to 0258.",
+  "check": [
+   "Exact radiocarbon date range of the burial (about 12,000 years ago is the published figure)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the woman who walked with a limp and knew the animals, laying the tortoises and the eagle's wing, the aurochs tail and the leopard bone, the feast after, the stones laid over; 'queen of the invisible world' and 'oldest funeral' dropped; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 56a15521a741e42349f3ef7126de5994d0ea3762db66e1a7da5d0cfd088ff31c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "81b224af90102b711188ed291c621aad122dddacc1c021502f2a535edf18ef82",
+  "reviewed": "2026-12-13"
+ },
+ "0249": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 11,000 BCE",
+     "corrected": "c. 11,000 BCE (Natufian, about 13,000 to 13,700 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Raqefet Cave, eastern slope of Mount Carmel, northern Israel"
+    },
+    "description": {
+     "original": "Beer is brewed for feasts at cave mouths, centuries before the first farmed grain is ever planted — the party predates the farm.",
+     "corrected": "At Raqefet Cave on Mount Carmel, residues in rock-cut mortars about thirteen thousand years old have been read as the oldest known beer, brewed by Natufians for funeral feasts; the claim is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Beer",
+  "fit": "minor",
+  "notes": "Serves its era as a hypothesis. The Raqefet beer claim (Liu and colleagues 2018) is debated; now hedged. Region narrowed to Raqefet Cave, Mount Carmel. 'Brewed for feasts at cave mouths' kept as interpretation linked to funerals. Overlaps 0253; 0253 now focuses on funeral feasting. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Whether later studies have confirmed or rejected the Raqefet beer residues"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: soaking and sprouting the wild grain, mashing it in the stone mortar, warming it, the drink for the dead and the living, flowers in the graves; 'the party predates the farm' kept as hypothesis; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 7703ec73cb0d614e51d3b7d351d56b6a204df729109be9799db7603cb526551b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "13db824d41e202afe863258d774823a70ff0cb148d7703e73293202684a88176",
+  "reviewed": "2026-12-13"
+ },
+ "0250": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 11,000 BCE",
+     "corrected": "c. 9500 BCE (large enclosures about 9600 to 8800 BCE)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Göbekli Tepe, Germuş ridge near Şanlıurfa, south-eastern Anatolia, Turkey"
+    },
+    "description": {
+     "original": "Before villages or farms exist, hunters raise enormous carved T-pillars — the temple comes before the field.",
+     "corrected": "At Göbekli Tepe in south-eastern Turkey, hunter-gatherers of about eleven and a half thousand years ago raised carved T-shaped stone pillars in great enclosures; whether it was a temple, a settlement or both is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "Pillars Before Plows",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. The YAML date c. 11,000 BCE is about 1,500 years too early; the large enclosures are about 9600 to 8800 BCE. 'Before villages exist' is not right: villages existed in the Natufian and nearby, and recent work shows houses at Göbekli Tepe itself; the temple interpretation is debated. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than several following entries.",
+  "check": [
+   "Exact height and weight of the largest pillars (about five and a half metres and up to about ten tonnes are cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: cutting a pillar from the bedrock, carving the fox and the arms, raising it in the ring, the gathering of many bands; 'before villages or farms' qualified; 'temple before the field' kept as a question. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 65c88d5408adbf70f4116edc2e6feaea32de06b730082acb204e0818d21c9738); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1cb13eb7237c12c76f5958cbbd72d4fc1eaafcb75bda4b189dc0785dbd8953f6",
+  "reviewed": "2026-12-13"
+ },
+ "0251": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,900 BCE",
+     "corrected": "c. 10,900 BCE (Late Natufian; glossed sickle blades from about 15,000 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant: Natufian sites including Kebara Cave and el-Wad, Mount Carmel, Israel"
+    },
+    "description": {
+     "original": "Flint blades set into bone handles make sickles that cut wild grain fast enough to feed a crowd.",
+     "corrected": "Natufian harvesters in the Levant set small flint blades in grooved bone handles to make sickles that cut wild cereals efficiently; the blades still carry the gloss of the stems they cut."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Harvest Tools",
+  "fit": "minor",
+  "notes": "Serves its era. 'First harvest tools' is broadly right for sickles in the Levant, though people harvested plants before with other tools. 'Fast enough to feed a crowd' hedged as inference. The gloss-cultivation argument is debated. Overlaps 0244; this entry focuses on the tool. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Earliest date of glossed sickle blades in the Levant (Early Natufian or earlier; varies by site)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: cutting the groove in the bone, knapping small blades, setting them in resin, testing the edge, the shine after harvest; 'feed a crowd' softened. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 9f6d799b3e2570879331240df4419bd82b1ab3e42bffd19a31464afc4d7685b1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d376c61d517904ec7d3f5897853d46277b685bc09a9182e1446d6b5ca66ec97f",
+  "reviewed": "2026-12-13"
+ },
+ "0252": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,800 BCE",
+     "corrected": "c. 10,800 BCE (Natufian dog burials about 14,000 to 12,500 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant: Ain Mallaha (Hula valley) and Hayonim Terrace (western Galilee), Israel"
+    },
+    "description": {
+     "original": "The boldest wolves begin lingering at campfires, taking scraps from human hands — the long road to the dog begins.",
+     "corrected": "In Natufian villages of the Levant, dogs lived with people and were buried with them, as at Ain Mallaha and Hayonim Terrace, among the earliest dog burials in the Near East; where dogs were first domesticated is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Tamed Wolf",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML picture of wolves beginning to linger at campfires describes an earlier stage of domestication; by this time dogs existed (Bonn-Oberkassel, 0235, is earlier); reframed around Natufian dogs at Ain Mallaha and Hayonim Terrace. Where dogs were domesticated is debated. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Calibrated date of the Ain Mallaha puppy burial (about 14,000 years ago cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the dog from a line of wolf-kin, sleeping by the house, helping with the gazelle, buried with its people; 'the long road begins' recast because dogs already existed. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 6de0116be464a1e8038fada1efca93b109559e2f2fb5005800b2581ccd57d39d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "440300ba9929cf9a699a2c8f3d83bd1ef5790829fbc65f375dadff17dfe2f546",
+  "reviewed": "2026-12-13"
+ },
+ "0253": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,700 BCE",
+     "corrected": "c. 10,700 BCE (Late Natufian funeral feasts about 13,000 to 12,000 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Natufian burial caves of the southern Levant: Hilazon Tachtit (western Galilee) and Raqefet (Mount Carmel), Israel"
+    },
+    "description": {
+     "original": "Rock-cut mortars hold gallons of beer for rites of the dead at the cave mouth — the party is older than the farm.",
+     "corrected": "At Natufian burial caves such as Hilazon Tachtit and Raqefet in Israel, people held funeral feasts with aurochs and tortoises and possibly fermented drinks, about twelve thousand years ago, before farming began."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "Feasts at the Cave Mouth",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. 'Gallons of beer' in rock-cut mortars is invented; the volume is unknown and the beer claim is debated; removed. Overlaps 0249 (Raqefet) and 0248 (Hilazon); this entry focuses on funeral feasting as a practice. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact counts of tortoises and aurochs at Hilazon Tachtit (at least 71 and 3 in the 2010 study)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the bands gathering at the cave for the burial, the aurochs and tortoises roasted, the mortars pounding, the flowers in the grave, the talk of marriages and trades; 'gallons' and certainty about beer dropped. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 0c80f3b4d19dde30436f2989d605bf49111c8ea9cd3ccead552ff3b0e2ea3d9d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e464bc6222c2921e1eac7ec63e1a026f0e9183ba425b9ddef4e36ffa0a50bbf4",
+  "reviewed": "2026-12-13"
+ },
+ "0254": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,600 BCE",
+     "corrected": "c. 9500 BCE (large enclosures about 9600 to 8800 BCE)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Göbekli Tepe, Germuş ridge near Şanlıurfa, south-eastern Anatolia, Turkey"
+    },
+    "description": {
+     "original": "Roasted aurochs by the hundred feed the crowds of hands raising the great stone circles — the temple runs on feasts.",
+     "corrected": "At Göbekli Tepe in south-eastern Turkey, gazelle, aurochs and possibly fermented grain may have fed feasts for the people who raised the great stone enclosures about eleven and a half thousand years ago; the model is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "Feasts That Raised the Stones",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. The YAML date c. 10,600 BCE is about a thousand years too early. 'Roasted aurochs by the hundred' is invented; gazelle was the main meat. Beer at Göbekli is unproven, and the feasting-labour model is debated since houses were found. Overlaps 0250 and 0258 (same site); this entry focuses on feasting. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than entries 0255 to 0257.",
+  "check": [
+   "Capacity of the largest limestone vessels (up to about 160 litres cited)",
+   "Whether residue tests confirmed fermentation"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the gazelle drive, the aurochs on the fire, the grain in the stone troughs, workers pulling the ropes, the feast as payment and prayer; 'aurochs by the hundred' dropped. Replaces the October 2026 overlay poem in revised-1-12.json (SHA-256 da8c872c14945c14e80e2ceae4e039cdfee419e4dce37b995868e6dea4bf61c6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "978f88781b6d9b66082f6493627aa46f2206576d1d287267a0c6fa4877e072ef",
+  "reviewed": "2026-12-13"
+ },
+ "0255": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,500 BCE",
+     "corrected": "c. 9300 BCE (about 11,400 to 11,200 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Gilgal I and Netiv Hagdud, lower Jordan valley north of Jericho"
+    },
+    "description": {
+     "original": "Fig trees are planted from cuttings in the Jordan valley — a tree that cannot seed itself, kept alive only by human hands.",
+     "corrected": "At Gilgal I in the Jordan valley, charred seedless figs about eleven thousand three hundred years old may come from trees planted from cuttings, possibly the earliest domesticated plant; some scholars think they were wild."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Figs",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. The YAML date c. 10,500 BCE is about 1,100 years too early; the Gilgal figs are about 11,400 to 11,200 years ago, roughly 9400 to 9200 BCE. Planting from cuttings is the excavators' interpretation; critics argue the figs could be wild mutants; now stated. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than entries 0256 to 0259.",
+  "check": [
+   "Exact count of figs and drupelets (nine figs and about three hundred drupelets reported)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: finding the tree whose figs have no seeds, cutting a branch, planting it by the house, waiting years, drying the fruit; planting kept as a hypothesis in the description. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 541eeabdb42e9e9d4f7e2ce2aa913e19ff4ad25ad208f37fcd638ec27ba4d6ed); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ca9cdf62b1731dcb4dec27400a6fd6712ea40dde17d53e5543aa81c792920a12",
+  "reviewed": "2026-12-13"
+ },
+ "0256": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Sickles of Abu Hureyra",
+     "corrected": "The Harvesters of Abu Hureyra"
+    },
+    "date": {
+     "original": "c. 10,400 BCE",
+     "corrected": "c. 10,400 BCE (Abu Hureyra 1, about 13,400 to 11,500 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Abu Hureyra, south bank of the Euphrates, Raqqa province, northern Syria (now under Lake Assad)"
+    },
+    "description": {
+     "original": "Flint sickles multiply in one village until its harvesters cut more wild grain than anyone on earth — the first surplus.",
+     "corrected": "At Abu Hureyra on the Euphrates in Syria, foragers of about twelve to thirteen thousand years ago gathered more than a hundred kinds of wild plants and hunted gazelle; whether they began cultivating rye is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Harvesters of Abu Hureyra",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. 'More wild grain than anyone on earth' and 'the first surplus' are invented and unmeasurable; removed. No special abundance of sickles is reported for Abu Hureyra 1 in the sources checked; retitled from The Sickles of Abu Hureyra. Hillman's rye cultivation claim and the 2020 airburst claim are debated; stated. Poem rewritten. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Whether sickle blades are rare or common in Abu Hureyra 1 (the lithics report should be checked)",
+   "Number of plant species identified (well over one hundred)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the river village, the many plants gathered through the year, the gazelle in spring, the drier years and trying new ways; 'more than anyone on earth' and 'first surplus' dropped. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 e2916ef711826d8d4499d6686a056e873389db2cb88878eaf0c8a7432573aa02); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "67a74ce8402d892b8380aff8750be8cbbbde5aa2343aa6ccbf096e32a68428b1",
+  "reviewed": "2026-12-13"
+ },
+ "0257": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,300 BCE",
+     "corrected": "c. 10,300 BCE (Abu Hureyra 1; plump rye grains about 13,000 years ago; cultivation debated)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Abu Hureyra and other middle Euphrates sites, northern Syria"
+    },
+    "description": {
+     "original": "Wild rye is gathered in such bulk that its charred grains still lie in the earth eleven thousand years later.",
+     "corrected": "At Abu Hureyra on the Euphrates, villagers gathered wild rye in bulk; a few plump grains about thirteen thousand years old have been read as the first cereal cultivation, a claim other scholars dispute."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wild Rye Harvest",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Hillman's claim of early rye cultivation is debated (Colledge and Conolly 2010); stated. 'Charred grains still lie in the earth' corrected: they were recovered by flotation, and the site is now under Lake Assad. Overlaps 0256; this entry focuses on rye and the cultivation debate. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Number and dates of the plump rye grains in Hillman 2001"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: rye on the upland, carrying sheaves, a dry year, a fat grain in the hand, scattering seed, the burned grain in the fire; 'still lie in the earth' corrected in the description. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 159a15cf832242027af0638977c49941e6410c425b5a131bb348367dfc82645d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "8b8f040ffc0b975308bfa85a7c9e8b80d3debcecffa37808825b534ff97af888",
+  "reviewed": "2026-12-13"
+ },
+ "0258": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,200 BCE",
+     "corrected": "c. 9500 BCE (large enclosures about 9600 to 8800 BCE)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Göbekli Tepe, Germuş ridge near Şanlıurfa, south-eastern Anatolia, Turkey (with the Taş Tepeler sites)"
+    },
+    "description": {
+     "original": "T-shaped pillars taller than houses are carved with foxes, vultures, and scorpions — the great stone circles rise.",
+     "corrected": "At Göbekli Tepe in south-eastern Turkey, about eleven and a half thousand years ago, people carved T-shaped pillars up to about five and a half metres tall with foxes, vultures, scorpions and human-like arms."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Great Circles Rise",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. The YAML date c. 10,200 BCE is about 700 years too early; the large enclosures are about 9600 to 8800 BCE. 'Taller than houses' kept loosely (central pillars about 5.5 metres). Comet and lost-civilisation readings are rejected by the excavators; stated. Overlaps 0250 and 0254; this entry focuses on the carvings. Poem rewritten. YAML pass: date, region, short description. List-order flag: corrected date is later than entry 0259.",
+  "check": [
+   "Height of the Enclosure D central pillars (about 5.5 metres cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the carver at work on the vulture stone, the animals and their meaning, the two great figures at the centre, the dead and the skulls; meanings left open. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 cf0c8b15dc739362e9a839f83c4bbb3c7e8b0ff58b6fb0a3e8d974f07e6dbe73); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c50df969ac73fd2e9c527ccbeb802ed125a32cefd3481e3f9cac6677431a9484",
+  "reviewed": "2026-12-13"
+ },
+ "0259": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Cold Snap That Made Farmers",
+     "corrected": "The Hard Years of the Younger Dryas"
+    },
+    "date": {
+     "original": "c. 10,100 BCE",
+     "corrected": "c. 10,100 BCE (during the Younger Dryas, about 12,900 to 11,700 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant and upper Mesopotamia"
+    },
+    "description": {
+     "original": "A thousand years of drought and cold force villagers to plant seed or starve — the hard Younger Dryas years make farmers of foragers.",
+     "corrected": "During the cold, drier Younger Dryas in the Levant, some scholars argue, foragers began to cultivate cereals to survive scarcity; others note that clear cultivation and domestication come after it, so the idea is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0220-0259 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Hard Years of the Younger Dryas",
+  "fit": "minor",
+  "notes": "Serves its theme as one hypothesis. The Younger Dryas as the cause of cultivation is debated; clear cultivation and domestication come after it; now stated. 'Plant or starve' presented as a hypothesis, not fact. Retitled from The Cold Snap That Made Farmers. Overlaps 0241. Traveller narrator removed. Poem rewritten. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Strength of Younger Dryas drying in the southern Levant (records differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the thin years, rationing grain, families moving off, some people trying to sow wild seed, others doubting; the outcome left open rather than 'the world changed forever'; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 39532a216ad7f1404b1a523f72963fe395099c434cd53cba1ad482e5d1531409); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a4a7ea3ce31f5b6e39b4b435550765fec3cfd9164d65362c2f5320526f102a12",
+  "reviewed": "2026-12-13"
  }
 }
