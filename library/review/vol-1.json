@@ -5135,5 +5135,165 @@
   "poem_change": "Rewritten to the Gorham's record: the coastal plain below the sea cave, shellfish, seals and birds, the cross-hatched marks on the floor, a small band in the south, and the open question of whether they were the last; 'I am the witness' and the unhedged 'last of the Neanderthals' removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 591cf5949e3e2b3ed0f1b06f6862e1b0c1ca60ff5c721d7895b5260d68511036); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "1dd6c19bae0a41a7a0e8c889e58882533d3a2c1e9f8c9ef0930a9c0f79860f6a",
   "reviewed": "2026-12-13"
+ },
+ "0215": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 27,000 BCE",
+     "corrected": "c. 27,000 BCE (occupations about 29,000 years ago in calendar years; dates spread)"
+    },
+    "region": {
+     "original": "Czechia",
+     "corrected": "Pavlov I and Dolní Věstonice, Pavlov Hills, South Moravia, Czechia"
+    },
+    "description": {
+     "original": "Fired clay at Dolní Věstonice bears the imprint of woven cloth — textiles before pottery, before farming: the first industry was a pair of hands.",
+     "corrected": "At the Gravettian camps of Pavlov and Dolní Věstonice in Moravia, fired clay lumps preserve impressions of cord, netting and woven cloth from about twenty-nine thousand years ago, among the oldest evidence of textiles."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0215-0219 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Weavers",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The October poem said someone 'laid a woven cloth beneath and fired it' and called fibre 'the first industry'; neither is established (how the impressions formed is debated; older fibres exist at Dzudzuana and a cord at Abri du Maras). Most finds are from Pavlov I, not only Dolní Věstonice. Poem rewritten in a period voice. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Exact count of fired clay pieces with textile impressions (figures differ by report)",
+   "Which plant fibres were used (nettle and similar bast fibres are suggested, not proven)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten without the traveller narrator: cord twisted on the thigh, nets for hares, wet clay pressed against a mat or cloth by a hearth, the cloth rotting while its pattern survives; 'first industry' and the deliberate firing of cloth dropped as claims. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 8a2b5b9d7dbc94d5f3085f732d74c272b11ae7065a7b3ae9fab5bb9c4cb4cd7f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "78f146504d102e8b78c57986f1a884b7e2517eb7aab9ffbc1e03a132a4a34e86",
+  "reviewed": "2026-12-13"
+ },
+ "0216": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 26,000 BCE",
+     "corrected": "c. 22,000 BCE (the boy is dated to about 24,000 years ago)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Mal'ta, Belaya River near Lake Baikal, Irkutsk region, Siberia"
+    },
+    "description": {
+     "original": "A child buried at Mal'ta with a bird-topped wand — his people would help father the first Americans: the boy never left Siberia, but his blood walked to Patagonia.",
+     "corrected": "At Mal'ta near Lake Baikal, a boy about three or four years old was buried with ornaments about twenty-four thousand years ago; his genome showed that a population like his contributed part of the ancestry of Native Americans."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0215-0219 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Mal'ta Boy",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 26,000 BCE is about four thousand years too early for the dated boy (about 24,000 years ago, roughly 22,000 BCE); the site is on the Belaya, a tributary of the Angara. The original said 'his blood would walk to Patagonia', implying direct descent; corrected to a related population contributing part of Native American ancestry. Traveller narrator removed. Poem rewritten. YAML pass: date corrected, region narrowed, short description rewritten. Out of order: the corrected date now falls after 0217 to 0219.",
+  "check": [
+   "Exact list of grave goods with the child (accounts differ)",
+   "Whether all Mal'ta layers are of one occupation"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten without the traveller narrator ('I knelt by that small grave'): winter at the Belaya, bone and antler houses, ivory birds that come back each spring, a small grave with beads; the claim of direct descent to Patagonia dropped and replaced by a hedged line about kin far away. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 e94358d9bb4ac4c2d2eebd05b248b61885545f3dc07cfed97665ce020d95adf6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ccbb0ed265477bdf5a1911b60fa905a4b91b73e22046d3cde51237e7474167ac",
+  "reviewed": "2026-12-13"
+ },
+ "0217": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 25,000 BCE",
+     "corrected": "c. 27,000 BCE (Spotted Horses panel; often quoted as about 25,000 years, a radiocarbon figure)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Pech Merle cave, Cabrerets, Lot valley, south-western France"
+    },
+    "description": {
+     "original": "Spotted horses and stenciled hands cover the walls at Pech Merle — the hands are the message: we reached out, and someday someone would reach back.",
+     "corrected": "In the cave of Pech Merle in south-western France, Gravettian painters made two spotted horses and six hand stencils by blowing pigment, roughly twenty-nine thousand years ago in calendar years."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0215-0219 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Pech Merle Hands",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The October poem said 'dozens' of hands surround the horses; the panel has six stencils (others are elsewhere in the cave). The quoted 'twenty-five thousand years' is a radiocarbon figure; calendar age is roughly 29,000 years. 'Child, and man, and wife' assumed who made the hands; who made them is debated. Traveller narrator removed from the YAML poem. Poem rewritten. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Calibrated age of the Spotted Horses panel (single date; calibration ranges differ)",
+   "Number of hand stencils in the whole cave"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: grinding the charcoal, filling the mouth, the breath that leaves a hand's shadow, the dotted horses back to back, the fish over them; 'dozens' of hands and the 'child, and man, and wife' claim removed; ending kept on the reach of the hand. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 88c34b85312f87bb82bb5de995c1acd2484ef72726faa8ff26810495932af2b9); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "98d6f0403cee760b81537cb6da6815bb68e9cf0766b3e2d6cb3cd55cf6057ea0",
+  "reviewed": "2026-12-13"
+ },
+ "0218": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 24,500 BCE",
+     "corrected": "c. 27,000 BCE (about 29,000 years ago in calendar years; often quoted as 24,500, a radiocarbon figure)"
+    },
+    "region": {
+     "original": "Portugal",
+     "corrected": "Lagar Velho rock shelter, Lapedo valley, Leiria, Portugal"
+    },
+    "description": {
+     "original": "A child with mixed Neanderthal and modern features buried in red ochre at Lagar Velho — no longer two peoples: the future, buried like the past.",
+     "corrected": "At Lagar Velho in Portugal, a child about four years old was buried in red ochre with a shell and deer teeth about twenty-nine thousand years ago; whether its sturdy build shows Neanderthal ancestry is still argued."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0215-0219 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Lagar Velho Child",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The October poem called the child 'a child of two' and stated as fact that it was part Neanderthal; the child was about four, and the hybrid reading is disputed and untested by DNA. The YAML date c. 24,500 BCE treats a radiocarbon age as a calendar date; the burial is roughly 29,000 years old. Traveller narrator removed from the YAML poem. Poem rewritten. YAML pass: date corrected, region narrowed, short description rewritten.",
+  "check": [
+   "Later redating of the burial (reported at roughly 29,000 years ago; confirm the publication and figures)",
+   "Whether the animal remains were deliberate offerings"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten from the mourners' side: ochre poured over the child, the periwinkle shell, the deer teeth, the cold valley; the hybrid claim moved out of the poem into the description, where both sides are given; 'child of two' corrected by leaving the age out of the poem. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 24e142eccc2dc1badac65522af458086589bcb4f3474aa10ac393255971f703e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c9d200e8749a74972493d35a4085bedab9d8b6618f3a1a81fda1609aa6c04633",
+  "reviewed": "2026-12-13"
+ },
+ "0219": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 24,000 BCE",
+     "corrected": "c. 22,000-17,000 BCE (Solutrean, about 24,000 to 19,000 years ago)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Solutré and Volgu, Burgundy, with Solutrean sites across south-western France and Iberia"
+    },
+    "description": {
+     "original": "Solutrean knappers shaped laurel-leaf spearheads too fine to use — beauty for its own sake in stone, made while the glaciers ground outside.",
+     "corrected": "During the coldest phase of the last ice age, Solutrean knappers in France and Iberia pressure-flaked thin laurel-leaf points, some like the Volgu cache too fine to have been used, about twenty-four to nineteen thousand years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0215-0219 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Laurel Leaves",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 24,000 BCE is a little early; the Solutrean is about 24,000 to 19,000 years ago (roughly 22,000 to 17,000 BCE). The YAML poem's 'too delicate for any real hunt' holds for the Volgu points but not for all laurel leaves, many of which were used. 'The finest work the world has known' (October poem) is an overstatement, removed. Traveller narrator removed. Poem rewritten. YAML pass: date corrected, region narrowed, short description rewritten.",
+  "check": [
+   "Exact number and length of the Volgu points (sources differ)",
+   "Year of the Volgu discovery (1873 or 1874 given)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: heating the flint under the hearth, the antler tool pressing off flakes, the light through the finished point, the master and the apprentice in the deep cold; 'finest work the world has known' dropped; useful and display points distinguished. Replaces the October 2026 overlay poem in revised-1-10.json (SHA-256 33e7cb52904486f2910034425b5d68a6fc4a2a87656eb545e5bfd2a99c11ad27); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c8959ee646ec7e8f3320a67658ff5e94aa82ec921a2e7ed4dd3af32761f62ea4",
+  "reviewed": "2026-12-13"
  }
 }
