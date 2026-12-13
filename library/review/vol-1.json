@@ -4788,5 +4788,352 @@
   "poem_change": "Rewritten to the burial and its history: ochre, periwinkle shells, ivory rods and rings, mammoth skull, Gravettian culture, Buckland's Roman 'Red Lady', Jacobi and Higham's 2008 dates; 'buried like royalty' and the first-person witness removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 b0d84c74c3336b881e26b6272474cca15f7d4b61feb247fb5f4ba732ad64e12b); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "6fef8c7ab7c0651ab742966fdfe4d096fcd580661c9d1d48fb89b0b021c025b6",
   "reviewed": "2026-12-13"
+ },
+ "0204": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 36,000 BCE",
+     "corrected": "c. 35,000 BCE (first phase about 37,000 to 33,500 years ago)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Chauvet Cave, Ardèche gorge, southern France"
+    },
+    "description": {
+     "original": "Deep in Chauvet Cave, lions, rhinos, and owls crowd the walls by torchlight — the oldest cinema in the world, and the lions are still waiting.",
+     "corrected": "In the End Chamber of Chauvet Cave, painters of the Aurignacian drew a pride of lions in charcoal, beside rhinos, mammoths and an engraved owl, about thirty-six thousand years ago; the cave was sealed by rock falls and found in 1994."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Chauvet Lions",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The old poem had a time-traveller narrator ('I walked that gallery when the paint was wet') and presented 'the oldest cinema in the world' as fact; that phrase is a modern metaphor. The owl is engraved, not painted. Poem rewritten in a period voice. YAML pass: date annotated with the two dated phases; region narrowed; short description rewritten.",
+  "check": [
+   "Exact count of painted and engraved animals (figures differ by source)",
+   "Whether the lions on the End Chamber panel are meant to be hunting bison"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten without the traveller narrator, closer to the cave: End Chamber lions drawn in charcoal over the rock's bulges, the engraved owl, the cave bears' scratches, the rock fall that sealed the entrance; 'oldest cinema' dropped as a claim. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 8f727c285d48dc03b501592644ff4d0800a775a4ef1f6045f07e42999b86bb61); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c25ada9565df7933d0b0960d80a055f6ce589330320e7969a72b1e4925bb3ee1",
+  "reviewed": "2026-12-13"
+ },
+ "0205": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 35,000 BCE",
+     "corrected": "c. 30,000 BCE (about 32,000 years ago)"
+    },
+    "region": {
+     "original": "Siberia",
+     "corrected": "Yana River, Yakutia, northeastern Siberia, Russia"
+    },
+    "description": {
+     "original": "At Yana, hunters camped above the Arctic Circle — farther north than anyone had ever lived, and still the fire, the family, home.",
+     "corrected": "At the Yana Rhinoceros Horn Site, far above the Arctic Circle, hunters of the mammoth steppe camped about thirty-two thousand years ago, with bone needles, ivory ornaments and spear shafts of rhinoceros horn."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Edge of the Cold",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 35,000 BCE is too old; Yana RHS dates to about 32,000 years ago (about 30,000 BCE). 'Where no one had ever lived' and 'farther north than anyone, ever' are hedged: Yana is the earliest secure site so far north, but earlier sites near the Arctic Circle are debated. Traveller narrator removed. Poem rewritten. YAML pass: date corrected, region narrowed, short description rewritten.",
+  "check": [
+   "Whether Yana was occupied year-round or seasonally",
+   "Status of Mamontovaya Kurya as an earlier Arctic site"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Yana record: rhinoceros-horn foreshafts, bone needles and sewn furs, mammoth on the steppe, months of winter dark; the traveller narrator and the unhedged 'farther north than anyone, ever' removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 c085175a384ee63f5666c710b9bec3fac3b9096cb87b83e15c00f7ea4542af56); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3c002c4106ce8f5b010ec92ecd1a8db7fb6c73ca8a4a949d13d906ca6a9183d9",
+  "reviewed": "2026-12-13"
+ },
+ "0206": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Sri Lanka",
+     "corrected": "Batadomba-lena rock shelter, Ratnapura District, Sri Lanka"
+    },
+    "description": {
+     "original": "At Batadomba-lena, rainforest foragers hunted monkeys with tiny stone points — the jungle learned like a language, word by word, and passed.",
+     "corrected": "At the Batadomba-lena rock shelter in Sri Lanka, rainforest foragers hunted monkeys and giant squirrels with tiny stone microliths from about thirty-six thousand years ago, among the oldest such tools known."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Balangoda Hunters",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The poem's monkeys and microliths are right for Batadomba-lena; the traveller narrator is removed, 'the Balangoda people' is explained as a modern name, and the claim that the rainforest is 'the hardest classroom on Earth' is dropped. Poem rewritten. YAML pass: region narrowed, short description rewritten; date kept.",
+  "check": [
+   "Age of the oldest microliths at Batadomba-lena",
+   "Whether the microliths tipped arrows, darts or other tools"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Batadomba-lena record: langurs and macaques and giant squirrels in the canopy, small stone points set in shafts, shell beads from the coast, the rock shelter in the rain; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 e8bca6a4e31bc0efee74f3f7d2ddb7d42fa090abe52266dc7958f828927b1dcc); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "84aa776c86c87377519754dcb5cfb77cf017a3e56485be4cc7d5e51a63bb8bb4",
+  "reviewed": "2026-12-13"
+ },
+ "0207": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 32,000 BCE",
+     "corrected": "c. 29,000 BCE (about 31,000 to 29,000 years ago)"
+    },
+    "region": {
+     "original": "Czechia",
+     "corrected": "Dolní Věstonice, Pavlov Hills, Moravia, Czech Republic"
+    },
+    "description": {
+     "original": "At Dolní Věstonice, small clay animals were fired in a kiln — the first ceramics, long before any pot: earth, water, and fire made into lasting beasts.",
+     "corrected": "At Dolní Věstonice in Moravia, Gravettian people shaped small animals of clay and fired them in walled hearths about thirty thousand years ago, among the oldest ceramics known, long before pottery vessels."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Clay Animals",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 32,000 BCE is too old (about 31,000 to 29,000 years ago); 'bison' is not among the commonly listed figures and is replaced by mammoth, bear and lion; 'kiln' is hedged; the theory of deliberate shattering is given as one view. Traveller narrator removed. Poem rewritten. YAML pass: date corrected, region narrowed, short description rewritten.",
+  "check": [
+   "Whether bison figures are among the Dolní Věstonice ceramics",
+   "Whether the shattering was deliberate"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Dolní Věstonice record: mammoth, bear and lion figures, wet clay into the walled hearth, the crack and burst that some scholars read as deliberate; 'bison' and the traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 be8ddd163f1f63c4355e4f38a60559681acc010dd04f590a5e073dba5bf01cc1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "43a1a7eeb383cd66886f3436ea1105b0007fa403c0076a37956228efc648b585",
+  "reviewed": "2026-12-13"
+ },
+ "0208": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 31,000 BCE",
+     "corrected": "c. 31,000 BCE (hand stencils; most animals about 24,000 to 19,000 years ago)"
+    },
+    "region": {
+     "original": "France",
+     "corrected": "Cosquer Cave, Calanque de la Triperie, near Marseille, France"
+    },
+    "description": {
+     "original": "Painters descended a drowned shaft to paint horses and handprints in Cosquer's sea cave — art for the dark itself, and whoever dared follow.",
+     "corrected": "Ice Age people walked into Cosquer Cave from dry land, leaving hand stencils and later horses, ibex and sea birds; the rising sea drowned its entrance thousands of years afterwards."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Cosquer Descent",
+  "fit": "misfit",
+  "notes": "Misfit fixed. The original poem had the painters climb 'down a drowned shaft' 'below the sea'; when the cave was painted, sea level was over a hundred metres lower and the entrance was on dry land, kilometres from the shore. The flooding came thousands of years later. The horses belong mostly to the later phase, after the hand stencils. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Number of separate phases of use",
+   "Whether the shortened fingers are folded fingers or real injuries"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Cosquer record: the dry plain and distant shore, the descent into the dark chamber on foot, hand stencils first and horses, ibex and great auks later, and the sea rising long after to drown the door; 'drowned shaft' and 'below the sea' corrected. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 832a4ce291186c9ec717be9d21b6ab0fea237198c3d5e2483ab50143c2f8580b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2da0264f3fb1e16a3abe006430ce860776c4520704e1dff6313c3c9b11273b0d",
+  "reviewed": "2026-12-13"
+ },
+ "0209": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 30,000 BCE",
+     "corrected": "c. 27,500 BCE (about 29,500 years ago)"
+    },
+    "region": {
+     "original": "Austria",
+     "corrected": "Willendorf, Wachau valley, Lower Austria"
+    },
+    "description": {
+     "original": "A palm-sized limestone woman, red with ochre — the Venus of Willendorf: she fit in a palm and filled a universe, the most famous woman of the Ice Age.",
+     "corrected": "The Venus of Willendorf, a small limestone figure of a woman traced with red ochre, was carved by Gravettian people about twenty-nine thousand five hundred years ago and found on the Danube in 1908."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Venus of Willendorf",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The date of thirty thousand years is rounded up; the find layer is about 29,500 years old (Nigst et al. 2014). The 'Venus' name is modern. The traveller narrator is removed and the poem no longer assumes one meaning. Poem rewritten. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Source of the oolitic limestone (northern Italy or further east)",
+   "Name of the workman credited with the find"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten without the traveller narrator: the stone carried from far away, the rows on the head as braids or a woven cap, no face, red ochre, a figure that fits the hand, with its meaning left open. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 cbeb9ee91bd78d9ac3ee9440458ea654e3b50f5db4e1cb38fd248b529e376b89); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1f80756561ac0db3447e9933d6d744a9ea03f8e87ad58e7d709f274c86c397e2",
+  "reviewed": "2026-12-13"
+ },
+ "0210": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 30,000 BCE",
+     "corrected": "c. 32,000 BCE (about 34,000 to 30,000 years ago)"
+    },
+    "region": {
+     "original": "Russia",
+     "corrected": "Sungir, Klyazma River, near Vladimir, Russia"
+    },
+    "description": {
+     "original": "A boy and girl lie head to head at Sungir, sewn into bead-covered clothing — ten thousand ivory beads for two children: proof of what we have always known.",
+     "corrected": "At Sungir near Vladimir, two children were buried head to head in clothing sewn with about ten thousand mammoth-ivory beads, with ivory spears and a belt of fox teeth, more than thirty thousand years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Sungir Burials",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The burials date to about 34,000 to 30,000 years ago, a little older than the YAML's c. 30,000 BCE suggests; the 'boy and girl' pairing is hedged because the 2017 genetic study reported both children as male; 'we finally have proof' that children were precious is an overreach and is removed. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Exact radiocarbon age of the Sungir burials",
+   "Sex of Sungir 3 (reported male in Sikora et al. 2017)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Sungir record: two children head to head, about ten thousand ivory beads, spears of straightened tusk, a belt of fox teeth, the long work of the bead-makers; the boy-and-girl claim, the 'proof' line and the traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 d42554b3e15922ecc79e25cda8e64a145ce257d45d19d783dc0c3e58e09df3fb); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7cf596c112a4e84c93295c887ed07f1a5d8db0752fe7ebb4f071a13cc71565c2",
+  "reviewed": "2026-12-13"
+ },
+ "0211": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 30,000 BCE",
+     "corrected": "Mostly after c. 10,000 BCE (earliest paintings disputed; shelters used far earlier)"
+    },
+    "region": {
+     "original": "India",
+     "corrected": "Bhimbetka rock shelters, Raisen District, Madhya Pradesh, India"
+    },
+    "description": {
+     "original": "In Bhimbetka's rock shelters, painters began a gallery that grew for twenty thousand years — layer on layer, the longest-running art show on Earth.",
+     "corrected": "At the Bhimbetka rock shelters in central India, people painted animals, hunts and dances over many thousands of years; most paintings are Mesolithic or later, and the age of the earliest is disputed."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bhimbetka Painters",
+  "fit": "misfit",
+  "notes": "Misfit fixed. The original said the painting began about thirty thousand years ago and lasted twenty thousand years; most Bhimbetka paintings are Mesolithic and later, the earliest are disputed and few are dated directly, and occupation of the shelters is far older than the art. 'No museum has ever held so long a show' is softened. Traveller narrator removed. Poem rewritten. YAML pass: date annotated with the dispute, region narrowed, short description rewritten.",
+  "check": [
+   "Age of the earliest Bhimbetka paintings (Upper Palaeolithic claims)",
+   "Age of the Auditorium Cave cupules"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Bhimbetka record: shelters used across a very long time, paintings mostly later, bison, deer, dancers, honey gatherers, each generation painting over the last; the thirty-thousand-year start and the traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 869dd999c0e47cb361e9f94e7ba0a9d8a4c32dae905d651e7966a486526d3217); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "657597dd862f1405b6bddf07926bb1e13a5dfad788f95db850f95f0f32467957",
+  "reviewed": "2026-12-13"
+ },
+ "0212": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 30,000 BCE",
+     "corrected": "c. 32,000 BCE (about 35,000 to 33,000 years ago; older dates were much younger)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Upper Cave, Zhoukoudian, near Beijing, China"
+    },
+    "description": {
+     "original": "At Zhoukoudian's Upper Cave, the dead were buried with beads, ochre, and drilled teeth — the grammar of grief traveled farther than any army.",
+     "corrected": "At the Upper Cave of Zhoukoudian near Beijing, Homo sapiens left their dead with red ochre, drilled teeth, shells and stone beads, about thirty-four thousand years ago; the fossils were lost in 1941."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Upper Cave Dead",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date is close to the 2018 re-dating (about 35,000 to 33,000 years ago) but the older, much younger dates are noted. 'The rites traveled farther than any army' and 'from Africa to China, the same grammar of grief' imply one custom spreading; this is not established, and similar practices may have arisen separately. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region narrowed, short description rewritten.",
+  "check": [
+   "Whether the Upper Cave remains were deliberate burials",
+   "How the 2018 dates relate to the lost human fossils"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Upper Cave record: haematite red around the bodies, drilled teeth and shells, stone beads, the bone needle, the cave above the old bones of the far older people; the 'army' and Africa-to-China lines and the traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 a106b0a6615bdb7b24e12608e0d51e130b6ccdeb16a37225173952d70a53754b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2d58359e52bfb7cc6d874f8d7115f0ee19c757b29a90fc1a7e46729df942aa17",
+  "reviewed": "2026-12-13"
+ },
+ "0213": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Czechia",
+     "corrected": "Dolní Věstonice, Pavlov Hills, Moravia, Czech Republic"
+    },
+    "description": {
+     "original": "A blackened, fire-cracked ceramic woman from Dolní Věstonice — the oldest known portrait in clay, and a portrait of endurance: the flaw is part of the story.",
+     "corrected": "The Venus of Dolní Věstonice, a small fired clay figure of a woman, blackened and cracked in the fire, is among the oldest ceramic human figures known, made about thirty thousand years ago."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Venus of Dolní Věstonice",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. 'The oldest known portrait in clay' overstates: she is among the oldest ceramic human figures, and no one knows whether she was a portrait. The old poem's maker who 'kept the broken one, treasured it' is invented and is dropped. Traveller narrator removed. Poem rewritten. YAML pass: region narrowed, short description rewritten; date kept.",
+  "check": [
+   "Whether the cracking of the figure was deliberate"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the find: loess clay, slits for eyes, holes in the crown, a small fingerprint in the clay, blackened and cracked by fire, found in the ash in 1925; the 'portrait' claim, the invented keeper and the traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 cccfb8b61363bd6f3c5c9f8db1e3a578b020d2e9d44a4c6c6bf500d034e743f6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d9f026bf0cfad6dc2ec3f1209fda8c38199f1e4c5d122c9aa3c6d12b9ae9e1ee",
+  "reviewed": "2026-12-13"
+ },
+ "0214": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Last Neanderthals",
+     "corrected": "The Neanderthals of Gorham's Cave"
+    },
+    "date": {
+     "original": "c. 28,000 BCE",
+     "corrected": "c. 28,000 BCE (disputed; many date the end of the Neanderthals to about 40,000 years ago)"
+    },
+    "region": {
+     "original": "Gibraltar",
+     "corrected": "Gorham's Cave, Rock of Gibraltar"
+    },
+    "description": {
+     "original": "At Gorham's Cave, the last Neanderthals watched the sea until the firelight went out — people to the last ember, and they deserve a witness.",
+     "corrected": "At Gorham's Cave on Gibraltar, Neanderthals lived by the sea on shellfish, seals and birds; some dates suggest they survived here until about thirty thousand years ago, but others think they vanished far earlier."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0204-0214 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Neanderthals of Gorham's Cave",
+  "fit": "minor",
+  "notes": "Serves its era with corrections and a retitle. Calling them 'the last Neanderthals' takes one side of a live dispute (Finlayson's late dates against Higham's end date of about 40,000 years ago); the title, short description and poem now hedge it. Traveller narrator ('I am the witness') removed. Poem rewritten. YAML pass: title changed from 'The Last Neanderthals' to 'The Neanderthals of Gorham's Cave', date annotated with the dispute, region narrowed, short description rewritten.",
+  "check": [
+   "Late Neanderthal dates at Gorham's Cave (contested)",
+   "Whether the floor engraving is Neanderthal work"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Gorham's record: the coastal plain below the sea cave, shellfish, seals and birds, the cross-hatched marks on the floor, a small band in the south, and the open question of whether they were the last; 'I am the witness' and the unhedged 'last of the Neanderthals' removed. Replaces the October 2026 overlay poem in revised-1-9.json (SHA-256 591cf5949e3e2b3ed0f1b06f6862e1b0c1ca60ff5c721d7895b5260d68511036); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1dd6c19bae0a41a7a0e8c889e58882533d3a2c1e9f8c9ef0930a9c0f79860f6a",
+  "reviewed": "2026-12-13"
  }
 }
