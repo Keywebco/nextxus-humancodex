@@ -1,4 +1,4 @@
-/* Living Library: browse and search 4,300 poems through history.
+/* Galactic Library: browse and search 4,300 poems through history.
  * Browsing and searching run entirely in your browser from the files on this site: free, no key, no server. The raw YAML is always free to download, read and print.
  * If a data file fails to load, the page retries and then shows a plain message with a try-again button. */
 (function(){
