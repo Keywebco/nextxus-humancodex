@@ -2316,5 +2316,1223 @@
   "poem_change": "Rewritten to the Steinheim evidence: the 1933 gravel-pit find, a crushed skull with mixed features, the accretion model and the older Sima people; 'the first Neanderthals' hedged; the traveler voice removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 6bcfb7310aa36a7a9d6d10436bb489e46d8456af92478c0ef8b7ea3120d029a3); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "92f84d94075f5d2d61e3455328545941c5a40ba4e9b4d009fdb7dbeb1d73eef6",
   "reviewed": "2026-12-12"
+ },
+ "0124": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "The Levant",
+     "corrected": "Tabun Cave, Mount Carmel, Israel"
+    },
+    "description": {
+     "original": "Layered ash in Tabun Cave records fire kept through thousands of years of Levantine winters.",
+     "corrected": "Burnt flint in the long deposit at Tabun Cave suggests fire became a regular part of life in the Levant about 350,000 to 320,000 years ago; whether earlier use was only occasional is debated."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Tabun Hearth",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original poem spoke in the first person ('I dug in mind'), imagined 'generations' tending one unbroken flame, and called the hearth 'the proof'. The Tabun evidence is a rise in burnt flint, not a single unbroken hearth, and it shows habit, not a named line of fire-tenders. Poem rewritten to the burnt-flint evidence. YAML pass: region narrowed to Tabun Cave; short description corrected and hedged.",
+  "check": [
+   "Which hominin made the Tabun layers at about 340,000 years ago (no secure fossils)",
+   "Mean layer dates carry errors of tens of thousands of years"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the burnt-flint evidence at Tabun: scorched flint rare in the oldest layers then regular, no unbroken line of named tenders, no 'proof' claim; the first-person 'I dug in mind' voice removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 034e0a1abc9d5e802b81c3f237c1eb9448404d91b5f2301fadd62472e2750f8c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f6c13a2093eecf4f59c1e5bfbc6fcb1387d29219b5ab7863b8a4d888788bf00e",
+  "reviewed": "2026-12-13"
+ },
+ "0125": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Zambia",
+     "corrected": "Kalambo Falls, Zambia and Tanzania"
+    },
+    "date": {
+     "original": "c. 330,000 BCE",
+     "corrected": "c. 476,000 BCE"
+    },
+    "description": {
+     "original": "Wooden posts and wedges at a waterfall's edge — the oldest known woodworking.",
+     "corrected": "Notched, joined logs preserved in waterlogged clay at Kalambo Falls, dated to about 476,000 years ago, are the earliest known structural use of wood; what they formed is uncertain."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Kalambo Timbers",
+  "fit": "misfit",
+  "notes": "Misfit on date and claim. The YAML dated this to about 330,000 BCE and called it 'the oldest known woodworking'. The two thousand twenty-three Nature paper dates the structural wood to about 476,000 years ago (plus or minus 23,000), and older worked wood is claimed at Gesher Benot Ya'aqov. Date corrected, claim reworded to 'earliest structural use'. The corrected date places this before 0124 in a date-sorted list; flagged, not moved. Poem rewritten to the logs, the clay and the open question of what the logs were for.",
+  "check": [
+   "Species responsible for the Kalambo wood is not named by the authors",
+   "Whether the logs formed a platform, walkway or something else is an interpretation"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the two thousand twenty-three evidence: notched logs fitted together, waterlogged clay, platform or walkway left as an interpretation; the old date and the 'oldest woodworking' claim removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 2abb5479601b7a1e0f19c962b4ec95fcdf6f063ec2abacb165e42b94a02d2f89); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "8f9dae1ba42158914c37b14b4f3853cc41aad7b96b649a2e4e15be89603a5781",
+  "reviewed": "2026-12-13"
+ },
+ "0126": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Olorgesailie basin, Kenya"
+    },
+    "description": {
+     "original": "Volcanic glass carried from far quarries shows bands trading stone across long distances.",
+     "corrected": "At Olorgesailie, obsidian found at least 25 kilometres from its sources, with pigment, marks the early Middle Stone Age about 320,000 years ago; whether it was exchange or long-range movement is debated."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Olorgesailie Exchange",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The poem used the word 'trade' as if it were settled and speaks of bands 'trading'; the study itself infers exchange or long-range movement. Date narrowed to the layers dated by Brooks and colleagues. Poem rewritten with the chemistry of the glass, the distance and both readings. YAML pass: region narrowed to the Olorgesailie basin; short description corrected.",
+  "check": [
+   "Whether the obsidian moved by exchange or by direct collection over wide ranges is open"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Olorgesailie evidence: obsidian at least twenty-five kilometres from its sources, pigment alongside, exchange offered as one reading and not stated as fact; the invented 'bands trading' voice removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 86e7f5e14607ceca2ad30618045e09bf6d0cc2f9d1f8b0fbb20fb4fc73c63bc1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2366cf1f1aa031bc27ab260da6d9a00a8c345f2eb40ab0b711946405c92fc327",
+  "reviewed": "2026-12-13"
+ },
+ "0127": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Siberia",
+     "corrected": "Denisova Cave, Altai Mountains, Russia"
+    },
+    "date": {
+     "original": "c. 315,000 BCE",
+     "corrected": "c. 300,000 BCE"
+    },
+    "description": {
+     "original": "In a Siberian cave, the oldest layers hold the first traces of the Denisovans — a new kind of human in the Altai.",
+     "corrected": "Denisova Cave in Siberia shows human use from about 300,000 years ago; the Denisovans, known from a finger bone's DNA, are younger, at about 200,000 years or less."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Denisova Depths",
+  "fit": "misfit",
+  "notes": "Misfit on claim and date. The YAML says the oldest layers hold 'the first traces of the Denisovans' at about 315,000 BCE. Luminescence dates put the first human use of the cave near 300,000 years ago, but the Denisovan fossils and the DNA that identifies them are younger, from roughly 200,000 years ago or later. Date set to about 300,000 for the cave's earliest use, claim corrected. Placed after 0126 and before 0128 in a date-sorted list, now slightly out of order; flagged, not moved.",
+  "check": [
+   "Whether the earliest cave occupants at about 300,000 years ago were Denisovans or an earlier form",
+   "Denisovan fossil dates remain debated"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the cave record: use from about three hundred thousand years ago, a finger bone and DNA that revealed a human kind no one expected, fossils younger than the oldest layers; the 'first traces of Denisovans' claim removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 32ef12d79233d3e63f0519696f25d78706ac7bc796a598306b2fdf587987da62); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "87197f0683ce9d46da17738a045c1c1b4fece021c5b240bcc283977ff83b62ed",
+  "reviewed": "2026-12-13"
+ },
+ "0128": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Jebel Irhoud, Morocco"
+    },
+    "description": {
+     "original": "At Jebel Irhoud, skulls with high foreheads and modern faces emerge from a desert hillside.",
+     "corrected": "Skulls from Jebel Irhoud in Morocco, about 300,000 years old, combine a modern-looking face with a long, low braincase; they are among the earliest fossils linked to our species."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Irhoud Faces",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original claimed 'skulls with high foreheads'; Irhoud braincases are long and low, and only the face looks modern. Date left near the 2017 luminescence age. One reference in the figures line, Smith 2007, is the PNAS study. Poem rewritten to the face-before-brain pattern. YAML pass: region narrowed to Jebel Irhoud; short description corrected.",
+  "check": [
+   "Exact count of individuals from Jebel Irhoud (at least five reported in 2017)",
+   "Whether to call them the first Homo sapiens or early members of an African line"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Irhoud evidence: a modern-looking face on a long, low braincase, burnt flint dated by luminescence, no 'high foreheads'; the invented desert hillside tableau removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 157b0033913ac0fc95c544b7d1222c31733d8c44dbbd3a1bde3153a5cdf70cb2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "13d7d4e6572300919d9a29b1d95d0f670152443e99b1295db927b47afa51c8d8",
+  "reviewed": "2026-12-13"
+ },
+ "0129": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Jebel Irhoud, Morocco"
+    },
+    "description": {
+     "original": "The Jebel Irhoud people — long-headed, flat-faced, with brains as large as ours — are the earliest known Homo sapiens.",
+     "corrected": "The Jebel Irhoud people of Morocco, about 300,000 years ago, had modern-looking faces and brains in the modern size range; scholars differ on whether to call them the first Homo sapiens."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First of Us",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the Irhoud people were 'long-headed, flat-faced, with brains as large as ours' and that 'the story started'; the facts are right but the 'first of us' framing and the invented 'name we'd one day take' are conventions, not discoveries. Poem rewritten to keep the real traits and make the naming question part of the poem. YAML pass: region narrowed; short description rewritten as hedged claim.",
+  "check": [
+   "Irhoud 3 tooth growth conclusion (reported as close to modern; check the 2007 paper's wording)",
+   "Brain size range quoted from published estimates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Irhoud group and the naming problem: modern-range brains, a long, low braincase, a child's teeth, and the open question of where our species begins; the 'story started' and 'name we'd one day take' lines removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 1058cd820203fc0b44d99e112f13a5ea6bc1ea7b8807c70d2a4dc72f0fb72356); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c517671404fa6479d58c6e770793329368065ba69d0422c151850b361049ce5a",
+  "reviewed": "2026-12-13"
+ },
+ "0130": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Blade Revolution",
+     "corrected": "The End of the Handaxe"
+    },
+    "region": {
+     "original": "Kenya",
+     "corrected": "Olorgesailie basin, Kenya"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 320,000 BCE"
+    },
+    "description": {
+     "original": "At Olorgesailie, a new way of striking long blades replaces the old handaxe — the Middle Stone Age begins.",
+     "corrected": "At Olorgesailie, handaxes give way to prepared cores and small points; the Middle Stone Age begins there about 320,000 years ago, though the layers between are missing."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The End of the Handaxe",
+  "fit": "misfit",
+  "notes": "Misfit on title and claim. The original title and poem called the change a 'blade revolution'; the early Middle Stone Age at Olorgesailie is flakes, points and Levallois cores, not blades, and blades belong to later periods. Retitled to 'The End of the Handaxe'. Date moved from 300,000 to about 320,000 BCE to match the earliest Middle Stone Age layers, which puts it slightly out of order with 0129; flagged, not moved. Poem rewritten to the Olorgesailie sequence and its gap.",
+  "check": [
+   "Gap in sediments between about 499,000 and 320,000 years ago at Olorgesailie",
+   "Which hominin made the early Middle Stone Age tools there"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Olorgesailie sequence: handaxes in the older layers, a gap in the record, prepared cores and small points after about three hundred twenty thousand years ago; the 'blade revolution' claim removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 1f3bfc8dca1423ce80ef2a92ea6934dd39073d7e4a911bc9c07ccea527b8484b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "50432b2dd3bc609f51d08cde5a97c4fd415f3e617ef75c51203c9cc34ec35e67",
+  "reviewed": "2026-12-13"
+ },
+ "0131": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Gademotta, Ethiopian Rift, Ethiopia"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 280,000 BCE"
+    },
+    "description": {
+     "original": "Tiny stone points, made to tip spears, show hunters arming for distance.",
+     "corrected": "Small obsidian points from Gademotta in Ethiopia, older than about 276,000 years, show damage consistent with use as spear tips, among the earliest stone-tipped projectiles known."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Gademotta Points",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the points were 'made to tip spears' as a plain fact; the evidence is impact damage read from experiments, and the minimum age is a bound, not an exact date. The date field is left at about 300,000 BCE, which is the nearby convention, though the dated bound is about 276,000. Poem rewritten with this uncertainty. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Whether the damage on points proves spear use rather than cutting use",
+   "Minimum age near 276,000 years (figures vary slightly: 279,000 in the paper's title)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Gademotta evidence: small obsidian points, impact damage read from experiments, a minimum age from volcanic dating; the plain claim that hunters were 'arming for distance' now stated as a reading. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 96efa4c2d0b9db060ed206ef0be34b294d98e70906476670a515f23be209bb64); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "9f9ec5d915cb88250dcdbc80b82772762333538e0b51f2b68c6a3d32663f620c",
+  "reviewed": "2026-12-13"
+ },
+ "0132": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Pinnacle Point Shells",
+     "corrected": "The Cape Coast Refuge"
+    },
+    "region": {
+     "original": "South Africa",
+     "corrected": "Pinnacle Point, Western Cape, South Africa"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 164,000 BCE"
+    },
+    "description": {
+     "original": "Shellfish middens on the Cape coast show people gathering food from the sea.",
+     "corrected": "At Pinnacle Point on South Africa's south coast, shellfish remains, ochre and small blades from about 164,000 years ago may show people surviving a cold dry stage on the coast; the refuge idea is a hypothesis."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Cape Coast Refuge",
+  "fit": "misfit",
+  "notes": "Misfit on date. The YAML dated this to about 300,000 BCE, but the Pinnacle Point shellfish evidence is about 164,000 years old, and entry 0155 already covers the same site at 164,000 BCE. Date corrected, title changed to avoid duplication of 0155's 'Shellfish Supper', and the poem refocused on the refuge setting. The corrected date puts this out of order with its neighbours; flagged, not moved. Overlap with 0155 noted.",
+  "check": [
+   "Earliest marine food use worldwide is still debated",
+   "Coastal refuge hypothesis is a hypothesis, not a settled finding"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Cape coast setting: a cold, dry stage, a mild coast, shellfish and the moon's tides, the refuge idea offered as a hypothesis; the 300,000 BCE date and the 'gathering from the sea' generalisation removed. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 c0f8f2b7e5be62c860d43edcf424b14aa3552df0cdabc4f1312a33dbd73a242a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "959d1f13bb8aca3debcc26f8cf2e4f02b750b6d3f37f0ca3cf0a9a537969ab9e",
+  "reviewed": "2026-12-13"
+ },
+ "0133": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "The Levant",
+     "corrected": "Qesem Cave, near Kfar Qasem, Israel"
+    },
+    "description": {
+     "original": "Flint blades at Qesem are resharpened again and again — tools kept like treasures, not thrown away.",
+     "corrected": "At Qesem Cave in Israel, flint blades were resharpened and recycled around a central hearth between about 420,000 and 200,000 years ago; who made them is debated."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Kept Blades",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said blades were 'kept like treasures, not thrown away'; the evidence is recycling and resharpening, which can be thrift as well as value. Qesem's age spans about 420,000 to 200,000 years and the single 300,000 BCE date is a midpoint. Poem rewritten to the resharpening and the hearth.",
+  "check": [
+   "Which hominin lived at Qesem is debated"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Qesem evidence: resharpened and recycled flint blades, a central hearth, butchered deer, a span of over two hundred thousand years; 'treasures' reworded as a reading, not a fact. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 c64406efb09a46168e408ab2e7667034cf285a2c60e7dfdbc9d72d1d603727a6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4f4e70a075ddbf2d35036ebf9717d0be77d6b5d6cc34e25474a768d44adad17d",
+  "reviewed": "2026-12-13"
+ },
+ "0134": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Europe",
+     "corrected": "Europe and western Asia"
+    },
+    "description": {
+     "original": "Neanderthal children grow up in the caves of Europe — big-brained babies needing years of care.",
+     "corrected": "Neanderthal children, known from Sima de los Huesos, Teshik-Tash and other sites, had newborn brains about the size of ours and needed long care; their childhood may have been somewhat shorter than ours."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Neanderthal Nurseries",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said 'big-brained babies needing years of care'. The newborn brain size is close to ours, but the sentence overstates the case, since Neanderthal teeth grew a little faster than ours. The date of 300,000 BCE covers the early Neanderthal phase, not the classic Neanderthals, who are later. Poem rewritten to the evidence for children and care. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Whether Teshik-Tash is a deliberate burial",
+   "Weaning age in Neanderthals (not stated here)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the evidence for Neanderthal children: newborn brain size close to ours, long dependence, teeth that grew a little faster, a pit of young and old at Atapuerca; the 'nursery' metaphor made explicit. Replaces the October 2026 overlay poem in revised-1e.json (SHA-256 a6b140df7ffd3b238950d9f5502c0786ca27e1f38b23621b0ae120a80539a409); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a43f8125078a21f9387c20bd9310deed0f6e8775ad66b071c10f343f7a5191ef",
+  "reviewed": "2026-12-13"
+ },
+ "0135": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Georgia",
+     "corrected": "Nor Geghi, Hrazdan valley, Armenia (southern Caucasus)"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 330,000 BCE"
+    },
+    "description": {
+     "original": "New waves of humans move through the Caucasus gate, following herds between Africa and Asia.",
+     "corrected": "At Nor Geghi in Armenia, about 335,000 to 325,000 years ago, handaxes and prepared cores appear together in obsidian, a well-dated sign of a change in toolmaking in the southern Caucasus."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Second Crossing",
+  "fit": "misfit",
+  "notes": "Misfit on claim and place. The YAML says new waves of humans passed through 'the Caucasus gate' in Georgia, following herds, around 300,000 BCE. The well-dated evidence is the Armenian site of Nor Geghi 1, at about 335,000 to 325,000 years, and it shows tool change, not a migration wave. Region corrected to the southern Caucasus (Armenia), date set to about 330,000 BCE, claim reworded. Slightly out of order in a date-sorted list; flagged, not moved.",
+  "check": [
+   "Which humans made the Nor Geghi tools",
+   "Whether Levallois arose independently or spread"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Nor Geghi evidence: handaxes and prepared cores in one assemblage, obsidian, volcanic dates; the 'new waves following herds' and Georgia setting removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 9ca753bc93d74d4a68de38ac0ac0bfceded2809d6a19197da8dfdb72626c0892); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2202a54275a9d2853cb3696c7dc1ee26f025cd28939c155f32880639f2f27e8b",
+  "reviewed": "2026-12-13"
+ },
+ "0136": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "China",
+     "corrected": "Zhoukoudian Locality 1, near Beijing, China"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 770,000 to 400,000 BCE"
+    },
+    "description": {
+     "original": "Peking Man's descendants still keep their hearths against the northern cold.",
+     "corrected": "Zhoukoudian near Beijing yielded about forty Homo erectus individuals, dated to roughly 770,000 to 400,000 years ago; whether they controlled fire there is disputed."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Zhoukoudian Winters",
+  "fit": "misfit",
+  "notes": "Misfit on date and claim. The YAML says Peking Man's descendants kept hearths at about 300,000 BCE. The Locality 1 sequence is older, about 770,000 to 400,000 years by recent dating, and the evidence for hearths is disputed. The date field is changed to a range and the claim is reframed as a question. This date is out of order with its neighbours; flagged, not moved. Poem rewritten to the evidence and the dispute.",
+  "check": [
+   "Whether controlled fire is shown at Zhoukoudian",
+   "Total span of the Locality 1 deposit"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Zhoukoudian evidence: about forty individuals, fossils lost in wartime, an older date range, and the dispute over whether fires were kept; the descendants-with-hearths claim removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 87b3286b59d9198a6ebefed56052dd326148f2f75cd46b357373a55b59e8014e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "572695a4ffe0888130a159ed5cae025fd19c73a13f646ef39bfa8b8b5cae8750",
+  "reviewed": "2026-12-13"
+ },
+ "0137": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Java",
+     "corrected": "Ngandong, Solo River, East Java, Indonesia"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 110,000 BCE (disputed)"
+    },
+    "description": {
+     "original": "On Java's Solo River, the last of the Asian erectus gather by the water.",
+     "corrected": "Skullcaps of Homo erectus from Ngandong on Java's Solo River have been dated from about 27,000 to over 500,000 years ago by different studies; the latest work gives about 117,000 to 108,000 years."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Solo River People",
+  "fit": "misfit",
+  "notes": "Misfit on date. The YAML dated Ngandong to about 300,000 BCE, which none of the published dating supports; the three main views are 27,000 to 53,000 years, 140,000 to 550,000 years and 108,000 to 117,000 years. The date field is changed to the most recent estimate, flagged as disputed. Slightly out of order in a date-sorted list; flagged, not moved. Poem rewritten to the dating dispute.",
+  "check": [
+   "Which of the three Ngandong age estimates will hold",
+   "Whether the skulls came from one group or from different times"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Ngandong evidence: skullcaps in river gravel, the three dating views, no claim of three hundred thousand years; the 'last of the erectus gather by the water' scene replaced. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 747184517a094bc2341e5def9eeeacadbd2b1535a88ecb6c633980c25da69f56); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6541878b6aae1b05a8e9d759a57c0f7c0d600eafa69cd22382589ab7caf4b9b3",
+  "reviewed": "2026-12-13"
+ },
+ "0138": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Tanzania",
+     "corrected": "Lake Eyasi, northern Tanzania"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 300,000 BCE (uncertain; probably 200,000 to 400,000 years)"
+    },
+    "description": {
+     "original": "New fossils from Lake Eyasi show many human kinds still sharing East Africa.",
+     "corrected": "Skull fragments from Lake Eyasi in Tanzania, found in 1935 and 1938, belong to an archaic form of Homo sapiens; their age is uncertain, probably 200,000 to 400,000 years."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Eyasi Kin",
+  "fit": "misfit",
+  "notes": "Misfit on claim and date. The YAML describes 'new fossils' and 'many human kinds still sharing East Africa' at 300,000 BCE. The Eyasi fossils were found in nineteen thirty-five and nineteen thirty-eight, their age is only bracketed (probably 200,000 to 400,000 years by recent opinion, though older tests gave 35,000), and nothing shows several kinds living together at one time. Date marked as uncertain; the claim removed. Flagged as a loosely dated entry.",
+  "check": [
+   "Age of the Eyasi Beds",
+   "Exact find layer of Eyasi 1"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Eyasi evidence: surface-collected skull fragments, heavy brows, an uncertain age, the lake and its people today; the claim of many kinds sharing one landscape removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 95e5fc7cfd255235937f781d5da2e25e59664c3b0cd9ce81c5922a231ae69a9f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "306d154ab815406124c5e338627614119bc4e0a61f1d4a5a553f892546437a7e",
+  "reviewed": "2026-12-13"
+ },
+ "0139": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Omo Forerunners",
+     "corrected": "The Kibish Find"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Omo Kibish, southern Ethiopia"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 230,000 BCE"
+    },
+    "description": {
+     "original": "In the Omo Valley, fossils edge closer to the modern form — the old world giving way.",
+     "corrected": "Two skulls found in 1967 in the Kibish Formation, Ethiopia, one modern-looking and one more archaic, were first dated to about 130,000 years ago and are now dated to more than 230,000."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Kibish Find",
+  "fit": "misfit",
+  "notes": "Misfit on date and claim. The YAML called these 'forerunners' at about 300,000 BCE as 'fossils edge closer to the modern form'. The Kibish skulls were found in 1967 and are now dated to more than 233,000 years; the poem's phrase 'the old world giving way' also had no basis. Retitled 'The Kibish Find' to separate it from 0151 'The Omo Skulls' (about the 2022 dating). Date set to about 230,000 BCE. Out of order in a date-sorted list; flagged.",
+  "check": [
+   "Whether Omo I and Omo II are of the same age",
+   "Overlap of this entry with 0151"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Kibish evidence: two skulls from the same formation, one modern-looking and one older-looking, found in nineteen sixty-seven, dated first to about one hundred thirty thousand years; the 'old world giving way' idea removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 7d32f8ee84fbd07eedf331b7592089d6c1e81971aed74f45dcff94416ce3987b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a0d965cd7290348825e821365aef2460c6e9da5b40512f026ef16fc832501495",
+  "reviewed": "2026-12-13"
+ },
+ "0140": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Florisbad, Free State, South Africa"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 259,000 BCE"
+    },
+    "description": {
+     "original": "A skull by an ancient spring shows the southern branch of humanity's family taking modern shape.",
+     "corrected": "A skull found in 1932 in the peat of a thermal spring at Florisbad, South Africa, with a broad face and heavy brow, is dated by one tooth to about 259,000 years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Florisbad Spring",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the skull shows 'the southern branch of humanity's family taking modern shape', which treats a regional branch as a settled idea; scholars debate whether Florisbad is early Homo sapiens, Homo helmei or something else. Date set to the dated figure, about 259,000. The same site is covered in 0144 and 0148, and the three entries were separated by angle: 0140 the spring and its discovery, 0144 the skull, 0148 the animals and the hunters. Poem rewritten.",
+  "check": [
+   "Whether the dated tooth belongs with the skull",
+   "Taxonomy: Homo helmei versus early Homo sapiens"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Florisbad evidence: a thermal spring in a dry grassland, peat that kept bone, a skull found in nineteen thirty-two, one tooth dated; the 'southern branch taking modern shape' claim removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 2c894ea97d4afc9d3e4758ea74ff2ce263d0df7c9ddfaf69413a4d8c2b527b68); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "111e21d2f46b5a868748deebb2085debfd773632d41657e232f037bfebc3cc01",
+  "reviewed": "2026-12-13"
+ },
+ "0141": {
+  "yaml_pass": {
+   "changes": {
+    "description": {
+     "original": "Embers carried from hearth to hearth mean no band need ever be without flame.",
+     "corrected": "Hearths and burnt flint in the Levant show regular fire use by about 350,000 years ago; no find shows whether people carried embers or made fire at will."
+    }
+   },
+   "reason": "Short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Fire Carriers",
+  "fit": "misfit",
+  "notes": "Misfit on claim. The YAML states that embers 'carried from hearth to hearth mean no band need ever be without flame', as if shown by evidence. No find shows ember carrying, and the poem now says so. Sorensen 2018's pyrite study is about Neanderthal handaxes in France and is much later than 300,000 BCE. The Andaman report is ethnographic and contested. Date kept as an approximate convention.",
+  "check": [
+   "No direct evidence of ember carrying",
+   "Date of the earliest fire making is unknown"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to say that ember carrying is inferred, not found: hearth evidence from the Levant, the care fire requires, the open question of fire making; the claim that no band would ever be without fire removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 e507faf948e612157dc9928b0ac30d40c11cf48f1e1c4a3cad37cb9b45ffa9ab); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5c4c8672d08e2d9a2aeb1249684759593d6664fc0748978aa6e9c1e4f3a523b4",
+  "reviewed": "2026-12-13"
+ },
+ "0142": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "East Africa",
+     "corrected": "Africa, Europe and Asia"
+    },
+    "date": {
+     "original": "c. 300,000 BCE",
+     "corrected": "c. 600,000 BCE (genetic estimates 765,000 to 550,000)"
+    },
+    "description": {
+     "original": "The family of humankind stands at a fork — Neanderthals to the north, Denisovans to the east, and our own line rising in Africa.",
+     "corrected": "Genetic work places the split between the line leading to us and the line leading to Neanderthals and Denisovans at roughly 550,000 to 765,000 years ago; the dates and place are debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Great Parting",
+  "fit": "misfit",
+  "notes": "Misfit on date. The YAML places the split at about 300,000 BCE, with Neanderthals to the north, Denisovans to the east and our line in Africa. Genetic estimates put the split with our line at about 550,000 to 765,000 years ago, and Neanderthals and Denisovans separated later. The date is changed to about 600,000 BCE with the range given, and the claim restated. Out of order in a date-sorted list; flagged, not moved.",
+  "check": [
+   "Place of the common ancestor",
+   "Mutation-rate assumptions behind the split dates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the genetic timetable: a split of the line leading to us from the line leading to Neanderthals and Denisovans some five hundred fifty to seven hundred sixty-five thousand years ago, a later split of those two, interbreeding afterward; the three-peoples-at-a-fork scene replaced. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 a96cfa74ba086a305aa8041681efe7289a662e217e2a3a90477dcb16d7ab8ba6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "8f991ec0745d529b5f4d5a86ec82b592a2c2b4c96d493b373714f8ddd3eaa50d",
+  "reviewed": "2026-12-13"
+ },
+ "0143": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Jebel Irhoud, Morocco"
+    },
+    "description": {
+     "original": "At Jebel Irhoud, the first faces of our own species look out over the desert — and the story of Homo sapiens begins.",
+     "corrected": "The Jebel Irhoud fossils in Morocco were dated in 2017 to about 300,000 years ago, from burnt flint and a tooth; calling them the beginning of Homo sapiens is a convention."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Threshold",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said that 'the first faces of our own species look out over the desert — and the story of Homo sapiens begins', which treats a convention as a discovery. Poem rewritten to the dating method and the meaning of a beginning. Overlaps with 0128 and 0129 are flagged. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Burnt flints date the layer, and the tooth date is a separate check",
+   "Definitions of Homo sapiens differ"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the dating of Irhoud and the idea of a threshold: thermoluminescence of burnt flint, a tooth date as a check, the word 'first' offered as a convention; the claim that the story of Homo sapiens simply begins removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 65ec1953767ad5662e8e5a6e57f0807d4d63335f2a860e4e8b01430811988f26); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5a72ae70aa93327f18957fad90ff9fcde1daa00a0f19212c230c3e9f885ce388",
+  "reviewed": "2026-12-13"
+ },
+ "0144": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Florisbad, Free State, South Africa"
+    },
+    "date": {
+     "original": "c. 295,000 BCE",
+     "corrected": "c. 259,000 BCE"
+    },
+    "description": {
+     "original": "A broad-faced fossil skull in a South African spring deposit, half ancestral and half ours — the first hint that we were on our way.",
+     "corrected": "The Florisbad skull from South Africa, with a broad face, heavy brow and modern-size brain, mixes older and modern features and is dated by one tooth to about 259,000 years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Florisbad Skull",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the skull was 'half ancestral and half ours — the first hint that we were on our way'; the skull is one of several mixed African fossils and the 'first hint' framing is poetic, not a finding. Date set at about 259,000 BCE to match 0140 and 0148 (the original dates differed by 35,000 years). Poem rewritten.",
+  "check": [
+   "Whether the dated tooth belongs with the skull",
+   "Whether Florisbad is early Homo sapiens or Homo helmei"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Florisbad skull as evidence: heavy brow, broad face, modern-size brain, a dating tied to one tooth, disagreement on its name; the 'first hint we were on our way' line removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 27a96a5695317fa3a7eb161e02ac626d36bd75935ded1069d8c36df1d9ec8947); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "53f83b9db88f897d36f5c920a77bfec227ffb3a51496f58425dbcb2b37ab1ead",
+  "reviewed": "2026-12-13"
+ },
+ "0145": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Kenya",
+     "corrected": "Olorgesailie basin, Kenya"
+    },
+    "date": {
+     "original": "c. 290,000 BCE",
+     "corrected": "c. 1,200,000 to 295,000 BCE (long record, with gaps)"
+    },
+    "description": {
+     "original": "For a hundred thousand years, toolmakers returned to the same lakeshore at Olorgesailie — not a settlement, but a place held in memory: the first home before homes.",
+     "corrected": "Olorgesailie in Kenya holds more than a million years of toolmaking beside an ancient lake, with a gap in the sediments; it shows repeated use of the same landscape, not a settlement."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Long Lakeshore",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said 'for a hundred thousand years, toolmakers returned to the same lakeshore' and called it 'the first home before homes'. The record at Olorgesailie spans over a million years with gaps, and it shows repeated use, not a home. Date field changed to the full range. Out of order in a date-sorted list; flagged. Overlap with 0126 and 0130 noted.",
+  "check": [
+   "Whether the same groups returned to the same sites",
+   "Total span and gaps of the Olorgesailie record"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Olorgesailie record: more than a million years of repeated use of lakeshore sites, a gap in the sediments, climate swings; 'first home before homes' replaced by what the site shows. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 cbf504e8f8bb35236fe050a38af6011a69def9cbdec3ddf81ee71f540e1912ee); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "da779e606bda01ad4fdd54029a9c17802d99de60e4827ad8b7573a777c3a86ae",
+  "reviewed": "2026-12-13"
+ },
+ "0146": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Obsidian Caravans",
+     "corrected": "The Obsidian Workers"
+    },
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Gademotta, Ethiopian Rift, Ethiopia"
+    },
+    "description": {
+     "original": "Hunters at Gademotta hauled volcanic obsidian for miles to knap fine blades — the world's first supply chain, built on tired feet and sharp stone.",
+     "corrected": "At Gademotta in the Ethiopian Rift, early Middle Stone Age toolmakers worked obsidian into sharp points, with a minimum age of about 276,000 years; long-distance transport is better shown in Kenya."
+    }
+   },
+   "reason": "Title corrected (retitle); region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Obsidian Workers",
+  "fit": "misfit",
+  "notes": "Misfit on claim and title. The YAML says hunters at Gademotta hauled obsidian 'for miles' and calls it 'the world's first supply chain'. The long-distance evidence in the literature is from Olorgesailie in Kenya (0126); for Gademotta the documented point is the working of obsidian into points, with a minimum age of 276,000 years. Retitled from 'The Obsidian Caravans' to 'The Obsidian Workers'. Overlap with 0131 noted.",
+  "check": [
+   "Distances to the obsidian sources used at Gademotta (not given here)",
+   "Whether Gademotta obsidian shows exchange"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the craft of working obsidian at Gademotta: curved breaks, a sure hand, a minimum age; the 'caravans' and 'first supply chain' claims removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 5e339bd5f40c4e712797c5225d0d5663da05eb15447ea0f4cf984f09be111676); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "330bfad9d57515cf921805dee9e0668beffba70c5fd01752ab16c03b3190a8d7",
+  "reviewed": "2026-12-13"
+ },
+ "0147": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Zambia",
+     "corrected": "Twin Rivers, Lusaka, Zambia"
+    },
+    "description": {
+     "original": "At Twin Rivers, someone ground red ochre into powder to rub on the skin — color worn on the body tens of thousands of years before the first cave painting.",
+     "corrected": "Coloured minerals ground and rubbed at Twin Rivers in Zambia, dated to about 266,000 years ago in Barham's study, are early evidence of pigment use; whether for decoration, symbol or craft is debated."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Red Stone",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said that someone 'ground red ochre into powder to rub on the skin'. That is one reading; pigment may also have been used on hides, as glue or for protection. The date of 266,000 BCE is Barham's figure for the pigment layer, with wider brackets up to 400,000 years. Poem rewritten to keep the grinding and drop the claim of body paint. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Number of pigment pieces and share showing wear",
+   "Date bracket for Twin Rivers"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Twin Rivers evidence: coloured minerals ground on stone, several colours, uses open (skin, hide, glue, symbol); the plain claim of body decoration removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 a38ec701f8e9a27a1e438eb51d5f8694c2a0ac12631ba5668d59a9300c5ed71b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ac23d0845fa86a23e56b0b50bc622a070c51150ec624bb4bd473a1c6daa49462",
+  "reviewed": "2026-12-13"
+ },
+ "0148": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Florisbad, Free State, South Africa"
+    },
+    "date": {
+     "original": "c. 260,000 BCE",
+     "corrected": "c. 259,000 BCE"
+    },
+    "description": {
+     "original": "The Florisbad skull keeps its broad brow above a life-giving spring where hunters waited out the dry seasons — a silent watcher over our becoming.",
+     "corrected": "The Florisbad spring in South Africa's dry interior preserved bones of extinct buffalo and horse beside Middle Stone Age tools; whether people hunted there or only camped is not settled."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Watcher at the Spring",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said hunters 'waited out the dry seasons' above the spring and that the skull is 'a silent watcher'; nothing in the evidence shows ambush hunting or seasonal waiting, only bones and tools mixed in peat. Date set to about 259,000 BCE to match 0140 and 0144. Poem rewritten to the animals and the water. Overlap with 0140 and 0144 noted: this entry covers the fauna and the spring as a setting.",
+  "check": [
+   "Whether people hunted at Florisbad or only camped",
+   "Different peat layers differ in age"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the spring and its fauna: peat holding bones of extinct buffalo and horse beside Middle Stone Age tools, a reliable source of water, the question of hunting left open; the 'silent watcher' and dry-season waiting removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 079a4e093efc9f45747409c96467019b46d352e31a7cc6d1c0137504f5e9279a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7f45bff1416cf08d6a324e45bc003bc1d826fa6c5ebab610587d6312a56d7396",
+  "reviewed": "2026-12-13"
+ },
+ "0149": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Zambia",
+     "corrected": "Kabwe (Broken Hill), Zambia"
+    },
+    "date": {
+     "original": "c. 250,000 BCE",
+     "corrected": "c. 299,000 BCE"
+    },
+    "description": {
+     "original": "The heavy-browed Kabwe skull marks a cousin branch of humanity that did not survive — a reminder that our family tree was a thicket, not a single line.",
+     "corrected": "The Kabwe (Broken Hill) skull from Zambia, found in a mine in 1921, is about 300,000 years old and belongs to an archaic human living when the first Homo sapiens appeared."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Cousin at Broken Hill",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original called Kabwe a cousin branch that 'did not survive'. Some researchers consider the Kabwe population ancestral or close to ancestral to Homo sapiens, so extinction is not established. Date set to the two thousand twenty result, about 299,000 BCE. Poem rewritten to the evidence of the skull, the mine and the debate over naming.",
+  "check": [
+   "Species name of the Kabwe skull is disputed",
+   "Whether the Kabwe line left descendants"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Kabwe evidence: found in a mine in nineteen twenty-one, a heavy brow, decayed teeth, an ear infection, dated to about three hundred thousand years; the 'branch that did not survive' claim made a question. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 9be6ebb3695e87798fb56f88a16c936e5bc49e567eb5f2df29245e20d6175fc1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1b899cfbf22ac5e53a33bea95c4654aaec33969dbfbd423832ebcc51eef0a0ef",
+  "reviewed": "2026-12-13"
+ },
+ "0150": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "North Africa (Dar es-Soltan, Morocco)"
+    },
+    "date": {
+     "original": "c. 240,000 BCE",
+     "corrected": "c. 145,000 BCE"
+    },
+    "description": {
+     "original": "Across a green Sahara, Aterian hunters hafted tanged stone points onto wooden shafts — the first true spears, and the hunt changed forever.",
+     "corrected": "The Aterian of North Africa, known for stone points with tangs for hafting, begins at least 145,000 years ago at Dar es-Soltan, Morocco, and lasts until about 30,000 years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Aterian Hunters",
+  "fit": "misfit",
+  "notes": "Misfit on date and claim. The YAML dated the Aterian to about 240,000 BCE and called its points 'the first true spears'. The earliest Aterian layers are about 145,000 years old or more, and wooden spears and stone-tipped points exist much earlier. The date is corrected; the claim is replaced by the tang and the hafting. Out of order in a date-sorted list; flagged. ",
+  "check": [
+   "Whether tanged points were spear tips, knives or both"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Aterian evidence: stone points with tangs made for hafting, a Sahara that went green and dry, an older start than once thought; the 'first true spears' claim removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 d16b7d45301625bff8163cadda562f2a6d04d9559a041eb5cfa8c75cbd2c6eea); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b6e8712f68bb3697ee51fcd99a591b92056a25a5673850227076ffa5c58fb155",
+  "reviewed": "2026-12-13"
+ },
+ "0151": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Omo Kibish, southern Ethiopia"
+    },
+    "description": {
+     "original": "Two skulls in Omo River volcanic ash are among the oldest of our own species — anatomically modern humans already walking the Earth 233,000 years ago.",
+     "corrected": "In 2022 volcanic ash above the Omo I skull in Ethiopia was dated to about 233,000 years ago, making the skull at least that old; earlier estimates had been about 195,000."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Omo Skulls",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original poem said the skulls were 'among the oldest of our own species' with modern humans already walking the Earth; the date of 233,000 is a minimum age for Omo I, and Omo II looks more archaic. Overlap with 0139 noted.",
+  "check": [
+   "Whether the ash matches the identified Shala eruption exactly",
+   "Whether Omo II is the same age as Omo I"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the two thousand twenty-two result: ash above the fossils matched to a volcano, a minimum age of about two hundred thirty-three thousand years, earlier dates revised, the skulls themselves unchanged; the 'already walking the Earth' flourish removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 429b7b5f537ca37cef67e6eea4b609b2233c59bbdc7bbe6b253fd00357f7096d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "31e38958cdad61637f7358535f089962b5cbd8d61d5f9d2b3621bc1f22955cf4",
+  "reviewed": "2026-12-13"
+ },
+ "0152": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 150,000 BCE",
+     "corrected": "c. 150,000 BCE (estimates c. 200,000 to 100,000)"
+    },
+    "description": {
+     "original": "Somewhere in Africa lived the woman whose maternal line reaches every human alive today — an ordinary mother who became the grandmother of the world.",
+     "corrected": "Mitochondrial Eve is the most recent woman from whom all living people inherit their mitochondrial DNA; she lived in Africa, probably about 100,000 to 200,000 years ago, among many other women."
+    }
+   },
+   "reason": "Date corrected or annotated; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Mother of All",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said she was 'the grandmother of the world' and an 'ordinary mother who became' that; she is a statistical fact, one of many women of her time, and the date is an estimate (about 100,000 to 200,000 years). The entry sits out of order in a date-sorted list (about 150,000 BCE between 233,000 and 210,000); flagged, not moved. Overlap with 0157 (the Y chromosome counterpart) noted.",
+  "check": [
+   "Mitochondrial mutation rate used in the estimate",
+   "Whether to place her in East Africa or elsewhere in Africa"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the genetic fact: one of many women of her day, her line the only one to run unbroken to us through daughters, a date that is an estimate; the 'grandmother of the world' flourish made explicit as a figure of speech. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 6451affcceb22e663621870569071618f6bfe8ec4056aa8e4ef3bf002a8adcf2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "854d91ec8d13aa8effa5c0203a131d54ac329c8e933430d7008733705e7729ab",
+  "reviewed": "2026-12-13"
+ },
+ "0153": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Greece",
+     "corrected": "Apidima caves, Mani peninsula, Greece"
+    },
+    "date": {
+     "original": "c. 210,000 BCE",
+     "corrected": "c. 210,000 BCE (minimum age)"
+    },
+    "description": {
+     "original": "A battered human skull in a Greek seaside cave shows our kind reached Europe far earlier than once believed — wanderers before we were anything else.",
+     "corrected": "Apidima 1 from southern Greece, a partial skull with a rounded modern-looking back, has a minimum age of about 210,000 years; if it is Homo sapiens, it is the oldest outside Africa, but the claim is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Skull in the Greek Cave",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the skull 'shows our kind reached Europe far earlier than once believed'; that is Harvati's reading, contested because the skull is fragmentary, and the dates are minimum ages. Region narrowed to the Mani peninsula. Poem rewritten to keep the uncertainty. YAML pass: region narrowed; short description corrected.",
+  "check": [
+   "Whether Apidima 1 is Homo sapiens",
+   "Minimum ages by uranium series on crust"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Apidima evidence: two skulls in rock, a rounded back of skull that may be modern, a Neanderthal beside it, minimum ages, the claim left open; the 'wanderers before we were anything else' line removed. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 c5cad2fca477296bb6df37d667cb505a82ef387a47387ece20f17ecb1e7160d0); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "fb69f3eaef4ccb3fcb1252a404396e3ad6fdc362bf15787834befc7bf685c597",
+  "reviewed": "2026-12-13"
+ },
+ "0154": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Israel",
+     "corrected": "Misliya Cave, Mount Carmel, Israel"
+    },
+    "date": {
+     "original": "c. 195,000 BCE",
+     "corrected": "c. 185,000 BCE"
+    },
+    "description": {
+     "original": "A human upper jaw at Misliya Cave is the earliest Homo sapiens found outside Africa — proof the great leaving began far earlier than anyone thought.",
+     "corrected": "The Misliya-1 upper jaw from Israel, about 177,000 to 194,000 years old, is a fragment with teeth like ours; it is the oldest Homo sapiens fossil outside Africa unless Apidima 1 in Greece is modern."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Misliya Jaw",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said 'earliest Homo sapiens found outside Africa — proof the great leaving began far earlier'; Apidima 1 is claimed to be older, and Misliya-1 is a fragment, so 'proof' is too strong. Date set to the middle of the published range, about 185,000 BCE. Poem rewritten to the jaw and the dating, with the claim left as a strong case.",
+  "check": [
+   "Whether Apidima 1 or Misliya-1 is the oldest outside Africa",
+   "Fragmentary nature of Misliya-1"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Misliya evidence: a fragment of upper jaw with seven teeth, dated by three methods, found in a cave beside hearths and blades; 'proof' replaced by a strong case. Replaces the October 2026 overlay poem in revised-1f.json (SHA-256 1a83f1c6fdb3917b2a44212df990e12943f97f74fb6d63114d1f0b3bbe44b878); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "14a5517c115377a87eea99fa3c2957a0719112a460001ff573bea678b8c75254",
+  "reviewed": "2026-12-13"
+ },
+ "0155": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "South Africa",
+     "corrected": "Pinnacle Point, Western Cape, South Africa"
+    },
+    "description": {
+     "original": "At Pinnacle Point, people gathered mussels and shellfish at low tide and roasted them on coals — the first seafood feast in the archaeological record.",
+     "corrected": "At Pinnacle Point, South Africa, shell layers about 164,000 years old show people gathering mussels and limpets from the rocky shore, probably at low tide; whether they cooked them is not stated."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Shellfish Supper",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said people 'roasted them on coals'; the sources used do not state this, so the poem leaves cooking as a possibility. 'First seafood feast in the archaeological record' is also too strong: earlier claims exist, though they are disputed. Overlaps with 0132, which covers the refuge setting. Poem rewritten to the tide and the meal.",
+  "check": [
+   "Whether the shells were cooked"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Pinnacle Point meal: shells from the rocky shore at low tide, a cave above the sea, the moon's tide as a clock, cooking left open; the 'roasted on coals' and 'first feast' claims removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 e56b27dad6a99e3049c554922b3b18a4cd2f875b48b55140fe6c446b78a5950c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "8fcaac057eb0b1e2d5076a92ebac931fcad6ad234e8e881a48d44c14e1db3b27",
+  "reviewed": "2026-12-13"
+ },
+ "0156": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Ethiopia",
+     "corrected": "Herto Bouri, Middle Awash, Ethiopia"
+    },
+    "description": {
+     "original": "At Herto, skulls were polished and cut-marked and handled with care long after death — a rite of the dead we cannot name, but can recognize as love.",
+     "corrected": "Three skulls from Herto in Ethiopia, about 160,000 years old, include a child's skull with cut marks and polish, read by the finders as a sign of handling after death; the meaning is unknown."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Herto Skulls",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the skulls were 'handled with care' and read the rite as love. The team's reading is mortuary handling; love is a guess. Poem rewritten to the cut marks, the polish and the open meaning. YAML pass: region narrowed to Herto Bouri; short description corrected.",
+  "check": [
+   "Whether the cut marks and polish prove ritual handling",
+   "Classification of Homo sapiens idaltu"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Herto evidence: three skulls beside a lake, a child's skull with cut marks and polish, a meaning left open; 'love' replaced by what the marks show. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 4acb3d6dbd4104d4a340b8d6ef7d392ccdbb16218a405946b50c0da237d2129a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f9bf7f86676cb72f94c6fe5bf61f265256fab1667ba5e2e31327de6a470cd5f7",
+  "reviewed": "2026-12-13"
+ },
+ "0157": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 150,000 BCE",
+     "corrected": "c. 150,000 BCE (estimates vary widely)"
+    },
+    "description": {
+     "original": "Somewhere in Africa lived the man whose Y chromosome every living man still carries — an unbroken father-to-son thread through all of history.",
+     "corrected": "Y-chromosomal Adam is the most recent common ancestor of all living men's Y chromosomes; he lived in Africa, with estimates from about 120,000 to over 300,000 years ago, among many other men."
+    }
+   },
+   "reason": "Date corrected or annotated; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Father of All",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said 'every living man still carries' his Y chromosome and called it 'an unbroken father-to-son thread through all of history'. That is correct for men; it does not mean he was the father of all people, and the date is disputed (about 120,000 to over 300,000 years). Date field kept near the Poznik estimate. Overlap with 0152 noted. Poem rewritten.",
+  "check": [
+   "Dating of the Y chromosome ancestor depends on mutation rate and A00",
+   "Cruciani 2011 and Mendez 2013 dates: confirm before quoting"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the genetic fact: the most recent common ancestor of living men's Y chromosomes, one of many men of his time, a date still debated, the 'father of all' title shown to be a figure of speech. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 9388a241da7ef9c54421d078243fbfd2b3c1cedf355c47101a9734f70ab37844); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "fba446b8ee394104341350ae7bfedddff415844678b501315ae0e3d995c65f97",
+  "reviewed": "2026-12-13"
+ },
+ "0158": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Dar es-Soltan, near Rabat, Morocco"
+    },
+    "date": {
+     "original": "c. 140,000 BCE",
+     "corrected": "c. 125,000 BCE"
+    },
+    "description": {
+     "original": "At Dar es-Soltan, families sheltered in sea caves through wild climate swings between green and dry — enduring by patience, waiting out the lean years.",
+     "corrected": "Dar es-Soltan I, a coastal cave near Rabat, shows human presence from about 125,000 years ago and some of the earliest dated Aterian layers, before about 110,000 years."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Caves by the Sea",
+  "fit": "misfit",
+  "notes": "Misfit on date and claim. The YAML dated the entry to about 140,000 BCE and described families sheltering through climate swings. The luminescence study puts the first human presence at about 125,000 years, after a marine high stand, and the oldest unambiguous Aterian before about 110,000 years. Date corrected. Out of order in a date-sorted list; flagged.",
+  "check": [
+   "Some Dar es-Soltan shell dates are outliers"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Dar es-Soltan evidence: a cave in a raised beach, first use after the high sea of about one hundred twenty-five thousand years ago, Aterian points later; the 'sheltered through wild swings' claim removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 a055921bdc871835e6b597b7b7108c40d44c9f3c818204cf0c0ed3b0f3c12df0); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "52375697b59794db55862980e0a25236572cb8214f1e9cb53bb6d4365902b70a",
+  "reviewed": "2026-12-13"
+ },
+ "0159": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Israel",
+     "corrected": "Tabun Cave, Mount Carmel, Israel"
+    },
+    "date": {
+     "original": "c. 130,000 BCE",
+     "corrected": "c. 130,000 BCE (estimates c. 170,000 to c. 40,000)"
+    },
+    "description": {
+     "original": "A Neanderthal laid to rest in Tabun Cave — the dead begin to be treated as people still, and grief digs its first deliberate grave.",
+     "corrected": "Tabun C1, a woman's skeleton from Tabun Cave, may be a burial; its age is disputed, with recent estimates near 170,000 years, and whether she was deliberately buried is unproven."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Tabun Burial",
+  "fit": "misfit",
+  "notes": "Misfit on claim and date. The YAML says a Neanderthal was 'laid to rest' at 130,000 BCE, and that 'grief digs its first deliberate grave'. Whether C1 was a burial is disputed, its date has ranged from about 30,000 to about 170,000 years, and burial of the dead is better supported elsewhere. Date kept as a mid-range estimate with the dispute stated. Poem rewritten as a question. Check: Hershkovitz 2021 is the Nesher Ramla paper; confirm that Tabun C1's affinity is mentioned there or in a later paper.",
+  "check": [
+   "Whether Tabun C1 was deliberately buried",
+   "Confirm the Nesher Ramla comparison reference for Tabun C1"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Tabun C1 evidence: a woman's skeleton in a bent position in Layer C, a burial that may or may not be one, dates that moved from tens of thousands to about one hundred seventy thousand; 'first deliberate grave' removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 9ddea0f1e3a523e072c5bba556a7c36c60a48f95982d2b3f543207c5cd26b0e2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c52e4d8bc6736976de0df67bdf893933de285d6bab5fa3f38a5482f340f08865",
+  "reviewed": "2026-12-13"
+ },
+ "0160": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Israel",
+     "corrected": "Skhul Cave, Mount Carmel, Israel"
+    },
+    "description": {
+     "original": "At Skhul, modern humans buried their dead clasping wild-boar jaws — among the first graves of our kind, and the first provisions packed for the longest journey.",
+     "corrected": "Skhul Cave in Israel held at least ten early modern human burials, one with a wild boar's jaw at the hands, dated to roughly 100,000 to 135,000 years ago; whether the jaw was an offering is debated."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Skhul Dead",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said 'among the first graves of our kind, and the first provisions packed for the longest journey'; the burial reading is likely but contested, and provisions for a journey is a later gloss. Date kept near the middle of the dated span, about 120,000 BCE. Poem rewritten. The boar jaw is described as reported, not as proven offering.",
+  "check": [
+   "Whether the Skhul V boar jaw was a deliberate offering",
+   "Mercier 1993 and Grün 2005 date ranges to be confirmed"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Skhul evidence: at least ten people in what look like graves, a man with a boar's jaw at his hands, dates between about one hundred and one hundred thirty-five thousand years; the 'longest journey' claim reduced to a question. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 244c1731331c1b8cc115717f04bafda7022edb98b46afa9a8400ff22aaa78db7); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3055d13cd0620a30421d39df7e0b3a91696e62d94299a09eebf6f6975f4dd955",
+  "reviewed": "2026-12-13"
+ },
+ "0161": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Morocco",
+     "corrected": "Témara caves (Contrebandiers and El Mnasra), Morocco"
+    },
+    "description": {
+     "original": "Pierced sea-snail shells at Contrebandiers Cave became beads — jewelry tens of thousands of years older than any painting, beauty for its own sake.",
+     "corrected": "Pierced sea-snail shells from the Témara caves in Morocco, about 115,000 to 94,000 years old, are early personal ornaments; older beads exist at Bizmoune Cave and perhaps Skhul."
+    }
+   },
+   "reason": "Region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Necklace of the Sea",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The original said the beads were 'beauty for its own sake' and from Contrebandiers Cave alone; the evidence supports personal ornament and shared custom, and the meaning is inferred. Older beads exist at Bizmoune and perhaps Skhul. The Contrebandiers bead date is quoted in sources as about 115,000 to 95,000. Poem rewritten.",
+  "check": [
+   "Whether beads from Contrebandiers or El Mnasra give the 115,000 year figure",
+   "Bizmoune beads date (about 142,000 years)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Témara evidence: small sea shells pierced for stringing, found in Aterian caves, dated near one hundred fifteen to ninety-four thousand years; 'beauty for its own sake' replaced by what a bead may say. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 ead320d1fd37cb52ef31b4ca9674892cc18f883f3d20ecdd39b212d5474e9b29); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1afebaaa85b85bc171c68766f7b9595fd469cc3974f3f4a0be0e562f8531f20d",
+  "reviewed": "2026-12-13"
+ },
+ "0162": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Congo",
+     "corrected": "Katanda, Semliki River, Democratic Republic of the Congo"
+    },
+    "date": {
+     "original": "c. 110,000 BCE",
+     "corrected": "c. 90,000 BCE (disputed; c. 80,000 to 90,000)"
+    },
+    "description": {
+     "original": "At Katanda, barbed harpoons carved from bone pulled giant catfish from the Semliki River — the deep water yielding to the first true fishing tools.",
+     "corrected": "Barbed bone points from Katanda on the Semliki River, found with large catfish bones, were dated to about 90,000 years ago and later re-dated to about 80,000; the finds and dating are debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bone Harpoons",
+  "fit": "misfit",
+  "notes": "Misfit on date. The YAML dated this to about 110,000 BCE; the finders gave about 90,000 years and a re-examination of the luminescence gave about 80,000. Date changed and flagged as disputed. Out of order in a date-sorted list; flagged. 'Deep water yielding' replaced by the actual evidence of catfish and barbed points.",
+  "check": [
+   "Which catfish species and seasonal reading are given by the finders"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Katanda evidence: barbed bone points beside large catfish bones on the Semliki River, dated to about ninety thousand years and challenged; the 'first true fishing tools' flourish removed. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 7adf67f4a00bfa5d3af02be250da8f389f5e40062be480057fbe338a007f745b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "fbfcbb4d0605c26d987c3e8c7efb523ef106f74aaa191471dfca2ca938dc6f99",
+  "reviewed": "2026-12-13"
+ },
+ "0163": {
+  "yaml_pass": {
+   "changes": {
+    "region": {
+     "original": "Levant",
+     "corrected": "Arabia and the Levant"
+    },
+    "date": {
+     "original": "c. 105,000 BCE",
+     "corrected": "c. 105,000 BCE (earlier movements c. 125,000 to 85,000; main dispersal c. 70,000 to 50,000)"
+    },
+    "description": {
+     "original": "Modern humans pressed out of Africa again, following the coasts as the ice loosened — the wave that never came home, ancestors of everyone outside Africa.",
+     "corrected": "African-type tools in Oman and the Emirates, and a finger bone in Saudi Arabia, show early Homo sapiens movements out of Africa; most non-African ancestry comes from a later dispersal about 70,000 to 50,000 years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0124-0163 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Second Wave",
+  "fit": "misfit",
+  "notes": "Misfit on claim. The YAML says the wave of about 105,000 BCE was the 'ancestors of everyone outside Africa'. Genetic evidence points to a main dispersal about 70,000 to 50,000 years ago, and earlier movements may have left little or no surviving ancestry. Region corrected to Arabia and the Levant; date kept at about 105,000 with the range given. Poem rewritten as a wave that may not have left heirs. Marked: Jebel Faya claim contested.",
+  "check": [
+   "Whether the Jebel Faya tools were made by Homo sapiens",
+   "Number and timing of dispersals out of Africa"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten to the Arabian and Levantine evidence: African tools in Oman and the Emirates, a finger bone in Saudi Arabia, genetic evidence for a later main dispersal; the 'ancestors of everyone outside Africa' claim replaced by an open question. Replaces the October 2026 overlay poem in revised-1g.json (SHA-256 e89bb92fec8f1d8b7f027b3dd38584c63cf9a3e9fc7d497e04a9fb1b44c2246b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f35ef557bca5d3e39900e9c58f33c9099c429a4bdded2c75466ab2a227d3b83b",
+  "reviewed": "2026-12-13"
  }
 }
