@@ -6568,5 +6568,1308 @@
   "poem_change": "Rewritten in a period voice: the thin years, rationing grain, families moving off, some people trying to sow wild seed, others doubting; the outcome left open rather than 'the world changed forever'; traveller narrator removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 39532a216ad7f1404b1a523f72963fe395099c434cd53cba1ad482e5d1531409); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "a4a7ea3ce31f5b6e39b4b435550765fec3cfd9164d65362c2f5320526f102a12",
   "reviewed": "2026-12-13"
+ },
+ "0260": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 10,000 BCE",
+     "corrected": "c. 9500 BCE (cultivation of wild cereals in the Pre-Pottery Neolithic A, about 9700 to 8500 BCE; earlier beginnings debated)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant and upper Mesopotamia"
+    },
+    "description": {
+     "original": "In the hungry years, villagers scatter grain around their homes on purpose — deliberate planting begins.",
+     "corrected": "Villagers of the Pre-Pottery Neolithic A sow wild barley and wheat on purpose, before the plants change into domestic forms; how and why the practice began is still debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Planting the First Seeds",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Deliberate sowing of wild cereals is attested in the Pre-Pottery Neolithic A (about 9700 to 8500 BCE); c. 10,000 BCE sits at the debated edge. 'In the hungry years' presented as one view; no clear evidence of famine. The plants were still morphologically wild. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Whether any Late Natufian site shows secure evidence of sowing (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman keeping back part of the wild barley and pressing it into the wet ground by the spring, the old people doubtful, the patch tended against birds and gazelle, and the harvest still shattering like the wild; the 'bravest gamble' and 'everything change' rhetoric removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 cb8c7e9a60b8e97e4de0dae8ba5fddd8151b9dd99fbd5912891daf6af831d263); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "cd24db8d8e653a7b3e2f5c318fa02c04c6acccc8d34ff72dac8bdfac38de8145",
+  "reviewed": "2026-12-13"
+ },
+ "0261": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Pots",
+     "corrected": "The First Pots of Japan"
+    },
+    "date": {
+     "original": "c. 10,000 BCE",
+     "corrected": "c. 14,000 BCE (earliest Japanese pottery, about 16,000 years ago; dates debated; Chinese pottery older)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Japan (Honshu and Kyushu)"
+    },
+    "description": {
+     "original": "Cord-marked clay vessels are fired on the Japanese islands — pottery before farming, anywhere on earth.",
+     "corrected": "Foragers in the Japanese islands make plain clay cooking pots about sixteen thousand years ago, long before farming; cord-marked Jomon decoration comes later, and pottery in China is older still."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Pots of Japan",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. The YAML date c. 10,000 BCE is too late for the first Japanese pots (about 16,000 years ago, c. 14,000 BCE). The first pots were plain or with linear relief; cord-marking is later (see 0322). Not 'pottery before farming anywhere on earth' in the sense of first: Chinese pottery older. Traveller narrator removed. Poem rewritten. Retitled from The First Pots. YAML pass: title, date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Reliability of residue dates at Odai Yamamoto I (marine reservoir effect debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: clay from the riverbank, a plain pot fired in the open hearth, the first broth of fish and acorns, the old woman tasting it; the cord decoration and the 'first anywhere on earth' claim removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 65cbf68624ff764b6d7f8348ab8c7ee5d19501ce7ec4a4362e270493b6234dc6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f60a5fe76eeab830feef3c16f2d5afed81ecde16dd6a6e0577b4da462159743a",
+  "reviewed": "2026-12-13"
+ },
+ "0262": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Feasting Halls",
+     "corrected": "The Stone Hills of Taş Tepeler"
+    },
+    "date": {
+     "original": "c. 9,900 BCE",
+     "corrected": "c. 9000 BCE (Karahan Tepe rock-cut buildings, late Pre-Pottery Neolithic A to early B by the excavator's dating; radiocarbon results still being published)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "South-eastern Anatolia (Şanlıurfa province)"
+    },
+    "description": {
+     "original": "Massive stone buildings host rituals and roasted feasts for people gathered from a hundred miles around.",
+     "corrected": "At Karahan Tepe and other Stone Hills sites near Göbekli Tepe, people cut gathering buildings into the bedrock, with carved pillars and a human head; their use for feasts, ritual or daily life is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Stone Hills of Taş Tepeler",
+  "fit": "minor",
+  "notes": "Same theme as 0250, 0254 and 0258 (Göbekli Tepe); given a distinct angle on Karahan Tepe and the Taş Tepeler network. 'People gathered from a hundred miles around' and 'nobody slept there' are not established; domestic finds at Göbekli Tepe have revised the temple-only view. YAML date c. 9,900 BCE probably too early. Traveller narrator removed. Poem rewritten. Retitled from The Feasting Halls. YAML pass: title, date, region, short description.",
+  "check": [
+   "Final radiocarbon dates for Karahan Tepe Structures AA, AB and AD",
+   "Number of wall pillars in Structure AD (published counts differ)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: cutting the room down into the rock, the face that comes out of the wall, the standing stones left in rows, the gathering and meat, and the filling-in of the room at the end; 'cathedrals of the hunt' and the hundred-mile claim removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 af60b41d6e29bfdf2a21bd7805a9003cbde385054df1be5cd45702fe3851e96d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4e2f4401e62fd2de29284227166eadcf8d3d69db54122648d37f89dbad949dd8",
+  "reviewed": "2026-12-13"
+ },
+ "0263": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,800 BCE",
+     "corrected": "c. 8000 BCE (managed goat herds at Ganj Dareh, occupied about 8200 to 7600 BCE; earlier management debated)"
+    },
+    "region": {
+     "original": "The Zagros",
+     "corrected": "The Zagros Mountains (western Iran) and neighbouring uplands"
+    },
+    "description": {
+     "original": "Wild goats are herded in the high valleys — meat that follows you instead of running away.",
+     "corrected": "At Ganj Dareh in the Zagros, goats are managed by about 8000 BCE, with young males culled and females kept to breed; ancient DNA shows the herded goats already differ from wild ones."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Goats on the Horizon",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 9,800 BCE is too early for proven herding; managed goats at Ganj Dareh about 8000 BCE. 'Milk in the morning' removed: there is no evidence of goat milking this early. Domestication probably multi-regional. Overlaps 0283 (also Zagros goats), which now takes the Ganj Dareh village and its people. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Earliest secure evidence of goat management outside the Zagros (south-eastern Anatolia)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the choice to spare the she-goats and kill the young males, guarding the herd from leopard and wolf, the hunters' scorn and the herders' patience; milk removed as anachronistic. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 5416fc0863a8497d3fa4ba310256941141305ab8ff222ffc8e6f8ba2bca3dad0); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5dbd11c3cca62cdea3ab5fa861e8c9524df9dbbdbb686ddd9b444fe4e8fbbbf1",
+  "reviewed": "2026-12-13"
+ },
+ "0264": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,700 BCE",
+     "corrected": "c. 9700 BCE (weeds of cultivation in Pre-Pottery Neolithic A sites, about 9700 to 8500 BCE; earlier proto-weeds at Ohalo II debated)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant and northern Syria"
+    },
+    "description": {
+     "original": "Planting invents a new enemy: wild plants that follow the crops, stealing sun and water.",
+     "corrected": "Once people till and sow wild cereals, wild plants adapted to disturbed ground spread with the crops; archaeobotanists use these weed seeds to recognise the earliest cultivation."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Weeds",
+  "fit": "minor",
+  "notes": "Serves its era. Weeds are wild plants that adapted to disturbed ground, not new species born with the field; 'a thistle that had not existed' removed. Proto-weeds at Ohalo II (about 23,000 years ago) noted as a debated earlier signal. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Which weed taxa dominate at Jerf el-Ahmar (published lists)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: children pulling the mustard and the creeping vine from the sown patch, the grandmother who once ate those same plants, weed seed coming home with the harvest; the 'born overnight' claim removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 ccdda707e86b9c3823a3ef8290ee31aa55041b79674c053b4aaf9ec9e203d829); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d078c14ce3365d512f1ba1446a46a2bcd38e3dc16d5f9cef336dbddb69361fb5",
+  "reviewed": "2026-12-13"
+ },
+ "0265": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Gardeners of the Andes",
+     "corrected": "The Squash Gardens of Ñanchoc"
+    },
+    "date": {
+     "original": "c. 9,700 BCE",
+     "corrected": "c. 8400 BCE (squash dated about 9,200 radiocarbon years, roughly 10,000 calendar years ago)"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Northern Peru (Ñanchoc Valley, western Andean slopes)"
+    },
+    "description": {
+     "original": "Squash seeds are planted in the high valleys — the Americas' farming revolution begins on its own.",
+     "corrected": "In the Ñanchoc Valley of northern Peru, small household gardens hold squash brought from elsewhere by about ten thousand years ago, among the earliest cultivated plants in South America."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Squash Gardens of Ñanchoc",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The Ñanchoc squash is about 9,200 radiocarbon years (about 10,000 calendar years ago, c. 8400 BCE), not c. 9,700 BCE. Ñanchoc is about 500 m up on the lower slopes, not high valleys; terraces removed as anachronistic. Squash probably domesticated elsewhere and introduced. Traveller narrator removed. Poem rewritten. Retitled from The First Gardeners of the Andes. YAML pass: title, date, region, short description.",
+  "check": [
+   "Calibrated age range of the oldest Ñanchoc squash dates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: seed brought up the valley by traders, a garden by the small ditch, the vine's hard rind made into a bowl; 'high valleys' and terraces removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 73ce24789e2820367bde578b2f602590e19503390a8e21e3dadfc6be44dd531f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0484b80b61bc70d8bc1d0a5dd01e3ca21b0cbacb903b7f3d85beba142d3c5a61",
+  "reviewed": "2026-12-13"
+ },
+ "0266": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,600 BCE",
+     "corrected": "c. 7000 BCE (maize domesticated from Balsas teosinte about 9,000 years ago; earliest maize traces about 8,700 years ago)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "South-western Mexico (Central Balsas River valley)"
+    },
+    "description": {
+     "original": "Teosinte, a grass with kernels like pebbles, begins its slow transformation into maize.",
+     "corrected": "In Mexico's Balsas valley, people slowly turn the wild grass teosinte into maize; genetics points to about nine thousand years ago, and maize traces on grinding tools date to about 8,700 years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wild Grass That Would Feed Empires",
+  "fit": "minor",
+  "notes": "Serves its theme with a date fix. The YAML date c. 9,600 BCE is too early; maize domestication from Balsas teosinte about 9,000 years ago (c. 7000 BCE), earliest traces about 8,700 years ago. 'Begins its slow transformation' is fair. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Whether stalk sugar use preceded grain use in early teosinte (hypothesis)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the tough little ears, kernels like river pebbles, the grinding, the choosing of the softer-cased seeds to plant; the poem keeps the future out of the speaker's mouth. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 285b8818cadaf1b95368c5a19f8f35ec6dbb8f2a32f721218794005cf6b2d6c9); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c28767e63652187ea61f7813f45ffd6feb3b5e1680a4ba339179a3678ce48d4a",
+  "reviewed": "2026-12-13"
+ },
+ "0267": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,600 BCE",
+     "corrected": "c. 8300 BCE (built about 8300 BCE and used until about 7800 BCE, by radiocarbon)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Jordan Valley (Jericho, Tell es-Sultan)"
+    },
+    "description": {
+     "original": "Villagers raise a stone tower eight meters high beside their walls — the oldest stone tower on earth.",
+     "corrected": "The villagers of Pre-Pottery Neolithic Jericho build a round stone tower over eight metres high with an inner staircase, about 8300 BCE; its purpose, from defence to ritual, is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Tower of Jericho",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 9,600 BCE is too early; built about 8300 BCE, used until about 7800 BCE. 'Oldest stone tower on earth' hedged; Göbekli and Karahan Tepe monumental buildings are older. Purpose debated. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Exact number of steps (sources give 20 to 22)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: carrying stones from the wadi, the stair built inside as the tower rose, the climb in the dark, the sun going down behind the mountain at midsummer; purposes left open, 'oldest tower on earth' not claimed in the poem. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 2bde26e69a0253f3941a403bf38f731d916bfbba313a085aa23f2f8c33ad7f1d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3f2336f2bfbaa1b10d8fa780ff4ec41c0b7ca24440c0d8beda6eaf5fc0918dc7",
+  "reviewed": "2026-12-13"
+ },
+ "0268": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Walls Against the World",
+     "corrected": "The Wall and Ditch of Jericho"
+    },
+    "date": {
+     "original": "c. 9,500 BCE",
+     "corrected": "c. 8300 BCE (wall and ditch built with the tower, about 8300 to 7800 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Jordan Valley (Jericho, Tell es-Sultan)"
+    },
+    "description": {
+     "original": "Jericho rings itself with a stone wall and ditch — defense is born together with surplus.",
+     "corrected": "Neolithic Jericho raises a stone wall with a rock-cut ditch on its western side; Kathleen Kenyon saw defences, Ofer Bar-Yosef argued for protection from floods, and the debate continues."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wall and Ditch of Jericho",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. The YAML date c. 9,500 BCE is too early; wall built with the tower about 8300 to 7800 BCE. 'Defense is born together with surplus' presented as Kenyon's view; Bar-Yosef's flood-defence reading given. Not the biblical walls. Traveller narrator removed. Poem rewritten. Retitled from Walls Against the World. YAML pass: title, date, region, short description.",
+  "check": [
+   "Ditch dimensions (published figures vary)",
+   "Population estimates for PPNA Jericho"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the wadi flood that buried the houses, the cutting of the ditch with stone picks, the wall raised against the mud, the elders arguing whether it was for floods or for strangers; 'defense is born' framed as an open question. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 51f48df44ecf5b2bb93d7ea0118f039cdc1b9ed3414dccc67cfc2e78f779df84); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "94de102d8ef0c00a8fb9af359687dcb51cb66c6be9bc36a5672ae6e12350622b",
+  "reviewed": "2026-12-13"
+ },
+ "0269": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,500 BCE",
+     "corrected": "c. 9500 BCE (Körtik Tepe burials, mainly tenth millennium BCE; Göbekli Tepe enclosures about 9600 to 8800 BCE)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "South-eastern Anatolia (upper Tigris, Körtik Tepe)"
+    },
+    "description": {
+     "original": "Stone pillars watch over burials at the hilltop sanctuaries — art and the afterlife joined in stone.",
+     "corrected": "At Körtik Tepe on the upper Tigris, the dead are buried under house floors with stone vessels carved with snakes, scorpions and birds, the same creatures carved on Göbekli Tepe's pillars."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Carved Beasts Guard the Dead",
+  "fit": "minor",
+  "notes": "Theme kept and given a firmer site (Körtik Tepe grave vessels). No formal burials found in the Göbekli Tepe enclosures, so 'stone pillars watch over burials' is corrected; carved skull fragments at Göbekli Tepe noted. Region narrowed. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Number of burials at Körtik Tepe (hundreds; exact figure not checked)",
+   "Calibrated date range of Körtik Tepe occupation"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: burying a mother under the floor with a carved bowl, the snake and the scorpion cut in the stone, ochre and plaster on the bones; the pillars-over-burials claim removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 bf55d790536aaf30a413223ada03c0642c1c5f8f250e50e2676b7aabc1832f7f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7f932fdc620c0a09720a9df59ba54293565a7e6d62be43dd0b188654daf44b84",
+  "reviewed": "2026-12-13"
+ },
+ "0270": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,400 BCE",
+     "corrected": "c. 8500 BCE (domestic einkorn about 8700 to 8300 BCE; wild einkorn cultivated earlier)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "South-eastern Anatolia (Karacadağ) and northern Syria"
+    },
+    "description": {
+     "original": "A wild wheat with single grains becomes the first cereal people plant on purpose.",
+     "corrected": "Wild einkorn wheat, cultivated in the early villages of the northern Fertile Crescent, slowly becomes a domestic crop whose ears keep their grain; genetics points to the Karacadağ hills, though its origin is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Einkorn Tamed",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Domestic einkorn appears about 8700 to 8300 BCE; c. 9,400 BCE fits cultivation of the wild plant. 'The first cereal people plant on purpose' is not established; barley and emmer were also early. Karacadağ single-origin view noted as questioned. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Earliest securely dated domestic einkorn (site and date)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the black hill with its thin grass, cutting the stalks with the flint sickle, the grains that stay on the ear going into the seed bag; 'first cereal' not claimed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 a92844bab3693a7283fb8cc885ff0883f293c6a90c7c0ceda453894b6e3603ee); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "06231b4450495d44f6e445b68a86681ebbd5f22d00a278fa7457d70b76d43296",
+  "reviewed": "2026-12-13"
+ },
+ "0271": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,400 BCE",
+     "corrected": "c. 8500 BCE (domestic emmer from about 8500 BCE; wild emmer cultivated earlier)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Fertile Crescent (southern Levant to south-eastern Anatolia)"
+    },
+    "description": {
+     "original": "A richer wheat follows — two grains per spikelet, the ancestor of bread wheat.",
+     "corrected": "Emmer wheat, with two grains in each tough husk, becomes the main wheat of the early farmers; wild emmer was gathered and sown first, and where it was domesticated is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Emmer Tamed",
+  "fit": "minor",
+  "notes": "Serves its theme with a date clarification: domestic emmer from about 8500 BCE; c. 9,400 BCE fits wild emmer cultivation. 'Ancestor of bread wheat' explained (via hybrid with Aegilops tauschii). Place of domestication debated. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Grinding wear interpretation at Abu Hureyra (Molleson) and its applicability"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the deeper fields, the tough husk, parching and pounding, a woman's knees and back at the quern; the bread-wheat ancestry left to the description. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 12693ffb473c0995dd4dc41252025f571b0d37f67ecfd58689a0e31a29717ee6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5f4e0a7b5adab5cd93591d4d8ea9c69cc09dd7f850548fbb655f0b18e19fa2af",
+  "reviewed": "2026-12-13"
+ },
+ "0272": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,300 BCE",
+     "corrected": "c. 9300 BCE (Dhra' granaries, about 11,300 to 11,175 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Jordan Valley (Dhra', near the Dead Sea)"
+    },
+    "description": {
+     "original": "Granaries rise on stilts to keep the harvest dry and the mice out — wealth you can store.",
+     "corrected": "At Dhra' in Jordan, villagers build round granaries with raised floors between their houses, among the earliest known purpose-built grain stores, about 9300 BCE."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Barns",
+  "fit": "minor",
+  "notes": "Serves its era. Granaries had raised floors on stones and beams, not stilts; 'mice out' an inference; shared storage a reading, not proven. Dated about 11,300 to 11,175 years ago; fits. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact construction details of the suspended floors (stone sleepers, wooden beams)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: building the round store with its lifted floor, the air moving under it, the grain poured in, the question of whose it is; stilts removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 202466bd72f6c3c167d84c0c33ca1d24100fd5df001962a530a173955ffe7a26); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "785a8291472f144f6c262ca81d39a7e1f7c19f2a9a599991b7cf7685458ffc34",
+  "reviewed": "2026-12-13"
+ },
+ "0273": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,300 BCE",
+     "corrected": "c. 9000 BCE (Klimonas, about 11,100 to 10,600 years ago)"
+    },
+    "description": {
+     "original": "Settlers carry the house mouse to Cyprus in their grain — the first creature to ride along on human migration.",
+     "corrected": "The house mouse reaches Cyprus hidden in the cargo of the first farming settlers at Klimonas, about eleven thousand years ago, one of the earliest known animal stowaways on human voyages."
+    }
+   },
+   "reason": "Date corrected or annotated; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Mice Sail to a New Island",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. Klimonas dated about 11,100 to 10,600 years ago (c. 9100 to 8600 BCE). Evidence is one securely identified molar with many other Mus remains. 'The first creature to ride along on human migration' corrected: dogs and other animals travelled with people earlier; the mouse is an early stowaway. Traveller narrator removed. Poem rewritten. YAML pass: date, short description.",
+  "check": [
+   "Whether wild boar were deliberately introduced to Cyprus before Klimonas (Vigne's view)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: loading the boats with seed, goats, a dog and cat, landing on the island, and finding the mice in the grain bags; 'first creature to ride along' removed. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 61db2c6157827d64cbffc529f6b5b3a8eb30496a66a2db44c9bab6c3e88ed27d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c9322638a6bbc89d0f2aaff08ac602db98f2fb09034cb0bcf1008fd8ce1abd49",
+  "reviewed": "2026-12-13"
+ },
+ "0274": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,200 BCE",
+     "corrected": "c. 9200 BCE (wild barley cultivated from about 9700 BCE; domestic barley from about 8500 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Fertile Crescent, from the Jordan Valley to the Zagros foothills"
+    },
+    "description": {
+     "original": "Barley is planted in the driest fields — it will become the grain of beer, bread, and empires.",
+     "corrected": "Hardy wild barley is cultivated across the Fertile Crescent, from the Jordan Valley to Chogha Golan in Iran, and slowly becomes a domestic crop that tolerates drought, salt and poor soil."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Barley the Survivor",
+  "fit": "minor",
+  "notes": "Serves its theme. Cultivation of wild barley from about 9700 BCE; domestic barley from about 8500 BCE; c. 9,200 BCE fits cultivation. Region widened to include the Zagros (Chogha Golan). Multiple origins likely. Later uses (beer, empires) placed in later millennia. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Calibrated dates of the first domestic-type barley at Chogha Golan"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the dry year when the wheat fails and the barley stands, roasting the grain, the porridge for the children; beer and empire left to the description. Replaces the October 2026 overlay poem in revised-1-13.json (SHA-256 0b2e32f268f0d4bca8e330ce5af457d6ae58227ae5bb882b5fbbb728be396e67); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "75ad5f4ee49b26cd05a5dc525513a6ca22c37b280cb4799e8ba296ed854e96f5",
+  "reviewed": "2026-12-13"
+ },
+ "0275": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,200 BCE",
+     "corrected": "c. 8000 BCE (Cishan broomcorn millet about 10,300 to 8,700 years ago by one study; others place clear domestication about 6000 BCE)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Northern China (Cishan, Hebei, and the Yellow River basin)"
+    },
+    "description": {
+     "original": "Foxtail and broomcorn millet are planted in the soft loess soil — China's farming begins with small golden grains.",
+     "corrected": "At Cishan in northern China, storage pits hold broomcorn millet, dated by one study to about ten thousand years ago; the timing is debated, but millet becomes northern China's first staple crop."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Millet in the Yellow River Valley",
+  "fit": "minor",
+  "notes": "Serves its theme with a date correction. YAML c. 9,200 BCE too early for domestic millet; Cishan broomcorn millet about 10,300 to 8,700 years ago by Lu et al. 2009, contested by others who prefer about 6000 BCE. Wild millet use about 11,000 years ago. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Reliability of the earliest Cishan pit dates",
+   "Interpretation of animal skeletons on Cishan grain pits"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the deep storage pits in the yellow earth, millet poured in, the pig laid on top, the grain kept against the dry years; 'China's farming begins' left to the description. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 95b48bd1066b49bbc4a91546a4bb2f80ae40d2add2d4ffa89347521d868802fb); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6494919451de8cee372e41d17c83e60d881b0b7e1c178d2cb38d89ca17e02317",
+  "reviewed": "2026-12-13"
+ },
+ "0276": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Peas in the Pot",
+     "corrected": "Lentils and Peas"
+    },
+    "date": {
+     "original": "c. 9,100 BCE",
+     "corrected": "c. 9000 BCE (lentils and peas cultivated from the Pre-Pottery Neolithic A; domestic forms later, timing debated)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant and northern Mesopotamia"
+    },
+    "description": {
+     "original": "The first pulses — peas and lentils — are planted, feeding the soil nitrogen in return for the ground they borrow.",
+     "corrected": "Lentils and peas are cultivated alongside cereals in the first farming villages of the Levant, adding protein to the diet; their domestic forms emerge slowly and are hard to date."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Lentils and Peas",
+  "fit": "minor",
+  "notes": "Serves its era with corrections. 'Peas in the Pot' is anachronistic: this is the Pre-Pottery Neolithic; retitled. Nitrogen fixation is modern knowledge; framed as such. Cultivation from the Pre-Pottery Neolithic A; domestic forms later and hard to date. Traveller narrator removed. Poem rewritten. Retitled from Peas in the Pot. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Size and date of the Yiftah'el lentil store",
+   "Whether Kislev and Bar-Yosef's 1988 title is exact"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: sowing the small brown seeds between the barley strips, the hard seeds that will not sprout, soaking and roasting without pots, the grain growing better where the vines were; nitrogen left to the description. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 bf4599febf0aec3b203134a978547a31442c3283ccb3f62eea09902b6c571247); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e3e852d5a4d80ab3767978afd721f7e3eb4efd414b7b258cc96e8c25806671df",
+  "reviewed": "2026-12-13"
+ },
+ "0277": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,100 BCE",
+     "corrected": "c. 8400 BCE (earliest well-preserved chickpeas at Tell el-Kerkh, about 10,500 to 10,300 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "North-western Syria and south-eastern Anatolia"
+    },
+    "description": {
+     "original": "Chickpeas join the fields — plant protein to balance the bread, roasted over open fires and passed hand to hand.",
+     "corrected": "Chickpeas, whose wild ancestor grows only in south-eastern Turkey, are cultivated in early villages such as Tell el-Kerkh in Syria, adding a protein-rich pulse to the first farmers' fields."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Chickpeas Join the Table",
+  "fit": "minor",
+  "notes": "Serves its era. YAML date c. 9,100 BCE somewhat early; earliest well-preserved chickpeas at Tell el-Kerkh about 10,500 to 10,300 years ago (c. 8500 to 8300 BCE). Region corrected: the wild ancestor grows only in south-eastern Turkey. Roasting plausible, not evidenced. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Exact source for spring-sowing hypothesis (Abbo and colleagues)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: chickpeas brought from the hills to the north, roasted on the hearth stones and passed round, a rare food kept for guests. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 c5d17af6aab2c6db00417dfdfb3741b4e8a0dc1ec6640d5207d77c0a327c6e62); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0827843999649db154c095567dd49a75b05cf12465a27c823e89ecbc51700cd6",
+  "reviewed": "2026-12-13"
+ },
+ "0278": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,000 BCE",
+     "corrected": "c. 9000 BCE (flax seeds in Pre-Pottery Neolithic A sites; domestic-size seeds later; wild flax fibres much older)"
+    },
+    "description": {
+     "original": "Flax is planted for its fibers — cloth will soon come from a field, not a hunt.",
+     "corrected": "Flax is cultivated in the early villages of the Levant for its oily seeds and its fibre, one of the eight founder crops; whether oil or thread came first is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Flax for Thread",
+  "fit": "minor",
+  "notes": "Serves its theme. Flax in the Pre-Pottery Neolithic A; domestic-size seeds later. Oil-first versus fibre-first debated. Wild flax fibres at Dzudzuana about 30,000 years old noted. Overlaps 0297 (First Linen), which now takes the oldest surviving linen textiles. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, short description.",
+  "check": [
+   "Whether the Dzudzuana fibres were worked or dyed (debated)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the blue flowers by the spring, pulling not cutting, rotting the stalks in the pool, beating and combing, the seeds roasted for oil; 'not a hunt' framed in the description. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 3f46caca88490db0b82da8270494088a460ba9786de4e88881fedcbf653f6f4d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e1aeb98aa2f6ef7da65849a40171d9e4231895927a10c02477349ea99624dba3",
+  "reviewed": "2026-12-13"
+ },
+ "0279": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,000 BCE",
+     "corrected": "c. 8500 BCE (villages come to depend on domestic crops in the Pre-Pottery Neolithic B, about 8500 to 6900 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "South-west Asia (the Fertile Crescent)"
+    },
+    "description": {
+     "original": "Whole hillsides are cleared and sown — farming turns from experiment into a way of life written across the land.",
+     "corrected": "In the Pre-Pottery Neolithic B, villages across South-west Asia come to depend on domestic crops grown in small, intensively worked fields near the houses; farming becomes a way of life."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Fields",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Dependence on domestic crops came in the Pre-Pottery Neolithic B (from about 8500 BCE), so c. 9,000 BCE is early. 'Whole hillsides cleared and sown' probably exaggerated; most fields were small intensive plots. Erosion at 'Ain Ghazal debated. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Bogaard's 2005 article title and journal"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the family plot by the village, digging stick and hoe, carrying dung from the pens, the boundary stones, a grandfather buried under the floor who first cleared it; 'whole hillsides' removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 d61814ff0a167fc6f04b3d53d49057308ac61adf1b7f3c7cffb0d2e54a202e5f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ed50a2f50e1962326f928fba00aa78a52156201a42f4b815a2c6f1c7d71fb54e",
+  "reviewed": "2026-12-13"
+ },
+ "0280": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 9,000 BCE",
+     "corrected": "c. 8000 BCE (domestic squash seeds at Guilá Naquitz directly dated to about 10,000 to 9,000 years ago)"
+    },
+    "region": {
+     "original": "Mexico",
+     "corrected": "Southern Mexico (Valley of Oaxaca, Guilá Naquitz)"
+    },
+    "description": {
+     "original": "Bottle gourds and squashes are grown for containers and flesh — maize's traveling companions while the great grass takes its time.",
+     "corrected": "Foragers at Guilá Naquitz cave in Oaxaca grow squash and bottle gourds about ten thousand years ago, thousands of years before the first maize appears there."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Squash Before Corn",
+  "fit": "minor",
+  "notes": "Serves its theme with a date clarification: domestic squash at Guilá Naquitz about 10,000 to 9,000 years ago (c. 8000 BCE). Bottle gourd origin debated. Region narrowed to Oaxaca. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Exact calibrated range of Smith's oldest squash dates"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the dry cave, vines on the trash heap, the gourd as water vessel, squash seeds toasted; maize kept out of the speakers' knowledge. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 0fab4477ff2849c8c450bd9585f6ac42d46ffb024786c7bbf7996d50f9922999); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a0e9b354010caa535597c21ad4b0b74dbb8078c1dd32830894a2a43711c396fb",
+  "reviewed": "2026-12-13"
+ },
+ "0281": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Pigs in the Pen",
+     "corrected": "The Pigs of Çayönü"
+    },
+    "date": {
+     "original": "c. 8,900 BCE",
+     "corrected": "c. 8500 BCE (gradual pig domestication at Çayönü, about 8500 to 6500 BCE; earlier management at Hallan Çemi debated)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "South-eastern Anatolia (Çayönü, upper Tigris basin)"
+    },
+    "description": {
+     "original": "Wild boar are captured and kept in pens — the fierce become soft over generations, and the pig joins the barnyard.",
+     "corrected": "At Çayönü and nearby villages, wild boar living around settlements slowly become domestic pigs over some two thousand years; pigs are also domesticated separately in China."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Pigs of Çayönü",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Pig domestication was slow, about 8500 to 6500 BCE at Çayönü; earlier management at Hallan Çemi debated. 'Captured and kept in pens' not evidenced; pens removed. Multiple domestications noted. Traveller narrator removed. Poem rewritten. Retitled from Pigs in the Pen. YAML pass: title, date, region, short description.",
+  "check": [
+   "Exact title and year of Redding and Rosenberg's Hallan Çemi paper"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the boar that come to the rubbish at the edge of the village, a sow that stays, young ones killed before winter, the old hunter's contempt; pens removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 f12b809187c3fe48c82b47e1d31477d065af4b36966ba931efec2933912469f0); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2b5a33951ba3117f148b2433c872fd5dcb3c04013ef73f711ce6a779a51f6cb9",
+  "reviewed": "2026-12-13"
+ },
+ "0282": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,800 BCE",
+     "corrected": "c. 8500 BCE (domestic crops spread across the Fertile Crescent, mainly about 8500 to 7500 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Fertile Crescent"
+    },
+    "description": {
+     "original": "Farmed wheat crosses the hills into every valley — the seed package spreads by harvest, not by conquest.",
+     "corrected": "Domestic wheat, barley and pulses spread between the distinct peoples of the Fertile Crescent through exchange and marriage rather than conquest; whether farming began in one core area is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wheat Spreads",
+  "fit": "minor",
+  "notes": "Serves its theme. Spread of domestic crops mainly about 8500 to 7500 BCE; core-area versus dispersed origins debated. Genetics shows distinct populations sharing crops. 'Into every valley' tempered. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Earliest domestic cereals in central Anatolia (Aşıklı Höyük timing)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a marriage between villages, seed as part of the bride's gift, the new wheat sown beside the old; conquest explicitly not the way. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 a5a7ba0bc0d2c04c31d3ac339f0a92e21d54de1a134cd78b956b19208d50a53f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "fd1d3c31b5864d664c17c3ac3783ed2792abb62fd16ea25fc62ce28d6db22934",
+  "reviewed": "2026-12-13"
+ },
+ "0283": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Shepherds",
+     "corrected": "The Herders of Ganj Dareh"
+    },
+    "date": {
+     "original": "c. 8,800 BCE",
+     "corrected": "c. 8000 BCE (Ganj Dareh occupied about 8200 to 7600 BCE)"
+    },
+    "region": {
+     "original": "The Zagros",
+     "corrected": "The Zagros Mountains (Ganj Dareh, Kermanshah, western Iran)"
+    },
+    "description": {
+     "original": "Goats are herded through the high valleys with crook and care — the world's first true livestock, kept not hunted.",
+     "corrected": "At Ganj Dareh in the high Zagros, a small mud-brick village keeps managed goat herds about ten thousand years ago; ancient DNA shows its people differed in ancestry from Anatolian and Levantine farmers."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Herders of Ganj Dareh",
+  "fit": "minor",
+  "notes": "Overlaps 0263 (Zagros goats); given the Ganj Dareh village and its people. Occupied about 8200 to 7600 BCE; c. 8,800 BCE early. 'World's first true livestock' unproven; crook removed. Genetics added. Traveller narrator removed. Poem rewritten. Retitled from The First Shepherds. YAML pass: title, date, region, short description.",
+  "check": [
+   "Exact elevation of Ganj Dareh",
+   "Firing and date of the Ganj Dareh clay containers"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the mud-brick village under snow, the goats in the small rooms, the move to high pasture in summer, the dead under the floor; crook removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 4654a3f9e4cd1e7fef587e37e2e20cf831e8b64546e67fda2172a18d1d931db1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "51834493bf4ff854fbcfbb80440690ab825d33c0c2d633206467d582d504ac53",
+  "reviewed": "2026-12-13"
+ },
+ "0284": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Sheep Follow the Goats",
+     "corrected": "The Sheep of Aşıklı Höyük"
+    },
+    "date": {
+     "original": "c. 8,700 BCE",
+     "corrected": "c. 8400 BCE (sheep and goat management at Aşıklı Höyük, about 8450 to 7750 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Central and south-eastern Anatolia"
+    },
+    "description": {
+     "original": "A second animal yields to the herder's crook — sheep join the flocks, with milk and wool waiting in their future.",
+     "corrected": "At Aşıklı Höyük in central Turkey, villagers move from hunting wild sheep to keeping them among the houses; salts from urine in the layers show the herds and people growing together."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Sheep of Aşıklı Höyük",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Region corrected: early sheep management is in Anatolia and the northern Zagros, not the Levant. Aşıklı urine-salt rise about 8450 to 7750 BCE. Order of sheep and goat domestication debated. Milk and wool later. Traveller narrator removed. Poem rewritten. Retitled from Sheep Follow the Goats. YAML pass: title, date, region, short description.",
+  "check": [
+   "Aşıklı Höyük level dates (Levels 5 to 3)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: lambs penned in the midden between houses, the smell, carrying fodder, the river and the obsidian mountain; milk and wool removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 b4894ebfe78e95d99695e6a5923ae5f226e6ff6785a1e508550f223dc4fba276); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "52dbc5240de1c787ec2aafcf5e03e522fe9a7b1e60e199384a78258e14375296",
+  "reviewed": "2026-12-13"
+ },
+ "0285": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Plastered Skulls",
+     "corrected": "The Plastered Skulls of Jericho"
+    },
+    "date": {
+     "original": "c. 8,700 BCE",
+     "corrected": "c. 7500 BCE (Pre-Pottery Neolithic B; plastered skulls mainly about 8000 to 7000 BCE, dates differ by site)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "The Levant (Jericho, with finds in Jordan, Israel and Syria)"
+    },
+    "description": {
+     "original": "Ancestors' skulls are plastered, painted with faces, and kept in the home — the dead move in with the living.",
+     "corrected": "At Jericho and other Levantine villages, the skulls of the dead are taken up, their faces rebuilt in plaster with shell eyes, and kept among the living; Kathleen Kenyon found the first group in 1953."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Plastered Skulls of Jericho",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Region corrected from Anatolia to the Levant (Jericho, 'Ain Ghazal, Kfar HaHoresh, Tell Aswad); the single Çatalhöyük skull is later. Dates mainly about 8000 to 7000 BCE; c. 8,700 BCE early. 'Kept in the home' plausible but not universal. Overlaps 0328. Traveller narrator removed. Poem rewritten. Retitled from The Plastered Skulls. YAML pass: title, date, region, short description.",
+  "check": [
+   "Number of plastered skulls in Kenyon's 1953 cache (often given as seven)",
+   "Details of the British Museum 2016 CT reconstruction"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: lifting a grandfather's head from under the floor, building his face in lime plaster, setting shells for eyes, keeping him on the shelf for the feast; no named person given words. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 d2fe25262696e7b1de882438727f4a59cf328052a4b2566e7acd141133f088e1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ecd8e0f60641f189503cc1746ce1cabc1d64984afafd9a2f1e8c8a06c96bcc46",
+  "reviewed": "2026-12-13"
+ },
+ "0286": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Ovens",
+     "corrected": "Hearths and Ovens"
+    },
+    "date": {
+     "original": "c. 8,600 BCE",
+     "corrected": "c. 8600 BCE (hearths, roasting pits and hot-stone cooking in Pre-Pottery Neolithic villages; domed clay ovens clearly attested later, from about 7100 BCE at Çatalhöyük)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "South-west Asia (the Levant and Anatolia)"
+    },
+    "description": {
+     "original": "Domed clay ovens bake bread every day — the kitchen is born, and settled life tastes like the daily loaf.",
+     "corrected": "In the first farming villages, cooking centres on hearths, stone-lined pits and hot stones; domed clay ovens like those at Çatalhöyük are clearly attested only later, and bread itself is older than farming."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Hearths and Ovens",
+  "fit": "minor",
+  "notes": "Theme kept with corrections. Domed clay ovens baking daily bread at c. 8,600 BCE in the Levant are not established; Pre-Pottery Neolithic cooking used hearths, stone-lined pits and hot stones; domed ovens clear at Çatalhöyük from about 7100 BCE. Bread is older (Shubayqa, about 14,400 years ago). Traveller narrator removed. Poem rewritten. Retitled from The First Ovens. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Earliest securely documented domed clay ovens in the Near East (site and date)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the hearth in the floor, flat bread on hot stones, stones dropped into a skin of water, the smoke through the roof hole; 'daily loaf' from a domed oven removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 c8a78ddb3883288a64f7d8a5d60966f5dae81ec0e782ed37d8ea3d93ee2e3da6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "996f33b77c97bd7d51486f836998905121ccae21ffd26de2eea6fefe86642a62",
+  "reviewed": "2026-12-13"
+ },
+ "0287": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,600 BCE",
+     "corrected": "c. 8600 BCE (bitter vetch in Pre-Pottery Neolithic sites, roughly 9500 to 7000 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Anatolia and northern Syria"
+    },
+    "description": {
+     "original": "A poisonous wild pea is learned, soaked, and eaten anyway — hunger teaches chemistry, and trial tames poison into food.",
+     "corrected": "Early farmers grow bitter vetch, a hardy pulse whose raw seeds are harmful, and must soak and boil it before eating; it later becomes mainly animal fodder."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bitter Lesson",
+  "fit": "minor",
+  "notes": "Serves its theme. 'A poisonous wild pea' identified as bitter vetch (Vicia ervilia), with grass pea noted. Processing knowledge inferred, not evidenced directly. Human food versus fodder use debated. Region widened to Anatolia and northern Syria. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Specific toxic compounds in bitter vetch (sources differ)",
+   "Enneking's publication details"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the grandmother's rule of soaking and changing the water, the boy who ate raw seed and was sick, the bitter seed grown for hard years; 'hunger teaches chemistry' left to the description. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 85ab635a2219dfa28d8d04d1636258c7c87cc73bb88e5fad0b6a983e64c94cad); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e123a9a6bbf65864f7277d2f5eb369e3a207c1881f8ba4c1e5ab256e13f181c0",
+  "reviewed": "2026-12-13"
+ },
+ "0288": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,500 BCE",
+     "corrected": "c. 8500 BCE (Anatolian obsidian in the Levant from before 12,000 BCE, widespread in the Pre-Pottery Neolithic, about 9700 to 7000 BCE)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Central and eastern Anatolia to the Levant and the Zagros"
+    },
+    "description": {
+     "original": "Volcanic glass travels hundreds of miles from quarry to village — trade before money, highways before roads.",
+     "corrected": "Obsidian from Cappadocia and eastern Turkey passes by exchange from village to village, reaching the Jordan Valley some eight hundred kilometres away; trace-element analysis traced it in 1966."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Obsidian Highways",
+  "fit": "minor",
+  "notes": "Serves its theme. Obsidian exchange from Cappadocian and eastern Anatolian sources is well documented; 'highways' and 'trade' framed as exchange networks without roads or markets. Distance about 800 km. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Exact distance from Göllü Dağ to the furthest Levantine finds"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a blade received at a gathering, passed from a cousin who had it from the north, the mountain nobody has seen; highways removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 83a0589664dcfa3d80e9230b46b88855c1a0b6d22b75fecedfb0633d0ad7096f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "fab317f9ad5af428679ddf92abad95d8361edd61e27a664e39937c6f2a0b793a",
+  "reviewed": "2026-12-13"
+ },
+ "0289": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Dogs Multiply",
+     "corrected": "Dogs of the First Villages"
+    },
+    "date": {
+     "original": "c. 8,500 BCE",
+     "corrected": "c. 8500 BCE (dogs in Pre-Pottery Neolithic villages; dogs domesticated much earlier, by at least 14,000 years ago)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Levant, Anatolia, Cyprus and Arabia"
+    },
+    "description": {
+     "original": "Tame dogs guard the grain stores against thieves, two-legged and four — the oldest contract between species.",
+     "corrected": "Dogs, long domesticated, live alongside the first farming villages, helping in the hunt and raising the alarm, and are carried by settlers to Cyprus; their role in guarding grain is a guess."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Dogs of the First Villages",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Dogs were domesticated long before; this entry is about dogs in farming villages. Guarding grain stores plausible but not evidenced; 'oldest contract' a modern metaphor. Arabian dog engravings (Shuwaymis, Jubbah) dated by inference, debated. Overlaps 0235 and 0252. Traveller narrator removed. Poem rewritten. Retitled from The Dogs Multiply. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Dating of the Shuwaymis and Jubbah dog engravings"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the yellow dogs at the midden, one that follows the speaker to the hunt and barks at night when the hyena comes; guarding the grain left as a hope. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 55ec45eac4227a204b76fed2de1e1964bdbfa2f5722e8ea276b59ad468d05272); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "db321178f53896002e5c428ec096a9725e4982f5ea1edbffe0be077296500d46",
+  "reviewed": "2026-12-13"
+ },
+ "0290": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,500 BCE",
+     "corrected": "c. 6700 BCE (first farming settlements in Crete and Greece about 7000 to 6500 BCE)"
+    },
+    "region": {
+     "original": "Greece",
+     "corrected": "The Aegean (from Anatolia to Crete and mainland Greece)"
+    },
+    "description": {
+     "original": "Boats carry seed, goats, and sheep across the Aegean — the farming frontier crosses into Europe.",
+     "corrected": "Farmers from Anatolia cross to Crete and Greece with domestic crops and animals about 7000 to 6500 BCE, beginning the spread of farming across Europe; whether they came mainly by sea or by land is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Farmers Sail West",
+  "fit": "misfit",
+  "notes": "Misfit fixed. The YAML date c. 8,500 BCE is about 1,500 to 2,000 years too early: the first farming settlements in Greece and Crete date to about 7000 to 6500 BCE. Region widened to the Aegean. Routes by sea and land debated. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Calibrated dates of the earliest aceramic level at Knossos (Efstratiou 2013)",
+   "Earliest Melian obsidian at Franchthi (Upper Palaeolithic or Mesolithic)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: loading goats and sheep and seed in dugouts and hide boats, the island crossing, landing on a new shore; the 8500 BCE setting dropped. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 3c3435c5af8fecab8447ba6cb3af28b6ece7e925f5f3a8662de820bfc3fc26df); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d7dabb612d2d9f6d8731b1de5ffcfddcc2aece45b8a8ea9bc6495fbdd1e704f7",
+  "reviewed": "2026-12-13"
+ },
+ "0291": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Cattle in the Corral",
+     "corrected": "The Aurochs Tamed"
+    },
+    "date": {
+     "original": "c. 8,400 BCE",
+     "corrected": "c. 8300 BCE (first signs of cattle management on the upper Euphrates and Tigris, roughly 8500 to 8000 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Upper Mesopotamia (upper Euphrates and Tigris, Syria and south-eastern Anatolia)"
+    },
+    "description": {
+     "original": "The mighty aurochs is brought into captivity — the largest animal ever tamed, corralled by sheer audacity.",
+     "corrected": "Villagers on the upper Euphrates and Tigris begin to manage the huge wild aurochs; ancient DNA suggests modern taurine cattle descend from a small founder herd of perhaps eighty cows."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Aurochs Tamed",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Region narrowed to the upper Euphrates and Tigris. 'The largest animal ever tamed' is wrong (elephants). Corrals not evidenced; retitled. Management from about 8500 to 8000 BCE, debated. Zebu separate. Traveller narrator removed. Poem rewritten. Retitled from Cattle in the Corral. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Exact year and venue of Helmer and colleagues' Middle Euphrates cattle paper"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: capturing a calf after a hunt, raising it in the village, the cow that grows bigger than any man, the elders' fear; corral and 'largest animal ever tamed' removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 130ba225294bf0f1c9c2217ccec5113ff9c8bd9051efb71036d457a97fe21f91); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "19d8bfeaac074024c7759d6c6f7bfbebe612ff5b55701afd16af1dd25f65bfd1",
+  "reviewed": "2026-12-13"
+ },
+ "0292": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,400 BCE",
+     "corrected": "c. 8200 BCE (native copper worked at Çayönü, mainly about 8200 to 7500 BCE)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "South-eastern and central Anatolia (Çayönü, Aşıklı Höyük)"
+    },
+    "description": {
+     "original": "Native copper is hammered cold into beads and hooks — metalwork begins as beauty, without fire.",
+     "corrected": "At Çayönü in south-eastern Turkey, villagers hammer native copper into beads, pins and hooks, sometimes heating it to keep it workable, some three thousand years before copper was smelted."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Copper the Beautiful Metal",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. 'Without fire' corrected: Çayönü copper was hammered and, in some pieces, annealed by heating. Finds mainly from the grill-plan phase, about 8200 to 7500 BCE. Shanidar pendant noted as earlier but less certain. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Calibrated date of the Shanidar copper pendant"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the green stone and the red metal from the mountain stream, hammering on the anvil stone, warming it in the fire so it will not crack, beads for a sister's neck; 'without fire' removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 c521b722bf883940b99d9481419958cfd45c42eb755c59213e429bafd0ec6d1e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ef7b0bdfdc7742c27291a5bdc25a5b7d6de36553395183b63807a6c6ebef6a4f",
+  "reviewed": "2026-12-13"
+ },
+ "0293": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,400 BCE",
+     "corrected": "c. 8000 BCE (Kuk Phase 1, about 10,200 to 9,900 years ago; mounded gardens about 7,000 to 6,400 years ago)"
+    },
+    "region": {
+     "original": "New Guinea",
+     "corrected": "New Guinea highlands (Kuk Swamp, Wahgi Valley)"
+    },
+    "description": {
+     "original": "In the highland swamps, taro is planted in drained mounds — farming's independent birth in the Pacific.",
+     "corrected": "At Kuk Swamp in the New Guinea highlands, pits, stake holes and channels with taro residues about ten thousand years ago may mark early cultivation; mounded taro and banana gardens follow about seven thousand years ago."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The First Taro Gardens",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Kuk Phase 1 (about 10,200 to 9,900 years ago, c. 8200 to 7900 BCE) shows pits, stake holes and channels with taro starch; whether this is cultivation is debated. 'Drained mounds' belong to Phase 2 (about 7,000 years ago). Region narrowed. Overlaps 0323. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description.",
+  "check": [
+   "Whether the Kawelka are correctly named as Kuk's traditional owners in the UNESCO documentation"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the swamp edge, taro set in a dug hole, a stick channel to let water through, the speaker's mother naming the plants; mounds moved to the description. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 8167ef7cfac4d1c0ab5fd55398b500c763c1c92e60d2af883836016ee4835953); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e08783cedd6054d29ba94ed827e04a2f718d3d6afd44b7f3e2fabe021ff98e73",
+  "reviewed": "2026-12-13"
+ },
+ "0294": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Village Grows Teeth",
+     "corrected": "The Crowded Village of Ba'ja"
+    },
+    "date": {
+     "original": "c. 8,300 BCE",
+     "corrected": "c. 7200 BCE (Late Pre-Pottery Neolithic B, roughly 7500 to 6900 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Southern Jordan (Ba'ja, north of Petra)"
+    },
+    "description": {
+     "original": "Mud-brick houses crowd wall to wall — streets become rooftops reached by ladder, and the village learns to be a town.",
+     "corrected": "At Ba'ja and other late Neolithic villages of southern Jordan, multi-storey houses are packed so tightly that people enter by ladders through the roofs and use the rooftops as streets."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Crowded Village of Ba'ja",
+  "fit": "misfit",
+  "notes": "Misfit fixed. The YAML date c. 8,300 BCE is about a thousand years too early for villages of packed houses reached by ladder through the roof; these are Late Pre-Pottery Neolithic B, about 7500 to 6900 BCE, as at Ba'ja and Basta. Region narrowed to southern Jordan. Poem rewritten around Ba'ja. Retitled from The Village Grows Teeth. Traveller narrator removed. YAML pass: title, date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Bead count and date of the Ba'ja child's necklace",
+   "Year and venue of Gebel's 'Steep-slope LPPNB architecture'"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: entering the gorge, houses with no streets, climbing down the ladder through the roof, neighbours on the roofs, quarrels over crossing; set at Ba'ja. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 7bec517971fad6b280078d02f3904557e88da46ab1de83eeed5e6b58123422a2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5beec16b3858ad6be78cb90f7cc06f49aa0d76425080ff7b1dd61c4e7f7b17d7",
+  "reviewed": "2026-12-13"
+ },
+ "0295": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,200 BCE",
+     "corrected": "c. 6200 BCE (the 8.2 kiloyear event, about 8,200 years ago; the old date 8200 BCE confused years ago with BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "South-west Asia and the wider Northern Hemisphere"
+    },
+    "description": {
+     "original": "Another sharp cold spell strikes — the new farms hold, and farming spreads instead of dying.",
+     "corrected": "About 8,200 years ago a sudden cold, dry spell lasting about a century and a half tests farming villages across South-west Asia; how much it disrupted them, or pushed farmers into Europe, is debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "A Cold Snap Tests the Farmers",
+  "fit": "misfit",
+  "notes": "Misfit fixed. The YAML date c. 8,200 BCE confuses the 8.2 kiloyear event (about 8,200 years ago) with 8200 BCE; the event dates to about 6200 BCE. 'The new farms hold' is one side of a live debate (Weninger versus Flohr; Roffet-Salque on Çatalhöyük). Region widened. Traveller narrator removed. Poem rewritten. YAML pass: date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Duration and size of the Greenland temperature drop (sources give about 150 years and several degrees)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: frost on the wheat, the rains failing, more goats and fewer cattle, a family leaving for the west, the speaker staying; the outcome left open. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 261dee4caeeb962158f2442b9cac75e65f9349a51c6f088ad6bea5a3a303dcda); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e0a64a89e9afad8cca51f43a3152f8e7ef94153717731d682614d269c134dd2b",
+  "reviewed": "2026-12-13"
+ },
+ "0296": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Rice",
+     "corrected": "The Rice of Shangshan"
+    },
+    "date": {
+     "original": "c. 8,200 BCE",
+     "corrected": "c. 8000 BCE (Shangshan rice about 10,000 to 9,000 years ago; fully domestic rice dominant only by about 5000 to 4000 BCE)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "The lower Yangtze (Shangshan, Zhejiang)"
+    },
+    "description": {
+     "original": "Wild rice is gathered and tended in the Yangtze wetlands — the grain that will feed half the world.",
+     "corrected": "At Shangshan in the lower Yangtze, villagers gather and tend wild rice and temper their pots with its husks about ten thousand years ago; how quickly rice became domestic is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Rice of Shangshan",
+  "fit": "minor",
+  "notes": "Serves its theme. Shangshan about 10,000 to 8,500 years ago; rice used and perhaps partly domesticated; fully domestic rice dominant only by about 5000 to 4000 BCE; pace debated (Zuo versus Fuller). Region narrowed. Traveller narrator removed. Poem rewritten. Retitled from The First Rice. YAML pass: title, date annotated, region, short description.",
+  "check": [
+   "Calibrated date range of the Shangshan culture"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: wading in the marsh, beating rice into a basket, the husks mixed into pot clay, keeping seed to scatter in the wet ground near the houses. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 ae7755e07df4681659fa57e559449d36a34c351d9f7f31398bf6bd5fe493500e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5a6cbf9ac5e618ababda9f7732783e0f26bbdafc069c9fbb840ef2c2dfa70d05",
+  "reviewed": "2026-12-13"
+ },
+ "0297": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Linen",
+     "corrected": "Linen from Nahal Hemar"
+    },
+    "date": {
+     "original": "c. 8,100 BCE",
+     "corrected": "c. 7000 BCE (Nahal Hemar and Çayönü linen, about 7000 to 6500 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The Southern Levant (Judean Desert) and south-eastern Anatolia"
+    },
+    "description": {
+     "original": "Flax fibers are spun and woven — the oldest cloth on earth, light as breath.",
+     "corrected": "In the dry cave of Nahal Hemar near the Dead Sea, linen nets, knotted fabrics and a cap survive with stone masks from about 7000 BCE, among the oldest surviving linen, though older textile traces exist elsewhere."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Linen from Nahal Hemar",
+  "fit": "minor",
+  "notes": "Serves its theme with corrections. Surviving linen at Nahal Hemar and Çayönü about 7000 to 6500 BCE; c. 8,100 BCE too early. 'The oldest cloth on earth' is wrong: Upper Palaeolithic textile impressions and wild flax fibres are older. Overlaps 0278. Traveller narrator removed. Poem rewritten. Retitled from The First Linen. YAML pass: title, date, region, short description. Out of list order after date fix.",
+  "check": [
+   "Calibrated dates of the Nahal Hemar textiles",
+   "Date and report of the Çayönü linen fragment"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: knotting a linen cap for the ceremony, carrying the masks and the cloth to the cave in the dry hills, leaving them there; 'oldest cloth on earth' removed. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 5a2c3cbf78aadf331958500fb584cc8e6a3f6fc26ab1e6cc46312376a356f6aa); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5addb5bc0c2d6a7a9bf3e3c496b4fa4f1b99a632dbe81f28807335654a9e5d4d",
+  "reviewed": "2026-12-13"
+ },
+ "0298": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,000 BCE",
+     "corrected": "c. 7500 BCE (plain clay tokens from about 8000 to 7500 BCE at sites such as Tell Mureybet, Tell Aswad, Ganj Dareh and Tepe Asiab)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "South-west Asia (Syria, the Levant and the Zagros)"
+    },
+    "description": {
+     "original": "Small clay shapes track grain and animals — accounting is born thousands of years before writing.",
+     "corrected": "Small clay shapes appear in early Neolithic villages; Denise Schmandt-Besserat argued they were counters for grain and animals and the remote ancestor of writing, a view that remains influential and debated."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Counting Tokens",
+  "fit": "minor",
+  "notes": "Serves its theme. Plain tokens dated about 8000 to 7500 BCE at Tell Mureybet, Tell Aswad, Ganj Dareh and Tepe Asiab (Schmandt-Besserat). 'Accounting is born' presented as her influential but debated interpretation (Zimansky 1993). Region widened to Syria and the Zagros. Overlaps 0366 and 0372. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Whether Jarmo plain tokens are as early as the others"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a girl rolling clay balls and cones to stand for jars of grain and goats lent to a neighbour, kept in a pot until the debt is paid; the meaning left as the speaker's own. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 a309b5efce7b79b1843c07484c54afdf2d1e2db85341f6bba47b164068000231); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "63b83178f7d9b67f4bc31f3732098913ed18eca15555cdf1e2bb6ee112a37a9d",
+  "reviewed": "2026-12-13"
+ },
+ "0299": {
+  "yaml_pass": {
+   "changes": {
+    "date": {
+     "original": "c. 8,000 BCE",
+     "corrected": "c. 8000 BCE (domestication date uncertain, often estimated about 8000 to 5000 BCE; direct evidence of domestic potato about 3400 to 1000 BCE)"
+    },
+    "region": {
+     "original": "The Andes",
+     "corrected": "The central Andes (southern Peru and north-western Bolivia, near Lake Titicaca)"
+    },
+    "description": {
+     "original": "Wild potatoes are tended in the thin mountain air — the tuber that will one day cross the oceans.",
+     "corrected": "In the high Andes near Lake Titicaca, people slowly turn bitter wild potatoes into a crop; genetics points to southern Peru, but when domestication began is uncertain."
+    }
+   },
+   "reason": "Date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-13",
+   "pass": "Batch 0260-0299 (Volume 1 redo, delegated run)"
+  },
+  "title": "Potatoes in the High Valleys",
+  "fit": "minor",
+  "notes": "Serves its theme with a date hedge. Domestication date uncertain, often estimated about 8000 to 5000 BCE; direct evidence (Jiskairumoko starch) about 3400 to 1000 BCE; Tres Ventanas claims questioned. Single origin (Spooner 2005) now complicated by later studies. Region narrowed. Traveller narrator removed. Poem rewritten. YAML pass: date annotated, region, short description.",
+  "check": [
+   "Status of Tres Ventanas tuber dates and identifications"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: digging small bitter tubers among the rocks, keeping the bigger, milder ones to replant, frost and wind; ocean crossing removed from the speaker's knowledge. Replaces the October 2026 overlay poem in revised-1-14.json (SHA-256 4c952403878d576a4ef39dd6fa5466ed8825a369f699f2575cbc9bb51ea1c325); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e139937a2e423b5cda1653df8803e6fbf55050c5a414b019d2e9083e1662a440",
+  "reviewed": "2026-12-13"
  }
 }
