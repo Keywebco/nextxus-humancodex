@@ -10680,5 +10680,1387 @@
   "poem_change": "Rewritten in a period voice: island farmers rolling great limestone blocks on stone balls and timbers to raise the curved walls of Ggantija; the 'oldest temples on earth' and 'no pharaoh ordered this' lines corrected. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 d8d220a1d3f1a18edb3c7781486efa62f9ece7eacef3f8652eebbfd8e607cdaf); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "8a57796d0649fa6ce38162f185c5f721d06c59617b812a95e8010123bf21c234",
   "reviewed": "2026-12-14"
+ },
+ "0380": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Glass Begins as Jewelry",
+     "corrected": "The Blue Skin on the Bead"
+    },
+    "date": {
+     "original": "c. 3,700 BCE",
+     "corrected": "c. 4000 to 3500 BCE (glazed steatite and early faience; true glass only about 2500 to 2200 BCE, glass vessels about 1500 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Egypt and Mesopotamia (Badarian and Naqada graves in Egypt; Uruk-period sites in Mesopotamia)"
+    },
+    "description": {
+     "original": "Glazed beads shine like turquoise — glass is born as ornament, beauty before utility.",
+     "corrected": "Craftworkers in Egypt and Mesopotamia glaze steatite and invent faience, a fired quartz paste with a turquoise skin; true glass comes about fifteen hundred years later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Blue Skin on the Bead",
+  "fit": "misfit",
+  "notes": "Misfit: no glass existed about 3700 BCE. The shining beads of that age were glazed steatite and faience; true glass beads date about 2500 to 2200 BCE and vessels about 1500 BCE. Poem rewritten around faience; 'glass was born' removed. The 'two thousand years' wait is kept as roughly right for faience to glass vessels. Traveller narrator removed. YAML pass: title, date, region, short description.",
+  "check": [
+   "Earliest securely dated Egyptian and Mesopotamian faience"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a bead-maker grinding quartz pebbles, mixing in green copper and ash, and firing the paste until it gleams like turquoise; the claim that glass was born at this date removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 710a032317df7210b6fbb9afff3a7595c86920ec471de4f351d21764101c428a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "39965c52a21de476efb56fa0eff98888ab57b0e47adc774e297d366dcc4caeb5",
+  "reviewed": "2026-12-14"
+ },
+ "0381": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Wind Becomes an Engine",
+     "corrected": "Hauling Against the River"
+    },
+    "date": {
+     "original": "c. 3,600 BCE",
+     "corrected": "c. 3600 to 3100 BCE (Uruk period; sail evidence in Mesopotamia is sparse and earlier claims are debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "The Euphrates and Tigris, southern Mesopotamia to the Uruk colonies in Syria (Habuba Kabira, Jebel Aruda)"
+    },
+    "description": {
+     "original": "Square sails drive cargo boats up and down the rivers — wind becomes an engine.",
+     "corrected": "Uruk-period boats drift downstream with the current and are towed back upstream from the bank; sails mattered most in the marshes and Gulf, and their early use is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Hauling Against the River",
+  "fit": "misfit",
+  "notes": "Misfit as written: the poem had a square-sailed barge driving upstream 'on nothing but air'. In Mesopotamia both the current and the prevailing north-west wind run downstream, so upstream boats were mostly towed; sails served chiefly in the marshes, lower river and Gulf, and early sail evidence is debated. Poem rewritten around towing and drifting; 'engine' slogan removed. Traveller narrator removed. YAML pass: title, date, region, short description. Duplicate-topic note: 0348 covers the Ubaid boat and sail evidence.",
+  "check": [
+   "Earliest clear depiction of a sail in Mesopotamian art",
+   "Evidence for towing in Uruk-period (rather than later) sources"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a towing crew hauling a grain boat upstream with ropes from the bank, the wind in their faces, and drifting home with the current; the claim that sails drove boats upstream removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 a6a9aa28e72773c33bd6827e7148630518c3c94b3da8dbc6cc5efecba643476e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d5679f4b14b809e55981971b37abb2e0ca98f0f79b510e854f7b54d3bdd253e0",
+  "reviewed": "2026-12-14"
+ },
+ "0382": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Mounds of the Andes",
+     "corrected": "The Round Plaza in the Valley"
+    },
+    "date": {
+     "original": "c. 3,600 BCE",
+     "corrected": "c. 3500 BCE (Sechin Bajo's earliest plaza, by its excavators' dates; Huaca Prieta older; Watson Brake in Louisiana a rival)"
+    },
+    "region": {
+     "original": "The Andes",
+     "corrected": "The Casma valley, north-central coast of Peru (Sechin Bajo), with Huaca Prieta and the Supe valley"
+    },
+    "description": {
+     "original": "A great platform mound rises on the Peruvian coast — the Americas' oldest monument, built without pottery or war.",
+     "corrected": "Preceramic communities on the Peruvian coast build sunken plazas and platforms, among the oldest monuments in the Americas; which monument is oldest is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Round Plaza in the Valley",
+  "fit": "minor",
+  "notes": "'Oldest monument in the Americas' is disputed: Sechin Bajo about 3500 BCE, Huaca Prieta's mound older, Watson Brake in Louisiana about 3500 BCE. 'Without war' softened: little evidence of warfare, but absence of evidence is not proof. 'Builders' fires still smoking' and climb at sunset removed. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Current published radiocarbon range for the earliest Sechin Bajo plaza"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman carrying reed bags of stone to the round sunken plaza with her neighbours, fish drying on the shore; the 'mound was the monument' slogan and the traveller's climb removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 40d10fc17ab0cb457ae875379651887367ca9046750f332fe3eed314c14773ca); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "54dc93d5b181120ff72b65c46885a3f4c02264ec4a46f5b8aab9d23f87d6bd76",
+  "reviewed": "2026-12-14"
+ },
+ "0383": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Butter",
+     "corrected": "Fat from the Milk Pot"
+    },
+    "date": {
+     "original": "c. 3,600 BCE",
+     "corrected": "c. 4000 to 3500 BCE (dairying among Britain's first farmers, from residues in pottery; butter specifically hard to prove)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Britain and north-western Europe (early Neolithic farming communities)"
+    },
+    "description": {
+     "original": "Churned cream becomes butter — the dairy frontier moves north.",
+     "corrected": "Britain's first farmers use milk widely from about 4000 BCE, as fats in their pots show; butter and other milk products that keep were probably among them."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Fat from the Milk Pot",
+  "fit": "minor",
+  "notes": "Butter specifically cannot always be told apart from other milk fats in residues; dairying in early British pottery about 4000 BCE is firm. 'Dairy frontier moved north' kept in spirit. Warm bread and spreading removed (bread uncertain). Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Earliest direct evidence for butter, as distinct from other milk fats, in north-western Europe"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a farming woman shaking cream in a skin bag until it gathers into butter, packing it into a pot for winter; the traveller tasting it on bread removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 526fa8d22ee50c2227157817eb1cf3d3a1316046d78d1aa2595d29aad2b7c0f2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f9c5496aefa2c6ffb93fdbf5459ecea90a8f3824e7c221f508da96f4f5b4eb63",
+  "reviewed": "2026-12-14"
+ },
+ "0384": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Cylinder Seal",
+     "corrected": "The Little Stone Rolled in Clay"
+    },
+    "date": {
+     "original": "c. 3,500 BCE",
+     "corrected": "c. 3500 to 3300 BCE (cylinder seals invented in the Uruk period; stamp seals much older)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Southern Mesopotamia and south-western Iran (Uruk and Susa)"
+    },
+    "description": {
+     "original": "Carved stones roll their pictures across wet clay — signatures before writing.",
+     "corrected": "Administrators of the Uruk period invent the cylinder seal, rolled across clay to seal doors, jars and tokens; seals carrying written names come later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Little Stone Rolled in Clay",
+  "fit": "minor",
+  "notes": "'His own name in pictures' removed: names written on seals come later, in the Early Dynastic period. Early seals belonged mostly to institutions and officials rather than private merchants. 'Trademark office' slogan removed. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0366 tokens and 0372 clay envelopes.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a storeroom keeper sealing the barley door with the temple's cylinder, the carved animals walking round in the clay; the merchant's name in pictures and the trademark slogan removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 74619d8645f8ad7e25e041527f5828f3880c02724e490b31c4a907c58b6b90f8); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "c6f6a6edd4e5062a51b51d524c0e88d2deda6547c96d5008328090e219551530",
+  "reviewed": "2026-12-14"
+ },
+ "0385": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The City of Uruk",
+     "corrected": "In the Shadow of Eanna"
+    },
+    "date": {
+     "original": "c. 3,400 BCE",
+     "corrected": "c. 3400 to 3100 BCE (Late Uruk period; which settlement was the first city is debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Uruk (Warka), southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "Tens of thousands crowd the world's first true city — the urban age begins.",
+     "corrected": "Uruk grows into one of the world's first cities, with tens of thousands of people, the Eanna temple precinct and the earliest proto-cuneiform tablets; Tell Brak is a rival claimant."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "In the Shadow of Eanna",
+  "fit": "minor",
+  "notes": "'World's first true city' is debated: Tell Brak is at least as early, and the Trypillia mega-sites were larger earlier though often not called cities. 'Tens of thousands' kept, hedged as estimates of about 20,000 to 50,000. Noise of wheels kept as plausible (wheeled vehicles appear in Uruk signs). Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0370 covers Uruk's later city wall; 0446 'The First Great City' may repeat this topic.",
+  "check": [
+   "Current population estimates for Late Uruk Uruk"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a potter's helper carrying bowls through the crowded lanes to Eanna, past weavers, scribes and herds, the temple cones glinting; the 'not a town, a city' slogan removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 55a5078d5a3f706ce8ef08de68d168822ee8e389e88c7f787aaecec942ca7562); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b95b70bb1c321f4d66f1addca161ee358910ff8ed2d41fd38cea6a50b4923767",
+  "reviewed": "2026-12-14"
+ },
+ "0386": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Painted Tombs",
+     "corrected": "The Wall of Tomb 100"
+    },
+    "date": {
+     "original": "c. 3,400 BCE",
+     "corrected": "c. 3500 to 3300 BCE (Naqada IIC; the only painted Predynastic tomb found)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Hierakonpolis (Nekhen), Upper Egypt"
+    },
+    "description": {
+     "original": "Elite graves bloom with painted scenes of hunts and harvests — art records the afterlife.",
+     "corrected": "A chief at Hierakonpolis is buried in Tomb 100, the only known painted Predynastic tomb, its wall showing boats, beasts, hunting and the smiting of enemies."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wall of Tomb 100",
+  "fit": "minor",
+  "notes": "Only one painted Predynastic tomb is known (Tomb 100, Naqada IIC, about 3500 to 3300 BCE); the plural 'graves bloom' corrected. 'Harvests' removed: the wall shows boats, animals, hunting and fighting, not harvest scenes. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0375 mentions the same tomb.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a painter mixing ochre and covering the chief's tomb wall with boats, a man holding back two beasts, and bound enemies, so that the dead man keeps his power; harvest scenes removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 863cbd883a023890b7de71a9e1d8155c8f8259970e1eb8c0c9d5355341c5b706); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "27b2861e2f7a8e2094d1402b54987065887a6b2f65857549b34bbc43d5a4236c",
+  "reviewed": "2026-12-14"
+ },
+ "0387": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Iceman Walks",
+     "corrected": "The One Who Went Up to the Ice"
+    },
+    "date": {
+     "original": "c. 3,300 BCE",
+     "corrected": "c. 3350 to 3100 BCE (Otzi's death, by radiocarbon; whether he died on the spot or was buried later is debated)"
+    },
+    "region": {
+     "original": "The Alps",
+     "corrected": "The Tisenjoch, Otztal Alps, on the Italian side of the border with Austria (South Tyrol)"
+    },
+    "description": {
+     "original": "A traveler crosses the high pass with copper axe and grass cloak — frozen for us to find.",
+     "corrected": "A Copper Age man, now called Otzi, dies high in the Otztal Alps about 3300 BCE, shot with an arrow; his ice-preserved body, clothes and tools were found in 1991."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The One Who Went Up to the Ice",
+  "fit": "minor",
+  "notes": "He did not simply freeze in a storm on a crossing: he was shot with an arrow and died soon after (some argue a later burial). 'Grass cloak' corrected to grass and leather clothing; whether his grass mat was a cloak is debated. Traveller narrator removed. Poem rewritten in the voice of an imagined villager; Otzi himself is given no invented words. YAML pass: title, date, region, short description.",
+  "check": [
+   "Status of the 2010 Vanzetti and others burial hypothesis",
+   "Function of the grass mat (cape or sleeping mat)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an imagined period voice: a woman in the valley who watched him go up toward the pass with his copper axe and unfinished bow, and waits; the frozen-in-a-storm story corrected and the 'frozen for us to find' ending removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 df42f48286a97e58d2d9947acc5ac056fbb65a11e8d27bdb4489dc6708f36187); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "bc6c1e11776b98d9cfabfcf3d9ad5a63ef4138ad234ed258bf8403186d596f08",
+  "reviewed": "2026-12-14"
+ },
+ "0388": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Stonehenge's First Ditches",
+     "corrected": "The Ring in the Chalk"
+    },
+    "date": {
+     "original": "c. 3,300 BCE",
+     "corrected": "c. 3000 to 2920 BCE (Stonehenge's first ditch, revised chronology of 2012; the role of the Aubrey Holes is debated)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Stonehenge, Salisbury Plain, Wiltshire, southern England"
+    },
+    "description": {
+     "original": "A great circular ditch is dug on Salisbury Plain — the stones will come later.",
+     "corrected": "Builders cut Stonehenge's first circular ditch and bank with antler picks about 3000 BCE, and the site becomes a cremation cemetery; the great stones come later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Ring in the Chalk",
+  "fit": "minor",
+  "notes": "Date corrected from c. 3,300 to about 3000 BCE (revised chronology, Darvill and others 2012). Whether the Aubrey Holes first held bluestones is debated; poem leaves the pits unspecified. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0398 bluestones.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a digger loosening the white chalk with a red deer antler pick, the ring marked out with a rope, ashes of the dead brought in; the 'stones will come later' slogan softened. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 ad8fc317f639ed6b27a2645de2d69ed4bae2953370496341df3517267f5f1022); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "539c90c0fcc97dcf84643cc7876bdadd363ce62a90074bd1ad61e558224195cb",
+  "reviewed": "2026-12-14"
+ },
+ "0389": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Wagon Rolls",
+     "corrected": "The Wagon in the Kurgan"
+    },
+    "date": {
+     "original": "c. 3,300 BCE",
+     "corrected": "c. 3300 to 2600 BCE (Yamnaya culture; most dated wagon graves about 3000 to 2000 BCE)"
+    },
+    "region": {
+     "original": "The Steppe",
+     "corrected": "The Pontic-Caspian steppe (Ukraine and southern Russia)"
+    },
+    "description": {
+     "original": "Covered wagons creak across the grasslands — the mobile homes of the steppe.",
+     "corrected": "Yamnaya herders of the steppe use ox-drawn wagons with solid wheels to move their households and sometimes bury them with the dead under kurgans."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wagon in the Kurgan",
+  "fit": "minor",
+  "notes": "'Covered wagons' hedged: covers are uncertain for this period. Most dated wagon graves fall about 3000 to 2000 BCE; c. 3,300 BCE sits at the start of the Yamnaya culture. 'Mobile homes' kept in spirit. Indo-European link hedged. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0359 covers the first wagons; 0456 'Wheels on the Grass Sea' may repeat this topic.",
+  "check": [
+   "Count and date range of known Yamnaya and Catacomb wagon burials"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a grandson setting the old man's solid-wheeled wagon in the grave under the mound, the oxen led away; the covered-wagon image hedged and the slogan removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 b172aa90863300391e588adf710c95a90696d1435c9bb539e3d3ef86f3540e49); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ef7faf38c3986c7d2e130092a3590649de07b5a707451cee860e34f194471e42",
+  "reviewed": "2026-12-14"
+ },
+ "0390": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Passage Tombs",
+     "corrected": "The Light in the Roof-Box"
+    },
+    "date": {
+     "original": "c. 3,200 BCE",
+     "corrected": "c. 3200 BCE (Newgrange, by radiocarbon; firm)"
+    },
+    "region": {
+     "original": "Ireland",
+     "corrected": "Newgrange, Bru na Boinne, the Boyne valley, County Meath, Ireland"
+    },
+    "description": {
+     "original": "Newgrange aims its chamber at the winter solstice sunrise — light becomes architecture.",
+     "corrected": "Neolithic farmers build the passage tomb of Newgrange about 3200 BCE, aligned so that the midwinter sunrise shines down its passage into the burial chamber."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Light in the Roof-Box",
+  "fit": "fits",
+  "notes": "Fits: Newgrange about 3200 BCE and its solstice alignment are well established. 'Light becomes architecture' slogan removed. White quartz facade reconstruction noted as debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the people of the Boyne waiting in the cold chamber on the shortest day until the sun comes down the passage; the slogan ending removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 13204e54004d785ba1c1a1d9b5831a82c6713ae4ab960baf770d5610ac682948); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0d5c9d203e4fa66de9a8fef7c724c10bc521e8b16d683c85bf3616b508ef13a3",
+  "reviewed": "2026-12-14"
+ },
+ "0391": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Crowns",
+     "corrected": "The White Crown and the Red"
+    },
+    "date": {
+     "original": "c. 3,200 BCE",
+     "corrected": "c. 3500 to 3100 BCE (Dynasty 0; the Red Crown sherd from Naqada, the Qustul burner and the Scorpion Macehead; sequence debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Upper Egypt (Naqada, Hierakonpolis and Abydos) and Lower Nubia (Qustul)"
+    },
+    "description": {
+     "original": "Chiefs unite the river's kingdoms — the crown is taking shape.",
+     "corrected": "Before unification, rulers in Upper Egypt adopt the Red and White Crowns and other royal symbols; where and when kingship symbols began is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The White Crown and the Red",
+  "fit": "minor",
+  "notes": "'Chiefs unite the river's kingdoms' is too neat: unification was gradual, and crowns appear piecemeal, the Red Crown on a Naqada sherd and the White Crown on the Qustul burner and the Scorpion Macehead. Qustul and Nubian-origin debate given. Traveller narrator removed. Poem rewritten; no named king given invented words. YAML pass: title, date, region, short description. Related: 0393 unification.",
+  "check": [
+   "Current dating of the Naqada Red Crown sherd"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a stone carver shaping the king's tall white crown on a macehead and wondering at the red crown of the northern lords; the neat 'chiefs unite' story removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 529adeb916371cad71c764fe845ab4fac326795cf7920a5e352acce94299f894); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "58f1149861f24bcd8332479584b337e6b71bb027b9a618d0213962a60b3a37b6",
+  "reviewed": "2026-12-14"
+ },
+ "0392": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Bronze Is Born",
+     "corrected": "Tin from Far Away"
+    },
+    "date": {
+     "original": "c. 3,200 BCE",
+     "corrected": "c. 3000 to 2500 BCE (tin bronze becomes regular in Mesopotamia; arsenical copper earlier; a tin-bronze foil at Plocnik about 4650 BCE is debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Southern Mesopotamia (Ur and other Early Dynastic cities), supplied with tin from Central Asia and Afghanistan"
+    },
+    "description": {
+     "original": "Copper married to tin makes bronze — the metal age sharpens, and the warrior age is cast.",
+     "corrected": "Mesopotamian smiths turn to tin bronze in the early third millennium BCE, importing scarce tin from far to the east; arsenical copper came first, and the earliest bronze is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Tin from Far Away",
+  "fit": "misfit",
+  "notes": "Misfit as dated: tin bronze becomes regular in Mesopotamia only about 3000 BCE and later, with arsenical copper before; the Plocnik foil about 4650 BCE is a debated early case. 'Copper married to tin' kept. 'Warrior age is cast' removed: bronze stayed largely an elite material. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Earliest securely dated tin bronze in Mesopotamia"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a temple smith weighing out tin that came by donkey from beyond the eastern mountains and stirring it into the copper; the 'warrior age is cast' slogan removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 5276ba44923e59bace7af1026b65e3bbaf2d8133b9563b79bcb1c5d399ac016a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f0b1496c290d10fb63c0074d54550ba7ddfee59a5a8e861d583653fe1e8d6648",
+  "reviewed": "2026-12-14"
+ },
+ "0393": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Two Lands United",
+     "corrected": "The Palette of Narmer"
+    },
+    "date": {
+     "original": "c. 3,100 BCE",
+     "corrected": "c. 3100 BCE (unification under the first kings, broadly supported by radiocarbon; Menes's identity and the pace of unification debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "The Nile valley, Egypt (Hierakonpolis, Abydos and Memphis)"
+    },
+    "description": {
+     "original": "Upper and Lower Egypt become one — the first nation-state.",
+     "corrected": "Upper and Lower Egypt are joined under one king about 3100 BCE; the Narmer Palette shows the king in both crowns, though whether unification was sudden is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Palette of Narmer",
+  "fit": "minor",
+  "notes": "Unification about 3100 BCE broadly supported by radiocarbon; whether Menes is Narmer or Aha, and whether unification was one event or a process, debated. 'First nation-state' attributed to Wilkinson and hedged. Traveller narrator removed. Poem rewritten in the voice of an anonymous craftsman; Narmer given no invented words. YAML pass: title, date, region, short description. Related: 0391 crowns.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an anonymous sculptor carving the king in the white crown on one face and the red on the other, the two long-necked beasts entwined between; the 'first nation-state' slogan removed from the poem. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 c7c4216b9c14f9e13ece7c06867c5fd835ed7017765c2051ed6b6b8aad8be1bd); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1caaaeeb9102d6f4b1a19035597939a42c195c166d059ddccab3b5c80af66675",
+  "reviewed": "2026-12-14"
+ },
+ "0394": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Olive Oil Goes to Sea",
+     "corrected": "Jugs for the Kings of Egypt"
+    },
+    "date": {
+     "original": "c. 3,100 BCE",
+     "corrected": "c. 3100 to 2700 BCE (Early Bronze Age Canaanite exports to Egypt; jar contents often uncertain)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "The southern Levant (Canaan) and Egypt (Abydos and Saqqara), with Byblos on the coast"
+    },
+    "description": {
+     "original": "Oil ships sail the eastern Mediterranean — flavor becomes currency.",
+     "corrected": "Early Bronze Age farmers of Canaan send oils, wine and resins in jars and painted jugs to the first kings of Egypt, overland and along the coast."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Jugs for the Kings of Egypt",
+  "fit": "minor",
+  "notes": "'Oil ships sailed' and 'flavor became currency' overstate the evidence: Canaanite jars and Abydos Ware reached Egypt overland and by coastal boat; contents (oil, wine, resins) are often uncertain. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0357 olive oil origins and 0376 wine for Egypt.",
+  "check": [
+   "Residue results for Abydos Ware contents"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a farmer crushing olives, filling the red painted jugs and sealing them for the caravan and the coast boats to Egypt; the 'flavor became currency' slogan removed. Replaces the October 2026 overlay poem in revised-1-16.json (SHA-256 623876edfa5b8b2bb701cce5d7b2924a42f6e64deb1e74ef70e81ae236f23d04); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f03b7887aff372ca4f8bf8f04c97d1319d36fed9d469fc3aa4826c8c0b9a948f",
+  "reviewed": "2026-12-14"
+ },
+ "0395": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Jade Carvers",
+     "corrected": "The Cong in the Sand"
+    },
+    "date": {
+     "original": "c. 3,100 BCE",
+     "corrected": "c. 3300 to 2300 BCE (Liangzhu culture; jade working in China began much earlier, about 6000 BCE)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "The lower Yangtze region, Zhejiang, China (Liangzhu, Fanshan, Yaoshan)"
+    },
+    "description": {
+     "original": "Jade is worked into ritual blades — stone harder than steel, carved for the gods.",
+     "corrected": "Liangzhu craftworkers grind jade cong, bi discs and axes with sand for elite graves; they inherit a Chinese jade tradition already two thousand years old."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Cong in the Sand",
+  "fit": "minor",
+  "notes": "'First jade carvers' wrong: Xinglongwa jades about 6000 BCE and Hongshan jades are older; Liangzhu, about 3300 to 2300 BCE, is the setting. 'Harder than steel' corrected: nephrite is about as hard as steel and tougher than most stone. Heaven-and-Earth meaning of cong and bi hedged as later. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0428 jade in Japan, 0467 Liangzhu dams.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a jade worker sawing and grinding a cong with wet sand and cord, carving the god's face on its corners for a ruler's grave; the 'harder than steel' claim corrected. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 9f58b614cceffc06d09fb759d54ab3cb0d804daa78020a93776420e8046f45cb); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "53ab3299d8ff395420c8e57c8413926dd7c23b35c8b563d225033f883898b614",
+  "reviewed": "2026-12-14"
+ },
+ "0396": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Sail Barges on the Nile",
+     "corrected": "Granite on the River"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3000 to 2900 BCE (First Dynasty; King Den's granite floor about 2950 BCE; sails on the Nile from about 3200 BCE, debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "The Nile valley, Egypt (Aswan First Cataract to Abydos)"
+    },
+    "description": {
+     "original": "Great sail-driven barges carry stone downstream — the river is a road of wind.",
+     "corrected": "First Dynasty boatmen float Aswan granite downriver for royal tombs such as King Den's, and use sails to return upstream on the north wind."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Granite on the River",
+  "fit": "minor",
+  "notes": "'Great sail-driven barges carry stone downstream' corrected: stone went downstream on the current; sails served going upstream on the north wind. The Den granite floor about 2950 BCE is the earliest firm case; Merer's papyri (about 2560 BCE) cited as later evidence. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0375 Papyrus Boat and 0462 'The First Sails' cover nearby ground.",
+  "check": [
+   "Earliest securely dated image of a sail on the Nile"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a boatman at the cataract loading red granite slabs, drifting north with the current to Abydos, and raising the sail to come home on the north wind; the 'road of wind' slogan removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 59b20a0287043a54d0c5c1afbfa50bef9c64f0e9f136bac38ba43890faeede7e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "aa4355dc2b907c1cf91ec0db8f70d5934ff89c251a03ff4c1192881e944a143a",
+  "reviewed": "2026-12-14"
+ },
+ "0397": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Stairways for the Gods",
+     "corrected": "The White Temple on Its Terrace"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3500 to 3100 BCE (Anu terrace and White Temple, Late Uruk; true stepped ziggurats about 2100 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Uruk (Warka), southern Mesopotamia (Iraq), with Eridu"
+    },
+    "description": {
+     "original": "Terraced temple platforms rise above the plain — the first ziggurats, stairways for the gods.",
+     "corrected": "Uruk raises its White Temple on a high mud-brick terrace, a forerunner of the ziggurat; true stepped ziggurats such as Ur's come about a thousand years later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The White Temple on Its Terrace",
+  "fit": "minor",
+  "notes": "'The first ziggurats' corrected: the Anu terrace and White Temple, about 3500 to 3100 BCE, are forerunners; true stepped ziggurats date from about 2100 BCE (Ur-Nammu). 'Stairways for the gods' kept as metaphor. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0356 Eridu shrines; 0474 'The House of Heaven' may repeat this topic.",
+  "check": [
+   "Height and phases of the Anu terrace at Uruk"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a brick-carrier hauling mud bricks up the god's terrace and seeing the whitewashed temple shine over the plain; the claim of 'first ziggurats' removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 210ba8b33ad1ff37197b364747784f0e91ff532acd835283a459f62e70eba93d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6d5e307f5420e8ec153aedf8e41c62fc3f753cbb94cffab07230f2ca1cd07e6b",
+  "reviewed": "2026-12-14"
+ },
+ "0398": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Bluestones' Journey",
+     "corrected": "The Bluestone on the Sledge"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3000 BCE (quarrying at Carn Goedog and Craig Rhos-y-felin, by radiocarbon; human transport the majority view)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "The Preseli Hills, Pembrokeshire, west Wales, to Stonehenge, Wiltshire, southern England"
+    },
+    "description": {
+     "original": "Stones are dragged from the Welsh hills to Salisbury Plain — two hundred miles of muscle.",
+     "corrected": "Neolithic people quarry Stonehenge's bluestones in the Preseli Hills of west Wales and move them about 225 kilometres to Salisbury Plain; how they moved them is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bluestone on the Sledge",
+  "fit": "minor",
+  "notes": "'Two hundred miles' corrected to about 225 kilometres (about 140 miles) in a straight line, more by any route. Human transport is the majority view; glacial transport (Brian John) and the Waun Mawn first-circle idea are debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0388 first ditch.",
+  "check": [
+   "Number of bluestones originally brought to Stonehenge"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a hauler on the rope pulling a bluestone on a timber sledge east from the hills, the stone spoken of as an ancestor; the 'two hundred miles of muscle' figure corrected. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 8f2995d0364a2cb021eb17b856562aa52641c5397130c892f9371c670a0b2b76); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a6e92fa5472f507f21b41eb645e9847add11d97f88426e6e6074efef141b653e",
+  "reviewed": "2026-12-14"
+ },
+ "0399": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Planned Streets",
+     "corrected": "The Straight Streets of Mohenjo-daro"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 2600 to 1900 BCE (Mature Harappan cities; Early Harappan planned towns from about 3300 BCE)"
+    },
+    "region": {
+     "original": "The Indus",
+     "corrected": "The Indus valley, Pakistan and north-western India (Mohenjo-daro, Harappa, Dholavira, Kalibangan)"
+    },
+    "description": {
+     "original": "A great city's grid is laid with drains and straight streets — order before Rome dreamed of it.",
+     "corrected": "Indus cities such as Mohenjo-daro are laid out in blocks with covered drains and household baths about 2600 to 1900 BCE; earlier towns show the first planning."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Straight Streets of Mohenjo-daro",
+  "fit": "minor",
+  "notes": "Date: grid cities belong to the Mature Harappan phase, about 2600 to 1900 BCE; c. 3,000 BCE is Early Harappan, with walled towns and some planned layouts. Grid is approximate, not perfectly straight. 'Order before Rome dreamed of it' kept in spirit. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Out of order: the new date falls after neighbouring c. 3,000 BCE entries; list order unchanged. Related: 0413 fired brick and drains.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a street-sweeper at dawn on the long north-south street, lifting drain covers, the city laid out in blocks; the comparison with Rome removed from the poem. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 a1876e0173b045a9c5c6fd5fdf4c925fcae9fd61a66e2836f5e98b71a99bbf5b); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "145a9f11cbd7a5084f655a13423453158417cd48c7d97ef7b78f6d46509f3700",
+  "reviewed": "2026-12-14"
+ },
+ "0400": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Cotton Sails the Coast",
+     "corrected": "Nets of Cotton, Fish for the Valley"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3000 to 1800 BCE (Late Preceramic Norte Chico, by radiocarbon)"
+    },
+    "region": {
+     "original": "The Andes",
+     "corrected": "The Norte Chico coast of Peru (Aspero and the Supe valley, with Caral)"
+    },
+    "description": {
+     "original": "Cotton nets haul in anchovies by the ton — the sea's harvest feeds the desert towns.",
+     "corrected": "Coastal Peruvians catch anchovies and sardines in cotton nets and trade dried fish for cotton grown in the Supe valley, feeding the Norte Chico monument builders."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Nets of Cotton, Fish for the Valley",
+  "fit": "minor",
+  "notes": "Title 'Cotton Sails the Coast' was misleading: no sails are known; cotton went into nets and lines. 'Anchovies by the ton' and 'desert towns' hedged. Maritime foundations debate given. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0465 'The Fishing City' may cover Aspero or Caral.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a fisherwoman mending cotton nets with gourd floats, the catch of small silver fish dried for the valley towns in exchange for cotton; the sail image removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 fc67b60dfbc02eb9e49f0db5ab5e19e950e76b021ae74ba0097a55ffebe2a2d4); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e4e6abd58a452cee7a028c4ea896e0216e4ce609894d928979f793174d9ed235",
+  "reviewed": "2026-12-14"
+ },
+ "0401": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Sahara Dries",
+     "corrected": "Leaving the Dry Pools"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3500 to 2500 BCE (end of the African Humid Period; timing varied by region; abrupt or gradual change debated)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "The eastern Sahara (Egypt, Sudan, Libya and Chad), toward the Nile valley and the Sahel"
+    },
+    "description": {
+     "original": "The green Sahara fades — herders drive their cattle toward the Nile and the savanna.",
+     "corrected": "As the green Sahara dries, herders abandon most of the eastern desert by about 3500 BCE and move toward the Nile and the south; how fast the drying came is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Leaving the Dry Pools",
+  "fit": "minor",
+  "notes": "Date range widened to about 3500 to 2500 BCE; timing varied by region, and abrupt versus gradual drying is debated (deMenocal versus Kropelin). Abandonment of the eastern Sahara about 3500 BCE from Kuper and Kropelin 2006. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0340 and 0435 cover the green Sahara and its end.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an elder of a herding family leaving the last pool, the cattle thin, the old camps empty, walking east toward the river people; the 'green Sahara fades' summary turned into scenes. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 3fa784b36f46764e2e18828fc63fbb2856ed0619283da229a8a007628504f12a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "368cdc0078a7a8294327063d3f135d0d59730e63222f70bb27764ade2773ec5d",
+  "reviewed": "2026-12-14"
+ },
+ "0402": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Walled Towns on the Yellow River",
+     "corrected": "The Rammed-Earth Wall at Xishan"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3300 to 2800 BCE (Xishan wall, late Yangshao; Longshan walled towns about 2600 to 1900 BCE; Chengtoushan on the Yangtze older)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "The middle Yellow River, Henan, China (Xishan near Zhengzhou), with later Longshan towns"
+    },
+    "description": {
+     "original": "Millet fields feed fortified towns on the loess plains — China's cities take root.",
+     "corrected": "Late Yangshao villagers at Xishan build one of the oldest rammed-earth town walls on the Yellow River; walled towns multiply in the Longshan period."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Rammed-Earth Wall at Xishan",
+  "fit": "minor",
+  "notes": "Date and setting made specific: Xishan, about 3300 to 2800 BCE, among the oldest Yellow River walled towns; Chengtoushan on the Yangtze older; Longshan walled towns multiply about 2600 to 1900 BCE. 'China's cities take root' hedged: whether these were cities is debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. ",
+  "check": [
+   "Published radiocarbon dates for the Xishan wall"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a villager pounding earth between boards with a wooden rammer, layer on layer, as the wall rises round the millet town; the 'cities take root' slogan removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 d55bf8c7b5446ab9d9caee18d27f7bb8b6002db9c779191824a922a3660b9435); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3da77a5d3574320c254bbd552c632cb92158a59c898304bec4637e7ae477acfc",
+  "reviewed": "2026-12-14"
+ },
+ "0403": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Edible Paycheck",
+     "corrected": "The Bowl with the Bevelled Rim"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3500 to 3100 BCE (Uruk period; bevelled-rim bowls as ration measures is the leading but debated view)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Southern Mesopotamia (Uruk) and the wider Uruk world (Iran, Syria, Anatolia)"
+    },
+    "description": {
+     "original": "Ration lists show workers paid in bread and beer — the first wages are food.",
+     "corrected": "Uruk-period institutions feed their workers with measured rations of barley, probably in mass-produced bevelled-rim bowls, recorded on the earliest tablets."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bowl with the Bevelled Rim",
+  "fit": "minor",
+  "notes": "'First wages' hedged: rations were paid to dependants and institutional workers; whether they count as wages is debated. Bevelled-rim bowls as ration measures is the leading but not only interpretation. 'Bread and beer' kept. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0470 'The Ledger of Barley' may repeat ration accounting.",
+  "check": [
+   "Whether the proto-cuneiform ration sign depicts a bevelled-rim bowl"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a canal digger lining up at the temple storehouse for his day's barley in a rough mould-made bowl, the clerk marking clay; the 'edible paycheck' joke removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 5e6b88f38aaf68bc6b2750a352faed7c70911f923e9a2640cb13e26d77fce33c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0c61179f10df88aca8aad4c961b342d85f60f2ad3e379372a3982f4c7484548a",
+  "reviewed": "2026-12-14"
+ },
+ "0404": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Cedar Trade",
+     "corrected": "Cedar for the Ships of Egypt"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3000 to 2600 BCE (conifer wood in Egyptian tombs from about 3000 BCE; Sneferu's forty ships of cedar about 2600 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Byblos and the Lebanon mountains, trading with Egypt"
+    },
+    "description": {
+     "original": "Lebanese cedar sails south to Egypt — the first timber trade.",
+     "corrected": "Egypt imports cedar and other conifer timber from the mountains above Byblos from about 3000 BCE; the Palermo Stone records forty ships of cedar under Sneferu."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Cedar for the Ships of Egypt",
+  "fit": "minor",
+  "notes": "'The first timber trade' overstated; coniferous wood in Egyptian tombs from about 3000 BCE, Egyptian objects at Byblos from the Second Dynasty, Sneferu's forty ships of cedar about 2600 BCE on the Palermo Stone (translation of the wood name debated). Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Identification of the timber in Egyptian First Dynasty tombs as Lebanese cedar"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woodcutter above Byblos felling a great cedar and rolling it down to the harbour where the Egyptians wait; the 'first timber trade' claim removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 5d72d61e38f89f604d1668c973f60abfdeea07b1890de41abab0135bc1b0e8aa); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e950d702b70a7a43bb3ac7e1d0e3fe06707a0c8323cdbb7526d49a1128e70119",
+  "reviewed": "2026-12-14"
+ },
+ "0405": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Calendar",
+     "corrected": "The Year Named for the Flood"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3000 to 2900 BCE (First Dynasty year labels and flood records; origin of the 365-day civil calendar debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Abydos and Saqqara; records later gathered on the Palermo Stone)"
+    },
+    "description": {
+     "original": "The Nile's flood is tracked into a 365-day year — time is measured by the river.",
+     "corrected": "First Dynasty scribes name each year after an event and record the height of the Nile flood, records later gathered on the Palermo Stone; when the 365-day year began is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Year Named for the Flood",
+  "fit": "minor",
+  "notes": "'The First Calendar' overstated: the topic is reframed on First Dynasty year names and flood records and the three river seasons; the 365-day civil calendar's origin date is debated (Neugebauer's flood averaging versus Sirius). Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0471 'Three Hundred Sixty-Five Days' covers the civil calendar.",
+  "check": [
+   "Earliest firm attestation of the 365-day civil calendar"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a royal scribe marking the flood on the measuring post and writing the year's name on an ivory label; the claim that the 365-day year was set at this date removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 fb705ec15df82dd771832cfca5c35dc037b5fd5b4e8f68898a9ec3e6883a3b00); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "cec398adc5e0ec0d0bcf2a85f1fffe41dae9fba73dae662b407fce40a9c19037",
+  "reviewed": "2026-12-14"
+ },
+ "0406": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Felt",
+     "corrected": "Pressing the Wool"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 2000 to 1500 BCE (oldest secure felt finds, Tarim Basin; felt-making probably older; the felt yurt much later)"
+    },
+    "region": {
+     "original": "The Steppe",
+     "corrected": "The Eurasian steppe and the Tarim Basin, north-west China (Xiaohe), with the Altai (Pazyryk)"
+    },
+    "description": {
+     "original": "Wool is matted into felt — the yurt's skin is invented.",
+     "corrected": "Herding peoples press wool into felt, a cloth made without spinning or weaving; the oldest secure finds date about 2000 to 1500 BCE in the Tarim Basin, and the yurt came later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Pressing the Wool",
+  "fit": "misfit",
+  "notes": "Misfit as written: 'the yurt's skin is invented' about 3000 BCE has no evidence. Secure felt begins about 2000 to 1500 BCE in the Tarim Basin (Xiaohe), with famous later felts at Pazyryk; the yurt is later still and debated. Poem rewritten as an undated scene of felt-making without the yurt claim. Traveller narrator removed. YAML pass: title, date, region, short description. Out of order: the new date falls after neighbouring c. 3,000 BCE entries; list order unchanged.",
+  "check": [
+   "Earliest securely dated felt",
+   "Xiaohe cemetery date range"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: women laying wet wool on a mat, rolling and beating it until it holds, for hats and coverings; the invention of the yurt removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 4a85f96d360fa9b388620aab370573ddee2bbe7c298d22e3d49329cdbb17203c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b9183cdf59347968c1989a4f42ccfed3339eb69db7b7324b4b85c8b9d5ce5804",
+  "reviewed": "2026-12-14"
+ },
+ "0407": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Maize Gets Its Cobs",
+     "corrected": "The Little Cobs"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 4300 to 3000 BCE (oldest cobs at Guila Naquitz about 4300 BCE; domestication about 7000 BCE; maize a staple only later, debated)"
+    },
+    "region": {
+     "original": "Mesoamerica",
+     "corrected": "The southern Mexican highlands (Guila Naquitz in Oaxaca and the Tehuacan valley)"
+    },
+    "description": {
+     "original": "The little grass now bears fat ears — maize becomes a true crop.",
+     "corrected": "Farmers in the Mexican highlands slowly enlarge the small cobs of early maize by choosing seed; the oldest cobs date about 4300 BCE, and maize became a staple only later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Little Cobs",
+  "fit": "minor",
+  "notes": "'Fat ears' and 'maize becomes a true crop' about 3000 BCE overstated: cobs were still small; domestication about 7000 BCE, oldest cobs about 4300 BCE, staple status later (significant from about 2700 to 2000 BCE in Belize). Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Related: 0369 maize in Peru.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a farmer saving seed from the largest of her finger-length cobs, as her mother did, so next year's plants will bear more; the 'fat ears' claim corrected. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 9999e3085e125f96a39724e537c0a9c971e45f9a4435c45f47f3c13170b9e060); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "7b500375dce0c71a6a3be8dde1edaa0ce6575bbdb8772b130d3134f105f13c4d",
+  "reviewed": "2026-12-14"
+ },
+ "0408": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Terraces Climb the Hills",
+     "corrected": "Walls for the Fields"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "Mostly c. 1000 BCE onward (dated terraces chiefly first millennium BCE and later; great systems Wari from about 600 CE and Inca; earlier origins debated)"
+    },
+    "region": {
+     "original": "The Andes",
+     "corrected": "The Andean highlands (Peru and Bolivia; Colca valley, Cusco region)"
+    },
+    "description": {
+     "original": "Stone terraces step up the mountain slopes — farming learns to climb.",
+     "corrected": "Andean farmers build stone terraces to turn mountain slopes into fields; most dated terraces belong to the first millennium BCE and later, and when terracing began is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Walls for the Fields",
+  "fit": "misfit",
+  "notes": "Misfit as dated: secure terrace dates are mostly first millennium BCE and later, with the great systems Wari (from about 600 CE) and Inca; built terraces about 3000 BCE are not securely attested. Poem rewritten without a fixed date or state; date annotated. Traveller narrator removed. YAML pass: title, date, region, short description. Out of order: the new date falls far after neighbouring entries; list order unchanged.",
+  "check": [
+   "Earliest securely dated Andean agricultural terrace"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a highland family stacking stone to hold a level strip of earth on the slope, with offerings to the mountain; no date-specific claims. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 d4f463a129d87a1f0e8dadce1deeffce18e76c6012592665b2cfe6319efda965); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2056b5b816beff0ddda3c31a5905e55f968e21570344eb200ea7ee2ce6d763ef",
+  "reviewed": "2026-12-14"
+ },
+ "0409": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Banana's Voyage",
+     "corrected": "Bananas at Kuk"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 5000 to 4500 BCE (banana cultivation at Kuk Swamp; westward spread over later millennia; arrival in Africa debated)"
+    },
+    "region": {
+     "original": "New Guinea",
+     "corrected": "Kuk Swamp, Wahgi valley, Western Highlands, Papua New Guinea"
+    },
+    "description": {
+     "original": "Bananas are carried from the highland gardens — the fruit begins its world tour.",
+     "corrected": "Gardeners at Kuk Swamp in the New Guinea highlands cultivate bananas by about 5000 BCE, one of the world's independent centres of farming; the banana's later spread west is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Bananas at Kuk",
+  "fit": "minor",
+  "notes": "Banana cultivation at Kuk dates about 5000 to 4500 BCE, earlier than c. 3,000 BCE; the westward spread took millennia, and arrival in Africa (Nkang about 500 BCE) is debated. 'World tour' slogan removed. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Out of order: the new date falls before neighbouring entries; list order unchanged.",
+  "check": [
+   "Current accepted date of the Kuk banana phase"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a gardener digging drainage and planting banana suckers on mounds in the swamp, the plants passed from family to family; the 'world tour' slogan removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 8c5374ed7e8047c04a9800f96251458c2016db5f8511cfc82ae7fd4c8d1669f3); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b8c174ff4bae50044981af2de9e9291ebd7385ddf99e45cc0b3e17ef2c76b188",
+  "reviewed": "2026-12-14"
+ },
+ "0410": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Clay Watchers",
+     "corrected": "The Clay Woman at Tanabatake"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3000 to 2000 BCE (Middle Jomon; dogu made from Incipient Jomon on; goggle-eyed dogu about 1000 to 400 BCE)"
+    },
+    "region": {
+     "original": "Japan",
+     "corrected": "Central Honshu, Japan (Tanabatake, Chino, Nagano prefecture)"
+    },
+    "description": {
+     "original": "Dogu figurines with goggle eyes guard Jomon homes — Japan's first sculpture.",
+     "corrected": "Middle Jomon villagers make clay figurines called dogu, such as the Jomon Venus of Tanabatake; what dogu were for, and why many were broken, is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Clay Woman at Tanabatake",
+  "fit": "minor",
+  "notes": "Goggle-eyed dogu are Final Jomon (about 1000 to 400 BCE), not about 3000 BCE; reframed on Middle Jomon figures such as the Jomon Venus of Tanabatake. 'Japan's first sculpture' wrong: Incipient Jomon figurines are much older. 'Guard Jomon homes' hedged; purpose debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Published height and date of the Tanabatake Jomon Venus"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a potter in a mountain village shaping a clay woman with wide hips for a young mother's lying-in; the goggle-eyed figure of a much later period removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 b5b7a9b1b568a5e68e6354c896523cfabd352e87984974ec2a713efc24b2bb1c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3e607ee7e80525d21842672c834c23e57a62903d7ab756742096c46120a9f82a",
+  "reviewed": "2026-12-14"
+ },
+ "0411": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Northern Gold",
+     "corrected": "Amber from the Lagoon"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3000 to 2000 BCE (later Neolithic Baltic amber working, dating of the Juodkrante figures uncertain; amber reaches Mycenae about 1600 BCE)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "The south-eastern Baltic coast (Curonian Lagoon, Lithuania, and the Sambian peninsula)"
+    },
+    "description": {
+     "original": "Baltic amber travels south to the Mediterranean — sunlight trapped in resin, traded for bronze.",
+     "corrected": "Neolithic people of the south-eastern Baltic gather and carve amber into beads and figures, as the Juodkrante treasure shows; amber reaches the Mediterranean much later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Amber from the Lagoon",
+  "fit": "misfit",
+  "notes": "Misfit as written: Baltic amber reaching the Mediterranean 'traded for bronze' about 3000 BCE is far too early; amber reaches Mycenae about 1600 BCE. Reframed on Neolithic amber working on the Baltic (Juodkrante treasure, roughly third millennium BCE, dating uncertain). Title 'The Northern Gold' changed. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Current dating of the Juodkrante amber figures"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a family combing the shore after an autumn storm for amber and carving a little figure and beads by the fire; the Mediterranean trade for bronze removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 e912cab6cad0456b6b63434221e9151786bcaf213ae6a861faf598c8166d74c4); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2a5a7d294df2943a7eb12c8047855878d0c903b09b045b281a3b2faf1b91be4c",
+  "reviewed": "2026-12-14"
+ },
+ "0412": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Gold in the Southern Nile",
+     "corrected": "Gold of the Eastern Desert"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 4000 to 3000 BCE (gold in Naqada graves; organised Eastern Desert mining's start debated)"
+    },
+    "region": {
+     "original": "Africa",
+     "corrected": "The Eastern Desert of Egypt and Lower Nubia (Naqada, Qustul and the Wadi Hammamat routes)"
+    },
+    "description": {
+     "original": "Gold is worked in the river's southern reaches — Africa's metal age stirs.",
+     "corrected": "Egyptians and Nubians win gold from the Eastern Desert from Predynastic times, and Naqada, called Nubt, grows rich on it; when organised mining began is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Gold of the Eastern Desert",
+  "fit": "minor",
+  "notes": "'Africa's metal age stirs' misleading: Egypt is in Africa and already used copper and gold; reframed on early Egyptian and Nubian gold. Early gold use firm; organised mining's start debated; Nubia's name from nub uncertain. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Earliest dated gold workings in the Eastern Desert"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a desert gold washer crushing white quartz on a stone and washing the dust in a bowl at a cistern, the gold carried west to the river town; the 'metal age stirs' slogan removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 d360d464a8560e6c09f0741d851f168cc258a7edbf02d5c085e02fbe66b6d058); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0afc260436eaefede230e69224e3adc948e4fe88e78d07ab0e624eb2a5a3ab67",
+  "reviewed": "2026-12-14"
+ },
+ "0413": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Fired Brick",
+     "corrected": "The Kiln and the Drain"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 2600 to 1900 BCE (Mature Harappan standard baked brick; Early Harappan use more limited)"
+    },
+    "region": {
+     "original": "The Indus",
+     "corrected": "The Indus valley, Pakistan and north-western India (Harappa and Mohenjo-daro)"
+    },
+    "description": {
+     "original": "Kiln-baked bricks build watertight drains — the Indus cities' quiet secret.",
+     "corrected": "Indus builders bake standard bricks of about one to two to four proportion for wells, baths and covered drains in cities such as Harappa and Mohenjo-daro."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Kiln and the Drain",
+  "fit": "minor",
+  "notes": "Date: the standard baked brick belongs to the Mature Harappan phase (about 2600 to 1900 BCE), not c. 3,000 BCE. 'Quiet secret' removed. Well numbers hedged as an estimate (several hundred, Jansen). Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Out of order: the new date falls after neighbouring entries; list order unchanged. Related: 0399 town plan.",
+  "check": [
+   "Published estimate of the number of wells at Mohenjo-daro"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a brick-maker pressing clay into the standard mould and stacking the kiln with bricks for wells and drains; the 'quiet secret' slogan removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 15a1b77b46f8a31e2c738d5bcba55973abca96e7fe122adf32a871dc53b0f06a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4db110f74c97d6f60911e9f9cdc3ee51ad7802800267fcf7018f15da28001f1a",
+  "reviewed": "2026-12-14"
+ },
+ "0414": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Color of Kings",
+     "corrected": "Shells for the Purple"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 1800 to 1000 BCE (earliest murex dye works in Minoan Crete about 1800 BCE; Levantine 'Tyrian' purple from about 1300 BCE)"
+    },
+    "region": {
+     "original": "The Levant",
+     "corrected": "Minoan Crete and its islands (Kouphonisi), later the Levantine coast (Sarepta, Ugarit, Tyre, Sidon)"
+    },
+    "description": {
+     "original": "Sea snails yield Tyrian purple dye — the most precious color on earth is born on the shore.",
+     "corrected": "Dyers crush murex sea snails for purple, first securely in Minoan Crete about 1800 BCE and later in the Levant, where it became Tyrian purple, the colour of kings."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Shells for the Purple",
+  "fit": "misfit",
+  "notes": "Misfit as dated: no evidence for Levantine purple about 3000 BCE. Earliest secure murex dye works are Minoan (about 1800 BCE); Levantine 'Tyrian' purple from about 1300 BCE; Timna purple textiles about 1000 BCE. Poem moved to Minoan Crete. Traveller narrator removed. YAML pass: title, date, region, short description. Out of order: the new date falls far after neighbouring entries; list order unchanged.",
+  "check": [
+   "Earliest secure murex dye-production site in the Aegean",
+   "Date of the Kouphonisi shell deposits"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a dye worker on a small island off Crete cracking murex shells, the vats stinking, the cloth coming out green and turning purple in the sun; the Levantine 3000 BCE setting removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 91a2ff1bb0c29d6848b29bf3be06181a11f46aac0fd9944c091192ef295f1028); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ba4443022277315235ecc6bd9a94f0e04a92c58777e7f5a8fb2bb3f3561f7a3f",
+  "reviewed": "2026-12-14"
+ },
+ "0415": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Mummies",
+     "corrected": "Linen and Resin at Gebelein"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3700 to 3500 BCE (Gebelein embalming; resin-soaked wrappings from about 4300 BCE; natron drying and organ removal about 2600 BCE)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Upper and Middle Egypt (Gebelein, Badari and Mostagedda)"
+    },
+    "description": {
+     "original": "Bodies are preserved with salt and resin — death is given a second body.",
+     "corrected": "Predynastic Egyptians wrap their dead in linen soaked with oils, fats and resin, beginning embalming over a thousand years before the Old Kingdom; Chile's Chinchorro mummies are older still."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Linen and Resin at Gebelein",
+  "fit": "minor",
+  "notes": "'First mummies' wrong for the world: Chinchorro mummies in Chile date from about 5000 BCE. 'Salt and resin' corrected: Predynastic balms were oils, fats, gums and conifer resin; natron drying and organ removal came later (about 2600 BCE). Date annotated to about 3700 to 3500 BCE for Gebelein. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman wrapping her brother in linen dipped in warm oil, fat and pine resin before laying him in the sand; the 'second body' slogan and the salt claim corrected. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 7539312a4788e5da699753ab9275a5136b3b18bd7a80d93c1e9e192a2ee06636); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "74ead9d4d3a62fe2cd72bcba69ef89cd91e2ed91cda9475d3cd0b4a0398027d9",
+  "reviewed": "2026-12-14"
+ },
+ "0416": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Cloth of the Americas",
+     "corrected": "The Blue Thread at Huaca Prieta"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 4000 to 3000 BCE (Huaca Prieta twined cotton, indigo about 4000 BCE; heddle-loom weaving later, debated)"
+    },
+    "region": {
+     "original": "The Andes",
+     "corrected": "Huaca Prieta, Chicama valley, north coast of Peru"
+    },
+    "description": {
+     "original": "Cotton is woven on backstrap looms — the Americas dress themselves.",
+     "corrected": "Preceramic people at Huaca Prieta twine cotton cloth by hand and dye some of it with indigo about 4000 BCE, the oldest known indigo; loom weaving came later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Blue Thread at Huaca Prieta",
+  "fit": "minor",
+  "notes": "'Cotton woven on backstrap looms' about 3000 BCE uncertain: Huaca Prieta preceramic cloth is twined and looped by hand; heddle-loom weaving generally placed after about 1800 BCE. Indigo-dyed cotton about 4000 BCE (Splitstoser and others 2016) added. 'The Americas dress themselves' slogan removed. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0400 also concerns Huaca Prieta cotton.",
+  "check": [
+   "Earliest securely dated heddle-loom textile in Peru"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman twining cotton cords by hand, some dyed blue from the leaf-pot, so a crab appears hidden in the pattern; the backstrap loom anachronism removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 b085bd656616f2a185a389d2c535bf99648988d217fe6073fc7d480bd865a0d3); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "38a383d6ed591a673b94bf6b54124948b590981160902b22ff244e6b37616fad",
+  "reviewed": "2026-12-14"
+ },
+ "0417": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Silk Villages",
+     "corrected": "The Ribbons of Qianshanyang"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 2700 BCE (Qianshanyang silk, Liangzhu culture; dating debated; older silk at Qingtaicun about 3500 BCE)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Qianshanyang, near Huzhou, Zhejiang, lower Yangtze region, China"
+    },
+    "description": {
+     "original": "Silk-making villages multiply along the Yellow River — the thread becomes an industry.",
+     "corrected": "Liangzhu households reel silk and weave cloth and ribbons, found in a basket at Qianshanyang and dated about 2700 BCE, among China's oldest woven silks."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Ribbons of Qianshanyang",
+  "fit": "minor",
+  "notes": "'Silk-making villages multiplied along the Yellow River' corrected: the key third-millennium find, Qianshanyang about 2700 BCE (dating debated), is in the lower Yangtze. 'Industry' and 'name a road across Asia' moved to the description as later history. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0332 and 0355 cover earlier silk.",
+  "check": [
+   "Radiocarbon date of the Qianshanyang silk"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman feeding the worms, boiling cocoons and reeling the thread to weave a narrow ribbon; the Silk Road and industry slogans removed from the poem. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 ba1685035a98c39a49cc8a94b21d0727600d07f6191d524bf939494899a96396); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6b38a3541923f92baaf193661ade4ac0e4df9cb6be2f7c50ec424a76ffaee833",
+  "reviewed": "2026-12-14"
+ },
+ "0418": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Gold in Wessex",
+     "corrected": "The Archer's Gold"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 2380 to 2290 BCE (Amesbury Archer, the oldest gold in Britain; lunulae soon after; Wessex culture gold about 1900 to 1700 BCE)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Amesbury, near Stonehenge, Wiltshire, southern England"
+    },
+    "description": {
+     "original": "Gold ornaments appear in the chalk-down graves — the island's metal age begins.",
+     "corrected": "A Beaker-period metalworker from central Europe, the Amesbury Archer, is buried near Stonehenge about 2300 BCE with the oldest known gold in Britain."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Archer's Gold",
+  "fit": "misfit",
+  "notes": "Misfit as dated: no gold is known in Britain about 3000 BCE. The oldest gold is the Amesbury Archer's pair of ornaments, about 2380 to 2290 BCE; lunulae soon after; Wessex culture gold about 1900 to 1700 BCE. 'Hammered from Irish gold' corrected: lunula gold may be Cornish (Standish and others 2015). Poem rewritten in the voice of an imagined mourner; the Archer is given no invented words. Traveller narrator removed. YAML pass: title, date, region, short description. Out of order: the new date falls after neighbouring entries; list order unchanged.",
+  "check": [
+   "Whether the Archer's gold ornaments were worn in the hair"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in an imagined period voice: a mourner laying the stranger's gold ornaments, copper knives and stone tools beside him near the great stones; the lunula 'hammered from Irish gold' and the 3000 BCE date corrected. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 4a119768b4aa098aaebdff36584aae17402db94c4df62ce8425072595e2b0b3e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "32cfdae914a4be6bdf19d4f588b22f08b44ba478f780aab0811cddaeae0b86f6",
+  "reviewed": "2026-12-14"
+ },
+ "0419": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Drink of the Grass Sea",
+     "corrected": "Mare's Milk at Botai"
+    },
+    "date": {
+     "original": "c. 3,000 BCE",
+     "corrected": "c. 3500 to 3000 BCE (Botai mare's-milk residues, now debated; kumis first clearly described by Herodotus about 440 BCE)"
+    },
+    "region": {
+     "original": "The Steppe",
+     "corrected": "Botai, northern Kazakhstan (Eurasian steppe)"
+    },
+    "description": {
+     "original": "Fermented mare's milk becomes the steppe's drink — the herd provides the cup.",
+     "corrected": "Botai horse people of northern Kazakhstan may have milked mares about 3500 BCE, the possible beginning of kumis; whether Botai horses were domestic is now debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0380-0419 (Volume 1 redo, delegated run)"
+  },
+  "title": "Mare's Milk at Botai",
+  "fit": "minor",
+  "notes": "Botai mare's-milk residues (Outram and others 2009) are contested since the 2018 finding that Botai horses were ancestors of Przewalski's horses; kumis making as such is first clearly described by Herodotus (about 440 BCE) and medieval travellers. 'The herd gave everything' kept in spirit. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0374 covers Botai horses.",
+  "check": [
+   "Status of the Botai mare's-milk residue identification after 2018"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman milking a mare with the foal tied close, pouring the milk into a hide bag to sour and churning it with a stick; the kumis claim hedged and the summary ending removed. Replaces the October 2026 overlay poem in revised-1-17.json (SHA-256 4f3e876572c81e60cd672480e0b21dcdf6b2f388f0b2e9812b9cbee37fbc5763); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "92894f4526d933aea1a8c07db20d412bc49e9b3100963f3ba2d390b23cce28da",
+  "reviewed": "2026-12-14"
  }
 }
