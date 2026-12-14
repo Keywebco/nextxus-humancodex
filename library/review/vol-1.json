@@ -13412,5 +13412,1405 @@
   "poem_change": "Rewritten in a period voice: a Lagash farmer digging the boundary canal with the work gang while the men of Umma watch from across the plain; the invented royal inscription quote removed. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 6b7eee4c3047c40fea4168f2f9c43bf9c14cf6a6b1f6063ddcf0fc1bf7d886da); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "64f3ee8626f540ab16c1987589fb05bb29fc501c325820a5065fb7bc8293ed15",
   "reviewed": "2026-12-14"
+ },
+ "0460": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "A Signature in Stone",
+     "corrected": "The Seal of Many Cities"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3100 to 2750 BCE (city seal impressions from Jemdet Nasr, Ur and Uruk; cylinder seals invented about 3500 to 3300 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Jemdet Nasr, Ur and Uruk, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I watched a merchant roll his carved stone cylinder across wet clay, signing a jar of oil with the world's first signature.",
+     "corrected": "Cylinder seals naming groups of Sumerian cities are rolled on jar and door sealings from about 3100 BCE, a sign of cities cooperating, perhaps in a religious league."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Seal of Many Cities",
+  "fit": "minor",
+  "notes": "Original claimed the cylinder seal as the world's first signature in a market about 3000 BCE; cylinder seals were invented about 3500 to 3300 BCE (see 0384), were used mainly by officials and institutions, and are not a personal signature in the modern sense. Reframed on the city seals of about 3100 to 2750 BCE. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0384 The Little Stone Rolled in Clay (invention of cylinder seals).",
+  "check": [
+   "Exact list of city names on each city-seal group"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a storeroom keeper at Ur who opens a sealed door, reads the city names rolled across the clay, and reseals it for the goddess's grain; the 'first signature' claim is dropped and the collective city seal moved to the centre. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 145b721651d111c7b3cf25e817b192a505903cf7ad67aa53a98dfc870c7f9763); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "dc01dd631811d18836fa7e3416039c0b3999c9149f46613842b3a9005fba2ffd",
+  "reviewed": "2026-12-14"
+ },
+ "0461": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Tree of Life",
+     "corrected": "The Palm Climber's Song"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3000 BCE (date palms grown in Sumer; date stones at Eridu and Dalma Island from about 5000 BCE; domestication date debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I walked the date-palm groves at harvest, where men climbed with ropes and baskets came down heavy enough to feed a city for months.",
+     "corrected": "Sumerian growers tend date palms along the canals, pollinating them by hand; dates, syrup, fibre and shade make the palm one of the south's great resources."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Palm Climber's Song",
+  "fit": "minor",
+  "notes": "Original had palms planted in vast rows 'to the horizon' and farmers calling the palm 'the tree of life'; the phrase is modern and the scale of early orchards is uncertain. Traveller narrator removed. Hand pollination and multiple uses added. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "When hand pollination is first securely attested in Mesopotamia"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a palm climber with his rope loop who pollinates in spring and cuts the bunches in autumn, while beans and onions grow in the shade; the modern 'tree of life' phrase is removed. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 e23102cf1397449a9469ac54b9b3999dacebd505290c118882e5d30bcd4e5abd); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "d5d4417895d36f2e7ef598baec1d9b726a82aafe7ed60b106afc121f3d321104",
+  "reviewed": "2026-12-14"
+ },
+ "0462": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Sails",
+     "corrected": "The North Wind Takes the Linen"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3300 to 3100 BCE (oldest generally accepted sail image, a Naqada pot; earlier Gulf evidence debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Nile Valley, Upper Egypt"
+    },
+    "description": {
+     "original": "I stood on deck when the first square linen sail filled with the north wind and carried us upstream against the Nile's current.",
+     "corrected": "Late Predynastic Egyptians fit square sails to their boats, using the north wind to travel upstream against the Nile's current, one of the earliest uses of sail."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The North Wind Takes the Linen",
+  "fit": "minor",
+  "notes": "Original had a single 'first season' with boats rowed upstream 'for a thousand years' before, a weeping captain, and every sail on earth descended from Egyptian linen; the place of the first sail is debated (Gulf evidence older) and the scene invented. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0381 Hauling Against the River (sails in Mesopotamia), 0396 Granite on the River, 0348 Reed, Pitch and Wind.",
+  "check": [
+   "Exact catalogue number of the British Museum sail pot"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a boatman who has rowed and towed upstream all his life, now raising a square sail and feeling the north wind carry the boat south; the claim that every sail descends from Egypt is dropped. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 d86d0476041e7b042cae54715f0e1d8b9adec246e70d0b7c74b2081b8f9d6e2f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f9728bd6bfe81a502a9c950b9ede1b031d7b68736275184f51718430b2c3691a",
+  "reviewed": "2026-12-14"
+ },
+ "0463": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Coiled Serpent",
+     "corrected": "The Coiled Board"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3200 to 2200 BCE (mehen boards from the late Predynastic period to the end of the Old Kingdom; Hesy tomb painting about 2650 BCE)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Memphis region and Abydos, Egypt"
+    },
+    "description": {
+     "original": "I played Mehen in a Theban courtyard, racing my pieces around the coiled serpent's body while my opponent prayed to the sun.",
+     "corrected": "Early Egyptians play mehen, a game on a round board shaped like a coiled snake; its rules are lost, and it later reached Cyprus."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Coiled Board",
+  "fit": "minor",
+  "notes": "Original set the game at Thebes, a minor town about 3000 BCE, and had a player praying to the sun with the snake as 'time' and 'the year'; that symbolism is modern or later. Setting moved to the Memphis region. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0455 Thirty Squares (senet).",
+  "check": [
+   "Number of surviving mehen boards from Egypt"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a boy and his sister racing lion pieces round a coiled stone board while their mother warns them about real snakes; the modern 'snake is time' symbolism moved to the description. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 ae1e20d86c186a613ed2d990bd809a8c48a4ab1933291b5ae7e4334b4a973658); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f7b66435fcef1a4b73cfda5ee5fc3ddad6aecf01e73dcc1e941212b3b12f0480",
+  "reviewed": "2026-12-14"
+ },
+ "0464": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Eyes Lined with Kohl",
+     "corrected": "Green Stone, Black Stone"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3500 to 2500 BCE (malachite eye paint from the Predynastic period, galena increasingly common; synthetic lead compounds attested by about 2000 BCE)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Nile Valley, Egypt"
+    },
+    "description": {
+     "original": "I watched a girl line her eyes with ground galena before a bronze mirror — beauty, medicine, and prayer in one black stroke.",
+     "corrected": "Egyptians grind malachite and galena into eye paint for beauty, protection and health; later cosmetics show deliberate chemistry by about 2000 BCE."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Green Stone, Black Stone",
+  "fit": "minor",
+  "notes": "Original had a bronze mirror about 3000 BCE (mirrors then were copper; bronze later) and presented the medical and divine benefits as settled. Traveller narrator removed. Malachite added, galena dating and synthetic-chemistry evidence hedged. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Earliest securely dated synthetic lead chlorides in Egyptian cosmetics"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman grinding malachite and galena on her slate palette and painting her own and her son's eyes against the glare and the flies; the copper mirror replaces the anachronistic bronze one. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 ae8ecc5bef9272188b0d8d8865ecc8ded63d5c86eb9735b6f2e3c5f6c8e066d9); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "335f6b52e71ef6923a81ee8c690140e576d4e4b6f071bd8ac77021d033514ca0",
+  "reviewed": "2026-12-14"
+ },
+ "0465": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Fishing City",
+     "corrected": "Nets Below the Mound"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3000 to 2500 BCE (Aspero platform mounds, Late Preceramic, by radiocarbon)"
+    },
+    "region": {
+     "original": "Peru",
+     "corrected": "Aspero, Supe valley coast, Peru"
+    },
+    "description": {
+     "original": "I walked the mounds of Aspero with fishermen whose anchovy harvests built temples — a city raised on nets, not plows.",
+     "corrected": "Fishing people at Aspero on the Peruvian coast build early platform mounds, trading sea food for inland cotton, at the heart of the maritime-origins debate."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Nets Below the Mound",
+  "fit": "minor",
+  "notes": "Original said Aspero was built on fish 'while the rest of the world farmed', framed the city as having 'no wheat, no barley, no plow' and 'temples out of fish'. Andean farming never used wheat, barley or the plough; Aspero's people also traded for cotton and gourds grown inland. Maritime hypothesis debate added. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0400 Nets of Cotton, Fish for the Valley.",
+  "check": [
+   "Number of figurines in the Huaca de los Idolos offering"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a fisherman who has dried anchovies all season and now carries stones in a net bag up the mound, where the people bury the old room and its offerings; the 'built on fish alone' claim is softened to sea and inland fields together. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 8460f1f941682e39686aa86653c98ae09cb75c819d812a83ede88f04b7a6d9e6); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f41efa5090d89a187d2fa6358e78998d53773763e239a2e831bcc819131c96ac",
+  "reviewed": "2026-12-14"
+ },
+ "0466": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First Ditch",
+     "corrected": "Ashes in the Chalk Ring"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3000 to 2500 BCE (cremation burials at Stonehenge, by radiocarbon; first earthwork about 3000 BCE)"
+    },
+    "region": {
+     "original": "Britain",
+     "corrected": "Stonehenge, Salisbury Plain, Wiltshire, England"
+    },
+    "description": {
+     "original": "I stood inside the great circular ditch on Salisbury Plain — the first sacred mark on the ground that would become Stonehenge.",
+     "corrected": "People bury cremated dead in and around the first Stonehenge for five centuries; isotopes suggest some came from west Wales, home of the bluestones."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Ashes in the Chalk Ring",
+  "fit": "minor",
+  "notes": "Original repeated the first-ditch topic of 0388 and said 'no one knows' what was done there; the cremation burials, dated about 3000 to 2500 BCE, are firm evidence of one use. Reframed on the Aubrey Hole burials and the 2018 strontium study. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0388 The Ring in the Chalk, 0398 The Bluestone on the Sledge.",
+  "check": [
+   "Minimum number of individuals in the Aubrey Hole 7 deposit"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman from the west who has carried her brother's cremated bones across the land to bury them in the chalk ring among standing stones from her own hills; the 'first sacred mark' framing moved to the description. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 3c7881fb384bb81516eed1ea8a49b9778d9780943b93b5fa5cbeddfd7553d245); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4b2e24cd8d6bb3a36ff02984decac249128771f5583cf47298d69b926002959c",
+  "reviewed": "2026-12-14"
+ },
+ "0467": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Dams of Liangzhu",
+     "corrected": "The Grass Bags of the High Dam"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3200 to 2800 BCE (Liangzhu dams, radiocarbon, Liu et al. 2017)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Liangzhu, near Hangzhou, Zhejiang, China"
+    },
+    "description": {
+     "original": "I walked the earthen dams of Liangzhu in the rain and watched them tame the flood, holding the rivers to the farmers' measure.",
+     "corrected": "The Liangzhu people build eleven earthen dams and a long levee above their city, one of the world's oldest large water-control systems; its purpose is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Grass Bags of the High Dam",
+  "fit": "minor",
+  "notes": "Original had 'kings' wearing jade and dams 'letting water out by measure' to farmers' fields, presenting irrigation as the settled purpose; the purpose is debated (flood control, transport, irrigation), and no king's name or title is known. Dates of 3200 to 2800 BCE from the 2017 study added. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0395 The Cong in the Sand, 0533 The Jade Kingdom.",
+  "check": [
+   "Purpose of the dams (flood control, transport, irrigation)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a labourer wrapping mud in reed grass, passing the bundles hand to hand and packing the high dam, under the orders of jade-wearing lords; the claim of a measured irrigation release is moved to the debate. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 e5cef01b68ea14357068bfe63a5f528ef46e44b5563814b05fb65c00ff89b751); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "dcb680edf52eb0e13c4c8888c877ed1ba9e69c1a4bc0b5e19af4ff24db356b59",
+  "reviewed": "2026-12-14"
+ },
+ "0468": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Queen Who Ruled Alone",
+     "corrected": "The King's Mother Holds the Seal"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 2950 BCE (Merneith, First Dynasty; regent for Den or ruler in her own right is debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Abydos and Memphis, Egypt"
+    },
+    "description": {
+     "original": "I saw Merneith's name standing alone in Egypt's king list and her seal on the palace decrees — a queen who ruled in her own right.",
+     "corrected": "Merneith, the king's mother, is buried among the First Dynasty kings at Abydos; many think she governed for her young son Den."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The King's Mother Holds the Seal",
+  "fit": "misfit",
+  "notes": "Original claimed Merneith's name 'stands alone in the king list', 'not as a wife, not as a regent', and that the list says 'she ruled'; the only early list, the Den seal impression, names her 'king's mother', and many scholars think she was regent for Den. Reframed with both views. The narrator's 'I was there' removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Whether Merneith appears in the Qa'a seal list (she is reported absent)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a scribe of the palace who rolls the seal of the king's mother on jar stoppers while the boy king is learning to hold the mace; the claim that she ruled 'not as a regent' is replaced by the debated record. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 24a01793844ec73880b066d389d0b75806a985da5a41fc28d9c858053f58d84c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "87507937a28b8d7dd42dee49af0bc609f5281bb77127b08a26b021f9ab25d654",
+  "reviewed": "2026-12-14"
+ },
+ "0469": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The City Spreads Its Net",
+     "corrected": "The Southern Town on the Far River"
+    },
+    "date": {
+     "original": "c. 3000 BCE",
+     "corrected": "c. 3600 to 3100 BCE (Late Uruk expansion; ended about 3100 BCE; exact chronology debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Habuba Kabira and Jebel Aruda (Syria), Hacinebi (Turkey) and Godin Tepe (Iran)"
+    },
+    "description": {
+     "original": "I followed Uruk's merchants from Syria to the Iranian highlands, finding little colony outposts of the great city planted a thousand miles from home.",
+     "corrected": "Southern Mesopotamian colonists build Uruk-style towns far up the Euphrates and in Iran; whether this was trade, migration or control is still debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Southern Town on the Far River",
+  "fit": "misfit",
+  "notes": "Original dated the Uruk colonies to about 3000 BCE and had them 'a thousand miles' from home; the expansion is Late Uruk, about 3600 to 3100 BCE, and ended about 3100 BCE; Habuba Kabira is roughly eight hundred to a thousand kilometres up the river from Uruk. The 'merchants' framing is one view among several. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Out of order: the corrected date is earlier than neighbouring entries.",
+  "check": [
+   "Size of Habuba Kabira South (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a southern potter in a walled colony on the upper Euphrates making the bowls of home while timber and copper go downriver; the single 'merchant' framing is widened to colonists living among locals. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 0e4ca59380dd5e9d79ba7fecc7076946d5cc48dac3bc5662cfda8bbca675827a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "015b872bb68fb88f865761116d86612ee2edc16ae0675fa4f1d52471fd98442c",
+  "reviewed": "2026-12-14"
+ },
+ "0470": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Ledger of Barley",
+     "corrected": "Barley, Thirty-Seven Months"
+    },
+    "date": {
+     "original": "c. 2950 BCE",
+     "corrected": "c. 3200 to 3000 BCE (Uruk III proto-cuneiform tablets naming Kushim)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Uruk, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I sat beside a temple clerk as he tallied the day's barley rations for hundreds of workers, line by patient line.",
+     "corrected": "Early clay tablets from Uruk record barley and beer accounts signed KU.SHIM, possibly the earliest known name of a person, or of an office."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Barley, Thirty-Seven Months",
+  "fit": "minor",
+  "notes": "Original had a clerk tallying daily rations 'line by patient line' about 2950 BCE; proto-cuneiform tablets do not record continuous text and the best-known barley accounts are Uruk III, about 3200 to 3000 BCE. Reframed on the Kushim tablets, with the corrected reading 28,086. No invented words given to Kushim, whose identity is unknown. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0403 The Bowl with the Bevelled Rim, 0454 Sixty in the Clerk's Hand.",
+  "check": [
+   "Whether KU.SHIM is a personal name or a title"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a young scribe in the storehouse who presses the number signs for barley and the sign for thirty-seven months, then the two signs that may be a name or an office; Kushim himself is not given words. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 25024f8b386da7d86956d5a87e29f249f4f3d2d6ccc01833e2c5b4402d734614); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "3bc604ba148ea6927b3d808e7864113ed0af43b0be51f409898d6ec50f962069",
+  "reviewed": "2026-12-14"
+ },
+ "0471": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Three Hundred Sixty-Five Days",
+     "corrected": "The Star Before the Flood"
+    },
+    "date": {
+     "original": "c. 2900 BCE",
+     "corrected": "c. 3000 to 2500 BCE (365-day civil calendar clearly attested by the Old Kingdom; its origin debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Nile Valley, Egypt"
+    },
+    "description": {
+     "original": "I stood on the temple roof at dawn when Sirius rose and the priests fixed the year at 365 days — flood, sowing, and harvest in their seasons.",
+     "corrected": "Egyptians keep a 365-day calendar of twelve thirty-day months and five extra days, watching the dawn rising of Sirius before the Nile flood."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Star Before the Flood",
+  "fit": "minor",
+  "notes": "Original had priests on a temple roof 'fixing' the year at 365 days on one dawn about 2900 BCE; the origin of the calendar is debated and not known to have been fixed in a single moment, and the Djer label's reading is disputed. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0405 The Year Named for the Flood, 0432 The Watch for the Crescent at Uruk.",
+  "check": [
+   "Earliest certain attestation of the five epagomenal days"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a temple watcher who waits on the roof before dawn for Sopdet, while the scribes count the months and the five extra days; the single 'fixing' moment is removed. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 8f5b5a9f74d26ff53c7fe181a19575512d355368b83f5927e0f81b86cf1b3425); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6c071c2781de3e5a382020f36fed37325531b9611f6fcc16af2f28014552e133",
+  "reviewed": "2026-12-14"
+ },
+ "0472": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Burned Towns",
+     "corrected": "The House Goes Home in Fire"
+    },
+    "date": {
+     "original": "c. 2900 BCE",
+     "corrected": "c. 4100 to 3600 BCE (Trypillia mega-sites, by radiocarbon; deliberate burning debated)"
+    },
+    "region": {
+     "original": "Ukraine",
+     "corrected": "Talianki, Maidanetske and Nebelivka, central Ukraine"
+    },
+    "description": {
+     "original": "I watched from a hillside as the people of a giant Trypillia town set fire to their own thousand houses — a deliberate ritual of renewal by flame.",
+     "corrected": "Trypillia people build vast ring-shaped settlements in Ukraine, and many houses are burnt hard, perhaps on purpose as a ritual end; the cause is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The House Goes Home in Fire",
+  "fit": "misfit",
+  "notes": "Original dated the burned towns to about 2900 BCE; the mega-sites and most house burning belong to about 4100 to 3600 BCE, and the culture was fading by 2900 BCE. Deliberate burning is one view; accidental fire and warfare are others. 'Thousand houses at once' removed, since the number standing at one time is debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Out of order: corrected date is far earlier than neighbouring entries.",
+  "check": [
+   "Population estimates for Talianki and Nebelivka"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman who carries out the pots and figures, packs straw and wood, and lights the old house so it can go home in fire; the 'whole town burned in one night' framing is removed. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 d780f671d8b0e1ddb50fb5590bd3dbd54df4cb6807eba074a64a45148fd174ef); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2d83ae3b41efebe7673438af11a31244909aa2628bca3c3dd452ae633b94ee09",
+  "reviewed": "2026-12-14"
+ },
+ "0473": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Houses for the Dead",
+     "corrected": "The Slab in the Roof"
+    },
+    "date": {
+     "original": "c. 2900 BCE",
+     "corrected": "c. 3200 to 2700 BCE (Helwan cemetery, late Predynastic to Second Dynasty)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Helwan, east bank of the Nile opposite Memphis, Egypt"
+    },
+    "description": {
+     "original": "I walked among the bench-shaped mudbrick tombs at Saqqara at dusk, each one stocked like a house for a courtier's eternal relocation.",
+     "corrected": "More than ten thousand early Egyptian tombs at Helwan hold officials, craftsmen and families, some with slab stelae showing the dead at an offering table."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Slab in the Roof",
+  "fit": "minor",
+  "notes": "Original had bench-shaped mud-brick tombs at Saqqara 'for courtiers', repeating 0440. Reframed on the Helwan cemetery, the burial ground of thousands of officials and their families, and its slab stelae. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0440 The Great Mastabas of North Saqqara.",
+  "check": [
+   "Total number of Helwan slab stelae found (reported about forty)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a carver who cuts a small stela of a seated woman before her table of loaves, to be set in the roof of her tomb; the 'courtier's relocation' framing is replaced by the ordinary dead of Helwan. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 da6418674b71b9ce7d05cc40c26f686b66dd60e238f11cd35f2844d5a4ea13f2); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "f75a3292224e9f8ac70ec1171b53dc59e196d8a512f5df93bde5afd73aa8beda",
+  "reviewed": "2026-12-14"
+ },
+ "0474": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The House of Heaven",
+     "corrected": "Ten Thousand Heads of Clay"
+    },
+    "date": {
+     "original": "c. 2900 BCE",
+     "corrected": "c. 3400 to 3100 BCE (Late Uruk cone mosaics in the Eanna precinct; building sequence debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Eanna precinct, Uruk, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I ran my hand over the Eanna precinct's walls at Uruk, glittering with thousands of colored clay cones set in patterns like a mosaic of fire.",
+     "corrected": "Builders at Uruk press thousands of coloured clay cones into the walls of the Eanna precinct, making patterns like woven matting."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Ten Thousand Heads of Clay",
+  "fit": "misfit",
+  "notes": "Original dated the cone mosaics to about 2900 BCE; they are Late Uruk, about 3400 to 3100 BCE. 'Mosaic of fire' and glittering effect softened. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0385 In the Shadow of Eanna, 0446 Uruk at Its Height. Out of order: the corrected date is earlier than neighbouring entries.",
+  "check": [
+   "Number of cones used in the Pillar Hall"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a worker pressing coloured cones into wet plaster on a half-column in Eanna, row after row, so the wall looks like a woven mat; the anachronistic date and 'fire' imagery are removed. Replaces the October 2026 overlay poem in revised-1-18.json (SHA-256 dbb684312aa6493105d02a344195b3ead9b161a4d259a6ecb98796b01d7074eb); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "9b844d50600928d04f48e6cb3cea33cd8438d6ce68798d57a8445e68bcd22cca",
+  "reviewed": "2026-12-14"
+ },
+ "0475": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Fire in the Wadi",
+     "corrected": "The Green Stone and the Wind"
+    },
+    "date": {
+     "original": "c. 2850 BCE",
+     "corrected": "c. 3000 to 2200 BCE (Early Bronze Age copper smelting at Faynan; Khirbat Hamra Ifdan about 2700 to 2200 BCE)"
+    },
+    "region": {
+     "original": "Levant",
+     "corrected": "Faynan, Wadi Arabah, southern Jordan"
+    },
+    "description": {
+     "original": "I stood downwind of the desert smelters and felt furnace heat on my face as gray ore came out glowing copper for the cities' tools and weapons.",
+     "corrected": "Early Bronze Age smelters in Faynan, Jordan, smelt green copper ores in wind-blown furnaces and cast ingots and tools for the towns of the southern Levant."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Green Stone and the Wind",
+  "fit": "minor",
+  "notes": "Original described 'gray ore' coming out as copper for 'the cities' weapons'; Faynan ores are green and blue copper minerals, and much of the output was ingots and tools. Place named (Faynan) and dated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0371 Green Stone from the Red Valley (Chalcolithic copper).",
+  "check": [
+   "Exact count of crucible and mould fragments at Khirbat Hamra Ifdan"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a smelter's daughter who carries charcoal and crushed green stone to a hillside furnace as the evening wind rises, and watches her father pour the copper into ingot moulds. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 be1a7ab5b68a817874483d76b221927d2b42aed96c0caf6028904a38b29e1b95); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "75b7bf7c433bc544ff2b0c0014818e554193e8efaaf7cb3f5f4c7aee778965db",
+  "reviewed": "2026-12-14"
+ },
+ "0476": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Battle-Axe People",
+     "corrected": "Four in One Grave"
+    },
+    "date": {
+     "original": "c. 2850 BCE",
+     "corrected": "c. 2600 BCE (Eulau Corded Ware burials; Corded Ware culture about 2900 to 2350 BCE)"
+    },
+    "region": {
+     "original": "Europe",
+     "corrected": "Eulau, Saxony-Anhalt, central Germany"
+    },
+    "description": {
+     "original": "I watched the Corded Ware migrants move west across Europe with their stone battle-axes, burying their dead alone under mounds as the continent changed its blood.",
+     "corrected": "At Eulau a Corded Ware family killed in a raid is buried together about 2600 BCE; DNA shows father, mother and two sons, the oldest known nuclear family."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Four in One Grave",
+  "fit": "minor",
+  "notes": "Original had Corded Ware migrants moving west 'as the continent changed its blood', which simplifies a debated process. Reframed on the Eulau family burials of about 2600 BCE. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0442 The Polished Axe in the Single Grave, 0456 Moving Out onto the Grass.",
+  "check": [
+   "Number of individuals with injuries at Eulau"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a survivor who lays out a father, mother and two sons face to face with their hands joined after a raid; the migration framing is moved to the description. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 a3a213564922b429bc546e165627d44fc451585496d022bf49207fc84f3eba5e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "99cd0aced1636ce1bed67340954d0ef4005d576a62781a7f3a66242e01f677de",
+  "reviewed": "2026-12-14"
+ },
+ "0477": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Fat Goddesses of Stone",
+     "corrected": "The Broad Ones in the Curved House"
+    },
+    "date": {
+     "original": "c. 2800 BCE",
+     "corrected": "c. 3150 to 2500 BCE (Tarxien phase of the Maltese temples, by radiocarbon)"
+    },
+    "region": {
+     "original": "Malta",
+     "corrected": "Tarxien, Hagar Qim and Hal Saflieni, Malta"
+    },
+    "description": {
+     "original": "I knelt in Malta's rock-carved temples before the broad-hipped stone goddesses, worshipped in curved chambers like a mother's embrace.",
+     "corrected": "Maltese temple builders carve broad stone figures and bury thousands in the Hal Saflieni Hypogeum; whether the figures are goddesses is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Broad Ones in the Curved House",
+  "fit": "minor",
+  "notes": "Original called the figures 'fat goddesses' and the chambers 'like a mother's embrace', presenting the goddess reading as fact; many figures are sexless and the meaning is debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0379 The Stones of Ggantija.",
+  "check": [
+   "Original height of the Tarxien colossal statue"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a woman who carries bread and a little clay figure through the curved stone chambers to the seated broad figure, without naming it a goddess; the goddess reading is moved to the debate. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 b065263dad5c8a6574d6994bd07c9afc3fd88f4f847bb9b37f7c38f54dc3aef1); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "226125120b4b0ec29575f442833c1ed6df7b609ef970769c2ef954fc9e73b08c",
+  "reviewed": "2026-12-14"
+ },
+ "0478": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Great Mound",
+     "corrected": "The Light at the Back of the House"
+    },
+    "date": {
+     "original": "c. 2800 BCE",
+     "corrected": "c. 2800 BCE (Maeshowe construction; estimates about 3000 to 2700 BCE)"
+    },
+    "region": {
+     "original": "Orkney",
+     "corrected": "Maeshowe, Mainland, Orkney, Scotland"
+    },
+    "description": {
+     "original": "I stood inside Maeshowe's stone chamber as the midwinter sun struck down the passage — a stone-and-earth machine built to promise the dead that light returns.",
+     "corrected": "Orkney's Neolithic people build Maeshowe, whose passage lets the setting sun around midwinter light the chamber's back wall."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Light at the Back of the House",
+  "fit": "minor",
+  "notes": "Original described the midwinter 'sun struck down the passage' as a 'promise'; at Maeshowe it is the setting sun, for some weeks around midwinter, and its meaning is inferred. Date given as about 2800 BCE with debate. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0390 The Light in the Roof-Box (Newgrange, sunrise).",
+  "check": [
+   "Exact date range of Maeshowe's construction"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a farmer who crawls down the low passage on midwinter evening and waits with the bones of the ancestors until the setting sun reaches the back wall. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 58d99fde19932cacbbe51f64beec7a8c64a7570addc1a5b56680d21c6ee67d7a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "59c56a288b799a9829834d0ebc6a03ef9a7da86d144e898338fbaf0377386275",
+  "reviewed": "2026-12-14"
+ },
+ "0479": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Silver of Sumer",
+     "corrected": "Plucking Time"
+    },
+    "date": {
+     "original": "c. 2800 BCE",
+     "corrected": "c. 2800 to 2350 BCE (Early Dynastic wool economy; Girsu records about 2400 BCE; shears only from about 1000 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Girsu and Lagash, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I stood in Sumer's shearing yards at spring shearing time, where a thousand sheep's wool became the white wealth whole cities lived by.",
+     "corrected": "Sumerian temple households pluck wool from moulting sheep and employ weavers in large workshops; wool and cloth are a great source of wealth."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Plucking Time",
+  "fit": "minor",
+  "notes": "Original described 'shearing yards' at 'spring shearing time'; shears were not used before the Iron Age, about 1000 BCE, and Bronze Age wool was plucked or combed. Traveller narrator removed. Girsu wool records and women weavers added. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0367 The Sheep We Did Not Eat.",
+  "check": [
+   "Number of weavers recorded in Early Dynastic Girsu"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a shepherd boy who plucks loose wool by hand from moulting sheep and carries it to the temple scribes, who weigh it for the weavers; the anachronistic shears are removed. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 227aa4197da0b3323d181be5209d823919b5eae6ae92ccaa538b75fbd77dd46f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "2f0b60b283e4c4c7d3e541b4c02f3bd359985b39d361a0bd8c1d364b653817fc",
+  "reviewed": "2026-12-14"
+ },
+ "0480": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Blue That Never Fades",
+     "corrected": "The Blue Baboon"
+    },
+    "date": {
+     "original": "c. 2800 BCE",
+     "corrected": "c. 3000 to 2800 BCE (First Dynasty faience temple offerings at Abydos, Elephantine and Hierakonpolis)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Abydos, Elephantine and Hierakonpolis, Egypt"
+    },
+    "description": {
+     "original": "I watched a craftsman fire a tiny faience hippopotamus blue-green as the Nile in flood — a color made from sand and fire that never fades.",
+     "corrected": "Early Egyptian worshippers leave small blue-green faience figures of baboons, frogs, children and boats at temples, offerings made from glazed quartz."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Blue Baboon",
+  "fit": "minor",
+  "notes": "Original had a craftsman firing 'a tiny faience hippopotamus' about 2800 BCE in the style of the famous blue hippos, which are Middle Kingdom, about 1900 BCE; and said the colour 'never fades', though faience glazes do weather. Reframed on Early Dynastic temple faience. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0380 The Blue Skin on the Bead.",
+  "check": [
+   "Total number of faience votives in the Abydos deposits"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a faience maker who shapes a baboon from wet quartz paste, fires it blue and sells it to a woman who will leave it for the god; the Middle Kingdom hippo is moved to the description. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 680fb95018044dd94e408e1506f2c65a8bbd6caf1438f52bf11ef6b90a6a79db); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "692dd9454c323f265a6e848f237d1300e03247dc4fa10c365f4dd547a2cb8807",
+  "reviewed": "2026-12-14"
+ },
+ "0481": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The God Owns the Fields",
+     "corrected": "The Field of the Goddess"
+    },
+    "date": {
+     "original": "c. 2800 BCE",
+     "corrected": "c. 2400 to 2350 BCE (Bau temple archive at Girsu; Urukagina's reforms about 2350 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Girsu, Lagash, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I read the temple tablets and saw it plain: every field, herd, and loaf belonged to the god, and the priests held the keys to all of it.",
+     "corrected": "Tablets from Girsu record the estate of the goddess Bau; once read as proof that temples owned all land, they now show a mix of temple, palace and private holdings."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Field of the Goddess",
+  "fit": "minor",
+  "notes": "Original said 'every field, herd and loaf belonged to the god' and that priests held 'the keys to all of it', presenting the old temple-state theory as fact; it was revised from the 1950s. The best evidence is Girsu, about 2400 BCE, not 2800 BCE. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Out of order: corrected date is later than neighbouring entries.",
+  "check": [
+   "Number of tablets in the Bau archive (about 1,700 commonly cited)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a farmer receiving his allotment from the goddess's steward and noticing that his neighbour's field belongs to the palace and another to a family; the claim that the god owned everything is replaced by the debate. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 c127945a812eb6adef6ae4e26685eb868a98101ad738d470daae62c7ec5a3b67); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1cfe81e8f37e3c931c3027962a3f4d52b7ceb7ab04e68c10b85ab0451e06b667",
+  "reviewed": "2026-12-14"
+ },
+ "0482": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Walled Mounds",
+     "corrected": "The Wall Around the Mound"
+    },
+    "date": {
+     "original": "c. 2750 BCE",
+     "corrected": "c. 2800 to 1900 BCE (Early Harappan wall about 2800 to 2600 BCE; Mature Harappan walls about 2600 to 1900 BCE)"
+    },
+    "region": {
+     "original": "Indus",
+     "corrected": "Harappa, Punjab, Pakistan"
+    },
+    "description": {
+     "original": "I walked Harappa's building sites as walls rose around the mounds — no palaces, no kings' names, just bricklayers raising a city that would outlast every boast.",
+     "corrected": "Harappa's people wall their growing town from about 2800 BCE and surround each mound with brick walls and gateways; why they built them is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wall Around the Mound",
+  "fit": "minor",
+  "notes": "Original said the walls were rising about 2750 BCE with 'no palaces, no kings' names' and the bricklayers' city 'outlasting every boast', presenting the egalitarian reading as settled; the Early Harappan wall is about 2800 to 2600 BCE and the political structure is debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0399 The Straight Streets of Mohenjo-daro, 0413 The Kiln and the Drain.",
+  "check": [
+   "Exact date of the earliest wall at Harappa"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a brickmaker who moulds bricks of the same size as everyone's and helps raise the wall around the mound as the river rises; the 'no kings' claim is moved to the debate. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 001dfe8e03bee2110de6936531ff53e422cc9d67af36f1b05ccc20fce1ee93e8); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "bbdc8f5975988182a5463d926c43f9ab4bc7e2627399828fcaed14a81353635b",
+  "reviewed": "2026-12-14"
+ },
+ "0483": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Temple of a Thousand Eyes",
+     "corrected": "The Eyes That Do Not Close"
+    },
+    "date": {
+     "original": "c. 2750 BCE",
+     "corrected": "c. 3700 to 3300 BCE (Tell Brak Eye Temple and eye idols; dates debated; Mallowan's date of 3000 BCE now thought too late)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Tell Brak (ancient Nagar), north-eastern Syria"
+    },
+    "description": {
+     "original": "I stood before hundreds of wide-eyed stone idols at Tell Brak, each one left behind so its owner could keep praying forever.",
+     "corrected": "At Tell Brak worshippers leave stone eye idols by the thousands in a temple; their date, number and meaning are still debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Eyes That Do Not Close",
+  "fit": "misfit",
+  "notes": "Original dated the Eye Temple to about 2750 BCE and spoke of 'hundreds' of idols; the idols and temple are fourth millennium BCE, probably about 3700 to 3300 BCE, and Mallowan reported hundreds whole and thousands of fragments. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Out of order: corrected date is earlier than neighbouring entries.",
+  "check": [
+   "Total number of eye idols found at Tell Brak"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a weaver who buys a little white stone figure with eyes, carries it to the temple and leaves it to watch the god for her sick son; the late date is corrected. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 5aab4b670ec95f81c5af7561a0081f83b743192d937ff628f6501aa61c236f02); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a47d50787803e6f32d715d393d28c337ef3e3eae05113a4488c13a7454b50ad4",
+  "reviewed": "2026-12-14"
+ },
+ "0484": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Stairway to the Sky",
+     "corrected": "A Staircase of Cut Stone"
+    },
+    "date": {
+     "original": "c. 2700 BCE",
+     "corrected": "c. 2670 to 2650 BCE (Djoser's Step Pyramid, Third Dynasty; exact dates debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Saqqara, near Memphis, Egypt"
+    },
+    "description": {
+     "original": "I watched Imhotep's work gangs stack six stone mastabas into the first pyramid, a two-hundred-foot staircase Djoser would climb to the gods.",
+     "corrected": "King Djoser is buried beneath the Step Pyramid at Saqqara, the first large building of cut stone, grown from a mastaba into six stages; Imhotep's role comes from tradition."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "A Staircase of Cut Stone",
+  "fit": "minor",
+  "notes": "Original had Imhotep's gangs 'stack six mastabas' into a two-hundred-foot staircase, presenting Imhotep's role and the staircase meaning as settled; the pyramid grew through several phases, Imhotep's role as architect comes from later tradition, and the staircase reading is from later texts. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0440 The Great Mastabas of North Saqqara.",
+  "check": [
+   "Exact phases of the Step Pyramid's construction"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a mason at Saqqara who sets limestone blocks on the fourth step and wonders at a tomb made of stone instead of brick; Imhotep is not given words. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 16e770e56216e9eeac172b21cd0ec493a0ec4c9a28483a95b0a4ef8a87500f2a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "1400c264f832695b8f9742ff0eadb6f19927532ae8860eec7aed68f2288f263f",
+  "reviewed": "2026-12-14"
+ },
+ "0485": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Wall of Uruk",
+     "corrected": "The Wall the Stories Give Gilgamesh"
+    },
+    "date": {
+     "original": "c. 2700 BCE",
+     "corrected": "c. 2800 to 2600 BCE (traditional reign of Gilgamesh, Early Dynastic period; his historicity is debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Uruk, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I walked Uruk's great wall from end to end — six miles of brick and nine hundred towers that no army ever climbed, only time.",
+     "corrected": "Later tradition credits Gilgamesh, a king of Uruk who may have lived about 2700 BCE, with building the city wall; the stories became the Epic of Gilgamesh."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Wall the Stories Give Gilgamesh",
+  "fit": "minor",
+  "notes": "Original described 'six miles of brick and nine hundred towers that no army ever climbed', repeating 0370, with figures and claims not supported (wall about nine kilometres, number of towers estimated, city fell in war more than once). Reframed on the Gilgamesh tradition and its historicity. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0370 The Wall of Uruk, 0446 Uruk at Its Height, 0450 Kingship Came Down to Kish.",
+  "check": [
+   "Number of towers on Uruk's wall (estimates vary)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an old storyteller, generations later, who walks the wall with his grandson and tells the Aga story and the Epic's invitation to look at the brickwork; the false 'no army ever climbed it' claim is removed. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 ad88c34dfab58e3a39828c564c9356c66a0059da723801cf6ea43214cbef235a); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0d5a4c29ced24f6b334ca691b9796d6398bd20333ea305cc3b73045f86f99c0f",
+  "reviewed": "2026-12-14"
+ },
+ "0486": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Eggshell Cups",
+     "corrected": "The Cup at the Funeral Feast"
+    },
+    "date": {
+     "original": "c. 2700 BCE",
+     "corrected": "c. 2400 to 2200 BCE (middle Longshan fermented-drink residues at Liangchengzhen; Longshan culture about 2600 to 2000 BCE)"
+    },
+    "region": {
+     "original": "China",
+     "corrected": "Liangchengzhen, Shandong, eastern China"
+    },
+    "description": {
+     "original": "I held a Longshan black cup to the sun and watched light shine through its eggshell-thin walls — mud made finer than a whisper.",
+     "corrected": "Longshan people of Liangchengzhen brew a fermented drink of rice, honey and fruit and pour it into thin black cups at feasts and funerals."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Cup at the Funeral Feast",
+  "fit": "minor",
+  "notes": "Original described holding the cup to the sun to see light through it, dated about 2700 BCE, repeating 0438's eggshell ware. Reframed on the Liangchengzhen fermented-drink residues and funeral feasting, about 2400 to 2200 BCE. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0438 The Fast Wheel at Chengziya.",
+  "check": [
+   "Exact fruit in the Liangchengzhen beverage (hawthorn or grape)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a young woman pouring the sweet fermented drink into thin black cups at her grandfather's funeral, then laying one cup in his grave; the 'light through the cup' image is softened. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 707b577f9d419a269052d72b6453dbe0b64d6e1dc2306bb1b6b988890dee8478); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b1dc1694c094221cb6a79289ed1f6d0e745eafd928cece08bedb4291ff0a6366",
+  "reviewed": "2026-12-14"
+ },
+ "0487": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Two Lands, One Crown",
+     "corrected": "Horus and Seth Together"
+    },
+    "date": {
+     "original": "c. 2700 BCE",
+     "corrected": "c. 2690 BCE (Khasekhemwy, end of the Second Dynasty; the double crown is first shown under Den, about 2950 BCE)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Hierakonpolis and Abydos, Egypt"
+    },
+    "description": {
+     "original": "I saw Khasekhemwy wear the double crown for the first time — the white of the south nested in the red of the north, two lands bound into one.",
+     "corrected": "Khasekhemwy, last king of the Second Dynasty, claims victory over the north and takes a name with both Horus and Seth, perhaps marking Egypt's reunion."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Horus and Seth Together",
+  "fit": "misfit",
+  "notes": "Original had Khasekhemwy wear the double crown 'for the first time'; the double crown is first shown under Den, about 2950 BCE, and his statues show the White Crown. Statue tallies and the civil-war debate added. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0391 The White Crown and the Red, 0393 The Palette of Narmer.",
+  "check": [
+   "Reading of the 'Besh' name on the statue bases"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a sculptor carving the twisted bodies of slain northerners and the great number on the statue base, and the new name with two gods above it; the false 'first double crown' claim is removed. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 d60289b1a5e76ed90377d96f921d04e1a5465071e28e7a7c0e99fc3a921e5a29); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "adce5820aa30c5005b984b4d1a8de916a5399ab4600b3e8b29089f760e25cb78",
+  "reviewed": "2026-12-14"
+ },
+ "0488": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Dam That Broke",
+     "corrected": "The Morning After the Wadi Ran"
+    },
+    "date": {
+     "original": "c. 2700 BCE",
+     "corrected": "c. 2700 to 2600 BCE (Sadd el-Kafara, early Old Kingdom; Third or Fourth Dynasty debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Wadi Garawi, near Helwan, Egypt"
+    },
+    "description": {
+     "original": "I stood in the wreckage the morning after the desert flood tore down Egypt's great unfinished dam, months of proud work undone in one night.",
+     "corrected": "Early Old Kingdom Egyptians spend years building a great dam in the Wadi Garawi, but a flash flood destroys it before it is finished."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Morning After the Wadi Ran",
+  "fit": "minor",
+  "notes": "Original described 'months of proud work undone in one night'; engineers estimate ten to twelve years of building. Original 'great unfinished dam' is right; size and purpose debate added. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0441 Banks Against the Spring Flood (Mesopotamian flood control).",
+  "check": [
+   "Exact construction time (engineers estimate ten to twelve years)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a worker who has spent years carrying rubble for the dam and wakes to find the middle torn away by the flood, with the limestone facing scattered down the valley. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 1db15db19579c0189a431b45b167b36bd273966ff931d56f4c4cd136079f032f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "813b2c2363088e625000be5393c1f1dcd64577f6013b406d513f64d1137c8866",
+  "reviewed": "2026-12-14"
+ },
+ "0489": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Turquoise and Copper",
+     "corrected": "Turquoise from the Valley of Caves"
+    },
+    "date": {
+     "original": "c. 2700 BCE",
+     "corrected": "c. 2650 to 2500 BCE (Wadi Maghara turquoise mining from the Third Dynasty; Wadi el-Jarf harbour under Khufu)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Wadi Maghara, south-west Sinai, and Wadi el-Jarf, Egypt"
+    },
+    "description": {
+     "original": "I crossed the desert with an Egyptian expedition to Sinai's mines, sailing home with copper for the smiths and turquoise blue as a kingfisher's wing.",
+     "corrected": "Old Kingdom Egyptian expeditions cross the Gulf of Suez to mine turquoise in Sinai, carving reliefs of their kings on the cliffs above the mines."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Turquoise from the Valley of Caves",
+  "fit": "minor",
+  "notes": "Original had an expedition 'sailing home with copper for the smiths' about 2700 BCE, presenting copper as the main goal; the Wadi Maghara mines were chiefly for turquoise, and early Sinai copper mining is debated. Harbours and inscriptions added. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Scale of Old Kingdom copper mining in south Sinai"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an expedition scribe at the turquoise mines who records the stones, watches a carver cut the king's smiting relief on the cliff, and waits for the boats home; copper is mentioned only as rumour. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 c93f076055467a4d7cd3d0d8600412d33703b822174e73c6a5d08701b4245d41); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "a1c3036274b7c6254c7f08291012abf27e6f3936e88991605f7cf7644e5b39e2",
+  "reviewed": "2026-12-14"
+ },
+ "0490": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Rope Stretchers",
+     "corrected": "The Cord After the Flood"
+    },
+    "date": {
+     "original": "c. 2700 BCE",
+     "corrected": "c. 2700 to 2200 BCE (Old Kingdom land measurement; extent of early cadastral survey debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Nile Valley, Egypt"
+    },
+    "description": {
+     "original": "I followed Egypt's rope-stretching surveyors as they remeasured the flood-wiped fields with knotted cords, giving geometry back to every farmer.",
+     "corrected": "Old Kingdom scribes measure fields with cords and cubits for taxes and boundaries; the Greek tale of 'rope-stretchers' inventing geometry came much later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Cord After the Flood",
+  "fit": "minor",
+  "notes": "Original said 'rope stretchers' gave 'geometry back to every farmer' about 2700 BCE; the term 'rope-stretchers' is Greek, Herodotus's origin story is late and simplified, and the extent of Old Kingdom cadastral survey is debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Earliest certain evidence of field re-survey after floods in the Old Kingdom"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a young scribe holding one end of the knotted cord while the surveyor re-measures a field and the farmer argues about the boundary stone; the Greek term and Herodotus's claim moved to the description. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 00a265567ca35dd21460eae58339f8403f730ed89fea274aa31a525a99577daf); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "4d068e1881ab8fd092177fa63aeec1dfceb20c5e4669696dd57a0f3b8c426b7d",
+  "reviewed": "2026-12-14"
+ },
+ "0491": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Keeping the Body",
+     "corrected": "The Four Rooms of the Chest"
+    },
+    "date": {
+     "original": "c. 2650 BCE",
+     "corrected": "c. 2600 BCE (canopic chest of Queen Hetepheres I, Fourth Dynasty; earliest secure evidence of organ removal)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Giza, Egypt"
+    },
+    "description": {
+     "original": "I watched Egypt's embalmers learn their art in the workshop dark — salt, linen, and seventy patient days to keep a person for eternity.",
+     "corrected": "The canopic chest of Queen Hetepheres I, mother of Khufu, holds her organs in natron, the earliest secure evidence that Egyptian embalmers removed organs."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Four Rooms of the Chest",
+  "fit": "minor",
+  "notes": "Original described embalmers learning their art with 'salt, linen, and seventy patient days' about 2650 BCE; the seventy-day process is from much later sources, and the earliest secure evidence of evisceration is Hetepheres's canopic chest about 2600 BCE. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0415 Linen and Resin at Gebelein.",
+  "check": [
+   "Contents of the dry fourth compartment of the canopic chest"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an embalmer's apprentice who lays the queen's linen-wrapped organs in natron in the four rooms of the alabaster chest; the late seventy-day schedule is removed. The queen is not given words. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 0b024dd1be2ec9303c85d9adfa796e1c270398c5efc946ffd546933b7404d293); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "33175a4460b04b6afe07ef80ef2205cbbd826f8a980ec3c38c6990464d2fdf82",
+  "reviewed": "2026-12-14"
+ },
+ "0492": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Death Pits of Ur",
+     "corrected": "Gold Leaves in the Pit"
+    },
+    "date": {
+     "original": "c. 2650 BCE",
+     "corrected": "c. 2600 to 2450 BCE (Royal Cemetery of Ur, Early Dynastic III; Great Death Pit PG 1237)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I stood at the edge of Ur's great death pit where the king's whole court lay down in gold and finery to follow him into the dark.",
+     "corrected": "In Ur's Great Death Pit seventy-four richly dressed attendants were buried together; CT scans suggest at least some were killed by blows to the head."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Gold Leaves in the Pit",
+  "fit": "minor",
+  "notes": "Original described 'the king's whole court' lying down to follow 'him'; the principal of PG 1237 is unknown and may not have been a king, and the 2011 CT study suggests violent death rather than peaceful poisoning. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0496, 0497 and 0498 (Royal Cemetery of Ur).",
+  "check": [
+   "Number of bodies in other death pits (PG 789 holds sixty-three)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a young palace woman dressing in gold leaves before going down the ramp into the pit, unsure of what will happen; the peaceful poison story is replaced by uncertainty. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 ee194e55786d867653971af4fefcae657e3c7b0e1366d06efb35cf4db1d04951); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "517ae9b8894cd64701e6450157fdbf03be47982608636254629e4bbb7aec27fd",
+  "reviewed": "2026-12-14"
+ },
+ "0493": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Quarries of Aswan",
+     "corrected": "The Hard Red Stone"
+    },
+    "date": {
+     "original": "c. 2650 BCE",
+     "corrected": "c. 2600 to 2500 BCE (Aswan granite in Fourth Dynasty monuments; Khufu's burial chamber)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Aswan, First Cataract of the Nile, Egypt"
+    },
+    "description": {
+     "original": "I watched Aswan's quarry gangs free a granite block with copper tools and pounding stones, cheering like it was a birth when the rock finally gave.",
+     "corrected": "Quarrymen at Aswan free granite with dolerite pounders and sand-fed copper saws for Fourth Dynasty monuments such as Khufu's burial chamber."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Hard Red Stone",
+  "fit": "minor",
+  "notes": "Original dated the work to about 2650 BCE and had a block freed 'with copper tools and pounding stones' to cheering 'like a birth'; copper alone cannot cut granite, and dolerite pounders and sand abrasive did the work; the large granite use is Fourth Dynasty, about 2600 to 2500 BCE. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0396 Granite on the River.",
+  "check": [
+   "Weight of the largest granite beams in Khufu's chamber"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a quarryman pounding a trench around a granite block with a dolerite ball, the copper saw singing in the sand nearby, and the barges waiting for the flood. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 777d89e7d5ba6dc4505c91084fdced2d11118918ece4df932356ed5d080a7e09); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "831acb8bf86e80c34ed9b487fb27fdba5b2a0642820534518c6ed0934f3a0e3f",
+  "reviewed": "2026-12-14"
+ },
+ "0494": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Pyramid That Changed Its Mind",
+     "corrected": "The Slope Is Changed"
+    },
+    "date": {
+     "original": "c. 2620 BCE",
+     "corrected": "c. 2600 BCE (Bent Pyramid of Sneferu, Fourth Dynasty; reasons for the angle change debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Dahshur, Egypt"
+    },
+    "description": {
+     "original": "I climbed the Bent Pyramid's change of angle with the foreman — the only pyramid honest enough to show where its builders lost their nerve.",
+     "corrected": "Sneferu's Bent Pyramid at Dahshur changes angle partway up, from about fifty-four to about forty-three degrees, probably because of cracks and settling; the reasons are debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Slope Is Changed",
+  "fit": "minor",
+  "notes": "Original said the Bent Pyramid was 'honest enough to show where its builders lost their nerve', presenting one reason as fact; the reasons are debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Exact height at which the angle changes (about forty-seven metres)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an overseer who sees cracks in the chambers and receives the order to lower the slope, and wonders what the king's gods will think; 'lost their nerve' is replaced by the debate. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 75857503aca7d23f685d636251f39d686a53bc9684bd980885a6589191e49f57); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "64047fabebaff2b050120d244efb9167eebec675537ad12eb15a2810edfd2cc2",
+  "reviewed": "2026-12-14"
+ },
+ "0495": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The First True Pyramid",
+     "corrected": "The White Skin on the Red Stone"
+    },
+    "date": {
+     "original": "c. 2620 BCE",
+     "corrected": "c. 2600 to 2580 BCE (Red Pyramid of Sneferu, Fourth Dynasty; order of Sneferu's pyramids debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Dahshur, Egypt"
+    },
+    "description": {
+     "original": "I stood at the base of the Red Pyramid at noon and watched the red limestone glow — the first true pyramid, smooth and perfect at last.",
+     "corrected": "Sneferu builds the Red Pyramid at Dahshur, generally regarded as the first true smooth-sided pyramid, once cased in white limestone over its red core."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The White Skin on the Red Stone",
+  "fit": "minor",
+  "notes": "Original described 'red limestone glowing' at noon on a 'smooth and perfect' pyramid; when finished it was cased in white Tura limestone, and the red core shows only because the casing was later removed. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description.",
+  "check": [
+   "Number of years recorded in the Red Pyramid builders' marks"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a casing mason setting the last white Tura stones over the reddish core, who knows the red will be hidden; the anachronistic glowing red surface is moved to the description. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 d2a5831b92cd46e740d855c195d5ec67affa39740354d0609a636837c574c84f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "11c9923cdf0ef5af06cde23a7b3a56bc2c9d1fa66e90cce9da03a1fb334ef503",
+  "reviewed": "2026-12-14"
+ },
+ "0496": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "War and Feast",
+     "corrected": "War on One Side, Feast on the Other"
+    },
+    "date": {
+     "original": "c. 2600 BCE",
+     "corrected": "c. 2600 to 2400 BCE (Standard of Ur, grave PG 779, Royal Cemetery of Ur)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I held the Standard of Ur in the workshop — war inlaid on one side, feasting on the other, the whole job of kingship in shell and lapis.",
+     "corrected": "The Standard of Ur, an inlaid box from a royal grave, shows war wagons and captives on one side and a royal banquet on the other; its use is unknown."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "War on One Side, Feast on the Other",
+  "fit": "minor",
+  "notes": "Original called the battle wagons 'chariots' and ended 'twenty-six centuries later, the job has not changed'; the vehicles are four-wheeled wagons drawn by equids, chariots came about 2000 BCE, and the Standard is some forty-six centuries old. Its function is unknown. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0492, 0497, 0498 (Royal Cemetery of Ur).",
+  "check": [
+   "Purpose of the object (standard, soundbox or box)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an inlayer cutting shell soldiers and banqueters and setting them in bitumen for the two sides of the box; the anachronistic chariots and the miscounted 'twenty-six centuries' are removed. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 444f7207cfb7a40b88d8d44592bcb1781279980b9a35026a3b14e12a66877f89); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0a9b608ba946878ce18b883cb6ca2937b4fbfe10fad37ddc101eedec25ff85be",
+  "reviewed": "2026-12-14"
+ },
+ "0497": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Queen in the Gold Headdress",
+     "corrected": "The Lady in Gold Leaves"
+    },
+    "date": {
+     "original": "c. 2600 BCE",
+     "corrected": "c. 2600 to 2450 BCE (Puabi's tomb, PG 800, Royal Cemetery of Ur; exact date debated)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I saw Queen Puabi before the earth closed over her — a golden garden of a headdress, lapis at her throat, dressed for the grandest journey.",
+     "corrected": "Puabi, a royal woman of Ur titled lady or queen, is buried in gold leaves and a bead cape with attendants; her exact status is debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Lady in Gold Leaves",
+  "fit": "minor",
+  "notes": "Original called Puabi 'queen' without hedging; her seal title nin can mean lady or queen, and her role is debated. Description says she 'lay in gold' among hands 'that loved her', which is unknowable. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0492, 0496, 0498 (Royal Cemetery of Ur).",
+  "check": [
+   "Number of attendants in the PG 800 pit"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: the handmaid who fastens the gold leaves, ribbons and comb in the lady's hair and lays the cape of beads over her; Puabi is not given words. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 4db75bb12df34f97a5e6c18ba2ad6e591309cce72ffe03c6b80c31576b4fa5fa); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "82183d389ba61583cc27ae6e2f6d4265c7e8ba4cc15be97d10a5a71a80b54225",
+  "reviewed": "2026-12-14"
+ },
+ "0498": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Music in the Tomb",
+     "corrected": "The Bull's Head Sings"
+    },
+    "date": {
+     "original": "c. 2600 BCE",
+     "corrected": "c. 2600 to 2450 BCE (lyres from the Royal Cemetery of Ur, graves PG 789, PG 800 and PG 1237)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I touched a golden bull-headed lyre before it went into the queen's tomb — buried so its music would play for her forever in the dark.",
+     "corrected": "Lyres with gold and silver bull's heads were buried with musicians in the royal graves at Ur, among the oldest surviving stringed instruments."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "The Bull's Head Sings",
+  "fit": "minor",
+  "notes": "Original had the narrator touch the lyre before it went into the queen's tomb, and called it 'the kindest thing the death pits hold', assuming the musician's purpose; lyres come from several graves, and the meaning of the musicians in the pits is debated. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0422 The Lyre Player on the Megiddo Stone, 0492, 0496, 0497 (Royal Cemetery of Ur).",
+  "check": [
+   "Exact number of lyres from the Royal Cemetery"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a lyre player tuning her bull-headed lyre before the funeral procession, then playing as she walks down into the pit; the claim of 'a concert with no end' is softened. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 75d7562a9b8f38bc17649de6e0a6191b135f8ce069c5932c2addc61fbb89f12f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "13b85a7847d6fc90d654fbec96ce13eb2889002a179de7645bb6fd85302f9d08",
+  "reviewed": "2026-12-14"
+ },
+ "0499": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Game of Twenty Squares",
+     "corrected": "Twenty Squares at the Gate"
+    },
+    "date": {
+     "original": "c. 2600 BCE",
+     "corrected": "c. 2600 to 2450 BCE (game boards from the Royal Cemetery of Ur; game played until the first millennium BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur, southern Mesopotamia (Iraq), and across the Near East"
+    },
+    "description": {
+     "original": "I played the Royal Game of Ur in a tavern, its shell-and-lapis board beautiful as treasure, its lost rules argued over like all old games.",
+     "corrected": "Royal and common players at Ur race pieces on a board of twenty squares, a game played across the Near East for millennia; Finkel reconstructed late rules."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-14",
+   "pass": "Batch 0460-0499 (Volume 1 redo, delegated run)"
+  },
+  "title": "Twenty Squares at the Gate",
+  "fit": "minor",
+  "notes": "Original had the narrator in an Ur tavern where 'nobody could tell all the rules', and spoke of 'colored stone' pieces and 'pyramid dice'; the pieces and dice are right, but the setting is invented and the rules were probably known at the time; Finkel's late rule set is from 177 BCE. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic note: 0455 Thirty Squares (senet).",
+  "check": [
+   "Number of game boards found in the Royal Cemetery"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: two palace guards playing on a board scratched into the gateway stone with pyramid dice, while the royal board of shell and lapis waits in the palace; the 'lost rules' theme is moved to the description. Replaces the October 2026 overlay poem in revised-1-19.json (SHA-256 656fb3c85292561b64b5db12665bb338ad9ddadd52798a6923e15b97fd2bd96f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e8d5d8699416cd256b5c63c51b9a98409ec8ec0fc1f38ce70ffc779be922bf9c",
+  "reviewed": "2026-12-14"
  }
 }
