@@ -17617,5 +17617,495 @@
   "poem_change": "Rewritten in a period voice: a wall-crew worker setting boards, spreading soil a hand deep, ramming in time with the crew's chant, moving the boards up, and laying pottery pipes under the gate; the 'still holding' ending is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 cd28e078a6006e4678f1c26e4e56e517ea2603a41f45901acbb78401681537d3); the original YAML poem's SHA-256 is logged as original_sha256.",
   "original_sha256": "de3f5e9c4434ab15fe4fbad95ebef8784c6279a8dec714316fecf0184193c30d",
   "reviewed": "2026-12-14"
+ },
+ "0580": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Thirty-Six Stars",
+     "corrected": "The Star Table Inside the Lid"
+    },
+    "date": {
+     "original": "c. 2100 BCE",
+     "corrected": "c. 2100 to 1900 BCE (diagonal star tables on coffin lids; Symons about 2150 to 1850 BCE, Zitman about 2050 to 1900 BCE)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Asyut, Middle Egypt (also Thebes, Gebelein and Aswan)"
+    },
+    "description": {
+     "original": "I lay on the temple roof as priests called the roll of thirty-six star-groups rising through the night — the sky as calendar and clock.",
+     "corrected": "Coffin lids from Asyut carry diagonal star tables: thirty-six columns for the ten-day weeks of the year, each naming the twelve decan stars that marked the hours of night."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Star Table Inside the Lid",
+  "fit": "minor",
+  "notes": "Original set priests on a temple roof calling the roll of the decans about 2100 BCE. No text of the period describes such a scene; the evidence for the decans at this date is the diagonal star tables on coffin lids, mostly from Asyut, dated about 2150 to 1850 BCE (Symons) or 2050 to 1900 BCE (Zitman). Reframed on a coffin painter copying the table. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0687 (The Star Clocks, dated c. 1495 BCE, also describes decans painted on a Theban coffin lid; coffin star tables are early Middle Kingdom, so 0687's date or framing needs a check in a later pass), 0471 (Sirius and the civil calendar).",
+  "check": [
+   "Exact count of known diagonal star tables (Symons lists twenty-one specimens: twenty coffin lids and the Osireion ceiling)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a painter at Asyut copying an old star table into a coffin lid, painting Nut, Sah and Sopdet in the central band, told to copy the table even where it no longer matches the sky; the 'even eternity needed a schedule' ending is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 57bc60e4eca30133b94873efa71f2831c6920ce1c5478f175c4deacc302f918d); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "b479b618e0c436df1caa79632dc5fc1d1d0f00e06d01a4ffbd40b364d325f837",
+  "reviewed": "2026-12-15"
+ },
+ "0581": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The King Weds the Goddess",
+     "corrected": "The Bed Made Ready for Inanna"
+    },
+    "date": {
+     "original": "c. 2100 BCE",
+     "corrected": "c. 2094 to 1954 BCE (Shulgi of Ur to Iddin-Dagan of Isin, middle chronology; the hymns are known from Old Babylonian copies)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Uruk, Ur and Isin, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I watched the new year procession at Uruk as the king, playing the god Dumuzi, wed Inanna's priestess to renew his reign for another year.",
+     "corrected": "Royal hymns of Shulgi of Ur and Iddin-Dagan of Isin describe the king united with the goddess Inanna as her shepherd Dumuzi, a rite whose form is much debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Bed Made Ready for Inanna",
+  "fit": "minor",
+  "notes": "Original set the rite at a new year procession at Uruk about 2100 BCE, with the king 'playing' Dumuzi and wedding Inanna's veiled and crowned high priestess. The best evidence is royal hymns of Shulgi (Uruk setting) and Iddin-Dagan of Isin (New Year setting, in the palace), known from Old Babylonian copies; whether a priestess took part, and whether the rite was annual, is debated. Reframed on the Iddin-Dagan hymn's bed-making and banquet, paraphrased from the published translation. Traveller narrator removed. Poem rewritten; no named person is given words. YAML pass: title, date, region, short description. Duplicate-topic notes: 0590 (love song to Shu-Sin, often linked to the rite), 0574 (Shulgi).",
+  "check": [
+   "Whether Shulgi X is best numbered ETCSL 2.4.2.24, and the Old Babylonian manuscript count for Iddin-Dagan A"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a servant in the palace at Isin purifying rushes with cedar oil, smoothing the coverlet, and leaving before the king goes in, then serving the banquet, following the Iddin-Dagan hymn; the 'love conscripted by power' and 'the legitimacy lasted a year' lines are removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 6f3698cfc7872252d0882aa8101b0f13725b15368a0641ff458e82bd2433a777); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "44d6292bafd77e455a0f82adb037d72009183ad33c2112b00f803b1ab46f6fd8",
+  "reviewed": "2026-12-15"
+ },
+ "0582": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The People from the West",
+     "corrected": "The Wall Against the Tidnum"
+    },
+    "date": {
+     "original": "c. 2100 BCE",
+     "corrected": "c. 2100 to 1800 BCE (Amorites in Ur III records; Shu-Sin's wall about 2034 BCE, middle chronology; Amorite dynasties widespread by about 1900 to 1800 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "From the middle Euphrates and Jebel Bishri, Syria, to Sumer and Akkad (Iraq)"
+    },
+    "description": {
+     "original": "I watched over a generation as Amorite herders drifted in from the west and rose from mercenaries to kings without burning a single city.",
+     "corrected": "Amorites, called Martu in Sumerian, appear in Ur III records as herders, workers and soldiers; Shu-Sin built a wall to keep them out, yet Amorite dynasties later ruled widely."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Wall Against the Tidnum",
+  "fit": "minor",
+  "notes": "Original described Amorites drifting in peacefully, mercenary to captain to governor to king, 'no invasion, no burning', and holding 'half the thrones of Mesopotamia within a century'. Ur III kings built walls against Amorite groups (Shu-Sin's Muriq-Tidnim, about 2034 BCE) and fought them, while many Amorites also served the state; Amorite dynasties became widespread by about 1900 to 1800 BCE, about two centuries rather than one. The quotation 'who know no grain, who know no house' is a loose paraphrase of Sumerian stereotypes (Marriage of Martu) and is replaced by a hedged paraphrase. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0623 (Shamshi-Adad, Amorite king), 0589 (fall of Ur).",
+  "check": [
+   "Location and extent of the Muriq-Tidnim wall, still debated"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: an Amorite soldier on Ur's rations, guarding the new wall against the Tidnum, his uncle's people, and hearing the scribes' jokes about tent-dwellers; the 'slow mathematics of demographics' and 'then they ruled' lines are removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 f2d8019e565e9f08548bfdd9d08336eccbd685e3c0d4721f33a3236f1a036b23); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "292d0a5e9eb037ba74b37e78c68a063021dc8e67eb403a4d6c8061ae3553d6df",
+  "reviewed": "2026-12-15"
+ },
+ "0583": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Lament of a Sage",
+     "corrected": "The Land Turns Like a Potter's Wheel"
+    },
+    "date": {
+     "original": "c. 2100 BCE",
+     "corrected": "c. 2150 to 1650 BCE (composition debated: First Intermediate Period or late Middle Kingdom; the only copy about 1250 BCE)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt (Papyrus Leiden I 344, Rijksmuseum van Oudheden, Leiden)"
+    },
+    "description": {
+     "original": "I heard Ipuwer's lament read in a Theban courtyard — the poor in fine linen, the rich begging bread, the world turned like a potter's wheel.",
+     "corrected": "The Admonitions of Ipuwer, known from one damaged Ramesside papyrus, describe Egypt in chaos and reproach the Lord of All; its date and how literally to read it are debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Land Turns Like a Potter's Wheel",
+  "fit": "minor",
+  "notes": "Original set Ipuwer's lament read aloud in a Theban courtyard 'during the years of chaos' about 2100 BCE, with the crowd nodding 'because it was true', and stated 'the Nile had failed'. The text survives in one copy of about 1250 BCE; its composition is dated by different scholars from the First Intermediate Period to the late Middle Kingdom, and most now read it as literature rather than reportage. 'The poor wear fine linen' sharpens Ipuwer's contrast of rich and poor; the poem paraphrases the published translations instead. Date annotated; list order unchanged. Traveller narrator removed. Poem rewritten; Ipuwer is not given new words, his lines are paraphrased from published translations. YAML pass: title, date, region, short description. Duplicate-topic notes: 0584 (end of the First Intermediate Period), 0538 (Teaching of Ptahhotep, Middle Kingdom copies).",
+  "check": [
+   "Year of Van Seters's article on the date of the Admonitions (Journal of Egyptian Archaeology, 1964)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a scribe copying Ipuwer's lament from an old roll, listing its images of a world upturned in paraphrase, and unsure whether it describes a real age or warns of one; the 'every age gets its Ipuwer' and 'the linen changes hands' ending is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 c42d612bfc73a3fd42f7ac3d5fc547bd977c73e035693f14ed2afe28b8e64c9e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5499e12ad3b662d2ed6a548068c68ce2ec2d9d6185f28d3f885b14e6c344ba4b",
+  "reviewed": "2026-12-15"
+ },
+ "0584": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Second Unifier",
+     "corrected": "He Who Unites the Two Lands"
+    },
+    "date": {
+     "original": "c. 2055 BCE",
+     "corrected": "c. 2055 to 2004 BCE (reign of Mentuhotep II, Shaw's dates; reunification by about his thirtieth to thirty-ninth year; other chronologies run up to about fifty years later)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Thebes, Upper Egypt, and the Nile valley north to Herakleopolis"
+    },
+    "description": {
+     "original": "I watched Mentuhotep's army settle the last northern stronghold and make Egypt one country again — the Middle Kingdom beginning in a single reign.",
+     "corrected": "Mentuhotep II of Thebes defeated the Herakleopolitan kingdom and reunited Egypt, taking the name Sematawy, 'he who unites the Two Lands', by about his thirty-ninth year."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "He Who Unites the Two Lands",
+  "fit": "minor",
+  "notes": "Original said 'two hundred years of division ended in a reign' and that the last northern stronghold fell 'not a slaughter, a settlement'. The First Intermediate Period lasted about a century and a quarter; the war's course is unrecorded, and the Deir el-Bahari tomb of about sixty slain soldiers, usually linked to Mentuhotep II, shows real fighting, though many northern governors kept office. The original's burial 'under the mountain' is covered in 0585. Traveller narrator removed. Poem rewritten; the king is not given words. YAML pass: title, date, region, short description. Duplicate-topic notes: 0585 (his temple at Deir el-Bahari), 0583 (literature of the time of division), 0580 (Asyut).",
+  "check": [
+   "Whether the year-14 'Thinis' year name is best read as a revolt or as an attack on Thinis"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a Theban soldier who carried dead comrades, wrapped in linen, into the tomb in the cliff, and years later hears the heralds proclaim the king's new name, Uniter of the Two Lands; the 'unification is the hardest work in politics' moral is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 32cbcdb18062522c905cdefa173d91aa8e7be4c19fb10413fd046fcf7998a7b7); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "e55cf791e605b490787da8a1867f25fdfdb0c8d0d95877430f844715daad6f84",
+  "reviewed": "2026-12-15"
+ },
+ "0585": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Temple Against the Cliffs",
+     "corrected": "The Trees Before the Cliff Temple"
+    },
+    "date": {
+     "original": "c. 2050 BCE",
+     "corrected": "c. 2055 to 2004 BCE (built in stages during the reign of Mentuhotep II, Shaw's dates; other chronologies run up to about fifty years later)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Deir el-Bahari, western Thebes (Luxor), Upper Egypt"
+    },
+    "description": {
+     "original": "I climbed Mentuhotep's terraced temple at Deir el-Bahari at noon — white stone against the cliffs, the mountain become architecture.",
+     "corrected": "Mentuhotep II's terraced temple at Deir el-Bahari, with a tree-lined forecourt, colonnades and a tomb passage into the cliff, inspired Hatshepsut's temple beside it about five hundred years later."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Trees Before the Cliff Temple",
+  "fit": "minor",
+  "notes": "Original said Hatshepsut would build beside the temple 'a thousand years later' (it was about five hundred years, about 1470 BCE) and that the mountain 'has never been without' a temple since (the temples fell into ruin and were quarried; a Coptic monastery later stood on Hatshepsut's temple). Reconstruction of the central core is debated (pyramid against flat-topped mound). Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0691 (Hatshepsut's temple at Deir el-Bahari), 0584 (Mentuhotep's reunification).",
+  "check": [
+   "Number and species of the forecourt tree pits recorded by Winlock and Arnold"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a gardener cutting tree pits in the rock of the forecourt, carrying Nile mud and water up the causeway for sycamores and tamarisks, while the masons raise the colonnades and the passage goes into the cliff; the 'landscape as power' and 'never without a temple since' lines are removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 ebb9793c3d15d7551209366092b7a7127623b5f31dd79c6ad47821c0cc7e2424); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "38d45fb26eb4894adb2be83dcd62a03bd2e35ad60e52820ec26f3f807d715871",
+  "reviewed": "2026-12-15"
+ },
+ "0586": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Farmer's Almanac",
+     "corrected": "The Old Farmer's Instructions"
+    },
+    "date": {
+     "original": "c. 2000 BCE",
+     "corrected": "c. 2100 to 1700 BCE (perhaps composed in the Ur III period; known from Old Babylonian copies of about 1800 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Nippur, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I read the clay Farmer's Almanac in the tablet house — when to plow, flood, and reap, the first how-to book, plain as a neighbor's advice.",
+     "corrected": "The Sumerian Farmer's Instructions, an old farmer's advice to his son ending in praise of Ninurta, set out the year's work on an irrigated field from flooding to winnowing."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Old Farmer's Instructions",
+  "fit": "minor",
+  "notes": "Original called the text a clay 'Farmer's Almanac', 'the first how-to book in history', said 'every farming manual since is a footnote to it', and that its scribe 'saved more lives than any general of his age'. The text is a Sumerian school composition of about 111 lines, known from Old Babylonian copies; its practical use and date of composition are debated. Overstatements removed. 'Watch the stars' is supported by the line about the constellations. Traveller narrator removed. Poem rewritten in verse (the October overlay was a letter); the poem paraphrases instructions from the published translation. YAML pass: title, date, region, short description. Duplicate-topic notes: 0934 (Hesiod's Works and Days), 0507 (Instructions of Shuruppak, another father's advice).",
+  "check": [
+   "Number of Old Babylonian manuscripts of the Farmer's Instructions and how many are from Nippur"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a ploughman working through the year as the instructions say, flooding the field, keeping the cattle off, readying the spare ox and plough, sowing two fingers deep, saying the rites against mice and holding back water when the barley is in full leaf; the 'dinner is a technology' ending is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 b32a57cffc85ac39331665d97baa26fc65b5051cea91b2b2979f3b05fafe55df); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "6ab92f3e8c82b0c05ded419523b6b7922dd4011390696bfbd8816236e37c907b",
+  "reviewed": "2026-12-15"
+ },
+ "0587": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Debate of Sheep and Grain",
+     "corrected": "Grain Comes Forward"
+    },
+    "date": {
+     "original": "c. 2000 BCE",
+     "corrected": "c. 2100 to 1700 BCE (perhaps composed in the Ur III period; known from Old Babylonian copies of about 1800 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Nippur and Ur, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I heard the Debate of Sheep and Grain performed at a scribal feast — the two great economies of Sumer arguing in verse over which feeds mankind better.",
+     "corrected": "In the Sumerian Debate between Sheep and Grain, two divine sisters quarrel after a feast over who serves people better, until Enki declares that Grain shall be the greater."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "Grain Comes Forward",
+  "fit": "minor",
+  "notes": "Original called it 'the first debate poem in history', said the two economies argued 'in rhyme', and that Enlil judged. Sumerian poetry does not rhyme; in the text Enki speaks the verdict to Enlil ('Grain shall be the greater'), and the closing line praises Father Enki; several Sumerian debates exist and their relative age is uncertain. The performance at a scribal feast is imagined (the setting of performance is unknown), and the poem's feast is framed as a guess. Traveller narrator removed. Poem rewritten; its speeches paraphrase the published translation. YAML pass: title, date, region, short description. Duplicate-topic notes: 0586 (Farmer's Instructions), 0575 (school copies of Sumerian literature).",
+  "check": [
+   "Exact citation of Alster and Vanstiphout 1987 in Acta Sumerologica 9"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a singer performing the debate at a feast, with the gods creating the two sisters, each boasting in turn in paraphrase, and Enki's verdict for Grain; the 'bread beats mutton when the votes are counted' and 'we are still arguing about what to eat' lines are removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 4605ecb1bcec91de5e44b1399c943e9cc00bf7b02b05a68d756d6ea5f02da391); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "335be641afc57d0bac71f4a3a48692820b30b8c0eb1174d8df73af6553fd50f7",
+  "reviewed": "2026-12-15"
+ },
+ "0588": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Shipwrecked Sailor",
+     "corrected": "The Tale on the Red Sea Shore"
+    },
+    "date": {
+     "original": "c. 2000 BCE",
+     "corrected": "c. 1950 to 1800 BCE (Papyrus Hermitage 1115 and the Twelfth Dynasty Red Sea expeditions; exact dating debated)"
+    },
+    "region": {
+     "original": "Egypt",
+     "corrected": "Egypt and the Red Sea: Papyrus Hermitage 1115 and the harbour of Mersa Gawasis (Sawu)"
+    },
+    "description": {
+     "original": "I heard the Shipwrecked Sailor's tale told on a Nile boat at evening — serpent kings, enchanted islands, the first adventure story ever written down.",
+     "corrected": "The Middle Kingdom Tale of the Shipwrecked Sailor, of a castaway and a kind golden serpent, belongs to the age of Red Sea voyages to Punt from the harbour at Mersa Gawasis."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Tale on the Red Sea Shore",
+  "fit": "minor",
+  "notes": "Original called the tale 'the first adventure story in history' and set it on a Nile boat at evening about 2000 BCE. The papyrus dates within the Twelfth Dynasty, about 1950 to 1800 BCE (debated); it is one of the oldest castaway tales but older narrative literature exists. Reframed on the Red Sea harbour of Mersa Gawasis, where Middle Kingdom Punt expeditions left ship timbers and cargo boxes, because 0596 already covers the tale itself. Traveller narrator removed. Poem rewritten; the sailor of the tale is a literary character, and the story is retold in paraphrase. YAML pass: title, date, region, short description. Duplicate-topic notes: 0596 (The Shipwrecked Sailor's Tale), 0562 (Harkhuf and the land of Yam).",
+  "check": [
+   "Wording of the Mersa Gawasis cargo box inscription naming the 'wonderful things of Punt' and its year under Amenemhat IV"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a sailor in the rock-cut galleries at Sawu, where ship timbers and ropes are stored, retelling the shipwrecked sailor's tale to the new crew while they wait for the north wind, and the steward's dry reply; the 'every castaway tale since' and 'good stories are the oldest cargo' lines are removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 4d759e7ce84b17d988a36d34e854fd04e9fba28c671c84de32e2e5aea5550972); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "8f6bbaa370d6cd706d82adbb5afa650f3881ddb2cabbfe0bfba9ca1ca37397e9",
+  "reviewed": "2026-12-15"
+ },
+ "0589": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "Ur Falls, Isin Rises",
+     "corrected": "Grain for Ur, Boats from Isin"
+    },
+    "date": {
+     "original": "c. 2004 BCE",
+     "corrected": "c. 2017 to 2004 BCE (Ishbi-Erra at Isin from about 2017 BCE; Ur sacked about 2004 BCE, middle chronology; about sixty-four years later on the low chronology)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur and Isin, southern Mesopotamia (Iraq), with Elam and Shimashki in south-west Iran"
+    },
+    "description": {
+     "original": "I walked Ur's ruins the week the Elamites sacked it, and watched Isin already rising — the old Mesopotamian rhythm: the city falls, the civilization moves house.",
+     "corrected": "As Ur's empire shrank and its people went hungry, Ishbi-Erra of Mari made himself king at Isin, and about 2004 BCE Elam and Shimashki sacked Ur and took Ibbi-Sin captive."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "Grain for Ur, Boats from Isin",
+  "fit": "minor",
+  "notes": "Original had the narrator walk Ur's ruins 'the week after' the Elamite sack with archives 'scattered in the street' and Ishbi-Erra 'minting his reign' from the ashes. Ishbi-Erra had already made himself king at Isin about 2017 BCE, years before Ur fell (about 2004 BCE, middle chronology), and coinage did not exist; scattered archives are imagined. Reframed on the grain crisis and Ishbi-Erra's letters (later school copies, authenticity debated). Traveller narrator removed. Poem rewritten; the kings are not given new words, the letter is reported in paraphrase. YAML pass: title, date, region, short description. Duplicate-topic notes: 0591 (Lament for Ur), 0582 (Amorites), 0570 and 0574 (Ur III kings).",
+  "check": [
+   "Grain prices recorded in Ibbi-Sin's early years and the year Ishbi-Erra expelled the Elamite garrison"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a boatman at Isin loading grain bought for Ur that never leaves, hearing that his master writes to the king for boats while the roads are blocked, and later hearing of Ur's fall; the 'Ur falls, Isin rises' refrain and 'the civilization just moves house' moral are removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 0049c7d2a2018c85caa02b9762fb720d1c3739acc6b395c9946f5836b248f9fa); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5dba1e3c165f62d4e9bf68fadfbfa278cb2af166f8c70bcc5e76d76b6a10ae85",
+  "reviewed": "2026-12-15"
+ },
+ "0590": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The World's Oldest Love Song",
+     "corrected": "The Bride's Song for Shu-Sin"
+    },
+    "date": {
+     "original": "c. 2000 BCE",
+     "corrected": "c. 2037 to 2029 BCE (Shu-Sin's reign, middle chronology; the Nippur tablet Ni 2461 is catalogued as an Old Babylonian copy, about 1900 to 1600 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur and Nippur, southern Mesopotamia (Iraq); tablet in the Istanbul Archaeology Museums"
+    },
+    "description": {
+     "original": "I read the bride's song to King Shu-Sin on a hand-sized tablet — \"bridegroom, let me caress you\" — the oldest love song in the world, still perfect.",
+     "corrected": "A Sumerian balbale on the Nippur tablet Ni 2461, in a woman's voice to King Shu-Sin of Ur, was hailed by Kramer as one of the oldest love songs ever written down."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Bride's Song for Shu-Sin",
+  "fit": "minor",
+  "notes": "Original said the poem has 'no politics, no gods, no empire. Just a woman', and quoted 'Bridegroom, let me caress you' as if from the tablet. The song calls Shu-Sin 'my lord and god' and names Enlil, is labelled a balbale of Inanna, and may belong to the sacred marriage tradition; the quotation blends phrases from Kramer's 1952 translation. The tablet Ni 2461 is catalogued as an Old Babylonian copy, about 1900 to 1600 BCE, of a song composed in or near Shu-Sin's reign. Traveller narrator removed. Poem rewritten; the king is not given words, and the song is paraphrased from published translations. YAML pass: title, date, region, short description. Duplicate-topic notes: 0581 (sacred marriage), 0589 (end of the Ur III dynasty).",
+  "check": [
+   "Number of lines on Ni 2461 (ETCSL gives thirty, including the subscript)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a young palace singer at Ur learning the bride's song from an older singer, singing honey and the mother's house in paraphrase, and wondering whether the woman of the song was the goddess, a bride or a singer like herself; the 'everything love poetry has said since' ending is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 0e3a910473614bddd125409cf801977b74aca13b7e818f6d50892813c3a42d6f); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "ca15a4c05e59b615fc923b6fde70c3994f71685b37373b95e9085e0f1a1bb847",
+  "reviewed": "2026-12-15"
+ },
+ "0591": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Lament for Ur",
+     "corrected": "The Lament Singer at Ur"
+    },
+    "date": {
+     "original": "c. 2000 BCE",
+     "corrected": "c. 2000 to 1900 BCE (composed after Ur's fall about 2004 BCE, middle chronology, probably under the early kings of Isin; Old Babylonian copies about 1800 BCE)"
+    },
+    "region": {
+     "original": "Mesopotamia",
+     "corrected": "Ur, Isin and Nippur, southern Mesopotamia (Iraq)"
+    },
+    "description": {
+     "original": "I heard the Lament for Ur sung in Isin — five hundred lines of formal grief for a fallen city, honest in a way victory never is.",
+     "corrected": "The Sumerian Lament for Ur, about 437 lines in eleven sections, mourns the city's destruction by Elam and Shimashki as the gods' decree, with the goddess Ningal pleading for her city."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The Lament Singer at Ur",
+  "fit": "minor",
+  "notes": "Original called it 'five hundred lines', set the singing in Isin 'years after the fall', and said the poets 'blamed the gods, blamed the Elamites, blamed the turning of fate'. The Lament for Ur has about 437 lines (the Lament for Sumer and Ur is longer, about 520); the poem presents the destruction as the decree of An and Enlil carried out by Elam and Shimashki; where and how it was performed is unknown, possibly at the rebuilding of Ur's temples. Traveller narrator removed. Poem rewritten; its refrains are paraphrased from the published translations. YAML pass: title, date, region, short description. Duplicate-topic notes: 0589 (fall of Ur), 0572 (ziggurat of Ur).",
+  "check": [
+   "Whether the Lament for Ur was composed under Ishbi-Erra or a later Isin king"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a lament singer at Ur singing the old kirugu sections as builders clear the ruined temple, with paraphrased refrains (the breezes haunting the sheepfold, the people like broken potsherds, Ningal pleading with An and Enlil); the 'grief is honest in a way victory never is' ending is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 3ebf190534f72efd59c22cb09badbe469c84988a11d30ae558e77cce675a5a5c); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "9dfc349323962eff54569fe03579f5f223ef2e8f3d41150785bdc8dabc6db042",
+  "reviewed": "2026-12-15"
+ },
+ "0592": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Palace Rises at Knossos",
+     "corrected": "The First Palace on the Kephala Hill"
+    },
+    "date": {
+     "original": "c. 2000 BCE",
+     "corrected": "c. 1950 to 1700 BCE (Old Palace, Middle Minoan IB to II; whether it began suddenly or grew gradually is debated)"
+    },
+    "region": {
+     "original": "Crete",
+     "corrected": "Knossos, near Heraklion, north-central Crete, Greece"
+    },
+    "description": {
+     "original": "I walked the building site of the first palace at Knossos — storerooms, workshops, and drains, a filing cabinet the size of a town running Crete's trade.",
+     "corrected": "Knossos's first palace, of about 1950 to 1700 BCE, grouped storerooms and workshops around a central court; who ruled it, and how it arose, are still debated."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "The First Palace on the Kephala Hill",
+  "fit": "minor",
+  "notes": "Original described a 'building site' with 'architects' about 2000 BCE, 'the king's trade and grain', 'drainage under everything', and a palace 'that ran like a business'. The Old Palace dates from about 1950 to 1900 BCE (Middle Minoan IB) to about 1700 BCE; whether it was founded suddenly or grew gradually is debated; the existence of a king is unknown; most visible drains belong to the later palace. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0636 (Knossos rebuilt), 0642 (Kamares ware), 0514 and 0515 (Early Minoan Crete), 0697 (fall of Knossos).",
+  "check": [
+   "Date Peter Tomkins's 'Behind the horizon' appeared (in Schoep, Tomkins and Driessen, editors, Back to the Beginning, 2012)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten in a period voice: a builder levelling the top of the old hill for the great court, finding the floors of older houses beneath, laying storerooms and a stone-lined pit in the west court, and not knowing who will sit in the hall; the 'filing cabinet the size of a town' and 'island that ran like a dream' lines are removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 8040df377a1b167009a8f2768ad03a4f2efedc0bd02e0ecedb0e888c052ac001); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "5205ddc44cec2bddc1bc4cfaf5ebbe2ceb6526117ce34daeea851d5fc1b6c107",
+  "reviewed": "2026-12-15"
+ },
+ "0593": {
+  "yaml_pass": {
+   "changes": {
+    "title": {
+     "original": "The Merchant Colony",
+     "corrected": "A Letter from Assur to Kanesh"
+    },
+    "date": {
+     "original": "c. 2000 BCE",
+     "corrected": "c. 1945 to 1835 BCE (Kanesh lower town level II, middle chronology; the busiest decades about 1900 to 1860 BCE)"
+    },
+    "region": {
+     "original": "Anatolia",
+     "corrected": "Kültepe (ancient Kanesh), near Kayseri, central Anatolia, Türkiye, and Assur on the Tigris (Iraq)"
+    },
+    "description": {
+     "original": "I drank with Assyrian merchants in Kanesh's counting house — tin weighed out, silver weighed in, twenty thousand clay tablets of business as usual.",
+     "corrected": "Assyrian merchants at Kanesh traded tin and textiles from Assur for Anatolian silver and gold, leaving about 23,000 tablets, including letters from the women who wove the cloth at home."
+    }
+   },
+   "reason": "Title corrected (retitle); date corrected or annotated; region narrowed or corrected; short description rewritten in the third person with corrected and hedged facts.",
+   "corrected": "2026-12-15",
+   "pass": "Batch 0580-0593 (Volume 1 redo, final batch, delegated run)"
+  },
+  "title": "A Letter from Assur to Kanesh",
+  "fit": "minor",
+  "notes": "Original set the colony at c. 2000 BCE, called the twenty thousand tablets 'the largest private archive of the ancient world', and had the narrator drink in a counting house. Kanesh lower town level II dates about 1945 to 1835 BCE in the middle chronology, with about 23,000 tablets; the archive is one of the richest of its kind, and 'largest' is hedged. The October letter (a merchant in Kanesh to his brother) is replaced by a letter in the voice of an unnamed woman in Assur, following themes known from women's letters (weaving, prices, silver, the house), not quoting any real letter. Traveller narrator removed. Poem rewritten. YAML pass: title, date, region, short description. Duplicate-topic notes: 0623 (Shamshi-Adad and the Assur trade), 0553 and 0565 (tin trade).",
+  "check": [
+   "Number of houses with archives in the Kanesh lower town (Veenhof gives close to one hundred)"
+  ],
+  "poem_rewritten": true,
+  "poem_change": "Rewritten as a letter in the voice of an unnamed Assyrian wife in Assur to her husband in Kanesh: the textiles she wove, his complaint about quality, the silver she needs for grain and the house, and the children; the 'commerce still sounds the same' ending is removed. Replaces the October 2026 overlay poem in revised-1-21.json (SHA-256 ceba419a8d654d81b0e411c024011ddd8a0ed41359deeda79893487b2a42f26e); the original YAML poem's SHA-256 is logged as original_sha256.",
+  "original_sha256": "0d39ee60a1bb1cee4fbaa7796a187f359de328b43aa8cbee4161e56aab82845a",
+  "reviewed": "2026-12-15"
  }
 }
