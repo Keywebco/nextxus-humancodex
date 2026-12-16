@@ -42,39 +42,68 @@
     var top=sc.slice(0,5).map(function(p){return LIST[p[1]];}),all=sc.map(function(p){return LIST[p[1]].n;});
     return {msg:"I found "+sc.length+" entr"+(sc.length===1?"y":"ies")+" that touch on that. The closest "+(top.length===1?"is":"are")+":",hits:top,all:all};
   }
-  function render(a){
+  function plain(h){var d=document.createElement("div");d.innerHTML=h;return d.textContent||"";}
+  function summaryOf(a){
+    var t=plain(a.msg||"");
+    if(a.hits&&a.hits.length)t+=" "+a.hits.map(function(e){return e.t+", "+e.d+".";}).join(" ");
+    return t.replace(/\s+/g," ").trim();
+  }
+  function render(a,host){
     var h='<p>'+a.msg+'</p>';
     if(a.hits.length){h+='<ul class="poem-list">'+a.hits.map(function(e){
       return '<li class="poem-row"><a href="#'+esc(e.n)+'"><span class="pn">'+esc(e.n)+'</span><span class="pt">'+esc(e.t)+'</span><span class="pm">'+esc(e.d)+' | '+esc(e.r)+' | '+esc(ERA[e.e]||"")+'</span></a><p>'+esc(e.x)+'</p></li>';}).join("")+'</ul>';}
-    if(a.all&&a.all.length>a.hits.length)h+='<p><button class="btn alt" type="button" id="astall">Show all '+a.all.length+' in the list below</button></p>';
+    if(a.all&&a.all.length>a.hits.length)h+='<p><button class="btn alt astall" type="button">Show all '+a.all.length+' in the list below</button></p>';
     h+='<p class="note">Astris answers only from the entries in this library. These are creative poems, not a history textbook.</p>';
-    $("astout").innerHTML=h;
-    if($("astall"))$("astall").addEventListener("click",function(){if(window.LivingLibrary)window.LivingLibrary.show(a.all);window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});});
+    host.innerHTML=h;
+    var ab=host.querySelector(".astall");
+    if(ab)ab.addEventListener("click",function(){if(window.GalacticLibrary)window.GalacticLibrary.show(a.all);window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});});
   }
+  /* One block per question, newest on top, so the whole conversation stays on the page and can be found again. */
   async function ask(q){
-    $("astout").innerHTML='<p class="note">Looking...</p>';
-    if(!(await load())){$("astout").innerHTML='<p class="note">I could not open the library files just now. Browsing and the free downloads still work.</p>';return;}
+    var NV=window.NXVoice;
+    var byVoice=!!(NV&&NV.voiceAsked&&NV.voiceAsked($("astq"),q));
+    if(NV&&NV.stop)NV.stop();
+    var out=$("astout"),old=document.getElementById("astspeak");if(old)old.removeAttribute("id");
+    var sec=document.createElement("section");sec.className="gl-qa";sec.setAttribute("aria-label","Question and answer");
+    sec.innerHTML='<h3 class="gl-q">You asked: '+esc(q)+'</h3><div class="gl-listen-row" data-noread></div><div class="gl-a"><p class="note">Looking...</p></div>';
+    out.insertBefore(sec,out.firstChild);while(out.children.length>6)out.removeChild(out.lastChild);
+    var host=sec.querySelector(".gl-a");
+    if(!(await load())){host.innerHTML='<p class="note">I could not open the library files just now. Browsing and the free downloads still work.</p>';return;}
     var a=answer(q);
-    render(a);
-    speak(q,a);
+    render(a,host);
+    speak(q,a,host,sec,byVoice);
   }
   /* Astris speaks: a short plain-sentence answer written by a model on the Ring of 12 server, built ONLY from the entries found above.
-   * The key never reaches this page. If the server is asleep, busy or the free week is over, the plain results above simply stay as they are. */
+   * The key never reaches this page. If the server is asleep, busy or the free week is over, the plain results above simply stay as they are.
+   * If the visitor asked by voice, the answer is read aloud automatically. If they typed, a large Listen button pulses gently until it is pressed or they start talking. */
   var SPEAK_URL="https://ring-of-12-api.onrender.com/library/astris";
-  async function speak(q,a){
-    if(!a.hits||!a.hits.length)return;
+  async function speak(q,a,host,sec,byVoice){
+    var NV=window.NXVoice,spoken=summaryOf(a);
+    var row=sec.querySelector(".gl-listen-row"),btn=null;
+    if(NV&&NV.listenButton){
+      btn=NV.listenButton(function(){return spoken;},"\uD83D\uDD0A Listen to this answer","gl-listen");
+      row.appendChild(btn);
+      if(!byVoice&&!btn.disabled){
+        btn.classList.add("gl-pulse");
+        var off=function(){btn.classList.remove("gl-pulse");document.removeEventListener("nx:listen-start",off);};
+        btn.addEventListener("click",off);document.addEventListener("nx:listen-start",off);
+      }
+    }
+    function finish(){if(byVoice&&NV&&NV.say&&spoken)NV.say(spoken);}
+    if(!a.hits||!a.hits.length){finish();return;}
     var box=document.createElement("p");box.className="note";box.id="astspeak";box.textContent="Astris is writing her answer. This can take up to 20 seconds. The entries below are ready to read now.";
-    var out=$("astout");out.insertBefore(box,out.firstChild);
+    host.insertBefore(box,host.firstChild);
     try{
       var ctl=new AbortController(),tm=setTimeout(function(){ctl.abort();},30000);
       var r=await fetch(SPEAK_URL,{method:"POST",headers:{"Content-Type":"application/json"},signal:ctl.signal,
         body:JSON.stringify({question:q,entries:a.hits.map(function(e){return {n:e.n,t:e.t,d:e.d,r:e.r,x:e.x};})})});
       clearTimeout(tm);
       var j=await r.json();
-      if(r.ok&&j.text){box.className="";box.textContent=j.text;}
+      if(r.ok&&j.text){box.className="gl-said";box.textContent=j.text;spoken=j.text;}
       else if(j&&(j.error==="free_over"||j.error==="slow_down"||j.error==="daily_ceiling")){box.className="note";box.textContent=j.message;}
       else{box.className="note";box.textContent="Astris is resting just now. The entries below are the answer, and you can try her again in a minute.";}
     }catch(e){box.className="note";box.textContent="Astris is resting just now. The entries below are the answer, and you can try her again in a minute.";}
+    finish();
   }
   var f=$("astform");
   if(f)f.addEventListener("submit",function(ev){ev.preventDefault();var q=$("astq").value.trim();if(q)ask(q);});

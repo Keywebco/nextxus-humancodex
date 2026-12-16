@@ -1,0 +1,123 @@
+/* Galactic Library UI, 2026-12-15 (Roger: large print, voice first, phone first). Everything is scoped to body.gl so other pages are untouched.
+ * All sizes are rem, and reader.js sets the root size (34px by default), so A+ and A- scale every word on the page. */
+html{font-size:34px;-webkit-text-size-adjust:100%}
+body.gl{font-size:1rem;line-height:1.5;padding-bottom:5rem;min-width:0}
+html[data-theme="dark"] body.gl,html:not([data-theme]) body.gl{--bg:#070a18;--bg2:rgba(10,14,38,.42);--bg3:rgba(255,216,77,.30);--text:#fff;--dim:#e8ecff;--gold:#ffd84d;--gold-dim:#e6bd33;--blue:#9ad6ff;
+  background:radial-gradient(900px 700px at 12% 0%,rgba(130,80,230,.40),transparent 65%),radial-gradient(800px 700px at 95% 28%,rgba(40,130,240,.32),transparent 65%),radial-gradient(900px 600px at 25% 100%,rgba(210,80,170,.24),transparent 65%),#070a18;color:var(--text)}
+html[data-theme="light"] body.gl{background:var(--bg)}
+html[data-theme="high"] body.gl{background:#000}
+body.gl::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.75;
+  background-image:radial-gradient(1.6px 1.6px at 20px 30px,#fff,transparent),radial-gradient(1.2px 1.2px at 90px 120px,#ffe9a8,transparent),radial-gradient(1.6px 1.6px at 160px 60px,#bcd8ff,transparent);
+  background-size:200px 200px,260px 260px,320px 320px}
+html[data-theme="light"] body.gl::before,html[data-theme="high"] body.gl::before{display:none}
+:where(body.gl *){max-width:100%;overflow-wrap:anywhere}
+:where(body.gl) :is(img,video,iframe){max-width:100%}
+body.gl main{max-width:1100px;margin:0 auto;padding:0 max(4vw,12px)}
+body.gl h1{font-size:2rem;line-height:1.1}
+body.gl h2{font-size:1.35rem;margin:1.2em 0 .4em;scroll-margin-top:1rem}
+body.gl h3{font-size:1.1rem}
+body.gl .lead,body.gl .note{font-size:.9rem}
+body.gl .note{color:var(--dim)}
+body.gl p,body.gl li{text-shadow:0 1px 3px rgba(0,0,0,.65)}
+html[data-theme="light"] body.gl p,html[data-theme="light"] body.gl li{text-shadow:none}
+body.gl a{color:var(--gold)}
+body.gl .btn,body.gl button.btn{font-size:.8rem;padding:.4em .9em;min-height:2.4rem;border-radius:.5rem;line-height:1.2}
+html[data-theme="dark"] body.gl .btn,html:not([data-theme]) body.gl .btn{background:var(--gold);color:#000}
+html[data-theme="dark"] body.gl .btn.alt,html:not([data-theme]) body.gl .btn.alt{background:rgba(0,0,0,.35);color:var(--gold);border:2px solid var(--gold)}
+body.gl .card{background:var(--bg2);border:1px solid var(--bg3);border-radius:.6rem;padding:.6rem .8rem;margin:.6rem 0}
+html[data-theme="dark"] body.gl .card,html:not([data-theme]) body.gl .card{-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+body.gl .card p{font-size:.9rem}
+body.gl input[type=search],body.gl input[type=text],body.gl select{font-size:.85rem;min-height:2.2rem;padding:.3em .5em;border:3px solid var(--gold);border-radius:.5rem;color:var(--text);background:rgba(0,0,0,.45)}
+body.gl input:focus,body.gl select:focus,body.gl button:focus,body.gl a:focus,body.gl summary:focus{outline:.12rem solid #fff;outline-offset:.1rem}
+body.gl form.row{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+body.gl form.row input{flex:1 1 9rem;min-width:0}
+body.gl .nx-mic{margin-left:0}
+body.gl header.site{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;justify-content:space-between;padding:.3rem max(4vw,12px);background:rgba(4,6,18,.55)}
+body.gl header.site .brand{font-size:.62rem}
+body.gl .gl-menu summary{font-size:.6rem;font-weight:700;color:#000;background:var(--gold);border-radius:.5rem;padding:.2em .7em;cursor:pointer;list-style:none;min-height:2rem;display:flex;align-items:center}
+body.gl .gl-menu summary::-webkit-details-marker{display:none}
+body.gl .gl-menu nav{display:flex;flex-direction:column;gap:.1rem;margin-top:.3rem;background:rgba(4,6,18,.92);border:1px solid var(--gold);border-radius:.5rem;padding:.3rem .6rem}
+body.gl .gl-menu nav a{font-size:.8rem;padding:.2em 0;text-decoration:none}
+
+/* top toolbar: Back, Forward, Search, A-, A+ */
+.gl-toolbar{display:flex;flex-wrap:wrap;gap:.25rem;align-items:center;justify-content:center;padding:.3rem max(4vw,12px);background:rgba(4,6,18,.75);border-bottom:2px solid var(--gold-dim,#e6bd33)}
+.gl-toolbar .btn{font-size:.55rem!important;padding:.25em .3em!important;min-height:2.1rem!important;flex:1 1 auto;white-space:nowrap}
+.gl-toolbar #tup,.gl-toolbar #tdown{font-size:.95rem!important;flex:1 1 40%;order:-1;font-weight:800}
+@media (min-width:760px){.gl-toolbar #tup,.gl-toolbar #tdown{order:0;flex:0 0 auto;min-width:2.3rem}}
+.gl-toolbar .gl-size{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
+@media (min-width:760px){.gl-toolbar{position:sticky;top:0;z-index:30}}
+
+/* hero: the video leads the page */
+.gl-hero{position:relative;width:100%;margin:0 0 .4rem}
+.gl-stage{position:relative;width:100%;height:min(56.25vw,50vh);min-height:8rem;background:#000;overflow:hidden}
+.gl-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gl-play{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:absolute;inset:0;width:100%;height:100%}
+.gl-play:focus-visible{outline:.15rem solid #fff;outline-offset:-.3rem}
+.gl-play img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.8)}
+.gl-playicon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:3.2rem;height:3.2rem;border-radius:50%;background:var(--gold,#ffd84d);color:#000;font-size:1.5rem;display:flex;align-items:center;justify-content:center;padding-left:.2rem;box-shadow:0 0 0 .2rem rgba(0,0,0,.45),0 0 1.5rem rgba(255,216,77,.7)}
+.gl-playlabel{position:absolute;left:50%;top:calc(50% + 2.1rem);transform:translateX(-50%);font-size:.75rem;font-weight:800;color:#fff;background:rgba(0,0,0,.55);padding:.1em .6em;border-radius:.4rem;white-space:nowrap}
+.gl-hero-box{background:rgba(5,6,20,.4);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,216,77,.5);border-radius:.7rem;padding:.4rem .8rem;margin:.4rem max(4vw,12px);text-shadow:0 2px 6px #000,0 0 2px #000}
+.gl-hero-box h1{margin:.05em 0;color:#fff}
+.gl-hero-sub{margin:.1em 0 .3em;font-size:.9rem;color:#fff}
+.gl-scroll{display:inline-block;font-size:.85rem;font-weight:800;color:#ffd84d;text-decoration:none;margin:.1em 0}
+@media (min-width:760px){
+  .gl-hero-box{position:absolute;left:max(4vw,12px);bottom:.8rem;max-width:min(52%,24rem);margin:0;pointer-events:auto}
+  .gl-playicon{left:76%}.gl-playlabel{left:76%}
+  .gl-hero.is-playing .gl-hero-box{display:none}
+}
+.gl-actions{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem max(4vw,12px) 0}
+.gl-actions .btn{flex:1 1 12rem;text-align:center;font-size:.8rem}
+html[data-theme="light"] .gl-hero-box,html[data-theme="high"] .gl-hero-box{background:rgba(0,0,0,.7)}
+
+/* Astris */
+.gl-astris .gl-avatar{display:flex;gap:.6rem;align-items:center}
+.gl-astris .gl-avatar img{width:3rem;height:3rem;border-radius:50%;border:2px solid var(--gold);object-fit:cover;flex:0 0 auto}
+.gl-astris h2{margin:0;font-size:1.2rem}
+.gl-astris .gl-sub{display:block;font-size:.6rem;font-weight:400;color:var(--dim)}
+body.gl #astq,body.gl #fq,body.gl #q{font-size:.9rem;min-height:2.4rem;flex:1 1 9rem}
+body.gl #astform .btn,body.gl #sform .btn{font-size:.85rem;font-weight:800;min-height:2.4rem}
+body.gl details.gl-more{margin:.5rem 0}
+body.gl details.gl-more summary{font-size:.8rem;font-weight:700;color:var(--gold);cursor:pointer;min-height:2rem}
+body.gl details.gl-more video{width:100%;max-width:22rem;height:auto;border-radius:.6rem;border:2px solid var(--gold);background:#000}
+#astout{margin-top:.5rem}
+.gl-qa{border-top:2px solid var(--gold-dim);padding-top:.4rem;margin-top:.5rem}
+.gl-q{margin:.2em 0;font-size:1rem;color:var(--gold)}
+.gl-said{font-size:1rem;color:#fff;background:rgba(255,216,77,.12);border-left:.2rem solid var(--gold);padding:.3rem .6rem;border-radius:.3rem}
+.gl-listen-row{margin:.3rem 0}
+body.gl .gl-listen{font-size:.9rem!important;min-height:2.6rem;font-weight:800}
+.gl-pulse{outline:.12rem solid #fff;background:#ffd84d!important;color:#000!important}
+@media (prefers-reduced-motion:no-preference){
+  .gl-pulse{animation:glpulse 1.4s ease-in-out infinite}
+  @keyframes glpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,216,77,0);transform:scale(1)}50%{box-shadow:0 0 0 .3rem rgba(255,216,77,.6);transform:scale(1.03)}}
+  .gl-bubble:not([hidden]){animation:glpop .5s ease-out}
+  @keyframes glpop{from{transform:translateY(1rem) scale(.8);opacity:0}to{transform:none;opacity:1}}
+}
+
+/* bottom voice bar (from the shared voice.js) */
+body.gl .nx-voicebar{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;border-radius:.6rem .6rem 0 0;border:2px solid var(--gold);border-bottom:0;background:rgba(4,6,18,.94);display:flex;flex-wrap:nowrap;gap:.35rem;padding:.3rem max(2vw,8px);align-items:center}
+body.gl .nx-voicebar .btn{font-size:.62rem;flex:1 1 auto;min-height:2.4rem;padding:.25em .4em;white-space:nowrap}
+body.gl .nx-voicebar .nx-readpage{flex:2 1 auto}
+body.gl .nx-voicebar .nx-readpage{background:var(--gold)!important;color:#000!important;font-weight:800}
+body.gl #nx-voice-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);border:0;padding:0;margin:0}
+body.gl .nx-autolabel{font-size:.75rem;margin:.3rem 0}
+body.gl .nx-autolabel input{width:1.2rem;height:1.2rem}
+.nx-reading{outline:.12rem solid #ffd84d;outline-offset:.2rem;background:rgba(255,216,77,.14);border-radius:.2rem}
+body.gl .nx-read{font-size:.8rem}
+
+/* search bubble */
+.gl-bubble{position:fixed;right:.5rem;bottom:4.1rem;z-index:35;font-size:.8rem;max-width:min(82vw,15rem);display:flex;align-items:flex-start;gap:.2rem;background:#fff;color:#000;border:3px solid var(--gold,#ffd84d);border-radius:1rem 1rem .2rem 1rem;box-shadow:0 .2rem 1rem rgba(0,0,0,.6);padding:.3rem .4rem}
+.gl-bubble[hidden]{display:none}
+.gl-bubble button{all:unset;cursor:pointer;box-sizing:border-box}
+#glBubbleGo{font-size:.65rem;font-weight:800;line-height:1.25;flex:1 1 auto;padding:.1rem .2rem;text-shadow:none}
+#glBubbleX{font-size:.7rem;min-width:1.6rem;min-height:1.6rem;text-align:center;font-weight:800;background:#000!important;color:#fff;border-radius:50%}
+.gl-bubble button:focus-visible{outline:.1rem solid #000}
+
+/* poem list and text */
+body.gl .poem-row{padding:.4rem 0}
+body.gl .poem-row a{font-size:.9rem}
+body.gl .poem-row p,body.gl .pm{font-size:.75rem}
+body.gl pre.poemtext{font-size:1rem}
+body.gl .readbar{background:var(--bg2);font-size:.8rem;gap:.4rem}
+body.gl .readbar .btn{font-size:.7rem}
+body.gl footer.site{font-size:.6rem;padding-bottom:5rem}
+@media print{.gl-hero,.gl-toolbar,.gl-bubble,.gl-actions,.gl-menu{display:none!important}body.gl{background:#fff;color:#000;padding-bottom:0}}

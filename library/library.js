@@ -87,7 +87,7 @@
     $("q").addEventListener("input",filterBrowse);
     $("prev").addEventListener("click",function(){PAGE--;draw();window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});});
     $("next").addEventListener("click",function(){PAGE++;draw();window.scrollTo({top:$("list").offsetTop-80,behavior:"smooth"});});
-    $("list").addEventListener("click",function(ev){var a=ev.target.closest("a[data-n]");if(a){ev.preventDefault();history.replaceState(null,"","#"+a.getAttribute("data-n"));openPoem(a.getAttribute("data-n"));}});
+    $("list").addEventListener("click",function(ev){var a=ev.target.closest("a[data-n]");if(a){ev.preventDefault();var hn="#"+a.getAttribute("data-n");if(location.hash!==hn)history.pushState(null,"",hn);openPoem(a.getAttribute("data-n"));}});
     $("sform").addEventListener("submit",async function(ev){
       ev.preventDefault();var q=$("fq").value.trim();if(!q)return;
       var b=$("sgo");b.disabled=true;var hits=await inquire(q);b.disabled=false;
@@ -95,7 +95,7 @@
     });
     var m=/^#(\d{4})$/.exec(location.hash);if(m)openPoem(m[1]);
   }
-  window.addEventListener("hashchange",function(){var m=/^#(\d{4})$/.exec(location.hash);if(m)openPoem(m[1]);});
-  window.LivingLibrary={show:function(ns){var s={};ns.forEach(function(n){s[n]=1;});show(LIST.filter(function(e){return s[e.n];}));$("count").textContent=ns.length+" entries from Astris.";}};
+  window.addEventListener("hashchange",function(){var m=/^#(\d{4})$/.exec(location.hash);if(m)openPoem(m[1]);else if(!location.hash||location.hash==="#"){var pb=$("poem");if(pb)pb.hidden=true;}});
+  window.GalacticLibrary={show:function(ns){var s={};ns.forEach(function(n){s[n]=1;});show(LIST.filter(function(e){return s[e.n];}));$("count").textContent=ns.length+" entries from Astris.";}};
   init();
 })();
