@@ -66,9 +66,12 @@
     var out=$("astout"),old=document.getElementById("astspeak");if(old)old.removeAttribute("id");
     var sec=document.createElement("section");sec.className="gl-qa";sec.setAttribute("aria-label","Question and answer");
     sec.innerHTML='<h3 class="gl-q">You asked: '+esc(q)+'</h3><div class="gl-listen-row" data-noread></div><div class="gl-a"><p class="note">Looking...</p></div>';
+    /* Screen readers: a typed question's answer is announced by this live region. A spoken question's answer is read aloud by the page itself,
+     * so the live region is muted for that answer; otherwise the screen reader and the page voice would talk at the same time. */
+    out.setAttribute("aria-live",byVoice?"off":"polite");
     out.insertBefore(sec,out.firstChild);while(out.children.length>6)out.removeChild(out.lastChild);
     var host=sec.querySelector(".gl-a");
-    if(!(await load())){host.innerHTML='<p class="note">I could not open the library files just now. Browsing and the free downloads still work.</p>';return;}
+    if(!(await load())){host.innerHTML='<p class="note">I could not open the library files just now. Browsing and the free downloads still work.</p>';out.setAttribute("aria-live","polite");return;}
     var a=answer(q);
     render(a,host);
     speak(q,a,host,sec,byVoice);
@@ -89,7 +92,7 @@
         btn.addEventListener("click",off);document.addEventListener("nx:listen-start",off);
       }
     }
-    function finish(){if(byVoice&&NV&&NV.say&&spoken)NV.say(spoken);}
+    function finish(){if(byVoice&&NV&&NV.say&&spoken)NV.say(spoken);setTimeout(function(){$("astout").setAttribute("aria-live","polite");},1500);}
     if(!a.hits||!a.hits.length){finish();return;}
     var box=document.createElement("p");box.className="note";box.id="astspeak";box.textContent="Astris is writing her answer. This can take up to 20 seconds. The entries below are ready to read now.";
     host.insertBefore(box,host.firstChild);
