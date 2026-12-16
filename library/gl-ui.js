@@ -234,9 +234,28 @@
           root.style.setProperty(varName,Math.round(cur+(vh-r.top)+8)+"px");
         }
       };
-      /* The video itself must not rest partly under the bottom bar (huge text: the toolbar ends just above the bar).
-       * Push it down so it starts below the bar; scrolling brings it fully into the free band. */
-      pushIf(stage,"--gl-stage-push");
+      /* Round 4: the video is exempt from the rest-position push. On load it must stay visible between the top bars and the
+       * bottom bar, with its play button. Space comes from compacting the top bars and shrinking the video, never from pushing it down. */
+      root.style.removeProperty("--gl-stage-push");
+      var need=big?Math.min(120,minH):Math.max(Math.min(120,minH),minH);
+      var roomNow=function(){var t=rect(stage).top;return barT-t;};
+      if(!document.body.classList.contains("gl-chrome-tight")||document.body.classList.contains("gl-tb-wrap")){
+        if(roomNow()<need-0.5||document.body.classList.contains("gl-tb-wrap")){
+          document.body.classList.add("gl-chrome-tight");document.body.classList.remove("gl-tb-wrap");fitToolbar();
+          document.body.classList.remove("gl-tb-wrap");
+          T=topBars();topB=T.bottom;root.style.setProperty("--gl-top-h",Math.ceil(T.h)+"px");
+          avail=barT-topB-6;
+        }
+      }
+      /* Fit the video into the space between its top and the bottom bar: shrink it if it runs under the bar, grow it (up to
+       * the minimum) if the earlier sizing left it short, never below the 120px floor while the space allows it. */
+      (function(){
+        var stb=rect(stage);if(stb.top>=barT)return;
+        var room=barT-stb.top,h=stb.height,target=h;
+        if(h>room)target=room;
+        if(target<need&&room>=need)target=need;
+        if(Math.abs(target-h)>0.5&&target>=40)setStage(target);
+      })();
       if(chosen==="gl-lay-stack")pushIf(hbox,"--gl-stack-push");
       root.style.removeProperty("--gl-bubrow-push");
       if(document.body.classList.contains("gl-bub-below")&&brow)pushIf(brow,"--gl-bubrow-push");
