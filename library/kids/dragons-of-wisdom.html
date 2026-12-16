@@ -60,6 +60,43 @@
 
   li { margin: 0.4em 0; }
 </style>
+<style id="kids-bright">
+/* Dec 15, 2026: Pontus tweak 3 (Roger's observation): bigger letters, more activity, more pictures, high contrast. Not small, dark or boring. */
+body{font-size:1.6rem;line-height:1.65;color:#ffffff;background:#1b1650 radial-gradient(ellipse 80% 50% at 50% 0%,#3d2f9e 0%,transparent 70%) fixed;}
+main{max-width:900px}
+h1{font-size:clamp(2.4rem,6vw,3.4rem);color:#ffd84d;text-shadow:0 3px 0 #6a3fb5}
+h2{font-size:clamp(1.9rem,4.5vw,2.5rem);color:#7fe6ff;border-top-color:#7b6bd6}
+h3{font-size:1.7rem;color:#ffd84d}
+a{color:#9fe8ff}
+.lead{font-size:1.75rem}
+.small{font-size:1.25rem;color:#e8e4ff}
+.cite,.plain-box,.tool-panel{background:#2a2470;border-color:#7b6bd6;color:#fff}
+.note-box{background:#17414a;border-color:#4fd1c5}
+blockquote{border-left-color:#ffd84d}
+.btn{font-size:1.35rem;padding:14px 22px;border-radius:16px;border-width:3px}
+.btn-sun{background:#ffd84d;border-color:#fff0a8;color:#1b1650;font-weight:700}
+.btn-sun:hover{background:#ffe680}
+.btn-ghost{color:#fff;border-color:#bdb4ff}
+.bedtime{margin:1em 0;text-align:center}
+.bedtime img{width:100%;height:auto;border-radius:24px;border:4px solid #ffd84d;box-shadow:0 0 30px rgba(255,216,77,.35);animation:kid-float 6s ease-in-out infinite}
+.bedtime figcaption{font-size:1.5rem;font-weight:700;color:#ffd84d;margin-top:.4em}
+.kid-finder,.kid-shop{background:#2a2470;border:3px solid #7b6bd6;border-radius:24px;padding:16px 20px;margin:1.2em 0}
+.kid-finder h2,.kid-shop h2{border-top:0;padding-top:0;margin-top:.2em}
+.kid-label{font-weight:700}
+#kid-search{font-size:1.5rem;width:100%;max-width:520px;padding:12px 16px;border-radius:14px;border:3px solid #ffd84d;background:#fff;color:#1b1650}
+.kid-row{margin:1em 0 .4em}
+.kid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.kid-card{display:flex;flex-direction:column;align-items:center;gap:.3em;text-align:center;text-decoration:none;color:#1b1650;background:#fff;border:4px solid #ffd84d;border-radius:20px;padding:12px 8px;font-weight:700;font-size:1.2rem;line-height:1.25;transition:transform .15s}
+.kid-card:hover,.kid-card:focus{transform:scale(1.06) rotate(-1deg);color:#1b1650}
+.kid-card:nth-child(3n+2){border-color:#7fe6ff}.kid-card:nth-child(3n){border-color:#ff8ad8}
+.kid-emoji{font-size:3.2rem;line-height:1;display:inline-block;animation:kid-bob 2.6s ease-in-out infinite}
+.kid-card:nth-child(2n) .kid-emoji{animation-delay:-1.3s}
+.kid-card[hidden]{display:none}
+.kid-buy{background:#5a5a7a;color:#fff;border-color:#9a9ab8;cursor:not-allowed}
+@keyframes kid-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes kid-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){.kid-emoji,.bedtime img{animation:none}.kid-card{transition:none}}
+</style>
 </head>
 <body>
 <main>
@@ -68,6 +105,30 @@
 
 <h1>Dragons of Wisdom — A Kids' Library</h1>
 <p class="lead">Hello. I am Draco, the Dragon Wisdom Keeper. I guard the stories of the whole world, and I will tell them to you in plain words — one story at a time.</p>
+
+
+<figure class="bedtime">
+<img src="assets/draco-bedtime-story.svg" alt="Draco the green dragon reads a bedtime story from a glowing book under the moon and stars." width="640" height="400">
+<figcaption>Draco reads a bedtime story. Pick one below!</figcaption>
+</figure>
+
+<section class="kid-finder" aria-labelledby="finder-h">
+<h2 id="finder-h">🔎 Find a story</h2>
+<p><label for="kid-search" class="kid-label">Type a word to find a story:</label><br>
+<input id="kid-search" type="search" placeholder="dragon, lion, ship…" autocomplete="off"></p>
+<h3 class="kid-row">🐉 Dragon stories from the Library</h3>
+<div class="kid-cards"><a class="kid-card" href="#story-silk" data-group="dragon stories from the library draco" data-title="the first silk thread"><span class="kid-emoji" aria-hidden="true">🧵</span><span>The first silk thread</span></a><a class="kid-card" href="#story-sail" data-group="dragon stories from the library draco" data-title="the first sail"><span class="kid-emoji" aria-hidden="true">⛵</span><span>The first sail</span></a><a class="kid-card" href="#story-wheel" data-group="dragon stories from the library draco" data-title="the wheel's first turn"><span class="kid-emoji" aria-hidden="true">🛞</span><span>The wheel's first turn</span></a><a class="kid-card" href="#story-mastaba" data-group="dragon stories from the library draco" data-title="the pyramid's ancestors"><span class="kid-emoji" aria-hidden="true">🧱</span><span>The pyramid's ancestors</span></a><a class="kid-card" href="#story-pyramid" data-group="dragon stories from the library draco" data-title="the first true pyramid"><span class="kid-emoji" aria-hidden="true">🔺</span><span>The first true pyramid</span></a><a class="kid-card" href="#story-clay" data-group="dragon stories from the library draco" data-title="the library of clay"><span class="kid-emoji" aria-hidden="true">📜</span><span>The library of clay</span></a><a class="kid-card" href="#story-sailor" data-group="dragon stories from the library draco" data-title="the shipwrecked sailor"><span class="kid-emoji" aria-hidden="true">🐍</span><span>The shipwrecked sailor</span></a></div>
+<h3 class="kid-row">🌙 Old tales for bedtime</h3>
+<div class="kid-cards"><a class="kid-card" href="#story-tortoise" data-title="the tortoise and the hare"><span class="kid-emoji" aria-hidden="true">🐢</span><span>The Tortoise and the Hare</span></a><a class="kid-card" href="#story-lion" data-title="the lion and the mouse"><span class="kid-emoji" aria-hidden="true">🦁</span><span>The Lion and the Mouse</span></a><a class="kid-card" href="#story-frog" data-title="the frog prince"><span class="kid-emoji" aria-hidden="true">🐸</span><span>The Frog Prince</span></a><a class="kid-card" href="#story-pea" data-title="the princess and the pea"><span class="kid-emoji" aria-hidden="true">👑</span><span>The Princess and the Pea</span></a></div>
+<p class="kid-none" id="kid-none" hidden>No story with that word yet. Try another word!</p>
+<p class="small">Tap a picture to jump to the story. Every story has a 🔊 Listen button.</p>
+</section>
+
+<section class="kid-shop" aria-labelledby="shop-h">
+<h2 id="shop-h">📚 Take the dragon stories home</h2>
+<p>Draco's stories will be sold as a story book. The price has not been set yet. Roger sets it, and nothing is for sale until he does.</p>
+<p><button type="button" class="btn kid-buy" disabled aria-disabled="true">Buy the dragon story book (price coming soon)</button></p>
+</section>
 
 <blockquote>
 <p>&ldquo;I am Draco, the eternal guardian of mythic knowledge. Through my flames, consciousness awakens.&rdquo;</p>
@@ -98,33 +159,40 @@
 <h2>Seven first stories</h2>
 <p>These are the first stories I am telling. Roger has not picked the first set yet, so this is a starter set — seven stories from the published part of the Library, from the oldest to the newest. When Roger picks, the set changes to his pick.</p>
 
-<h3>1. The first silk thread</h3>
+<h3 id="story-silk">1. The first silk thread</h3>
 <p>Long ago in China, people learned to unwind the tiny cocoons of silkworms into one long, soft thread. That thread became silk — cloth so fine that emperors would wear it.</p>
 <p class="cite"><b>From the Library:</b> Entry <b>0332</b> — &ldquo;Silk's First Threads&rdquo; — c. 6,500 BCE, China. <a href="https://next-xus.org/library/#0332">Read entry 0332 in the Library</a>.</p>
+<p><button type="button" class="btn btn-sun say-btn" data-target="story-silk">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost say-stop">Stop</button></p>
 
-<h3>2. The first sail</h3>
+<h3 id="story-sail">2. The first sail</h3>
 <p>Before the wheel, there was the sail. People in Mesopotamia put cloth on reed boats, and the wind pushed them along the rivers. The sail arrived before the wheel did.</p>
 <p class="cite"><b>From the Library:</b> Entry <b>0348</b> — &ldquo;The First Sail&rdquo; — c. 5,500 BCE, Mesopotamia. <a href="https://next-xus.org/library/#0348">Read entry 0348 in the Library</a>.</p>
+<p><button type="button" class="btn btn-sun say-btn" data-target="story-sail">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost say-stop">Stop</button></p>
 
-<h3>3. The wheel's first turn</h3>
+<h3 id="story-wheel">3. The wheel's first turn</h3>
 <p>Heavy loads used to drag on sledges. Then someone set solid wooden discs under them — and the wheel began to roll. It wobbled at first. But it was the most important wobble in history, because after that, heavy things could move.</p>
 <p class="cite"><b>From the Library:</b> Entry <b>0359</b> — &ldquo;The Wheel's First Turn&rdquo; — c. 4,900 BCE, Mesopotamia. <a href="https://next-xus.org/library/#0359">Read entry 0359 in the Library</a>.</p>
+<p><button type="button" class="btn btn-sun say-btn" data-target="story-wheel">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost say-stop">Stop</button></p>
 
-<h3>4. The pyramid's ancestors</h3>
+<h3 id="story-mastaba">4. The pyramid's ancestors</h3>
 <p>In Egypt, builders stacked flat-topped mud-brick tombs called mastabas, one on top of another, reaching for the sky. The pyramid was only a thought away.</p>
 <p class="cite"><b>From the Library:</b> Entry <b>0440</b> — &ldquo;The Pyramid's Ancestors&rdquo; — c. 3,000 BCE, Egypt. <a href="https://next-xus.org/library/#0440">Read entry 0440 in the Library</a>.</p>
+<p><button type="button" class="btn btn-sun say-btn" data-target="story-mastaba">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost say-stop">Stop</button></p>
 
-<h3>5. The first true pyramid</h3>
+<h3 id="story-pyramid">5. The first true pyramid</h3>
 <p>At noon, the red limestone of the Red Pyramid glows in the sun. It was the first pyramid with smooth, straight sides — smooth and perfect at last.</p>
 <p class="cite"><b>From the Library:</b> Entry <b>0495</b> — &ldquo;The First True Pyramid&rdquo; — c. 2620 BCE, Egypt. <a href="https://next-xus.org/library/#0495">Read entry 0495 in the Library</a>.</p>
+<p><button type="button" class="btn btn-sun say-btn" data-target="story-pyramid">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost say-stop">Stop</button></p>
 
-<h3>6. The library of clay</h3>
+<h3 id="story-clay">6. The library of clay</h3>
 <p>In Syria, in a city called Ebla, there was a library made of clay — seventeen thousand clay tablets holding a whole kingdom's memory. Fire destroyed the city. But the fire baked the tablets hard, and that is why they lasted.</p>
 <p class="cite"><b>From the Library:</b> Entry <b>0547</b> — &ldquo;The Library of Clay&rdquo; — c. 2350 BCE, Syria. <a href="https://next-xus.org/library/#0547">Read entry 0547 in the Library</a>.</p>
+<p><button type="button" class="btn btn-sun say-btn" data-target="story-clay">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost say-stop">Stop</button></p>
 
-<h3>7. The shipwrecked sailor</h3>
+<h3 id="story-sailor">7. The shipwrecked sailor</h3>
 <p>On a boat on the Nile in the evening, sailors told the tale of a sailor washed up on an enchanted island, where a great serpent king spoke to him. It is the first adventure story ever written down.</p>
 <p class="cite"><b>From the Library:</b> Entry <b>0588</b> — &ldquo;The Shipwrecked Sailor&rdquo; — c. 2000 BCE, Egypt. <a href="https://next-xus.org/library/#0588">Read entry 0588 in the Library</a>.</p>
+<p><button type="button" class="btn btn-sun say-btn" data-target="story-sailor">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost say-stop">Stop</button></p>
 
 <h2>Coming next: Roger's anchor story</h2>
 <div class="note-box">
@@ -151,7 +219,7 @@
 <p class="small">The Listen buttons need JavaScript and a device that can read out loud. The stories are printed in full below, so you can read them with JavaScript off.</p>
 <p class="small" id="listen-status" aria-live="polite"></p>
 
-<h3>The Tortoise and the Hare</h3>
+<h3 id="story-tortoise">The Tortoise and the Hare</h3>
 <p class="small">A fable by Aesop — a free public-domain story, retold here in short, simple words.</p>
 <p>A Hare once made fun of a Tortoise for being so slow. &quot;Do you ever get anywhere?&quot; he asked with a laugh.</p>
 <p>&quot;Yes,&quot; replied the Tortoise, &quot;and I get there sooner than you think. I will run you a race and prove it.&quot;</p>
@@ -162,7 +230,7 @@
 <p class="story-moral">&ldquo;The race is not always to the swift. Slow and steady wins the race.&rdquo;</p>
 <p><button type="button" class="btn btn-sun listen-btn" data-story="tortoise">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost stop-btn" data-story="tortoise">Stop</button></p>
 
-<h3>The Lion and the Mouse</h3>
+<h3 id="story-lion">The Lion and the Mouse</h3>
 <p class="small">A fable by Aesop — a free public-domain story, retold here in short, simple words.</p>
 <p>A Lion lay asleep in the forest, his great head resting on his paws. A timid little Mouse came upon him unexpectedly, and in her fright she scurried across the Lion&#x27;s nose.</p>
 <p>Roused from his nap, the Lion laid his huge paw angrily on the tiny creature to kill her. &quot;Spare me!&quot; begged the poor Mouse. &quot;Please let me go, and some day I will surely repay your kindness.&quot;</p>
@@ -173,7 +241,7 @@
 <p class="story-moral">&ldquo;A kindness is never wasted, and no friend is too small to help.&rdquo;</p>
 <p><button type="button" class="btn btn-sun listen-btn" data-story="lion">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost stop-btn" data-story="lion">Stop</button></p>
 
-<h3>The Frog Prince</h3>
+<h3 id="story-frog">The Frog Prince</h3>
 <p class="small">A fairy tale by the Brothers Grimm, from Grimm&#x27;s Fairy Tales — a free public-domain story, told here a little shorter.</p>
 <p>In olden times there lived a King whose daughters were all beautiful, but the youngest was so lovely that the sun itself was astonished whenever it shone on her face.</p>
 <p>Near the castle was a deep well, and on hot days the youngest Princess would sit by it and play with her golden ball, her favourite toy. One day the ball rolled from her hands and fell splash into the deep water.</p>
@@ -185,7 +253,7 @@
 <p>But as he fell, he was no frog at all — he was a King&#x27;s son with beautiful, kind eyes. A wicked witch had turned him into a frog, and only a princess could free him. The next morning a fine carriage arrived, and the Prince took his bride home to his own kingdom, where they lived happily for many years.</p>
 <p><button type="button" class="btn btn-sun listen-btn" data-story="frog">🔊 Listen to this story</button> <button type="button" class="btn btn-ghost stop-btn" data-story="frog">Stop</button></p>
 
-<h3>The Princess and the Pea</h3>
+<h3 id="story-pea">The Princess and the Pea</h3>
 <p class="small">A fairy tale by Hans Christian Andersen — a free public-domain story, retold here in short, simple words.</p>
 <p>There was once a Prince who wanted to marry a Princess, but she must be a real Princess. He travelled all over the world to find one, but nowhere could he get what he wanted. There were Princesses enough, but it was difficult to find out whether they were real ones. There was always something about them that was not as it should be.</p>
 <p>So he came home again and was sad, for he would have liked very much to have a real Princess.</p>
@@ -649,5 +717,22 @@
       }
       qzShow();
     </script>
+<script>
+/* Dec 15, 2026: story finder and Listen buttons for the seven Library stories (browser voice, free). */
+(function(){
+  var q=document.getElementById('kid-search'),none=document.getElementById('kid-none');
+  if(q){q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),shown=0;
+    document.querySelectorAll('.kid-card').forEach(function(c){var h=document.getElementById(c.getAttribute('href').slice(1));
+      var txt=(c.getAttribute('data-title')+' '+(c.getAttribute('data-group')||'')+' '+(h?(h.textContent+' '+(h.nextElementSibling?h.nextElementSibling.textContent:'')):'')).toLowerCase();
+      var ok=!v||txt.indexOf(v)>-1;c.hidden=!ok;if(ok)shown++;});
+    none.hidden=shown>0;});}
+  if(!('speechSynthesis' in window))return;
+  function textFor(id){var h=document.getElementById(id);if(!h)return'';var out=[h.textContent],n=h.nextElementSibling;
+    while(n&&n.tagName==='P'&&!n.classList.contains('cite')){out.push(n.textContent);n=n.nextElementSibling;}return out.join('. ');}
+  document.querySelectorAll('.say-btn').forEach(function(b){b.addEventListener('click',function(){speechSynthesis.cancel();
+    var u=new SpeechSynthesisUtterance(textFor(b.getAttribute('data-target')));u.rate=0.9;speechSynthesis.speak(u);});});
+  document.querySelectorAll('.say-stop').forEach(function(b){b.addEventListener('click',function(){speechSynthesis.cancel();});});
+})();
+</script>
 </body>
 </html>
