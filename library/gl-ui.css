@@ -403,3 +403,14 @@ body.gl .gl-stage{min-height:0!important}
 body.gl.gl-chrome-tight header.site{padding-top:2px!important;padding-bottom:2px!important}
 body.gl.gl-chrome-tight .gl-toolbar{padding-top:2px!important;padding-bottom:2px!important}
 body.gl.gl-chrome-tight .gl-toolbar .btn,body.gl.gl-chrome-tight .gl-toolbar #tup,body.gl.gl-chrome-tight .gl-toolbar #tdown{min-height:44px!important}
+
+/* Follow-up (2026-12-16): small layout leftovers from the PR #32 checks. */
+/* 1. The focused Skip link is drawn above the header and toolbar (it was z-index 9, under the toolbar's 35). */
+body.gl a.skip:focus,body.gl a.skip:focus-visible{position:fixed;z-index:100;max-width:calc(100vw - 16px)}
+/* 2. Compact header: the brand wraps onto a second line at the space instead of running under the Menu button. */
+body.gl.gl-chrome-tight header.site .brand{white-space:normal!important;overflow-wrap:normal!important;word-break:normal;line-height:1.1}
+/* Narrow phones at huge text: "HumanCodex" alone is wider than the space beside Menu, so let the brand text scale with the width (never under 22px). */
+@media (max-width:340px){body.gl.gl-chrome-tight header.site .brand{font-size:max(22px,min(.42rem,7vw))!important}}
+/* 3. Stack layout: keep the "Play the video" label inside the video, just above its bottom edge, so it never runs into the title box. */
+body.gl.gl-lay-stack .gl-playlabel{top:auto!important;bottom:.2rem!important}
+body.gl.gl-label-hide .gl-playlabel{display:none!important}
