@@ -321,3 +321,77 @@ body.gl .nx-voicebar .btn{font-size:clamp(18px,.62rem,24px);min-height:48px;max-
 }
 
 @media (max-width:759px){ .gl-scroll{white-space:normal} }
+
+/* ===== Round 3 (2026-12-15): one measured layout rule instead of per-breakpoint guesses =====
+ * gl-ui.js measures the real header, toolbar and bottom bar (ResizeObserver -> --gl-top-h, --gl-bar-h), sizes the video (--gl-stage-h)
+ * and picks the title placement: gl-lay-over (title over the video), gl-lay-side (title beside the video) or gl-lay-stack (title below the
+ * video, normal flow, page scrolls). These rules come last so they replace the earlier breakpoint-specific hero sizing. */
+body.gl .gl-stage{min-height:max(96px,min(180px,45svh))!important;height:var(--gl-stage-h,min(56.25vw,50vh))!important;max-height:none}
+body.gl .gl-hero{display:block;position:relative;padding:0;gap:0}
+/* stack: title below the video */
+body.gl.gl-lay-stack .gl-hero-box{position:static;order:0;max-width:none;max-height:none;overflow:visible;margin:.3rem max(4vw,12px) .1rem;display:block;align-self:auto}
+/* side: title beside the video */
+body.gl.gl-lay-side .gl-hero{display:flex;flex-direction:row;align-items:stretch;gap:.4rem;padding:0 max(4vw,12px);box-sizing:border-box}
+body.gl.gl-lay-side .gl-stage{flex:1 1 58%;width:auto;min-width:0}
+body.gl.gl-lay-side .gl-hero-box{position:static;order:-1;flex:1 1 38%;max-width:none;max-height:none;overflow:visible;margin:0;align-self:stretch;
+  display:flex;flex-direction:column;justify-content:center;padding:.2rem .6rem;background:rgba(5,6,20,.6)}
+body.gl.gl-lay-side .gl-hero-box h1{font-size:1rem;line-height:1.05;margin:0}
+body.gl.gl-lay-side .gl-hero-sub{font-size:.66rem;margin:.1em 0}
+body.gl.gl-lay-side .gl-scroll{font-size:.7rem;margin:0}
+body.gl.gl-lay-side .gl-playicon{left:50%;top:64%;width:2.4rem;height:2.4rem;font-size:1.1rem}
+body.gl.gl-lay-side .gl-playlabel{left:50%;display:none}
+/* over: title over the lower-left of the video (only when measured clear of the toolbar and the bottom bar) */
+body.gl.gl-lay-over .gl-hero-box{position:absolute;left:max(4vw,12px);bottom:.8rem;max-width:min(52%,24rem);max-height:none;overflow:visible;margin:0;display:block}
+body.gl.gl-lay-over .gl-playicon{left:76%;top:50%}
+body.gl.gl-lay-over .gl-playlabel{left:76%;display:block}
+
+/* Toolbar: one row whenever it fits (gl-ui.js switches to icon-only buttons with aria-labels when the labels do not fit). */
+body.gl .gl-toolbar,body.gl.gl-bub-open .gl-toolbar{flex-wrap:nowrap}
+body.gl .gl-toolbar #tup,body.gl .gl-toolbar #tdown{order:0;flex:0 0 auto;min-width:1.8rem}
+body.gl.gl-tb-wrap .gl-toolbar{flex-wrap:wrap}
+body.gl.gl-tb-icons .gl-toolbar .gl-lbl{display:none}
+body.gl.gl-tb-icons .gl-toolbar .btn{min-width:2.2rem}
+
+/* Bubble in the side layout: over the top of the video (right side), clear of the title box on the left. */
+body.gl.gl-lay-side .gl-bubble-row .gl-bubble{left:auto;right:max(4vw,12px);width:max-content;max-width:58%;align-items:center;top:.3rem;padding:.1rem .25rem}
+body.gl.gl-lay-side .gl-bubble #glBubbleGo{font-size:min(.5rem,17px)}
+body.gl.gl-lay-side .gl-bubble::before,body.gl.gl-lay-side .gl-bubble::after{display:none}
+/* In the stack layout the bubble floats over the top of the video; the play button moves down while it is open. */
+body.gl.gl-lay-stack.gl-bub-open .gl-playicon{top:70%}
+body.gl.gl-lay-stack.gl-bub-open .gl-playlabel{display:none}
+
+/* A hidden bubble must stay hidden: the display:flex above would otherwise override the hidden attribute. */
+.gl-bubble[hidden]{display:none!important}
+
+/* ===== Round 3b (2026-12-15): compact chrome when the top bars would reach the bottom bar, rest-position pushes, small play button ===== */
+body.gl.gl-lay-stack .gl-hero-box{margin-top:calc(.3rem + var(--gl-stack-push,0px))}
+body.gl .gl-actions,body.gl.gl-lay-side .gl-actions,body.gl.gl-lay-stack .gl-actions{margin-top:calc(.4rem + var(--gl-after-push,0px))}
+body.gl.gl-chrome-tight header.site{flex-wrap:nowrap!important;padding:3px max(3vw,8px)!important;gap:.3rem}
+body.gl.gl-chrome-tight header.site .brand{white-space:nowrap!important;font-size:max(22px,.42rem)!important}
+body.gl.gl-chrome-tight .gl-menu summary{min-height:44px!important;padding:.05em .5em!important;font-size:max(22px,.4rem)}
+body.gl.gl-chrome-tight .gl-toolbar{padding:3px max(2vw,6px)!important;gap:4px!important}
+body.gl.gl-chrome-tight:not(.gl-tb-wrap) .gl-toolbar{flex-wrap:nowrap!important}
+body.gl.gl-chrome-tight .gl-toolbar .btn,body.gl.gl-chrome-tight .gl-toolbar #tup,body.gl.gl-chrome-tight .gl-toolbar #tdown{min-height:48px!important;padding:2px 8px!important;flex:0 1 auto!important}
+body.gl.gl-play-small .gl-playicon{width:56px!important;height:56px!important;font-size:26px!important}
+body.gl.gl-play-small .gl-playlabel{display:none}
+/* Phone brand text at least 22px (Visual Engine note 5). */
+@media (max-width:759px){body.gl header.site .brand{font-size:max(22px,.6rem)}}
+html,body{overflow-anchor:none}
+/* Closed Menu panel must not widen the page when the compact header pushes the Menu to the right edge. */
+body.gl .gl-menu{position:relative}
+body.gl .gl-menu nav{position:absolute;right:0;top:100%;z-index:60;min-width:max-content;max-width:92vw}
+body.gl.gl-chrome-tight header.site .brand{flex:0 1 auto;min-width:0}
+body.gl.gl-chrome-tight .gl-menu{flex:0 0 auto}
+body.gl .gl-hero{margin-top:var(--gl-stage-push,0px)}
+body.gl.gl-play-left .gl-playicon,body.gl.gl-play-left .gl-playlabel{left:22%!important}
+body.gl.gl-bub-compact .gl-bubble{padding:.05rem .2rem!important}
+body.gl.gl-bub-compact .gl-bubble #glBubbleGo{font-size:max(16px,.42rem)!important;line-height:1.15!important}
+/* Bubble placed below the video, in normal flow, when it would otherwise cover the play button or rest under the bar. */
+body.gl.gl-bub-below .gl-bubble-row,body.gl.gl-bub-below .gl-bubble-row:has(.gl-bubble){position:static!important;height:auto!important;display:flex!important;justify-content:center;pointer-events:auto;overflow:visible}
+body.gl.gl-bub-below .gl-bubble-row .gl-bubble{position:relative!important;left:auto!important;right:auto!important;top:auto!important;margin:.4rem auto!important;max-width:92vw!important;width:max-content}
+body.gl.gl-chrome-tight .gl-toolbar{padding-left:4px!important;padding-right:4px!important}
+/* Keep the play button inside the video: centre it vertically in the stack layout when it would spill past the bottom. */
+body.gl.gl-lay-stack .gl-playicon{top:50%!important}
+body.gl .gl-hero>.gl-bubble-row{display:flex!important;justify-content:center;position:static!important;height:auto!important}
+body.gl .gl-hero>.gl-bubble-row{margin-top:var(--gl-bubrow-push,0px)}
+body.gl.gl-chrome-tight .gl-toolbar{overflow-x:clip}
