@@ -1,6 +1,6 @@
 /* NextXus provider picker + free-question gate. HumanCodex Federation.
  * One shared file for every AI feature on the independent (GitHub) sites.
- * Providers: MiMo, DeepSeek, Grok (xAI), OpenAI. No Emergent endpoint here by design.
+ * Providers: MiMo, DeepSeek, OpenAI. No Emergent endpoint here by design.
  * A visitor's key is kept in this browser (localStorage) and sent only to the provider they pick.
  * Free allowance: the first FREE_LIMIT questions run on the Federation's server (per-IP, enforced there);
  * after that the visitor's own key is required. */
@@ -9,7 +9,6 @@
   var PROVIDERS = {
     mimo:     {label: "MiMo (Xiaomi)",  endpoint: "https://api.xiaomimimo.com/v1/chat/completions", model: "mimo-v2.6-flash", maxTokens: 800},
     deepseek: {label: "DeepSeek",       endpoint: "https://api.deepseek.com/chat/completions",      model: "deepseek-chat",   maxTokens: 500},
-    grok:     {label: "Grok (xAI)",     endpoint: "https://api.x.ai/v1/chat/completions",           model: "grok-3-mini",     maxTokens: 800},
     openai:   {label: "OpenAI",         endpoint: "https://api.openai.com/v1/chat/completions",     model: "gpt-4o-mini",     maxTokens: 500}
   };
 

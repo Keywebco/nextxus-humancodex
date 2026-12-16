@@ -46,7 +46,20 @@
   function hideBubble(remember){if(bub)bub.hidden=true;if(remember){try{sessionStorage.setItem("gl_bubble","1");}catch(e){}}}
   if(bub){
     var seen=false;try{seen=sessionStorage.getItem("gl_bubble")==="1";}catch(e){}
-    if(!seen)setTimeout(function(){bub.hidden=false;setTimeout(function(){bub.hidden=true;},12000);},2500);
+    function aimTail(){ /* put the tail under the middle of the Search button */
+      var sb=$("glSearch");if(!sb)return;
+      var sr=sb.getBoundingClientRect(),br=bub.getBoundingClientRect();
+      var want=sr.left+sr.width/2;
+      if(window.innerWidth>=760){ /* desktop: slide the bubble left so it sits centred under Search */
+        bub.style.marginRight="0px";
+        var b0=bub.getBoundingClientRect();
+        bub.style.marginRight=Math.max(0,Math.round((b0.left+b0.width/2)-want))+"px";
+        br=bub.getBoundingClientRect();
+      } else bub.style.marginRight="";
+      bub.style.setProperty("--gl-tail",Math.max(10,Math.min(Math.round(br.width-32),Math.round(br.right-want-11)))+"px");
+    }
+    if(!seen)setTimeout(function(){bub.hidden=false;aimTail();setTimeout(function(){hideBubble(true);},10000);},3000);
+    window.addEventListener("resize",function(){if(!bub.hidden)aimTail();});
     var x=$("glBubbleX");if(x)x.addEventListener("click",function(){hideBubble(true);});
   }
 
