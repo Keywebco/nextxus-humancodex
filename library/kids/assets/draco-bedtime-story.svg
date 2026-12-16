@@ -1,0 +1,38 @@
+<svg class="bedtime-svg" viewBox="0 0 640 400" role="img" aria-labelledby="bt-title bt-desc" xmlns="http://www.w3.org/2000/svg">
+<title id="bt-title">Draco the dragon reads a bedtime story</title>
+<desc id="bt-desc">A friendly green dragon sits under the moon and stars, holding an open storybook and reading aloud.</desc>
+<defs>
+<radialGradient id="bt-sky" cx="50%" cy="30%" r="80%"><stop offset="0" stop-color="#3a2a8c"/><stop offset=".6" stop-color="#1a1650"/><stop offset="1" stop-color="#0b0a2a"/></radialGradient>
+<radialGradient id="bt-moon" cx="40%" cy="40%" r="60%"><stop offset="0" stop-color="#fffbe0"/><stop offset="1" stop-color="#ffd86b"/></radialGradient>
+<radialGradient id="bt-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fff3a8" stop-opacity=".9"/><stop offset="1" stop-color="#fff3a8" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="640" height="400" rx="24" fill="url(#bt-sky)"/>
+<g class="bt-stars" fill="#fff"><circle cx="60" cy="50" r="3"/><circle cx="150" cy="95" r="2.5"/><circle cx="250" cy="40" r="3"/><circle cx="380" cy="70" r="2"/><circle cx="600" cy="150" r="3"/><circle cx="560" cy="40" r="2"/><circle cx="90" cy="170" r="2"/><circle cx="330" cy="130" r="2.5"/></g>
+<circle cx="520" cy="85" r="48" fill="url(#bt-moon)"/><circle cx="540" cy="72" r="40" fill="#1f1a5c" opacity=".55"/>
+<ellipse cx="320" cy="385" rx="330" ry="40" fill="#2b6b3f"/>
+<g class="bt-dragon">
+<path d="M150 330 C90 330 70 290 100 270 C120 258 140 270 150 285" fill="none" stroke="#2fbf5a" stroke-width="22" stroke-linecap="round"/>
+<path d="M95 268 l-14 -12 l20 2 z" fill="#ff6b6b"/>
+<path d="M205 200 L120 130 L150 210 L110 190 L170 245 Z" fill="#45d070" stroke="#1d8f42" stroke-width="4" stroke-linejoin="round"/>
+<ellipse cx="240" cy="280" rx="95" ry="85" fill="#36c463"/>
+<ellipse cx="250" cy="295" rx="55" ry="62" fill="#ffe27a"/>
+<path d="M205 245 q45 10 90 0 M200 275 q50 10 100 0 M205 305 q45 10 90 0" stroke="#e0b84a" stroke-width="4" fill="none"/>
+<path d="M180 210 l-8 -24 l20 14 l2 -26 l16 22 l8 -24 l10 26" fill="#ff6b6b"/>
+<ellipse cx="300" cy="175" rx="70" ry="58" fill="#36c463"/>
+<ellipse cx="355" cy="195" rx="42" ry="30" fill="#45d070"/>
+<circle cx="372" cy="186" r="4" fill="#1d6b35"/><circle cx="385" cy="196" r="4" fill="#1d6b35"/>
+<path d="M265 125 l-10 -40 l30 30 z M320 120 l10 -42 l14 40 z" fill="#ffe27a" stroke="#d8a93a" stroke-width="3"/>
+<ellipse cx="300" cy="165" rx="20" ry="23" fill="#fff"/><circle cx="306" cy="170" r="10" fill="#1b2a4a"/><circle cx="310" cy="166" r="3.5" fill="#fff"/>
+<ellipse cx="342" cy="160" rx="16" ry="19" fill="#fff"/><circle cx="347" cy="165" r="8" fill="#1b2a4a"/><circle cx="350" cy="161" r="3" fill="#fff"/>
+<path class="bt-mouth" d="M330 210 q18 14 38 0" stroke="#1d6b35" stroke-width="4" fill="none" stroke-linecap="round"/>
+<ellipse cx="200" cy="355" rx="38" ry="18" fill="#2fbf5a"/><ellipse cx="290" cy="358" rx="38" ry="18" fill="#2fbf5a"/>
+</g>
+<g class="bt-book">
+<ellipse cx="370" cy="290" rx="120" ry="70" fill="url(#bt-glow)"/>
+<path d="M300 300 L370 285 L370 335 L300 350 Z" fill="#fff8e6" stroke="#b5452e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M440 300 L370 285 L370 335 L440 350 Z" fill="#fffdf4" stroke="#b5452e" stroke-width="5" stroke-linejoin="round"/>
+<path d="M312 305 l45 -9 M312 317 l45 -9 M312 329 l45 -9 M383 296 l45 9 M383 308 l45 9 M383 320 l45 9" stroke="#8a7a6a" stroke-width="3"/>
+<ellipse cx="300" cy="320" rx="18" ry="14" fill="#36c463"/><ellipse cx="440" cy="320" rx="18" ry="14" fill="#36c463"/>
+</g>
+<g class="bt-zz" fill="#bfe6ff" font-family="Georgia,serif" font-weight="700"><text x="470" y="250" font-size="30">z</text><text x="500" y="220" font-size="38">z</text><text x="538" y="185" font-size="46">Z</text></g>
+</svg>
