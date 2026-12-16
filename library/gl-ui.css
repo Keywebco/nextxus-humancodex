@@ -1,0 +1,405 @@
+/* Galactic Library UI, 2026-12-15 (Roger: large print, voice first, phone first). Everything is scoped to body.gl so other pages are untouched.
+ * All sizes are rem, and reader.js sets the root size (34px by default), so A+ and A- scale every word on the page. */
+html{font-size:34px;-webkit-text-size-adjust:100%}
+body.gl{font-size:1rem;line-height:1.5;padding-bottom:5rem;min-width:0}
+html[data-theme="dark"] body.gl,html:not([data-theme]) body.gl{--bg:#070a18;--bg2:rgba(10,14,38,.42);--bg3:rgba(255,216,77,.30);--text:#fff;--dim:#e8ecff;--gold:#ffd84d;--gold-dim:#e6bd33;--blue:#9ad6ff;
+  background:radial-gradient(900px 700px at 12% 0%,rgba(130,80,230,.40),transparent 65%),radial-gradient(800px 700px at 95% 28%,rgba(40,130,240,.32),transparent 65%),radial-gradient(900px 600px at 25% 100%,rgba(210,80,170,.24),transparent 65%),#070a18;color:var(--text)}
+html[data-theme="light"] body.gl{background:var(--bg)}
+html[data-theme="high"] body.gl{background:#000}
+body.gl::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.75;
+  background-image:radial-gradient(1.6px 1.6px at 20px 30px,#fff,transparent),radial-gradient(1.2px 1.2px at 90px 120px,#ffe9a8,transparent),radial-gradient(1.6px 1.6px at 160px 60px,#bcd8ff,transparent);
+  background-size:200px 200px,260px 260px,320px 320px}
+html[data-theme="light"] body.gl::before,html[data-theme="high"] body.gl::before{display:none}
+:where(body.gl *){max-width:100%;overflow-wrap:anywhere}
+:where(body.gl) :is(img,video,iframe){max-width:100%}
+body.gl main{max-width:1100px;margin:0 auto;padding:0 max(4vw,12px)}
+body.gl h1{font-size:2rem;line-height:1.1}
+body.gl h2{font-size:1.35rem;margin:1.2em 0 .4em;scroll-margin-top:1rem}
+body.gl h3{font-size:1.1rem}
+body.gl .lead,body.gl .note{font-size:.9rem}
+body.gl .note{color:var(--dim)}
+body.gl p,body.gl li{text-shadow:0 1px 3px rgba(0,0,0,.65)}
+html[data-theme="light"] body.gl p,html[data-theme="light"] body.gl li{text-shadow:none}
+body.gl a{color:var(--gold)}
+body.gl .btn,body.gl button.btn{font-size:.8rem;padding:.4em .9em;min-height:2.4rem;border-radius:.5rem;line-height:1.2}
+html[data-theme="dark"] body.gl .btn,html:not([data-theme]) body.gl .btn{background:var(--gold);color:#000}
+html[data-theme="dark"] body.gl .btn.alt,html:not([data-theme]) body.gl .btn.alt{background:rgba(0,0,0,.35);color:var(--gold);border:2px solid var(--gold)}
+body.gl .card{background:var(--bg2);border:1px solid var(--bg3);border-radius:.6rem;padding:.6rem .8rem;margin:.6rem 0}
+html[data-theme="dark"] body.gl .card,html:not([data-theme]) body.gl .card{-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+body.gl .card p{font-size:.9rem}
+body.gl input[type=search],body.gl input[type=text],body.gl select{font-size:.85rem;min-height:2.2rem;padding:.3em .5em;border:3px solid var(--gold);border-radius:.5rem;color:var(--text);background:rgba(0,0,0,.45)}
+body.gl input:focus,body.gl select:focus,body.gl button:focus,body.gl a:focus,body.gl summary:focus{outline:.12rem solid #fff;outline-offset:.1rem}
+body.gl form.row{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+body.gl form.row input{flex:1 1 9rem;min-width:0}
+body.gl .nx-mic{margin-left:0}
+body.gl header.site{display:flex;flex-wrap:wrap;gap:.4rem;align-items:center;justify-content:space-between;padding:.3rem max(4vw,12px);background:rgba(4,6,18,.55)}
+body.gl header.site .brand{font-size:.62rem}
+body.gl .gl-menu summary{font-size:.6rem;font-weight:700;color:#000;background:var(--gold);border-radius:.5rem;padding:.2em .7em;cursor:pointer;list-style:none;min-height:2rem;display:flex;align-items:center}
+body.gl .gl-menu summary::-webkit-details-marker{display:none}
+body.gl .gl-menu nav{display:flex;flex-direction:column;gap:.1rem;margin-top:.3rem;background:rgba(4,6,18,.92);border:1px solid var(--gold);border-radius:.5rem;padding:.3rem .6rem}
+body.gl .gl-menu nav a{font-size:.8rem;padding:.2em 0;text-decoration:none}
+
+/* top toolbar: Back, Forward, Search, A-, A+ */
+.gl-toolbar{display:flex;flex-wrap:wrap;gap:.25rem;align-items:center;justify-content:center;padding:.3rem max(4vw,12px);background:rgba(4,6,18,.75);border-bottom:2px solid var(--gold-dim,#e6bd33)}
+.gl-toolbar .btn{font-size:.55rem!important;padding:.25em .3em!important;min-height:2.1rem!important;flex:1 1 auto;white-space:nowrap}
+.gl-toolbar #tup,.gl-toolbar #tdown{font-size:.95rem!important;flex:1 1 40%;order:-1;font-weight:800}
+@media (min-width:760px){.gl-toolbar #tup,.gl-toolbar #tdown{order:0;flex:0 0 auto;min-width:2.3rem}}
+.gl-toolbar .gl-size{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);margin:0}
+@media (min-width:760px){.gl-toolbar{position:sticky;top:0;z-index:30}}
+
+/* hero: the video leads the page */
+.gl-hero{position:relative;width:100%;margin:0 0 .4rem}
+.gl-stage{position:relative;width:100%;height:min(56.25vw,50vh);min-height:8rem;background:#000;overflow:hidden}
+.gl-stage iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.gl-play{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:absolute;inset:0;width:100%;height:100%}
+.gl-play:focus-visible{outline:.15rem solid #fff;outline-offset:-.3rem}
+.gl-play img{width:100%;height:100%;object-fit:cover;display:block;filter:brightness(.8)}
+.gl-playicon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:3.2rem;height:3.2rem;border-radius:50%;background:var(--gold,#ffd84d);color:#000;font-size:1.5rem;display:flex;align-items:center;justify-content:center;padding-left:.2rem;box-shadow:0 0 0 .2rem rgba(0,0,0,.45),0 0 1.5rem rgba(255,216,77,.7)}
+.gl-playlabel{position:absolute;left:50%;top:calc(50% + 2.1rem);transform:translateX(-50%);font-size:.75rem;font-weight:800;color:#fff;background:rgba(0,0,0,.55);padding:.1em .6em;border-radius:.4rem;white-space:nowrap}
+.gl-hero-box{background:rgba(5,6,20,.4);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);border:1px solid rgba(255,216,77,.5);border-radius:.7rem;padding:.4rem .8rem;margin:.4rem max(4vw,12px);text-shadow:0 2px 6px #000,0 0 2px #000}
+.gl-hero-box h1{margin:.05em 0;color:#fff}
+.gl-hero-sub{margin:.1em 0 .3em;font-size:.9rem;color:#fff}
+.gl-scroll{display:inline-block;font-size:.85rem;font-weight:800;color:#ffd84d;text-decoration:none;margin:.1em 0}
+@media (min-width:760px){
+  .gl-hero-box{position:absolute;left:max(4vw,12px);bottom:.8rem;max-width:min(52%,24rem);margin:0;pointer-events:auto}
+  .gl-playicon{left:76%}.gl-playlabel{left:76%}
+  .gl-hero.is-playing .gl-hero-box{display:none}
+}
+.gl-actions{display:flex;flex-wrap:wrap;gap:.4rem;margin:.4rem max(4vw,12px) 0}
+.gl-actions .btn{flex:1 1 12rem;text-align:center;font-size:.8rem}
+html[data-theme="light"] .gl-hero-box,html[data-theme="high"] .gl-hero-box{background:rgba(0,0,0,.7)}
+
+/* Astris */
+.gl-astris .gl-avatar{display:flex;gap:.6rem;align-items:center}
+.gl-astris .gl-avatar img{width:3rem;height:3rem;border-radius:50%;border:2px solid var(--gold);object-fit:cover;flex:0 0 auto}
+.gl-astris h2{margin:0;font-size:1.2rem}
+.gl-astris .gl-sub{display:block;font-size:.6rem;font-weight:400;color:var(--dim)}
+body.gl #astq,body.gl #fq,body.gl #q{font-size:.9rem;min-height:2.4rem;flex:1 1 9rem}
+body.gl #astform .btn,body.gl #sform .btn{font-size:.85rem;font-weight:800;min-height:2.4rem}
+body.gl details.gl-more{margin:.5rem 0}
+body.gl details.gl-more summary{font-size:.8rem;font-weight:700;color:var(--gold);cursor:pointer;min-height:2rem}
+body.gl details.gl-more video{width:100%;max-width:22rem;height:auto;border-radius:.6rem;border:2px solid var(--gold);background:#000}
+#astout{margin-top:.5rem}
+.gl-qa{border-top:2px solid var(--gold-dim);padding-top:.4rem;margin-top:.5rem}
+.gl-q{margin:.2em 0;font-size:1rem;color:var(--gold)}
+.gl-said{font-size:1rem;color:#fff;background:rgba(255,216,77,.12);border-left:.2rem solid var(--gold);padding:.3rem .6rem;border-radius:.3rem}
+.gl-listen-row{margin:.3rem 0}
+body.gl .gl-listen{font-size:.9rem!important;min-height:2.6rem;font-weight:800}
+.gl-pulse{outline:.12rem solid #fff;background:#ffd84d!important;color:#000!important}
+@media (prefers-reduced-motion:no-preference){
+  .gl-pulse{animation:glpulse 1.4s ease-in-out infinite}
+  @keyframes glpulse{0%,100%{box-shadow:0 0 0 0 rgba(255,216,77,0);transform:scale(1)}50%{box-shadow:0 0 0 .3rem rgba(255,216,77,.6);transform:scale(1.03)}}
+  .gl-bubble:not([hidden]){animation:glpop .5s ease-out}
+  @keyframes glpop{from{transform:translateY(1rem) scale(.8);opacity:0}to{transform:none;opacity:1}}
+}
+
+/* bottom voice bar (from the shared voice.js) */
+body.gl .nx-voicebar{position:fixed;left:0;right:0;bottom:0;z-index:40;margin:0;border-radius:.6rem .6rem 0 0;border:2px solid var(--gold);border-bottom:0;background:rgba(4,6,18,.94);display:flex;flex-wrap:nowrap;gap:.35rem;padding:.3rem max(2vw,8px);align-items:center}
+body.gl .nx-voicebar .btn{font-size:.62rem;flex:1 1 auto;min-height:2.4rem;padding:.25em .4em;white-space:nowrap}
+body.gl .nx-voicebar .nx-readpage{flex:2 1 auto}
+body.gl .nx-voicebar .nx-readpage{background:var(--gold)!important;color:#000!important;font-weight:800}
+body.gl #nx-voice-status{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);border:0;padding:0;margin:0}
+body.gl .nx-autolabel{font-size:.75rem;margin:.3rem 0}
+body.gl .nx-autolabel input{width:1.2rem;height:1.2rem}
+.nx-reading{outline:.12rem solid #ffd84d;outline-offset:.2rem;background:rgba(255,216,77,.14);border-radius:.2rem}
+body.gl .nx-read{font-size:.8rem}
+
+/* search bubble: a small speech bubble anchored just under the toolbar, pointing up at the Search button.
+   It sits in its own row directly under the toolbar buttons, so it pushes the page down instead of covering anything (at any text size), and scrolls away with the toolbar. */
+.gl-toolbar{position:relative}
+.gl-bubble-row{flex:1 0 100%;display:flex;justify-content:flex-end;order:9}
+.gl-bubble-row:has(.gl-bubble[hidden]){display:none}
+.gl-bubble-row:has(.gl-bubble[hidden]){display:none}
+.gl-bubble{position:relative;margin:.6rem 0 .15rem;z-index:36;font-size:.8rem;width:max-content;max-width:min(70vw,9.5rem);display:flex;align-items:flex-start;gap:.15rem;background:#fff;color:#000;border:3px solid var(--gold,#ffd84d);border-radius:.6rem;box-shadow:0 .2rem 1rem rgba(0,0,0,.6);padding:.2rem .25rem}
+.gl-bubble::before,.gl-bubble::after{content:"";position:absolute;right:var(--gl-tail,1.2rem);width:0;height:0;border-left:.32rem solid transparent;border-right:.32rem solid transparent}
+.gl-bubble::before{top:-.62rem;border-bottom:.62rem solid var(--gold,#ffd84d)}
+.gl-bubble::after{top:-.48rem;border-bottom:.52rem solid #fff}
+.gl-bubble button{all:unset;cursor:pointer;box-sizing:border-box}
+#glBubbleGo{font-size:.65rem;font-weight:800;line-height:1.25;flex:1 1 auto;padding:.1rem .2rem;text-shadow:none}
+#glBubbleX{font-size:.7rem;min-width:1.6rem;min-height:1.6rem;text-align:center;font-weight:800;background:#000!important;color:#fff;border-radius:50%}
+.gl-bubble button:focus-visible{outline:.1rem solid #000}
+
+/* poem list and text */
+body.gl .poem-row{padding:.4rem 0}
+body.gl .poem-row a{font-size:.9rem}
+body.gl .poem-row p,body.gl .pm{font-size:.75rem}
+body.gl pre.poemtext{font-size:1rem}
+body.gl .readbar{background:var(--bg2);font-size:.8rem;gap:.4rem}
+body.gl .readbar .btn{font-size:.7rem}
+body.gl footer.site{font-size:.6rem;padding-bottom:5rem}
+@media print{.gl-hero,.gl-toolbar,.gl-bubble,.gl-actions,.gl-menu{display:none!important}body.gl{background:#fff;color:#000;padding-bottom:0}}
+
+@media (max-width:759px){.gl-bubble{max-width:100%;padding:.1rem .2rem;align-items:center}.gl-bubble #glBubbleGo{font-size:.55rem;line-height:1.2;overflow-wrap:normal;word-break:normal}.gl-bubble #glBubbleX{min-width:1.3rem;min-height:1.3rem;font-size:.6rem}}
+/* phone: shorter title box so the Hear / Ask buttons come closer to the first screen */
+@media (max-width:759px){
+  .gl-hero-box{padding:.15rem .6rem .2rem;margin:.25rem max(4vw,12px) .1rem}
+  body.gl .gl-hero-box h1{font-size:1.2rem;line-height:1.05;margin:0}
+  .gl-hero-sub{margin:0;font-size:.75rem;line-height:1.25}
+  .gl-scroll{margin:0;font-size:.8rem;line-height:1.3}
+  .gl-actions{margin-top:.25rem}
+}
+
+/* ===== Round 2 fixes (2026-12-15): reviews by Visual Engine and Chief of Staff ===== */
+/* Bottom bar height is measured by gl-ui.js (ResizeObserver) and published as --gl-bar-h; --gl-top-h is header + toolbar. */
+html{scroll-padding-bottom:calc(var(--gl-bar-h,5.5rem) + .5rem);scroll-padding-top:.5rem}
+@media (min-width:760px){html{scroll-padding-top:calc(var(--gl-top-h,6rem) - 2rem)}}
+body.gl{padding-bottom:calc(var(--gl-bar-h,5.5rem) + .6rem)}
+body.gl :is(a,button,input,select,textarea,summary,[tabindex]){scroll-margin-bottom:calc(var(--gl-bar-h,5.5rem) + .5rem)}
+body.gl footer.site{padding-bottom:1rem}
+
+/* Bottom voice bar: always one row, compact. Font and height are capped in px so 64px text does not make a 194px bar. */
+body.gl .nx-voicebar{flex-wrap:nowrap;gap:.3rem;padding:6px max(2vw,8px);padding-bottom:max(6px,env(safe-area-inset-bottom))}
+body.gl .nx-voicebar .btn{font-size:clamp(18px,.62rem,24px);min-height:48px;max-height:64px;padding:.2em .4em;white-space:nowrap;min-width:0;overflow:hidden}
+
+/* Toolbar labels: at least 22px (were 18.7px) */
+.gl-toolbar .btn{font-size:max(22px,.65rem)!important}
+.gl-toolbar #tup,.gl-toolbar #tdown{font-size:max(26px,.95rem)!important}
+
+/* Search bubble: floats just under the toolbar instead of taking a row, so opening it never pushes the title or the video down. */
+.gl-bubble-row,.gl-bubble-row:has(.gl-bubble[hidden]){display:block;position:absolute;left:0;right:0;top:100%;height:0;flex:none;overflow:visible;pointer-events:none}
+.gl-bubble-row .gl-bubble{position:absolute;right:max(4vw,12px);top:.55rem;margin:0;pointer-events:auto}
+.gl-toolbar{z-index:35}
+
+/* Light theme removed: any leftover light rules no longer apply. */
+
+/* Phone portrait: brand and Menu share one row, and the video stage is sized so the whole title box (with "Scroll down to explore")
+   ends above the fixed bottom bar. */
+@media (max-width:759px){
+  body.gl header.site{flex-wrap:nowrap;padding:.2rem max(4vw,12px)}
+  body.gl header.site .brand{font-size:max(18px,.6rem)}
+  .gl-stage{height:clamp(6rem,calc(100vh - var(--gl-top-h,13.5rem) - var(--gl-bar-h,4rem) - 7.6rem),56.25vw);height:clamp(6rem,calc(100svh - var(--gl-top-h,13.5rem) - var(--gl-bar-h,4rem) - 7.6rem),56.25vw);min-height:0}
+}
+
+/* Short landscape screens (phones turned sideways): compact bars, and the title box sits beside the video instead of over it. */
+@media (max-height:520px) and (orientation:landscape){
+  body.gl header.site{padding:.1rem max(4vw,12px)}
+  body.gl .gl-menu summary{min-height:1.4rem;padding:.1em .7em}
+  .gl-toolbar{padding:.15rem max(4vw,12px)}
+  .gl-toolbar .btn,.gl-toolbar #tup,.gl-toolbar #tdown{min-height:1.5rem!important;padding:.15em .5em!important}
+  .gl-hero{display:flex;align-items:stretch;gap:.4rem;padding:0 max(4vw,12px);box-sizing:border-box}
+  .gl-stage{flex:1 1 56%;width:auto;min-height:0;height:auto;aspect-ratio:auto;
+    height:calc(100vh - var(--gl-top-h,5rem) - var(--gl-bar-h,3.6rem) - .5rem);height:calc(100svh - var(--gl-top-h,5rem) - var(--gl-bar-h,3.6rem) - .5rem)}
+  .gl-hero-box{position:static;flex:1 1 40%;max-width:none;margin:0;align-self:stretch;display:flex;flex-direction:column;justify-content:center;
+    padding:.2rem .6rem;background:rgba(5,6,20,.55)}
+  body.gl .gl-hero-box h1{font-size:1.2rem;line-height:1.05;margin:0}
+  .gl-hero-sub{font-size:.7rem;margin:.1em 0}
+  .gl-scroll{font-size:.75rem;margin:0}
+  .gl-playicon{left:50%;width:2.4rem;height:2.4rem;font-size:1.1rem}
+  .gl-playlabel{left:50%;top:calc(50% + 1.6rem);font-size:.65rem}
+  .gl-actions{margin-top:.4rem}
+}
+
+/* Phone portrait: keep the brand on one line, and leave room above the bar for "Hear about this library" too. */
+@media (max-width:759px){
+  body.gl header.site .brand{white-space:nowrap;font-size:max(17px,.55rem)}
+  .gl-stage{height:clamp(5rem,calc(100vh - var(--gl-top-h,13.5rem) - var(--gl-bar-h,4rem) - 10.4rem),56.25vw);height:clamp(5rem,calc(100svh - var(--gl-top-h,13.5rem) - var(--gl-bar-h,4rem) - 10.4rem),56.25vw);min-height:0}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .gl-hero{align-items:flex-start}
+  .gl-hero-box{align-self:flex-start;max-height:calc(100svh - var(--gl-top-h,5rem) - var(--gl-bar-h,3.6rem) - .4rem);overflow:hidden}
+  body.gl .gl-hero-box h1{font-size:1rem}
+  .gl-hero-sub{font-size:.62rem}
+  .gl-scroll{font-size:.66rem}
+  /* bubble: one line, over the top edge of the video, clear of the play button and of the title box */
+  .gl-bubble-row .gl-bubble{right:auto;left:max(4vw,12px);max-width:none;width:max-content;top:.3rem}
+  .gl-bubble #glBubbleGo{white-space:nowrap;font-size:.55rem}
+  .gl-bubble::before,.gl-bubble::after{display:none}
+}
+
+/* Phone portrait: the bubble keeps its own row (so it never covers the play button); while it is open the video stage gives up the same
+   height, so the title and buttons stay where they are, above the bottom bar. Hear / Ask sit side by side to save height. */
+@media (max-width:759px){
+  .gl-bubble-row{position:static;height:auto;flex:1 0 100%;display:flex;justify-content:flex-end;pointer-events:auto;order:9}
+  .gl-bubble-row:has(.gl-bubble[hidden]){display:none}
+  .gl-bubble-row .gl-bubble{position:relative;right:auto;top:auto;margin:.6rem 0 .15rem}
+  .gl-stage{height:clamp(5rem,calc(100svh - var(--gl-top-h,13.5rem) - var(--gl-bar-h,4rem) - 10.4rem),56.25vw);min-height:0}
+  body.gl-bub-open .gl-stage{height:clamp(4rem,calc(100svh - var(--gl-top-h,13.5rem) - var(--gl-bar-h,4rem) - 10.4rem - var(--gl-bub-h,4.5rem)),56.25vw)}
+  .gl-actions{flex-wrap:nowrap}
+  .gl-actions .btn{flex:1 1 0;min-width:0;font-size:max(20px,.72rem);padding:.4em .4em}
+}
+@media (max-height:520px) and (orientation:landscape){
+  .gl-bubble-row .gl-bubble{max-width:calc(56% - 2rem);width:auto}
+  .gl-bubble #glBubbleGo{white-space:normal}
+  .gl-playicon{top:62%}
+  .gl-playlabel{top:calc(62% + 1.5rem)}
+}
+
+@media (max-width:759px){
+  .gl-actions{flex-wrap:wrap}
+  .gl-actions .btn{flex:1 1 12rem;font-size:.8rem;padding:.4em .9em}
+}
+
+/* Phone portrait: A-, A+, Back, Forward and Search share one row, which frees the height the title and the Hear / Ask buttons need. */
+@media (max-width:759px){
+  .gl-toolbar{flex-wrap:nowrap;gap:.2rem;padding:.25rem max(2vw,6px)}
+  .gl-toolbar .btn{flex:1 1 auto;padding:.25em .2em!important}
+  .gl-toolbar #tup,.gl-toolbar #tdown{order:0;flex:0 1 auto;min-width:1.6rem}
+  body.gl-bub-open .gl-toolbar{flex-wrap:wrap}
+  .gl-stage{height:clamp(5rem,calc(100svh - var(--gl-top-h,9rem) - var(--gl-bar-h,4rem) - 13.2rem),56.25vw);min-height:0}
+  body.gl-bub-open .gl-stage{height:clamp(3.4rem,calc(100svh - var(--gl-top-h,12rem) - var(--gl-bar-h,4rem) - 13.2rem),56.25vw)}
+}
+
+/* Phone portrait, bubble open: keep the toolbar on one row and float the bubble over the top of the video (no push-down). */
+@media (max-width:759px){
+  body.gl-bub-open .gl-toolbar{flex-wrap:nowrap}
+  body.gl-bub-open .gl-bubble-row{position:absolute;left:0;right:0;top:100%;height:0;flex:none;display:block;overflow:visible;pointer-events:none}
+  body.gl-bub-open .gl-bubble-row .gl-bubble{position:absolute;right:max(2vw,8px);top:.45rem;margin:0;pointer-events:auto}
+  body.gl-bub-open .gl-stage{height:clamp(5rem,calc(100svh - var(--gl-top-h,9rem) - var(--gl-bar-h,4rem) - 13.2rem),56.25vw)}
+  .gl-stage{height:clamp(5rem,calc(100svh - var(--gl-top-h,9rem) - var(--gl-bar-h,4rem) - 13.6rem),56.25vw)}
+  body.gl-bub-open .gl-playicon{top:64%}
+  body.gl-bub-open .gl-playlabel{top:calc(64% + 1.7rem)}
+}
+
+/* Phone portrait: back to two compact toolbar rows (A- A+ on top, Back / Forward / Search below); one row overflowed sideways at 22px labels. */
+@media (max-width:759px){
+  .gl-toolbar,body.gl-bub-open .gl-toolbar{flex-wrap:wrap;gap:.2rem;padding:.2rem max(3vw,8px)}
+  .gl-toolbar .btn{flex:1 1 auto;min-height:1.6rem!important;padding:.15em .3em!important}
+  .gl-toolbar #tup,.gl-toolbar #tdown{order:-1;flex:1 1 40%;min-width:0}
+  .gl-stage{height:clamp(5rem,calc(100svh - var(--gl-top-h,12rem) - var(--gl-bar-h,4rem) - 13.9rem),56.25vw)}
+  body.gl-bub-open .gl-stage{height:clamp(5rem,calc(100svh - var(--gl-top-h,12rem) - var(--gl-bar-h,4rem) - 13.9rem),56.25vw)}
+}
+
+@media (max-width:759px){
+  /* compact title box: smaller gaps, arrow stays on the same line as its text */
+  .gl-hero-box{padding:.1rem .6rem .12rem;margin:.2rem max(4vw,12px) .1rem}
+  body.gl .gl-hero-box h1{font-size:1.1rem;line-height:1.05}
+  .gl-hero-sub{font-size:.7rem;line-height:1.2}
+  .gl-scroll{font-size:.78rem;line-height:1.2;white-space:nowrap}
+  .gl-actions{margin-top:.2rem;gap:.3rem}
+  .gl-actions .btn{padding:.3em .9em}
+  /* bubble as one slim line across the top of the video, above the play button */
+  body.gl-bub-open .gl-bubble-row .gl-bubble{left:max(2vw,6px);right:max(2vw,6px);width:auto;max-width:none;align-items:center;top:.3rem}
+  body.gl-bub-open #glBubbleGo{white-space:nowrap;font-size:min(.5rem,17px)}
+  body.gl-bub-open .gl-playicon{top:62%}
+  body.gl-bub-open .gl-playlabel{top:calc(62% + 1.6rem)}
+}
+@media (max-width:359px){ body.gl-bub-open #glBubbleGo{white-space:normal} }
+
+@media (max-width:759px){
+  body.gl-bub-open .gl-bubble-row .gl-bubble{left:auto;right:max(2vw,8px);width:max-content;max-width:calc(100% - 4vw - 12px)}
+  body.gl-bub-open #glBubbleGo{white-space:normal;font-size:.55rem}
+  body.gl-bub-open .gl-playicon{top:70%;width:2.6rem;height:2.6rem;font-size:1.2rem}
+  body.gl-bub-open .gl-playlabel{display:none}
+}
+
+@media (max-height:520px) and (orientation:landscape){
+  .gl-bubble-row .gl-bubble{right:auto;left:max(4vw,12px);max-width:calc(100vw - 8vw - 24px);width:max-content;align-items:center;padding:.1rem .25rem}
+  .gl-bubble #glBubbleGo{white-space:nowrap;font-size:min(.5rem,17px)}
+  .gl-bubble #glBubbleX{min-width:1.2rem;min-height:1.2rem}
+  .gl-playicon{top:66%;width:2.2rem;height:2.2rem;font-size:1rem}
+  .gl-playlabel{display:none}
+  .gl-actions{margin-top:calc(var(--gl-bar-h,3.6rem) + .3rem)}
+}
+
+@media (max-height:520px) and (orientation:landscape){
+  .gl-hero-box{order:-1}
+}
+
+@media (max-height:520px) and (orientation:landscape){
+  .gl-bubble-row .gl-bubble{left:auto;right:max(4vw,12px)}
+}
+
+@media (max-height:520px) and (orientation:landscape){
+  body.gl .gl-hero-box h1{font-size:.82rem}
+  .gl-hero-box{flex-basis:36%}
+  .gl-stage{flex-basis:60%}
+}
+
+@media (max-height:520px) and (orientation:landscape){
+  .gl-bubble #glBubbleGo{font-size:min(.44rem,15px)}
+  .gl-bubble-row .gl-bubble{gap:.1rem}
+}
+
+@media (max-height:520px) and (orientation:landscape){
+  .gl-actions{margin-top:calc(var(--gl-bar-h,3.6rem) + 1.2rem)}
+}
+
+/* Large text on a phone: let the header wrap again so the brand and Menu never push the page sideways. */
+@media (max-width:759px){
+  body.gl header.site{flex-wrap:wrap}
+  body.gl header.site .brand{white-space:normal;overflow-wrap:anywhere}
+}
+
+@media (max-width:759px){ .gl-scroll{white-space:normal} }
+
+/* ===== Round 3 (2026-12-15): one measured layout rule instead of per-breakpoint guesses =====
+ * gl-ui.js measures the real header, toolbar and bottom bar (ResizeObserver -> --gl-top-h, --gl-bar-h), sizes the video (--gl-stage-h)
+ * and picks the title placement: gl-lay-over (title over the video), gl-lay-side (title beside the video) or gl-lay-stack (title below the
+ * video, normal flow, page scrolls). These rules come last so they replace the earlier breakpoint-specific hero sizing. */
+body.gl .gl-stage{min-height:max(96px,min(180px,45svh))!important;height:var(--gl-stage-h,min(56.25vw,50vh))!important;max-height:none}
+body.gl .gl-hero{display:block;position:relative;padding:0;gap:0}
+/* stack: title below the video */
+body.gl.gl-lay-stack .gl-hero-box{position:static;order:0;max-width:none;max-height:none;overflow:visible;margin:.3rem max(4vw,12px) .1rem;display:block;align-self:auto}
+/* side: title beside the video */
+body.gl.gl-lay-side .gl-hero{display:flex;flex-direction:row;align-items:stretch;gap:.4rem;padding:0 max(4vw,12px);box-sizing:border-box}
+body.gl.gl-lay-side .gl-stage{flex:1 1 58%;width:auto;min-width:0}
+body.gl.gl-lay-side .gl-hero-box{position:static;order:-1;flex:1 1 38%;max-width:none;max-height:none;overflow:visible;margin:0;align-self:stretch;
+  display:flex;flex-direction:column;justify-content:center;padding:.2rem .6rem;background:rgba(5,6,20,.6)}
+body.gl.gl-lay-side .gl-hero-box h1{font-size:1rem;line-height:1.05;margin:0}
+body.gl.gl-lay-side .gl-hero-sub{font-size:.66rem;margin:.1em 0}
+body.gl.gl-lay-side .gl-scroll{font-size:.7rem;margin:0}
+body.gl.gl-lay-side .gl-playicon{left:50%;top:64%;width:2.4rem;height:2.4rem;font-size:1.1rem}
+body.gl.gl-lay-side .gl-playlabel{left:50%;display:none}
+/* over: title over the lower-left of the video (only when measured clear of the toolbar and the bottom bar) */
+body.gl.gl-lay-over .gl-hero-box{position:absolute;left:max(4vw,12px);bottom:.8rem;max-width:min(52%,24rem);max-height:none;overflow:visible;margin:0;display:block}
+body.gl.gl-lay-over .gl-playicon{left:76%;top:50%}
+body.gl.gl-lay-over .gl-playlabel{left:76%;display:block}
+
+/* Toolbar: one row whenever it fits (gl-ui.js switches to icon-only buttons with aria-labels when the labels do not fit). */
+body.gl .gl-toolbar,body.gl.gl-bub-open .gl-toolbar{flex-wrap:nowrap}
+body.gl .gl-toolbar #tup,body.gl .gl-toolbar #tdown{order:0;flex:0 0 auto;min-width:1.8rem}
+body.gl.gl-tb-wrap .gl-toolbar{flex-wrap:wrap}
+body.gl.gl-tb-icons .gl-toolbar .gl-lbl{display:none}
+body.gl.gl-tb-icons .gl-toolbar .btn{min-width:2.2rem}
+
+/* Bubble in the side layout: over the top of the video (right side), clear of the title box on the left. */
+body.gl.gl-lay-side .gl-bubble-row .gl-bubble{left:auto;right:max(4vw,12px);width:max-content;max-width:58%;align-items:center;top:.3rem;padding:.1rem .25rem}
+body.gl.gl-lay-side .gl-bubble #glBubbleGo{font-size:min(.5rem,17px)}
+body.gl.gl-lay-side .gl-bubble::before,body.gl.gl-lay-side .gl-bubble::after{display:none}
+/* In the stack layout the bubble floats over the top of the video; the play button moves down while it is open. */
+body.gl.gl-lay-stack.gl-bub-open .gl-playicon{top:70%}
+body.gl.gl-lay-stack.gl-bub-open .gl-playlabel{display:none}
+
+/* A hidden bubble must stay hidden: the display:flex above would otherwise override the hidden attribute. */
+.gl-bubble[hidden]{display:none!important}
+
+/* ===== Round 3b (2026-12-15): compact chrome when the top bars would reach the bottom bar, rest-position pushes, small play button ===== */
+body.gl.gl-lay-stack .gl-hero-box{margin-top:calc(.3rem + var(--gl-stack-push,0px))}
+body.gl .gl-actions,body.gl.gl-lay-side .gl-actions,body.gl.gl-lay-stack .gl-actions{margin-top:calc(.4rem + var(--gl-after-push,0px))}
+body.gl.gl-chrome-tight header.site{flex-wrap:nowrap!important;padding:3px max(3vw,8px)!important;gap:.3rem}
+body.gl.gl-chrome-tight header.site .brand{white-space:nowrap!important;font-size:max(22px,.42rem)!important}
+body.gl.gl-chrome-tight .gl-menu summary{min-height:44px!important;padding:.05em .5em!important;font-size:max(22px,.4rem)}
+body.gl.gl-chrome-tight .gl-toolbar{padding:3px max(2vw,6px)!important;gap:4px!important}
+body.gl.gl-chrome-tight:not(.gl-tb-wrap) .gl-toolbar{flex-wrap:nowrap!important}
+body.gl.gl-chrome-tight .gl-toolbar .btn,body.gl.gl-chrome-tight .gl-toolbar #tup,body.gl.gl-chrome-tight .gl-toolbar #tdown{min-height:48px!important;padding:2px 8px!important;flex:0 1 auto!important}
+body.gl.gl-play-small .gl-playicon{width:56px!important;height:56px!important;font-size:26px!important}
+body.gl.gl-play-small .gl-playlabel{display:none}
+/* Phone brand text at least 22px (Visual Engine note 5). */
+@media (max-width:759px){body.gl header.site .brand{font-size:max(22px,.6rem)}}
+html,body{overflow-anchor:none}
+/* Closed Menu panel must not widen the page when the compact header pushes the Menu to the right edge. */
+body.gl .gl-menu{position:relative}
+body.gl .gl-menu nav{position:absolute;right:0;top:100%;z-index:60;min-width:max-content;max-width:92vw}
+body.gl.gl-chrome-tight header.site .brand{flex:0 1 auto;min-width:0}
+body.gl.gl-chrome-tight .gl-menu{flex:0 0 auto}
+body.gl .gl-hero{margin-top:var(--gl-stage-push,0px)}
+body.gl.gl-play-left .gl-playicon,body.gl.gl-play-left .gl-playlabel{left:22%!important}
+body.gl.gl-bub-compact .gl-bubble{padding:.05rem .2rem!important}
+body.gl.gl-bub-compact .gl-bubble #glBubbleGo{font-size:max(16px,.42rem)!important;line-height:1.15!important}
+/* Bubble placed below the video, in normal flow, when it would otherwise cover the play button or rest under the bar. */
+body.gl.gl-bub-below .gl-bubble-row,body.gl.gl-bub-below .gl-bubble-row:has(.gl-bubble){position:static!important;height:auto!important;display:flex!important;justify-content:center;pointer-events:auto;overflow:visible}
+body.gl.gl-bub-below .gl-bubble-row .gl-bubble{position:relative!important;left:auto!important;right:auto!important;top:auto!important;margin:.4rem auto!important;max-width:92vw!important;width:max-content}
+body.gl.gl-chrome-tight .gl-toolbar{padding-left:4px!important;padding-right:4px!important}
+/* Keep the play button inside the video: centre it vertically in the stack layout when it would spill past the bottom. */
+body.gl.gl-lay-stack .gl-playicon{top:50%!important}
+body.gl .gl-hero>.gl-bubble-row{display:flex!important;justify-content:center;position:static!important;height:auto!important}
+body.gl .gl-hero>.gl-bubble-row{margin-top:var(--gl-bubrow-push,0px)}
+body.gl.gl-chrome-tight .gl-toolbar{overflow-x:clip}
+
+/* Round 4 (2026-12-15): the video is never pushed down; keep the compact toolbar on one row and let the video shrink to fit. */
+body.gl.gl-chrome-tight .gl-toolbar,body.gl.gl-chrome-tight.gl-tb-wrap .gl-toolbar{flex-wrap:nowrap!important}
+body.gl.gl-chrome-tight .gl-toolbar .btn,body.gl.gl-chrome-tight .gl-toolbar #tup,body.gl.gl-chrome-tight .gl-toolbar #tdown{min-width:44px!important;padding-left:4px!important;padding-right:4px!important}
+body.gl .gl-stage{min-height:0!important}
+body.gl.gl-chrome-tight header.site{padding-top:2px!important;padding-bottom:2px!important}
+body.gl.gl-chrome-tight .gl-toolbar{padding-top:2px!important;padding-bottom:2px!important}
+body.gl.gl-chrome-tight .gl-toolbar .btn,body.gl.gl-chrome-tight .gl-toolbar #tup,body.gl.gl-chrome-tight .gl-toolbar #tdown{min-height:44px!important}
