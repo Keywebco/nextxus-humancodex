@@ -13,6 +13,8 @@
     var sticky=tb&&getComputedStyle(tb).position==="sticky";
     var tt=sticky?tb.getBoundingClientRect().bottom:0;
     var r=el.getBoundingClientRect(),m=10;
+    var ow=(parseFloat(getComputedStyle(el).outlineWidth)||0)+Math.max(0,parseFloat(getComputedStyle(el).outlineOffset)||0);
+    if(ow){r={top:r.top-ow,bottom:r.bottom+ow,height:r.height+2*ow};}
     if(r.top<tt+m)window.scrollBy({top:r.top-(tt+m),behavior:"instant"});
     else if(r.bottom>bb-m&&r.top-(r.bottom-(bb-m))>=tt+m-1)window.scrollBy({top:r.bottom-(bb-m),behavior:"instant"});
     else if(r.bottom>bb-m)window.scrollBy({top:r.top-(tt+m),behavior:"instant"});
@@ -130,7 +132,9 @@
     var el=ev.target;if(!el||!el.getBoundingClientRect)return;
     if(el.closest&&el.closest(".nx-voicebar"))return;
     var byKey=true;try{byKey=el.matches(":focus-visible");}catch(e){}
-    if(byKey)setTimeout(function(){reveal(el);},0);
+    /* Follow-up: reveal again shortly after, in case the browser's own focus scroll or a late layout pass
+     * (fonts, images, the measured layout) moves the focused element back under the bottom bar. */
+    if(byKey){setTimeout(function(){reveal(el);},0);setTimeout(function(){if(document.activeElement===el)reveal(el);},160);}
   });
 
   /* ===== Round 3: one measured layout rule ===== */
@@ -256,6 +260,14 @@
         if(target<need&&room>=need)target=need;
         if(Math.abs(target-h)>0.5&&target>=40)setStage(target);
       })();
+      /* Follow-up: in the stack layout the "Play the video" label sits at the bottom of the video. If that puts it
+       * across the middle of the play circle (huge text, big circle), hide the label; the button keeps its aria-label. */
+      document.body.classList.remove("gl-label-hide");
+      if(chosen==="gl-lay-stack"&&play&&!playing){
+        var lab=document.querySelector(".gl-playlabel");
+        if(lab&&rect(lab).height){var lr=rect(lab),ir=rect(play);var mid=(ir.top+ir.bottom)/2;
+          if(lr.top<mid+ir.height*0.15&&lr.bottom>ir.top)document.body.classList.add("gl-label-hide");}
+      }
       if(chosen==="gl-lay-stack")pushIf(hbox,"--gl-stack-push");
       root.style.removeProperty("--gl-bubrow-push");
       if(document.body.classList.contains("gl-bub-below")&&brow)pushIf(brow,"--gl-bubrow-push");
