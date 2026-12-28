@@ -5,7 +5,7 @@
   async function show(){
     var el=$("mstat");$("mlic").value=NP.getLicense();
     if(!NP.getLicense()){el.textContent="Not signed in.";return;}
-    el.textContent="Checking with Gumroad...";
+    el.textContent="Checking your license key...";
     var q=await NP.quota();
     if(!q){el.textContent="The member service is not reachable right now. Try again in a minute.";return;}
     if(!q.member||q.member.error){el.textContent=(q.member&&q.member.error)||"That license key was not recognized.";return;}

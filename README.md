@@ -4,15 +4,15 @@ Federation member center, learning center and historical research center. Plain 
 
 ## What is here
 - `index.html` front door
-- `learn/` free courses (links to the course hub), paid tiers (links to Gumroad), roadmap
+- `learn/` free courses (links to the course hub), paid tiers (tokens through Jim or crypto), roadmap
 - `research/` one search across Wikipedia, OpenAlex, Crossref, Internet Archive, Wikidata and NASA images, plus "on this day"
 - `ask/` source-checked claim tool (Wikipedia + Crossref, a model judges each source)
-- `members/` Gumroad license-key check, tier and daily questions
+- `members/` license-key check for keys already issued, tier and daily questions; new access is by token
 - `assets/voice.js` speech in and out using the browser's own tools (free)
 
 ## Rules this site follows
-- Gumroad is the source of truth for every title, price and description.
-- Gumroad delivers every download and subscription. Custom work is done by hand after purchase.
+- Settled Dec 18, 2026: Gumroad is dropped. Tokens are bought through Jim or with crypto (Coinbase USDC on Base) only, then submitted for the item; the Federation fulfills it. The Sovereign Store catalog is the source of truth for every title, price and description.
+- Custom work is done by hand after token submit.
 - No key is ever stored in this repo. A visitor's own key stays in their browser. The first 3 questions per visitor run on the Federation's free server.
 - Every score says what it measures and what sources it used. It is the best match from the sources checked, not proof.
 - Readable without JavaScript where possible. Every page has a skip link and works by keyboard.
